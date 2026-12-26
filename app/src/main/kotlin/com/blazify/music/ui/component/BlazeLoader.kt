@@ -2,8 +2,8 @@
  * Blazify Project (C) 2026
  * Licensed under GPL-3.0 | See NOTICE for contributors
  *
- * Blazify's loading animation: the logo telling a short story, over and over.
- * A play button settles into place, the flame grows around it, the headband
+ * The loading animation: the logo telling a short story, over and over.
+ * A play button settles into place, the U grows around it, the headband
  * sweeps over and the ear cups come down and bounce, sound rolls out of them
  * and music notes drift up, and then it all eases back into the play button.
  * Something is always about to happen, so a wait is watched rather than
@@ -30,7 +30,6 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Paint
 import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.PathFillType
 import androidx.compose.ui.graphics.PathMeasure
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
@@ -55,7 +54,7 @@ private object LogoPaths {
     val band by lazy { parse(BlazeLogoShapes.BAND) }
     val cupLeft by lazy { parse(BlazeLogoShapes.CUP_LEFT) }
     val cupRight by lazy { parse(BlazeLogoShapes.CUP_RIGHT) }
-    val flame by lazy { parse(BlazeLogoShapes.FLAME + BlazeLogoShapes.PLAY).apply { fillType = PathFillType.EvenOdd } }
+    val letter by lazy { parse(BlazeLogoShapes.LETTER) }
     val play by lazy { parse(BlazeLogoShapes.PLAY) }
     val sweep by lazy { parse(BlazeLogoShapes.BAND_SWEEP) }
     val noteSingle by lazy { parse(BlazeLogoShapes.NOTE_SINGLE) }
@@ -104,7 +103,6 @@ private class LoaderPalette(base: Color) {
     val top = base
     val bottom = lerp(base, Color(0xFFFF4D1A), 0.35f)
     val cups = lerp(base, Color.White, 0.25f)
-    val cream = lerp(base, Color.White, 0.88f)
     val notes = lerp(base, Color.White, 0.55f)
     val glow = base
 }
@@ -128,7 +126,7 @@ private fun DrawScope.drawStory(t: Float, c: LoaderPalette, bandLine: Path) {
         )
     }
 
-    // Sound rolling out of the ear cups, and music notes rising off the flame,
+    // Sound rolling out of the ear cups, and music notes rising out of the U,
     // while the logo is whole.
     val alive = envelope(u, 0.48f, 0.56f, 0.76f, 0.88f)
     if (alive > 0f) {
@@ -156,27 +154,41 @@ private fun DrawScope.drawStory(t: Float, c: LoaderPalette, bandLine: Path) {
         drawCup(LogoPaths.cupRight, t, CUP_BOUNCE_SECONDS / 2f, cups, c.cups)
     }
 
-    // The flame grows around the play button and keeps swaying.
-    val flame = envelope(u, 0.08f, 0.30f, 0.80f, 0.96f)
-    if (flame > 0f) {
-        val b = LogoPaths.flame.getBounds()
-        val pivot = Offset(b.center.x, b.top + b.height * 0.85f)
-        val sway = sin(t * 2f * PI.toFloat() / 3.2f)
-        withTransform({
-            scale(flame, flame, pivot)
-            rotate(2.2f * sway, pivot)
-            scale(1f - 0.012f * sway, 1f + 0.015f * sway, pivot)
-        }) {
-            drawPath(LogoPaths.flame, logoBrush, alpha = flame)
-        }
-    }
-
-    // The play button: large and warm at the start, settled and pale inside the flame.
+    // The play button: large at the start, small once it stands in the U.
     val settled = envelope(u, 0.06f, 0.26f, 0.80f, 1f)
-    val pale = envelope(u, 0.08f, 0.26f, 0.80f, 0.98f)
-    val playBounds = LogoPaths.play.getBounds()
-    scale(2.2f - 1.2f * settled, playBounds.center) {
-        drawPath(LogoPaths.play, lerp(c.top, c.cream, pale))
+    val playScale = 2.2f - 1.2f * settled
+    val playCenter = LogoPaths.play.getBounds().center
+
+    // The U grows around the play button, and the two keep swaying together.
+    val letter = envelope(u, 0.08f, 0.30f, 0.80f, 0.96f)
+    val b = LogoPaths.letter.getBounds()
+    val pivot = Offset(b.center.x, b.top + b.height * 0.85f)
+    val sway = letter * sin(t * 2f * PI.toFloat() / 3.2f)
+    withTransform({
+        rotate(2.2f * sway, pivot)
+        scale(1f - 0.012f * sway, 1f + 0.015f * sway, pivot)
+    }) {
+        if (letter > 0f) {
+            // They are the same colour and the button is still large while the U arrives, so
+            // the U gives way around it and the two never run together.
+            drawContext.canvas.saveLayer(Rect(0f, 0f, 1024f, 1024f), Paint())
+            scale(letter, pivot) {
+                drawPath(LogoPaths.letter, logoBrush, alpha = letter)
+            }
+            scale(playScale, playCenter) {
+                drawPath(LogoPaths.play, Color.Black, blendMode = BlendMode.Clear)
+                drawPath(
+                    LogoPaths.play,
+                    Color.Black,
+                    style = Stroke(width = 32f, join = StrokeJoin.Round),
+                    blendMode = BlendMode.Clear,
+                )
+            }
+            drawContext.canvas.restore()
+        }
+        scale(playScale, playCenter) {
+            drawPath(LogoPaths.play, logoBrush)
+        }
     }
 }
 
@@ -213,7 +225,7 @@ private fun DrawScope.drawRipples(t: Float, alive: Float, c: LoaderPalette) {
 }
 
 private fun DrawScope.drawNotes(t: Float, alive: Float, c: LoaderPalette) {
-    // Where each note leaves the flame, which note it is, and which way it drifts.
+    // Where each note leaves the U, which note it is, and which way it drifts.
     val notes = listOf(
         Triple(Offset(470f, 300f), LogoPaths.noteSingle, -1f),
         Triple(Offset(548f, 286f), LogoPaths.notePair, 1f),
@@ -254,8 +266,8 @@ private fun envelope(u: Float, inStart: Float, inEnd: Float, outStart: Float, ou
 
 /**
  * The loader for a download: the logo's headphones hold still while an arrow in
- * the flame's colours drops through them into a tray, again and again. The
- * headphones say it is Blazify, the arrow says what it is doing, so a spinner
+ * the logo's colours drops through them into a tray, again and again. The
+ * headphones say it is UltraMuz, the arrow says what it is doing, so a spinner
  * beside a song reads as "saving to the phone" rather than as any other wait.
  * Same signature as [BlazeLoader], so a call site can swap one for the other.
  */

@@ -56,6 +56,7 @@ Flavors: `foss` (по умолчанию), `gms` (с Google Cast), `izzy` (F-Dro
 - **Всё — в стиле приложения:** и вид, и код. Перед правкой посмотреть, как похожее уже сделано в приложении, и брать готовое: компоненты из `ui/component/` (`DefaultDialog`, `ListDialog`, `Material3SettingsGroup`), цвета и шрифты темы, существующие строки и иконки. Своё — только если подходящего нет. Код и комментарии — по [docs/ai/style.md](docs/ai/style.md).
 - **Коммиты:** коммитит агент, но **только по прямой просьбе пользователя**. Сообщения — в стиле автора upstream ([docs/ai/style.md](docs/ai/style.md), «Коммиты»). Строку `Co-Authored-By` и другие подписи агента не добавлять. Push делает только пользователь.
 - **Ветки:** каждая задача — в своей ветке, `main` — общая сборка со всеми правками и памятью проекта. Схема — [docs/ai/decisions.md](docs/ai/decisions.md), «Ветка на каждую задачу».
+- **Доступ к YouTube не менять без необходимости** (`innertube/`, `YTPlayerUtils.kt`, `utils/cipher/`, `utils/potoken/`): так легче вливать исправления автора. Остальное — на усмотрение пользователя. Подробнее — [docs/ai/music-files.md](docs/ai/music-files.md), раздел 3.
 - **PR в upstream** — сначала issue, затем небольшой PR на одну тему из чистой ветки от `upstream/main`: файлов памяти и других правок форка в ней быть не должно. Порядок — [docs/ai/pull-requests.md](docs/ai/pull-requests.md).
 
 ## Рабочие папки
@@ -79,6 +80,7 @@ Flavors: `foss` (по умолчанию), `gms` (с Google Cast), `izzy` (F-Dro
 | [docs/ai/bugs.md](docs/ai/bugs.md) | известные баги и их статус | при ошибке — до того, как чинить |
 | [docs/ai/gotchas.md](docs/ai/gotchas.md) | ловушки: на чём легко ошибиться | перед правкой конфигов, зависимостей, сборки, сети, базы |
 | [docs/ai/decisions.md](docs/ai/decisions.md) | решения и почему | перед рефакторингом и «улучшениями» |
+| [docs/ai/music-files.md](docs/ai/music-files.md) | скачанное файлами в `Music` и свой форк: договорённости, этапы, что решить | перед работой над скачиванием, кэшем, базой, копиями, id и именем приложения |
 | [docs/ai/style.md](docs/ai/style.md) | стиль автора: код, тексты, коммиты | перед написанием кода, текстов и коммитов |
 | [docs/ai/architecture.md](docs/ai/architecture.md) | модули, пакеты, потоки данных, база, сборка | когда нужно найти место в коде |
 | [docs/ai/upstream.md](docs/ai/upstream.md) | автор, история, релизы, issues, связь с Metrolist | перед слиянием с upstream |

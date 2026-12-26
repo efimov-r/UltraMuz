@@ -983,7 +983,11 @@ fun LocalPlaylistHeader(
     val overrideThumbnail = remember { mutableStateOf<String?>(null) }
     var isCustomThumbnail: Boolean =
         playlist.thumbnails.firstOrNull()?.let {
-            it.contains("studio_square_thumbnail") || it.contains("content://com.blazify.music")
+            // A backup made in Blazify brings covers saved under its id. The picture itself stays
+            // behind, so the cover still has to count as custom, or it could not be removed.
+            it.contains("studio_square_thumbnail") ||
+                it.contains("content://${context.packageName}") ||
+                it.contains("content://com.blazify.music")
         } ?: false
 
     val result = remember { mutableStateOf<Uri?>(null) }

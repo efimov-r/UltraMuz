@@ -20,7 +20,10 @@ if (localPropertiesFile.exists()) {
     localProperties.load(localPropertiesFile.inputStream())
 }
 
-val baseApplicationId = "com.blazify.music"
+// The fork's own id, so it installs beside Blazify. The same id is written out in both
+// res/xml/shortcuts.xml files. The namespace below stays Blazify's: renaming the packages
+// would turn every merge from upstream into a conflict.
+val baseApplicationId = "io.github.efimov_r.ultramuz"
 val applicationIdOverride = System.getenv("BLAZIFY_APPLICATION_ID")?.takeIf { it.isNotBlank() }
 val appNameOverride = System.getenv("BLAZIFY_APP_NAME")?.takeIf { it.isNotBlank() }
 val debugKeystorePathOverride = System.getenv("BLAZIFY_DEBUG_KEYSTORE_PATH")?.takeIf { it.isNotBlank() }
@@ -110,7 +113,7 @@ android {
         targetSdk = 36
         versionCode = 166
         versionName = "9.21.0"
-        resValue("string", "app_name", appNameOverride ?: "Blazify")
+        resValue("string", "app_name", appNameOverride ?: "UltraMuz")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
@@ -242,7 +245,7 @@ android {
             }
             isDebuggable = true
             if (appNameOverride == null) {
-                resValue("string", "app_name", "Blazify Debug")
+                resValue("string", "app_name", "UltraMuz Debug")
             }
             signingConfig =
                 if (workflowDebugKeystoreFile != null) {

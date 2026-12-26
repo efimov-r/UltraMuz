@@ -58,7 +58,7 @@ class CrashHandler private constructor(
     /**
      * Write the crash log to files the developer can actually retrieve later:
      * the app's external files dir (visible over adb/USB at
-     * Android/data/com.blazify.music/files/crashlogs) with the internal files
+     * Android/data/io.github.efimov_r.ultramuz/files/crashlogs) with the internal files
      * dir as fallback. Keeps the 5 most recent logs.
      */
     private fun persistCrashLog(crashLog: String) {
@@ -83,7 +83,7 @@ class CrashHandler private constructor(
         }.toString()
 
         return buildString {
-            appendLine("Blazify Crash Report")
+            appendLine("UltraMuz Crash Report")
             appendLine("=".repeat(50))
             appendLine()
             appendLine("Manufacturer: ${Build.MANUFACTURER}")

@@ -133,7 +133,7 @@ fun BlazeHomeHeader(
         LocalConfiguration.current.screenWidthDp / LocalDensity.current.fontScale < 330f
 
     Column(modifier = Modifier.fillMaxWidth()) {
-        // Header row: account | logo + "Blazify" | settings
+        // Header row: account | logo + "UltraMuz" | settings
         Row(
             verticalAlignment = Alignment.CenterVertically,
             modifier = Modifier
@@ -180,7 +180,7 @@ fun BlazeHomeHeader(
                 }
                 Spacer(Modifier.width(if (compactHeader) 6.dp else 10.dp))
                 Text(
-                    text = "Blazify",
+                    text = "UltraMuz",
                     fontSize = if (compactHeader) 18.sp else 26.sp,
                     fontWeight = FontWeight.Bold,
                     letterSpacing = if (compactHeader) 1.sp else 3.sp,

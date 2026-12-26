@@ -1389,9 +1389,9 @@ class MainActivity : ComponentActivity() {
                                     TopAppBar(
                                         title = {
                                             if (navBackStackEntry?.destination?.route == Screens.Home.route) {
-                                                // Blazify gradient wordmark on the home screen
+                                                // UltraMuz gradient wordmark on the home screen
                                                 Text(
-                                                    text = "Blazify",
+                                                    text = "UltraMuz",
                                                     style = MaterialTheme.typography.titleLarge.copy(
                                                         fontWeight = FontWeight.Bold,
                                                         letterSpacing = 0.5.sp,

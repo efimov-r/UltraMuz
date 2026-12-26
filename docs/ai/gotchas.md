@@ -16,8 +16,8 @@
 - **Причина:** `AGENTS.md`, `CLAUDE.md`, `docs/ai/` и строки в `.gitignore` лежат в `main` форка.
 - **Как правильно:** ветку для PR создавать от `upstream/main`, а не от своего `main`.
 
-### Со своим `applicationId` ломаются ярлыки на значке приложения
-- **Причина:** в `res/xml/shortcuts.xml` (`src/main` и `src/debug`) `targetPackage` записан строкой, `com.blazify.music` и `com.blazify.music.debug`. `BLAZIFY_APPLICATION_ID` его не меняет. По коду, на устройстве не проверялось: ярлык сборки «Blazify deb» обращается к основному приложению.
+### С другим `applicationId` ломаются ярлыки на значке приложения
+- **Причина:** в `res/xml/shortcuts.xml` (`src/main` и `src/debug`) `targetPackage` записан строкой, `io.github.efimov_r.ultramuz` и он же с `.debug`; в ветках от `upstream/main` — `com.blazify.music`. `BLAZIFY_APPLICATION_ID` его не меняет. По коду, на устройстве не проверялось: ярлык сборки «Blazify deb» обращается к основному приложению.
 - **Как правильно:** менять id — менять и `targetPackage` в обоих файлах. `targetClass` и `action` не трогать: они зависят от `namespace`, а не от id.
 
 ### Приложение из форка связано с автором
@@ -25,7 +25,7 @@
 - **Как правильно:** перед раздачей своей сборки пройти по всему списку, он с пояснениями — в [music-files.md](music-files.md), раздел 3. Иначе отчёты уйдут автору, а апдейтер предложит его APK.
 
 ### Сборка с другим ключом не обновится релизом автора
-- **Причина:** `applicationId` тот же, подпись другая, Android откажет в установке поверх.
+- **Причина:** у веток от `upstream/main` `applicationId` тот же, подпись другая, Android откажет в установке поверх. UltraMuz из `main` это не касается: у него свой id.
 - **Как правильно:** ставить debug-сборку (id с `.debug`) или задать `BLAZIFY_APPLICATION_ID`.
 
 ## Интерфейс

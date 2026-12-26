@@ -78,7 +78,7 @@ object BugReport {
     /** Everything that would otherwise be the first three questions of a reply. */
     fun details(): String =
         buildString {
-            appendLine("Blazify ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}, ${BuildConfig.FLAVOR})")
+            appendLine("UltraMuz ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}, ${BuildConfig.FLAVOR})")
             appendLine("Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})")
             appendLine("${Build.MANUFACTURER} ${Build.MODEL}")
             append("Language ${Locale.getDefault()}")
@@ -133,7 +133,7 @@ object BugReport {
             }
             val outputs = runCatching { am.getDevices(AudioManager.GET_DEVICES_OUTPUTS).toList() }.getOrDefault(emptyList())
             appendLine("Connected outputs: " + outputs.joinToString { describe(it) })
-            appendLine("Picked in Blazify: ${chosenOutput ?: "no (Android chooses)"}")
+            appendLine("Picked in UltraMuz: ${chosenOutput ?: "no (Android chooses)"}")
             appendLine("Phone mode: ${modeName(am.mode)}, other sound playing: ${am.isMusicActive}")
             @Suppress("DEPRECATION")
             append("Bluetooth media on: ${am.isBluetoothA2dpOn}, call audio on: ${am.isBluetoothScoOn}")
@@ -349,11 +349,11 @@ object BugReport {
         kind: Kind?,
     ): Boolean {
         val full = report(context, kind)
-        val subject = "Blazify ${BuildConfig.VERSION_NAME}: ${kind?.english ?: "problem report"}"
+        val subject = "UltraMuz ${BuildConfig.VERSION_NAME}: ${kind?.english ?: "problem report"}"
         val file =
             runCatching {
                 val dir = File(context.cacheDir, "report").apply { mkdirs() }
-                File(dir, "blazify-report.txt").apply { writeText(full) }
+                File(dir, "ultramuz-report.txt").apply { writeText(full) }
             }.getOrNull()
         val uri = file?.let { runCatching { FileProvider.getUriForFile(context, "${context.packageName}.FileProvider", it) }.getOrNull() }
         val body = plainBody(kind, full.take(6_000) + if (full.length > 6_000) "\n… (the rest is in the attached file)" else "")
@@ -392,7 +392,7 @@ object BugReport {
         kind: Kind?,
     ) {
         context.getSystemService<ClipboardManager>()
-            ?.setPrimaryClip(ClipData.newPlainText("Blazify report", plainBody(kind, report(context, kind))))
+            ?.setPrimaryClip(ClipData.newPlainText("UltraMuz report", plainBody(kind, report(context, kind))))
     }
 
     /** The questions, then everything the app knows. Blank answers are fine: the rest still says a lot. */

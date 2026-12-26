@@ -1,11 +1,11 @@
-# Blazify (форк)
+# UltraMuz (форк Blazify)
 
 Клиент YouTube Music и плеер локальной музыки для Android: Kotlin, Jetpack Compose, Media3. Лицензия GPL-3.0. Это форк [rajendra7169/blazify](https://github.com/rajendra7169/blazify); тот вырос из Metrolist, а Metrolist — из InnerTune.
 
 ## Стек
 
 - **Язык и сборка:** Kotlin 2.3.21, AGP 9.2.1, KSP 2.3.6, Gradle 9.4.1, JDK 21 (нужен локально).
-- **Android:** compileSdk 37, targetSdk 36, minSdk 26; `applicationId` — `com.blazify.music` (debug: `.debug`).
+- **Android:** compileSdk 37, targetSdk 36, minSdk 26; `applicationId` — `io.github.efimov_r.ultramuz` (debug: `.debug`), `namespace` и пакеты — `com.blazify.music`, их не переименовываем.
 - **Библиотеки:** Compose 1.11.2, Material 3, Media3 1.10.1, Room 2.8.4, Hilt 2.59.2, Ktor 3.5.0 на OkHttp, Coil 3, DataStore, protobuf-javalite, Timber.
 - **Тесты:** JUnit 4, Robolectric.
 
@@ -24,7 +24,9 @@ gradlew.bat :betterlyrics:testDebugUnitTest
 
 `:app:assembleFossDebug` и `:app:testFossDebugUnitTest` проверены 2026-12-25: первая сборка вместе с тестами — около 16 минут. Команды `:innertube` и `:betterlyrics` ещё не запускались. Путь к Android SDK — в `local.properties` (не в git), в каждой рабочей папке свой.
 
-**Сборка для проверки на телефоне** — release с debug-подписью, своим именем и id, чтобы стояла рядом с основным приложением. Код не менять, всё задают переменные окружения (Git Bash):
+Из `main` собирается UltraMuz, он ставится рядом с Blazify. Ветки от `upstream/main` собираются как Blazify, с id автора.
+
+**Сборка ветки задачи для проверки на телефоне** — release с debug-подписью, своим именем и id, чтобы стояла рядом с основным приложением. Код не менять, всё задают переменные окружения (Git Bash):
 
 ```
 BLAZIFY_APPLICATION_ID=com.blazify.music.deb BLAZIFY_APP_NAME="Blazify deb" ./gradlew.bat :app:assembleFossRelease
@@ -55,6 +57,7 @@ Flavors: `foss` (по умолчанию), `gms` (с Google Cast), `izzy` (F-Dro
 - Файлы памяти — на русском. Код, комментарии в коде, строки интерфейса и сообщения коммитов — на английском, как у автора.
 - **Всё — в стиле приложения:** и вид, и код. Перед правкой посмотреть, как похожее уже сделано в приложении, и брать готовое: компоненты из `ui/component/` (`DefaultDialog`, `ListDialog`, `Material3SettingsGroup`), цвета и шрифты темы, существующие строки и иконки. Своё — только если подходящего нет. Код и комментарии — по [docs/ai/style.md](docs/ai/style.md).
 - **Коммиты:** коммитит агент, но **только по прямой просьбе пользователя**. Сообщения — в стиле автора upstream ([docs/ai/style.md](docs/ai/style.md), «Коммиты»). Строку `Co-Authored-By` и другие подписи агента не добавлять. Push делает только пользователь.
+- **Тесты:** не запускать перед каждым коммитом. Только после крупных изменений, когда они действительно нужны.
 - **Ветки:** каждая задача — в своей ветке, `main` — общая сборка со всеми правками и памятью проекта. Схема — [docs/ai/decisions.md](docs/ai/decisions.md), «Ветка на каждую задачу».
 - **Доступ к YouTube не менять без необходимости** (`innertube/`, `YTPlayerUtils.kt`, `utils/cipher/`, `utils/potoken/`): так легче вливать исправления автора. Остальное — на усмотрение пользователя. Подробнее — [docs/ai/music-files.md](docs/ai/music-files.md), раздел 3.
 - **PR в upstream** — сначала issue, затем небольшой PR на одну тему из чистой ветки от `upstream/main`: файлов памяти и других правок форка в ней быть не должно. Порядок — [docs/ai/pull-requests.md](docs/ai/pull-requests.md).

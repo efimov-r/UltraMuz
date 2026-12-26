@@ -710,7 +710,7 @@ internal fun ThemePhonePreview(
                         contentDescription = null,
                         modifier = Modifier.size(13.dp),
                     )
-                    Text("Blazify", fontSize = 10.sp, fontWeight = FontWeight.Bold, color = cs.onSurface)
+                    Text("UltraMuz", fontSize = 10.sp, fontWeight = FontWeight.Bold, color = cs.onSurface)
                 }
                 Icon(painterResource(R.drawable.settings), null, tint = cs.onSurface.copy(alpha = 0.75f), modifier = Modifier.size(13.dp))
             }

@@ -68,7 +68,6 @@ import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.R
 import com.blazify.music.ui.component.IconButton
 import com.blazify.music.ui.utils.backToMain
-import java.util.Locale
 
 private const val WEBSITE_URL = "https://www.rajendrapandey.info.np/"
 private const val GITHUB_URL = "https://github.com/rajendra7169"
@@ -121,11 +120,8 @@ fun AboutScreen(
                     modifier = Modifier.size(88.dp),
                 )
                 Spacer(Modifier.height(12.dp))
-                val blazifyName = stringResource(R.string.blazify)
-                    .lowercase(Locale.getDefault())
-                    .replaceFirstChar { if (it.isLowerCase()) it.titlecase(Locale.getDefault()) else it.toString() }
                 Text(
-                    text = blazifyName,
+                    text = stringResource(R.string.app_name),
                     style = MaterialTheme.typography.headlineLarge,
                     fontWeight = FontWeight.Black,
                     color = onHero,

@@ -8,7 +8,7 @@
         <intent
             android:action="com.blazify.music.action.SEARCH"
             android:targetClass="com.blazify.music.MainActivity"
-            android:targetPackage="com.blazify.music" />
+            android:targetPackage="io.github.efimov_r.ultramuz" />
     </shortcut>
     <shortcut
         android:enabled="true"
@@ -18,7 +18,7 @@
         <intent
             android:action="com.blazify.music.action.LIBRARY"
             android:targetClass="com.blazify.music.MainActivity"
-            android:targetPackage="com.blazify.music" />
+            android:targetPackage="io.github.efimov_r.ultramuz" />
     </shortcut>
     <shortcut
         android:enabled="true"
@@ -29,7 +29,7 @@
         <intent
             android:action="com.blazify.music.action.OPEN_WIDGET_TARGET"
             android:targetClass="com.blazify.music.MainActivity"
-            android:targetPackage="com.blazify.music">
+            android:targetPackage="io.github.efimov_r.ultramuz">
             <extra
                 android:name="widget_target_type"
                 android:value="liked" />
@@ -44,7 +44,7 @@
         <intent
             android:action="com.blazify.music.action.OPEN_WIDGET_TARGET"
             android:targetClass="com.blazify.music.MainActivity"
-            android:targetPackage="com.blazify.music">
+            android:targetPackage="io.github.efimov_r.ultramuz">
             <extra
                 android:name="widget_target_type"
                 android:value="downloaded" />
@@ -59,6 +59,6 @@
         <intent
             android:action="com.blazify.music.action.SHUFFLE_LIKED"
             android:targetClass="com.blazify.music.MainActivity"
-            android:targetPackage="com.blazify.music" />
+            android:targetPackage="io.github.efimov_r.ultramuz" />
     </shortcut>
 </shortcuts>

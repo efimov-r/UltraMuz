@@ -77,7 +77,7 @@ object WhatsNewGate {
             val decision =
                 decide(
                     stored = prefs[WhatsNewSeenVersionKey],
-                    current = BuildConfig.VERSION_NAME,
+                    current = BuildConfig.BLAZIFY_VERSION,
                     freshInstall = isFreshInstall(context),
                     onboardingDone = prefs[OnboardingCompletedKey] ?: false,
                     releases = WhatsNewCatalog.releases,

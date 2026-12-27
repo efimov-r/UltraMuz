@@ -198,7 +198,7 @@ fun WhatsNewScreen(navController: NavController) {
             if (BuildConfig.DEBUG) {
                 WhatsNewCatalog.previewEntries()
             } else {
-                WhatsNewCatalog.newEntries(WhatsNewCatalog.latestUpTo(BuildConfig.VERSION_NAME))
+                WhatsNewCatalog.newEntries(WhatsNewCatalog.latestUpTo(BuildConfig.BLAZIFY_VERSION))
             }
         }
     val version =

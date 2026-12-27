@@ -1,5 +1,6 @@
 package com.blazify.music.whatsnew
 
+import com.blazify.music.BuildConfig
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -138,6 +139,11 @@ class WhatsNewGateTest {
         assertEquals(listOf("9.21.0"), WhatsNewCatalog.latestUpTo("9.21.3", catalog).map { it.version })
         assertEquals(listOf("9.20.0"), WhatsNewCatalog.latestUpTo("9.20.1", catalog).map { it.version })
         assertTrue(WhatsNewCatalog.latestUpTo("9.18.0", catalog).isEmpty())
+    }
+
+    @Test
+    fun thisBuildHasNewsThoughItsOwnVersionIsBelowBlazifys() {
+        assertTrue(WhatsNewCatalog.latestUpTo(BuildConfig.BLAZIFY_VERSION).isNotEmpty())
     }
 
     @Test

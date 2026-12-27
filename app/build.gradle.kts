@@ -168,8 +168,13 @@ android {
         applicationId = applicationIdOverride ?: baseApplicationId
         minSdk = 26
         targetSdk = 36
-        versionCode = 166
-        versionName = "9.21.0"
+        // This app's own numbers. The code went on from Blazify's 166: Android refuses to install a
+        // lower one over what is already on the phone.
+        versionCode = 167
+        versionName = "0.1.0"
+        // The Blazify version this is built on, which the What's new cards are numbered by.
+        // Merging a newer Blazify moves it on.
+        buildConfigField("String", "BLAZIFY_VERSION", "\"9.21.0\"")
         resValue("string", "app_name", appNameOverride ?: "UltraMuz")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

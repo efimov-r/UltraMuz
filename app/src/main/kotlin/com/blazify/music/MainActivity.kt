@@ -236,6 +236,7 @@ import com.blazify.music.ui.theme.BlazifyTheme
 import com.blazify.music.ui.theme.extractThemeColor
 import com.blazify.music.ui.utils.appBarScrollBehavior
 import com.blazify.music.ui.utils.resetHeightOffset
+import com.blazify.music.utils.BundledChangelog
 import com.blazify.music.utils.SearchRoutes
 import com.blazify.music.utils.SyncUtils
 import com.blazify.music.utils.ReleaseInfo
@@ -891,7 +892,8 @@ class MainActivity : ComponentActivity() {
                     }
                     val lastSeenVersion = dataStore.data.first()[LastSeenVersionKey] ?: ""
                     val currentVersion = BuildConfig.VERSION_NAME
-                    if (lastSeenVersion != currentVersion) {
+                    // An empty changelog waits in Settings instead of opening by itself.
+                    if (lastSeenVersion != currentVersion && BundledChangelog.read(this@MainActivity).isNotEmpty()) {
                         showChangelog.value = true
                     }
                 }

@@ -83,6 +83,7 @@ data class FeatureEntry(
 )
 
 data class WhatsNewRelease(
+    /** Blazify's version, not this app's own: compare it with [BuildConfig.BLAZIFY_VERSION]. */
     val version: String,
     val entries: List<FeatureEntry>,
 )

@@ -6,7 +6,6 @@
 
 package com.blazify.music.ui.screens.settings
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -17,7 +16,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -29,11 +27,9 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -46,15 +42,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.TextFieldValue
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -73,11 +65,11 @@ import com.blazify.music.constants.InnerTubeCookieKey
 import com.blazify.music.constants.UseLoginForBrowse
 import com.blazify.music.constants.VisitorDataKey
 import com.blazify.music.constants.YtmSyncKey
-import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.ui.component.InfoLabel
 import com.blazify.music.ui.component.Material3SettingsGroup
 import com.blazify.music.ui.component.Material3SettingsItem
 import com.blazify.music.ui.component.PreferenceEntry
+import com.blazify.music.ui.component.ProjectLinks
 import com.blazify.music.ui.component.TextFieldDialog
 import com.blazify.music.ui.component.UpdateDialog
 import com.blazify.music.ui.theme.BlazeGradientEnd
@@ -98,7 +90,6 @@ fun AccountSettings(
 ) {
     val context = LocalContext.current
     val (betaUpdates) = rememberPreference(BetaUpdatesKey, false)
-    var showDeveloperDialog by remember { mutableStateOf(false) }
     // The app checks on launch, so by the time anybody opens this the answer is
     // usually already known. Starting at Idle asked them to press for something
     // that had been found minutes ago.
@@ -132,10 +123,6 @@ fun AccountSettings(
             }
         }
     }
-    val repoUrl = stringResource(R.string.blazify_repo_url)
-    val websiteUrl = stringResource(R.string.developer_website_url)
-    val devGithubUrl = stringResource(R.string.developer_github_url)
-    val uriHandler = LocalUriHandler.current
 
     val (accountNamePref, onAccountNameChange) = rememberPreference(AccountNameKey, "")
     val (accountEmail, onAccountEmailChange) = rememberPreference(AccountEmailKey, "")
@@ -475,132 +462,9 @@ fun AccountSettings(
             modifier = Modifier.padding(start = 16.dp, bottom = 8.dp),
         )
 
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
-            modifier = Modifier
-                .fillMaxWidth()
-                .clip(RoundedCornerShape(16.dp))
-                .background(MaterialTheme.colorScheme.surfaceContainerHigh)
-                .clickable { showDeveloperDialog = true }
-                .padding(horizontal = 12.dp, vertical = 10.dp),
-        ) {
-            Image(
-                painter = painterResource(R.drawable.developer_photo),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
-                modifier = Modifier
-                    .size(40.dp)
-                    .clip(CircleShape),
-            )
-
-            Spacer(Modifier.width(12.dp))
-
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = stringResource(R.string.developer_name),
-                    style = MaterialTheme.typography.bodyMedium,
-                    fontWeight = FontWeight.Medium,
-                    color = MaterialTheme.colorScheme.onSurface,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                )
-                Text(
-                    text = stringResource(R.string.developer_role_short),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                )
-            }
-
-            Spacer(Modifier.width(8.dp))
-
-            OutlinedButton(
-                onClick = { uriHandler.openUri(repoUrl) },
-                colors = ButtonDefaults.outlinedButtonColors(
-                    containerColor = MaterialTheme.colorScheme.surface,
-                    contentColor = MaterialTheme.colorScheme.onSurface,
-                ),
-            ) {
-                Icon(
-                    painter = painterResource(R.drawable.github),
-                    contentDescription = null,
-                    modifier = Modifier.size(16.dp),
-                )
-                Spacer(Modifier.width(6.dp))
-                Text(
-                    text = stringResource(R.string.developer_star),
-                    style = MaterialTheme.typography.labelMedium,
-                    maxLines = 1,
-                )
-            }
-        }
+        ProjectLinks(useLowContrast = true)
 
         Spacer(Modifier.height(8.dp))
-    }
-
-    if (showDeveloperDialog) {
-        // Scrolls, so the card with its apps still fits a phone held sideways.
-        DefaultDialog(
-            onDismiss = { showDeveloperDialog = false },
-            modifier = Modifier.verticalScroll(rememberScrollState()),
-        ) {
-            Image(
-                painter = painterResource(R.drawable.developer_photo),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
-                modifier = Modifier
-                    .size(96.dp)
-                    .clip(CircleShape),
-            )
-
-            Spacer(Modifier.height(12.dp))
-
-            Text(
-                text = stringResource(R.string.developer_name),
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onSurface,
-            )
-
-            Spacer(Modifier.height(2.dp))
-
-            Text(
-                text = stringResource(R.string.developer_role),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-
-            Spacer(Modifier.height(14.dp))
-
-            Text(
-                text = stringResource(R.string.developer_bio),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center,
-                modifier = Modifier.padding(horizontal = 20.dp),
-            )
-
-            Spacer(Modifier.height(18.dp))
-
-            com.blazify.music.ui.component.DeveloperApps()
-
-            Spacer(Modifier.height(10.dp))
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.Center,
-            ) {
-                TextButton(onClick = { uriHandler.openUri(websiteUrl) }) {
-                    Text(stringResource(R.string.developer_website))
-                }
-                Spacer(Modifier.width(8.dp))
-                TextButton(onClick = { uriHandler.openUri(devGithubUrl) }) {
-                    Text(stringResource(R.string.developer_github))
-                }
-            }
-
-            Spacer(Modifier.height(8.dp))
-        }
     }
 }
 

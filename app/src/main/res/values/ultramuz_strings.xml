@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The texts UltraMuz adds. They are kept out of blazify_strings.xml, so upstream's changes there keep merging cleanly. -->
+<resources>
+    <string name="about_built_on">This app is built on it. By Rajendra Pandey</string>
+</resources>

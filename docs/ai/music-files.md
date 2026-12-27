@@ -47,8 +47,9 @@
 |---|---|---|
 | обновления | `Updater` (GitHub и запасной `rajendrapandey.info.np`), `UpdatePrompt`, `UpdateInstaller`, `MainActivity` | проще всего `UPDATER_AVAILABLE` = `false` во flavor `foss`, как уже сделано в `izzy` |
 | отчёты об ошибках | `BugReport` | свой адрес или убрать: иначе уйдут автору |
-| просьба о звезде, другие приложения автора | `StarPrompt`, `DeveloperApps` | убрать |
-| «О приложении» | `AboutScreen`, `github_releases_url`, `developer_github_url`, `blazify_repo_url` в `blazify_strings.xml` | свои ссылки; автора и лицензию указать |
+| просьба о звезде | `StarPrompt` | убрать |
+| «О приложении» и блок в аккаунте | `ProjectLinks` | сделано 2026-12-28: ник и репозиторий форка, под ними Blazify с автором и его репозиторием, лицензия. Фото, кофе и другие приложения автора убраны |
+| ссылка на релизы | `github_releases_url` в `blazify_strings.xml` | вместе с обновлениями |
 | ссылки на плейлист и приглашения | `PlaylistLink`, `PlayerMenu`, `ListenTogetherScreen`, host в manifest | страницы лежат на сайте автора: оставить или убрать вместе с функцией |
 | Discord | `DISCORD_APP_ID`, `DiscordDefaults`, схема `blazifydiscord` | приложение Discord принадлежит автору: оставить, завести своё или убрать |
 | сервер Blaze Together | `ListenTogetherServers` | сервер автора: оставить или убрать вместе с функцией |
@@ -58,9 +59,10 @@
 
 **Имя в текстах** подменяет сборка, файлы строк остаются как у автора и вливаются без конфликтов: задача `RenameAppInTextsTask` в `app/build.gradle.kts` ([decisions.md](decisions.md)). В коде имя вписано прямо: шапка Главной, отчёты, итоги года, подпись на видео и карточках, папки `Movies/UltraMuz`, `Pictures/UltraMuz` и `Documents/UltraMuzExports`, клиент ListenBrainz. Его проверяют тесты `PlaybackErrorReportTest`, `WrappedConstantsTest` и `ListenBrainzTest`.
 
+**Свои строки** — в `ultramuz_strings.xml`, а не в файлах автора. Имя в них сборка не подменяет, поэтому Blazify там остаётся Blazify. Перевод пока есть только русский, в остальных языках они на английском.
+
 **Где пока Blazify:**
-- рассказ автора о себе и сбор на кофе — поменять с «О приложении»;
-- обновления и просьба о звезде, они ведут к автору, — со связью с автором. Список таких строк — `aboutBlazify` в `app/build.gradle.kts`: поменялся текст — убрать его оттуда;
+- обновления и просьба о звезде, они ведут к автору, — со связью с автором. Список таких строк — `aboutBlazify` в `app/build.gradle.kts`: поменялся текст — убрать его оттуда. Рассказ автора о себе и кофе приложение больше не показывает, но строки остались в его файлах, поэтому и в списке;
 - список изменений (`assets/changelog.json`), сервер Blaze Together, кнопка «Visit Blazify» в Discord со ссылкой на его репозиторий, заголовки `X-Title` и `HTTP-Referer` для OpenRouter.
 
 ### Что убрать

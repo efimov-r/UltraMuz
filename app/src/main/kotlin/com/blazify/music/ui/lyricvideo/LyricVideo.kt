@@ -174,21 +174,21 @@ internal fun leadLine(lines: List<VideoLine>, seconds: Float): Int {
     return lines.indices.firstOrNull { shown(it) >= .8f } ?: lines.indices.maxBy { shown(it) }
 }
 
-/** The Blazify flame and name, small, in a corner the looks leave free. */
+/** The UltraMuz logo and name, small, in a corner the looks leave free. */
 internal class Mark(
     private val logo: Bitmap,
     fonts: VideoFonts,
     color: Int,
 ) {
     private val text = paint(fonts.dmSans, 34f, color, 700)
-    private val w = text.measureText("Blazify")
+    private val w = text.measureText("UltraMuz")
 
     fun draw(c: Canvas, x: Float, y: Float, alpha: Float, centred: Boolean = false) {
         val total = 42f + 12f + w
         val left = if (centred) (W - total) / 2f else x
         c.drawBitmapAt(logo, left, y, alpha, 42f, 42f)
         text.alpha = (clamp01(alpha) * 255).toInt()
-        c.drawText("Blazify", left + 54f, y + 34f, text)
+        c.drawText("UltraMuz", left + 54f, y + 34f, text)
         text.alpha = 255
     }
 }

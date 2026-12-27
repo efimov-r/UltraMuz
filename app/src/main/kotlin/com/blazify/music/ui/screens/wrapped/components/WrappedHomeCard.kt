@@ -222,7 +222,7 @@ fun WrappedHomeCard(
                     Icon(painterResource(R.drawable.small_icon), contentDescription = null, tint = palette.accent, modifier = Modifier.size(16.dp))
                     Spacer(Modifier.width(7.dp))
                     Text(
-                        text = "BLAZIFY · " + stringResource(R.string.wrapped_group_title).uppercase() + " $year",
+                        text = "ULTRAMUZ · " + stringResource(R.string.wrapped_group_title).uppercase() + " $year",
                         color = onContainer.copy(alpha = 0.7f),
                         fontSize = 11.sp,
                         fontWeight = FontWeight.Bold,

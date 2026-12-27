@@ -883,7 +883,7 @@ object WrappedCover {
             textSize = s * 0.05f
             letterSpacing = 0.32f
         }
-        canvas.drawText("BLAZIFY", s * 0.07f + s * 0.135f, s * 0.07f + s * 0.075f, brand)
+        canvas.drawText("ULTRAMUZ",s * 0.07f + s * 0.135f, s * 0.07f + s * 0.075f, brand)
 
         val word = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             color = android.graphics.Color.WHITE

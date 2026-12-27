@@ -31,7 +31,7 @@ object WrappedConstants {
     fun isVideoSeason(today: LocalDate = LocalDate.now()): Boolean =
         today.month == Month.DECEMBER || (today.month == Month.JANUARY && today.dayOfMonth <= 2)
 
-    fun playlistName(year: Int): String = "Blazify $year"
+    fun playlistName(year: Int): String = "UltraMuz $year"
 
     fun start(year: Int): LocalDateTime = LocalDateTime.of(year, 1, 1, 0, 0, 0)
 

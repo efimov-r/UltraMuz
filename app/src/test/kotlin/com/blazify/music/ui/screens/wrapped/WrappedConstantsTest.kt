@@ -35,6 +35,6 @@ class WrappedConstantsTest {
         assertEquals(2026, WrappedConstants.end(2026).year)
         assertEquals(12, WrappedConstants.end(2026).monthValue)
         assertEquals(31, WrappedConstants.end(2026).dayOfMonth)
-        assertEquals("Blazify 2026", WrappedConstants.playlistName(2026))
+        assertEquals("UltraMuz 2026", WrappedConstants.playlistName(2026))
     }
 }

@@ -50,7 +50,7 @@ internal fun ReportDemo(
     val details =
         listOf(
             kinds[PICK],
-            "Blazify ${BuildConfig.VERSION_NAME}",
+            "UltraMuz ${BuildConfig.VERSION_NAME}",
             "Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})",
         )
     DemoCanvas(loopMs = 6000, stillAt = 0.82f, playing = playing, modifier = modifier) { t, c ->

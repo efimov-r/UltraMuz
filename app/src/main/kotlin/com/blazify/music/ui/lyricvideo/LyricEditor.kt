@@ -455,7 +455,7 @@ private fun PartPanel(
                 }
             Part.FONT -> {
                 // Each font shows the song's own words, so the choice is what the video will say.
-                val sample = data.lines.firstOrNull()?.text?.take(18)?.trim()?.ifEmpty { null } ?: "Blazify"
+                val sample = data.lines.firstOrNull()?.text?.take(18)?.trim()?.ifEmpty { null } ?: "UltraMuz"
                 Label(stringResource(R.string.lyric_tool_size))
                 SizeRow(ed)
                 Hint(stringResource(R.string.lyric_video_text_hint))

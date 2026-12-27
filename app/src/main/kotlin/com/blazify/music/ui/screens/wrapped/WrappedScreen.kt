@@ -275,10 +275,10 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
                             modifier = androidx.compose.ui.Modifier.size(22.dp).then(androidx.compose.ui.Modifier.beatScale(0.18f)),
                         )
                         androidx.compose.foundation.layout.Spacer(androidx.compose.ui.Modifier.width(8.dp))
-                        // Two lines, so the year can be big: a small BLAZIFY over "Wrapped 2026".
+                        // Two lines, so the year can be big: a small ULTRAMUZ over "Wrapped 2026".
                         androidx.compose.foundation.layout.Column {
                             Text(
-                                text = "BLAZIFY",
+                                text = "ULTRAMUZ",
                                 color = palette.text.copy(alpha = 0.7f),
                                 fontSize = 10.sp,
                                 lineHeight = 11.sp,

@@ -3,9 +3,13 @@ import org.gradle.api.file.ConfigurableFileCollection
 import org.gradle.api.file.DirectoryProperty
 
 import org.gradle.api.file.RegularFileProperty
+import org.gradle.api.provider.Property
+import org.gradle.api.provider.SetProperty
+import org.gradle.api.tasks.Input
 import org.gradle.api.tasks.InputFile
 import org.gradle.api.tasks.InputFiles
 import org.gradle.api.tasks.Internal
+import org.gradle.api.tasks.OutputDirectory
 import org.gradle.api.tasks.PathSensitive
 import org.gradle.api.tasks.PathSensitivity
 import org.gradle.api.tasks.TaskAction
@@ -100,6 +104,59 @@ abstract class GenerateProtoTask : DefaultTask() {
             )
         }
         logger.lifecycle("Protobuf files generated successfully")
+    }
+}
+
+/**
+ * Puts this app's name in the texts that name Blazify, in every language. The strings in
+ * src/main/res stay as upstream has them, so its changes keep merging cleanly, and the ones
+ * written here win over them in the build.
+ */
+abstract class RenameAppInTextsTask : DefaultTask() {
+    @get:InputFiles
+    @get:PathSensitive(PathSensitivity.RELATIVE)
+    abstract val stringFiles: ConfigurableFileCollection
+
+    @get:Input
+    abstract val appName: Property<String>
+
+    /** The texts that are about Blazify itself: its author, its repository and its releases. */
+    @get:Input
+    abstract val aboutBlazify: SetProperty<String>
+
+    @get:OutputDirectory
+    abstract val renamedRes: DirectoryProperty
+
+    @TaskAction
+    fun rename() {
+        val outputDir = renamedRes.get().asFile
+        outputDir.deleteRecursively()
+
+        val comment = Regex("<!--.*?-->", RegexOption.DOT_MATCHES_ALL)
+        val root = Regex("<resources[^>]*>")
+        val string = Regex("<string\\s[^>]*?name=\"([^\"]+)\"[^>]*(?<!/)>(.*?)</string>", RegexOption.DOT_MATCHES_ALL)
+        val name = appName.get()
+
+        stringFiles.forEach { file ->
+            val xml = file.readText().replace(comment, "")
+            val renamed =
+                string.findAll(xml)
+                    .filter { "blazify" in it.groupValues[2].lowercase() }
+                    .filterNot { it.groupValues[1].endsWith("_url") || it.groupValues[1] in aboutBlazify.get() }
+                    .map { it.value.replace("Blazify", name).replace("BLAZIFY", name.uppercase()) }
+                    .toList()
+            if (renamed.isNotEmpty()) {
+                val target = outputDir.resolve("${file.parentFile.name}/${file.name}")
+                target.parentFile.mkdirs()
+                target.writeText(
+                    renamed.joinToString(
+                        separator = "\n    ",
+                        prefix = "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n${root.find(xml)!!.value}\n    ",
+                        postfix = "\n</resources>\n",
+                    ),
+                )
+            }
+        }
     }
 }
 
@@ -319,6 +376,32 @@ android {
             // (lyrics/JapaneseDictionary.kt); keeping it out halves the APK
             excludes += "com/atilika/kuromoji/ipadic/*.bin"
         }
+    }
+}
+
+androidComponents {
+    onVariants { variant ->
+        val renameAppInTexts =
+            tasks.register<RenameAppInTextsTask>("rename${variant.name.replaceFirstChar(Char::uppercase)}AppInTexts") {
+                stringFiles.from(fileTree("src/main/res") { include("values*/blazify_strings.xml", "values*/strings.xml") })
+                appName.set(appNameOverride ?: "UltraMuz")
+                aboutBlazify.set(
+                    setOf(
+                        "developer_role",
+                        "developer_bio",
+                        "about_me_body",
+                        "coffee_dialog_subtitle",
+                        "star_on_github",
+                        "star_prompt_title",
+                        "star_prompt_title_short",
+                        "update_new_version",
+                        "update_card_text",
+                        "update_prompt_title",
+                        "update_uninstall_first_body",
+                    ),
+                )
+            }
+        variant.sources.res?.addGeneratedSourceDirectory(renameAppInTexts, RenameAppInTextsTask::renamedRes)
     }
 }
 

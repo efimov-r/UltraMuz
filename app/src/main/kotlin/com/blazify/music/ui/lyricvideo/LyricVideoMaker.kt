@@ -391,7 +391,7 @@ internal class LyricVideoMaker(
         spec: LyricSpec,
     ): File {
         val safe = data.title.filter { it.isLetterOrDigit() || it == ' ' }.trim().replace(' ', '-').take(40).ifEmpty { "song" }
-        return File(dir, "Blazify-$safe-${spec.id}.mp4")
+        return File(dir, "UltraMuz-$safe-${spec.id}.mp4")
     }
 
     private fun keyFile(out: File) = File(dir, out.name + ".key")

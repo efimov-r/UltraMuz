@@ -285,14 +285,14 @@ internal class Grain(seed: Int = 7) {
     }
 }
 
-/** The small Blazify flame and name at the bottom: the one fade in the whole video, at the end. */
+/** The small UltraMuz logo and name at the bottom: the one fade in the whole video, at the end. */
 internal class Wordmark(
     private val logo: Bitmap,
     fonts: VideoFonts,
     color: Int,
 ) {
     private val text = paint(fonts.dmSans, 36f, color, 700)
-    private val w = text.measureText("Blazify")
+    private val w = text.measureText("UltraMuz")
     private val bp = Paint(Paint.FILTER_BITMAP_FLAG or Paint.ANTI_ALIAS_FLAG)
     private val dst = RectF()
 
@@ -309,7 +309,7 @@ internal class Wordmark(
         dst.set(x, y, x + 44f, y + 44f)
         c.drawBitmap(logo, null, dst, bp)
         text.alpha = (p * 255).toInt()
-        c.drawText("Blazify", x + 58f, y + 36f, text)
+        c.drawText("UltraMuz",x + 58f, y + 36f, text)
     }
 }
 

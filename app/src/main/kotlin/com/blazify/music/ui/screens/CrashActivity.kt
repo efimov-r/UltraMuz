@@ -72,9 +72,6 @@ class CrashActivity : ComponentActivity() {
     }
     
     private fun shareCrashLog(crashLog: String) {
-        // Every translation names Blazify here; the name is swapped as it is read, so the
-        // translations stay as upstream has them and keep merging cleanly.
-        val subject = getString(R.string.crash_report_subject).replace("Blazify", getString(R.string.app_name))
         try {
             // Create crash log file
             val timestamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
@@ -93,7 +90,7 @@ class CrashActivity : ComponentActivity() {
             val shareIntent = Intent(Intent.ACTION_SEND).apply {
                 type = "text/plain"
                 putExtra(Intent.EXTRA_STREAM, uri)
-                putExtra(Intent.EXTRA_SUBJECT, subject)
+                putExtra(Intent.EXTRA_SUBJECT, getString(R.string.crash_report_subject))
                 addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
             }
             
@@ -103,7 +100,7 @@ class CrashActivity : ComponentActivity() {
             val shareIntent = Intent(Intent.ACTION_SEND).apply {
                 type = "text/plain"
                 putExtra(Intent.EXTRA_TEXT, crashLog)
-                putExtra(Intent.EXTRA_SUBJECT, subject)
+                putExtra(Intent.EXTRA_SUBJECT, getString(R.string.crash_report_subject))
             }
             startActivity(Intent.createChooser(shareIntent, getString(R.string.crash_share_title)))
         }

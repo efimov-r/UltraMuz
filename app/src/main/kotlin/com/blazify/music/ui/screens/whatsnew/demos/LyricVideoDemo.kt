@@ -256,8 +256,8 @@ private fun DrawScope.preview(
             }
         }
     }
-    // Blazify's mark in the corner, as on every video.
-    centredText(measurer, "Blazify", x + 18f, y + h - 8f, 5f, (if (poster) c.onAccent else Color.White).fade(0.85f * alpha), u)
+    // UltraMuz's mark in the corner, as on every video.
+    centredText(measurer, "UltraMuz",x + 18f, y + h - 8f, 5f, (if (poster) c.onAccent else Color.White).fade(0.85f * alpha), u)
 }
 
 /** A look's thumbnail in the Looks row. */

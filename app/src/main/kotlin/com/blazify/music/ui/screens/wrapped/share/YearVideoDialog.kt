@@ -238,7 +238,7 @@ fun YearVideoDialog(
                             Column(Modifier.fillMaxSize()) {
                                 Spacer(Modifier.height(12.dp))
                                 Text(
-                                    "BLAZIFY · " + stringResource(R.string.wrapped_group_title).uppercase() + " " + WrappedConstants.year(),
+                                    "ULTRAMUZ · " + stringResource(R.string.wrapped_group_title).uppercase() + " " + WrappedConstants.year(),
                                     color = Amber,
                                     fontSize = 12.sp,
                                     fontWeight = FontWeight.Bold,
@@ -527,7 +527,7 @@ internal fun saveVideo(
         ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, file.name)
             put(MediaStore.MediaColumns.MIME_TYPE, "video/mp4")
-            put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_MOVIES + "/Blazify")
+            put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_MOVIES + "/UltraMuz")
         }
     val uri = context.contentResolver.insert(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, values) ?: error("No MediaStore entry")
     context.contentResolver.openOutputStream(uri)!!.use { out -> file.inputStream().use { it.copyTo(out) } }

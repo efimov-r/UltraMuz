@@ -78,14 +78,14 @@ internal fun DrawScope.home(
 ) = with(p) {
     drawRect(c.panel)
     translate(top = -scroll * u) {
-        // Header: account | logo + Blazify | settings, the two icons in the theme's colour.
+        // Header: account | logo + UltraMuz | settings, the two icons in the theme's colour.
         if (account == 0) {
             icon(a.person, 14.4f, 27.7f, 10f, c.accent, u)
         } else {
             avatar(m, ACCOUNT_NAMES[account].take(1), 14.4f, 27.7f, 6.5f, c.control, c.onControl, u)
         }
         image(a.logo, 49f, 21.4f, 12.6f, 12.6f, u)
-        text(m, "Blazify", 64f, 20.6f, 10.5f, c.ink, u, bold = true)
+        text(m, "UltraMuz",64f, 20.6f, 10.5f, c.ink, u, bold = true)
         icon(a.settings, 135.3f, 27.7f, 10f, c.accent, u)
 
         // The greeting card in the song's colour, its words left, the hero spilling over its top.

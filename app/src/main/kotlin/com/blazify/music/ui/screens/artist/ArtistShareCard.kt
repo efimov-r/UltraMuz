@@ -133,7 +133,7 @@ object ArtistShareCard {
         val width = (W - margin * 2).toInt()
         var bottom = H - 72f
 
-        // The Blazify mark at the foot.
+        // The UltraMuz mark at the foot.
         val logo = BitmapFactory.decodeResource(res, R.drawable.blaze_logo)
         val logoSize = 72f
         if (logo != null) {
@@ -145,7 +145,7 @@ object ArtistShareCard {
             textSize = 44f
             typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
         }
-        canvas.drawText("Blazify", margin + logoSize + 20f, bottom - logoSize / 2f + 16f, brand)
+        canvas.drawText("UltraMuz",margin + logoSize + 20f, bottom - logoSize / 2f + 16f, brand)
         bottom -= logoSize + 56f
 
         // Your numbers, when there are any.

@@ -30,7 +30,7 @@ object ListenBrainz {
     private const val API = "https://api.listenbrainz.org/1"
 
     /** Named in every submission, so a listener can see where a play came from. */
-    private const val CLIENT = "Blazify"
+    private const val CLIENT = "UltraMuz"
 
     var token: String? = null
 

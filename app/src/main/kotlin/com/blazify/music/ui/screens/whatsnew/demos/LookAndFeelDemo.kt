@@ -51,7 +51,7 @@ internal fun LookAndFeelDemo(
             val onScreen = lerp(c.ink, Color.White, pureBlack)
             drawRoundRect(screen, Offset(24f * u, 6f * u), Size(82f * u, 120f * u), CornerRadius(12f * u))
             drawRoundRect(c.line, Offset(24f * u, 6f * u), Size(82f * u, 120f * u), CornerRadius(12f * u), style = Stroke(1f * u))
-            text(measurer, "Blazify", 32f, 12f, 8f, onScreen, u, bold = true)
+            text(measurer, "UltraMuz",32f, 12f, 8f, onScreen, u, bold = true)
             for (i in 0 until 4) cover(c, i, note, 32f + (i % 2) * 34f, 28f + (i / 2) * 32f, 28f, 5f, u)
             drawRoundRect(accent, Offset(28f * u, 96f * u), Size(74f * u, 24f * u), CornerRadius(8f * u))
             cover(c, 0, null, 31f, 99f, 18f, 4f, u)

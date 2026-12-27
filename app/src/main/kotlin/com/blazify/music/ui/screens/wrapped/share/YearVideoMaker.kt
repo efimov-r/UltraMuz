@@ -209,7 +209,7 @@ internal class YearVideoMaker(
     private fun file(
         data: YearVideoData,
         theme: YearVideoTheme,
-    ) = File(dir, "Blazify-${data.year}-${theme.name.lowercase()}.mp4")
+    ) = File(dir, "UltraMuz-${data.year}-${theme.name.lowercase()}.mp4")
 
     private fun keyFile(out: File) = File(dir, out.name + ".key")
 

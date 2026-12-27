@@ -42,6 +42,7 @@ import com.blazify.music.constants.InnerTubeCookieKey
 import com.blazify.music.constants.ListThumbnailSize
 import com.blazify.music.constants.PlaylistSortType
 import com.blazify.music.db.entities.Playlist
+import com.blazify.music.ui.component.ChipLabel
 import com.blazify.music.ui.component.CreatePlaylistDialog
 import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.ui.component.ListDialog
@@ -236,7 +237,7 @@ fun AddToPlaylistDialog(
                                         selectedLabelColor = MaterialTheme.colorScheme.onPrimaryContainer,
                                     ),
                                     label = {
-                                        Text(
+                                        ChipLabel(
                                             text = stringResource(when (type) {
                                                 PlaylistSortType.CREATE_DATE  -> R.string.sort_by_create_date
                                                 PlaylistSortType.NAME         -> R.string.sort_by_name

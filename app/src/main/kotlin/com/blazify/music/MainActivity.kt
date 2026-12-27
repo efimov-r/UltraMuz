@@ -207,6 +207,7 @@ import com.blazify.music.ui.component.LocalBottomSheetPageState
 import com.blazify.music.ui.component.LocalMenuState
 import com.blazify.music.ui.component.BottomSheetState
 import com.blazify.music.ui.component.LibraryImportButton
+import com.blazify.music.ui.component.PROJECT_URL
 import com.blazify.music.ui.component.PlaylistImportDialog
 import com.blazify.music.ui.component.rememberBottomSheetState
 import com.blazify.music.ui.player.PLAYER_DESIGN_GALLERY_ROUTE
@@ -626,8 +627,8 @@ class MainActivity : ComponentActivity() {
                         description = "",
                         releaseDate = "",
                         assets = listOf(
-                            com.blazify.music.utils.ReleaseAsset("Blazify-gms.apk", "https://github.com/rajendra7169/blazify/releases/latest/download/Blazify-gms.apk", 0, "universal", "gms"),
-                            com.blazify.music.utils.ReleaseAsset("Blazify.apk", "https://github.com/rajendra7169/blazify/releases/latest/download/Blazify.apk", 0, "universal", "foss"),
+                            com.blazify.music.utils.ReleaseAsset("UltraMuz-gms.apk", "$PROJECT_URL/releases/latest/download/UltraMuz-gms.apk", 0, "universal", "gms"),
+                            com.blazify.music.utils.ReleaseAsset("UltraMuz.apk", "$PROJECT_URL/releases/latest/download/UltraMuz.apk", 0, "universal", "foss"),
                         ),
                     )
             }

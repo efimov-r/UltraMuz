@@ -21,9 +21,9 @@
 
 ## Форк
 
-- `efimov-r/blazify`, публичный. Remotes: `origin` — форк, `upstream` — репозиторий автора.
+- `efimov-r/UltraMuz` (до 2026-12-28 — `efimov-r/blazify`), публичный. Remotes: `origin` — форк, `upstream` — репозиторий автора.
 - При клонировании 2026-12-23 `main` совпадал с `upstream/main`.
-- Issues и GitHub Pages в форке выключены.
+- Issues в форке включены с 2026-12-28, GitHub Pages выключены.
 
 ## Происхождение
 

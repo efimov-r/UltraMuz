@@ -7,9 +7,11 @@
 package com.blazify.music.utils
 
 import com.blazify.music.BuildConfig
+import com.blazify.music.ui.component.PROJECT_REPO
 import io.ktor.client.HttpClient
 import io.ktor.client.request.get
 import io.ktor.client.statement.bodyAsText
+import io.ktor.http.HttpStatusCode
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
@@ -48,139 +50,43 @@ object Updater {
     private const val CHECK_INTERVAL_MILLIS = 2 * 60 * 60 * 1000L // 2 hours
 
     /**
-     * Where updates come from: two places, tried in order.
+     * Where updates come from: this app's own releases on GitHub, and nowhere else.
      *
-     * First GitHub, as it always was — the releases page every build has been
-     * published to. Then, only if GitHub cannot answer for any reason (the
-     * account blocked, the site down, the network refusing it), a small file on
-     * our own website. That file decides where the backup is:
-     *
-     *  - `{"releases": "https://…"}` — another site that serves releases the
-     *    way GitHub does (Codeberg, a self-hosted Gitea…), or
-     *  - `{"latest": {"version": …, "notes": …, "apks": [{"name", "url"}…]}}` —
-     *    the newest version and links to its files, on any host at all.
-     *
-     * So the address in the application never changes, and where it leads is a
-     * one-line edit to a file we own, followed by every installed copy within a
-     * couple of hours. That is the lesson of 2026-09-28, when GitHub suspended
-     * the account for four days and every installed copy lost its updates with
-     * nothing to be done from this side.
-     *
-     * What this trusts, plainly: whoever controls the website decides where the
-     * backup downloads come from. What it cannot do is replace Blazify with
-     * something else — Android refuses an update that is not signed with the
-     * same key, so a wrong answer can at worst offer a download that will not
-     * install. Only https addresses are accepted.
+     * Blazify asks its author's website when GitHub does not answer. What that names is
+     * Blazify, a different app, so here a check that fails is only a check that failed:
+     * nothing is offered and the app carries on.
      */
-    internal var primaryApi = "https://api.github.com/repos/rajendra7169/blazify"
-    internal var backupHome = "https://rajendrapandey.info.np/blazify/home.json"
-
-    /** Which source the last answer came from, for the update screen to say. */
-    @Volatile
-    var lastSource: String = "GitHub"
-        private set
-
-    /** The backup's instructions, as the website's file gives them. */
-    private sealed interface Backup {
-        data class Api(val base: String) : Backup
-        data class Manifest(val release: ReleaseInfo) : Backup
-    }
-
-    private suspend fun backup(): Backup {
-        val home = JSONObject(fetch(backupHome))
-        home.optString("releases").takeIf { it.startsWith("https://") && it.length < 300 }?.let {
-            return Backup.Api(it.trimEnd('/'))
-        }
-        home.optJSONObject("latest")?.let { return Backup.Manifest(parseManifest(it)) }
-        error("The backup file names no releases")
-    }
+    internal var api = "https://api.github.com/repos/$PROJECT_REPO"
 
     /**
-     * A release described by hand in the website's file: the version, a few
-     * words about it, and where each APK is. Read with the same filename rules
-     * as a GitHub release, so the right build is offered whichever way it came.
+     * What GitHub says at [url]. A 404 is its answer while nothing has been released yet,
+     * so that is null; anything else but a 2xx is a failure.
      */
-    internal fun parseManifest(latest: JSONObject): ReleaseInfo {
-        val version = latest.getString("version").removePrefix("v")
-        val apks = latest.getJSONArray("apks")
-        val assets = JSONArray()
-        for (i in 0 until apks.length()) {
-            val apk = apks.getJSONObject(i)
-            // "urls" lists the same file on several hosts, best first; "url" is one.
-            val urls = apk.optJSONArray("urls")
-                ?.let { list -> (0 until list.length()).map { list.getString(it) } }
-                ?: listOf(apk.getString("url"))
-            require(urls.isNotEmpty()) { "An APK with no address" }
-            require(urls.all { it.startsWith("https://") }) { "Only https downloads are accepted" }
-            assets.put(
-                JSONObject()
-                    .put("name", apk.optString("name").ifBlank { urls.first().substringAfterLast('/') })
-                    .put("browser_download_url", urls.first())
-                    .put("mirrors", JSONArray(urls.drop(1)))
-                    .put("size", apk.optLong("size", 0L)),
-            )
-        }
-        return ReleaseInfo(
-            tagName = "v$version",
-            versionName = version,
-            description = latest.optString("notes"),
-            releaseDate = latest.optString("date"),
-            assets = parseAssets(assets),
-            isPrerelease = latest.optBoolean("prerelease", false),
-        )
-    }
-
-    /** A request that fails on anything but a 2xx — a refusal is not an answer. */
-    private suspend fun fetch(url: String): String {
+    private suspend fun fetch(url: String): String? {
         val response = client.get(url)
+        if (response.status == HttpStatusCode.NotFound) return null
         check(response.status.value in 200..299) { "${response.status.value} from $url" }
         return response.bodyAsText()
     }
 
-    /** The newest release from a GitHub-style API at [base]. */
-    private suspend fun latestFromApi(base: String, includeBetas: Boolean): ReleaseInfo =
-        if (includeBetas) {
-            val json = JSONArray(fetch("$base/releases?per_page=20"))
-            val releases =
-                (0 until json.length())
-                    .map { json.getJSONObject(it) }
-                    .filter { !it.optBoolean("draft", false) }
-                    .map(::parseRelease)
-            newestRelease(releases, includeBetas = true) ?: error("No releases published")
-        } else {
-            parseRelease(JSONObject(fetch("$base/releases/latest")))
-        }
-
-    /** GitHub first; the website's backup only if GitHub gave no usable answer. */
-    internal suspend fun latestFromAnySource(includeBetas: Boolean): ReleaseInfo {
-        val primary = runCatching { latestFromApi(primaryApi, includeBetas) }
-        primary.getOrNull()?.let {
-            lastSource = "GitHub"
-            return it
-        }
-        val fromBackup =
-            runCatching {
-                when (val b = backup()) {
-                    is Backup.Api ->
-                        latestFromApi(b.base, includeBetas)
-                            .also { lastSource = b.base.substringAfter("://").substringBefore('/') }
-                    is Backup.Manifest -> b.release.also { lastSource = "rajendrapandey.info.np" }
-                }
-            }
-        return fromBackup.getOrElse { backupError ->
-            throw IllegalStateException(
-                "No update source answered — GitHub: ${primary.exceptionOrNull()?.message}; " +
-                    "backup: ${backupError.message}",
-            )
-        }
+    /** The newest release on GitHub, or null while there is none. */
+    internal suspend fun latestFromGitHub(includeBetas: Boolean): ReleaseInfo? {
+        if (!includeBetas) return fetch("$api/releases/latest")?.let { parseRelease(JSONObject(it)) }
+        val json = JSONArray(fetch("$api/releases?per_page=20") ?: return null)
+        val releases =
+            (0 until json.length())
+                .map { json.getJSONObject(it) }
+                .filter { !it.optBoolean("draft", false) }
+                .map(::parseRelease)
+        return newestRelease(releases, includeBetas = true)
     }
 
-    /** Every release from a GitHub-style API at [base], newest first. */
-    private suspend fun allFromApi(base: String): List<ReleaseInfo> {
+    /** Every release on GitHub, newest first. */
+    private suspend fun allFromGitHub(): List<ReleaseInfo> {
         val releases = mutableListOf<ReleaseInfo>()
         var page = 1
         while (page <= 10) { // Limit to 10 pages
-            val json = JSONArray(fetch("$base/releases?page=$page&per_page=30"))
+            val json = JSONArray(fetch("$api/releases?page=$page&per_page=30") ?: break)
             if (json.length() == 0) break
             for (i in 0 until json.length()) {
                 releases.add(parseRelease(json.getJSONObject(i)))
@@ -361,12 +267,12 @@ object Updater {
      *
      * GitHub's "latest" never includes a pre-release, which is what keeps betas away
      * from everybody on stable. Somebody who switched beta updates on gets the
-     * newest of the recent releases instead, beta or not.
+     * newest of the recent releases instead, beta or not. Null while there are no releases.
      */
     suspend fun getLatestRelease(
         forceRefresh: Boolean = false,
         includeBetas: Boolean = false,
-    ): Result<ReleaseInfo> =
+    ): Result<ReleaseInfo?> =
         withContext(Dispatchers.IO) {
             runCatching {
                 // Return cached if available and not forcing refresh
@@ -374,7 +280,7 @@ object Updater {
                     return@runCatching cachedReleaseInfo!!
                 }
 
-                val releaseInfo = latestFromAnySource(includeBetas)
+                val releaseInfo = latestFromGitHub(includeBetas)
 
                 cachedReleaseInfo = releaseInfo
                 cachedIncludesBetas = includeBetas
@@ -393,14 +299,7 @@ object Updater {
                     return@runCatching cachedAllReleases
                 }
 
-                // GitHub first; if it cannot answer, whatever the website's file
-                // points to — a release site's list, or the one release it names.
-                val releases =
-                    runCatching { allFromApi(primaryApi) }.getOrNull()
-                        ?: when (val b = backup()) {
-                            is Backup.Api -> allFromApi(b.base)
-                            is Backup.Manifest -> listOf(b.release)
-                        }
+                val releases = allFromGitHub()
 
                 cachedAllReleases = releases
                 releases
@@ -439,21 +338,18 @@ object Updater {
                     (System.currentTimeMillis() - lastCheckTime) > CHECK_INTERVAL_MILLIS ||
                     cachedIncludesBetas != includeBetas
 
-                if (!shouldFetch && cachedReleaseInfo != null) {
-                    val hasUpdate = isUpdateAvailable(
-                        BuildConfig.VERSION_NAME,
-                        cachedReleaseInfo!!.versionName
-                    )
-                    return@runCatching cachedReleaseInfo!! to hasUpdate
+                // "No releases yet" is an answer too, and is kept for the two hours like any other.
+                if (!shouldFetch) {
+                    val cached = cachedReleaseInfo
+                    val hasUpdate = cached != null && isUpdateAvailable(BuildConfig.VERSION_NAME, cached.versionName)
+                    return@runCatching cached to hasUpdate
                 }
 
                 val result = getLatestRelease(forceRefresh = true, includeBetas = includeBetas)
                 if (result.isSuccess) {
                     val releaseInfo = result.getOrThrow()
-                    val hasUpdate = isUpdateAvailable(
-                        BuildConfig.VERSION_NAME,
-                        releaseInfo.versionName
-                    )
+                    val hasUpdate =
+                        releaseInfo != null && isUpdateAvailable(BuildConfig.VERSION_NAME, releaseInfo.versionName)
                     releaseInfo to hasUpdate
                 } else {
                     throw result.exceptionOrNull() ?: Exception("Unknown error")

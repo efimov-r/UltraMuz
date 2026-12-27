@@ -45,11 +45,12 @@
 
 | Что связано с автором | Где | Что сделать |
 |---|---|---|
-| обновления | `Updater` (GitHub и запасной `rajendrapandey.info.np`), `UpdatePrompt`, `UpdateInstaller`, `MainActivity` | проще всего `UPDATER_AVAILABLE` = `false` во flavor `foss`, как уже сделано в `izzy` |
-| отчёты об ошибках | `BugReport` | свой адрес или убрать: иначе уйдут автору |
-| просьба о звезде | `StarPrompt` | убрать |
+| обновления | `Updater` (GitHub и запасной `rajendrapandey.info.np`), `UpdatePrompt`, `UpdateInstaller`, `MainActivity` | сделано 2026-12-28: только релизы репозитория форка, запасного сайта нет. Почему и как ведёт себя без релизов — [decisions.md](decisions.md). Первый релиз — только после своего ключа подписи |
+| отчёты об ошибках | `BugReport`, `SettingsScreen`, `.github/ISSUE_TEMPLATE/` | сделано 2026-12-28: копирование и форма issues форка, отправки письмом нет. Из форм осталась одна, об ошибке. GitHub берёт её из `main` после push |
+| просьба о звезде | `StarPrompt` | сделано 2026-12-28: осталась, ведёт на репозиторий форка |
+| имя в запросах к сервисам | `OpenRouterService`, `OpenRouterStreamingService`, `LastFM.kt` (`lastfm/`), `Paxsenix.kt` (`paxsenix/`) | решил пользователь 2026-12-28: пока не менять, остаётся Blazify |
 | «О приложении» и блок в аккаунте | `ProjectLinks` | сделано 2026-12-28: ник и репозиторий форка, под ними Blazify с автором и его репозиторием, лицензия. Фото, кофе и другие приложения автора убраны |
-| ссылка на релизы | `github_releases_url` в `blazify_strings.xml` | вместе с обновлениями |
+| ссылка на релизы | `ChangelogScreen` | сделано 2026-12-28: `PROJECT_URL/releases`. Строка `github_releases_url` в файлах автора осталась, но не используется |
 | ссылки на плейлист и приглашения | `PlaylistLink`, `PlayerMenu`, `ListenTogetherScreen`, host в manifest | страницы лежат на сайте автора: оставить или убрать вместе с функцией |
 | Discord | `DISCORD_APP_ID`, `DiscordDefaults`, схема `blazifydiscord` | приложение Discord принадлежит автору: оставить, завести своё или убрать |
 | сервер Blaze Together | `ListenTogetherServers` | сервер автора: оставить или убрать вместе с функцией |
@@ -62,8 +63,8 @@
 **Свои строки** — в `ultramuz_strings.xml`, а не в файлах автора. Имя в них сборка не подменяет, поэтому Blazify там остаётся Blazify. Перевод пока есть только русский, в остальных языках они на английском.
 
 **Где пока Blazify:**
-- обновления и просьба о звезде, они ведут к автору, — со связью с автором. Список таких строк — `aboutBlazify` в `app/build.gradle.kts`: поменялся текст — убрать его оттуда. Рассказ автора о себе и кофе приложение больше не показывает, но строки остались в его файлах, поэтому и в списке;
-- список изменений (`assets/changelog.json`), сервер Blaze Together, кнопка «Visit Blazify» в Discord со ссылкой на его репозиторий, заголовки `X-Title` и `HTTP-Referer` для OpenRouter.
+- рассказ автора о себе и кофе: приложение их больше не показывает, но строки остались в его файлах, поэтому они в списке `aboutBlazify` в `app/build.gradle.kts`;
+- список изменений (`assets/changelog.json`), сервер Blaze Together, кнопка «Visit Blazify» в Discord со ссылкой на его репозиторий (решим вместе с Discord), имя в запросах к OpenRouter, Last.fm и Paxsenix.
 
 ### Что убрать
 Пользователь хочет выпилить лишнее, список не обсуждали. Ниже — только размер и цена для выбора, а не решение. Коммиты автора — с 2026-10-01 по 2026-12-20.
@@ -94,7 +95,7 @@
 В копию не входят скачанные файлы, профили эквалайзера и вход в Discord ([architecture.md](architecture.md), «Резервная копия»).
 
 ### Репозиторий на GitHub
-- `origin` уже форк автора на GitHub; для своего приложения новый репозиторий не обязателен.
+- `origin` — форк автора, 2026-12-28 пользователь переименовал его из `blazify` в `UltraMuz`. Старые ссылки GitHub перенаправляет, пока не создан новый репозиторий с прежним именем. Адрес в приложении — одно место, `PROJECT_REPO` в `ProjectLinks.kt`, и ещё в `NOTICE`.
 - Коммиты в форке [не засчитываются](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference) в график активности, issues и PR у автора засчитываются.
 - Форк можно [отсоединить](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/detaching-a-fork) в самостоятельный репозиторий. **Это необратимо**, и PR автору из него уже не открыть, поэтому сначала PR из готовых веток. Вливать код автора через `upstream` можно и после. Решения пока нет.
 - README нужен свой: чем приложение отличается от Blazify и на чём основано.

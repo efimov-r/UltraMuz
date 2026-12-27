@@ -120,7 +120,7 @@ abstract class RenameAppInTextsTask : DefaultTask() {
     @get:Input
     abstract val appName: Property<String>
 
-    /** The texts that are about Blazify itself: its author, its repository and its releases. */
+    /** The texts that are about Blazify itself, in its author's own words. */
     @get:Input
     abstract val aboutBlazify: SetProperty<String>
 
@@ -391,13 +391,6 @@ androidComponents {
                         "developer_bio",
                         "about_me_body",
                         "coffee_dialog_subtitle",
-                        "star_on_github",
-                        "star_prompt_title",
-                        "star_prompt_title_short",
-                        "update_new_version",
-                        "update_card_text",
-                        "update_prompt_title",
-                        "update_uninstall_first_body",
                     ),
                 )
             }

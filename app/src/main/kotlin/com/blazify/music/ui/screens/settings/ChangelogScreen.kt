@@ -7,6 +7,7 @@
 package com.blazify.music.ui.screens.settings
 
 import com.blazify.music.ui.component.BlazeLoader
+import com.blazify.music.ui.component.PROJECT_URL
 import com.blazify.music.ui.component.belowStatusBar
 import com.blazify.music.ui.component.sheetProperties
 import androidx.compose.animation.*
@@ -208,9 +209,8 @@ fun ChangelogScreen(
                     .padding(bottom = navigationBarHeight)
                     .padding(16.dp)
             ) {
-                val githubReleasesUrl = stringResource(R.string.github_releases_url)
                 ExtendedFloatingActionButton(
-                    onClick = { uriHandler.openUri(githubReleasesUrl) },
+                    onClick = { uriHandler.openUri("$PROJECT_URL/releases") },
                     icon = { Icon(painterResource(R.drawable.github), contentDescription = null, modifier = Modifier.size(24.dp)) },
                     text = { Text(stringResource(R.string.view_on_github)) },
                     containerColor = MaterialTheme.colorScheme.onPrimary,

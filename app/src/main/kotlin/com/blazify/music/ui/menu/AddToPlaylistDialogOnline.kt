@@ -48,6 +48,7 @@ import com.blazify.music.db.entities.Playlist
 import com.blazify.music.db.entities.Song
 import com.blazify.music.models.ItemsPage
 import com.blazify.music.models.toMediaMetadata
+import com.blazify.music.ui.component.ChipLabel
 import com.blazify.music.ui.component.CreatePlaylistDialog
 import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.ui.component.ListDialog
@@ -229,7 +230,7 @@ fun AddToPlaylistDialogOnline(
                                         selectedLabelColor = MaterialTheme.colorScheme.onPrimaryContainer,
                                     ),
                                     label = {
-                                        Text(
+                                        ChipLabel(
                                             text = stringResource(when (type) {
                                                 PlaylistSortType.CREATE_DATE  -> R.string.sort_by_create_date
                                                 PlaylistSortType.NAME         -> R.string.sort_by_name

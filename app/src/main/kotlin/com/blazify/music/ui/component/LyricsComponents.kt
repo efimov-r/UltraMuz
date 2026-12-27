@@ -25,6 +25,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
@@ -585,14 +586,14 @@ internal fun LyricsColorPickerDialog(
                 Spacer(Modifier.height(12.dp))
                 
                 Text(stringResource(R.string.player_background_style), style = MaterialTheme.typography.titleMedium)
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(vertical = 8.dp)) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), modifier = Modifier.padding(vertical = 8.dp)) {
                     LyricsBackgroundStyle.entries.forEach { style ->
                         val label = when(style) {
                             LyricsBackgroundStyle.SOLID -> stringResource(R.string.player_background_solid)
                             LyricsBackgroundStyle.BLUR -> stringResource(R.string.player_background_blur)
                             else -> stringResource(R.string.gradient)
                         }
-                        FilterChip(selected = bgStyle == style, onClick = { bgStyle = style }, label = { Text(label) })
+                        FilterChip(selected = bgStyle == style, onClick = { bgStyle = style }, label = { ChipLabel(label) })
                     }
                 }
                 

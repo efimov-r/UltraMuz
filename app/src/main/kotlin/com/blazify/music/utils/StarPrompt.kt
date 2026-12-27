@@ -12,6 +12,7 @@ import com.blazify.music.constants.StarPromptDoneKey
 import com.blazify.music.constants.StarPromptShownKey
 import com.blazify.music.constants.StarPromptVersionKey
 import com.blazify.music.constants.StarPromptVersionSinceKey
+import com.blazify.music.ui.component.PROJECT_URL
 import kotlinx.coroutines.flow.first
 import java.util.concurrent.TimeUnit
 
@@ -27,7 +28,7 @@ import java.util.concurrent.TimeUnit
  * - Reopening the app many times in a day asks once: an ask counts only once it is shown.
  */
 object StarPrompt {
-    const val REPO = "https://github.com/rajendra7169/blazify"
+    const val REPO = PROJECT_URL
 
     /** Days after a version is first opened for each of its asks. */
     val ASK_DAYS = listOf(10L, 30L)

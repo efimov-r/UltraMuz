@@ -52,6 +52,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.blazify.music.R
 import com.blazify.music.ui.screens.OptionStats
@@ -91,6 +92,18 @@ fun <E> ChipsRow(
             Spacer(Modifier.width(8.dp))
         }
     }
+}
+
+/**
+ * The words on a chip that may need a second line. A chip pads only its sides, so two lines would
+ * touch its border; one line still fits the usual chip height.
+ */
+@Composable
+fun ChipLabel(
+    text: String,
+    fontWeight: FontWeight? = null,
+) {
+    Text(text = text, fontWeight = fontWeight, modifier = Modifier.padding(vertical = 6.dp))
 }
 
 @SuppressLint("UnusedContentLambdaTargetStateParameter")

@@ -12,7 +12,9 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import com.blazify.music.R
 
-const val PROJECT_URL = "https://github.com/efimov-r/blazify"
+/** This app's own repository: its updates, problem reports and stars all go here. */
+const val PROJECT_REPO = "efimov-r/UltraMuz"
+const val PROJECT_URL = "https://github.com/$PROJECT_REPO"
 private const val UPSTREAM_URL = "https://github.com/rajendra7169/blazify"
 
 /** Who makes this app and, right under, the app it is built on, each opening its own repository. */

@@ -39,10 +39,12 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Badge
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
+import androidx.compose.material3.LocalMinimumInteractiveComponentSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -79,6 +81,7 @@ import com.blazify.music.constants.DynamicThemeKey
 import com.blazify.music.constants.InnerTubeCookieKey
 import com.blazify.music.constants.PureBlackKey
 import com.blazify.music.constants.PureBlackMiniPlayerKey
+import com.blazify.music.ui.component.ChipLabel
 import com.blazify.music.ui.component.IconButton
 import com.blazify.music.ui.component.ReleaseNotesCard
 import com.blazify.music.utils.Updater
@@ -543,17 +546,24 @@ private fun BugReportDialog(onDismiss: () -> Unit) {
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 Text(stringResource(R.string.report_problem_what))
-                Spacer(Modifier.height(8.dp))
-                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    BugReport.Kind.entries.forEach { k ->
-                        FilterChip(
-                            selected = kind == k,
-                            onClick = { kind = if (kind == k) null else k },
-                            label = { Text(stringResource(k.label)) },
-                        )
+                Spacer(Modifier.height(16.dp))
+                // The rows are spaced here: the room a chip keeps for touch shrinks as it grows, so
+                // a chip with two lines would sit closer to its neighbours than the rest.
+                CompositionLocalProvider(LocalMinimumInteractiveComponentSize provides 0.dp) {
+                    FlowRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(16.dp),
+                    ) {
+                        BugReport.Kind.entries.forEach { k ->
+                            FilterChip(
+                                selected = kind == k,
+                                onClick = { kind = if (kind == k) null else k },
+                                label = { ChipLabel(stringResource(k.label)) },
+                            )
+                        }
                     }
                 }
-                Spacer(Modifier.height(10.dp))
+                Spacer(Modifier.height(18.dp))
                 Text(
                     text = stringResource(R.string.report_problem_body),
                     style = MaterialTheme.typography.bodySmall,
@@ -579,12 +589,6 @@ private fun BugReportDialog(onDismiss: () -> Unit) {
                     )
                 }
                 Spacer(Modifier.height(14.dp))
-                // Email first: it is the only one of the three that asks
-                // nothing of somebody who just wants to say it is broken.
-                ReportChoice(stringResource(R.string.report_problem_email)) {
-                    onDismiss()
-                    BugReport.email(context, kind)
-                }
                 ReportChoice(stringResource(R.string.report_problem_copy)) {
                     onDismiss()
                     BugReport.copyDetails(context, kind)

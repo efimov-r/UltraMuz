@@ -8,7 +8,6 @@ package com.blazify.music.utils
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
-import android.content.Intent
 import android.media.AudioAttributes
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
@@ -17,9 +16,7 @@ import android.net.NetworkCapabilities
 import android.os.Build
 import android.os.PowerManager
 import androidx.annotation.StringRes
-import androidx.core.content.FileProvider
 import androidx.core.content.getSystemService
-import androidx.core.net.toUri
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
@@ -30,6 +27,7 @@ import androidx.media3.exoplayer.analytics.AnalyticsListener
 import androidx.media3.exoplayer.audio.AudioSink
 import com.blazify.music.BuildConfig
 import com.blazify.music.R
+import com.blazify.music.ui.component.PROJECT_URL
 import java.io.File
 import java.net.URLEncoder
 import java.util.Locale
@@ -49,8 +47,7 @@ import java.util.Locale
  * sends it. Links, tokens and email addresses are cut out of the log as it is kept.
  */
 object BugReport {
-    private const val ISSUES = "https://github.com/rajendra7169/blazify/issues/new"
-    private const val EMAIL = "rajendrapandey199971@gmail.com"
+    private const val ISSUES = "$PROJECT_URL/issues/new"
 
     /** The longest report: fits a WhatsApp message (65,536) and any clipboard with room to spare. */
     private const val MAX_REPORT = 30_000
@@ -337,53 +334,7 @@ object BugReport {
         device: String,
     ): String = "$ISSUES?template=bug_report.yml&version=${encode(version)}&device=${encode(device)}"
 
-    /**
-     * Opens the mail app with the report written in and attached as a file.
-     *
-     * A selector of mailto: keeps the chooser to mail apps, while ACTION_SEND lets the report go
-     * as an attachment: a whole log in a mailto: link is too long for some mail apps, which then
-     * open an empty message, and that is how reports arrived blank.
-     */
-    fun email(
-        context: Context,
-        kind: Kind?,
-    ): Boolean {
-        val full = report(context, kind)
-        val subject = "UltraMuz ${BuildConfig.VERSION_NAME}: ${kind?.english ?: "problem report"}"
-        val file =
-            runCatching {
-                val dir = File(context.cacheDir, "report").apply { mkdirs() }
-                File(dir, "ultramuz-report.txt").apply { writeText(full) }
-            }.getOrNull()
-        val uri = file?.let { runCatching { FileProvider.getUriForFile(context, "${context.packageName}.FileProvider", it) }.getOrNull() }
-        val body = plainBody(kind, full.take(6_000) + if (full.length > 6_000) "\n… (the rest is in the attached file)" else "")
-        val send =
-            Intent(Intent.ACTION_SEND).apply {
-                putExtra(Intent.EXTRA_EMAIL, arrayOf(EMAIL))
-                putExtra(Intent.EXTRA_SUBJECT, subject)
-                putExtra(Intent.EXTRA_TEXT, body)
-                if (uri != null) {
-                    type = "text/plain"
-                    putExtra(Intent.EXTRA_STREAM, uri)
-                    addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-                }
-                selector = Intent(Intent.ACTION_SENDTO, "mailto:".toUri())
-            }
-        val sent =
-            runCatching {
-                context.startActivity(Intent.createChooser(send, null).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-                true
-            }.getOrDefault(false)
-        if (sent) return true
-        // No mail app took the attachment: the old way, text only.
-        val mailto = "mailto:$EMAIL?subject=${encode(subject)}&body=${encode(plainBody(kind, full.take(6_000)))}"
-        return runCatching {
-            context.startActivity(Intent(Intent.ACTION_SENDTO, mailto.toUri()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-            true
-        }.getOrDefault(false)
-    }
-
-    /** mailto: wants percent-encoding, and a literal + is a space to a mail client. */
+    /** Percent-encoding throughout: in a link's query a literal + reads as a space. */
     private fun encode(s: String) = URLEncoder.encode(s, "UTF-8").replace("+", "%20")
 
     /** The whole report, log included, ready to paste into WhatsApp, Telegram or an issue. */

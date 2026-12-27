@@ -1,5 +1,5 @@
 name: 🐛 Bug report
-description: Something in Blazify is broken or not working the way it should
+description: Something in UltraMuz is broken or not working the way it should
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -36,20 +36,9 @@ body:
   - type: input
     id: version
     attributes:
-      label: Blazify version
+      label: UltraMuz version
       description: Found in Settings › About.
-      placeholder: e.g. 9.13.3
-
-  - type: dropdown
-    id: source
-    attributes:
-      label: Where did you download it?
-      options:
-        - GitHub releases
-        - F-Droid or IzzyOnDroid
-        - APKPure
-        - Appteka
-        - Somewhere else, or not sure
+      placeholder: e.g. 9.21.0
 
   - type: input
     id: device

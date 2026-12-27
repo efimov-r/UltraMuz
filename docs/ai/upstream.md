@@ -70,7 +70,7 @@ InnerTune → Metrolist → Blazify. Сказано в `NOTICE` и README.
 
 ## Планы автора
 
-Из `ROADMAP.md`:
+Из `ROADMAP.md`; в форке файл удалён, читать `git show upstream/main:ROADMAP.md`:
 
 - **Planned:** уведомления о новых релизах, поиск внутри текста песни.
 - **Considering:** анимированные обложки, сохранение в хранилище телефона, импорт лайков YouTube, новая тема плеера, свой сервер (Subsonic, Jellyfin), Android TV.
@@ -109,6 +109,6 @@ git merge upstream/main
 
 Возможный конфликт — `.gitignore`: в форке добавлены две строки. Файлы памяти с upstream не пересекаются.
 
-После релиза автора будет конфликт в `versionCode` и `versionName` (`app/build.gradle.kts`): свои номера оставить, а его версию вписать в `BLAZIFY_VERSION`, иначе новые карточки «Что нового» не покажутся. В `changelog.json` тоже оставить своё.
+После релиза автора будет конфликт в `versionCode` и `versionName` (`app/build.gradle.kts`): свои номера оставить, а его версию вписать в `BLAZIFY_VERSION`, иначе новые карточки «Что нового» не покажутся. В `changelog.json` и `README.md` тоже оставить своё, `ROADMAP.md` и `MIGRATION.md` — удалёнными.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

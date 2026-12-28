@@ -175,31 +175,35 @@ object Shazam {
      * Process request queue
      */
     private suspend fun processQueue() {
-        while (true) {
-            val request = requestQueue.poll() ?: break
+        try {
+            while (true) {
+                val request = requestQueue.poll() ?: break
 
-            while (activeRequests.get() >= MAX_CONCURRENT_REQUESTS) {
-                delay(100)
-            }
+                while (activeRequests.get() >= MAX_CONCURRENT_REQUESTS) {
+                    delay(100)
+                }
 
-            activeRequests.incrementAndGet()
+                activeRequests.incrementAndGet()
 
-            scope.launch {
-            try {
-                val result = executeRequest(request.signature, request.sampleDurationMs)
-                request.completeWith(result)
-            } catch (e: Exception) {
-                Timber.tag(TAG).w(e, "Request #%d failed in queue processor", request.id)
-                request.completeWith(Result.failure(e))
-                } finally {
-                    activeRequests.decrementAndGet()
+                // The pause between requests is made in executeRequest. Made here as well, the two
+                // waited for each other, and every song took up to a second longer.
+                scope.launch {
+                    try {
+                        val result = executeRequest(request.signature, request.sampleDurationMs)
+                        request.completeWith(result)
+                    } catch (e: Exception) {
+                        Timber.tag(TAG).w(e, "Request #%d failed in queue processor", request.id)
+                        request.completeWith(Result.failure(e))
+                    } finally {
+                        activeRequests.decrementAndGet()
+                    }
                 }
             }
-
-            enforceRateLimit()
+        } finally {
+            // Left on by a recognition cancelled right here, it kept every later one waiting in
+            // the queue until the app was restarted.
+            isProcessingQueue = false
         }
-
-        isProcessingQueue = false
     }
 
     /**

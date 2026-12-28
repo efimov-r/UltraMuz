@@ -18,6 +18,7 @@ import com.blazify.music.R
 import com.blazify.music.utils.SecureHttp
 import com.blazify.shazamkit.models.RecognitionResult
 import com.blazify.shazamkit.models.RecognitionStatus
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -120,7 +121,16 @@ class RecognitionForegroundService : Service() {
 
         recognitionJob =
             serviceScope.launch {
-                val result = MusicRecognitionService.recognize(this@RecognitionForegroundService)
+                val result =
+                    try {
+                        MusicRecognitionService.recognize(this@RecognitionForegroundService)
+                    } catch (e: CancellationException) {
+                        // Cancel on the recognition screen stops this one too, and its notification
+                        // must not go on saying that it listens.
+                        statusJob?.cancel()
+                        stopSelf()
+                        throw e
+                    }
                 if (result is RecognitionStatus.Error &&
                     MusicRecognitionService.recognitionStatus.value !is RecognitionStatus.Error
                 ) {

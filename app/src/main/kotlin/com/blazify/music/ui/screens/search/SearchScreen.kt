@@ -412,7 +412,7 @@ fun SearchScreen(
             HideOnScrollFAB(
                 lazyListState = lazyListState,
                 icon = R.drawable.sound_wave,
-                onClick = { navController.navigate("recognition") },
+                onClick = { navController.navigate("recognition?autoStart=true") },
             )
         }
     }

@@ -64,6 +64,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -105,22 +106,12 @@ fun RecognitionScreen(
     val coroutineScope = rememberCoroutineScope()
     val recognizedPlayer = rememberRecognizedPlayer(navController)
 
-    // Only reset in Ready state: Listening/Processing belong to a running recognition started
-    // from the tile that must not be cancelled; Success/NoMatch/Error are results pending
-    // display and history saving.
-    LaunchedEffect(Unit) {
-        if (com.blazify.music.recognition.MusicRecognitionService.recognitionStatus.value
-                is RecognitionStatus.Ready
-        ) {
-            com.blazify.music.recognition.MusicRecognitionService
-                .reset()
-        }
-    }
-
+    // A recognition started here stops together with this screen's scope. One started from the
+    // tile goes on: its notification still has to say what the song is.
     DisposableEffect(Unit) {
         onDispose {
             com.blazify.music.recognition.MusicRecognitionService
-                .reset()
+                .clearResult()
         }
     }
 
@@ -159,12 +150,27 @@ fun RecognitionScreen(
         }
     }
 
+    // Once each time the screen is opened: coming back to it from the history or the search results
+    // must not switch the microphone on by itself.
+    var autoStartPending by rememberSaveable { mutableStateOf(autoStart) }
     LaunchedEffect(Unit) {
-        if (autoStart &&
-            com.blazify.music.recognition.MusicRecognitionService.recognitionStatus.value
-                is RecognitionStatus.Ready
-        ) {
-            startRecognition()
+        if (autoStartPending) {
+            autoStartPending = false
+            when (com.blazify.music.recognition.MusicRecognitionService.recognitionStatus.value) {
+                // A recognition started from the tile is still running and must not be cancelled,
+                // or the song it found is pending display and history saving.
+                is RecognitionStatus.Listening,
+                is RecognitionStatus.Processing,
+                is RecognitionStatus.Success,
+                -> Unit
+
+                // The tile found nothing, maybe hours ago: whoever opens the screen now wants it to
+                // listen, not to read about that.
+                is RecognitionStatus.Ready,
+                is RecognitionStatus.NoMatch,
+                is RecognitionStatus.Error,
+                -> startRecognition()
+            }
         }
     }
 

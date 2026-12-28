@@ -1345,7 +1345,7 @@ fun HomeScreen(
                                     .savedStateHandle[SEARCH_FOCUS_ON_OPEN] = true
                             }
                         },
-                        onMicClick = { navController.navigate("recognition") },
+                        onMicClick = { navController.navigate("recognition?autoStart=true") },
                         // Signed in, YouTube's own Supermix, built from everything the person
                         // has played, started on the song whose cover the button shows.
                         // Signed out there is no such mix, so Quick picks, and the Supermix

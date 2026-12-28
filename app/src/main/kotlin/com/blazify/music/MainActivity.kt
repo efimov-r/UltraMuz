@@ -1346,7 +1346,7 @@ class MainActivity : ComponentActivity() {
                             val onSearchLongClick: () -> Unit =
                                 remember(navController) {
                                     {
-                                        navController.navigate("recognition") {
+                                        navController.navigate("recognition?autoStart=true") {
                                             launchSingleTop = true
                                         }
                                     }
@@ -1469,7 +1469,7 @@ class MainActivity : ComponentActivity() {
                             val onRailSearchLongClick: () -> Unit =
                                 remember(navController) {
                                     {
-                                        navController.navigate("recognition") {
+                                        navController.navigate("recognition?autoStart=true") {
                                             launchSingleTop = true
                                         }
                                     }

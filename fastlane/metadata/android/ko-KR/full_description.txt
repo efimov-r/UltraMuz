@@ -41,7 +41,7 @@ Blazify는 Kotlin과 Jetpack Compose로 만든 Android용 음악 플레이어입
 * 파일이나 링크로 재생목록 가져오기
 * last.fm 스크로블링(선택 사항이며 본인의 인증 정보 사용)
 * 음악 인식: 휴대폰을 들어 지금 나오는 곡을 확인
-* Android Auto 및 홈 화면 위젯
+* Android Auto
 * 보관함 전체를 파일 하나로 백업하고 다른 기기에서 복원
 
 <b>개인정보 보호</b>

@@ -204,8 +204,6 @@
     <string name="open">開啟</string>
     <string name="error_file_read">無法閱讀檔案</string>
     <string name="pause_music_when_media_is_muted">靜音時暫停音樂播放</string>
-    <string name="turntable_widget_description">快速存取最近播放的曲目</string>
-    <string name="tap_to_open">點擊開啟 Blazify</string>
     <string name="persistent_shuffle_desc">在開始播放新歌曲或播放清單時，仍維持隨機播放狀態</string>
     <string name="persistent_shuffle_title">固定隨機播放</string>
     <string name="crop_album_art">裁切專輯封面</string>
@@ -468,32 +466,12 @@
     <string name="error_podcast_subscribe">訂閱播客失敗</string>
     <string name="error_podcast_unsubscribe">取消訂閱播客失敗</string>
     <string name="view_channel">查看頻道</string>
-    <string name="album_art">專輯封面</string>
-    <string name="no_song_playing">沒有歌曲播放</string>
     <string name="previous">上一首</string>
     <string name="play_pause">播放/暫停</string>
     <string name="next">下一首</string>
-    <string name="not_playing">沒有歌曲播放</string>
-    <string name="tap_to_play">點擊開啟 Blazify</string>
-    <string name="widget_description">帶有播放控制的小部件</string>
-    <string name="widget_music_player">音樂播放器</string>
-    <string name="widget_recognizer_name">音樂辨識器</string>
-    <string name="widget_recognizer_description">直接從主畫面辨識周圍正在播放的歌曲</string>
-    <string name="widget_recognizer_tap_to_search">點擊識別歌曲</string>
-    <string name="widget_recognizer_listening">正在聽…</string>
     <string name="first_row_is_header">第一行是標題行</string>
     <string name="song_title_column">歌曲標題欄</string>
     <string name="speed_dial">快速存取</string>
-    <string name="widget_recognizer_processing">正在識別…</string>
-    <string name="widget_recognizer_no_match">未找到匹配項。請重試</string>
-    <string name="widget_recognizer_error">識別失敗</string>
-    <string name="widget_recognizer_error_generic">發生錯誤，請重試</string>
-    <string name="widget_recognizer_unknown_song">未知歌曲</string>
-    <string name="widget_recognizer_unknown_artist">未知藝術家</string>
-    <string name="widget_recognizer_mic_desc">辨識歌曲</string>
-    <string name="widget_recognizer_channel_name">音樂識別</string>
-    <string name="widget_recognizer_channel_desc">在小工具辨識歌曲時顯示通知</string>
-    <string name="widget_recognizer_notification_text">錄製音訊以識別歌曲…</string>
     <string name="mute">靜音</string>
     <string name="unmute">取消靜音</string>
     <string name="clear">清除</string>
@@ -595,7 +573,6 @@
     </plurals>
     <string name="error_episode_save">無法儲存分集</string>
     <string name="error_episode_remove">無法移除分集</string>
-    <string name="widget_turntable">虛擬打碟台</string>
     <string name="ai_deepl_formality">語氣功能</string>
     <string name="cd_palette_item">樣式 %1$s</string>
     <string name="recognition_notification_no_match">未找到匹配</string>
@@ -622,8 +599,6 @@
     <string name="loudness_level_quiet">安靜（-19 分貝）</string>
     <string name="loudness_level">響度級別</string>
     <string name="mixes">合輯</string>
-    <string name="widget_playlists">播放清單</string>
-    <string name="choose_something_below">在下方選擇</string>
     <string name="and">和</string>
     <string name="seek_amount">快轉/倒轉幅度</string>
     <string name="seek_amount_description">輕觸兩下封面或轉動唱片時跳轉的長度：%1$d 秒</string>
@@ -736,7 +711,6 @@
     <string name="shortcut_shuffle_long">隨機播放喜歡的歌曲</string>
     <string name="podcast_speed_remembered">這個 Podcast 下次會維持這個速度</string>
     <string name="restore_database_incompatible">無法還原備份：資料庫版本不相容。你目前的資料已保留。</string>
-    <string name="widget_playlists_description">附迷你播放器控制項的播放清單捷徑</string>
     <string name="stream_client">串流用戶端</string>
     <string name="format_player_hash">播放器雜湊值</string>
     <string name="format_cipher_support_added">已新增加密支援</string>

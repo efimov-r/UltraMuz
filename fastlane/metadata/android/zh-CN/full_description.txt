@@ -41,7 +41,7 @@ Blazify是一款面向Android设备的音乐播放器，基于Kotlin和Jetpack C
 * 从文件或链接导入歌单
 * last.fm听歌记录（scrobble），可选，并使用你自己的凭据
 * 听歌识曲：举起手机，识别正在播放的歌曲
-* Android Auto和桌面小部件
+* Android Auto
 * 将整个音乐库备份为单个文件，并在另一台设备上恢复
 
 <b>隐私</b>

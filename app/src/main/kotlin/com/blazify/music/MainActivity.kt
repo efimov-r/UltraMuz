@@ -233,7 +233,6 @@ import com.blazify.music.utils.rememberPreference
 import com.blazify.music.utils.reportException
 import com.blazify.music.utils.setAppLocale
 import com.blazify.music.viewmodels.HomeViewModel
-import com.blazify.music.widget.PlaylistWidgetReceiver
 import com.valentinilk.shimmer.LocalShimmerTheme
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.delay
@@ -255,12 +254,10 @@ class MainActivity : ComponentActivity() {
     companion object {
         private const val ACTION_SEARCH = "com.blazify.music.action.SEARCH"
         private const val ACTION_LIBRARY = "com.blazify.music.action.LIBRARY"
-        private const val ACTION_SHUFFLE_LIKED = "com.blazify.music.action.SHUFFLE_LIKED"
+        private const val ACTION_DOWNLOADED = "com.blazify.music.action.DOWNLOADED"
+        const val ACTION_LIKED = "com.blazify.music.action.LIKED"
         const val ACTION_RECOGNITION = "com.blazify.music.action.RECOGNITION"
-        const val ACTION_OPEN_WIDGET_TARGET = "com.blazify.music.action.OPEN_WIDGET_TARGET"
         const val EXTRA_AUTO_START_RECOGNITION = "auto_start_recognition"
-        const val EXTRA_WIDGET_TARGET_TYPE = "widget_target_type"
-        const val EXTRA_WIDGET_TARGET_ID = "widget_target_id"
     }
 
     @Inject
@@ -422,7 +419,7 @@ class MainActivity : ComponentActivity() {
         super.onNewIntent(intent)
         if (::navController.isInitialized) {
             handleShuffleShortcutIntent(intent)
-            handleWidgetTargetIntent(intent, navController)
+            handleListShortcutIntent(intent, navController)
             handleDeepLinkIntent(intent, navController)
         } else {
             pendingIntent = intent
@@ -1080,13 +1077,13 @@ class MainActivity : ComponentActivity() {
                 LaunchedEffect(Unit) {
                     if (pendingIntent != null) {
                         handleShuffleShortcutIntent(pendingIntent!!)
-                        handleWidgetTargetIntent(pendingIntent!!, navController)
+                        handleListShortcutIntent(pendingIntent!!, navController)
                         handleRecognitionIntent(pendingIntent!!, navController)
                         handleDeepLinkIntent(pendingIntent!!, navController)
                         pendingIntent = null
                     } else {
                         handleShuffleShortcutIntent(intent)
-                        handleWidgetTargetIntent(intent, navController)
+                        handleListShortcutIntent(intent, navController)
                         handleRecognitionIntent(intent, navController)
                         handleDeepLinkIntent(intent, navController)
                     }
@@ -1096,7 +1093,7 @@ class MainActivity : ComponentActivity() {
                     val listener =
                         Consumer<Intent> { intent ->
                             handleShuffleShortcutIntent(intent)
-                            handleWidgetTargetIntent(intent, navController)
+                            handleListShortcutIntent(intent, navController)
                             handleRecognitionIntent(intent, navController)
                             handleDeepLinkIntent(intent, navController)
                         }
@@ -1610,7 +1607,7 @@ class MainActivity : ComponentActivity() {
     }
 
     /**
-     * Handles the ACTION_RECOGNITION intent sent from the Music Recognizer Widget.
+     * Handles the ACTION_RECOGNITION intent sent by the recognition tile and its notification.
      * Always navigates to the recognition screen to show the result.
      */
     private fun handleRecognitionIntent(
@@ -1626,16 +1623,6 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    private sealed class WidgetTargetRoute(val route: String) {
-        data class LocalPlaylist(val id: String) : WidgetTargetRoute("local_playlist/$id")
-        data class OnlinePlaylist(val id: String) : WidgetTargetRoute("online_playlist/$id")
-        data object LikedSongs : WidgetTargetRoute("auto_playlist/liked")
-        data object DownloadedSongs : WidgetTargetRoute("auto_playlist/downloaded")
-        data class TopSongs(val limit: String) : WidgetTargetRoute("top_playlist/$limit")
-    }
-
-    // Launcher shortcut "Shuffle": plays Liked songs shuffled straight away, the same
-    // way the playlist widget starts a playlist.
     /**
      * The player, waiting for it if it is not connected yet. A link that opens the app arrives
      * before the player has started, and played on a missing player the song was lost.
@@ -1645,51 +1632,29 @@ class MainActivity : ComponentActivity() {
             snapshotFlow { playerConnectionSnapshot }.filterNotNull().first()
         }
 
+    // Launcher shortcut "Shuffle": plays Liked songs shuffled straight away.
     private fun handleShuffleShortcutIntent(intent: Intent) {
-        if (intent.action != ACTION_SHUFFLE_LIKED) return
+        if (intent.action != MusicService.ACTION_SHUFFLE_LIKED) return
         intent.action = null
         val serviceIntent = Intent(this, MusicService::class.java).apply {
-            action = PlaylistWidgetReceiver.ACTION_PLAY_TARGET
-            putExtra(PlaylistWidgetReceiver.EXTRA_TARGET_TYPE, PlaylistWidgetReceiver.TARGET_TYPE_LIKED)
-            putExtra(PlaylistWidgetReceiver.EXTRA_SHUFFLE, true)
+            action = MusicService.ACTION_SHUFFLE_LIKED
         }
         runCatching { startService(serviceIntent) }
     }
 
-    private fun handleWidgetTargetIntent(
+    // Launcher shortcuts "Liked" and "Offline": open that list.
+    private fun handleListShortcutIntent(
         intent: Intent,
         navController: NavHostController,
     ) {
-        if (intent.action != ACTION_OPEN_WIDGET_TARGET) return
-
-        val targetType = intent.getStringExtra(EXTRA_WIDGET_TARGET_TYPE)
-        val targetId = intent.getStringExtra(EXTRA_WIDGET_TARGET_ID)
+        val route =
+            when (intent.action) {
+                ACTION_LIKED -> "auto_playlist/liked"
+                ACTION_DOWNLOADED -> "auto_playlist/downloaded"
+                else -> return
+            }
         intent.action = null
-        intent.removeExtra(EXTRA_WIDGET_TARGET_TYPE)
-        intent.removeExtra(EXTRA_WIDGET_TARGET_ID)
-
-        val normalizedTargetId = targetId?.takeIf { it.isNotBlank() }
-
-        val targetRoute = when (targetType) {
-            PlaylistWidgetReceiver.TARGET_TYPE_LOCAL ->
-                normalizedTargetId?.let { WidgetTargetRoute.LocalPlaylist(it) }
-
-            PlaylistWidgetReceiver.TARGET_TYPE_ONLINE ->
-                normalizedTargetId?.let { WidgetTargetRoute.OnlinePlaylist(it) }
-
-            PlaylistWidgetReceiver.TARGET_TYPE_LIKED ->
-                WidgetTargetRoute.LikedSongs
-
-            PlaylistWidgetReceiver.TARGET_TYPE_DOWNLOADED ->
-                WidgetTargetRoute.DownloadedSongs
-
-            PlaylistWidgetReceiver.TARGET_TYPE_TOP ->
-                WidgetTargetRoute.TopSongs(normalizedTargetId ?: "50")
-
-            else -> null
-        } ?: return
-
-        navController.navigate(targetRoute.route)
+        navController.navigate(route)
     }
 
     /**

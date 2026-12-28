@@ -27,13 +27,9 @@
         android:shortcutShortLabel="@string/liked"
         android:shortcutLongLabel="@string/liked_songs">
         <intent
-            android:action="com.blazify.music.action.OPEN_WIDGET_TARGET"
+            android:action="com.blazify.music.action.LIKED"
             android:targetClass="com.blazify.music.MainActivity"
-            android:targetPackage="io.github.efimov_r.ultramuz">
-            <extra
-                android:name="widget_target_type"
-                android:value="liked" />
-        </intent>
+            android:targetPackage="io.github.efimov_r.ultramuz" />
     </shortcut>
     <shortcut
         android:enabled="true"
@@ -42,13 +38,9 @@
         android:shortcutShortLabel="@string/offline"
         android:shortcutLongLabel="@string/downloaded_songs">
         <intent
-            android:action="com.blazify.music.action.OPEN_WIDGET_TARGET"
+            android:action="com.blazify.music.action.DOWNLOADED"
             android:targetClass="com.blazify.music.MainActivity"
-            android:targetPackage="io.github.efimov_r.ultramuz">
-            <extra
-                android:name="widget_target_type"
-                android:value="downloaded" />
-        </intent>
+            android:targetPackage="io.github.efimov_r.ultramuz" />
     </shortcut>
     <shortcut
         android:enabled="true"

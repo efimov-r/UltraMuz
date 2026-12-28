@@ -162,7 +162,6 @@
     <string name="information">Informacion</string>
     <string name="description">Përshkrimi</string>
     <string name="and">e</string>
-    <string name="choose_something_below">Zgjidhni diçka më poshtë</string>
     <string name="respect_agent_positioning">Respekto pozicionimin e agjentit</string>
     <string name="respect_agent_positioning_desc">Përshtat tekstet e këngëve bazuar në rolin e agjentit (p.sh. vokalet në sfond)</string>
     <string name="lyrics_glow_effect">Aktivizo efektin e teksteve të ndezura (glow)</string>

@@ -41,7 +41,7 @@ Blazify, Kotlin ve Jetpack Compose ile geliştirilmiş, Android cihazlar için b
 * Dosyadan veya bağlantıdan çalma listesi içe aktarma
 * last.fm scrobbling; isteğe bağlı ve kendi kimlik bilgilerinizle
 * Müzik tanıma: telefonunuzu kaldırın ve çalan şarkıyı öğrenin
-* Android Auto ve ana ekran widget'ları
+* Android Auto
 * Tüm kitaplığınızı tek bir dosyaya yedekleyin ve başka bir cihazda geri yükleyin
 
 <b>Gizlilik</b>

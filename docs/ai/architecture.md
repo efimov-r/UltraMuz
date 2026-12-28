@@ -64,7 +64,6 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | `utils` | получение потоков, синхронизация, обновления, импорт, отчёты о проблемах |
 | `viewmodels` | ViewModel экранов |
 | `whatsnew` | карточки «What's new» и правило их показа |
-| `widget` | виджеты |
 
 Отдельно `com/dpi` — масштаб плотности экрана.
 

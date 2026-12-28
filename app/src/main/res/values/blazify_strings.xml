@@ -648,36 +648,11 @@
     <string name="error_podcast_unsubscribe">Failed to unsubscribe from podcast</string>
     <string name="view_channel">View channel</string>
 
-    <!-- Widget strings -->
-    <string name="album_art">Album art</string>
-    <string name="no_song_playing">No song playing</string>
-    <string name="tap_to_open">Tap to open Blazify</string>
+    <!-- Mini player actions -->
     <string name="previous">Previous</string>
     <string name="play_pause">Play/Pause</string>
     <string name="next">Next</string>
     <string name="like">Like</string>
-    <string name="not_playing">No song playing</string>
-    <string name="tap_to_play">Tap to open Blazify</string>
-    <string name="widget_description">Music player widget with playback controls</string>
-    <string name="turntable_widget_description">Circular music widget with play and like controls</string>
-    <string name="widget_music_player">Music Player</string>
-    <string name="widget_turntable">Turntable</string>
-
-    <!-- Music Recognizer Widget strings -->
-    <string name="widget_recognizer_name">Music Recognizer</string>
-    <string name="widget_recognizer_description">Identify songs playing around you directly from your home screen</string>
-    <string name="widget_recognizer_tap_to_search">Tap to identify a song</string>
-    <string name="widget_recognizer_listening">Listening…</string>
-    <string name="widget_recognizer_processing">Identifying…</string>
-    <string name="widget_recognizer_no_match">No match found. Try again</string>
-    <string name="widget_recognizer_error">Recognition failed</string>
-    <string name="widget_recognizer_error_generic">Something went wrong. Please try again</string>
-    <string name="widget_recognizer_unknown_song">Unknown song</string>
-    <string name="widget_recognizer_unknown_artist">Unknown artist</string>
-    <string name="widget_recognizer_mic_desc">Identify a song</string>
-    <string name="widget_recognizer_channel_name">Music Recognition</string>
-    <string name="widget_recognizer_channel_desc">Shows a notification while identifying a song from the widget</string>
-    <string name="widget_recognizer_notification_text">Recording audio to identify the song…</string>
 
     <!-- Player Client Settings -->
 
@@ -953,9 +928,6 @@
     <string name="loudness_level_loud">Loud (-11 dB)</string>
     <string name="loudness_level_balanced">Balanced (-14 dB)</string>
     <string name="loudness_level_quiet">Quiet (-19 dB)</string>
-    <string name="widget_playlists">Playlists</string>
-    <string name="widget_playlists_description">Playlist shortcuts with mini-player controls</string>
-    <string name="choose_something_below">Choose something below</string>
     <string name="stream_client">Stream client</string>
     <string name="format_player_hash">Player hash</string>
     <string name="format_cipher_support_added">Cipher support added</string>

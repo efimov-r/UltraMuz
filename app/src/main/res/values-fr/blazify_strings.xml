@@ -246,14 +246,9 @@
     </plurals>
     <string name="pause_music_when_media_is_muted">Mettre la musique en pause lorsque le son est coupé</string>
     <string name="system_equalizer">Égaliseur système</string>
-    <string name="album_art">Pochette d\'album</string>
-    <string name="no_song_playing">Aucun titre en cours de lecture</string>
-    <string name="tap_to_open">Appuyez pour ouvrir Blazify</string>
     <string name="previous">Précédent</string>
     <string name="play_pause">Lecture/Pause</string>
     <string name="next">Suivant</string>
-    <string name="widget_description">Widget de lecteur de musique avec commandes de lecture</string>
-    <string name="turntable_widget_description">Widget musical circulaire avec commandes de lecture et d\'appréciation</string>
     <string name="like">J\'aime</string>
     <string name="remember_shuffle_and_repeat">Se souvenir de la lecture aléatoire et de la répétition</string>
     <string name="remember_shuffle_and_repeat_desc">Mémorisez les paramètres de lecture aléatoire et de répétition lors du redémarrage de l\'application</string>
@@ -316,10 +311,6 @@
     <string name="cd_system_mode">Mode Système</string>
     <string name="cd_palette_item">Palette %1$s</string>
     <string name="unblock">Débloquer</string>
-    <string name="not_playing">Aucun titre en cours de lecture</string>
-    <string name="tap_to_play">Appuyez pour ouvrir Blazify</string>
-    <string name="widget_music_player">Lecteur de Musique</string>
-    <string name="widget_turntable">Platine vinyle</string>
     <string name="ai_lyrics_translation">Traduction des paroles par IA</string>
     <string name="ai_translating_lyrics">Traduction des paroles…</string>
     <string name="ai_lyrics_translated">Paroles traduites</string>
@@ -459,20 +450,6 @@
     <string name="remove_episode_from_saved">Supprimer des enregistrements</string>
     <string name="subscribe_to_podcast">Enregistrer le podcast dans la bibliothèque</string>
     <string name="importing_playlist">Importation de la playlist…</string>
-    <string name="widget_recognizer_name">Reconnaissance Musicale</string>
-    <string name="widget_recognizer_description">Identifiez les morceaux qui passent autour de vous directement depuis votre écran d\'accueil</string>
-    <string name="widget_recognizer_tap_to_search">Appuyez pour identifier un titre</string>
-    <string name="widget_recognizer_listening">En cours d\'écoute…</string>
-    <string name="widget_recognizer_processing">Identification…</string>
-    <string name="widget_recognizer_no_match">Aucun résultat trouvé. Veuillez réessayer</string>
-    <string name="widget_recognizer_error">Échec de la reconnaissance</string>
-    <string name="widget_recognizer_error_generic">Une erreur s\'est produite. Veuillez réessayer</string>
-    <string name="widget_recognizer_unknown_song">Titre inconnu</string>
-    <string name="widget_recognizer_unknown_artist">Artiste inconnu</string>
-    <string name="widget_recognizer_mic_desc">Identifier un titre</string>
-    <string name="widget_recognizer_channel_name">Reconnaissance Musicale</string>
-    <string name="widget_recognizer_channel_desc">Affiche une notification lors de l\'identification d\'un titre à partir du widget</string>
-    <string name="widget_recognizer_notification_text">Enregistrement audio pour identifier le titre…</string>
     <string name="filter_episodes">Épisodes</string>
     <string name="filter_channels">Chaînes</string>
     <string name="auto_playlist">Playlist Automatique</string>
@@ -632,9 +609,6 @@
     <string name="show_most_stats_playlists_desc">Créez et affichez les playlists les plus écoutées dans la section « Statistiques » et la « Bibliothèque »</string>
     <string name="pin">Épingler</string>
     <string name="unpin">Détacher</string>
-    <string name="widget_playlists">Playlists</string>
-    <string name="widget_playlists_description">Raccourcis vers les playlists avec commandes du mini-lecteur</string>
-    <string name="choose_something_below">Faites votre choix parmi les options ci-dessous</string>
     <string name="and">et</string>
     <string name="auto_radio_queue_desc">Créer automatiquement une file d\'attente radio lors de la lecture d\'un morceau issu de la recherche ou de la page d\'accueil</string>
     <string name="auto_radio_queue">File d\'attente radio automatique</string>

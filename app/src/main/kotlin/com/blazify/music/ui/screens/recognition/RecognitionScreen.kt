@@ -105,8 +105,8 @@ fun RecognitionScreen(
     val coroutineScope = rememberCoroutineScope()
     val recognizedPlayer = rememberRecognizedPlayer(navController)
 
-    // Only reset in Ready state: Listening/Processing belong to a running widget-service
-    // recognition that must not be cancelled; Success/NoMatch/Error are results pending
+    // Only reset in Ready state: Listening/Processing belong to a running recognition started
+    // from the tile that must not be cancelled; Success/NoMatch/Error are results pending
     // display and history saving.
     LaunchedEffect(Unit) {
         if (com.blazify.music.recognition.MusicRecognitionService.recognitionStatus.value
@@ -174,8 +174,6 @@ fun RecognitionScreen(
     }
 
     fun saveToHistory(result: RecognitionResult) {
-        // Skip if the widget service already persisted this result to avoid a duplicate entry
-        if (com.blazify.music.recognition.MusicRecognitionService.resultSavedExternally) return
         coroutineScope.launch(Dispatchers.IO) {
             database.query {
                 insert(

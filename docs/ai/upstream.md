@@ -159,7 +159,7 @@ Blaze Together удалён 2026-12-29 ([decisions.md](decisions.md)):
 Discord удалён 2026-12-29 ([decisions.md](decisions.md)):
 
 - Пакет `discord/` с тестами, `DiscordSettings.kt` и `discord.xml` оставить удалёнными. Новый файл там приходит без конфликта: после слияния проверить, что папки нет.
-- В `MusicService.kt` не возвращать `syncDiscordState()`, `updateDiscordRPC()`, `fetchArtistThumbnail()`, опрос раз в 5 секунд и таймеры `screenOffTimeout` и `pauseTimeout`. `isScreenOff` и приёмник экрана оставить: они нужны виджетам.
+- В `MusicService.kt` не возвращать `syncDiscordState()`, `updateDiscordRPC()`, `fetchArtistThumbnail()`, опрос раз в 5 секунд и таймеры `screenOffTimeout` и `pauseTimeout`.
 - Не возвращать `DiscordOAuthActivity` в manifest, `DISCORD_APP_ID` и `libs.browser` в `app/build.gradle.kts`, ключи `Discord*` в `PreferenceKeys.kt`, строки `discord_*` и `enable_discord_rpc`.
 - После слияния искать `discord` по `app/src` без учёта регистра: остаться должна только `ignore_audio_focus_description`, где это пример приложения для звонков.
 
@@ -171,5 +171,13 @@ Discord удалён 2026-12-29 ([decisions.md](decisions.md)):
 - В `DownloadUtil.kt` не возвращать `songReader()` и `FRESH_ADDRESS`, в `WrappedState` — `accountInfo`.
 - Новые строки автора `year_video_*`, `yv_*`, `lyric_*` (не `lyrics_*`) не брать.
 - После слияния искать `lyricvideo`, `yearvideo` и `year_video` по `app/src` без учёта регистра: остаться ничего не должно.
+
+Виджеты удалены 2026-12-29 ([decisions.md](decisions.md)):
+
+- Пакет `widget/`, `res/layout/`, `widget_*` в `res/drawable*`, `*_widget_info.xml`, `widget_colors.xml` и `colors.xml` оставить удалёнными. Новый файл там приходит без конфликта: после слияния проверить, что их нет.
+- В `MusicService.kt` не возвращать `updateWidgetUI()`, `startWidgetUpdates()`, `stopWidgetUpdates()`, `isScreenOff` и `screenStateReceiver`, в manifest — четыре receiver и `MusicRecognizerWidgetService`.
+- Правки автора в ярлыках на значке переносить на наши действия: `LIKED` и `DOWNLOADED` в `MainActivity`, `SHUFFLE_LIKED` в `MusicService`. У автора они идут через `OPEN_WIDGET_TARGET` и `PlaylistWidgetReceiver`.
+- Новые строки автора `widget_*` не брать.
+- После слияния искать `widget` по `app/src` без учёта регистра: остаться должны `android.widget.Toast`, `ic_widget_play`, `ic_widget_pause`, `ic_widget_mic`, `setToolbarWidgetColor`, комментарий в `CipherDeobfuscator.kt` и классы `android` и `androidx` в `baseline-prof.txt`.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

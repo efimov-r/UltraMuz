@@ -183,6 +183,14 @@ class BottomSheetState(
         value == animatable.lowerBound!!
     }
 
+    /**
+     * True from the moment the sheet is let go to slide away, where [isDismissed] waits for the
+     * slide to end. What makes room for the sheet can then leave together with it.
+     */
+    val isDismissedOrDismissing by derivedStateOf {
+        animatable.targetValue == animatable.lowerBound!!
+    }
+
     val isCollapsed by derivedStateOf {
         value == collapsedBound
     }

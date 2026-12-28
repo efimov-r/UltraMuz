@@ -23,14 +23,12 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.calculateEndPadding
-import androidx.compose.foundation.layout.calculateStartPadding
-import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.exclude
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -1266,15 +1264,12 @@ fun HomeScreen(
     // Home draws its own header, so it gives back the room kept for the top bar. It does that
     // itself: when the room depended on the route, a change of route reached every page at once,
     // and the page on its way out jumped up by the height of the bar as it left.
-    val pageInsets = LocalPlayerAwareWindowInsets.current.asPaddingValues()
-    val layoutDirection = LocalLayoutDirection.current
+    // The sizes are not read here: the room for the mini player changes on every frame while it
+    // slides away, and reading it would compose the whole of Home again each time.
     val homePadding =
-        PaddingValues(
-            start = pageInsets.calculateStartPadding(layoutDirection),
-            top = (pageInsets.calculateTopPadding() - AppBarHeight).coerceAtLeast(0.dp),
-            end = pageInsets.calculateEndPadding(layoutDirection),
-            bottom = pageInsets.calculateBottomPadding(),
-        )
+        LocalPlayerAwareWindowInsets.current
+            .exclude(WindowInsets(top = AppBarHeight))
+            .asPaddingValues()
 
     PullToRefreshBox(
         state = pullRefreshState,
@@ -2794,7 +2789,8 @@ fun HomeScreen(
             com.blazify.music.festival.FestivalTestButton(
                 Modifier
                     .align(Alignment.BottomStart)
-                    .padding(start = 16.dp, bottom = pageInsets.calculateBottomPadding() + 16.dp),
+                    .padding(homePadding)
+                    .padding(start = 16.dp, bottom = 16.dp),
             )
         }
     }

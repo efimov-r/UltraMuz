@@ -1192,4 +1192,13 @@
     <string name="secure_dns">セキュア DNS</string>
     <string name="secure_dns_desc">暗号化された接続でアドレスを調べるので、名前解決をブロックするネットワークでも音楽が止まりません</string>
     <string name="secure_dns_off">オフ</string>
+    <string name="ignore_audio_focus">オーディオフォーカスを無視</string>
+    <string name="ignore_audio_focus_description">通話（SnapchatやDiscordなど）や他のアプリの再生中も、一時停止や音量を下げずに音楽を流し続けます</string>
+    <string name="wrapped_card_minutes">%1$s 分</string>
+    <string name="wrapped_card_top_artist">トップは%1$s</string>
+    <string name="wrapped_card_hide">今年のWrappedを非表示</string>
+    <string name="wrapped_hide_confirm_title">今年のWrappedを非表示にしますか？</string>
+    <string name="wrapped_hide_confirm_body">Wrappedカードは来年の12月までホームに表示されなくなります。設定 › コンテンツ › Wrappedカードを表示 から戻せます。</string>
+    <string name="wrapped_hide_confirm_yes">非表示にする</string>
+    <string name="remove_from_playlist_failed">プレイリストから削除できませんでした。接続を確認して、もう一度試してください</string>
 </resources>

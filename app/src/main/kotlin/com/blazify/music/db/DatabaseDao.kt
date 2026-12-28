@@ -1879,9 +1879,6 @@ interface DatabaseDao {
     @Query("UPDATE artist SET name = :name WHERE id = :artistId")
     fun updateArtistName(artistId: String, name: String)
 
-    @Query("UPDATE artist SET thumbnailUrl = :thumbnailUrl WHERE id = :artistId")
-    fun updateArtistThumbnail(artistId: String, thumbnailUrl: String)
-
     @Update
     fun update(album: AlbumEntity)
 

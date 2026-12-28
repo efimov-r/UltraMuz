@@ -12,7 +12,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
                               │
                               ├─ playback/queues — откуда берутся песни
                               ├─ eq, playback/audio — обработка звука
-                              ├─ discord, lastfm — интеграции
+                              ├─ lastfm — скробблинг
                               └─ MediaLibrarySessionCallback — Android Auto
 ```
 
@@ -52,7 +52,6 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | `constants` | ключи настроек (`PreferenceKeys.kt`), размеры, фильтры |
 | `db` | Room: `MusicDatabase`, `DatabaseDao`, `daos`, `entities` |
 | `di` | модули Hilt и qualifiers |
-| `discord` | статус в Discord: вход, gateway, шаблоны |
 | `eq` | эквалайзер, AutoEQ |
 | `extensions` | функции-расширения |
 | `festival` | праздничные оформления |
@@ -73,7 +72,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 | Файл | Размер | О чём |
 |---|---|---|
-| `playback/MusicService.kt` | ~7100 строк, 328 КБ | почти вся логика воспроизведения |
+| `playback/MusicService.kt` | ~6600 строк, 305 КБ | почти вся логика воспроизведения |
 | `ui/player/Player.kt` | 205 КБ | экран плеера |
 | `ui/screens/HomeScreen.kt` | 167 КБ | главная |
 | `MainActivity.kt` | 109 КБ | каркас |
@@ -141,7 +140,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 |---|---|
 | Попадает | все таблицы базы; все ключи DataStore, в том числе будильники, cookie YouTube, сессия Last.fm, токен ListenBrainz, API-ключи переводчиков, пароль proxy |
 | Не попадает: файлы | скачанное и кэш плеера, индекс загрузок (`exoplayer_internal.db`), сами локальные файлы, свои обложки локальных плейлистов (лежат в `cacheDir`, в базе только ссылка) |
-| Не попадает: SharedPreferences | профили эквалайзера (`nanosonic_eq_profiles`), bass boost, virtualizer и реверберация (`blazify_audio_effects`), вход в Discord (`discord_token`) |
+| Не попадает: SharedPreferences | профили эквалайзера (`nanosonic_eq_profiles`), bass boost, virtualizer и реверберация (`blazify_audio_effects`) |
 
 **Восстановление:**
 
@@ -166,7 +165,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 | тексты | LRCLIB, KuGou, Better Lyrics, LyricsPlus, Paxsenix |
 | перевод текстов | DeepL, OpenRouter, Mistral |
 | импорт плейлистов | Spotify, Deezer, JioSaavn, Gaana и другие (`utils/PlaylistSources`, `Spotify*`) |
-| история и статус | Last.fm, ListenBrainz, Discord |
+| история прослушивания | Last.fm, ListenBrainz |
 | звук | AutoEQ (данные с GitHub) |
 | распознавание | Shazam |
 | обновления | GitHub Releases форка |
@@ -213,4 +212,4 @@ Gradle: heap 4 ГБ, параллельная сборка, configuration cache;
 
 ## Тесты
 
-Unit-тесты — `app/src/test` (47 файлов), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.
+Unit-тесты — `app/src/test` (43 файла), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.

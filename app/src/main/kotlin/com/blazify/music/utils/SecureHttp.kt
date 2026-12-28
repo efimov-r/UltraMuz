@@ -10,9 +10,8 @@ import java.util.concurrent.TimeUnit
  * (BlazifyExtractor, inherited from PipePipe) replaces the process-wide default
  * TLS settings of HttpsURLConnection with ones that accept any certificate
  * every time it is initialised, which happens on the first song played. A
- * request made that way afterwards, such as the one carrying the Discord token,
- * could be read or altered by anyone on the same network. OkHttp keeps its own
- * TLS settings and is not touched by that.
+ * request made that way afterwards could be read or altered by anyone on the
+ * same network. OkHttp keeps its own TLS settings and is not touched by that.
  */
 object SecureHttp {
     val client: OkHttpClient by lazy {

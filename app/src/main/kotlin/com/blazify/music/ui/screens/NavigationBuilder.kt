@@ -92,7 +92,6 @@ import androidx.compose.ui.res.stringResource
 import com.blazify.music.ui.screens.settings.integrations.ListenBrainzSettings
 import com.blazify.music.ui.screens.settings.PlayerDesignScreen
 import com.blazify.music.ui.screens.settings.UpdaterScreen
-import com.blazify.music.ui.screens.settings.integrations.DiscordSettings
 import com.blazify.music.ui.screens.settings.integrations.IntegrationScreen
 import com.blazify.music.ui.screens.settings.integrations.LastFMSettings
 
@@ -512,10 +511,6 @@ fun NavGraphBuilder.navigationBuilder(
 
     composable("settings/integrations") {
         IntegrationScreen(navController)
-    }
-
-    composable("settings/integrations/discord") {
-        DiscordSettings(navController)
     }
 
     composable("settings/integrations/lastfm") {

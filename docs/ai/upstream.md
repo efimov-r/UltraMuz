@@ -156,4 +156,11 @@ Blaze Together удалён 2026-12-29 ([decisions.md](decisions.md)):
 - Новые строки автора про комнаты (`listen_together_*`, `together_*`) не брать, кроме `together_paste`.
 - После слияния искать `listentogether`, `listen_together` и `isGuest` по `app/src` без учёта регистра: остаться должен только `baseline-prof.txt`.
 
+Discord удалён 2026-12-29 ([decisions.md](decisions.md)):
+
+- Пакет `discord/` с тестами, `DiscordSettings.kt` и `discord.xml` оставить удалёнными. Новый файл там приходит без конфликта: после слияния проверить, что папки нет.
+- В `MusicService.kt` не возвращать `syncDiscordState()`, `updateDiscordRPC()`, `fetchArtistThumbnail()`, опрос раз в 5 секунд и таймеры `screenOffTimeout` и `pauseTimeout`. `isScreenOff` и приёмник экрана оставить: они нужны виджетам.
+- Не возвращать `DiscordOAuthActivity` в manifest, `DISCORD_APP_ID` и `libs.browser` в `app/build.gradle.kts`, ключи `Discord*` в `PreferenceKeys.kt`, строки `discord_*` и `enable_discord_rpc`.
+- После слияния искать `discord` по `app/src` без учёта регистра: остаться должна только `ignore_audio_focus_description`, где это пример приложения для звонков.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

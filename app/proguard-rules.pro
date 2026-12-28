@@ -189,12 +189,6 @@
     *;
 }
 
-## Discord RPC JNI
--keep class com.blazify.music.discord.DiscordRpcManager { *; }
--keepclassmembers class com.blazify.music.discord.DiscordRpcManager {
-    native <methods>;
-}
-
 ## Kotlinx Serialization
 -keepattributes *Annotation*
 -keepclassmembers class com.blazify.shazamkit.models.** {

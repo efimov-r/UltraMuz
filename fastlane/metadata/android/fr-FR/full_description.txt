@@ -39,7 +39,7 @@ Blazify est un lecteur de musique pour Android, développé en Kotlin avec Jetpa
 
 * Titres aimés, historique, vos playlists et un Top 50 basé sur ce que vous écoutez vraiment
 * Import de playlists par fichier ou lien
-* Scrobbling last.fm et statut Discord, facultatifs et avec vos propres identifiants
+* Scrobbling last.fm, facultatif et avec vos propres identifiants
 * Reconnaissance musicale : levez votre téléphone et découvrez ce qui passe
 * Android Auto et widgets pour l'écran d'accueil
 * Sauvegarde de votre bibliothèque dans un seul fichier, à restaurer sur un autre appareil

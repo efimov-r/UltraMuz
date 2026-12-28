@@ -1,6 +1,5 @@
 [versions]
 androidGradlePlugin = "9.2.1"
-browser = "1.10.0"
 robolectric = "4.14.1"
 androidxTestCore = "1.6.1"
 json = "20260522"
@@ -64,7 +63,6 @@ material3 = { module = "androidx.compose.material3:material3", version.ref = "ma
 materialKolor = { module = "com.materialkolor:material-kolor", version.ref = "materialKolor" }
 
 appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
-browser = { module = "androidx.browser:browser", version.ref = "browser" }
 robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
 androidx-test-core = { module = "androidx.test:core", version.ref = "androidxTestCore" }
 

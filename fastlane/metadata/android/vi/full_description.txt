@@ -39,7 +39,7 @@ Blazify là trình phát nhạc dành cho thiết bị Android, được xây d�
 
 * Bài hát đã thích, lịch sử nghe, danh sách phát của riêng bạn và Top 50 được tạo từ những gì bạn thực sự nghe
 * Nhập danh sách phát từ tệp hoặc liên kết
-* Scrobble lên last.fm và hiển thị trạng thái trên Discord, đều là tùy chọn và dùng thông tin đăng nhập của riêng bạn
+* Scrobble lên last.fm, là tùy chọn và dùng thông tin đăng nhập của riêng bạn
 * Nhận diện bài hát: giơ điện thoại lên để biết bài gì đang phát
 * Android Auto và tiện ích màn hình chính
 * Sao lưu toàn bộ thư viện vào một tệp duy nhất và khôi phục trên thiết bị khác

@@ -52,7 +52,7 @@ Connection page in every language, its title stays while scrolling, and the pass
  */
 ```
 
-В 306 файлах, пришедших из Metrolist, есть вторая строка ` * Metrolist Project (C) 2026`. Её не удалять. В новый файл её не ставить. Часть файлов без заголовка (Discord, `innertube` и другие) — отдельно не исправлять.
+В 306 файлах, пришедших из Metrolist, есть вторая строка ` * Metrolist Project (C) 2026`. Её не удалять. В новый файл её не ставить. Часть файлов без заголовка (`innertube` и другие) — отдельно не исправлять.
 
 ### Оформление
 

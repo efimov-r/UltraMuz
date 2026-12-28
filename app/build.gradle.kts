@@ -144,8 +144,6 @@ android {
         buildConfigField("boolean", "FORCE_STAR_PROMPT", "${project.findProperty("forceStarPrompt") == "true"}")
         // Test copies only: offer a made-up update on every launch (-PforceUpdatePrompt=true).
         buildConfigField("boolean", "FORCE_UPDATE_PROMPT", "${project.findProperty("forceUpdatePrompt") == "true"}")
-        // Blazify's own Discord application, so friends see "Blazify" in your status
-        buildConfigField("Long", "DISCORD_APP_ID", "1564500874733297664L")
     }
 
     flavorDimensions += listOf("variant")
@@ -388,7 +386,6 @@ dependencies {
 
     implementation(libs.coil)
     implementation(libs.coil.network.okhttp)
-    implementation(libs.browser)
 
     implementation(libs.ucrop)
 

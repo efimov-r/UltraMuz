@@ -226,7 +226,7 @@ class App :
                 settings[ProxyUrlKey]?.let {
                     val proxy = Proxy(type, it.toInetSocketAddress())
                     YouTube.proxy = proxy
-                    // Every other connection the app makes (lyrics, scrobbling, Discord, update
+                    // Every other connection the app makes (lyrics, scrobbling, update
                     // checks) asks the system's proxy choice; it gets the same proxy. Not an HTTP
                     // proxy with a password: those connections can't send it and would be refused,
                     // so they go direct as before. SOCKS passwords are sent for every connection.

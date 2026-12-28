@@ -45,7 +45,6 @@ import com.blazify.music.constants.ArtistSongSortDescendingKey
 import com.blazify.music.constants.ArtistSongSortType
 import com.blazify.music.constants.ArtistSongSortTypeKey
 import com.blazify.music.constants.CONTENT_TYPE_HEADER
-import com.blazify.music.constants.HideExplicitKey
 import com.blazify.music.extensions.toMediaItem
 import com.blazify.music.playback.queues.ListQueue
 import com.blazify.music.ui.component.HideOnScrollFAB
@@ -82,7 +81,6 @@ fun ArtistSongsScreen(
             ArtistSongSortDescendingKey,
             true,
         )
-    val hideExplicit by rememberPreference(key = HideExplicitKey, defaultValue = false)
     val artist by viewModel.artist.collectAsStateWithLifecycle()
     val songs by viewModel.songs.collectAsStateWithLifecycle()
     val lazyListState = rememberLazyListState()

@@ -16,9 +16,7 @@
     <string name="mood_and_genres">Razpoloženje in žanri</string>
     <string name="account">Račun</string>
     <string name="quick_picks">Hitri izbori</string>
-    <string name="quick_picks_empty">Poslušajte skladbe in ustvarite hitre izbire</string>
     <string name="forgotten_favorites">Pozabljene priljubljene</string>
-    <string name="your_youtube_playlists">Vaši seznami predvajanja YouTube</string>
     <string name="similar_to">Podobno kot</string>
     <string name="new_release_albums">Novi izdani albumi</string>
     <string name="today">Danes</string>
@@ -26,8 +24,6 @@
     <string name="this_week">Ta teden</string>
     <string name="last_week">Prejšnji teden</string>
     <string name="most_played_songs">Najbolj predvajane skladbe</string>
-    <string name="most_played_artists">Najbolj predvajani izvajalci</string>
-    <string name="most_played_albums">Najbolj predvajani albumi</string>
     <string name="search">Išči</string>
     <string name="search_yt_music">Iskanje v YouTube Music…</string>
     <string name="search_library">Iskanje v knjižnici…</string>
@@ -43,9 +39,7 @@
     <string name="filter_playlists">Seznami predvajanja</string>
     <string name="filter_community_playlists">Skupnostni seznami predvajanja</string>
     <string name="filter_featured_playlists">Izpostavljeni seznami predvajanja</string>
-    <string name="filter_bookmarked">Zaznamovano</string>
     <string name="no_results_found">Ni najdenih rezultatov</string>
-    <string name="library_song_empty">Pesmi iz knjižnice bodo prikazane tukaj</string>
     <string name="library_artist_empty">Izvajalci iz knjižnice bodo prikazani tukaj</string>
     <string name="library_album_empty">Albumi iz knjižnice bodo prikazani tukaj</string>
     <string name="library_playlist_empty">Vaši seznami predvajanja bodo prikazani tukaj</string>
@@ -66,10 +60,8 @@
     <string name="play_next">Predvajaj naslednjo</string>
     <string name="add_to_queue">Dodaj v čakalno vrsto</string>
     <string name="add_to_library">Dodaj v knjižnico</string>
-    <string name="add_all_to_library">Dodaj vse v knjižnico</string>
     <string name="remove_from_library">Odstarni iz knjižnice</string>
     <string name="remove_download_playlist_confirm">Ali res želite odstraniti vse pesmi seznama predvajanja \"%s\" iz shrambe prenesenih pesmi?</string>
-    <string name="remove_all_from_library">Odstrani vse iz knjižnice</string>
     <string name="action_download">Prenesi</string>
     <string name="downloading">Prenašanje</string>
     <string name="remove_download">Odstrani prenos</string>
@@ -83,7 +75,6 @@
     <string name="remove_from_history">Odstrani iz zgodovine</string>
     <string name="remove_from_playlist">Odstrani iz seznama predvajanja</string>
     <string name="remove_from_queue">Odstrani iz čakalne vrste</string>
-    <string name="search_online">Išči na spletu</string>
     <string name="action_sync">Sinhroniziraj</string>
     <string name="advanced">Napredno</string>
     <string name="tempo_and_pitch">Tempo in višina tona</string>
@@ -104,20 +95,12 @@
     <string name="file_size">Velikost datoteke</string>
     <string name="unknown">Neznano</string>
     <string name="copied">Kopirano v odložišče</string>
-    <string name="edit_lyrics">Uredi besedilo</string>
     <string name="search_lyrics">Išči besedilo</string>
     <string name="edit_song">Uredi skladbo</string>
     <string name="song_artists">Izvajalci skladbe</string>
     <string name="song_title">Naslov skladbe</string>
-    <string name="error_song_title_empty">Naslov skladbe ne sme biti prazen</string>
-    <string name="error_song_artist_empty">Izvajalec pesmi ne sme biti prazen</string>
     <string name="save">Shrani</string>
-    <string name="choose_playlist">Izberi seznam predvajanja</string>
     <string name="edit_playlist">Uredi seznam predvajanja</string>
     <string name="create_playlist">Ustvari seznam predvajanja</string>
-    <string name="playlist_name">Ime seznama predvajanja</string>
-    <string name="error_playlist_name_empty">Ime seznama predvajanja ne sme biti prazno</string>
-    <string name="edit_artist">Uredi izvajalca</string>
     <string name="artist_name">Ime izvajalca</string>
-    <string name="error_artist_name_empty">Ime izvajalca ne sme biti prazno</string>
 </resources>

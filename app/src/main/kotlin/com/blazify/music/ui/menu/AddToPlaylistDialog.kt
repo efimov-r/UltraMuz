@@ -32,13 +32,11 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.blazify.innertube.YouTube
-import com.blazify.innertube.utils.parseCookieString
 import com.blazify.music.LocalDatabase
 import com.blazify.music.R
 import com.blazify.music.constants.AddToPlaylistAtTopKey
 import com.blazify.music.constants.AddToPlaylistSortDescendingKey
 import com.blazify.music.constants.AddToPlaylistSortTypeKey
-import com.blazify.music.constants.InnerTubeCookieKey
 import com.blazify.music.constants.ListThumbnailSize
 import com.blazify.music.constants.PlaylistSortType
 import com.blazify.music.db.entities.Playlist
@@ -102,10 +100,6 @@ fun AddToPlaylistDialog(
         false
     )
     val playlists by viewModel.allPlaylists.collectAsStateWithLifecycle()
-    val (innerTubeCookie) = rememberPreference(InnerTubeCookieKey, "")
-    val isLoggedIn = remember(innerTubeCookie) {
-        "SAPISID" in parseCookieString(innerTubeCookie)
-    }
     var showCreatePlaylistDialog by rememberSaveable {
         mutableStateOf(false)
     }

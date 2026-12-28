@@ -32,7 +32,6 @@
     <string name="generating_image">Generating image…</string>
     <string name="please_wait">Please wait</string>
     <string name="cancel">Cancel</string>
-    <string name="enable">Enable</string>
     <string name="share_lyrics">Share lyrics</string>
     <string name="share_as_text">Share as text</string>
     <string name="share_as_image">Share as image</string>
@@ -71,7 +70,6 @@
     <string name="now_playing">Now Playing</string>
 
     <string name="lyrics">Lyrics</string>
-    <string name="more">More</string>
     <string name="close">Close</string>
     <string name="hide_player_thumbnail">Hide player thumbnail</string>
     <string name="hide_player_thumbnail_desc">Replace the album artwork with the app logo in the player</string>
@@ -85,8 +83,6 @@
         <item quantity="other">%d times</item>
     </plurals>
 
-    <string name="seek_forward_dynamic">+%1$d seconds forward</string>
-    <string name="seek_backward_dynamic">-%1$d seconds backward</string>
     <string name="seek_seconds_addup">Progressive seek</string>
     <string name="seek_amount">Seek amount</string>
     <string name="seek_amount_description">How far a double-tap on the artwork, or a turn of the record, jumps: %1$d seconds</string>
@@ -99,8 +95,6 @@
     <string name="player_background_solid">Solid</string>
     <string name="follow_theme">Follow theme</string>
     <string name="gradient">Gradient</string>
-    <string name="new_player_design">New player design</string>
-    <string name="new_mini_player_design">New mini-player design</string>
     <string name="player_background_blur">Blur</string>
     <string name="player_buttons_style">Player button colors</string>
     <string name="default_style">Default</string>
@@ -116,7 +110,6 @@
     <string name="swipe_song_to_remove">Swipe to remove the song from the playlist</string>
     <string name="lyrics_click_change">Change lyrics on tap</string>
     <string name="lyrics_from_provider">Lyrics from %s</string>
-    <string name="lyrics_auto_scroll">Auto-scroll lyrics</string>
     <string name="hide_status_bar_fullscreen">Hide status bar on fullscreen</string>
     <string name="hide_status_bar_fullscreen_desc">Hide the status bar when lyrics fullscreen mode is active</string>
     <string name="show_interval_indicator">Show interval indicator</string>
@@ -124,14 +117,9 @@
     <string name="respect_agent_positioning">Respect agent positioning</string>
     <string name="respect_agent_positioning_desc">Align lyrics based on the agent role (e.g. background vocals)</string>
     <string name="lyrics_glow_effect">Enable glowing lyrics effect</string>
-    <string name="lyrics_glow_effect_desc">Adds a glowing animation and bounce effect to the active lyric line</string>
     <string name="lyrics_animation_style">Lyrics animation style</string>
-    <string name="lyrics_animation_none">None</string>
     <string name="lyrics_animation_fade">Fade</string>
-    <string name="lyrics_animation_glow">Glow</string>
-    <string name="lyrics_animation_slide">Slide</string>
     <string name="lyrics_animation_karaoke">Karaoke</string>
-    <string name="lyrics_animation_apple">Apple Music Style</string>
     <string name="lyrics_text_size">Lyrics text size</string>
     <string name="lyrics_line_spacing">Lyrics line spacing</string>
     <string name="enable_lrclib_desc">Community-driven synchronized lyrics database</string>
@@ -148,7 +136,6 @@
     <string name="auto_scroll">Re-sync</string>
     <string name="slim">Slim</string>
     <string name="slider_style_capsule">Capsule</string>
-    <string name="palette_custom">Custom</string>
     <string name="audio_output">Audio output</string>
     <string name="audio_output_desc">Choose speaker, headphones or a Bluetooth device</string>
     <string name="output_phone_speaker">Phone speaker</string>
@@ -233,20 +220,13 @@
     <!-- General -->
     <string name="general">General</string>
     <string name="proxy">Proxy</string>
-    <string name="default_lib_chips">Change default library chip</string>
     <string name="set_quick_picks">Set quick picks</string>
     <string name="last_song_listened">Based on the last song you listened to</string>
     <string name="app_language">App language</string>
     <string name="lyrics_provider_priority">Lyrics provider priority</string>
     <string name="lyrics_provider_priority_desc">Drag to reorder providers by preference. Higher position means higher priority</string>
-    <string name="experimental_lyrics">Experimental lyrics</string>
-    <string name="experimental_lyrics_desc">Enable the new experimental lyrics component with enhanced animations and performance</string>
-    <string name="experimental_lyrics_beta_title">Experimental feature</string>
-    <string name="experimental_lyrics_beta_message">The new lyrics component is currently in development and may contain bugs. Are you sure you want to enable it?</string>
-    <string name="config_proxy">Configure proxy</string>
     <string name="proxy_username">Proxy username</string>
     <string name="proxy_password">Proxy password</string>
-    <string name="enable_authentication">Enable authentication</string>
 
 
     <string name="auto_radio_queue">Auto radio queue</string>
@@ -295,10 +275,7 @@
     <string name="sponsorblock_outro">Outros and credits</string>
     <string name="import_action">Import</string>
     <string name="open_playlist">Open playlist</string>
-    <string name="import_spotify_link">Spotify playlist link</string>
-    <string name="import_spotify_hint">Open the playlist in Spotify, tap Share, then Copy link. The playlist has to be public.</string>
     <string name="import_spotify_reading">Reading the playlist…</string>
-    <string name="import_spotify_progress">Looking for song %1$d of %2$d…</string>
     <string name="import_spotify_done">Found %1$d of %2$d songs.</string>
     <string name="import_spotify_missing">Not found: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify only shares the first 100 songs of a playlist, so anything after that was not imported.</string>
@@ -332,7 +309,6 @@
     <string name="release_notes">Release notes</string>
     <string name="changelog">Changelog</string>
     <string name="changelog_empty">No changelogs available</string>
-    <string name="github_releases_url">https://github.com/rajendra7169/blazify/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">View on GitHub</string>
 
@@ -341,25 +317,11 @@
 <string name="all_genres">All genres</string>
     <string name="fewer_genres">Fewer genres</string>
     <string name="developer_heading">Know about the developer</string>
-    <string name="developer_name" translatable="false">Rajendra Pandey</string>
-    <string name="developer_role">Builds Blazify, from Kathmandu</string>
-    <string name="developer_role_short">Developer, Kathmandu</string>
-    <string name="developer_star">Star</string>
     <string name="update_check_idle">Tap to check</string>
     <string name="update_check_running">Checking\u2026</string>
     <string name="update_check_latest">You have the newest version</string>
     <string name="update_check_available">%1$s is out. Tap to get it</string>
     <string name="update_check_failed">Could not check. Tap to try again</string>
-    <string name="developer_bio">I build Blazify on my own, in the open. It began because I wanted a music player that looked the way I thought one should, and people kept asking me for a copy. What goes into each version is mostly what people tell me is broken or missing.</string>
-    <string name="developer_website">Website</string>
-    <string name="developer_github">GitHub</string>
-    <string name="developer_more_apps">More apps by me</string>
-    <string name="developer_app_blazix">Videos with no ads, offline and in a popup</string>
-    <string name="developer_app_blazbuds">Control your wireless earbuds</string>
-    <string name="developer_app_fitevo">Fitness, food and workouts with AI</string>
-    <string name="developer_website_url" translatable="false">https://rajendrapandey.info.np</string>
-    <string name="developer_github_url" translatable="false">https://github.com/rajendra7169</string>
-    <string name="blazify_repo_url" translatable="false">https://github.com/rajendra7169/blazify</string>
     <string name="current_version">Current version</string>
     <string name="version_format">Version: %s</string>
     <string name="update_settings">Update settings</string>
@@ -392,8 +354,6 @@
     </plurals>
 
     <!-- Sleep timer -->
-    <string name="set_as_default">Set as default</string>
-    <string name="sleep_timer_default_set">Sleep timer default set to %d minutes</string>
     <string name="sleep_timer_stop_music_after">Stop music after</string>
     <string name="sleep_timer_start">START</string>
     <string name="sleep_timer_reset">RESET</string>
@@ -433,7 +393,6 @@
         <item quantity="other">%d songs</item>
     </plurals>
     <string name="alarm_selected">Selected</string>
-    <string name="alarm_playlist_helper">Choose which playlist the alarm will play</string>
     <string name="alarm_add">Add alarm</string>
     <string name="alarm_empty">No alarms yet. Add one to start scheduled playback</string>
     <string name="alarm_disabled">Disabled</string>
@@ -447,7 +406,6 @@
     <string name="alarm_delete">Delete alarm</string>
     <string name="alarm_duplicate_time_warning">Another alarm already exists at this time. If both trigger simultaneously, only one may play</string>
     <string name="alarm_random_song">Play a random song from the playlist</string>
-    <string name="alarm_next_trigger">Next trigger</string>
     <string name="alarm_not_scheduled">Not scheduled</string>
     <string name="alarm_exact_permission_title">Allow exact alarms</string>
     <string name="alarm_exact_permission_desc">Grants permission for precise alarm timing, improving reliability when the app is in the background</string>
@@ -466,28 +424,10 @@
     <string name="crossfade_duration">Crossfade duration</string>
     <string name="crossfade_gapless">Disable for gapless albums</string>
     <string name="crossfade_gapless_desc">Skip crossfade for albums designed to play without gaps</string>
-    <string name="crossfade_beta_title">Beta feature!</string>
-    <string name="crossfade_beta_message">Crossfade is a new feature and may have bugs. If you experience any issues, please report them.\n\nNOTE: This feature disables audio offload due to technical limitations</string>
 
     <!-- Romanization Settings -->
-    <string name="lyrics_romanization_cyrillic">Cyrillic</string>
     <string name="lyrics_romanize_title">Romanization</string>
-    <string name="lyrics_romanization">Lyrics romanization</string>
-    <string name="lyrics_romanize_japanese">Romanize Japanese lyrics</string>
-    <string name="lyrics_romanize_korean">Romanize Korean lyrics</string>
-    <string name="lyrics_romanize_chinese">Romanize Chinese lyrics</string>
-    <string name="lyrics_romanize_hindi">Romanize Hindi lyrics</string>
-    <string name="lyrics_romanize_punjabi">Romanize Punjabi lyrics</string>
-    <string name="lyrics_romanize_russian">Romanize Russian lyrics</string>
-    <string name="lyrics_romanize_ukrainian">Romanize Ukrainian lyrics</string>
-    <string name="lyrics_romanize_belarusian">Romanize Belarusian lyrics</string>
-    <string name="lyrics_romanize_kyrgyz">Romanize Kyrgyz lyrics</string>
-    <string name="lyrics_romanize_serbian">Romanize Serbian lyrics</string>
-    <string name="lyrics_romanize_bulgarian">Romanize Bulgarian lyrics</string>
     <string name="line_by_line_option_title">Detect language line-by-line</string>
-    <string name="line_by_line_option_desc">Cyrillic script will be detected line-by-line rather than across the entire song</string>
-    <string name="line_by_line_dialog_title">Are you sure?</string>
-    <string name="line_by_line_dialog_desc">This is a hit-or-miss experimental feature.\n\nBy default, the language is detected from the entire song. With this option on, it will be detected line-by-line instead. This allows multi-language songs to work, BUT the detected language may not always be correct. For example, a Ukrainian line without any Ukrainian-specific characters might be romanized as Russian.\n\nIf you are not experiencing any issues, it is recommended to keep this option off</string>
     <string name="romanize_current_track">Romanize current track</string>
 
     <!-- Lyrics Offset Settings -->
@@ -496,17 +436,9 @@
     <!-- Lyrics search dialog -->
     <string name="lyrics_search_google">Google</string>
     <string name="lyrics_find_all_sources">Find in all sources</string>
-    <string name="lyrics_language">Language</string>
     <string name="lyrics_sources">Sources</string>
     <string name="lyrics_choose_source">Choose lyrics</string>
     <string name="lyrics_choose_source_desc">Pick a source or language for this song</string>
-
-    <!-- Material 3 Settings Sections -->
-    <string name="settings_section_ui">Interface</string>
-    <string name="settings_section_privacy">Privacy &amp; Security</string>
-    <string name="settings_section_player_content">Player &amp; Content</string>
-    <string name="settings_section_storage">Storage &amp; Data</string>
-    <string name="settings_section_system">System &amp; About</string>
 
     <!-- Home header -->
     <string name="home_greeting_morning">Good\nMorning 🌅</string>
@@ -530,7 +462,6 @@
     <string name="update_channel_name">App updates</string>
     <string name="update_channel_desc">Notifications about new app versions</string>
     <!-- Downloading and installing an update -->
-    <string name="update_new_version">Blazify %s is available</string>
     <string name="update_download">Download</string>
     <string name="update_downloading">Downloading… %1$d%%</string>
     <string name="update_downloading_indeterminate">Downloading…</string>
@@ -566,7 +497,6 @@
     <string name="google_cast">Google Cast</string>
     <string name="google_cast_description">Cast audio to Chromecast and other Cast-enabled devices</string>
 
-    <string name="lyrics_romanize_macedonian">Romanize Macedonian lyrics</string>
     <string name="lyrics_romanize_as_main">Show romanized lyrics as main</string>
 
     <string name="integrations">Integrations</string>
@@ -624,21 +554,11 @@
     <string name="advanced_desc">Adjust the song\'s tempo and pitch</string>
     <string name="equalizer_desc">Open the audio equalizer</string>
     <string name="mini_player">Mini-player</string>
-    <string name="pure_black_mini_player">Pure black mini-player</string>
-    <string name="mini_player_background_style">Mini-player background style</string>
-    <string name="transparent">Transparent</string>
-    <string name="mini_player_background_not_available">Unavailable when the new mini-player design is disabled</string>
     <string name="cache_size_warning_title">Hold on!</string>
     <string name="cache_size_warning_message">The limit you\'ve chosen (%1$s) is smaller than what the app is currently using. Continuing may cause some cached %2$s to be removed. Proceed anyway?</string>
     <string name="cache_size_warning_confirm">Continue</string>
 
-    <string name="lyrics_animation_style_title">Word-by-word animation style</string>
     <string name="none">None</string>
-    <string name="fade">Fade</string>
-    <string name="glow">Glow</string>
-    <string name="slide">Slide</string>
-    <string name="karaoke">Karaoke</string>
-    <string name="apple_music_style">Apple Music</string>
     <string name="album_art_for">Album art for %s</string>
     <string name="wrapped_total_albums_title">You\'ve listened to</string>
     <string name="wrapped_total_albums_subtitle">unique albums!</string>
@@ -664,9 +584,6 @@
     <string name="wrapped_intro_title">BLAZIFY</string>
     <string name="wrapped_intro_subtitle">it\'s time to see what you\'ve been listening to all this year…</string>
     <string name="wrapped_intro_button">let\'s go!</string>
-    <string name="wrapped_logo_content_description">Blazify Logo</string>
-    <string name="wrapped_year">2025</string>
-    <string name="wrapped_ready_title">YOUR WRAPPED IS READY!</string>
     <string name="wrapped_ready_subtitle">Time to see what you loved all this year…</string>
     <string name="wrapped_card_minutes">%1$s minutes</string>
     <string name="wrapped_card_top_artist">%1$s on top</string>
@@ -683,10 +600,6 @@
     <string name="wrapped_playlist_saved">Playlist saved</string>
 
     <!-- Equalizer UI -->
-    <plurals name="profiles_count">
-        <item quantity="one">%d profile</item>
-        <item quantity="other">%d profiles</item>
-    </plurals>
     <string name="equalizer_header">Equalizer</string>
     <string name="no_profiles">No equalizer profiles</string>
     <string name="import_profile">Import profile</string>
@@ -697,7 +610,6 @@
     <string name="eq_download_db">Download AutoEQ database (17 MB)</string>
     <string name="eq_downloading">Downloading…</string>
     <string name="import_from_file">Import from file</string>
-    <string name="add_profile">Add profile</string>
     <plurals name="band_count">
         <item quantity="one">%d band</item>
         <item quantity="other">%d bands</item>
@@ -727,7 +639,6 @@
     <string name="plays">plays</string>
     <string name="casting_to">Casting to %s</string>
     <string name="progress_percent">Progress %s%%</string>
-    <string name="listening_to_blazify">Listening to Blazify</string>
     <string name="open">Open</string>
     <string name="failed_to_create_image">Failed to create image: %s</string>
     <string name="copied_title">Title copied</string>
@@ -844,8 +755,6 @@
     <string name="reject">Reject</string>
     <string name="clear">Clear</string>
     <string name="copy">Copy</string>
-    <string name="copy_all_lyrics">Copy all lyrics</string>
-    <string name="change">Change</string>
     <string name="copied_to_clipboard">Copied to clipboard</string>
     <string name="copy_details">Copy details</string>
     <string name="add_to_playlist_top">Add new songs to the top of playlists</string>
@@ -861,7 +770,6 @@
     <string name="you_label">You</string>
     <string name="connected_users">Connected users</string>
     <string name="enter_username">Enter a username</string>
-    <string name="enter_room_code">Enter a room code</string>
     <string name="listen_together_settings_desc">Configure server, username, and more</string>
     <string name="error_username_empty">A username is required</string>
     <string name="resync">Re-sync</string>
@@ -931,7 +839,6 @@
     <string name="ai_error_no_lyrics">No lyrics to translate</string>
     <string name="ai_error_lyrics_empty">Lyrics are empty</string>
     <string name="ai_error_language_required">A target language is required</string>
-    <string name="ai_error_unexpected">Unexpected translation result</string>
     <string name="ai_error_unknown">An unknown error occurred</string>
     <string name="ai_error_translation_failed">Translation failed</string>
     <string name="ai_provider_help">Get API keys</string>
@@ -948,8 +855,6 @@
     <string name="ai_deepl_formality_more">More formal</string>
     <string name="ai_deepl_formality_less">Less formal</string>
     <string name="ai_system_prompt">System prompt</string>
-    <string name="ai_system_prompt_desc">Custom instructions sent to the AI model. Leave empty to use the default prompt</string>
-    <string name="ai_system_prompt_placeholder">Use {lineCount} as a placeholder for the number of lines to translate</string>
     <string name="ai_system_prompt_default">Default</string>
     <string name="ai_system_prompt_reset">Reset to default</string>
 
@@ -997,14 +902,11 @@
     <string name="enable_high_refresh_rate_desc">Forces the display to run at its highest supported refresh rate (e.g. 120Hz)</string>
     <string name="enable_landscape_scaling">Landscape Scaling</string>
     <string name="enable_landscape_scaling_desc">Scale UI in landscape mode for larger screens</string>
-    <string name="dynamic_theme">Dynamic Theme</string>
 
     <!-- Music Recognition -->
     <string name="recognize_music">Recognize music</string>
     <string name="tap_to_recognize">Tap to recognize</string>
     <string name="listening">Listening…</string>
-    <string name="processing">Processing…</string>
-    <string name="no_match_found">No match found</string>
     <string name="song_not_found">Song not found</string>
     <string name="song_not_found_hint">Hold your phone closer to the music, wait for a part with singing or a clear tune, and try again.</string>
     <string name="finding_the_song">Finding the song…</string>
@@ -1040,8 +942,6 @@
 
     <string name="discord_connect_description">Sign in with Discord to share what you\'re listening to</string>
     <string name="discord_information_warning">Blazify uses Discord\'s public OAuth2 and Gateway APIs to share what you\'re listening to. Authorization happens through a local browser session that closes itself after capturing the code, and nothing is sent to third-party servers. Your token is stored on this device in encrypted preferences and is never shared. Blazify connects directly to wss://gateway.discord.gg to publish your activity, and only requests the minimum scope required (sdk.social_layer_presence).</string>
-    <string name="discord_status_connecting">Connecting to Discord…</string>
-    <string name="discord_status_reconnecting">Reconnecting to Discord…</string>
     <string name="discord_status_connected">Connected</string>
     <string name="discord_status_authorizing">Authorizing…</string>
     <string name="discord_status_authorized">Authorized</string>
@@ -1077,10 +977,6 @@
     <string name="discord_status_online">Online</string>
     <string name="discord_status_idle">Idle</string>
     <string name="discord_status_dnd">Do Not Disturb</string>
-    <string name="discord_placeholders">Available placeholders</string>
-    <string name="discord_placeholder_song">Song name</string>
-    <string name="discord_placeholder_artist">Artist name</string>
-    <string name="discord_placeholder_album">Album name</string>
     <string name="speed_dial">Speed dial</string>
     <string name="pin_to_speed_dial">Pin to speed dial</string>
     <string name="unpin_from_speed_dial">Unpin from speed dial</string>
@@ -1104,7 +1000,6 @@
     <string name="artist_unblocked">%1$s can come up again</string>
     <string name="blocked_artists">Blocked artists</string>
     <string name="blocked_artists_desc">Artists you asked not to hear</string>
-    <string name="jump_to_playing">Jump to playing</string>
     <string name="share_playlist">Share playlist</string>
     <string name="share_playlist_ways">A link or a square to point a camera at</string>
     <string name="share_playlist_hint">Anyone with Blazify can open this and keep the playlist. The songs travel in the link itself, not through any website.</string>
@@ -1141,27 +1036,6 @@
     <string name="logout_keep">Keep</string>
     <string name="logout_clear">Clear</string>
 
-    <!-- Credits / About Screen -->
-    <string name="credits_lead_developer">Lead developer</string>
-    <string name="credits_collaborator">Collaborator</string>
-    <string name="credits_collaborators_section">Collaborators</string>
-    <string name="credits_license_name">GNU General Public License v3.0</string>
-    <string name="credits_license_desc">Free, open-source software. You may use, study, share, and improve it</string>
-    <string name="credits_discord">Discord server</string>
-    <string name="credits_telegram">Telegram channel</string>
-    <string name="credits_website">Website</string>
-    <string name="credits_instagram">Instagram</string>
-    <string name="credits_github">GitHub</string>
-    <string name="credits_view_repo">View repository</string>
-    <string name="app_version_info">%1$s • %2$s</string>
-    <string name="like_what_i_do">Like what I do?</string>
-    <string name="buy_mo_a_coffee">Buy me a coffee!</string>
-    <string name="community_and_info">Community &amp; Info</string>
-    <string name="blazify">BLAZIFY</string>
-    <string name="wanna_play_favorite_song">Want to play their favorite song?</string>
-    <string name="yeah">Yeah!</string>
-    <string name="stands_with_palestine">This project stands with Palestine 🇵🇸</string>
-
     <!-- Podcasts -->
     <string name="filter_podcasts">Podcasts</string>
     <string name="view_podcast">View podcast</string>
@@ -1182,13 +1056,6 @@
     <string name="filter_profiles">Profiles</string>
     <string name="filter_channels">Channels</string>
     <string name="auto_playlist">Auto playlist</string>
-    <string name="downloaded_episodes">Downloaded episodes</string>
-    <string name="no_subscribed_channels">No subscribed channels</string>
-    <string name="no_downloaded_episodes">No downloaded episodes</string>
-    <plurals name="n_channel">
-        <item quantity="one">%d channel</item>
-        <item quantity="other">%d channels</item>
-    </plurals>
 
     <!-- Restore confirmation dialog -->
     <string name="restore_confirm_title">Restore backup?</string>
@@ -1225,9 +1092,7 @@
     <string name="android_auto_youtube_playlists">Show YouTube suggested playlists</string>
     <string name="android_auto_youtube_playlists_desc">Show YouTube Music recommended playlists in the playlists section while browsing with Android Auto</string>
     <string name="android_auto_target_playlist">Quick-add destination</string>
-    <string name="android_auto_target_playlist_desc">Choose the playlist where songs are saved when using the quick-add button in Android Auto</string>
     <string name="android_auto_target_playlist_auto">Not set</string>
-    <string name="added_to_playlist">Added to playlist</string>
     <string name="android_auto_target_playlist_not_set">No playlist selected. Choose one in Android Auto settings</string>
 
     <!-- Stats time transfer -->
@@ -1246,7 +1111,6 @@
     <!-- Accessibility -->
     <string name="back">Back</string>
     <string name="clear_search">Clear search</string>
-    <string name="close_chip">Close</string>
     <string name="switch_to_list_view">Switch to list view</string>
     <string name="switch_to_grid_view">Switch to grid view</string>
     <string name="more_options">More options</string>
@@ -1266,27 +1130,6 @@
     <string name="not_applicable">N/A</string>
 
     <!-- Stream sources -->
-    <string name="enable_dynamic_icon">Dynamic icon colors</string>
-    <string name="enable_dynamic_icon_desc">Use dynamic theme colors for the app icon. When disabled, the icon uses solid colors.</string>
-    <string name="stream_sources">Stream sources</string>
-    <string name="stream_source_order">Stream order</string>
-    <string name="stream_source_web_clients">Web clients</string>
-    <string name="stream_source_native_clients">Native clients</string>
-    <string name="stream_source_creator_clients">Creator clients</string>
-    <string name="stream_source_web_remix">WEB_REMIX</string>
-    <string name="stream_source_web_remix_desc">Primary client. Authenticated; covers most tracks.</string>
-    <string name="stream_source_tvhtml5">TVHTML5</string>
-    <string name="stream_source_tvhtml5_desc">TV client. Reliable fallback.</string>
-    <string name="stream_source_visionos">visionOS</string>
-    <string name="stream_source_visionos_desc">Apple Vision. No throttle gate; very reliable.</string>
-    <string name="stream_source_android_vr">Android VR</string>
-    <string name="stream_source_android_vr_desc">Android VR clients (all versions).</string>
-    <string name="stream_source_ios">iOS / iPadOS</string>
-    <string name="stream_source_ios_desc">Apple iOS and iPadOS clients. Off by default; throttle-gated past ~1 MiB.</string>
-    <string name="stream_source_web_creator">WEB_CREATOR</string>
-    <string name="stream_source_web_creator_desc">Creator web client.</string>
-    <string name="stream_source_android_creator">ANDROID_CREATOR</string>
-    <string name="stream_source_android_creator_desc">Android creator client. Off by default; needs DroidGuard.</string>
     <string name="recent_searches">Recent Searches</string>
     <!-- Yours tab -->
     <string name="yours">Yours</string>
@@ -1299,14 +1142,8 @@
     <string name="see_more">See More</string>
     <string name="favorites">Favorites</string>
     <string name="downloads">Downloads</string>
-    <string name="no_recently_played">No recently played songs yet.</string>
-    <string name="no_recommendations">No recommendations yet.</string>
     <!-- About page -->
     <string name="about_developer_role">Developer</string>
-    <string name="about_me_body">I\'m Rajendra Pandey, an independent app developer from Nepal who loves turning ideas into polished, everyday experiences. Blazify is my take on music streaming: fast, beautiful and personal, crafted from the ground up with Kotlin and Jetpack Compose. I care about the little details that make an app feel effortless, and I\'m always tinkering to make it better. Thanks for being here and letting my work be part of your day.</string>
-    <string name="buy_me_a_coffee">Buy me a coffee</string>
-    <string name="coffee_dialog_subtitle">Scan the code to support Blazify</string>
-    <string name="made_with_love">Made with ❤️ by Rajendra Pandey</string>
     <string name="about_open_source">Free and open source under GPL-3.0</string>
     <string name="arrange">Arrange</string>
     <!-- Library redesign -->
@@ -1377,7 +1214,6 @@
     <string name="local_music_kb">%1$d KB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">Edit details</string>
-    <string name="edit_tags_desc">Change the title, artist or album shown in Blazify</string>
     <string name="edit_tags_title">Title</string>
     <string name="edit_tags_artist">Artist</string>
     <string name="edit_tags_album">Album</string>
@@ -1386,15 +1222,7 @@
     <string name="edit_tags_note">Shown in Blazify only. The file itself is left alone, so other apps still see its original tags.</string>
     <string name="local_music_permission">Blazify needs permission to read audio files</string>
     <string name="blaze_greeting_default_name">Music Lover</string>
-    <string name="star_on_github">Star Blazify on GitHub</string>
-    <string name="star_prompt_title">Getting on with Blazify?</string>
-    <string name="star_prompt_body">It is made by one person and given away, with no ads and nothing tracked. A star on GitHub is most of how anyone else finds it.</string>
     <string name="star_prompt_yes">Star it</string>
-    <string name="star_prompt_later">Later</string>
-    <string name="star_prompt_never">No thanks</string>
-    <string name="social_website">Website</string>
-    <string name="social_github">GitHub</string>
-    <string name="social_instagram">Instagram</string>
     <string name="settings_group_connections">Connections</string>
     <string name="hint_integrations">Discord Rich Presence, Last.fm scrobbling</string>
     <string name="downloading_tap_to_stop">Downloading… tap to stop</string>
@@ -1404,9 +1232,6 @@
     <string name="keep_downloading">Keep downloading</string>
     <string name="removed_song_from_queue">Removed \"%s\" from the queue</string>
     <string name="hint_together_settings">Blaze Together sync and room settings</string>
-    <string name="guest">Guest</string>
-    <string name="manage_account">Manage your account</string>
-    <string name="tap_to_sign_in">Tap to sign in</string>
     <string name="quick_theme_auto">Auto</string>
     <string name="quick_theme_dark">Dark</string>
     <string name="quick_theme_light">Light</string>
@@ -1435,7 +1260,6 @@
     <string name="lyrics_display_group">Display</string>
     <string name="hint_lyrics_home">Sources, sync, translation, display</string>
     <string name="hint_player">Quality, crossfade, sleep timer, queue</string>
-    <string name="hint_stream">Where audio is fetched from</string>
     <string name="hint_content">Region, explicit, video songs</string>
     <string name="hint_lyrics">Lyric sources and auto-translate</string>
     <string name="hint_android_auto">In-car layout</string>
@@ -1448,7 +1272,6 @@
     <string name="hint_updater">Check for updates</string>
     <!-- Player designs -->
     <string name="player_theme">Player theme</string>
-    <string name="player_theme_desc">Choose a player layout</string>
     <string name="apply">Apply</string>
     <string name="using">Using</string>
     <string name="player_design_classic">Classic</string>
@@ -1462,7 +1285,6 @@
     <string name="video_on_mobile_desc">Videos use far more data than artwork, so the artwork is showing instead. The song keeps playing either way.</string>
     <string name="video_on_mobile_switch">Play videos on mobile data</string>
     <string name="video_on_mobile_switch_desc">In the Video Art player. Videos use far more data than artwork</string>
-    <string name="show_lyrics">Show Lyrics</string>
 
     <!-- Mini-player design picker -->
     <string name="mini_player_design">Mini-player design</string>
@@ -1474,11 +1296,8 @@
 
     <!-- Toggle descriptions (what each does) -->
     <string name="enable_dynamic_theme_desc">Colour the app from the album art of the song that\'s playing</string>
-    <string name="new_player_design_desc">Use the redesigned full-screen player</string>
     <string name="enable_swipe_thumbnail_desc">Swipe the mini-player artwork to change songs</string>
-    <string name="slim_navbar_desc">Use a thinner bottom navigation bar</string>
     <string name="lyrics_click_change_desc">Tap a lyric line to jump to that moment</string>
-    <string name="lyrics_auto_scroll_desc">Scroll lyrics automatically as the song plays</string>
     <string name="swipe_song_to_add_desc">Swipe a song to add it to the queue</string>
     <string name="swipe_song_to_remove_desc">Swipe a song to remove it from the queue</string>
     <string name="show_liked_playlist_desc">Show the Liked Songs auto-playlist in your library</string>
@@ -1746,7 +1565,6 @@
 
     <!-- Year in Music video (Wrapped share) -->
     <string name="year_video_make">Make my year video</string>
-    <string name="wrapped_share_video">Share your year video</string>
     <string name="year_video_title">Your year as a video</string>
     <string name="year_video_ready">Ready</string>
     <string name="year_video_intro">30 seconds of your top five songs, with their real sound and lyrics. Pick a look.</string>
@@ -1755,12 +1573,9 @@
     <string name="year_video_theme_paper">Paper</string>
     <string name="year_video_create">Make video</string>
     <string name="year_video_getting_ready">Getting your songs ready…</string>
-    <string name="year_video_fetching">Fetching the songs</string>
-    <string name="year_video_drawing">Drawing your video</string>
     <string name="year_video_keep_open">Keep Blazify open until it\'s done.</string>
     <string name="lyric_video_share">Share as video</string>
     <string name="lyric_video_title">Lyrics as a video</string>
-    <string name="lyric_video_eyebrow">Lyrics</string>
     <string name="lyric_video_meta">%1$s · %2$d s</string>
     <string name="lyric_video_look_cover">Cover</string>
     <string name="lyric_video_look_poster">Poster</string>
@@ -1774,8 +1589,6 @@
     <string name="lyric_video_look_custom">Your style</string>
     <string name="lyric_video_look_photos">Photos</string>
     <string name="lyric_photos_even_hint">Add up to %d. Each one gets an equal share of the video, with just the words on top.</string>
-    <string name="lyric_video_text_style">Text animation</string>
-    <string name="lyric_video_photos">Your photos</string>
     <string name="lyric_video_photos_hint">Add up to %d. They change on the song\'s beat.</string>
     <string name="lyric_video_photos_add">Add photos</string>
     <string name="lyric_video_photo_remove">Remove photo</string>
@@ -1894,8 +1707,6 @@
     <string name="year_video_some_silent">%d of the songs couldn\'t be fetched, so their part is silent.</string>
     <string name="year_video_need_five">Play at least five different songs this year to make a video.</string>
     <string name="year_video_try_again">Try again</string>
-    <string name="wrapped_share_card">Share this card</string>
-    <string name="wrapped_share_card_failed">Couldn\'t share this card</string>
 
     <!-- Words inside the Year in Music video -->
     <string name="yv_your_year">Your %1$d</string>

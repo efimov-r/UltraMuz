@@ -2,9 +2,7 @@ package com.blazify.lastfm
 
 import com.blazify.lastfm.models.Authentication
 import com.blazify.lastfm.models.LastFmError
-import com.blazify.lastfm.models.TokenResponse
 import io.ktor.client.HttpClient
-import io.ktor.client.call.body
 import io.ktor.client.engine.okhttp.OkHttp
 import io.ktor.client.plugins.contentnegotiation.ContentNegotiation
 import io.ktor.client.plugins.defaultRequest
@@ -64,32 +62,6 @@ object LastFM {
             append("api_sig", apiSig)
             append("format", format)
         }))
-    }
-
-    // OAuth methods (kept for backward compatibility)
-    suspend fun getToken() = runCatching {
-        client.post {
-            lastfmParams(
-                method = "auth.getToken",
-                apiKey = API_KEY,
-                secret = SECRET
-            )
-        }.body<TokenResponse>()
-    }
-
-    suspend fun getSession(token: String) = runCatching {
-        client.post {
-            lastfmParams(
-                method = "auth.getSession",
-                apiKey = API_KEY,
-                secret = SECRET,
-                extra = mapOf("token" to token)
-            )
-        }.body<Authentication>()
-    }
-
-    fun getAuthUrl(token: String): String {
-        return "https://www.last.fm/api/auth/?api_key=$API_KEY&token=$token"
     }
 
     // Mobile session authentication

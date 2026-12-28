@@ -105,7 +105,6 @@ sealed class WrappedScreenType {
 
 @Composable
 fun WrappedScreen(startWithVideo: Boolean = false) {
-    val navController = LocalNavController.current
     val context = LocalContext.current
     val manager = remember { provideWrappedManager(context) }
 
@@ -199,7 +198,6 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
     val pagerState = rememberPagerState(pageCount = { screens.size })
     var showVideo by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
     androidx.compose.runtime.SideEffect { videoUp.value = showVideo }
-    val context = LocalContext.current
     val isMuted by audioService.isMuted.collectAsStateWithLifecycle()
     val messagePair =
         rememberSaveable(state.totalMinutes, saver = messagePairSaver) {

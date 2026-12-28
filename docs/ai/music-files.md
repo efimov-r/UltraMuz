@@ -50,7 +50,7 @@
 | просьба о звезде | `StarPrompt` | сделано 2026-12-28: осталась, ведёт на репозиторий форка |
 | имя в запросах к сервисам | `OpenRouterService`, `OpenRouterStreamingService`, `LastFM.kt` (`lastfm/`), `Paxsenix.kt` (`paxsenix/`) | решил пользователь 2026-12-28: пока не менять, остаётся Blazify |
 | «О приложении» и блок в аккаунте | `ProjectLinks` | сделано 2026-12-28: ник и репозиторий форка, под ними Blazify с автором и его репозиторием, лицензия. Фото, кофе и другие приложения автора убраны |
-| ссылка на релизы | `ChangelogScreen` | сделано 2026-12-28: `PROJECT_URL/releases`. Строка `github_releases_url` в файлах автора осталась, но не используется |
+| ссылка на релизы | `ChangelogScreen` | сделано 2026-12-28: `PROJECT_URL/releases` |
 | ссылки на плейлист и приглашения | `PlaylistLink`, `PlayerMenu`, `ListenTogetherScreen`, host в manifest | страницы лежат на сайте автора: оставить или убрать вместе с функцией |
 | Discord | `DISCORD_APP_ID`, `DiscordDefaults`, схема `blazifydiscord` | приложение Discord принадлежит автору: оставить, завести своё или убрать |
 | сервер Blaze Together | `ListenTogetherServers` | сервер автора: оставить или убрать вместе с функцией |
@@ -58,12 +58,11 @@
 
 **Два приложения рядом:** ссылки YouTube и схемы `blazify://`, `blazifydiscord://` откроют оба, Android спросит, какое выбрать. Свои схемы нужны, только если функции остаются.
 
-**Имя в текстах** подменяет сборка, файлы строк остаются как у автора и вливаются без конфликтов: задача `RenameAppInTextsTask` в `app/build.gradle.kts` ([decisions.md](decisions.md)). В коде имя вписано прямо: шапка Главной, отчёты, итоги года, подпись на видео и карточках, папки `Movies/UltraMuz`, `Pictures/UltraMuz` и `Documents/UltraMuzExports`, клиент ListenBrainz. Его проверяют тесты `PlaybackErrorReportTest`, `WrappedConstantsTest` и `ListenBrainzTest`.
+**Имя в текстах** подменяет сборка, в файлах строк остаётся текст автора: задача `RenameAppInTextsTask` в `app/build.gradle.kts` ([decisions.md](decisions.md)). Из этих файлов удалены только строки без обращений. В коде имя вписано прямо: шапка Главной, отчёты, итоги года, подпись на видео и карточках, папки `Movies/UltraMuz`, `Pictures/UltraMuz` и `Documents/UltraMuzExports`, клиент ListenBrainz. Его проверяют тесты `PlaybackErrorReportTest`, `WrappedConstantsTest` и `ListenBrainzTest`.
 
 **Свои строки** — в `ultramuz_strings.xml`, а не в файлах автора. Имя в них сборка не подменяет, поэтому Blazify там остаётся Blazify. Перевод пока есть только русский, в остальных языках они на английском.
 
 **Где пока Blazify:**
-- рассказ автора о себе и кофе: приложение их больше не показывает, но строки остались в его файлах, поэтому они в списке `aboutBlazify` в `app/build.gradle.kts`;
 - сервер Blaze Together, кнопка «Visit Blazify» в Discord со ссылкой на его репозиторий (решим вместе с Discord), имя в запросах к OpenRouter, Last.fm и Paxsenix.
 
 ### Что убрать

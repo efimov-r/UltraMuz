@@ -71,7 +71,6 @@ import coil3.request.ImageRequest
 import com.blazify.music.ui.utils.resize
 import com.blazify.innertube.models.PodcastItem
 import timber.log.Timber
-import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.db.entities.PodcastEntity
 import com.blazify.music.LocalPlayerConnection
@@ -96,7 +95,6 @@ fun OnlinePodcastScreen(
     val menuState = LocalMenuState.current
     val haptic = LocalHapticFeedback.current
     val playerConnection = LocalPlayerConnection.current ?: return
-    val database = LocalDatabase.current
 
     val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
@@ -169,7 +167,6 @@ fun OnlinePodcastScreen(
                 podcast?.let { podcastItem ->
                     if (!isSearching) {
                         item(key = "podcast_header") {
-                            val context = LocalContext.current
                             PodcastHeader(
                                 podcast = podcastItem,
                                 episodeCount = episodes.size,

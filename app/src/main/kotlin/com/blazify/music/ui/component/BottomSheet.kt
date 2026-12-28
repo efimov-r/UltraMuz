@@ -69,8 +69,6 @@ fun BottomSheet(
     collapseOnBack: Boolean = true,
     content: @Composable BoxScope.() -> Unit,
 ) {
-    val density = LocalDensity.current
-    
     Box(
         modifier = modifier
             .graphicsLayer {
@@ -232,11 +230,6 @@ class BottomSheetState(
         coroutineScope.launch {
             animatable.animateTo(animatable.lowerBound!!)
         }
-    }
-    
-    suspend fun dismissAndWait() {
-        onAnchorChanged(dismissedAnchor)
-        animatable.animateTo(animatable.lowerBound!!)
     }
 
     fun snapTo(value: Dp) {

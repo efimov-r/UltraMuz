@@ -897,11 +897,6 @@ enum class LyricsPosition {
     RIGHT,
 }
 
-enum class PlayerTextAlignment {
-    SIDED,
-    CENTER,
-}
-
 /* ------------------------------------------------------------------------- */
 /* Mini-player design picker: non-interactive preview cards, 2 per row.       */
 /* ------------------------------------------------------------------------- */

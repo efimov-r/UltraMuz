@@ -12,8 +12,6 @@
     <string name="stats">Statistikk</string>
     <string name="mood_and_genres">Stemning og sjangrer</string>
     <string name="quick_picks">Hurtigvalg</string>
-    <string name="quick_picks_empty">Hør på sanger for å generere hurtigvalgene dine</string>
-    <string name="your_youtube_playlists">YouTube-spillelistene dine</string>
     <string name="similar_to">Ligner på</string>
     <string name="new_release_albums">Nylig slupne album</string>
     <string name="today">I dag</string>
@@ -21,8 +19,6 @@
     <string name="this_week">Denne uken</string>
     <string name="last_week">Forrige uke</string>
     <string name="most_played_songs">Mest spilte sanger</string>
-    <string name="most_played_artists">Mest spilte artister</string>
-    <string name="most_played_albums">Mest spilte album</string>
     <string name="search">Søk</string>
     <string name="search_yt_music">Søk gjennom YouTube Music …</string>
     <string name="search_library">Søk gjennom biblioteket …</string>
@@ -35,7 +31,6 @@
     <string name="filter_playlists">Spillelister</string>
     <string name="filter_community_playlists">Gemenskapsspillelister</string>
     <string name="filter_featured_playlists">Utvalgte spillelister</string>
-    <string name="filter_bookmarked">Bokmerkede</string>
     <string name="library_playlist_empty">Spillelistene dine skal dukke opp her</string>
     <string name="from_your_library">Fra biblioteket ditt</string>
     <string name="delete_playlist_confirm">Vil du virkelig fjerne spillelisten «%s»?</string>
@@ -46,9 +41,7 @@
     <string name="details">Detaljer</string>
     <string name="edit">Rediger</string>
     <string name="play">Spill</string>
-    <string name="add_all_to_library">Legg til alle i biblioteket</string>
     <string name="remove_from_library">Fjern fra biblioteket</string>
-    <string name="remove_all_from_library">Fjern alle fra biblioteket</string>
     <string name="action_download">Last ned</string>
     <string name="downloading">Laster ned</string>
     <string name="remove_download">Fjern nedlasting</string>
@@ -61,7 +54,6 @@
     <string name="remove_from_history">Fjern fra historikk</string>
     <string name="remove_from_playlist">Fjern fra spilleliste</string>
     <string name="remove_from_queue">Fjern fra køen</string>
-    <string name="search_online">Søk på nettet</string>
     <string name="action_sync">Synkroniser</string>
     <string name="advanced">Avansert</string>
     <string name="tempo_and_pitch">Tempo og tonehøyde</string>
@@ -76,12 +68,9 @@
     <string name="codecs">Kodeker</string>
     <string name="bitrate">Bitrate</string>
     <string name="sample_rate">Samplerate</string>
-    <string name="choose_playlist">Velg spilleliste</string>
     <string name="edit_playlist">Rediger spilleliste</string>
     <string name="create_playlist">Opprett spilleliste</string>
-    <string name="edit_artist">Rediger artist</string>
     <string name="artist_name">Artistnavn</string>
-    <string name="error_artist_name_empty">Artistnavnet kan ikke være tomt.</string>
     <string name="add_anyway">Legg til allikevel</string>
     <string name="duplicates_description_single">Sangen er allerede i spillelisten</string>
     <string name="duplicates_description_multiple">%d sanger er allerede i spillelisten</string>
@@ -93,22 +82,18 @@
         <item quantity="one">%d artist</item>
         <item quantity="other">%d artister</item>
     </plurals>
-    <string name="playlist_imported">Spilleliste importert</string>
     <plurals name="n_playlist">
         <item quantity="one">%d spilleliste</item>
         <item quantity="other">%d spillelister</item>
     </plurals>
-    <string name="removed_song_from_playlist">Fjernet «%s» fra spilleliste</string>
     <string name="playlist_synced">Spilleliste synkronisert</string>
     <string name="undo">Angre</string>
     <string name="lyrics_not_found">Sangtekster funnet ikke</string>
     <string name="sleep_timer">Søvntidsur</string>
-    <string name="error_no_stream">Ingen strømmer tilgjengelig</string>
     <string name="error_no_internet">Ingen nettverktilkobling</string>
     <string name="error_timeout">Tidsavbrudd</string>
     <string name="action_like">Lik</string>
     <string name="action_remove_like">Fjern like</string>
-    <string name="action_remove_like_all">Fjern alle liker</string>
     <string name="repeat_mode_one">Gjentar én sang</string>
     <string name="repeat_mode_all">Gjentar køen</string>
     <string name="queue_all_songs">Alle sanger</string>
@@ -116,16 +101,10 @@
     <string name="music_player">Musikkspiller</string>
     <string name="settings">Innstillinger</string>
     <string name="appearance">Utseende</string>
-    <string name="dark_theme">Mørk</string>
-    <string name="dark_theme_follow_system">Følg systemet</string>
     <string name="pure_black">Ren svart</string>
-    <string name="customize_navigation_tabs">Tilpass navigasjonsfaner</string>
     <string name="player">Spiller</string>
-    <string name="player_text_alignment">Spiller-tekstjustering</string>
-    <string name="sided">På siden</string>
     <string name="center">Senter</string>
     <string name="right">Høyre</string>
-    <string name="default_">Forvalg</string>
     <string name="misc">Ymse</string>
     <string name="default_open_tab">Forvalgsfane</string>
     <string name="grid_cell_size">Rutenettscellestørrelse</string>
@@ -135,10 +114,6 @@
     <string name="not_logged_in">Ikke innlogget</string>
     <string name="content_language">Forvalginnholdspråk</string>
     <string name="system_default">Systemforvalg</string>
-    <string name="enable_proxy">Slå på mellomtjener</string>
-    <string name="proxy_type">Type</string>
-    <string name="proxy_url">Nettadresse</string>
-    <string name="restart_to_take_effect">Start på ny for iføre endringer</string>
     <string name="player_and_audio">Spiller og lyd</string>
     <string name="audio_quality">Lydkvalitet</string>
     <string name="audio_quality_auto">Automatisk</string>
@@ -152,10 +127,7 @@
     <string name="auto_skip_next_on_error_desc">Sørger for at avspillingen er fortløpende</string>
     <string name="stop_music_on_task_clear">Stopp musikk når programmet dras bort</string>
     <string name="equalizer">Tonekontroll</string>
-    <string name="cache">Hurtiglager</string>
     <string name="image_cache">Bildehurtiglager</string>
-    <string name="max_cache_size">Maksimal hurtiglagringsstørrelse</string>
-    <string name="size_used">%s brukt</string>
     <string name="privacy">Personvern</string>
     <string name="listen_history">Lyttehistorikk</string>
     <string name="clear_search_history">Fjern søkehistorikk</string>
@@ -166,11 +138,6 @@
     <string name="action_backup">Sikkerhetskopier</string>
     <string name="dismiss">Avvis</string>
     <string name="options">Innstillinger</string>
-    <string name="login_failed">Innlogging mislyktes</string>
-    <string name="app_version">Programversjon</string>
-    <string name="new_version_available">Ny versjon tilgjengelig</string>
-    <string name="translation_models">Oversettingsmodeller</string>
-    <string name="clear_translation_models">Fjern oversettingsmodeller</string>
     <plurals name="n_week">
         <item quantity="one">%d uke</item>
         <item quantity="other">%d uker</item>
@@ -179,14 +146,9 @@
         <item quantity="one">%d måned</item>
         <item quantity="other">%d måneder</item>
     </plurals>
-    <plurals name="minute">
-        <item quantity="one">1 minutt</item>
-        <item quantity="other">%d minutt</item>
-    </plurals>
     <string name="artists">Artister</string>
     <string name="account">Konto</string>
     <string name="no_results_found">Ingen treff funnet</string>
-    <string name="library_song_empty">Bibliotekssanger dukker opp her</string>
     <string name="library_artist_empty">Biblioteksartister dukker opp her</string>
     <string name="forgotten_favorites">Glemte favoritter</string>
     <string name="keep_listening">Fortsett å lytte</string>
@@ -208,18 +170,13 @@
     <string name="loudness">Lydintensitet</string>
     <string name="volume">Lydstyrke</string>
     <string name="unknown">Ukjent</string>
-    <string name="edit_lyrics">Rediger sangtekster</string>
     <string name="file_size">Filstørrelse</string>
     <string name="copied">Kopiert til utklippstavlen</string>
     <string name="search_lyrics">Let etter sangtekster</string>
     <string name="edit_song">Rediger sang</string>
     <string name="song_artists">Sangartister</string>
     <string name="song_title">Sangtittel</string>
-    <string name="playlist_name">Spillelistenavn</string>
-    <string name="error_playlist_name_empty">Spillelistenavnet kan ikke være tomt.</string>
-    <string name="error_song_title_empty">Sangtittelen kan ikke være tom.</string>
     <string name="skip_duplicates">Hopp over duplikater</string>
-    <string name="error_song_artist_empty">Sangartistene kan ikke være tom.</string>
     <string name="save">Lagre</string>
     <string name="duplicates">Duplikater</string>
     <plurals name="n_album">
@@ -232,14 +189,11 @@
     </plurals>
     <string name="end_of_song">Slutten av sangen</string>
     <string name="error_unknown">Ukjent feil</string>
-    <string name="action_like_all">Lik alle</string>
     <string name="enable_dynamic_theme">Slå på dynamisk drakt</string>
     <string name="action_shuffle_on">Omstokking på</string>
     <string name="action_shuffle_off">Omstokking av</string>
     <string name="repeat_mode_off">Gjentagelse av</string>
     <string name="theme">Drakt</string>
-    <string name="dark_theme_on">På</string>
-    <string name="dark_theme_off">Av</string>
     <string name="lyrics_text_position">Sangtekstjustering</string>
     <string name="left">Venstre</string>
     <string name="player_slider_style">Spiller-glidebryterstil</string>
@@ -269,17 +223,11 @@
     <string name="backup_create_failed">Kunne ikke opprette sikkerhetskopi</string>
     <string name="restore_failed">Kunne ikke utføre gjenoppretting</string>
     <string name="action_restore">Gjenopprett</string>
-    <string name="imported_playlist">Spilleliste importert</string>
     <string name="action_logout">Logg ut</string>
     <string name="preview">Forhåndsvisning</string>
     <string name="about">Om</string>
     <string name="pause">Pause</string>
-    <string name="theme_desc">Tilpass apptemaet ditt</string>
-    <string name="theme_colors">Tema og farger</string>
     <string name="theme_mode">Temamodus</string>
     <string name="color_palette">Fargepalett</string>
-    <string name="use_system_colors">Bruk systemfarger</string>
     <string name="action_login">Logg inn</string>
-    <string name="use_login_for_browse">Bruk innlogging når du blar i innhold</string>
-    <string name="use_login_for_browse_desc">Dette kan påvirke hvilket innhold du ser, og viser for eksempel album som bare er for Premium hvis du er logget inn med en Premium-konto</string>
 </resources>

@@ -17,9 +17,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
@@ -52,7 +50,6 @@ import com.blazify.music.R
 import com.blazify.music.constants.AccountEmailKey
 import com.blazify.music.constants.AccountNameKey
 import com.blazify.music.constants.DataSyncIdKey
-import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.utils.AccountSwitcher
 import com.blazify.music.utils.SavedAccount
 import com.blazify.music.utils.rememberPreference
@@ -60,42 +57,6 @@ import com.blazify.music.viewmodels.AccountSettingsViewModel
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 
-/**
- * The channels of the account in use, then the other accounts on this phone, then adding one.
- * A choice restarts the app on it, which is said here before anybody taps.
- */
-@Composable
-fun AccountsDialog(
-    isLoggedIn: Boolean,
-    onDismiss: () -> Unit,
-    onAddAccount: () -> Unit,
-) {
-    var switching by remember { mutableStateOf(false) }
-    DefaultDialog(
-        onDismiss = { if (!switching) onDismiss() },
-        title = { Text(stringResource(R.string.accounts_and_channels)) },
-        content = {
-            Column(modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState())) {
-                AccountsPanel(
-                    isLoggedIn = isLoggedIn,
-                    onAddAccount = onAddAccount,
-                    onSwitching = { switching = it },
-                )
-            }
-        },
-        buttons = {
-            TextButton(enabled = !switching, onClick = onDismiss) {
-                Text(stringResource(android.R.string.cancel))
-            }
-        },
-    )
-}
-
-/**
- * The accounts on this phone and the channels of the one in use: switch to any,
- * forget one, or add another. Shown in its own dialog, and opened in place under
- * the account card, so the same list behaves the same wherever it is reached.
- */
 /** What the accounts list shows, read before it opens so it opens complete. */
 internal class AccountsPanelData(
     val saved: List<SavedAccount>,
@@ -118,6 +79,10 @@ internal suspend fun loadAccountsPanel(
     return AccountsPanelData(saved, channels)
 }
 
+/**
+ * The accounts on this phone and the channels of the one in use: switch to any,
+ * forget one, or add another. Opened in place under the account card.
+ */
 @Composable
 internal fun AccountsPanel(
     isLoggedIn: Boolean,

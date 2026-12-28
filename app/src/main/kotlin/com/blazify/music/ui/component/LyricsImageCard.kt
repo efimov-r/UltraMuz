@@ -196,7 +196,6 @@ fun LyricsImageCard(
                     if (bmp != null) {
                         val palette = Palette.from(bmp).generate()
                         val vibrant = palette.getVibrantColor(defaultBgColor.toArgb())
-                        val muted = palette.getMutedColor(defaultBgColor.toArgb())
                         val darkVibrant = palette.getDarkVibrantColor(defaultBgColor.toArgb())
                         
                         val color1 = Color(vibrant)

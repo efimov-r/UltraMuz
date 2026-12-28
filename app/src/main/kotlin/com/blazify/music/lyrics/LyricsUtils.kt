@@ -382,9 +382,6 @@ object LyricsUtils {
         "Ѓ", "ѓ", "Ѕ", "ѕ", "Ќ", "ќ"
     )
 
-    private val HEX_ENTITY_REGEX = "&#x([0-9a-fA-F]+);".toRegex()
-    private val DEC_ENTITY_REGEX = "&#(\\d+);".toRegex()
-
     private fun decodeHtmlEntities(text: String): String {
         if (!text.contains('&')) return text
         val sb = StringBuilder(text.length)
@@ -1523,23 +1520,5 @@ object LyricsUtils {
 
     private fun isCyrillicVowel(char: Char): Boolean {
         return "АаЕеЄєИиІіЇїОоУуЮюЯяЫыЭэ".contains(char)
-    }
-
-    fun isWordSynced(lyrics: String): Boolean {
-        return (lyrics.contains("<") && lyrics.contains(">") && (lyrics.contains("|") || lyrics.contains(":"))) ||
-                lyrics.contains(RICH_SYNC_WORD_REGEX)
-    }
-
-    fun isLineSynced(lyrics: String): Boolean {
-        return lyrics.contains(TIME_REGEX) ||
-                lyrics.contains(PAXSENIX_AGENT_LINE_REGEX) ||
-                lyrics.contains(PAXSENIX_BG_LINE_REGEX)
-    }
-
-    fun getLyricsQuality(lyrics: String): Int {
-        if (lyrics.isBlank() || lyrics == "Lyrics not found") return 0
-        if (isWordSynced(lyrics)) return 3
-        if (isLineSynced(lyrics)) return 2
-        return 1
     }
 }

@@ -427,8 +427,6 @@ object Paxsenix {
             cleanedTitle
         )
 
-        var plainFallback: String? = null
-
         var scoredResults: List<Pair<SearchResult, Double>> = emptyList()
         searchLoop@ for (query in searchQueries) {
             val results = search(query)

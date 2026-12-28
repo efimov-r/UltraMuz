@@ -109,7 +109,7 @@ abstract class GenerateProtoTask : DefaultTask() {
 
 /**
  * Puts this app's name in the texts that name Blazify, in every language. The strings in
- * src/main/res stay as upstream has them, so its changes keep merging cleanly, and the ones
+ * src/main/res keep upstream's words, so its changes merge more cleanly, and the ones
  * written here win over them in the build.
  */
 abstract class RenameAppInTextsTask : DefaultTask() {
@@ -119,10 +119,6 @@ abstract class RenameAppInTextsTask : DefaultTask() {
 
     @get:Input
     abstract val appName: Property<String>
-
-    /** The texts that are about Blazify itself, in its author's own words. */
-    @get:Input
-    abstract val aboutBlazify: SetProperty<String>
 
     @get:OutputDirectory
     abstract val renamedRes: DirectoryProperty
@@ -142,7 +138,7 @@ abstract class RenameAppInTextsTask : DefaultTask() {
             val renamed =
                 string.findAll(xml)
                     .filter { "blazify" in it.groupValues[2].lowercase() }
-                    .filterNot { it.groupValues[1].endsWith("_url") || it.groupValues[1] in aboutBlazify.get() }
+                    .filterNot { it.groupValues[1].endsWith("_url") }
                     .map { it.value.replace("Blazify", name).replace("BLAZIFY", name.uppercase()) }
                     .toList()
             if (renamed.isNotEmpty()) {
@@ -390,14 +386,6 @@ androidComponents {
             tasks.register<RenameAppInTextsTask>("rename${variant.name.replaceFirstChar(Char::uppercase)}AppInTexts") {
                 stringFiles.from(fileTree("src/main/res") { include("values*/blazify_strings.xml", "values*/strings.xml") })
                 appName.set(appNameOverride ?: "UltraMuz")
-                aboutBlazify.set(
-                    setOf(
-                        "developer_role",
-                        "developer_bio",
-                        "about_me_body",
-                        "coffee_dialog_subtitle",
-                    ),
-                )
             }
         variant.sources.res?.addGeneratedSourceDirectory(renameAppInTexts, RenameAppInTextsTask::renamedRes)
     }

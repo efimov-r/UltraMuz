@@ -50,16 +50,12 @@
         <item quantity="one">%d fwa</item>
         <item quantity="other">%d fwa</item>
     </plurals>
-    <string name="seek_forward_dynamic">%1$d second en avan</string>
-    <string name="seek_backward_dynamic">-%1$d second en aryer</string>
     <string name="seek_seconds_addup">Avansman progresif</string>
     <string name="seek_seconds_addup_description">Si sa opsyon la aktif, sak fwa avansé ou rekilé li pu azout 5 second anplis lor sa mem aksyon ki en presedans</string>
     <string name="similar_content">Konteni similaire</string>
     <string name="player_background_style">Style lekter dan background</string>
     <string name="follow_theme">Swiv thème</string>
     <string name="gradient">Degradé</string>
-    <string name="new_player_design">Nouvo design lekter</string>
-    <string name="new_mini_player_design">Nouvo design mini lekter</string>
     <string name="player_background_blur">Flou</string>
     <string name="player_buttons_style">Kouler bouton dan lekter</string>
     <string name="default_style">Defaut</string>
@@ -67,7 +63,6 @@
     <string name="swipe_song_to_add">Swipe dan gos pou azout dan queue ou drwat pu zwé li apre</string>
     <string name="swipe_song_to_remove">Swipe lamizk pu tir li dan playlist</string>
     <string name="lyrics_click_change">Sanz bann parole kan click</string>
-    <string name="lyrics_auto_scroll">Scroll bann parole automikman</string>
     <string name="slim">Mins</string>
     <string name="slim_navbar">Bar navigasyon anba mins</string>
     <string name="auto_playlists">Playlist automatik</string>
@@ -98,7 +93,6 @@
     <string name="primary_color_style">Kouler primaire</string>
     <string name="tertiary_color_style">Kouler tertiaire</string>
     <string name="lyrics_glow_effect">Aktiv glowing effect pu bann paroles</string>
-    <string name="lyrics_glow_effect_desc">Azout animation glowing ek effet bounce lor bann paroles aktif</string>
     <string name="enable_better_lyrics">Aktiv Better Lyrics</string>
     <string name="enable_better_lyrics_desc">Servi Better Lyrics pu paroles senkronize mot par mot</string>
     <string name="auto_scroll">Re-senkronize</string>
@@ -128,10 +122,6 @@
     <string name="import_playlist_other">Lezot app</string>
     <string name="import_playlist_other_where">Export playlist la kouma enn fisie CSV depi sa app la (ouswa enn sit kouma TuneMyMusic), apre servi Paramet › Backup ek restore › Import enn playlist CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music ek lezot: export playlist la kouma enn fisie CSV ek swazir li isi</string>
-    <string name="developer_more_apps">Lezot app ki mo finn fer</string>
-    <string name="developer_app_blazix">Vidéo san reklam, offline ek dan enn pti fenet</string>
-    <string name="developer_app_blazbuds">Kontrol ou bann earbuds san fil</string>
-    <string name="developer_app_fitevo">Fitness, manze ek lexersis avek AI</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->
     <string name="connection_title">Konneksion</string>
     <string name="connection_tagline">Swazir kouma Blazify ariv lor internet. Ed kan enn rezo bloke lamizik.</string>

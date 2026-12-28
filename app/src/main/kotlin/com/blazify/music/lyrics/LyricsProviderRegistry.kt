@@ -21,9 +21,6 @@ object LyricsProviderRegistry {
 
     fun getProviderByName(name: String): LyricsProvider? = providerMap[name]
 
-    fun getProviderName(provider: LyricsProvider): String? =
-        providerMap.entries.find { it.value == provider }?.key
-
     fun deserializeProviderOrder(orderString: String): List<String> {
         if (orderString.isBlank()) {
             return getDefaultProviderOrder()

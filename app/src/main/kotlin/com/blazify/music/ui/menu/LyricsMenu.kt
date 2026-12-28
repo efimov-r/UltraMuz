@@ -11,7 +11,6 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
-import android.content.res.Configuration
 import android.widget.Toast
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.background
@@ -56,7 +55,6 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -85,15 +83,8 @@ import com.blazify.music.viewmodels.LyricsMenuViewModel
 import com.blazify.music.constants.OpenRouterApiKey
 import com.blazify.music.constants.DeeplApiKey
 import com.blazify.music.constants.AiProviderKey
-import com.blazify.music.constants.TranslateLanguageKey
-import com.blazify.music.constants.TranslateModeKey
 import com.blazify.music.constants.RespectAgentPositioningKey
 import com.blazify.music.constants.ShowIntervalIndicatorKey
-import com.blazify.music.constants.OpenRouterBaseUrlKey
-import com.blazify.music.constants.OpenRouterDefaultBaseUrl
-import com.blazify.music.constants.OpenRouterDefaultModel
-import com.blazify.music.constants.OpenRouterModelKey
-import com.blazify.music.constants.DeeplFormalityKey
 import com.blazify.music.utils.rememberPreference
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -112,11 +103,6 @@ fun LyricsMenu(
     val openRouterApiKey by rememberPreference(OpenRouterApiKey, "")
     val deeplApiKey by rememberPreference(DeeplApiKey, "")
     val aiProvider by rememberPreference(AiProviderKey, "OpenRouter")
-    val translateLanguage by rememberPreference(TranslateLanguageKey, "en")
-    val translateMode by rememberPreference(TranslateModeKey, "Literal")
-    val openRouterBaseUrl by rememberPreference(OpenRouterBaseUrlKey, OpenRouterDefaultBaseUrl)
-    val openRouterModel by rememberPreference(OpenRouterModelKey, OpenRouterDefaultModel)
-    val deeplFormality by rememberPreference(DeeplFormalityKey, "default")
     var respectAgentPositioning by rememberPreference(RespectAgentPositioningKey, true)
     var showIntervalIndicator by rememberPreference(ShowIntervalIndicatorKey, true)
 
@@ -407,11 +393,6 @@ fun LyricsMenu(
         }
     }
 
-    var showRomanizationDialog by rememberSaveable {
-        mutableStateOf(false)
-    }
-
-    var showRomanization by rememberSaveable { mutableStateOf(false) }
     var isChecked by remember { mutableStateOf(songProvider()?.romanizeLyrics ?: true) }
 
     var lyricsOffset by rememberSaveable { mutableIntStateOf(songProvider()?.lyricsOffset ?: 0) }
@@ -424,9 +405,6 @@ fun LyricsMenu(
     LaunchedEffect(songProvider()) {
         lyricsOffset = songProvider()?.lyricsOffset ?: 0
     }
-
-    val configuration = LocalConfiguration.current
-    val isPortrait = configuration.orientation == Configuration.ORIENTATION_PORTRAIT
 
     LazyColumn(
         contentPadding = PaddingValues(

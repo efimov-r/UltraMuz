@@ -101,7 +101,6 @@ import com.blazify.music.LocalDownloadUtil
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
-import com.blazify.music.constants.HideExplicitKey
 import com.blazify.music.constants.SongSortDescendingKey
 import com.blazify.music.constants.SongSortType
 import com.blazify.music.constants.SongSortTypeKey
@@ -172,8 +171,6 @@ fun AutoPlaylistScreen(
             focusRequester.requestFocus()
         }
     }
-
-    val hideExplicit by rememberPreference(key = HideExplicitKey, defaultValue = false)
 
     val (ytmSync) = rememberPreference(YtmSyncKey, true)
 

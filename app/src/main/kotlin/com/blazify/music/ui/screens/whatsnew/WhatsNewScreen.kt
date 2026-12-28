@@ -19,7 +19,6 @@ import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -49,8 +48,6 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.window.Dialog
-import androidx.compose.ui.window.DialogProperties
 import androidx.navigation.NavController
 import com.blazify.music.BuildConfig
 import com.blazify.music.LocalChangelogState
@@ -67,8 +64,7 @@ private const val PLAYING_AT_ONCE = 2
 
 /**
  * The What's new page: the new features first, then Blazify's main features, then the full
- * release notes. The same page opens full screen after an update ([WhatsNewDialog]) and from
- * Settings ([WhatsNewScreen]).
+ * release notes. Opens from Settings ([WhatsNewScreen]).
  */
 @Composable
 fun WhatsNewPage(
@@ -161,27 +157,6 @@ fun WhatsNewPage(
                 }
             }
         }
-    }
-}
-
-/** Full screen over everything, mini player and navigation bar included, for after an update. */
-@Composable
-fun WhatsNewDialog(
-    newEntries: List<FeatureEntry>,
-    onDismiss: () -> Unit,
-    onOpenReleaseNotes: () -> Unit,
-) {
-    Dialog(
-        onDismissRequest = onDismiss,
-        properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false),
-    ) {
-        WhatsNewPage(
-            version = BuildConfig.VERSION_NAME,
-            newEntries = newEntries,
-            onClose = onDismiss,
-            onOpenReleaseNotes = onOpenReleaseNotes,
-            windowInsets = WindowInsets.safeDrawing,
-        )
     }
 }
 

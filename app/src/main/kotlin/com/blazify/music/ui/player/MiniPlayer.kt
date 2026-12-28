@@ -130,7 +130,6 @@ import coil3.toBitmap
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import com.blazify.music.ui.theme.PlayerColorExtractor
-import com.blazify.music.ui.component.LocalMenuState
 import com.blazify.music.ui.menu.AddToPlaylistDialog
 
 /**
@@ -204,7 +203,6 @@ private fun NewMiniPlayer(
     variant: MiniPlayerDesign = MiniPlayerDesign.MODERN,
 ) {
     val playerConnection = LocalPlayerConnection.current ?: return
-    val menuState = LocalMenuState.current
     // Floating = boxier corners + a drop shadow so the card lifts off the page.
     // Each design has its own buttons until some are chosen for it.
     val isFloating = variant == MiniPlayerDesign.FLOATING

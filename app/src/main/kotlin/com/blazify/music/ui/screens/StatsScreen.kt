@@ -623,7 +623,6 @@ fun StatsScreen(
                     contentType = { CONTENT_TYPE_ARTIST },
                 ) { artist ->
                     val uiArtist = Artist(name = artist.artist.name, id = artist.id)
-                    val isChecked = sArtists.any { it.id == uiArtist.id }
                     Row( // Use a row to arrange the checkbox and ArtistListItem horizontally
                         verticalAlignment = Alignment.CenterVertically,
                         modifier =

@@ -124,12 +124,12 @@ fun AccountSettings(
         }
     }
 
-    val (accountNamePref, onAccountNameChange) = rememberPreference(AccountNameKey, "")
-    val (accountEmail, onAccountEmailChange) = rememberPreference(AccountEmailKey, "")
-    val (accountChannelHandle, onAccountChannelHandleChange) = rememberPreference(AccountChannelHandleKey, "")
-    val (innerTubeCookie, onInnerTubeCookieChange) = rememberPreference(InnerTubeCookieKey, "")
-    val (visitorData, onVisitorDataChange) = rememberPreference(VisitorDataKey, "")
-    val (dataSyncId, onDataSyncIdChange) = rememberPreference(DataSyncIdKey, "")
+    val (accountNamePref) = rememberPreference(AccountNameKey, "")
+    val (accountEmail) = rememberPreference(AccountEmailKey, "")
+    val (accountChannelHandle) = rememberPreference(AccountChannelHandleKey, "")
+    val (innerTubeCookie) = rememberPreference(InnerTubeCookieKey, "")
+    val (visitorData) = rememberPreference(VisitorDataKey, "")
+    val (dataSyncId) = rememberPreference(DataSyncIdKey, "")
 
     val isLoggedIn = remember(innerTubeCookie) {
         "SAPISID" in parseCookieString(innerTubeCookie)

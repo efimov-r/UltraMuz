@@ -398,22 +398,6 @@ class HomeViewModel @Inject constructor(
         WrappedConstants.isVideoSeason() && state.isDataReady && state.topSongs.size >= 5
     }.stateIn(viewModelScope, SharingStarted.Lazily, false)
 
-    val wrappedSeen: StateFlow<Boolean> = context.dataStore.data.map { prefs ->
-        prefs[WrappedSeenYearKey] == WrappedConstants.year()
-    }.stateIn(viewModelScope, SharingStarted.Lazily, false)
-
-    fun togglePin(item: YTItem) {
-        viewModelScope.launch(Dispatchers.IO) {
-            val speedDialItem = SpeedDialItem.fromYTItem(item)
-            val isPinned = database.speedDialDao.isPinned(speedDialItem.id).first()
-            if (isPinned) {
-                database.speedDialDao.delete(speedDialItem.id)
-            } else {
-                database.speedDialDao.insert(speedDialItem)
-            }
-        }
-    }
-
     /**
      * The card's ✕: the card goes for this year and Settings › Content › Show Wrapped card reads
      * off, so the switch and the card always agree and the switch brings it back.

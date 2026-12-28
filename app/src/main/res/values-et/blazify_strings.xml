@@ -51,16 +51,12 @@
     <string name="player_background_style">Meediaesitaja tausta stiil</string>
     <string name="follow_theme">Järgi kujundust</string>
     <string name="player_background_blur">Hägustatud taust</string>
-    <string name="new_player_design">Meediaesitaja uus kujundus</string>
     <string name="gradient">Gradient</string>
     <string name="player_buttons_style">Meediaesitaja nuppude värvid</string>
     <string name="enable_swipe_thumbnail">Kasuta loo vahetamisel viipamist</string>
     <string name="swipe_song_to_add">Vasakule viibates saa lisada loo esitusjärjekorda ning paremale viibates esitatakse teda järgmisena</string>
     <string name="default_style">Vaikimisi</string>
     <string name="lyrics_click_change">Vaheta laulusõnu klõpsimisega</string>
-    <string name="lyrics_auto_scroll">Keri laulusõnu automaatselt</string>
-    <string name="lyrics_romanize_japanese">Latiniseeri jaapanikeelseid laulusõnu</string>
-    <string name="lyrics_romanize_korean">Latiniseeri koreakeelseid laulusõnu</string>
     <string name="show_liked_playlist">Näita esitusloendit „Meeldib“</string>
     <string name="show_downloaded_playlist">Näita esitusloendit „Allalaaditud“</string>
     <string name="show_top_playlist">Näita esitusloendit „Populaarne“</string>
@@ -93,9 +89,6 @@
     <string name="starting_radio">Käivitan raadiot</string>
     <string name="now_playing">Praegu esitamisel</string>
     <string name="close">Sulge</string>
-    <string name="seek_forward_dynamic">+%1$d sekundit edasi</string>
-    <string name="seek_backward_dynamic">-%1$d sekundit tagasi</string>
-    <string name="new_mini_player_design">Meediaesitaja uus kompaktne kujundus</string>
     <string name="uploaded_playlist">Üleslaaditud</string>
     <string name="filter_uploaded">Üleslaaditud</string>
     <string name="general">Üldised</string>
@@ -105,11 +98,8 @@
     <string name="choose_from_library">Vali meediakogust</string>
     <string name="remove_custom_image">Eemalda sinu valitud pilt</string>
     <string name="set_quick_picks">Lisa kiirvalikud</string>
-    <string name="config_proxy">Seadista proksiserverit</string>
     <string name="proxy_username">Puhverserveri kasutajanimi</string>
     <string name="proxy_password">Puhverserveri salasõna</string>
-    <string name="settings_section_ui">Kasutajaliides</string>
-    <string name="settings_section_privacy">Privaatsus ja turvalisus</string>
     <string name="updater">Uuendaja</string>
     <string name="check_for_updates">Kontrolli uuendusi automaatselt</string>
     <string name="update_notifications">Lülita uuenduste teavitused sisse</string>
@@ -175,10 +165,6 @@
     <string name="report_problem_email">Saada e-kirjana</string>
     <string name="report_problem_open">Ava probleemide loend</string>
     <string name="report_problem_copy">Kopeeri lõikelauale</string>
-    <string name="developer_more_apps">Veel minu äppe</string>
-    <string name="developer_app_blazix">Reklaamivabad videod, võrguta ja hüpikaknas</string>
-    <string name="developer_app_blazbuds">Juhi oma juhtmevabu kõrvaklappe</string>
-    <string name="developer_app_fitevo">Fitness, toit ja treeningud AI abil</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->
     <string name="connection_title">Ühendus</string>
     <string name="connection_tagline">Vali, kuidas Blazify internetti jõuab. Aitab, kui võrk muusikat blokeerib.</string>

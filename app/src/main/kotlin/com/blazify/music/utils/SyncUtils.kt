@@ -37,7 +37,6 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.delay
@@ -65,20 +64,12 @@ sealed class SyncOperation {
     data object LibrarySongs : SyncOperation()
     data object UploadedSongs : SyncOperation()
     data object LikedAlbums : SyncOperation()
-    data object UploadedAlbums : SyncOperation()
     data object ArtistsSubscriptions : SyncOperation()
-    data object PodcastSubscriptions : SyncOperation()
-    data object EpisodesForLater : SyncOperation()
     data object SavedPlaylists : SyncOperation()
-    data object AutoSyncPlaylists : SyncOperation()
-    data class SinglePlaylist(val browseId: String, val playlistId: String) : SyncOperation()
     data class LikeSong(val song: SongEntity) : SyncOperation()
     data class SubscribeChannel(val channelId: String, val subscribe: Boolean) : SyncOperation()
     data class SavePodcast(val podcastId: String, val save: Boolean) : SyncOperation()
     data class SaveEpisode(val episodeId: String, val save: Boolean, val setVideoId: String?) : SyncOperation()
-    data object CleanupDuplicates : SyncOperation()
-    data object ClearAllSynced : SyncOperation()
-    data object ClearPodcastData : SyncOperation()
 }
 
 sealed class SyncStatus {
@@ -115,7 +106,6 @@ class SyncUtils @Inject constructor(
     private val syncScope = CoroutineScope(Dispatchers.IO + syncJob + exceptionHandler)
 
     private val syncChannel = Channel<SyncOperation>(Channel.BUFFERED)
-    private var processingJob: Job? = null
 
     private val _syncState = MutableStateFlow(SyncState())
     val syncState: StateFlow<SyncState> = _syncState.asStateFlow()
@@ -162,7 +152,7 @@ class SyncUtils @Inject constructor(
     }
 
     private fun startProcessingQueue() {
-        processingJob = syncScope.launch {
+        syncScope.launch {
             for (operation in syncChannel) {
                 try {
                     processOperation(operation)
@@ -182,20 +172,12 @@ class SyncUtils @Inject constructor(
             is SyncOperation.LibrarySongs -> executeSyncLibrarySongs()
             is SyncOperation.UploadedSongs -> executeSyncUploadedSongs()
             is SyncOperation.LikedAlbums -> executeSyncLikedAlbums()
-            is SyncOperation.UploadedAlbums -> executeSyncUploadedAlbums()
             is SyncOperation.ArtistsSubscriptions -> executeSyncArtistsSubscriptions()
-            is SyncOperation.PodcastSubscriptions -> executeSyncPodcastSubscriptions()
-            is SyncOperation.EpisodesForLater -> executeSyncEpisodesForLater()
             is SyncOperation.SavedPlaylists -> executeSyncSavedPlaylists()
-            is SyncOperation.AutoSyncPlaylists -> executeSyncAutoSyncPlaylists()
-            is SyncOperation.SinglePlaylist -> executeSyncPlaylist(operation.browseId, operation.playlistId)
             is SyncOperation.LikeSong -> executeLikeSong(operation.song)
             is SyncOperation.SubscribeChannel -> executeSubscribeChannel(operation.channelId, operation.subscribe)
             is SyncOperation.SavePodcast -> executeSavePodcast(operation.podcastId, operation.save)
             is SyncOperation.SaveEpisode -> executeSaveEpisode(operation.episodeId, operation.save, operation.setVideoId)
-            is SyncOperation.CleanupDuplicates -> executeCleanupDuplicatePlaylists()
-            is SyncOperation.ClearAllSynced -> executeClearAllSyncedContent()
-            is SyncOperation.ClearPodcastData -> executeClearPodcastData()
         }
     }
 
@@ -240,20 +222,6 @@ class SyncUtils @Inject constructor(
 
     // Public API methods - Queue operations
 
-    fun performFullSync() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.FullSync)
-        }
-    }
-
-    suspend fun performFullSyncSuspend() {
-        if (!isLoggedIn()) {
-            Timber.w("Skipping full sync - user not logged in")
-            return
-        }
-        executeFullSync()
-    }
-
     fun tryAutoSync() {
         syncScope.launch {
             if (!isLoggedIn()) {
@@ -280,10 +248,6 @@ class SyncUtils @Inject constructor(
                 settings[LastFullSyncKey] = now
             }
         }
-    }
-
-    fun runAllSyncs() {
-        performFullSync()
     }
 
     fun likeSong(s: SongEntity) {
@@ -336,12 +300,6 @@ class SyncUtils @Inject constructor(
         }
     }
 
-    fun syncUploadedAlbums() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.UploadedAlbums)
-        }
-    }
-
     fun syncArtistsSubscriptions() {
         syncScope.launch {
             syncChannel.send(SyncOperation.ArtistsSubscriptions)
@@ -354,68 +312,10 @@ class SyncUtils @Inject constructor(
         }
     }
 
-    fun syncAutoSyncPlaylists() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.AutoSyncPlaylists)
-        }
-    }
-
-    fun syncAllAlbums() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.LikedAlbums)
-            syncChannel.send(SyncOperation.UploadedAlbums)
-        }
-    }
-
-    fun syncAllArtists() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.ArtistsSubscriptions)
-        }
-    }
-
-    fun syncPodcastSubscriptions() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.PodcastSubscriptions)
-        }
-    }
-
-    fun syncEpisodesForLater() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.EpisodesForLater)
-        }
-    }
-
-    fun cleanupDuplicatePlaylists() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.CleanupDuplicates)
-        }
-    }
-
-    fun clearAllSyncedContent() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.ClearAllSynced)
-        }
-    }
-
-    fun clearPodcastData() {
-        syncScope.launch {
-            syncChannel.send(SyncOperation.ClearPodcastData)
-        }
-    }
-
     // Suspend versions for direct calls
 
     suspend fun syncLikedSongsSuspend() = executeSyncLikedSongs()
-    suspend fun syncLibrarySongsSuspend() = executeSyncLibrarySongs()
     suspend fun syncUploadedSongsSuspend() = executeSyncUploadedSongs()
-    suspend fun syncLikedAlbumsSuspend() = executeSyncLikedAlbums()
-    suspend fun syncUploadedAlbumsSuspend() = executeSyncUploadedAlbums()
-    suspend fun syncArtistsSubscriptionsSuspend() = executeSyncArtistsSubscriptions()
-    suspend fun syncPodcastSubscriptionsSuspend() = executeSyncPodcastSubscriptions()
-    suspend fun syncEpisodesForLaterSuspend() = executeSyncEpisodesForLater()
-    suspend fun syncSavedPlaylistsSuspend() = executeSyncSavedPlaylists()
-    suspend fun syncAutoSyncPlaylistsSuspend() = executeSyncAutoSyncPlaylists()
-    suspend fun cleanupDuplicatePlaylistsSuspend() = executeCleanupDuplicatePlaylists()
     suspend fun clearAllSyncedContentSuspend() = executeClearAllSyncedContent()
 
     suspend fun clearAllLibraryData() = withContext(Dispatchers.IO) {
@@ -535,15 +435,6 @@ class SyncUtils @Inject constructor(
         }
     }
 
-    suspend fun syncAllAlbumsSuspend() {
-        executeSyncLikedAlbums()
-        executeSyncUploadedAlbums()
-    }
-
-    suspend fun syncAllArtistsSuspend() {
-        executeSyncArtistsSubscriptions()
-    }
-
     // Private execution methods
 
     private suspend fun executeFullSync() = withContext(Dispatchers.IO) {
@@ -633,7 +524,6 @@ class SyncUtils @Inject constructor(
             YouTube.subscribeChannel(channelId, subscribe)
         }.onSuccess {
             Timber.d("[CHANNEL_TOGGLE] Successfully subscribed/unsubscribed channel: $channelId")
-            PodcastRefreshTrigger.triggerRefresh()
         }.onFailure { e ->
             Timber.e(e, "[CHANNEL_TOGGLE] Failed to subscribe/unsubscribe channel: $channelId")
         }
@@ -1572,35 +1462,6 @@ class SyncUtils @Inject constructor(
         }
     }
 
-    private suspend fun executeCleanupDuplicatePlaylists() = withContext(Dispatchers.IO) {
-        try {
-            val allPlaylists = database.playlistsByNameAsc().first()
-            val browseIdGroups = allPlaylists
-                .filter { it.playlist.browseId != null }
-                .groupBy { it.playlist.browseId }
-
-            for ((browseId, playlists) in browseIdGroups) {
-                if (playlists.size > 1) {
-                    Timber.w("Found ${playlists.size} duplicate playlists for browseId: $browseId")
-                    val toKeep = playlists.maxByOrNull { it.songCount } ?: playlists.first()
-
-                    playlists.filter { it.id != toKeep.id }.forEach { duplicate ->
-                        try {
-                            Timber.d("Removing duplicate playlist: ${duplicate.playlist.name} (${duplicate.id})")
-                            database.clearPlaylist(duplicate.id)
-                            database.delete(duplicate.playlist)
-                            delay(DB_OPERATION_DELAY_MS)
-                        } catch (e: Exception) {
-                            Timber.e(e, "Failed to remove duplicate playlist: ${duplicate.id}")
-                        }
-                    }
-                }
-            }
-        } catch (e: Exception) {
-            Timber.e(e, "Error cleaning up duplicate playlists")
-        }
-    }
-
     private suspend fun executeClearAllSyncedContent() = withContext(Dispatchers.IO) {
         Timber.d("clearAllSyncedContent: Starting cleanup")
 
@@ -1814,11 +1675,5 @@ class SyncUtils @Inject constructor(
                 }
             }
         }.start()
-    }
-
-    fun cancelAllSyncs() {
-        processingJob?.cancel()
-        startProcessingQueue()
-        updateState { SyncState() }
     }
 }

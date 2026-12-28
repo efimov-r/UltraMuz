@@ -78,7 +78,6 @@ import coil3.compose.AsyncImage
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
-import com.blazify.music.constants.HideExplicitKey
 import com.blazify.music.constants.SongSortDescendingKey
 import com.blazify.music.constants.SongSortType
 import com.blazify.music.constants.SongSortTypeKey
@@ -123,7 +122,6 @@ fun CachePlaylistScreen(
         SongSortType.CREATE_DATE
     )
     val (sortDescending, onSortDescendingChange) = rememberPreference(SongSortDescendingKey, true)
-    val hideExplicit by rememberPreference(key = HideExplicitKey, defaultValue = false)
 
     val sortedSongs = remember(cachedSongs, sortType, sortDescending) {
         val sorted = when (sortType) {

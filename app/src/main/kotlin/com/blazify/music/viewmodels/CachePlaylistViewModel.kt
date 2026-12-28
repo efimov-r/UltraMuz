@@ -110,10 +110,6 @@ class CachePlaylistViewModel
                 .flowOn(Dispatchers.Default)
                 .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
-        fun removeSongFromCache(songId: String) {
-            playerCache.removeResource(songId)
-        }
-
         private companion object {
             const val CACHE_CHECK_MS = 2_000L
             const val HEAL_EVERY_MS = 60_000L

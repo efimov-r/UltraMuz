@@ -52,10 +52,6 @@ class AudioEffectsService @Inject constructor(
     )
     val state: StateFlow<AudioEffectsState> = _state.asStateFlow()
 
-    /** True when the device actually provides these effects. */
-    val isSupported: Boolean
-        get() = bassBoost != null || virtualizer != null || reverb != null
-
     /** Binds to a playback session; safe to call repeatedly with the same id. */
     @Synchronized
     fun attach(audioSessionId: Int) {

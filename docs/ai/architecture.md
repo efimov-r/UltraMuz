@@ -24,7 +24,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 |---|---|---|
 | `app` | `com.blazify.music` | само приложение |
 | `innertube` | `com.blazify.innertube` | внутренний API YouTube Music |
-| `betterlyrics` | `com.blazify.music.betterlyrics` | тексты Better Lyrics, разбор TTML |
+| `betterlyrics` | `com.blazify.music.betterlyrics` | только разбор TTML, нужен `LyricsPlusProvider`; сам клиент Better Lyrics — в `app`, `BetterLyricsClient.kt` |
 | `kugou` | `com.blazify.kugou` | тексты KuGou |
 | `lrclib` | `com.blazify.lrclib` | тексты LRCLIB |
 | `paxsenix` | `com.blazify.paxsenix` | тексты Paxsenix (Apple Music) |

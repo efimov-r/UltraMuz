@@ -13,20 +13,11 @@ import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import java.time.LocalDateTime
-import java.time.ZoneOffset
 
 val LocalMusicArtworkOnlineKey = booleanPreferencesKey("localMusicArtworkOnline")
 
-// Asking for a star. Days are counted by opening the app, not by the calendar
-// since install, so somebody who installed it and forgot is never asked.
-val StarPromptDaysUsedKey = intPreferencesKey("starPromptDaysUsed")
-val StarPromptLastDayKey = stringPreferencesKey("starPromptLastDay")
-val StarPromptNextAtKey = longPreferencesKey("starPromptNextAt")
-val StarPromptAsksKey = intPreferencesKey("starPromptAsks")
 val StarPromptDoneKey = booleanPreferencesKey("starPromptDone")
-val StarPromptFirstSeenKey = longPreferencesKey("starPromptFirstSeen")
 val StarPromptShownKey = intPreferencesKey("starPromptShown")
-val StarPromptLastShownKey = longPreferencesKey("starPromptLastShown")
 // The star is asked per version: the version the asks belong to and when it was first opened.
 val StarPromptVersionKey = intPreferencesKey("starPromptVersion")
 val StarPromptVersionSinceKey = longPreferencesKey("starPromptVersionSince")
@@ -55,7 +46,6 @@ enum class MiniPlayerBackgroundStyle {
 }
 
 val DensityScaleKey = floatPreferencesKey("density_scale_factor")
-val CustomDensityScaleKey = floatPreferencesKey("custom_density_scale_value")
 
 enum class DensityScale(
     val value: Float,
@@ -142,7 +132,6 @@ val YtmSyncKey = booleanPreferencesKey("ytmSync")
 val CheckForUpdatesKey = booleanPreferencesKey("checkForUpdates")
 val UpdateNotificationsEnabledKey = booleanPreferencesKey("updateNotifications")
 val BetaUpdatesKey = booleanPreferencesKey("betaUpdates")
-val LastUpdateCheckTimeKey = longPreferencesKey("lastUpdateCheckTime")
 
 val AudioQualityKey = stringPreferencesKey("audioQuality")
 
@@ -289,13 +278,10 @@ val ScrobbleDelayPercentKey = floatPreferencesKey("scrobbleDelayPercent")
 val ScrobbleMinSongDurationKey = intPreferencesKey("scrobbleMinSongDuration")
 val ScrobbleDelaySecondsKey = intPreferencesKey("scrobbleDelaySeconds")
 
-val ChipSortTypeKey = stringPreferencesKey("chipSortType")
 val SongSortTypeKey = stringPreferencesKey("songSortType")
 val SongSortDescendingKey = booleanPreferencesKey("songSortDescending")
 val PlaylistSongSortTypeKey = stringPreferencesKey("playlistSongSortType")
 val PlaylistSongSortDescendingKey = booleanPreferencesKey("playlistSongSortDescending")
-val AutoPlaylistSongSortTypeKey = stringPreferencesKey("autoPlaylistSongSortType")
-val AutoPlaylistSongSortDescendingKey = booleanPreferencesKey("autoPlaylistSongSortDescending")
 val ArtistSortTypeKey = stringPreferencesKey("artistSortType")
 val ArtistSortDescendingKey = booleanPreferencesKey("artistSortDescending")
 val AlbumSortTypeKey = stringPreferencesKey("albumSortType")
@@ -308,20 +294,11 @@ val AddToPlaylistSortDescendingKey = booleanPreferencesKey("addToPlaylistSortDes
 val AddToPlaylistAtTopKey = booleanPreferencesKey("addToPlaylistAtTop")
 val ArtistSongSortTypeKey = stringPreferencesKey("artistSongSortType")
 val ArtistSongSortDescendingKey = booleanPreferencesKey("artistSongSortDescending")
-val MixSortTypeKey = stringPreferencesKey("mixSortType")
-// Was accidentally "albumSortDescending", clobbering the album sort state.
-val MixSortDescendingKey = booleanPreferencesKey("mixSortDescending")
 
 val SongFilterKey = stringPreferencesKey("songFilter")
 val ArtistFilterKey = stringPreferencesKey("artistFilter")
 val AlbumFilterKey = stringPreferencesKey("albumFilter")
-val PodcastFilterKey = stringPreferencesKey("podcastFilter")
 
-val LastLikeSongSyncKey = longPreferencesKey("last_like_song_sync")
-val LastLibSongSyncKey = longPreferencesKey("last_library_song_sync")
-val LastAlbumSyncKey = longPreferencesKey("last_album_sync")
-val LastArtistSyncKey = longPreferencesKey("last_artist_sync")
-val LastPlaylistSyncKey = longPreferencesKey("last_playlist_sync")
 val LastFullSyncKey = longPreferencesKey("last_full_sync")
 val LastWeeklyMostPlaylistSyncKey = longPreferencesKey("last_weekly_most_playlist_sync")
 val LastMonthlyMostPlaylistSyncKey = longPreferencesKey("last_monthly_most_playlist_sync")
@@ -400,12 +377,6 @@ enum class AlbumFilter {
     UPLOADED,
 }
 
-enum class PodcastFilter {
-    EPISODES,
-    CHANNELS,
-    DOWNLOADED,
-}
-
 enum class SongSortType {
     CREATE_DATE,
     NAME,
@@ -415,13 +386,6 @@ enum class SongSortType {
 
 enum class PlaylistSongSortType {
     CUSTOM,
-    CREATE_DATE,
-    NAME,
-    ARTIST,
-    PLAY_TIME,
-}
-
-enum class AutoPlaylistSongSortType {
     CREATE_DATE,
     NAME,
     ARTIST,
@@ -455,12 +419,6 @@ enum class PlaylistSortType {
     CREATE_DATE,
     NAME,
     SONG_COUNT,
-    LAST_UPDATED,
-}
-
-enum class MixSortType {
-    CREATE_DATE,
-    NAME,
     LAST_UPDATED,
 }
 
@@ -539,31 +497,11 @@ val HistoryDuration = floatPreferencesKey("historyDuration")
 
 val PlayerButtonsStyleKey = stringPreferencesKey("player_buttons_style")
 val PlayerBackgroundStyleKey = stringPreferencesKey("playerBackgroundStyle")
-val ShowLyricsKey = booleanPreferencesKey("showLyrics")
-// One-time cleanup of lyrics wrongly cached by the duration-less preload bug.
-val LyricsCacheCleanupV1Key = booleanPreferencesKey("lyricsCacheCleanupV1")
-// Second cleanup: entries cached before plausibility validation existed.
-val LyricsCacheCleanupV2Key = booleanPreferencesKey("lyricsCacheCleanupV2")
-// Third cleanup: entries cached before synced-lyrics preference existed.
-val LyricsCacheCleanupV3Key = booleanPreferencesKey("lyricsCacheCleanupV3")
-// Fourth cleanup: entries cached before trust tiers + title cleaning existed.
-val LyricsCacheCleanupV4Key = booleanPreferencesKey("lyricsCacheCleanupV4")
-// Fifth cleanup: clears NOT_FOUND entries + wrong KuGou matches cached before
-// title-verified KuGou and no-NOT_FOUND-caching existed.
-val LyricsCacheCleanupV5Key = booleanPreferencesKey("lyricsCacheCleanupV5")
-// Sixth cleanup: refetch everything now that the Better Lyrics aggregator works.
-val LyricsCacheCleanupV6Key = booleanPreferencesKey("lyricsCacheCleanupV6")
-// Seventh cleanup: clears literal-"null" lyrics cached by the optString(null) bug.
-val LyricsCacheCleanupV7Key = booleanPreferencesKey("lyricsCacheCleanupV7")
-// Eighth cleanup: clears NOT_FOUND entries pinned while trusted lyrics were
-// being wrongly rejected by the plausibility check.
-val LyricsCacheCleanupV8Key = booleanPreferencesKey("lyricsCacheCleanupV8")
 // Ninth cleanup: refetch with Paxsenix (Apple Music) as the primary source.
 val LyricsCacheCleanupV9Key = booleanPreferencesKey("lyricsCacheCleanupV9")
 val LyricsCacheCleanupV10Key = booleanPreferencesKey("lyricsCacheCleanupV10")
 val LyricsTextPositionKey = stringPreferencesKey("lyricsTextPosition")
 val LyricsClickKey = booleanPreferencesKey("lyricsClick")
-val LyricsScrollKey = booleanPreferencesKey("lyricsScrollKey")
 val HideStatusBarOnFullscreenKey = booleanPreferencesKey("hideStatusBarOnFullscreen")
 val LyricsRomanizeAsMainKey = booleanPreferencesKey("lyricsRomanizeAsMain")
 val LyricsRomanizeCyrillicByLineKey = booleanPreferencesKey("lyricsRomanizeCyrillicByLine")
@@ -627,13 +565,6 @@ val SleepTimerDayTimesKey = stringPreferencesKey("sleepTimerDayTimes")
 enum class SearchSource {
     LOCAL,
     ONLINE,
-    ;
-
-    fun toggle() =
-        when (this) {
-            LOCAL -> ONLINE
-            ONLINE -> LOCAL
-        }
 }
 
 val VisitorDataKey = stringPreferencesKey("visitorData")

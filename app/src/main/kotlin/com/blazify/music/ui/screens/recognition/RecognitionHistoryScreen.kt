@@ -59,7 +59,6 @@ import com.blazify.music.constants.ThumbnailCornerRadius
 import com.blazify.music.db.entities.RecognitionHistory
 import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.ui.component.IconButton
-import com.blazify.music.ui.component.LocalMenuState
 import com.blazify.music.ui.utils.backToMain
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -69,7 +68,6 @@ import java.time.format.DateTimeFormatter
 @Composable
 fun RecognitionHistoryScreen(navController: NavController) {
     val database = LocalDatabase.current
-    val menuState = LocalMenuState.current
     val coroutineScope = rememberCoroutineScope()
     val recognizedPlayer = rememberRecognizedPlayer(navController)
 

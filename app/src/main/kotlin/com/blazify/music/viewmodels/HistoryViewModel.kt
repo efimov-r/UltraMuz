@@ -6,7 +6,6 @@
 
 package com.blazify.music.viewmodels
 
-import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.blazify.innertube.YouTube
@@ -15,7 +14,6 @@ import com.blazify.music.constants.HistorySource
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.utils.reportException
 import dagger.hilt.android.lifecycle.HiltViewModel
-import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -33,7 +31,6 @@ import javax.inject.Inject
 class HistoryViewModel
 @Inject
 constructor(
-    @ApplicationContext private val context: Context,
     val database: MusicDatabase,
 ) : ViewModel() {
     var historySource = MutableStateFlow(HistorySource.LOCAL)

@@ -19,7 +19,6 @@
     <string name="generating_image">ଚିତ୍ର ପ୍ରସ୍ତୁତ ହେଉଛି</string>
     <string name="please_wait">ଅପେକ୍ଷା କରନ୍ତୁ</string>
     <string name="cancel">ବନ୍ଦ କରନ୍ତୁ</string>
-    <string name="enable">ଚାଲୁ</string>
     <string name="player_design_radio">ରେଡିଓ</string>
     <string name="whats_new_radio_player_title">ଏକ <annotation type="accent">ପୁରୁଣା ରେଡିଓ</annotation> ଆପଣଙ୍କ ଗୀତ ବଜାଏ</string>
     <string name="whats_new_radio_player_desc">ନୂଆ ପ୍ଲେୟାର ଡିଜାଇନ୍: ଝରକାରେ ମଲାଟ, ଗୀତ ସହ ଚାଲୁଥିବା ଡାଏଲର କଣ୍ଟା, ଗୋଟିଏ ନବ୍ ଚଲାଇବା ଓ ବିରତି ପାଇଁ ଆଉ ଗୋଟିଏ ଭଲ୍ୟୁମ୍ ପାଇଁ।</string>
@@ -59,10 +58,6 @@
     <string name="report_problem_email">ଇମେଲ ଭାବେ ପଠାନ୍ତୁ</string>
     <string name="report_problem_open">ଇସୁ ଟ୍ରାକର ଖୋଲନ୍ତୁ</string>
     <string name="report_problem_copy">କ୍ଲିପବୋର୍ଡକୁ କପି କରନ୍ତୁ</string>
-    <string name="developer_more_apps">ମୋର ଆହୁରି ଆପ୍</string>
-    <string name="developer_app_blazix">ବିଜ୍ଞାପନ ବିନା ଭିଡିଓ, ଅଫଲାଇନ ଓ ପପଅପରେ</string>
-    <string name="developer_app_blazbuds">ଆପଣଙ୍କ ୱାୟରଲେସ ଇୟରବଡ୍ସ ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ</string>
-    <string name="developer_app_fitevo">AI ସହ ଫିଟନେସ, ଖାଦ୍ୟ ଓ ବ୍ୟାୟାମ</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->
     <string name="connection_title">ସଂଯୋଗ</string>
     <string name="connection_tagline">Blazify କିପରି ଇଣ୍ଟରନେଟରେ ପହଞ୍ଚିବ ବାଛନ୍ତୁ। କୌଣସି ନେଟୱର୍କ ସଙ୍ଗୀତ ଅଟକାଇଲେ ସାହାଯ୍ୟ କରେ।</string>

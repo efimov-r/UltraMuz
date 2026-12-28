@@ -29,15 +29,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.LazyRow
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import com.blazify.music.ui.theme.BlazeGradientEnd
-import com.blazify.music.ui.theme.BlazeThemeColor
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -509,51 +504,6 @@ private fun BlazeCategoryTile(
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
-        }
-    }
-}
-
-/**
- * Horizontal amber pill filter chips (Library / search-style filters). The
- * selected chip fills with the Blaze amber→orange gradient.
- */
-@Composable
-fun <T> BlazeFilterChips(
-    chips: List<Pair<T, String>>,
-    currentValue: T,
-    onSelect: (T) -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    LazyRow(
-        modifier = modifier.fillMaxWidth(),
-        contentPadding = PaddingValues(horizontal = 16.dp),
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
-    ) {
-        items(chips) { (value, label) ->
-            val selected = value == currentValue
-            Box(
-                modifier = Modifier
-                    .clip(RoundedCornerShape(50))
-                    .then(
-                        if (selected) {
-                            Modifier.background(
-                                Brush.linearGradient(listOf(BlazeThemeColor, BlazeGradientEnd)),
-                            )
-                        } else {
-                            Modifier.background(MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.4f))
-                        },
-                    )
-                    .clickable { onSelect(value) }
-                    .padding(horizontal = 16.dp, vertical = 9.dp),
-                contentAlignment = Alignment.Center,
-            ) {
-                Text(
-                    text = label,
-                    fontSize = 13.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    color = if (selected) Color(0xFF241500) else MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
         }
     }
 }

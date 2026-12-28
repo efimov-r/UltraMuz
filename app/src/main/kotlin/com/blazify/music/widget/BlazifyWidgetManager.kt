@@ -27,7 +27,6 @@ import coil3.request.crossfade
 import coil3.toBitmap
 import com.blazify.music.MainActivity
 import com.blazify.music.R
-import com.blazify.music.db.MusicDatabase
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -37,7 +36,6 @@ import javax.inject.Singleton
 @Singleton
 class BlazifyWidgetManager @Inject constructor(
     @ApplicationContext private val context: Context,
-    private val database: MusicDatabase,
     private val playlistWidgetManager: PlaylistWidgetManager,
 ) {
     private val imageLoader by lazy {

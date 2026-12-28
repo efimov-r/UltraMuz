@@ -118,16 +118,6 @@ object Shazam {
     }
 
     /**
-     * Get number of pending requests in queue
-     */
-    fun getPendingRequestsCount(): Int = requestQueue.size
-
-    /**
-     * Get number of active requests
-     */
-    fun getActiveRequestsCount(): Int = activeRequests.get()
-
-    /**
      * Clear cache
      */
     fun clearCache() {
@@ -446,7 +436,6 @@ object Shazam {
         val signature: String,
         val sampleDurationMs: Long
     ) {
-        private val mutex = Mutex()
         private var result: Result<RecognitionResult>? = null
         private var isCompleted = false
 

@@ -18,7 +18,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -46,7 +45,6 @@ import com.blazify.music.constants.ListThumbnailSize
 import com.blazify.music.constants.PlaylistSortType
 import com.blazify.music.db.entities.Playlist
 import com.blazify.music.db.entities.Song
-import com.blazify.music.models.ItemsPage
 import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.ui.component.ChipLabel
 import com.blazify.music.ui.component.CreatePlaylistDialog
@@ -106,7 +104,6 @@ fun AddToPlaylistDialogOnline(
     val database = LocalDatabase.current
     val (addToPlaylistAtTop) = rememberPreference(AddToPlaylistAtTopKey, defaultValue = true)
     val coroutineScope = rememberCoroutineScope()
-    val viewStateMap = remember { mutableStateMapOf<String, ItemsPage?>() }
     val (sortType, onSortTypeChange) = rememberEnumPreference(
         AddToPlaylistSortTypeKey,
         PlaylistSortType.NAME

@@ -41,13 +41,10 @@ import com.blazify.music.utils.BrowseArt
 import com.blazify.music.utils.GenreTaste
 import javax.inject.Inject
 
-@OptIn(ExperimentalCoroutinesApi::class)
-/** How many moods Search > Browse shows. */
-const val BROWSE_MOODS = 12
-
 /** The fewest genres Search > Browse shows, for a listener with no history yet. */
 const val BROWSE_GENRES_MIN = 6
 
+@OptIn(ExperimentalCoroutinesApi::class)
 @HiltViewModel
 class OnlineSearchSuggestionViewModel
     @Inject

@@ -116,11 +116,6 @@ class CustomEqualizerAudioProcessor : AudioProcessor {
     }
 
     /**
-     * Check if equalizer is enabled
-     */
-    fun isEnabled(): Boolean = equalizerEnabled
-
-    /**
      * Create biquad filters from ParametricEQ bands
      * Only creates filters for enabled bands below Nyquist frequency
      * Supports PK (peaking), LSC (low-shelf), and HSC (high-shelf) filter types

@@ -111,8 +111,6 @@ import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.TextRange
-import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.util.fastAny
@@ -171,8 +169,6 @@ import com.blazify.music.constants.MiniPlayerBottomSpacing
 import com.blazify.music.constants.MiniPlayerHeight
 import com.blazify.music.constants.NavigationBarAnimationSpec
 import com.blazify.music.constants.NavigationBarHeight
-import com.blazify.music.constants.PauseListenHistoryKey
-import com.blazify.music.constants.PauseSearchHistoryKey
 import com.blazify.music.constants.PreferredLyricsProvider
 import com.blazify.music.constants.PreferredLyricsProviderKey
 import com.blazify.music.constants.PureBlackKey
@@ -978,32 +974,6 @@ class MainActivity : ComponentActivity() {
                         )
                     }
 
-                val (query, onQueryChange) =
-                    rememberSaveable(stateSaver = TextFieldValue.Saver) {
-                        mutableStateOf(TextFieldValue())
-                    }
-
-                val onSearch: (String) -> Unit =
-                    remember {
-                        { searchQuery ->
-                            if (searchQuery.isNotEmpty()) {
-                                navController.navigate(SearchRoutes.resultRoute(searchQuery))
-
-                                if (dataStore[PauseSearchHistoryKey] != true) {
-                                    lifecycleScope.launch(Dispatchers.IO) {
-                                        runCatching {
-                                            database.addSearchHistory(searchQuery)
-                                        }.onFailure { throwable ->
-                                            Timber
-                                                .tag("MainActivity")
-                                                .w(throwable, "Failed to save search history for query: %s", searchQuery)
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-
                 val currentRoute by remember {
                     derivedStateOf { navBackStackEntry?.destination?.route }
                 }
@@ -1102,21 +1072,6 @@ class MainActivity : ComponentActivity() {
 
                 // Navigation tracking
                 LaunchedEffect(navBackStackEntry) {
-                    if (inSearchScreen) {
-                        val searchQuery =
-                            SearchRoutes.decodeQuery(
-                                navBackStackEntry?.arguments?.getString("query").orEmpty(),
-                            )
-                        onQueryChange(
-                            TextFieldValue(
-                                searchQuery,
-                                TextRange(searchQuery.length),
-                            ),
-                        )
-                    } else if (navigationItems.fastAny { it.route == navBackStackEntry?.destination?.route }) {
-                        onQueryChange(TextFieldValue())
-                    }
-
                     // Reset scroll behavior for main navigation items
                     if (navigationItems.fastAny { it.route == navBackStackEntry?.destination?.route }) {
                         if (navigationItems.fastAny { it.route == previousTab }) {
@@ -1248,13 +1203,6 @@ class MainActivity : ComponentActivity() {
                 var showAccountDialog by remember { mutableStateOf(false) }
                 // Saved, so the import dialog (and the import it shows) is still there after the phone turns.
                 var showSpotifyImportDialog by rememberSaveable { mutableStateOf(false) }
-
-                val pauseListenHistory by rememberPreference(PauseListenHistoryKey, defaultValue = false)
-                val eventCount by database.eventCount().collectAsStateWithLifecycle(initialValue = 0)
-                val showHistoryButton =
-                    remember(pauseListenHistory, eventCount) {
-                        !(pauseListenHistory && eventCount == 0)
-                    }
 
                 val baseBg = if (pureBlack) Color.Black else MaterialTheme.colorScheme.surfaceContainer
 

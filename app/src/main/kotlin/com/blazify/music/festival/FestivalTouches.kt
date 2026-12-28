@@ -78,14 +78,6 @@ import kotlin.math.min
 import kotlin.math.sin
 import kotlin.random.Random
 
-private val Marigold = Color(0xFFFFA726)
-private val Flame = Color(0xFFFFB300)
-private val FlameCore = Color(0xFFFFF59D)
-private val Clay = Color(0xFFB5532A)
-private val ClayLight = Color(0xFFE07A3F)
-private val ClayDark = Color(0xFF5A2614)
-private val RangoliColors = listOf(Color(0xFFFFA726), Color(0xFFE91E63), Color(0xFF26A69A), Color(0xFFFFD54F))
-
 /** Test copies built with -PforceFestival=all step through every festival with [FestivalTestButton]. */
 private val testIndex = androidx.compose.runtime.mutableIntStateOf(0)
 

@@ -19,9 +19,6 @@ object EqPresets {
     /** ISO centre frequencies, the same ten every graphic EQ uses. */
     val FREQUENCIES = listOf(31.25, 62.5, 125.0, 250.0, 500.0, 1000.0, 2000.0, 4000.0, 8000.0, 16000.0)
 
-    /** Widened slightly from the default so neighbouring bands overlap smoothly. */
-    private const val BAND_Q = 1.41
-
     const val FLAT_ID = "flat"
 
     data class EqPreset(
@@ -30,15 +27,6 @@ object EqPresets {
         /** One gain in dB per entry in [FREQUENCIES]. */
         val gains: List<Double>,
     ) {
-        fun toBands(): List<ParametricEQBand> = FREQUENCIES.mapIndexed { index, frequency ->
-            ParametricEQBand(
-                frequency = frequency,
-                gain = gains.getOrElse(index) { 0.0 },
-                q = BAND_Q,
-                filterType = FilterType.PK,
-            )
-        }
-
         /**
          * Headroom so boosted bands cannot clip. Only positive gain needs
          * compensating; a preset that only cuts leaves the preamp alone.

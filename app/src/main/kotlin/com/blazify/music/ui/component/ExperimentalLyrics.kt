@@ -100,7 +100,6 @@ import androidx.compose.ui.unit.Velocity
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
-import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalListenTogetherManager
@@ -134,7 +133,6 @@ import com.blazify.music.constants.TranslateLanguageKey
 import com.blazify.music.constants.TranslateModeKey
 import com.blazify.music.db.entities.LyricsEntity.Companion.LYRICS_NOT_FOUND
 import com.blazify.music.lyrics.JapaneseDictionary
-import com.blazify.music.lyrics.LyricsResyncHelper
 import com.blazify.music.lyrics.LyricsUtils
 import com.blazify.music.lyrics.LyricsTranslationHelper
 import com.blazify.music.lyrics.LyricsUtils.findActiveLineIndices
@@ -150,7 +148,6 @@ import com.blazify.music.utils.rememberPreference
 import com.blazify.music.viewmodels.LyricsMenuViewModel
 import com.blazify.music.viewmodels.LyricsViewModel
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.isActive
@@ -596,7 +593,6 @@ fun ExperimentalLyrics(
         }
     }
 
-    val lifecycleOwner = LocalLifecycleOwner.current
     DisposableEffect(showLyrics) {
         val activity = context as? Activity
         if (showLyrics) activity?.window?.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
@@ -725,7 +721,6 @@ fun ExperimentalLyrics(
             }
         }
 
-        val latestShowLyrics by rememberUpdatedState(showLyrics)
         val latestResyncLyrics by rememberUpdatedState(
             newValue = {
                 flingJob?.cancel()
@@ -749,14 +744,6 @@ fun ExperimentalLyrics(
                 isAutoScrollEnabled = true
             },
         )
-
-        LaunchedEffect(Unit) {
-            LyricsResyncHelper.resyncTrigger.collect {
-                if (latestShowLyrics) {
-                    latestResyncLyrics()
-                }
-            }
-        }
 
         LyricsTranslationHeader(
             status = translationStatus,

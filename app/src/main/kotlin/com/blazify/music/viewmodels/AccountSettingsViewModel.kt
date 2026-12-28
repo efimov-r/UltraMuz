@@ -53,31 +53,6 @@ class AccountSettingsViewModel @Inject constructor(
     }
 
     /**
-     * Logout user and clear all synced content to prevent data mixing between accounts
-     */
-    fun logoutAndClearSyncedContent(context: Context, onCookieChange: (String) -> Unit) {
-        viewModelScope.launch(Dispatchers.IO) {
-            // Clear all YouTube Music synced content first
-            syncUtils.clearAllSyncedContent()
-
-            // Then clear account preferences
-            App.forgetAccount(context)
-
-            // Clear cookie in UI
-            onCookieChange("")
-        }
-    }
-
-    /**
-     * Clear all library data including songs, albums, artists, playlists, podcasts.
-     */
-    suspend fun clearAllLibraryData() {
-        Timber.d("[LOGOUT_CLEAR] ViewModel: clearAllLibraryData called")
-        syncUtils.clearAllLibraryData()
-        Timber.d("[LOGOUT_CLEAR] ViewModel: clearAllLibraryData completed")
-    }
-
-    /**
      * Forget the account FIRST (clearing auth so all background syncs skip),
      * THEN clear all library data. This prevents sync operations that are
      * triggered by the database becoming empty from re-adding songs.

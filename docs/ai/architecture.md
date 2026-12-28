@@ -53,7 +53,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | `db` | Room: `MusicDatabase`, `DatabaseDao`, `daos`, `entities` |
 | `di` | модули Hilt и qualifiers |
 | `discord` | статус в Discord: вход, gateway, шаблоны |
-| `eq` | эквалайзер, AutoEQ, 3D-звук |
+| `eq` | эквалайзер, AutoEQ |
 | `extensions` | функции-расширения |
 | `festival` | праздничные оформления |
 | `listentogether` | Blaze Together: клиент, менеджер, кодек сообщений, часы сервера, список серверов |
@@ -218,4 +218,4 @@ Gradle: heap 4 ГБ, параллельная сборка, configuration cache;
 
 ## Тесты
 
-Unit-тесты — `app/src/test` (51 файл), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.
+Unit-тесты — `app/src/test` (50 файлов), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.

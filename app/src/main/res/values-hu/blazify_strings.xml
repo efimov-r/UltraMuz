@@ -1188,13 +1188,6 @@
     <string name="import_playlist_other">Más appok</string>
     <string name="import_playlist_other_where">Exportáld a listát CSV-fájlként abból az appból (vagy egy olyan oldallal, mint a TuneMyMusic), majd használd ezt: Beállítások › Biztonsági mentés és visszaállítás › CSV lejátszási lista importálása.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music és mások: exportáld a listát CSV-fájlként, és válaszd ki itt</string>
-    <string name="spatial_sound">3D hang</string>
-    <string name="spatial_sound_off">Ki</string>
-    <string name="spatial_sound_surround">Térhatás</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Ki. A Térhatás köréd helyezi a dalt; a 8D a fejed körül forgatja. Fejhallgatóval a legjobb</string>
-    <string name="spatial_sound_desc_surround">Térhatás: a dal körülötted lévő hangszórókból szól, a szélességével és a mögötte lévő térrel</string>
-    <string name="spatial_sound_desc_orbit">8D: a dal lassan körbejárja a fejedet</string>
     <string name="search_offline">Dalok keresése ezen a telefonon…</string>
     <string name="search_offline_notice">Nincs kapcsolat. Az offline lejátszható dalok láthatók: letöltött, gyorsítótárazott és ezen az eszközön lévő dalok.</string>
     <string name="offline_home_group">Kezdőlap kapcsolat nélkül</string>
@@ -1234,8 +1227,6 @@
     <string name="whats_new_report_desc">Egy koppintás megmondja, mi romlott el, a jelentés pedig elviszi, ami a javításhoz kell, semmi személyeset.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Kevesebb megállás</annotation>, több zene</string>
     <string name="whats_new_fewer_stops_desc">A letöltések offline is megtartják borítójukat, a sérült példányok újra letöltődnek, és a gyors koppintások már nem állítják le a dalt.</string>
-    <string name="whats_new_spatial_sound_title">A <annotation type="accent">3D hang</annotation> körülötted mozgatja a dalt</string>
-    <string name="whats_new_spatial_sound_desc">A Térhatás a körülötted lévő hangszórókra helyezi, a 8D a fejed körül forgatja. A Lejátszó beállításaiban találod.</string>
     <string name="whats_new_offline_search_title">A <annotation type="accent">keresés</annotation> kapcsolat nélkül is működik</string>
     <string name="whats_new_offline_search_desc">Cím, előadó vagy album alapján megtalálja a letöltött, gyorsítótárazott és helyi dalaidat.</string>
     <string name="whats_new_trending_title">A <annotation type="accent">Felkapott</annotation> az országodat követi</string>

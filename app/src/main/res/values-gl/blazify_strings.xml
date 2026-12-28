@@ -1193,13 +1193,6 @@
     <string name="import_playlist_other">Outras apps</string>
     <string name="import_playlist_other_where">Exporta a lista como ficheiro CSV desde esa app (ou cun sitio como TuneMyMusic) e despois usa Axustes › Copia de seguridade e restauración › Importar unha lista de reprodución CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music e outras: exporta a lista como ficheiro CSV e escóllea aquí</string>
-    <string name="spatial_sound">Son 3D</string>
-    <string name="spatial_sound_off">Desactivado</string>
-    <string name="spatial_sound_surround">Envolvente</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Desactivado. Envolvente sitúa a canción ao teu redor; 8D fai que xire arredor da túa cabeza. Mellor con auriculares</string>
-    <string name="spatial_sound_desc_surround">Envolvente: a canción chega desde altofalantes ao teu redor, coa súa amplitude e a sala detrás</string>
-    <string name="spatial_sound_desc_orbit">8D: a canción xira lentamente arredor da túa cabeza</string>
     <string name="search_offline">Busca cancións neste teléfono…</string>
     <string name="search_offline_notice">Sen conexión. Amosando cancións que soan sen conexión: descargadas, na caché e neste dispositivo.</string>
     <string name="offline_home_group">Inicio sen conexión</string>
@@ -1239,8 +1232,6 @@
     <string name="whats_new_report_desc">Un toque di que fallou, e o informe leva o necesario para arranxalo, nada privado.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Menos paradas</annotation>, máis música</string>
     <string name="whats_new_fewer_stops_desc">As descargas conservan as portadas sen conexión, as copias danadas vólvense descargar e os toques rápidos xa non deteñen a canción.</string>
-    <string name="whats_new_spatial_sound_title">O <annotation type="accent">son 3D</annotation> move a canción ao teu redor</string>
-    <string name="whats_new_spatial_sound_desc">Envolvente sitúaa en altofalantes ao teu redor e 8D xira arredor da túa cabeza. Atópao nos axustes do reprodutor.</string>
     <string name="whats_new_offline_search_title">A <annotation type="accent">busca</annotation> funciona sen conexión</string>
     <string name="whats_new_offline_search_desc">Atopa as túas cancións descargadas, na caché e locais por título, artista ou álbum.</string>
     <string name="whats_new_trending_title">As <annotation type="accent">tendencias</annotation> seguen o teu país</string>

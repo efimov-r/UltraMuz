@@ -1188,13 +1188,6 @@
     <string name="import_playlist_other">Andere apps</string>
     <string name="import_playlist_other_where">Exporteer de afspeellijst als CSV-bestand uit die app (of via een site als TuneMyMusic) en gebruik daarna Instellingen › Back-up en herstel › CSV-afspeellijst importeren.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music en andere: exporteer de afspeellijst als CSV-bestand en kies hem hier</string>
-    <string name="spatial_sound">3D-geluid</string>
-    <string name="spatial_sound_off">Uit</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Uit. Surround plaatst het nummer om je heen; 8D laat het rond je hoofd draaien. Het best met een koptelefoon</string>
-    <string name="spatial_sound_desc_surround">Surround: het nummer komt uit luidsprekers om je heen, met breedte en ruimte erachter</string>
-    <string name="spatial_sound_desc_orbit">8D: het nummer draait langzaam rond je hoofd</string>
     <string name="search_offline">Zoek nummers op deze telefoon…</string>
     <string name="search_offline_notice">Geen verbinding. Nummers die offline spelen worden getoond: gedownload, gecached en op dit apparaat.</string>
     <string name="offline_home_group">Thuis zonder verbinding</string>
@@ -1234,8 +1227,6 @@
     <string name="whats_new_report_desc">Eén tik zegt wat er misging, en de melding bevat wat nodig is om het op te lossen, niets privés.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Minder haperingen</annotation>, meer muziek</string>
     <string name="whats_new_fewer_stops_desc">Downloads houden offline hun hoesjes, beschadigde kopieën worden opnieuw opgehaald en snelle tikken stoppen een nummer niet meer.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D-geluid</annotation> beweegt het nummer om je heen</string>
-    <string name="whats_new_spatial_sound_desc">Surround plaatst het op luidsprekers om je heen, 8D draait rond je hoofd. Te vinden in de spelerinstellingen.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Zoeken</annotation> werkt zonder verbinding</string>
     <string name="whats_new_offline_search_desc">Het vindt je gedownloade, gecachte en lokale nummers op titel, artiest of album.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Trending</annotation> volgt jouw land</string>

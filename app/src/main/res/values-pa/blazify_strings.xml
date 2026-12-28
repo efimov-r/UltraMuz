@@ -1177,13 +1177,6 @@
     <string name="import_playlist_other">ਹੋਰ ਐਪਾਂ</string>
     <string name="import_playlist_other_where">ਉਸ ਐਪ ਤੋਂ (ਜਾਂ TuneMyMusic ਵਰਗੀ ਸਾਈਟ ਤੋਂ) ਪਲੇਲਿਸਟ ਨੂੰ CSV ਫਾਈਲ ਵਜੋਂ ਐਕਸਪੋਰਟ ਕਰੋ, ਫਿਰ ਸੈਟਿੰਗਾਂ › ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ › CSV ਪਲੇਲਿਸਟ ਇੰਪੋਰਟ ਕਰੋ ਵਰਤੋ।</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music ਅਤੇ ਹੋਰ: ਪਲੇਲਿਸਟ ਨੂੰ CSV ਫਾਈਲ ਵਜੋਂ ਐਕਸਪੋਰਟ ਕਰੋ ਅਤੇ ਇੱਥੇ ਚੁਣੋ</string>
-    <string name="spatial_sound">3D ਆਵਾਜ਼</string>
-    <string name="spatial_sound_off">ਬੰਦ</string>
-    <string name="spatial_sound_surround">ਸਰਾਊਂਡ</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">ਬੰਦ। ਸਰਾਊਂਡ ਗੀਤ ਨੂੰ ਤੁਹਾਡੇ ਆਲੇ-ਦੁਆਲੇ ਰੱਖਦਾ ਹੈ; 8D ਇਸ ਨੂੰ ਤੁਹਾਡੇ ਸਿਰ ਦੁਆਲੇ ਘੁਮਾਉਂਦਾ ਹੈ। ਹੈੱਡਫ਼ੋਨਾਂ ਨਾਲ ਸਭ ਤੋਂ ਵਧੀਆ</string>
-    <string name="spatial_sound_desc_surround">ਸਰਾਊਂਡ: ਗੀਤ ਤੁਹਾਡੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਸਪੀਕਰਾਂ ਤੋਂ ਆਉਂਦਾ ਹੈ, ਆਪਣੀ ਚੌੜਾਈ ਅਤੇ ਪਿੱਛੇ ਕਮਰੇ ਦੇ ਅਹਿਸਾਸ ਨਾਲ</string>
-    <string name="spatial_sound_desc_orbit">8D: ਗੀਤ ਹੌਲੀ-ਹੌਲੀ ਤੁਹਾਡੇ ਸਿਰ ਦੁਆਲੇ ਘੁੰਮਦਾ ਹੈ</string>
     <string name="search_offline">ਇਸ ਫ਼ੋਨ ’ਤੇ ਗੀਤ ਖੋਜੋ…</string>
     <string name="search_offline_notice">ਕੋਈ ਕਨੈਕਸ਼ਨ ਨਹੀਂ। ਆਫ਼ਲਾਈਨ ਚੱਲਣ ਵਾਲੇ ਗੀਤ ਦਿਖਾ ਰਹੇ ਹਾਂ: ਡਾਊਨਲੋਡ ਕੀਤੇ, ਕੈਸ਼ ਕੀਤੇ ਅਤੇ ਇਸ ਡਿਵਾਈਸ ’ਤੇ।</string>
     <string name="offline_home_group">ਬਿਨਾਂ ਕਨੈਕਸ਼ਨ ਘਰ</string>
@@ -1223,8 +1216,6 @@
     <string name="whats_new_report_desc">ਇੱਕ ਟੈਪ ਦੱਸਦਾ ਹੈ ਕਿ ਕੀ ਗਲਤ ਹੋਇਆ, ਅਤੇ ਰਿਪੋਰਟ ਵਿੱਚ ਠੀਕ ਕਰਨ ਲਈ ਲੋੜੀਂਦੀ ਜਾਣਕਾਰੀ ਹੁੰਦੀ ਹੈ, ਕੁਝ ਵੀ ਨਿੱਜੀ ਨਹੀਂ।</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">ਘੱਟ ਰੁਕਾਵਟਾਂ</annotation>, ਵੱਧ ਸੰਗੀਤ</string>
     <string name="whats_new_fewer_stops_desc">ਡਾਊਨਲੋਡ ਕੀਤੇ ਗੀਤ ਆਫ਼ਲਾਈਨ ਵੀ ਆਪਣੇ ਕਵਰ ਰੱਖਦੇ ਹਨ, ਖਰਾਬ ਕਾਪੀਆਂ ਦੁਬਾਰਾ ਲਿਆਂਦੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਅਤੇ ਤੇਜ਼ ਟੈਪ ਹੁਣ ਗੀਤ ਨਹੀਂ ਰੋਕਦੇ।</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D ਆਵਾਜ਼</annotation> ਗੀਤ ਨੂੰ ਤੁਹਾਡੇ ਆਲੇ-ਦੁਆਲੇ ਘੁਮਾਉਂਦੀ ਹੈ</string>
-    <string name="whats_new_spatial_sound_desc">ਸਰਾਊਂਡ ਇਸ ਨੂੰ ਤੁਹਾਡੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਸਪੀਕਰਾਂ ’ਤੇ ਰੱਖਦਾ ਹੈ, 8D ਤੁਹਾਡੇ ਸਿਰ ਦੁਆਲੇ ਘੁੰਮਾਉਂਦਾ ਹੈ। ਇਹ ਪਲੇਅਰ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਮਿਲੇਗਾ।</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">ਖੋਜ</annotation> ਬਿਨਾਂ ਕਨੈਕਸ਼ਨ ਵੀ ਕੰਮ ਕਰਦੀ ਹੈ</string>
     <string name="whats_new_offline_search_desc">ਇਹ ਤੁਹਾਡੇ ਡਾਊਨਲੋਡ ਕੀਤੇ, ਕੈਸ਼ ਕੀਤੇ ਅਤੇ ਸਥਾਨਕ ਗੀਤਾਂ ਨੂੰ ਸਿਰਲੇਖ, ਕਲਾਕਾਰ ਜਾਂ ਐਲਬਮ ਨਾਲ ਲੱਭਦੀ ਹੈ।</string>
     <string name="whats_new_radio_player_title">ਇੱਕ <annotation type="accent">ਪੁਰਾਣਾ ਰੇਡੀਓ</annotation> ਤੁਹਾਡੇ ਗੀਤ ਚਲਾਉਂਦਾ ਹੈ</string>

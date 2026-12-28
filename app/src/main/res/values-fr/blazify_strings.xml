@@ -1197,13 +1197,6 @@
     <string name="update_prompt_title">Blazify %s est arrivé</string>
     <string name="update_prompt_body">De nouvelles fonctionnalités et corrections sont disponibles. Votre musique et votre bibliothèque restent telles quelles.</string>
     <string name="update_prompt_update">Mettre à jour</string>
-    <string name="spatial_sound">Son 3D</string>
-    <string name="spatial_sound_off">Désactivé</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Désactivé. Surround place le titre autour de vous ; 8D le fait tourner autour de votre tête. Idéal avec un casque</string>
-    <string name="spatial_sound_desc_surround">Surround : le titre vient d\'enceintes placées autour de vous, avec sa largeur et la pièce derrière</string>
-    <string name="spatial_sound_desc_orbit">8D : le titre tourne lentement autour de votre tête</string>
     <string name="search_offline">Rechercher des titres sur ce téléphone…</string>
     <string name="search_offline_notice">Pas de connexion. Affichage des titres lisibles hors ligne : téléchargés, en cache et sur cet appareil.</string>
     <string name="offline_home_group">Accueil sans connexion</string>
@@ -1227,8 +1220,6 @@
     <string name="whats_new_kind_improved">Amélioré</string>
     <string name="whats_new_kind_fixed">Corrigé</string>
     <string name="whats_new_card_position">%1$d sur %2$d</string>
-    <string name="whats_new_spatial_sound_title">Le <annotation type="accent">son 3D</annotation> vous plonge au cœur du morceau</string>
-    <string name="whats_new_spatial_sound_desc">Surround le place sur des enceintes autour de vous, 8D tourne autour de votre tête. À retrouver dans les paramètres du lecteur.</string>
     <string name="whats_new_offline_search_title">La <annotation type="accent">recherche</annotation> fonctionne sans connexion</string>
     <string name="whats_new_offline_search_desc">Elle trouve vos titres téléchargés, en cache et locaux par titre, artiste ou album.</string>
     <string name="whats_new_trending_title">Les <annotation type="accent">tendances</annotation> suivent votre pays</string>
@@ -1328,10 +1319,6 @@
     <string name="wrapped_msg_20_reveal">Vous avez fait faire des heures sup\' à nos serveurs pendant **%d minutes**.</string>
     <string name="wrapped_msg_fallback_tease">On dirait qu\'on a perdu le compte !</string>
     <string name="wrapped_msg_fallback_reveal">Mais vous avez forcément écouté **%d minutes** de musique.</string>
-    <string name="spatial_sound_hint_off">Stéréo normale, tel que le morceau a été enregistré</string>
-    <string name="spatial_sound_hint_surround">Des haut-parleurs tout autour de vous, avec l\'espace sonore du morceau derrière vous</string>
-    <string name="spatial_sound_hint_orbit">Le morceau tourne lentement en boucle dans votre tête</string>
-    <string name="spatial_sound_headphones">À écouter de préférence avec un casque</string>
     <string name="wrapped_card_minutes">%1$s minutes</string>
     <string name="wrapped_card_video">Vidéo</string>
     <string name="wrapped_card_hide">Masquer la « Rétrospective » pour cette année</string>

@@ -1222,13 +1222,6 @@
     <string name="update_prompt_title">وصل Blazify %s</string>
     <string name="update_prompt_body">الميزات الجديدة والإصلاحات جاهزة. تبقى موسيقاك ومكتبتك كما هي تمامًا.</string>
     <string name="update_prompt_update">تحديث</string>
-    <string name="spatial_sound">صوت ثلاثي الأبعاد</string>
-    <string name="spatial_sound_off">متوقف</string>
-    <string name="spatial_sound_surround">محيطي</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">متوقف. الوضع المحيطي يضع الأغنية حولك، و8D يجعلها تدور حول رأسك. الأفضل مع سماعات الرأس</string>
-    <string name="spatial_sound_desc_surround">محيطي: تأتي الأغنية من مكبرات صوت حولك، باتساعها والغرفة من خلفها</string>
-    <string name="spatial_sound_desc_orbit">8D: تدور الأغنية ببطء حول رأسك</string>
     <string name="search_offline">ابحث عن الأغاني على هذا الهاتف…</string>
     <string name="search_offline_notice">لا يوجد اتصال. تُعرض الأغاني التي تعمل دون اتصال: التي تم تنزيلها والمخزنة مؤقتًا والموجودة على هذا الجهاز.</string>
     <string name="offline_home_group">الرئيسية دون اتصال</string>
@@ -1268,8 +1261,6 @@
     <string name="whats_new_report_desc">لمسة واحدة تخبر بما حدث، ويحمل التقرير ما يلزم لإصلاحه، دون أي شيء خاص.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">توقفات أقل</annotation>، موسيقى أكثر</string>
     <string name="whats_new_fewer_stops_desc">تحتفظ التنزيلات بأغلفتها دون اتصال، وتُجلب النسخ التالفة من جديد، ولم تعد اللمسات السريعة توقف الأغنية.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">الصوت ثلاثي الأبعاد</annotation> يحرّك الأغنية حولك</string>
-    <string name="whats_new_spatial_sound_desc">الوضع المحيطي يوزّعها على مكبرات صوت حولك، و8D يدور حول رأسك. تجده في إعدادات المشغل.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">البحث</annotation> يعمل دون اتصال</string>
     <string name="whats_new_offline_search_desc">يجد أغانيك التي تم تنزيلها والمخزنة مؤقتًا والمحلية حسب العنوان أو الفنان أو الألبوم.</string>
     <string name="whats_new_trending_title"><annotation type="accent">الأكثر رواجًا</annotation> يتبع بلدك</string>

@@ -1185,13 +1185,6 @@
     <string name="import_playlist_other">Digər tətbiqlər</string>
     <string name="import_playlist_other_where">Pleylisti həmin tətbiqdən (və ya TuneMyMusic kimi saytdan) CSV faylı kimi ixrac edin, sonra Ayarlar › Ehtiyat nüsxə və bərpa › CSV pleylisti idxal et bölməsindən istifadə edin.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music və digərləri: pleylisti CSV faylı kimi ixrac edin və burada seçin</string>
-    <string name="spatial_sound">3D səs</string>
-    <string name="spatial_sound_off">Söndürülüb</string>
-    <string name="spatial_sound_surround">Əhatəli səs</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Söndürülüb. Əhatəli səs mahnını ətrafınıza yerləşdirir; 8D onu başınızın ətrafında fırladır. Qulaqlıqla daha yaxşıdır</string>
-    <string name="spatial_sound_desc_surround">Əhatəli səs: mahnı genişliyi və arxasındakı otaqla birlikdə ətrafınızdakı dinamiklərdən gəlir</string>
-    <string name="spatial_sound_desc_orbit">8D: mahnı yavaş-yavaş başınızın ətrafında fırlanır</string>
     <string name="search_offline">Bu telefondakı mahnıları axtarın…</string>
     <string name="search_offline_notice">Bağlantı yoxdur. Oflayn oxunan mahnılar göstərilir: yüklənmiş, keşlənmiş və bu cihazdakılar.</string>
     <string name="offline_home_group">Bağlantı olmadan Ana səhifə</string>
@@ -1231,8 +1224,6 @@
     <string name="whats_new_report_desc">Bir toxunuş nəyin səhv getdiyini deyir, hesabat isə düzəltmək üçün lazım olanı daşıyır, şəxsi heç nə yoxdur.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Daha az dayanma</annotation>, daha çox musiqi</string>
     <string name="whats_new_fewer_stops_desc">Endirilənlər oflayn da üz qabıqlarını saxlayır, zədələnmiş nüsxələr yenidən yüklənir və cəld toxunuşlar artıq mahnını dayandırmır.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D səs</annotation> mahnını ətrafınızda hərəkət etdirir</string>
-    <string name="whats_new_spatial_sound_desc">Əhatəli səs onu ətrafınızdakı dinamiklərə yerləşdirir, 8D başınızın ətrafında fırladır. Pleyer ayarlarında tapın.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Axtarış</annotation> bağlantı olmadan da işləyir</string>
     <string name="whats_new_offline_search_desc">Yüklənmiş, keşlənmiş və lokal mahnılarınızı ad, sənətçi və ya albom üzrə tapır.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Trenddə olanlar</annotation> ölkənizə uyğundur</string>

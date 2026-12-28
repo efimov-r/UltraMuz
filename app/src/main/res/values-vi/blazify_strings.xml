@@ -1179,13 +1179,6 @@
     <string name="update_prompt_title">Blazify %s đã có mặt</string>
     <string name="update_prompt_body">Tính năng mới và bản sửa lỗi đã sẵn sàng. Nhạc và thư viện của bạn vẫn giữ nguyên.</string>
     <string name="update_prompt_update">Cập nhật</string>
-    <string name="spatial_sound">Âm thanh 3D</string>
-    <string name="spatial_sound_off">Tắt</string>
-    <string name="spatial_sound_surround">Âm thanh vòm</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Tắt. Âm thanh vòm đặt bài hát quanh bạn; 8D đưa bài hát xoay vòng quanh đầu bạn. Nghe bằng tai nghe là tốt nhất</string>
-    <string name="spatial_sound_desc_surround">Âm thanh vòm: bài hát phát ra từ các loa quanh bạn, với độ rộng và không gian phòng phía sau</string>
-    <string name="spatial_sound_desc_orbit">8D: bài hát chậm rãi xoay quanh đầu bạn</string>
     <string name="search_offline">Tìm bài hát trên điện thoại này…</string>
     <string name="search_offline_notice">Không có kết nối. Đang hiện các bài hát phát được khi ngoại tuyến: đã tải xuống, trong bộ nhớ đệm và trên thiết bị này.</string>
     <string name="offline_home_group">Trang chủ khi không có kết nối</string>
@@ -1225,8 +1218,6 @@
     <string name="whats_new_report_desc">Một chạm cho biết điều gì đã sai, và báo cáo mang theo những gì cần để sửa, không có gì riêng tư.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Ít bị dừng hơn</annotation>, nhiều nhạc hơn</string>
     <string name="whats_new_fewer_stops_desc">Bài đã tải giữ ảnh bìa khi ngoại tuyến, bản bị hỏng được tải lại và chạm nhanh không còn làm dừng bài hát.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">Âm thanh 3D</annotation> đưa bài hát chuyển động quanh bạn</string>
-    <string name="whats_new_spatial_sound_desc">Âm thanh vòm đặt bài hát lên các loa quanh bạn, 8D xoay quanh đầu bạn. Có trong cài đặt Trình phát.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Tìm kiếm</annotation> hoạt động khi không có kết nối</string>
     <string name="whats_new_offline_search_desc">Tìm các bài hát đã tải xuống, trong bộ nhớ đệm và trên máy theo tên bài, nghệ sĩ hoặc album.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Thịnh hành</annotation> theo quốc gia của bạn</string>

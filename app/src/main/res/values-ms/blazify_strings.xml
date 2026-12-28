@@ -1184,13 +1184,6 @@
     <string name="import_playlist_other">Apl lain</string>
     <string name="import_playlist_other_where">Eksport senarai main sebagai fail CSV daripada apl itu (atau laman seperti TuneMyMusic), kemudian gunakan Tetapan › Sandaran dan pemulihan › Import senarai main CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music dan lain-lain: eksport senarai main sebagai fail CSV dan pilih di sini</string>
-    <string name="spatial_sound">Bunyi 3D</string>
-    <string name="spatial_sound_off">Mati</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Mati. Surround meletakkan lagu di sekeliling anda; 8D membuatnya berpusing mengelilingi kepala anda. Terbaik dengan fon kepala</string>
-    <string name="spatial_sound_desc_surround">Surround: lagu datang daripada pembesar suara di sekeliling anda, dengan keluasan dan suasana bilik di belakang</string>
-    <string name="spatial_sound_desc_orbit">8D: lagu berpusing perlahan-lahan mengelilingi kepala anda</string>
     <string name="search_offline">Cari lagu pada telefon ini…</string>
     <string name="search_offline_notice">Tiada sambungan. Menunjukkan lagu yang boleh dimainkan di luar talian: dimuat turun, dalam cache dan pada peranti ini.</string>
     <string name="offline_home_group">Utama tanpa sambungan</string>
@@ -1230,8 +1223,6 @@
     <string name="whats_new_report_desc">Satu ketikan memberitahu apa yang tidak kena, dan laporan membawa apa yang perlu untuk membaikinya, tiada yang peribadi.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Kurang terhenti</annotation>, lebih banyak muzik</string>
     <string name="whats_new_fewer_stops_desc">Muat turun mengekalkan kulitnya di luar talian, salinan rosak diambil semula, dan ketikan pantas tidak lagi menghentikan lagu.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">Bunyi 3D</annotation> menggerakkan lagu di sekeliling anda</string>
-    <string name="whats_new_spatial_sound_desc">Surround meletakkannya pada pembesar suara di sekeliling anda, 8D berpusing mengelilingi kepala anda. Terdapat dalam tetapan Pemain.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Carian</annotation> berfungsi tanpa sambungan</string>
     <string name="whats_new_offline_search_desc">Ia mencari lagu yang dimuat turun, dalam cache dan setempat mengikut tajuk, artis atau album.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Trending</annotation> mengikut negara anda</string>

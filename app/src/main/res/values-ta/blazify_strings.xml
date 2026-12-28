@@ -1181,13 +1181,6 @@
     <string name="import_playlist_other">பிற ஆப்கள்</string>
     <string name="import_playlist_other_where">அந்த ஆப்பிலிருந்து (அல்லது TuneMyMusic போன்ற தளத்திலிருந்து) பிளேலிஸ்ட்டை CSV கோப்பாக ஏற்றுமதி செய்யவும், பிறகு அமைப்புகள் › காப்புப்பிரதி மற்றும் மீட்டமை › CSV பிளேலிஸ்ட்டை இறக்குமதி செய் என்பதைப் பயன்படுத்தவும்.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music மற்றும் பிற: பிளேலிஸ்ட்டை CSV கோப்பாக ஏற்றுமதி செய்து இங்கே தேர்ந்தெடுக்கவும்</string>
-    <string name="spatial_sound">3D ஒலி</string>
-    <string name="spatial_sound_off">அணை</string>
-    <string name="spatial_sound_surround">சரவுண்ட்</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">அணைக்கப்பட்டுள்ளது. சரவுண்ட் பாடலை உங்களைச் சுற்றி வைக்கும்; 8D அதை உங்கள் தலையைச் சுற்றிச் சுழல வைக்கும். ஹெட்ஃபோன்களுடன் சிறந்தது</string>
-    <string name="spatial_sound_desc_surround">சரவுண்ட்: பாடல் உங்களைச் சுற்றியுள்ள ஸ்பீக்கர்களிலிருந்து அதன் அகலத்துடனும் அறை ஒலியுடனும் வரும்</string>
-    <string name="spatial_sound_desc_orbit">8D: பாடல் மெதுவாக உங்கள் தலையைச் சுற்றிச் சுழலும்</string>
     <string name="search_offline">இந்த ஃபோனில் உள்ள பாடல்களைத் தேடுக…</string>
     <string name="search_offline_notice">இணைப்பு இல்லை. ஆஃப்லைனில் இயங்கும் பாடல்கள் காட்டப்படுகின்றன: பதிவிறக்கியவை, கேச் செய்தவை மற்றும் இந்தச் சாதனத்திலுள்ளவை.</string>
     <string name="offline_home_group">இணைப்பு இல்லாதபோது முகப்பு</string>
@@ -1227,8 +1220,6 @@
     <string name="whats_new_report_desc">ஒரே தட்டலில் என்ன தவறு நடந்தது என்று சொல்லும், சரிசெய்யத் தேவையானதைப் புகார் கொண்டு செல்லும், தனிப்பட்டது எதுவும் இல்லை.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">குறைவான நிறுத்தங்கள்</annotation>, அதிக இசை</string>
     <string name="whats_new_fewer_stops_desc">பதிவிறக்கங்கள் ஆஃப்லைனிலும் அட்டைப்படங்களை வைத்திருக்கும், சேதமான நகல்கள் மீண்டும் பெறப்படும், வேகமான தட்டல்கள் இனி பாடலை நிறுத்தாது.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D ஒலி</annotation> பாடலை உங்களைச் சுற்றி நகர்த்தும்</string>
-    <string name="whats_new_spatial_sound_desc">சரவுண்ட் அதை உங்களைச் சுற்றியுள்ள ஸ்பீக்கர்களில் வைக்கும், 8D உங்கள் தலையைச் சுற்றும். பிளேயர் அமைப்புகளில் காணலாம்.</string>
     <string name="whats_new_offline_search_title">இணைப்பு இல்லாமலும் <annotation type="accent">தேடல்</annotation> வேலை செய்யும்</string>
     <string name="whats_new_offline_search_desc">பதிவிறக்கிய, கேச் செய்த மற்றும் உள்ளூர் பாடல்களைத் தலைப்பு, கலைஞர் அல்லது ஆல்பம் மூலம் கண்டுபிடிக்கும்.</string>
     <string name="whats_new_trending_title"><annotation type="accent">டிரெண்டிங்</annotation> உங்கள் நாட்டைப் பின்பற்றும்</string>

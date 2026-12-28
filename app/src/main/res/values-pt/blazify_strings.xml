@@ -1192,13 +1192,6 @@
     <string name="import_playlist_other">Outras apps</string>
     <string name="import_playlist_other_where">Exporte a lista como ficheiro CSV nessa app (ou num site como o TuneMyMusic) e depois use Definições › Cópia de segurança e restauro › Importar lista de reprodução CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music e outras: exporte a lista como ficheiro CSV e escolha-a aqui</string>
-    <string name="spatial_sound">Som 3D</string>
-    <string name="spatial_sound_off">Desativado</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Desativado. O Surround coloca a música à sua volta; o 8D fá-la girar à volta da cabeça. Melhor com auscultadores</string>
-    <string name="spatial_sound_desc_surround">Surround: a música vem de altifalantes à sua volta, com amplitude e sala por trás</string>
-    <string name="spatial_sound_desc_orbit">8D: a música gira lentamente à volta da sua cabeça</string>
     <string name="search_offline">Pesquisar músicas neste telemóvel…</string>
     <string name="search_offline_notice">Sem ligação. A mostrar músicas que tocam offline: transferidas, em cache e neste dispositivo.</string>
     <string name="offline_home_group">Início sem ligação</string>
@@ -1238,8 +1231,6 @@
     <string name="whats_new_report_desc">Um toque diz o que correu mal, e o relatório leva o necessário para o corrigir, nada privado.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Menos paragens</annotation>, mais música</string>
     <string name="whats_new_fewer_stops_desc">As transferências mantêm as capas sem ligação, as cópias danificadas são obtidas de novo e os toques rápidos já não param a música.</string>
-    <string name="whats_new_spatial_sound_title">O <annotation type="accent">som 3D</annotation> move a música à sua volta</string>
-    <string name="whats_new_spatial_sound_desc">O Surround coloca-a em altifalantes à sua volta, o 8D gira à volta da cabeça. Está nas definições do Leitor.</string>
     <string name="whats_new_offline_search_title">A <annotation type="accent">pesquisa</annotation> funciona sem ligação</string>
     <string name="whats_new_offline_search_desc">Encontra as músicas transferidas, em cache e locais por título, artista ou álbum.</string>
     <string name="whats_new_trending_title">As <annotation type="accent">tendências</annotation> seguem o seu país</string>

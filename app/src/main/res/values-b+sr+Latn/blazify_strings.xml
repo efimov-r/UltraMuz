@@ -1191,13 +1191,6 @@
     <string name="import_playlist_other">Druge aplikacije</string>
     <string name="import_playlist_other_where">Izvezi plejlistu kao CSV datoteku iz te aplikacije (ili sa sajta kao što je TuneMyMusic), pa koristi Podešavanja › Rezervne kopije i vraćanje › Uvezi CSV plejlistu.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music i druge: izvezi plejlistu kao CSV datoteku i izaberi je ovde</string>
-    <string name="spatial_sound">3D zvuk</string>
-    <string name="spatial_sound_off">Isključeno</string>
-    <string name="spatial_sound_surround">Suraund</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Isključeno. Suraund smešta pesmu oko tebe; 8D je šalje da kruži oko tvoje glave. Najbolje sa slušalicama</string>
-    <string name="spatial_sound_desc_surround">Suraund: pesma dolazi iz zvučnika oko tebe, sa širinom i prostorom iza sebe</string>
-    <string name="spatial_sound_desc_orbit">8D: pesma polako kruži oko tvoje glave</string>
     <string name="search_offline">Pretraži pesme na ovom telefonu…</string>
     <string name="search_offline_notice">Nema veze. Prikazuju se pesme koje rade van mreže: preuzete, keširane i na ovom uređaju.</string>
     <string name="offline_home_group">Početna bez veze</string>
@@ -1237,8 +1230,6 @@
     <string name="whats_new_report_desc">Jedan dodir kaže šta je pošlo naopako, a prijava nosi ono što je potrebno za popravku, ništa privatno.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Manje prekida</annotation>, više muzike</string>
     <string name="whats_new_fewer_stops_desc">Preuzete pesme čuvaju omote i bez veze, oštećene kopije se ponovo preuzimaju, a brzi dodiri više ne zaustavljaju pesmu.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D zvuk</annotation> pomera pesmu oko tebe</string>
-    <string name="whats_new_spatial_sound_desc">Suraund je smešta u zvučnike oko tebe, 8D kruži oko tvoje glave. Pronađi ga u podešavanjima plejera.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Pretraga</annotation> radi bez veze</string>
     <string name="whats_new_offline_search_desc">Pronalazi tvoje preuzete, keširane i lokalne pesme po naslovu, izvođaču ili albumu.</string>
     <string name="whats_new_trending_title"><annotation type="accent">U trendu</annotation> prati tvoju zemlju</string>

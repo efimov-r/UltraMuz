@@ -1177,13 +1177,6 @@
     <string name="import_playlist_other">മറ്റ് ആപ്പുകൾ</string>
     <string name="import_playlist_other_where">ആ ആപ്പിൽ നിന്ന് (അല്ലെങ്കിൽ TuneMyMusic പോലുള്ള ഒരു സൈറ്റിൽ നിന്ന്) പ്ലേലിസ്റ്റ് ഒരു CSV ഫയലായി എക്സ്പോർട്ട് ചെയ്യുക, എന്നിട്ട് ക്രമീകരണങ്ങൾ › ബാക്കപ്പും വീണ്ടെടുക്കലും › ഒരു CSV പ്ലേലിസ്റ്റ് ഇമ്പോർട്ട് ചെയ്യുക ഉപയോഗിക്കുക.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music തുടങ്ങിയവ: പ്ലേലിസ്റ്റ് ഒരു CSV ഫയലായി എക്സ്പോർട്ട് ചെയ്ത് ഇവിടെ തിരഞ്ഞെടുക്കുക</string>
-    <string name="spatial_sound">3D ശബ്ദം</string>
-    <string name="spatial_sound_off">ഓഫ്</string>
-    <string name="spatial_sound_surround">സറൗണ്ട്</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">ഓഫ്. സറൗണ്ട് പാട്ടിനെ നിങ്ങൾക്ക് ചുറ്റും വയ്ക്കുന്നു; 8D അതിനെ നിങ്ങളുടെ തലയ്ക്ക് ചുറ്റും കറക്കുന്നു. ഹെഡ്‌ഫോണുകളിൽ ഏറ്റവും മികച്ചത്</string>
-    <string name="spatial_sound_desc_surround">സറൗണ്ട്: പാട്ട് നിങ്ങൾക്ക് ചുറ്റുമുള്ള സ്പീക്കറുകളിൽ നിന്ന് വരുന്നു, വീതിയും പിന്നിൽ ഒരു മുറിയുടെ അനുഭവവുമായി</string>
-    <string name="spatial_sound_desc_orbit">8D: പാട്ട് പതിയെ നിങ്ങളുടെ തലയ്ക്ക് ചുറ്റും കറങ്ങുന്നു</string>
     <string name="search_offline">ഈ ഫോണിലെ പാട്ടുകൾ തിരയുക…</string>
     <string name="search_offline_notice">കണക്ഷനില്ല. ഓഫ്‌ലൈനായി പ്ലേ ചെയ്യുന്ന പാട്ടുകൾ കാണിക്കുന്നു: ഡൗൺലോഡ് ചെയ്തവ, കാഷ് ചെയ്തവ, ഈ ഉപകരണത്തിലുള്ളവ.</string>
     <string name="offline_home_group">കണക്ഷനില്ലാത്തപ്പോൾ ഹോം</string>
@@ -1223,8 +1216,6 @@
     <string name="whats_new_report_desc">ഒരു ടാപ്പിൽ എന്താണ് പ്രശ്നമെന്ന് പറയുന്നു, പരിഹരിക്കാൻ വേണ്ടത് റിപ്പോർട്ടിലുണ്ട്, സ്വകാര്യമായ ഒന്നുമില്ല.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">കുറവ് തടസ്സങ്ങൾ</annotation>, കൂടുതൽ സംഗീതം</string>
     <string name="whats_new_fewer_stops_desc">ഡൗൺലോഡുകൾ ഓഫ്‌ലൈനിലും കവറുകൾ സൂക്ഷിക്കുന്നു, കേടായ പകർപ്പുകൾ വീണ്ടും എടുക്കുന്നു, വേഗത്തിലുള്ള ടാപ്പുകൾ ഇനി പാട്ട് നിർത്തില്ല.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D ശബ്ദം</annotation> പാട്ടിനെ നിങ്ങൾക്ക് ചുറ്റും ചലിപ്പിക്കുന്നു</string>
-    <string name="whats_new_spatial_sound_desc">സറൗണ്ട് അതിനെ നിങ്ങൾക്ക് ചുറ്റുമുള്ള സ്പീക്കറുകളിൽ വയ്ക്കുന്നു, 8D തലയ്ക്ക് ചുറ്റും കറക്കുന്നു. പ്ലെയർ ക്രമീകരണങ്ങളിൽ കാണാം.</string>
     <string name="whats_new_offline_search_title">കണക്ഷനില്ലാതെയും <annotation type="accent">തിരയൽ</annotation> പ്രവർത്തിക്കും</string>
     <string name="whats_new_offline_search_desc">ഡൗൺലോഡ് ചെയ്തതും കാഷ് ചെയ്തതും ലോക്കലുമായ പാട്ടുകൾ പേര്, ആർട്ടിസ്റ്റ് അല്ലെങ്കിൽ ആൽബം ഉപയോഗിച്ച് കണ്ടെത്തുന്നു.</string>
     <string name="whats_new_radio_player_title">ഒരു <annotation type="accent">പഴയകാല റേഡിയോ</annotation> നിങ്ങളുടെ പാട്ടുകൾ പ്ലേ ചെയ്യുന്നു</string>

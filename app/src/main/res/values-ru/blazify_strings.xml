@@ -1206,13 +1206,6 @@
     <string name="update_prompt_title">Вышел Blazify %s</string>
     <string name="update_prompt_body">Новые функции и исправления готовы. Ваша музыка и библиотека останутся как есть.</string>
     <string name="update_prompt_update">Обновить</string>
-    <string name="spatial_sound">3D-звук</string>
-    <string name="spatial_sound_off">Выкл.</string>
-    <string name="spatial_sound_surround">Объёмный</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Выкл. Объёмный режим располагает песню вокруг вас, 8D заставляет её кружить вокруг головы. Лучше всего в наушниках</string>
-    <string name="spatial_sound_desc_surround">Объёмный: песня звучит из колонок вокруг вас, с шириной сцены и комнатой позади</string>
-    <string name="spatial_sound_desc_orbit">8D: песня медленно кружит вокруг вашей головы</string>
     <string name="search_offline">Поиск песен на этом телефоне…</string>
     <string name="search_offline_notice">Нет подключения. Показаны песни, доступные офлайн: скачанные, кэшированные и сохранённые на устройстве.</string>
     <string name="offline_home_group">Главная без подключения</string>
@@ -1252,8 +1245,6 @@
     <string name="whats_new_report_desc">Одно нажатие сообщает, что пошло не так, а в отчёте есть всё нужное для исправления и ничего личного.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Меньше остановок</annotation>, больше музыки</string>
     <string name="whats_new_fewer_stops_desc">Загрузки сохраняют обложки без сети, повреждённые копии скачиваются заново, а быстрые нажатия больше не останавливают песню.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D-звук</annotation> перемещает песню вокруг вас</string>
-    <string name="whats_new_spatial_sound_desc">Объёмный режим раскладывает её по колонкам вокруг вас, 8D кружит вокруг головы. Включается в настройках плеера.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Поиск</annotation> работает без подключения</string>
     <string name="whats_new_offline_search_desc">Находит скачанные, кэшированные и локальные песни по названию, исполнителю или альбому.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Тренды</annotation> учитывают вашу страну</string>

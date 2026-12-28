@@ -1189,13 +1189,6 @@
     <string name="import_playlist_other">برنامه‌های دیگر</string>
     <string name="import_playlist_other_where">فهرست پخش را از آن برنامه (یا سایتی مثل TuneMyMusic) به‌صورت فایل CSV خروجی بگیرید، سپس از تنظیمات › پشتیبان‌گیری و بازگردانی › وارد کردن فهرست پخش CSV استفاده کنید.</string>
     <string name="import_playlist_other_desc">Tidal، Amazon Music و بقیه: فهرست پخش را به‌صورت فایل CSV خروجی بگیرید و اینجا انتخابش کنید</string>
-    <string name="spatial_sound">صدای سه‌بعدی</string>
-    <string name="spatial_sound_off">خاموش</string>
-    <string name="spatial_sound_surround">فراگیر</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">خاموش. حالت فراگیر آهنگ را دور شما می‌چیند؛ 8D آن را دور سرتان می‌چرخاند. با هدفون بهتر است</string>
-    <string name="spatial_sound_desc_surround">فراگیر: آهنگ از بلندگوهای اطراف شما می‌آید، با وسعت و فضای اتاقش</string>
-    <string name="spatial_sound_desc_orbit">8D: آهنگ آرام دور سرتان می‌چرخد</string>
     <string name="search_offline">جستجوی آهنگ‌های این گوشی…</string>
     <string name="search_offline_notice">اتصال ندارید. آهنگ‌هایی که آفلاین پخش می‌شوند نمایش داده می‌شوند: دانلودشده، ذخیره‌شده در حافظه نهان و روی این دستگاه.</string>
     <string name="offline_home_group">خانه بدون اتصال</string>
@@ -1235,8 +1228,6 @@
     <string name="whats_new_report_desc">یک ضربه می‌گوید چه مشکلی پیش آمد و گزارش هر آنچه برای رفعش لازم است را دارد، بدون هیچ چیز خصوصی.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">توقف کمتر</annotation>، موسیقی بیشتر</string>
     <string name="whats_new_fewer_stops_desc">دانلودها کاورهایشان را آفلاین نگه می‌دارند، نسخه‌های خراب دوباره دریافت می‌شوند و ضربه‌های سریع دیگر آهنگ را متوقف نمی‌کنند.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">صدای سه‌بعدی</annotation> آهنگ را دور شما می‌چرخاند</string>
-    <string name="whats_new_spatial_sound_desc">حالت فراگیر آن را روی بلندگوهای اطرافتان می‌چیند و 8D دور سرتان می‌چرخاند. در تنظیمات پخش‌کننده پیدایش کنید.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">جستجو</annotation> بدون اتصال هم کار می‌کند</string>
     <string name="whats_new_offline_search_desc">آهنگ‌های دانلودشده، ذخیره‌شده و محلی شما را با عنوان، هنرمند یا آلبوم پیدا می‌کند.</string>
     <string name="whats_new_trending_title"><annotation type="accent">پرطرفدارها</annotation> بر اساس کشور شما</string>

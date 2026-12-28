@@ -1177,13 +1177,6 @@
     <string name="import_playlist_other">Muut sovellukset</string>
     <string name="import_playlist_other_where">Vie soittolista CSV-tiedostoksi siinä sovelluksessa (tai esimerkiksi TuneMyMusic-sivustolla) ja valitse sitten Asetukset › Varmuuskopiointi ja palautus › Tuo CSV-soittolista.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music ja muut: vie soittolista CSV-tiedostoksi ja valitse se tästä</string>
-    <string name="spatial_sound">3D-ääni</string>
-    <string name="spatial_sound_off">Pois</string>
-    <string name="spatial_sound_surround">Tilaääni</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Pois päältä. Tilaääni sijoittaa kappaleen ympärillesi; 8D saa sen kiertämään pääsi ympäri. Parhaimmillaan kuulokkeilla</string>
-    <string name="spatial_sound_desc_surround">Tilaääni: kappale kuuluu ympärilläsi olevista kaiuttimista, leveydellä ja huoneen tunnulla</string>
-    <string name="spatial_sound_desc_orbit">8D: kappale kiertää hitaasti pääsi ympäri</string>
     <string name="search_offline">Hae tämän puhelimen kappaleista…</string>
     <string name="search_offline_notice">Ei yhteyttä. Näytetään offline-tilassa toistettavat kappaleet: ladatut, välimuistissa olevat ja tämän laitteen kappaleet.</string>
     <string name="offline_home_group">Etusivu ilman yhteyttä</string>
@@ -1223,8 +1216,6 @@
     <string name="whats_new_report_desc">Yksi napautus kertoo, mikä meni vikaan, ja raportissa on korjaukseen tarvittava, ei mitään yksityistä.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Vähemmän katkoja</annotation>, enemmän musiikkia</string>
     <string name="whats_new_fewer_stops_desc">Lataukset säilyttävät kansikuvansa ilman yhteyttä, vioittuneet kopiot haetaan uudelleen, eivätkä nopeat napautukset enää pysäytä kappaletta.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D-ääni</annotation> liikuttaa kappaletta ympärilläsi</string>
-    <string name="whats_new_spatial_sound_desc">Tilaääni sijoittaa sen ympärilläsi oleviin kaiuttimiin, 8D kiertää pääsi ympäri. Löydät sen soittimen asetuksista.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Haku</annotation> toimii ilman yhteyttä</string>
     <string name="whats_new_offline_search_desc">Se löytää ladatut, välimuistissa olevat ja paikalliset kappaleesi nimen, artistin tai albumin perusteella.</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Vanha radio</annotation> soittaa kappaleitasi</string>

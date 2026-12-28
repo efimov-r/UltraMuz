@@ -1193,13 +1193,6 @@
     <string name="import_playlist_other">Altre app</string>
     <string name="import_playlist_other_where">Esporta la playlist come file CSV da quell\'app (o da un sito come TuneMyMusic), poi usa Impostazioni › Backup e ripristino › Importa una playlist CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music e altre: esporta la playlist come file CSV e sceglila qui</string>
-    <string name="spatial_sound">Suono 3D</string>
-    <string name="spatial_sound_off">Disattivato</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Disattivato. Surround mette il brano intorno a te; 8D lo fa girare intorno alla testa. Meglio con le cuffie</string>
-    <string name="spatial_sound_desc_surround">Surround: il brano arriva da altoparlanti intorno a te, con ampiezza e ambiente</string>
-    <string name="spatial_sound_desc_orbit">8D: il brano gira lentamente intorno alla tua testa</string>
     <string name="search_offline">Cerca brani su questo telefono…</string>
     <string name="search_offline_notice">Nessuna connessione. Vengono mostrati i brani riproducibili offline: scaricati, in cache e su questo dispositivo.</string>
     <string name="offline_home_group">Home senza connessione</string>
@@ -1239,8 +1232,6 @@
     <string name="whats_new_report_desc">Un tocco dice cosa è andato storto, e la segnalazione porta ciò che serve per risolverlo, niente di privato.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Meno interruzioni</annotation>, più musica</string>
     <string name="whats_new_fewer_stops_desc">I download mantengono le copertine offline, le copie danneggiate vengono riscaricate e i tocchi rapidi non fermano più il brano.</string>
-    <string name="whats_new_spatial_sound_title">Il <annotation type="accent">suono 3D</annotation> muove il brano intorno a te</string>
-    <string name="whats_new_spatial_sound_desc">Surround lo mette su altoparlanti intorno a te, 8D gira intorno alla testa. Lo trovi nelle impostazioni del lettore.</string>
     <string name="whats_new_offline_search_title">La <annotation type="accent">ricerca</annotation> funziona senza connessione</string>
     <string name="whats_new_offline_search_desc">Trova i brani scaricati, in cache e locali per titolo, artista o album.</string>
     <string name="whats_new_trending_title">Le <annotation type="accent">tendenze</annotation> seguono il tuo paese</string>

@@ -1185,13 +1185,6 @@
     <string name="import_playlist_other">Andre apper</string>
     <string name="import_playlist_other_where">Eksporter spillelisten som en CSV-fil fra den appen (eller via et nettsted som TuneMyMusic), og bruk så Innstillinger › Sikkerhetskopiering og gjenoppretting › Importer en CSV-spilleliste.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music og andre: eksporter spillelisten som en CSV-fil og velg den her</string>
-    <string name="spatial_sound">3D-lyd</string>
-    <string name="spatial_sound_off">Av</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Av. Surround plasserer sangen rundt deg; 8D sender den i sirkel rundt hodet ditt. Best med hodetelefoner</string>
-    <string name="spatial_sound_desc_surround">Surround: sangen kommer fra høyttalere rundt deg, med bredde og rom bak</string>
-    <string name="spatial_sound_desc_orbit">8D: sangen sirkler sakte rundt hodet ditt</string>
     <string name="search_offline">Søk etter sanger på denne telefonen…</string>
     <string name="search_offline_notice">Ingen tilkobling. Viser sanger som kan spilles uten nett: nedlastede, hurtiglagrede og på denne enheten.</string>
     <string name="offline_home_group">Hjem uten tilkobling</string>
@@ -1231,8 +1224,6 @@
     <string name="whats_new_report_desc">Ett trykk sier hva som gikk galt, og rapporten har det som trengs for å fikse det, ingenting privat.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Færre stopp</annotation>, mer musikk</string>
     <string name="whats_new_fewer_stops_desc">Nedlastinger beholder omslagene uten nett, skadde kopier hentes på nytt, og raske trykk stopper ikke lenger en sang.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D-lyd</annotation> flytter sangen rundt deg</string>
-    <string name="whats_new_spatial_sound_desc">Surround plasserer den på høyttalere rundt deg, 8D sirkler rundt hodet ditt. Du finner det i spillerinnstillingene.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Søk</annotation> fungerer uten tilkobling</string>
     <string name="whats_new_offline_search_desc">Det finner nedlastede, hurtiglagrede og lokale sanger etter tittel, artist eller album.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Trendende</annotation> følger landet ditt</string>

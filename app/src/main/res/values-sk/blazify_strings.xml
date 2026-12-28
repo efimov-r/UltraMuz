@@ -1199,13 +1199,6 @@
     <string name="import_playlist_other">Ďalšie aplikácie</string>
     <string name="import_playlist_other_where">Exportujte playlist z tej aplikácie ako súbor CSV (alebo cez web ako TuneMyMusic) a potom použite Nastavenia › Zálohovanie a obnovenie › Importovať playlist CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music a ďalšie: exportujte playlist ako súbor CSV a vyberte ho tu</string>
-    <string name="spatial_sound">3D zvuk</string>
-    <string name="spatial_sound_off">Vypnuté</string>
-    <string name="spatial_sound_surround">Priestorový</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Vypnuté. Priestorový zvuk umiestni skladbu okolo vás; 8D ju nechá krúžiť okolo hlavy. Najlepšie so slúchadlami</string>
-    <string name="spatial_sound_desc_surround">Priestorový: skladba znie z reproduktorov okolo vás, s jej šírkou a priestorom za vami</string>
-    <string name="spatial_sound_desc_orbit">8D: skladba pomaly krúži okolo vašej hlavy</string>
     <string name="search_offline">Hľadať skladby v tomto telefóne…</string>
     <string name="search_offline_notice">Žiadne pripojenie. Zobrazujú sa skladby, ktoré hrajú offline: stiahnuté, vo vyrovnávacej pamäti a v tomto zariadení.</string>
     <string name="offline_home_group">Domov bez pripojenia</string>
@@ -1245,8 +1238,6 @@
     <string name="whats_new_report_desc">Jedno ťuknutie povie, čo sa pokazilo, a hlásenie nesie všetko potrebné na opravu, nič súkromné.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Menej zastavení</annotation>, viac hudby</string>
     <string name="whats_new_fewer_stops_desc">Stiahnuté skladby si offline držia obaly, poškodené kópie sa stiahnu znova a rýchle ťuknutia už skladbu nezastavia.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D zvuk</annotation> presúva skladbu okolo vás</string>
-    <string name="whats_new_spatial_sound_desc">Priestorový zvuk ju rozmiestni do reproduktorov okolo vás, 8D krúži okolo hlavy. Nájdete ho v nastaveniach prehrávača.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Vyhľadávanie</annotation> funguje aj bez pripojenia</string>
     <string name="whats_new_offline_search_desc">Nájde vaše stiahnuté, uložené a lokálne skladby podľa názvu, interpreta alebo albumu.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Trendy</annotation> sa riadia vašou krajinou</string>

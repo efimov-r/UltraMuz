@@ -1179,13 +1179,6 @@
     <string name="update_prompt_title">Blazify %s が登場</string>
     <string name="update_prompt_body">新機能と修正の準備ができました。音楽やライブラリはそのまま残ります。</string>
     <string name="update_prompt_update">アップデート</string>
-    <string name="spatial_sound">3D サウンド</string>
-    <string name="spatial_sound_off">オフ</string>
-    <string name="spatial_sound_surround">サラウンド</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">オフ。サラウンドは曲をあなたの周りに配置し、8D は頭の周りを回らせます。ヘッドホン推奨</string>
-    <string name="spatial_sound_desc_surround">サラウンド：周りのスピーカーから曲が流れ、音の広がりと奥の空間も感じられます</string>
-    <string name="spatial_sound_desc_orbit">8D：曲がゆっくりと頭の周りを回ります</string>
     <string name="search_offline">このスマホの曲を検索…</string>
     <string name="search_offline_notice">接続がありません。オフラインで再生できる曲（ダウンロード済み、キャッシュ済み、このデバイス内）を表示しています。</string>
     <string name="offline_home_group">オフライン時のホーム</string>
@@ -1225,8 +1218,6 @@
     <string name="whats_new_report_desc">ワンタップで何が起きたかを伝え、修正に必要な情報だけを送ります。個人情報は含みません。</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">途切れにくく</annotation>、もっと音楽を</string>
     <string name="whats_new_fewer_stops_desc">ダウンロードした曲はオフラインでもジャケットを表示し、壊れたファイルは再取得され、素早いタップで曲が止まることもなくなりました。</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D サウンド</annotation>で曲があなたの周りを動く</string>
-    <string name="whats_new_spatial_sound_desc">サラウンドは周りのスピーカーに配置し、8D は頭の周りを回ります。プレーヤー設定にあります。</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">検索</annotation>が接続なしでも使える</string>
     <string name="whats_new_offline_search_desc">ダウンロード済み・キャッシュ済み・端末内の曲を、曲名、アーティスト、アルバムで見つけます。</string>
     <string name="whats_new_trending_title"><annotation type="accent">急上昇</annotation>があなたの国に合わせて表示</string>

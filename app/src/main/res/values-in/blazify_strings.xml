@@ -1179,13 +1179,6 @@
     <string name="update_prompt_title">Blazify %s sudah hadir</string>
     <string name="update_prompt_body">Fitur baru dan perbaikan sudah siap. Musik dan pustaka Anda tetap seperti semula.</string>
     <string name="update_prompt_update">Perbarui</string>
-    <string name="spatial_sound">Suara 3D</string>
-    <string name="spatial_sound_off">Nonaktif</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Nonaktif. Surround menempatkan lagu di sekitar Anda; 8D membuatnya berputar mengelilingi kepala. Paling bagus dengan headphone</string>
-    <string name="spatial_sound_desc_surround">Surround: lagu terdengar dari speaker di sekitar Anda, lengkap dengan lebar suara dan ruangan di belakangnya</string>
-    <string name="spatial_sound_desc_orbit">8D: lagu perlahan berputar mengelilingi kepala Anda</string>
     <string name="search_offline">Cari lagu di ponsel ini…</string>
     <string name="search_offline_notice">Tidak ada koneksi. Menampilkan lagu yang bisa diputar offline: diunduh, tersimpan di cache, dan di perangkat ini.</string>
     <string name="offline_home_group">Beranda tanpa koneksi</string>
@@ -1225,8 +1218,6 @@
     <string name="whats_new_report_desc">Satu ketukan menyebutkan apa yang salah, dan laporan membawa yang dibutuhkan untuk memperbaikinya, tanpa hal pribadi.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Lebih jarang berhenti</annotation>, lebih banyak musik</string>
     <string name="whats_new_fewer_stops_desc">Unduhan tetap punya sampul saat offline, salinan yang rusak diambil ulang, dan ketukan cepat tidak lagi menghentikan lagu.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">Suara 3D</annotation> menggerakkan lagu di sekitar Anda</string>
-    <string name="whats_new_spatial_sound_desc">Surround menempatkannya di speaker sekitar Anda, 8D berputar mengelilingi kepala. Ada di pengaturan Pemutar.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Pencarian</annotation> bekerja tanpa koneksi</string>
     <string name="whats_new_offline_search_desc">Menemukan lagu yang diunduh, tersimpan di cache, dan lokal berdasarkan judul, artis, atau album.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Sedang Tren</annotation> mengikuti negara Anda</string>

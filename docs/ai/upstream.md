@@ -142,4 +142,10 @@ Google Cast и flavor `gms` удалены тогда же ([decisions.md](decis
 - В `YTPlayerUtils.kt`, `InnerTube.kt`, `YouTube.kt` и `YouTubeClient.kt` не возвращать `videoStreamUrl`, `videoArtMusicSearch`, `webSearch`, `videoArtMusicRows`, `videoArtWebRows` и `ORIGIN_YOUTUBE`. Остальные правки автора в этих файлах брать целиком.
 - Автор добавил новую тему плеера — исправить число и список в `whats_new_core_player_designs_title` и `_desc`: у нас их шесть, у него семь.
 
+3D-звук удалён тогда же ([decisions.md](decisions.md)):
+
+- `Spatializer.kt`, `SpatialAudioProcessor.kt`, `SpatialSoundDemo.kt`, `SpatializerTest.kt` и иконки `spatial_*.xml`, `headphones_small.xml` оставить удалёнными. Иконку вернуть, если автор начал использовать её в другом месте.
+- В `MusicService.kt`, `PlayerMenu.kt`, `PlayerSettings.kt`, `BugReport.kt` и файлах «Что нового» не возвращать всё со `spatial` в имени. `Virtualizer` и `eq_virtualizer` — это эквалайзер, их правки брать.
+- После слияния искать `spatial` по `app/src` без учёта регистра: остаться должен только `baseline-prof.txt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

@@ -1197,13 +1197,6 @@
     <string name="import_playlist_other">אפליקציות אחרות</string>
     <string name="import_playlist_other_where">ייצא את הפלייליסט כקובץ CSV מאותה אפליקציה (או מאתר כמו TuneMyMusic), ואז השתמש בהגדרות › גיבוי ושחזור › ייבוא פלייליסט CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music ואחרות: ייצא את הפלייליסט כקובץ CSV ובחר אותו כאן</string>
-    <string name="spatial_sound">צליל תלת-ממדי</string>
-    <string name="spatial_sound_off">כבוי</string>
-    <string name="spatial_sound_surround">סראונד</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">כבוי. סראונד ממקם את השיר סביבך; 8D מסובב אותו סביב הראש שלך. הכי טוב עם אוזניות</string>
-    <string name="spatial_sound_desc_surround">סראונד: השיר מגיע מרמקולים סביבך, עם הרוחב והחלל שמאחוריו</string>
-    <string name="spatial_sound_desc_orbit">8D: השיר מסתובב לאט סביב הראש שלך</string>
     <string name="search_offline">חפש שירים בטלפון הזה…</string>
     <string name="search_offline_notice">אין חיבור. מוצגים שירים שמתנגנים במצב לא מקוון: שהורדו, שבמטמון ושבמכשיר הזה.</string>
     <string name="offline_home_group">מסך הבית ללא חיבור</string>
@@ -1243,8 +1236,6 @@
     <string name="whats_new_report_desc">הקשה אחת אומרת מה השתבש, והדיווח נושא את מה שצריך כדי לתקן, שום דבר פרטי.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">פחות עצירות</annotation>, יותר מוזיקה</string>
     <string name="whats_new_fewer_stops_desc">הורדות שומרות על העטיפות גם בלי חיבור, עותקים פגומים מורדים מחדש, והקשות מהירות כבר לא עוצרות שיר.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">צליל תלת-ממדי</annotation> מניע את השיר סביבך</string>
-    <string name="whats_new_spatial_sound_desc">סראונד ממקם אותו ברמקולים סביבך, 8D מסובב אותו סביב הראש. תמצא את זה בהגדרות הנגן.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">החיפוש</annotation> עובד גם בלי חיבור</string>
     <string name="whats_new_offline_search_desc">הוא מוצא שירים שהורדו, שבמטמון ומקומיים לפי שם, אמן או אלבום.</string>
     <string name="whats_new_trending_title"><annotation type="accent">הפופולרי</annotation> מותאם למדינה שלך</string>

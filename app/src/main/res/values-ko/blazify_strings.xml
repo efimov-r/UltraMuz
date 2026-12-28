@@ -1179,13 +1179,6 @@
     <string name="update_prompt_title">Blazify %s 출시</string>
     <string name="update_prompt_body">새 기능과 수정 사항이 준비됐어요. 음악과 보관함은 그대로 유지돼요.</string>
     <string name="update_prompt_update">업데이트</string>
-    <string name="spatial_sound">3D 사운드</string>
-    <string name="spatial_sound_off">끔</string>
-    <string name="spatial_sound_surround">서라운드</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">끔. 서라운드는 노래를 내 주변에 배치하고, 8D는 머리 주위를 돌게 해요. 헤드폰으로 들으면 가장 좋아요</string>
-    <string name="spatial_sound_desc_surround">서라운드: 주변 스피커에서 노래가 들리고, 소리의 폭과 뒤쪽 공간감까지 느껴져요</string>
-    <string name="spatial_sound_desc_orbit">8D: 노래가 머리 주위를 천천히 돌아요</string>
     <string name="search_offline">이 휴대폰의 노래 검색…</string>
     <string name="search_offline_notice">연결되지 않았어요. 오프라인으로 재생할 수 있는 노래(다운로드됨, 캐시됨, 이 기기에 있음)를 보여 드려요.</string>
     <string name="offline_home_group">연결이 없을 때의 홈</string>
@@ -1225,8 +1218,6 @@
     <string name="whats_new_report_desc">한 번만 탭하면 무엇이 잘못됐는지 알려 주고, 신고에는 고치는 데 필요한 것만 담겨요. 개인 정보는 없어요.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">끊김은 줄이고</annotation> 음악은 더 많이</string>
     <string name="whats_new_fewer_stops_desc">다운로드한 곡은 오프라인에서도 커버를 유지하고, 손상된 파일은 다시 받아 오며, 빠르게 탭해도 더 이상 노래가 멈추지 않아요.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D 사운드</annotation>로 노래가 내 주위를 움직여요</string>
-    <string name="whats_new_spatial_sound_desc">서라운드는 주변 스피커에 배치하고, 8D는 머리 주위를 돌아요. 플레이어 설정에서 찾을 수 있어요.</string>
     <string name="whats_new_offline_search_title">연결 없이도 <annotation type="accent">검색</annotation>할 수 있어요</string>
     <string name="whats_new_offline_search_desc">다운로드한 노래, 캐시된 노래, 기기 속 노래를 제목, 아티스트, 앨범으로 찾아요.</string>
     <string name="whats_new_trending_title"><annotation type="accent">트렌드</annotation>가 내 나라에 맞춰져요</string>

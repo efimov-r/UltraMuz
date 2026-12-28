@@ -1185,13 +1185,6 @@
     <string name="import_playlist_other">ఇతర యాప్‌లు</string>
     <string name="import_playlist_other_where">ఆ యాప్ నుండి (లేదా TuneMyMusic వంటి సైట్ నుండి) ప్లేలిస్ట్‌ను CSV ఫైల్‌గా ఎగుమతి చేయండి, ఆ తర్వాత సెట్టింగ్‌లు › బ్యాకప్ మరియు పునరుద్ధరణ › CSV ప్లేలిస్ట్‌ను దిగుమతి చేయి ఉపయోగించండి.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music మరియు ఇతరాలు: ప్లేలిస్ట్‌ను CSV ఫైల్‌గా ఎగుమతి చేసి ఇక్కడ ఎంచుకోండి</string>
-    <string name="spatial_sound">3D సౌండ్</string>
-    <string name="spatial_sound_off">ఆఫ్</string>
-    <string name="spatial_sound_surround">సరౌండ్</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">ఆఫ్. సరౌండ్ పాటను మీ చుట్టూ ఉంచుతుంది; 8D దాన్ని మీ తల చుట్టూ తిప్పుతుంది. హెడ్‌ఫోన్‌లతో ఉత్తమం</string>
-    <string name="spatial_sound_desc_surround">సరౌండ్: పాట మీ చుట్టూ ఉన్న స్పీకర్ల నుండి, దాని వెడల్పు మరియు గది వాతావరణంతో వస్తుంది</string>
-    <string name="spatial_sound_desc_orbit">8D: పాట మెల్లగా మీ తల చుట్టూ తిరుగుతుంది</string>
     <string name="search_offline">ఈ ఫోన్‌లోని పాటలను వెతకండి…</string>
     <string name="search_offline_notice">కనెక్షన్ లేదు. ఆఫ్‌లైన్‌లో ప్లే అయ్యే పాటలు చూపబడుతున్నాయి: డౌన్‌లోడ్ చేసినవి, కాష్ చేసినవి మరియు ఈ పరికరంలోనివి.</string>
     <string name="offline_home_group">కనెక్షన్ లేనప్పుడు హోమ్</string>
@@ -1231,8 +1224,6 @@
     <string name="whats_new_report_desc">ఒక్క ట్యాప్‌తో ఏమి తప్పు జరిగిందో చెబుతుంది, సరిచేయడానికి కావలసింది నివేదికలో ఉంటుంది, వ్యక్తిగతమైనది ఏదీ ఉండదు.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">తక్కువ ఆగడాలు</annotation>, ఎక్కువ సంగీతం</string>
     <string name="whats_new_fewer_stops_desc">డౌన్‌లోడ్‌లు ఆఫ్‌లైన్‌లోనూ కవర్‌లను ఉంచుకుంటాయి, పాడైన కాపీలు మళ్లీ తెచ్చుకోబడతాయి, వేగంగా నొక్కినా ఇక పాట ఆగదు.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D సౌండ్</annotation> పాటను మీ చుట్టూ తిప్పుతుంది</string>
-    <string name="whats_new_spatial_sound_desc">సరౌండ్ దాన్ని మీ చుట్టూ ఉన్న స్పీకర్లపై ఉంచుతుంది, 8D మీ తల చుట్టూ తిప్పుతుంది. ప్లేయర్ సెట్టింగ్‌లలో చూడండి.</string>
     <string name="whats_new_offline_search_title">కనెక్షన్ లేకపోయినా <annotation type="accent">సెర్చ్</annotation> పనిచేస్తుంది</string>
     <string name="whats_new_offline_search_desc">ఇది మీ డౌన్‌లోడ్ చేసిన, కాష్ చేసిన మరియు లోకల్ పాటలను శీర్షిక, కళాకారుడు లేదా ఆల్బమ్ ద్వారా కనుగొంటుంది.</string>
     <string name="whats_new_trending_title"><annotation type="accent">ట్రెండింగ్</annotation> మీ దేశాన్ని అనుసరిస్తుంది</string>

@@ -1206,13 +1206,6 @@
     <string name="import_playlist_other">Další aplikace</string>
     <string name="import_playlist_other_where">Exportujte playlist z té aplikace jako soubor CSV (nebo přes web jako TuneMyMusic) a pak použijte Nastavení › Zálohování a obnovení › Importovat playlist CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music a další: exportujte playlist jako soubor CSV a vyberte ho zde</string>
-    <string name="spatial_sound">3D zvuk</string>
-    <string name="spatial_sound_off">Vypnuto</string>
-    <string name="spatial_sound_surround">Prostorový</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Vypnuto. Prostorový zvuk rozmístí skladbu kolem vás; 8D ji nechá kroužit kolem hlavy. Nejlépe se sluchátky</string>
-    <string name="spatial_sound_desc_surround">Prostorový: skladba zní z reproduktorů kolem vás, s šířkou a prostorem za vámi</string>
-    <string name="spatial_sound_desc_orbit">8D: skladba pomalu krouží kolem vaší hlavy</string>
     <string name="search_offline">Hledat skladby v tomto telefonu…</string>
     <string name="search_offline_notice">Žádné připojení. Zobrazují se skladby, které hrají offline: stažené, v mezipaměti a v tomto zařízení.</string>
     <string name="offline_home_group">Domů bez připojení</string>
@@ -1252,8 +1245,6 @@
     <string name="whats_new_report_desc">Jedno klepnutí řekne, co se pokazilo, a hlášení nese vše potřebné k opravě, nic soukromého.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Méně zastavení</annotation>, více hudby</string>
     <string name="whats_new_fewer_stops_desc">Stažené skladby si offline drží obaly, poškozené kopie se stáhnou znovu a rychlá klepnutí už skladbu nezastaví.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D zvuk</annotation> pohybuje skladbou kolem vás</string>
-    <string name="whats_new_spatial_sound_desc">Prostorový zvuk ji rozmístí do reproduktorů kolem vás, 8D krouží kolem hlavy. Najdete ho v nastavení přehrávače.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Vyhledávání</annotation> funguje i bez připojení</string>
     <string name="whats_new_offline_search_desc">Najde stažené, uložené v mezipaměti i místní skladby podle názvu, interpreta nebo alba.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Trendy</annotation> podle vaší země</string>

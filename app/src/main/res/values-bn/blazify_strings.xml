@@ -1188,13 +1188,6 @@
     <string name="import_playlist_other">অন্যান্য অ্যাপ</string>
     <string name="import_playlist_other_where">সেই অ্যাপ থেকে (বা TuneMyMusic-এর মতো সাইট থেকে) প্লেলিস্টটি CSV ফাইল হিসেবে এক্সপোর্ট করুন, তারপর সেটিংস › ব্যাকআপ এবং রিস্টোর › একটি CSV প্লেলিস্ট ইম্পোর্ট করুন ব্যবহার করুন।</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music এবং অন্যান্য: প্লেলিস্টটি CSV ফাইল হিসেবে এক্সপোর্ট করে এখানে বেছে নিন</string>
-    <string name="spatial_sound">3D সাউন্ড</string>
-    <string name="spatial_sound_off">বন্ধ</string>
-    <string name="spatial_sound_surround">সারাউন্ড</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">বন্ধ। সারাউন্ড গানটিকে আপনার চারপাশে রাখে; 8D এটিকে আপনার মাথার চারদিকে ঘোরায়। হেডফোনে সবচেয়ে ভালো</string>
-    <string name="spatial_sound_desc_surround">সারাউন্ড: গানটি আপনার চারপাশের স্পিকার থেকে আসে, পেছনে তার বিস্তার ও ঘরের আবহসহ</string>
-    <string name="spatial_sound_desc_orbit">8D: গানটি ধীরে ধীরে আপনার মাথার চারদিকে ঘোরে</string>
     <string name="search_offline">এই ফোনের গান সার্চ করুন…</string>
     <string name="search_offline_notice">কোনো কানেকশন নেই। অফলাইনে চলে এমন গান দেখানো হচ্ছে: ডাউনলোড করা, ক্যাশ করা এবং এই ডিভাইসের গান।</string>
     <string name="offline_home_group">কানেকশন ছাড়া হোম</string>
@@ -1234,8 +1227,6 @@
     <string name="whats_new_report_desc">এক ট্যাপেই জানা যায় কী সমস্যা হয়েছে, আর রিপোর্টে থাকে ঠিক করার জন্য যা দরকার, ব্যক্তিগত কিছু নয়।</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">কম থামা</annotation>, বেশি গান</string>
     <string name="whats_new_fewer_stops_desc">ডাউনলোড করা গান অফলাইনেও কভার রাখে, নষ্ট কপি আবার আনা হয়, আর দ্রুত ট্যাপে গান আর থামে না।</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D সাউন্ড</annotation> গানটিকে আপনার চারপাশে ঘোরায়</string>
-    <string name="whats_new_spatial_sound_desc">সারাউন্ড এটিকে আপনার চারপাশের স্পিকারে রাখে, 8D আপনার মাথার চারদিকে ঘোরায়। প্লেয়ার সেটিংসে পাবেন।</string>
     <string name="whats_new_offline_search_title">কানেকশন ছাড়াও <annotation type="accent">সার্চ</annotation> কাজ করে</string>
     <string name="whats_new_offline_search_desc">এটি টাইটেল, আর্টিস্ট বা অ্যালবাম দিয়ে আপনার ডাউনলোড করা, ক্যাশ করা ও লোকাল গান খুঁজে দেয়।</string>
     <string name="whats_new_trending_title"><annotation type="accent">ট্রেন্ডিং</annotation> এখন আপনার দেশ অনুযায়ী</string>

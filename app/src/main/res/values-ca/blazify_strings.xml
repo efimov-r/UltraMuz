@@ -1201,13 +1201,6 @@
     <string name="import_playlist_other">Altres apps</string>
     <string name="import_playlist_other_where">Exporta la llista com a fitxer CSV des d\'aquella app (o amb un lloc web com TuneMyMusic) i després fes servir Configuració › Còpia de seguretat i restauració › Importa una llista CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music i altres: exporta la llista com a fitxer CSV i tria-la aquí</string>
-    <string name="spatial_sound">So 3D</string>
-    <string name="spatial_sound_off">Desactivat</string>
-    <string name="spatial_sound_surround">Envolvent</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Desactivat. Envolvent col·loca la cançó al teu voltant; 8D la fa girar al voltant del cap. Millor amb auriculars</string>
-    <string name="spatial_sound_desc_surround">Envolvent: la cançó surt d\'altaveus al teu voltant, amb amplitud i sala al darrere</string>
-    <string name="spatial_sound_desc_orbit">8D: la cançó gira lentament al voltant del teu cap</string>
     <string name="search_offline">Cerca cançons en aquest telèfon…</string>
     <string name="search_offline_notice">No hi ha connexió. Es mostren les cançons que sonen sense connexió: baixades, a la memòria cau i en aquest dispositiu.</string>
     <string name="offline_home_group">Inici sense connexió</string>
@@ -1247,8 +1240,6 @@
     <string name="whats_new_report_desc">Un toc diu què ha fallat, i l\'informe porta el necessari per arreglar-ho, res de privat.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Menys aturades</annotation>, més música</string>
     <string name="whats_new_fewer_stops_desc">Les baixades conserven les portades sense connexió, les còpies malmeses es tornen a baixar i els tocs ràpids ja no aturen la cançó.</string>
-    <string name="whats_new_spatial_sound_title">El <annotation type="accent">so 3D</annotation> mou la cançó al teu voltant</string>
-    <string name="whats_new_spatial_sound_desc">Envolvent la col·loca en altaveus al teu voltant i 8D la fa girar al voltant del cap. És a la configuració del reproductor.</string>
     <string name="whats_new_offline_search_title">La <annotation type="accent">cerca</annotation> funciona sense connexió</string>
     <string name="whats_new_offline_search_desc">Troba les cançons baixades, a la memòria cau i locals per títol, artista o àlbum.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Tendències</annotation> segueix el teu país</string>

@@ -1206,13 +1206,6 @@
     <string name="import_playlist_other">Інші застосунки</string>
     <string name="import_playlist_other_where">Експортуйте плейлист у файл CSV у тому застосунку (або через сайт на кшталт TuneMyMusic), а потім відкрийте Параметри › Резервне копіювання та відновлення › Імпорт плейлиста CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music та інші: експортуйте плейлист у файл CSV і виберіть його тут</string>
-    <string name="spatial_sound">3D-звук</string>
-    <string name="spatial_sound_off">Вимк.</string>
-    <string name="spatial_sound_surround">Об’ємний</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Вимкнено. Об’ємний режим розміщує пісню довкола вас; 8D змушує її кружляти навколо голови. Найкраще в навушниках</string>
-    <string name="spatial_sound_desc_surround">Об’ємний: пісня лунає з динаміків довкола вас, з шириною й простором кімнати</string>
-    <string name="spatial_sound_desc_orbit">8D: пісня повільно кружляє навколо голови</string>
     <string name="search_offline">Пошук пісень на телефоні…</string>
     <string name="search_offline_notice">Немає з’єднання. Показано пісні, доступні офлайн: завантажені, кешовані й на цьому пристрої.</string>
     <string name="offline_home_group">Головна без з’єднання</string>
@@ -1252,8 +1245,6 @@
     <string name="whats_new_report_desc">Одне торкання повідомляє, що пішло не так, а у звіті є все потрібне для виправлення й нічого особистого.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Менше зупинок</annotation>, більше музики</string>
     <string name="whats_new_fewer_stops_desc">Завантаження зберігають обкладинки без мережі, пошкоджені копії завантажуються знову, а швидкі торкання більше не зупиняють пісню.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D-звук</annotation> переміщує пісню довкола вас</string>
-    <string name="whats_new_spatial_sound_desc">Об’ємний режим розміщує її на динаміках довкола вас, 8D кружляє навколо голови. Шукайте в параметрах плеєра.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Пошук</annotation> працює без з’єднання</string>
     <string name="whats_new_offline_search_desc">Він знаходить завантажені, кешовані й локальні пісні за назвою, виконавцем чи альбомом.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Тренди</annotation> враховують вашу країну</string>

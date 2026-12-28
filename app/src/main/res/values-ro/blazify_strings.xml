@@ -1197,13 +1197,6 @@
     <string name="import_playlist_other">Alte aplicații</string>
     <string name="import_playlist_other_where">Exportă playlistul ca fișier CSV din acea aplicație (sau de pe un site ca TuneMyMusic), apoi folosește Setări › Backup și restaurare › Importă un playlist CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music și altele: exportă playlistul ca fișier CSV și alege-l aici</string>
-    <string name="spatial_sound">Sunet 3D</string>
-    <string name="spatial_sound_off">Dezactivat</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Dezactivat. Surround plasează melodia în jurul tău; 8D o face să se rotească în jurul capului. Cel mai bine cu căști</string>
-    <string name="spatial_sound_desc_surround">Surround: melodia vine din boxe aflate în jurul tău, cu lărgimea și spațiul ei în spate</string>
-    <string name="spatial_sound_desc_orbit">8D: melodia se rotește încet în jurul capului tău</string>
     <string name="search_offline">Caută melodii pe acest telefon…</string>
     <string name="search_offline_notice">Fără conexiune. Se afișează melodiile care pot fi redate offline: descărcate, din cache și de pe acest dispozitiv.</string>
     <string name="offline_home_group">Acasă fără conexiune</string>
@@ -1243,8 +1236,6 @@
     <string name="whats_new_report_desc">O atingere spune ce nu a mers, iar raportul conține ce trebuie pentru reparare, nimic privat.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Mai puține opriri</annotation>, mai multă muzică</string>
     <string name="whats_new_fewer_stops_desc">Descărcările își păstrează copertele offline, copiile deteriorate sunt aduse din nou, iar atingerile rapide nu mai opresc melodia.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">Sunetul 3D</annotation> mută melodia în jurul tău</string>
-    <string name="whats_new_spatial_sound_desc">Surround o plasează în boxe din jurul tău, 8D se rotește în jurul capului. Găsești opțiunea în setările playerului.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Căutarea</annotation> funcționează fără conexiune</string>
     <string name="whats_new_offline_search_desc">Găsește melodiile descărcate, din cache și locale după titlu, artist sau album.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Tendințele</annotation> urmează țara ta</string>

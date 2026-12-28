@@ -1181,13 +1181,6 @@
     <string name="import_playlist_other">Ibang mga app</string>
     <string name="import_playlist_other_where">I-export ang playlist bilang CSV file mula sa app na iyon (o sa site tulad ng TuneMyMusic), saka gamitin ang Mga pagpipilian › I-backup at ibalik › Mag-import ng CSV playlist.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music at iba pa: i-export ang playlist bilang CSV file at piliin ito rito</string>
-    <string name="spatial_sound">3D na tunog</string>
-    <string name="spatial_sound_off">Naka-off</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Naka-off. Inilalagay ng Surround ang kanta sa paligid mo; pinaiikot naman ito ng 8D sa ulo mo. Pinakamaganda gamit ang headphones</string>
-    <string name="spatial_sound_desc_surround">Surround: nagmumula ang kanta sa mga speaker sa paligid mo, may lapad at kuwarto sa likod</string>
-    <string name="spatial_sound_desc_orbit">8D: dahan-dahang umiikot ang kanta sa ulo mo</string>
     <string name="search_offline">Maghanap ng kanta sa teleponong ito…</string>
     <string name="search_offline_notice">Walang koneksyon. Ipinapakita ang mga kantang tumutugtog offline: na-download, naka-cache at nasa device na ito.</string>
     <string name="offline_home_group">Home kapag walang koneksyon</string>
@@ -1227,8 +1220,6 @@
     <string name="whats_new_report_desc">Isang tap lang para sabihin kung ano ang nangyari, at dala ng report ang kailangan para maayos ito, walang pribado.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Mas kaunting hinto</annotation>, mas maraming musika</string>
     <string name="whats_new_fewer_stops_desc">Nananatili ang mga cover ng download kahit offline, kinukuha ulit ang mga sirang kopya, at hindi na napapahinto ng mabilis na tap ang kanta.</string>
-    <string name="whats_new_spatial_sound_title">Pinaiikot ng <annotation type="accent">3D na tunog</annotation> ang kanta sa paligid mo</string>
-    <string name="whats_new_spatial_sound_desc">Inilalagay ito ng Surround sa mga speaker sa paligid mo, umiikot naman sa ulo mo ang 8D. Makikita ito sa mga setting ng Player.</string>
     <string name="whats_new_offline_search_title">Gumagana ang <annotation type="accent">paghahanap</annotation> kahit walang koneksyon</string>
     <string name="whats_new_offline_search_desc">Hinahanap nito ang mga na-download, naka-cache at lokal mong kanta ayon sa pamagat, artista o album.</string>
     <string name="whats_new_trending_title">Sinusundan ng <annotation type="accent">Sumisikat</annotation> ang bansa mo</string>

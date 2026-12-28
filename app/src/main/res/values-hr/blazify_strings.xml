@@ -1191,13 +1191,6 @@
     <string name="import_playlist_other">Druge aplikacije</string>
     <string name="import_playlist_other_where">Izvezite playlistu kao CSV datoteku iz te aplikacije (ili putem stranice kao što je TuneMyMusic), a zatim upotrijebite Postavke › Sigurnosna kopija i obnova › Uvezi CSV playlistu.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music i druge: izvezite playlistu kao CSV datoteku i odaberite je ovdje</string>
-    <string name="spatial_sound">3D zvuk</string>
-    <string name="spatial_sound_off">Isključeno</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Isključeno. Surround smješta pjesmu oko vas; 8D je vrti oko vaše glave. Najbolje sa slušalicama</string>
-    <string name="spatial_sound_desc_surround">Surround: pjesma dolazi iz zvučnika oko vas, sa širinom i prostorom iza</string>
-    <string name="spatial_sound_desc_orbit">8D: pjesma polako kruži oko vaše glave</string>
     <string name="search_offline">Pretražite pjesme na ovom telefonu…</string>
     <string name="search_offline_notice">Nema veze. Prikazuju se pjesme koje rade bez interneta: preuzete, predmemorirane i na ovom uređaju.</string>
     <string name="offline_home_group">Početna bez veze</string>
@@ -1237,8 +1230,6 @@
     <string name="whats_new_report_desc">Jedan dodir kaže što je pošlo po zlu, a prijava nosi ono što treba za popravak, ništa privatno.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Manje prekida</annotation>, više glazbe</string>
     <string name="whats_new_fewer_stops_desc">Preuzimanja čuvaju omote i izvan mreže, oštećene kopije ponovno se preuzimaju, a brzi dodiri više ne zaustavljaju pjesmu.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D zvuk</annotation> pomiče pjesmu oko vas</string>
-    <string name="whats_new_spatial_sound_desc">Surround je smješta na zvučnike oko vas, 8D kruži oko vaše glave. Pronađite ga u postavkama reproduktora.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Pretraga</annotation> radi i bez veze</string>
     <string name="whats_new_offline_search_desc">Pronalazi vaše preuzete, predmemorirane i lokalne pjesme po naslovu, izvođaču ili albumu.</string>
     <string name="whats_new_trending_title"><annotation type="accent">U trendu</annotation> prati vašu zemlju</string>

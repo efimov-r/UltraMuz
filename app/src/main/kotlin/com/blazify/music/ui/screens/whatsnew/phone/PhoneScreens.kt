@@ -10,7 +10,6 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
@@ -34,7 +33,6 @@ import com.blazify.music.ui.screens.whatsnew.demos.text
 import com.blazify.music.ui.screens.whatsnew.demos.textWidth
 import kotlin.math.PI
 import kotlin.math.abs
-import kotlin.math.cos
 import kotlin.math.sin
 
 /*
@@ -249,49 +247,6 @@ internal fun DrawScope.player(p: Ph) =
                 centredText(m, label, PLAYER_ROW_X[i], 303.7f, 4.6f, c.ink, u, bold = false)
             }
     }
-
-/** The player menu's last rows: sleep timer, equalizer, and 3D sound with its three modes. */
-internal fun DrawScope.playerMenu(
-    p: Ph,
-    top: Float,
-    chosen: Int,
-) = with(p) {
-    icon(a.moon, 18f, top + 22f, 10f, c.ink, u)
-    text(m, a.sleepTimer, 30f, top + 18f, 7.5f, c.ink, u, maxWidth = 110f)
-    icon(a.equalizer, 18f, top + 44f, 10f, c.ink, u)
-    text(m, a.equalizerLabel, 30f, top + 40f, 7.5f, c.ink, u, maxWidth = 110f)
-    icon(a.note, 18f, top + 66f, 10f, c.accent, u)
-    text(m, a.spatial, 30f, top + 62f, 7.5f, c.ink, u, bold = true, maxWidth = 110f)
-    a.spatialModes.forEachIndexed { i, mode ->
-        val x = 14f + i * 42f
-        val selected = i == chosen
-        pill(if (selected) c.accent else c.control, x, top + 78f, 38f, 18f, u)
-        centredText(m, mode, x + 19f, top + 87f, 6.5f, if (selected) c.onAccent else c.onControl, u)
-    }
-}
-
-/** Centre of 3D sound's mode [index] in the menu, for the finger. */
-internal fun spatialModeX(index: Int) = 33f + index * 42f
-
-/** A note circling the cover, behind it and in front of it, as 8D sounds. */
-internal fun DrawScope.orbitAroundCover(
-    p: Ph,
-    strength: Float,
-) = with(p) {
-    if (strength <= 0f) return@with
-    val cx = 75f
-    val cy = 114.8f
-    drawOval(
-        c.accent.fade(0.5f * strength),
-        topLeft = Offset((cx - 70f) * u, (cy - 18f) * u),
-        size = Size(140f * u, 36f * u),
-        style = Stroke(1.2f * u, pathEffect = PathEffect.dashPathEffect(floatArrayOf(4f * u, 4f * u))),
-    )
-    val angle = t * 6f * PI.toFloat()
-    val depth = sin(angle)
-    val size = 12f * (0.8f + 0.3f * (depth + 1f) / 2f)
-    icon(a.note, cx + 70f * cos(angle), cy + 18f * depth, size, c.accent.fade(strength * if (depth > 0f) 1f else 0.4f), u)
-}
 
 /** Search with no connection: the field, the notice, and the songs saved on the phone. */
 internal fun DrawScope.offlineSearch(

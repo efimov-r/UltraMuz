@@ -1179,13 +1179,6 @@
     <string name="import_playlist_other">แอปอื่นๆ</string>
     <string name="import_playlist_other_where">ส่งออกเพลย์ลิสต์เป็นไฟล์ CSV จากแอปนั้น (หรือจากเว็บอย่าง TuneMyMusic) แล้วไปที่ การตั้งค่า › สำรองข้อมูลและกู้คืน › นำเข้าเพลย์ลิสต์ CSV</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music และอื่นๆ: ส่งออกเพลย์ลิสต์เป็นไฟล์ CSV แล้วเลือกที่นี่</string>
-    <string name="spatial_sound">เสียง 3 มิติ</string>
-    <string name="spatial_sound_off">ปิด</string>
-    <string name="spatial_sound_surround">รอบทิศทาง</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">ปิดอยู่ โหมดรอบทิศทางจะวางเพลงไว้รอบตัวคุณ ส่วน 8D จะทำให้เสียงหมุนวนรอบศีรษะ ใช้กับหูฟังจะดีที่สุด</string>
-    <string name="spatial_sound_desc_surround">รอบทิศทาง: เพลงดังมาจากลำโพงรอบตัวคุณ พร้อมความกว้างและบรรยากาศของห้องด้านหลัง</string>
-    <string name="spatial_sound_desc_orbit">8D: เพลงค่อย ๆ หมุนวนรอบศีรษะของคุณ</string>
     <string name="search_offline">ค้นหาเพลงในโทรศัพท์เครื่องนี้…</string>
     <string name="search_offline_notice">ไม่มีการเชื่อมต่อ กำลังแสดงเพลงที่เล่นแบบออฟไลน์ได้: ที่ดาวน์โหลดแล้ว ที่แคชไว้ และที่อยู่ในอุปกรณ์นี้</string>
     <string name="offline_home_group">หน้าแรกเมื่อไม่มีการเชื่อมต่อ</string>
@@ -1225,8 +1218,6 @@
     <string name="whats_new_report_desc">แตะครั้งเดียวก็บอกได้ว่าเกิดอะไรขึ้น และรายงานมีสิ่งที่จำเป็นต่อการแก้ไข โดยไม่มีข้อมูลส่วนตัว</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">สะดุดน้อยลง</annotation> ฟังเพลงได้มากขึ้น</string>
     <string name="whats_new_fewer_stops_desc">เพลงที่ดาวน์โหลดยังมีปกแม้ออฟไลน์ สำเนาที่เสียจะถูกดึงมาใหม่ และการแตะเร็ว ๆ จะไม่ทำให้เพลงหยุดอีก</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">เสียง 3 มิติ</annotation> พาเพลงเคลื่อนรอบตัวคุณ</string>
-    <string name="whats_new_spatial_sound_desc">รอบทิศทางวางเสียงไว้บนลำโพงรอบตัวคุณ ส่วน 8D หมุนวนรอบศีรษะ ดูได้ในการตั้งค่าเครื่องเล่น</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">การค้นหา</annotation> ใช้ได้แม้ไม่มีการเชื่อมต่อ</string>
     <string name="whats_new_offline_search_desc">ค้นหาเพลงที่ดาวน์โหลด แคชไว้ และเพลงในเครื่องได้จากชื่อเพลง ศิลปิน หรืออัลบั้ม</string>
     <string name="whats_new_trending_title"><annotation type="accent">กำลังมาแรง</annotation> ตามประเทศของคุณ</string>

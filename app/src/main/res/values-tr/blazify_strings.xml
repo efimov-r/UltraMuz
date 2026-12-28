@@ -1188,13 +1188,6 @@
     <string name="update_prompt_title">Blazify %s geldi</string>
     <string name="update_prompt_body">Yeni özellikler ve düzeltmeler hazır. Müziklerin ve kitaplığın olduğu gibi kalır.</string>
     <string name="update_prompt_update">Güncelle</string>
-    <string name="spatial_sound">3D ses</string>
-    <string name="spatial_sound_off">Kapalı</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Kapalı. Surround şarkıyı etrafına yerleştirir; 8D onu başının etrafında döndürür. En iyisi kulaklıkla</string>
-    <string name="spatial_sound_desc_surround">Surround: şarkı etrafındaki hoparlörlerden gelir, genişliği ve arkasındaki odayla birlikte</string>
-    <string name="spatial_sound_desc_orbit">8D: şarkı yavaşça başının etrafında döner</string>
     <string name="search_offline">Bu telefondaki şarkılarda ara…</string>
     <string name="search_offline_notice">Bağlantı yok. Çevrimdışı çalan şarkılar gösteriliyor: indirilenler, önbellektekiler ve bu cihazdakiler.</string>
     <string name="offline_home_group">Bağlantı yokken Ana Sayfa</string>
@@ -1234,8 +1227,6 @@
     <string name="whats_new_report_desc">Tek dokunuş neyin ters gittiğini söyler, rapor da düzeltmek için gerekeni taşır, özel hiçbir şey yok.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Daha az durma</annotation>, daha çok müzik</string>
     <string name="whats_new_fewer_stops_desc">İndirilenler kapaklarını çevrimdışı da korur, bozuk kopyalar yeniden alınır ve hızlı dokunuşlar artık şarkıyı durdurmaz.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D ses</annotation> şarkıyı etrafında gezdirir</string>
-    <string name="whats_new_spatial_sound_desc">Surround onu etrafındaki hoparlörlere yerleştirir, 8D başının etrafında döner. Oynatıcı ayarlarında bulabilirsin.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Arama</annotation> bağlantı olmadan da çalışır</string>
     <string name="whats_new_offline_search_desc">İndirilen, önbellekteki ve yerel şarkılarını ada, sanatçıya veya albüme göre bulur.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Trendler</annotation> ülkene göre değişir</string>

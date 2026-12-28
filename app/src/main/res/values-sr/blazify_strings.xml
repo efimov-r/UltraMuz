@@ -1177,13 +1177,6 @@
     <string name="import_playlist_other">Друге апликације</string>
     <string name="import_playlist_other_where">Извези плејлисту као CSV датотеку из те апликације (или са сајта као што је TuneMyMusic), па користи Подешавања › Резервне копије и враћање › Увези CSV плејлисту.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music и друге: извези плејлисту као CSV датотеку и изабери је овде</string>
-    <string name="spatial_sound">3D звук</string>
-    <string name="spatial_sound_off">Искључено</string>
-    <string name="spatial_sound_surround">Сураунд</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Искључено. Сураунд смешта песму око тебе; 8D је шаље да кружи око твоје главе. Најбоље са слушалицама</string>
-    <string name="spatial_sound_desc_surround">Сураунд: песма долази из звучника око тебе, са ширином и простором иза себе</string>
-    <string name="spatial_sound_desc_orbit">8D: песма полако кружи око твоје главе</string>
     <string name="search_offline">Претражи песме на овом телефону…</string>
     <string name="search_offline_notice">Нема везе. Приказују се песме које раде ван мреже: преузете, кеширане и на овом уређају.</string>
     <string name="offline_home_group">Почетна без везе</string>
@@ -1223,8 +1216,6 @@
     <string name="whats_new_report_desc">Један додир каже шта је пошло наопако, а пријава носи оно што је потребно за поправку, ништа приватно.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Мање прекида</annotation>, више музике</string>
     <string name="whats_new_fewer_stops_desc">Преузете песме чувају омоте и без везе, оштећене копије се поново преузимају, а брзи додири више не заустављају песму.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D звук</annotation> помера песму око тебе</string>
-    <string name="whats_new_spatial_sound_desc">Сураунд је смешта у звучнике око тебе, 8D кружи око твоје главе. Пронађи га у подешавањима плејера.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Претрага</annotation> ради без везе</string>
     <string name="whats_new_offline_search_desc">Проналази твоје преузете, кеширане и локалне песме по наслову, извођачу или албуму.</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Стари радио</annotation> пушта твоје песме</string>

@@ -1188,13 +1188,6 @@
     <string name="update_prompt_title">Blazify %s ist da</string>
     <string name="update_prompt_body">Neue Funktionen und Fehlerbehebungen sind bereit. Deine Musik und Bibliothek bleiben genau so, wie sie sind.</string>
     <string name="update_prompt_update">Aktualisieren</string>
-    <string name="spatial_sound">3D-Sound</string>
-    <string name="spatial_sound_off">Aus</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Aus. Surround verteilt den Song um dich herum; 8D lässt ihn um deinen Kopf kreisen. Am besten mit Kopfhörern</string>
-    <string name="spatial_sound_desc_surround">Surround: Der Song kommt aus Lautsprechern um dich herum, mit seiner Breite und dem Raum dahinter</string>
-    <string name="spatial_sound_desc_orbit">8D: Der Song kreist langsam um deinen Kopf</string>
     <string name="search_offline">Songs auf diesem Telefon suchen…</string>
     <string name="search_offline_notice">Keine Verbindung. Angezeigt werden Songs, die offline laufen: heruntergeladen, im Cache und auf diesem Gerät.</string>
     <string name="offline_home_group">Startseite ohne Verbindung</string>
@@ -1234,8 +1227,6 @@
     <string name="whats_new_report_desc">Ein Tipp sagt, was schiefging, und der Bericht enthält, was zur Behebung nötig ist, nichts Privates.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Weniger Aussetzer</annotation>, mehr Musik</string>
     <string name="whats_new_fewer_stops_desc">Downloads behalten offline ihre Cover, beschädigte Kopien werden neu geladen, und schnelles Tippen stoppt keinen Song mehr.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D-Sound</annotation> bewegt den Song um dich herum</string>
-    <string name="whats_new_spatial_sound_desc">Surround verteilt ihn auf Lautsprecher um dich herum, 8D kreist um deinen Kopf. Zu finden in den Player-Einstellungen.</string>
     <string name="whats_new_offline_search_title">Die <annotation type="accent">Suche</annotation> funktioniert ohne Verbindung</string>
     <string name="whats_new_offline_search_desc">Sie findet deine heruntergeladenen, gecachten und lokalen Songs nach Titel, Künstler oder Album.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Im Trend</annotation> richtet sich nach deinem Land</string>

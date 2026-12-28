@@ -1193,13 +1193,6 @@
     <string name="import_playlist_other">Други приложения</string>
     <string name="import_playlist_other_where">Експортирайте плейлиста като CSV файл от това приложение (или от сайт като TuneMyMusic), след това използвайте Настройки › Резервно копие и възстановяване › Импортиране на CSV плейлист.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music и други: експортирайте плейлиста като CSV файл и го изберете тук</string>
-    <string name="spatial_sound">3D звук</string>
-    <string name="spatial_sound_off">Изкл.</string>
-    <string name="spatial_sound_surround">Съраунд</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Изключено. Съраунд поставя песента около вас; 8D я кара да обикаля главата ви. Най-добре със слушалки</string>
-    <string name="spatial_sound_desc_surround">Съраунд: песента идва от високоговорители около вас, с широчина и пространство зад нея</string>
-    <string name="spatial_sound_desc_orbit">8D: песента бавно обикаля главата ви</string>
     <string name="search_offline">Търсете песни в този телефон…</string>
     <string name="search_offline_notice">Няма връзка. Показват се песни, които се пускат офлайн: изтеглени, кеширани и на това устройство.</string>
     <string name="offline_home_group">Начало без връзка</string>
@@ -1239,8 +1232,6 @@
     <string name="whats_new_report_desc">Едно докосване казва какво се е объркало, а докладът носи нужното за поправката, нищо лично.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">По-малко спирания</annotation>, повече музика</string>
     <string name="whats_new_fewer_stops_desc">Изтеглените песни пазят обложките си офлайн, повредените копия се изтеглят отново, а бързите докосвания вече не спират песента.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D звукът</annotation> движи песента около вас</string>
-    <string name="whats_new_spatial_sound_desc">Съраунд я поставя във високоговорители около вас, 8D обикаля главата ви. Намерете го в настройките на плейъра.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Търсенето</annotation> работи и без връзка</string>
     <string name="whats_new_offline_search_desc">Намира изтеглените, кешираните и локалните ви песни по заглавие, изпълнител или албум.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Популярното</annotation> следва вашата страна</string>

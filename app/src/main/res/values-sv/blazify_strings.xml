@@ -1189,13 +1189,6 @@
     <string name="import_playlist_other">Andra appar</string>
     <string name="import_playlist_other_where">Exportera spellistan som en CSV-fil från den appen (eller via en sajt som TuneMyMusic) och använd sedan Inställningar › Säkerhetskopiera och återställ › Importera en CSV-spellista.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music och andra: exportera spellistan som en CSV-fil och välj den här</string>
-    <string name="spatial_sound">3D-ljud</string>
-    <string name="spatial_sound_off">Av</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Av. Surround placerar låten runt dig; 8D låter den kretsa runt ditt huvud. Bäst med hörlurar</string>
-    <string name="spatial_sound_desc_surround">Surround: låten kommer från högtalare runt dig, med bredd och rum bakom</string>
-    <string name="spatial_sound_desc_orbit">8D: låten kretsar sakta runt ditt huvud</string>
     <string name="search_offline">Sök låtar på den här telefonen…</string>
     <string name="search_offline_notice">Ingen anslutning. Visar låtar som spelas offline: nedladdade, cachade och på den här enheten.</string>
     <string name="offline_home_group">Hem utan anslutning</string>
@@ -1235,8 +1228,6 @@
     <string name="whats_new_report_desc">Ett tryck säger vad som gick fel, och rapporten har det som behövs för att rätta det, inget privat.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Färre stopp</annotation>, mer musik</string>
     <string name="whats_new_fewer_stops_desc">Nedladdningar behåller omslagen offline, skadade kopior hämtas igen och snabba tryck stoppar inte längre en låt.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D-ljud</annotation> flyttar låten runt dig</string>
-    <string name="whats_new_spatial_sound_desc">Surround placerar den i högtalare runt dig, 8D kretsar runt ditt huvud. Finns i spelarinställningarna.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Sök</annotation> fungerar utan anslutning</string>
     <string name="whats_new_offline_search_desc">Den hittar dina nedladdade, cachade och lokala låtar efter titel, artist eller album.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Populärt just nu</annotation> följer ditt land</string>

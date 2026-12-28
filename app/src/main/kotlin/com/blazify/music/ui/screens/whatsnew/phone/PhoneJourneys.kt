@@ -40,7 +40,6 @@ internal class Journey(
 
 private val JOURNEYS: Map<DemoId, Journey> =
     mapOf(
-        DemoId.SPATIAL_SOUND to Journey(8000, 0.60f) { spatialSound(it) },
         DemoId.SEARCH_OFFLINE to Journey(7600, 0.64f) { offlineSearchJourney(it) },
         DemoId.TRENDING to Journey(7600, 0.62f) { trending(it) },
         DemoId.KEEPS_PLAYING to Journey(8400, 0.76f) { keepsPlaying(it) },
@@ -85,32 +84,6 @@ private fun DrawScope.homeThenPlayer(
 ) {
     home(p)
     fromMiniPlayer(p, open) { player(p) }
-}
-
-/** 3D sound: player › menu › 8D, and the note circles the cover. */
-private fun DrawScope.spatialSound(p: Ph) {
-    val t = p.t
-    homeThenPlayer(p, ease(seg(t, 0.18f, 0.30f)))
-    orbitAroundCover(p, seg(t, 0.70f, 0.78f) * (1f - seg(t, 0.92f, 0.96f)))
-    val menu = easeOut(seg(t, 0.42f, 0.50f)) * (1f - ease(seg(t, 0.64f, 0.72f)))
-    sheet(p, menu, 128f) { top -> playerMenu(p, top, if (t > 0.60f) 2 else 0) }
-
-    val toMini = ease(seg(t, 0.06f, 0.14f))
-    val toMore = ease(seg(t, 0.32f, 0.38f))
-    val toMode = ease(seg(t, 0.52f, 0.58f))
-    tapAt(
-        p,
-        x = mix(mix(mix(120f, 60f, toMini), PLAYER_MORE_X, toMore), spatialModeX(2), toMode),
-        y = mix(mix(mix(230f, 272.4f, toMini), PLAYER_ACTIONS_Y, toMore), 192f + 87f, toMode),
-        visible = seg(t, 0.04f, 0.07f) * (1f - seg(t, 0.66f, 0.70f)),
-        tap =
-            when {
-                t < 0.30f -> seg(t, 0.14f, 0.18f)
-                t < 0.50f -> seg(t, 0.38f, 0.42f)
-                else -> seg(t, 0.58f, 0.62f)
-            },
-    )
-    backToHome(p)
 }
 
 /** Search with no connection: Home's search bar › type › the saved songs come up. */

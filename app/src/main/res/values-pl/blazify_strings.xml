@@ -1206,13 +1206,6 @@
     <string name="import_playlist_other">Inne aplikacje</string>
     <string name="import_playlist_other_where">Wyeksportuj playlistę jako plik CSV z tej aplikacji (albo przez stronę taką jak TuneMyMusic), a potem użyj Ustawienia › Kopia zapasowa i przywracanie › Importuj playlistę CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music i inne: wyeksportuj playlistę jako plik CSV i wybierz ją tutaj</string>
-    <string name="spatial_sound">Dźwięk 3D</string>
-    <string name="spatial_sound_off">Wył.</string>
-    <string name="spatial_sound_surround">Przestrzenny</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Wyłączony. Przestrzenny umieszcza utwór wokół Ciebie; 8D sprawia, że krąży wokół głowy. Najlepiej w słuchawkach</string>
-    <string name="spatial_sound_desc_surround">Przestrzenny: utwór dochodzi z głośników wokół Ciebie, z szerokością i pogłosem pomieszczenia</string>
-    <string name="spatial_sound_desc_orbit">8D: utwór powoli krąży wokół Twojej głowy</string>
     <string name="search_offline">Szukaj utworów na tym telefonie…</string>
     <string name="search_offline_notice">Brak połączenia. Pokazuję utwory dostępne offline: pobrane, z pamięci podręcznej i na tym urządzeniu.</string>
     <string name="offline_home_group">Strona główna bez połączenia</string>
@@ -1252,8 +1245,6 @@
     <string name="whats_new_report_desc">Jedno dotknięcie mówi, co poszło nie tak, a zgłoszenie zawiera to, co potrzebne do naprawy, nic prywatnego.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Mniej przerw</annotation>, więcej muzyki</string>
     <string name="whats_new_fewer_stops_desc">Pobrane utwory zachowują okładki offline, uszkodzone kopie są pobierane ponownie, a szybkie dotknięcia nie zatrzymują już utworu.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">Dźwięk 3D</annotation> przenosi utwór wokół Ciebie</string>
-    <string name="whats_new_spatial_sound_desc">Przestrzenny umieszcza go w głośnikach wokół Ciebie, 8D krąży wokół głowy. Znajdziesz go w ustawieniach odtwarzacza.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Wyszukiwanie</annotation> działa bez połączenia</string>
     <string name="whats_new_offline_search_desc">Znajduje pobrane, zapisane w pamięci podręcznej i lokalne utwory po tytule, artyście lub albumie.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Na czasie</annotation> według Twojego kraju</string>

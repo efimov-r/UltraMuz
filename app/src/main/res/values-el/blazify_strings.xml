@@ -1188,13 +1188,6 @@
     <string name="import_playlist_other">Άλλες εφαρμογές</string>
     <string name="import_playlist_other_where">Εξαγάγετε τη λίστα ως αρχείο CSV από εκείνη την εφαρμογή (ή από έναν ιστότοπο όπως το TuneMyMusic) και μετά χρησιμοποιήστε Ρυθμίσεις › Αντίγραφα ασφ. και επαναφορά › Εισαγωγή λίστας CSV.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music και άλλες: εξαγάγετε τη λίστα ως αρχείο CSV και επιλέξτε την εδώ</string>
-    <string name="spatial_sound">Ήχος 3D</string>
-    <string name="spatial_sound_off">Ανενεργό</string>
-    <string name="spatial_sound_surround">Περιφερειακός</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Ανενεργό. Ο περιφερειακός ήχος τοποθετεί το τραγούδι γύρω σας· το 8D το κάνει να περιστρέφεται γύρω από το κεφάλι σας. Καλύτερα με ακουστικά</string>
-    <string name="spatial_sound_desc_surround">Περιφερειακός: το τραγούδι έρχεται από ηχεία γύρω σας, με το εύρος του και την αίσθηση χώρου από πίσω</string>
-    <string name="spatial_sound_desc_orbit">8D: το τραγούδι περιστρέφεται αργά γύρω από το κεφάλι σας</string>
     <string name="search_offline">Αναζήτηση τραγουδιών σε αυτό το τηλέφωνο…</string>
     <string name="search_offline_notice">Δεν υπάρχει σύνδεση. Εμφανίζονται τραγούδια που παίζουν εκτός σύνδεσης: ληφθέντα, στην κρυφή μνήμη και σε αυτή τη συσκευή.</string>
     <string name="offline_home_group">Αρχική χωρίς σύνδεση</string>
@@ -1234,8 +1227,6 @@
     <string name="whats_new_report_desc">Ένα πάτημα λέει τι πήγε στραβά, και η αναφορά έχει ό,τι χρειάζεται για τη διόρθωση, τίποτα προσωπικό.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Λιγότερες διακοπές</annotation>, περισσότερη μουσική</string>
     <string name="whats_new_fewer_stops_desc">Οι λήψεις κρατούν τα εξώφυλλά τους εκτός σύνδεσης, τα κατεστραμμένα αντίγραφα κατεβαίνουν ξανά και τα γρήγορα πατήματα δεν σταματούν πια το τραγούδι.</string>
-    <string name="whats_new_spatial_sound_title">Ο <annotation type="accent">ήχος 3D</annotation> κινεί το τραγούδι γύρω σας</string>
-    <string name="whats_new_spatial_sound_desc">Ο περιφερειακός το τοποθετεί σε ηχεία γύρω σας, το 8D το περιστρέφει γύρω από το κεφάλι σας. Θα το βρείτε στις ρυθμίσεις αναπαραγωγέα.</string>
     <string name="whats_new_offline_search_title">Η <annotation type="accent">αναζήτηση</annotation> λειτουργεί χωρίς σύνδεση</string>
     <string name="whats_new_offline_search_desc">Βρίσκει τα ληφθέντα, αποθηκευμένα στην κρυφή μνήμη και τοπικά τραγούδια σας με τίτλο, καλλιτέχνη ή άλμπουμ.</string>
     <string name="whats_new_trending_title">Τα <annotation type="accent">δημοφιλή</annotation> ακολουθούν τη χώρα σας</string>

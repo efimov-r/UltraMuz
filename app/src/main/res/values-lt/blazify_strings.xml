@@ -1199,13 +1199,6 @@
     <string name="import_playlist_other">Kitos programėlės</string>
     <string name="import_playlist_other_where">Eksportuokite grojaraštį kaip CSV failą iš tos programėlės (arba per svetainę, pvz., TuneMyMusic), tada naudokite Nustatymai › Atsarginė kopija ir atkūrimas › Importuoti CSV grojaraštį.</string>
     <string name="import_playlist_other_desc">Tidal, Amazon Music ir kitos: eksportuokite grojaraštį kaip CSV failą ir pasirinkite jį čia</string>
-    <string name="spatial_sound">3D garsas</string>
-    <string name="spatial_sound_off">Išjungta</string>
-    <string name="spatial_sound_surround">Erdvinis</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Išjungta. Erdvinis garsas išdėsto dainą aplink jus; 8D suka ją aplink jūsų galvą. Geriausia su ausinėmis</string>
-    <string name="spatial_sound_desc_surround">Erdvinis: daina sklinda iš garsiakalbių aplink jus, su savo pločiu ir patalpa už nugaros</string>
-    <string name="spatial_sound_desc_orbit">8D: daina lėtai sukasi aplink jūsų galvą</string>
     <string name="search_offline">Ieškokite dainų šiame telefone…</string>
     <string name="search_offline_notice">Nėra ryšio. Rodomos dainos, kurias galima groti neprisijungus: atsisiųstos, talpykloje ir šiame įrenginyje.</string>
     <string name="offline_home_group">Pradžia be ryšio</string>
@@ -1245,8 +1238,6 @@
     <string name="whats_new_report_desc">Vienas bakstelėjimas pasako, kas nutiko, o pranešime yra tai, ko reikia pataisymui, nieko asmeniško.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Mažiau sustojimų</annotation>, daugiau muzikos</string>
     <string name="whats_new_fewer_stops_desc">Atsisiuntimai išlaiko viršelius neprisijungus, sugadintos kopijos atsiunčiamos iš naujo, o greiti bakstelėjimai nebestabdo dainos.</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D garsas</annotation> judina dainą aplink jus</string>
-    <string name="whats_new_spatial_sound_desc">Erdvinis režimas išdėsto ją garsiakalbiuose aplink jus, 8D suka aplink galvą. Rasite grotuvo nustatymuose.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Paieška</annotation> veikia ir be ryšio</string>
     <string name="whats_new_offline_search_desc">Ji randa atsisiųstas, talpykloje esančias ir vietines dainas pagal pavadinimą, atlikėją ar albumą.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Tendencijos</annotation> pagal jūsų šalį</string>

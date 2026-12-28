@@ -17,7 +17,6 @@ enum class DemoId {
     DOWNLOAD,
     RECOGNITION,
     SEARCH_OFFLINE,
-    SPATIAL_SOUND,
     QUEUE_SWIPE,
     LYRICS,
     EQUALIZER,
@@ -213,13 +212,6 @@ object WhatsNewCatalog {
                 version = "9.20.0",
                 entries =
                     listOf(
-                        FeatureEntry(
-                            id = "spatial_sound",
-                            heading = R.string.whats_new_spatial_sound_title,
-                            description = R.string.whats_new_spatial_sound_desc,
-                            demo = DemoId.SPATIAL_SOUND,
-                            icon = R.drawable.music_note,
-                        ),
                         FeatureEntry(
                             id = "offline_search",
                             heading = R.string.whats_new_offline_search_title,

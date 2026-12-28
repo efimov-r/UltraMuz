@@ -1179,13 +1179,6 @@
     <string name="update_prompt_title">Blazify %s 來了</string>
     <string name="update_prompt_body">新功能和修正已準備就緒。你的音樂和媒體庫都會原封不動。</string>
     <string name="update_prompt_update">更新</string>
-    <string name="spatial_sound">3D 音效</string>
-    <string name="spatial_sound_off">關</string>
-    <string name="spatial_sound_surround">環繞音效</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">已關閉。環繞音效讓歌曲圍繞在你四周；8D 讓它繞著你的頭旋轉。建議戴耳機聆聽</string>
-    <string name="spatial_sound_desc_surround">環繞音效：歌曲從你四周的喇叭傳來，保有聲場寬度和身後的空間感</string>
-    <string name="spatial_sound_desc_orbit">8D：歌曲緩緩繞著你的頭旋轉</string>
     <string name="search_offline">搜尋這支手機上的歌曲…</string>
     <string name="search_offline_notice">沒有網路連線。正在顯示可離線播放的歌曲：已下載、已快取和這部裝置上的歌曲。</string>
     <string name="offline_home_group">沒有網路時的首頁</string>
@@ -1225,8 +1218,6 @@
     <string name="whats_new_report_desc">輕觸一下就說明出了什麼問題，回報只帶修復所需的資訊，不含任何隱私。</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">更少中斷</annotation>，更多音樂</string>
     <string name="whats_new_fewer_stops_desc">下載的歌曲離線也保留封面，損壞的檔案會重新取得，快速連點也不會再讓歌曲停止。</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D 音效</annotation>讓歌曲在你身邊移動</string>
-    <string name="whats_new_spatial_sound_desc">環繞音效把歌曲放在你四周的喇叭上，8D 繞著你的頭旋轉。可在播放器設定中找到。</string>
     <string name="whats_new_offline_search_title">沒有網路也能<annotation type="accent">搜尋</annotation></string>
     <string name="whats_new_offline_search_desc">依標題、演出者或專輯，找出你已下載、已快取和本機的歌曲。</string>
     <string name="whats_new_trending_title"><annotation type="accent">發燒</annotation>依你所在的國家而定</string>

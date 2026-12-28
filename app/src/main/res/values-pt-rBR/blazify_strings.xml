@@ -1196,13 +1196,6 @@
     <string name="update_prompt_title">Chegou o Blazify %s</string>
     <string name="update_prompt_body">Novos recursos e correções estão prontos. Suas músicas e sua biblioteca continuam do jeito que estão.</string>
     <string name="update_prompt_update">Atualizar</string>
-    <string name="spatial_sound">Som 3D</string>
-    <string name="spatial_sound_off">Desativado</string>
-    <string name="spatial_sound_surround">Surround</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">Desativado. O Surround coloca a música ao seu redor; o 8D faz ela girar em volta da sua cabeça. Melhor com fones de ouvido</string>
-    <string name="spatial_sound_desc_surround">Surround: a música vem de caixas de som ao seu redor, com a amplitude e o ambiente por trás</string>
-    <string name="spatial_sound_desc_orbit">8D: a música gira devagar em volta da sua cabeça</string>
     <string name="search_offline">Pesquisar músicas neste celular…</string>
     <string name="search_offline_notice">Sem conexão. Mostrando as músicas que tocam offline: baixadas, em cache e neste dispositivo.</string>
     <string name="offline_home_group">Início sem conexão</string>
@@ -1242,8 +1235,6 @@
     <string name="whats_new_report_desc">Um toque diz o que deu errado, e o relatório leva o necessário para corrigir, nada pessoal.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Menos paradas</annotation>, mais música</string>
     <string name="whats_new_fewer_stops_desc">Os downloads mantêm as capas offline, cópias danificadas são baixadas de novo e toques rápidos não param mais a música.</string>
-    <string name="whats_new_spatial_sound_title">O <annotation type="accent">som 3D</annotation> move a música ao seu redor</string>
-    <string name="whats_new_spatial_sound_desc">O Surround coloca a música em caixas de som ao seu redor, o 8D gira em volta da sua cabeça. Fica nas configurações do tocador.</string>
     <string name="whats_new_offline_search_title">A <annotation type="accent">pesquisa</annotation> funciona sem conexão</string>
     <string name="whats_new_offline_search_desc">Ela encontra suas músicas baixadas, em cache e locais por título, artista ou álbum.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Em alta</annotation> acompanha o seu país</string>

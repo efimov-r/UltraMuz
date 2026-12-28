@@ -1188,13 +1188,6 @@
     <string name="update_prompt_title">Blazify %s आ गया है</string>
     <string name="update_prompt_body">नई सुविधाएँ और सुधार तैयार हैं। आपका संगीत और संग्रह जैसे हैं वैसे ही रहेंगे।</string>
     <string name="update_prompt_update">अपडेट करें</string>
-    <string name="spatial_sound">3D साउंड</string>
-    <string name="spatial_sound_off">बंद</string>
-    <string name="spatial_sound_surround">सराउंड</string>
-    <string name="spatial_sound_orbit">8D</string>
-    <string name="spatial_sound_desc_off">बंद। सराउंड गाने को आपके चारों ओर रखता है; 8D उसे आपके सिर के चारों ओर घुमाता है। हेडफ़ोन के साथ सबसे अच्छा</string>
-    <string name="spatial_sound_desc_surround">सराउंड: गाना आपके चारों ओर के स्पीकरों से आता है, अपनी चौड़ाई और पीछे के कमरे के एहसास के साथ</string>
-    <string name="spatial_sound_desc_orbit">8D: गाना धीरे-धीरे आपके सिर के चारों ओर घूमता है</string>
     <string name="search_offline">इस फ़ोन पर गाने खोजें…</string>
     <string name="search_offline_notice">कनेक्शन नहीं है। ऑफ़लाइन चलने वाले गाने दिखाए जा रहे हैं: डाउनलोड किए गए, कैश्ड और इस डिवाइस पर मौजूद।</string>
     <string name="offline_home_group">बिना कनेक्शन के मुख्य स्थान</string>
@@ -1234,8 +1227,6 @@
     <string name="whats_new_report_desc">एक टैप में पता चलता है कि क्या गड़बड़ हुई, और रिपोर्ट में ठीक करने के लिए ज़रूरी जानकारी होती है, कुछ भी निजी नहीं।</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">कम रुकावटें</annotation>, ज़्यादा संगीत</string>
     <string name="whats_new_fewer_stops_desc">डाउनलोड किए गाने ऑफ़लाइन भी अपने कवर रखते हैं, खराब कॉपियाँ दोबारा लाई जाती हैं, और जल्दी-जल्दी टैप करने से अब गाना नहीं रुकता।</string>
-    <string name="whats_new_spatial_sound_title"><annotation type="accent">3D साउंड</annotation> गाने को आपके चारों ओर घुमाता है</string>
-    <string name="whats_new_spatial_sound_desc">सराउंड इसे आपके चारों ओर के स्पीकरों पर रखता है, 8D आपके सिर के चारों ओर घूमता है। यह प्लेयर सेटिंग्स में मिलेगा।</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">खोज</annotation> बिना कनेक्शन के भी चलती है</string>
     <string name="whats_new_offline_search_desc">यह आपके डाउनलोड किए, कैश्ड और लोकल गानों को शीर्षक, कलाकार या एल्बम से ढूँढती है।</string>
     <string name="whats_new_trending_title"><annotation type="accent">प्रचलित</annotation> अब आपके देश के हिसाब से</string>

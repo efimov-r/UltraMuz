@@ -146,7 +146,6 @@ object BugReport {
             parts += "crossfade ${b("crossfadeEnabled") ?: false}"
             parts += "skip silence ${b("skipSilence") ?: false}"
             parts += "loudness normalisation ${b("audioNormalization") ?: "default"}"
-            parts += "3D sound ${p[stringPreferencesKey("spatialSound")] ?: "OFF"}"
             parts += "quality ${p[stringPreferencesKey("audioQuality")] ?: "default"}"
             parts += "volume slider ${p[floatPreferencesKey("playerVolume")] ?: 1f}"
         } else {

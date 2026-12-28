@@ -1082,12 +1082,7 @@
     <string name="player_design_full_art">Koko kansikuva</string>
     <string name="player_design_record">Levy</string>
     <string name="player_design_cassette">Kasetti</string>
-    <string name="player_design_video">Videotaide</string>
     <string name="player_design_radio">Radio</string>
-    <string name="video_on_mobile_title">Käytät mobiilidataa</string>
-    <string name="video_on_mobile_desc">Videot kuluttavat paljon enemmän dataa kuin kansikuvat, joten nyt näytetään kansikuva. Kappale soi joka tapauksessa.</string>
-    <string name="video_on_mobile_switch">Toista videoita mobiilidatalla</string>
-    <string name="video_on_mobile_switch_desc">Videotaide-soittimessa. Videot kuluttavat paljon enemmän dataa kuin kansikuvat</string>
     <string name="mini_player_design">Minisoittimen ulkoasu</string>
     <string name="mini_player_design_desc">Valitse minisoittimen ulkoasu</string>
     <string name="mini_player_design_flat">Tasainen</string>
@@ -1238,8 +1233,6 @@
     <string name="whats_new_trending_desc">Listat ja uusi hylly etusivulla näyttävät, mikä on suosittua siellä, missä asut.</string>
     <string name="whats_new_keeps_playing_title">Seuraavaksi soiva <annotation type="accent">sopii tunnelmaasi</annotation></string>
     <string name="whats_new_keeps_playing_desc">Etusivulta valittua kappaletta seuraa lisää samaa kieltä ja tyyliä, ja musiikki jatkuu, kun lista loppuu.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Videotaide</annotation> löytää oikean musiikkivideon</string>
-    <string name="whats_new_video_art_finder_desc">Ei enää covereita, live-esityksiä tai sanoitusvideoita, kun kappaleen oma video on olemassa.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Vaihda tiliä</annotation> yhdellä napautuksella</string>
     <string name="whats_new_accounts_desc">Google-tilit, joille kirjaudut, säilytetään, joten voit siirtyä niiden välillä.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Pyyhkäise oikealle</annotation> toistaaksesi kappaleen seuraavaksi</string>
@@ -1250,8 +1243,8 @@
     <string name="whats_new_core_downloads_desc">Napauta kappaleen, albumin tai soittolistan nuolta, niin se soi ilman yhteyttä.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Synkronoidut sanoitukset</annotation> syttyvät sana sanalta</string>
     <string name="whats_new_core_lyrics_desc">Käännöksillä ja latinisoinnilla, valitsemistasi lähteistä.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seitsemän soittimen ulkoasua</annotation> valittavana</string>
-    <string name="whats_new_core_player_designs_desc">Klassinen, Rengas, Koko kansikuva, Levy, Kasetti, Radio ja Videotaide, kappaleen mukaan väritettyinä.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Kuusi soittimen ulkoasua</annotation> valittavana</string>
+    <string name="whats_new_core_player_designs_desc">Klassinen, Rengas, Koko kansikuva, Levy, Kasetti ja Radio, kappaleen mukaan väritettyinä.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">10-kaistainen taajuuskorjain</annotation> esiasetuksineen</string>
     <string name="whats_new_core_equalizer_desc">Vedä kaistoja, valitse esiasetus tai tuo kuulokkeillesi AutoEQ-profiili.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Uniajastin</annotation> pysäyttää musiikin puolestasi</string>
@@ -1264,8 +1257,6 @@
     <string name="whats_new_core_local_music_desc">Puhelimesi musiikkitiedostot jakavat saman kirjaston, jonon ja soittimen.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Ulkoasu ja tuntuma</annotation> muuttaa sovelluksen tyylin</string>
     <string name="whats_new_core_look_and_feel_desc">Teema, soitin, minisoitin, sanoitukset ja etusivu reaaliaikaisella esikatselulla.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Videotaide</annotation> toistaa musiikkivideon</string>
-    <string name="whats_new_core_video_art_desc">Kappaleen oma video soi soittimen taustalla mykistettynä ja tahdissa.</string>
     <string name="whats_new_import_title">Tuo soittolistat <annotation type="accent">mistä tahansa sovelluksesta</annotation></string>
     <string name="whats_new_import_desc">Liitä linkki jostakin näistä: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer tai Gaana. Blazify tunnistaa sovelluksen ja löytää jokaisen kappaleen.</string>
     <string name="wrapped_msg_1_tease">Toivottavasti et pety...</string>

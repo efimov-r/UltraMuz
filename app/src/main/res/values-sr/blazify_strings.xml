@@ -1082,12 +1082,7 @@
     <string name="player_design_full_art">Цео омот</string>
     <string name="player_design_record">Плоча</string>
     <string name="player_design_cassette">Касета</string>
-    <string name="player_design_video">Video Art</string>
     <string name="player_design_radio">Радио</string>
-    <string name="video_on_mobile_title">Користиш мобилне податке</string>
-    <string name="video_on_mobile_desc">Видео троши много више података од омота, па се уместо њега приказује омот. Песма свира у оба случаја.</string>
-    <string name="video_on_mobile_switch">Пуштај видео на мобилним подацима</string>
-    <string name="video_on_mobile_switch_desc">У Video Art плејеру. Видео троши много више података од омота</string>
     <string name="mini_player_design">Дизајн мини-плејера</string>
     <string name="mini_player_design_desc">Изабери како мини-плејер изгледа</string>
     <string name="mini_player_design_flat">Раван</string>
@@ -1238,8 +1233,6 @@
     <string name="whats_new_trending_desc">Листе и нова полица на Почетној показују шта је популарно тамо где живиш.</string>
     <string name="whats_new_keeps_playing_title">Следеће <annotation type="accent">прати твоје расположење</annotation></string>
     <string name="whats_new_keeps_playing_desc">Након песме са Почетне следе друге на истом језику и у истом стилу, а музика наставља да свира кад се листа заврши.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> проналази прави музички спот</string>
-    <string name="whats_new_video_art_finder_desc">Нема више обрада, живих наступа или спотова са текстом када постоји прави спот песме.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Промени налог</annotation> једним додиром</string>
     <string name="whats_new_accounts_desc">Google налози на које се пријавиш остају сачувани, па можеш да прелазиш између њих.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Превуци удесно</annotation> да пустиш песму следећу</string>
@@ -1250,8 +1243,8 @@
     <string name="whats_new_core_downloads_desc">Додирни стрелицу на песми, албуму или плејлисти и свираће без везе.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Синхронизовани текстови</annotation> светле реч по реч</string>
     <string name="whats_new_core_lyrics_desc">Са преводом и латинизацијом, из извора које изабереш.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Седам изгледа плејера</annotation> за избор</string>
-    <string name="whats_new_core_player_designs_desc">Класични, Прстен, Цео омот, Плоча, Касета, Радио и Video Art, у бојама песме.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Шест изгледа плејера</annotation> за избор</string>
+    <string name="whats_new_core_player_designs_desc">Класични, Прстен, Цео омот, Плоча, Касета и Радио, у бојама песме.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">Еквилајзер са 10 опсега</annotation> и предлошцима</string>
     <string name="whats_new_core_equalizer_desc">Превлачи сваки опсег, изабери предложак или увези AutoEQ профил за своје слушалице.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Тајмер за спавање</annotation> зауставља музику уместо тебе</string>
@@ -1264,8 +1257,6 @@
     <string name="whats_new_core_local_music_desc">Музичке датотеке на телефону деле исту библиотеку, ред и плејер.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Изглед и осећај</annotation> мења стил апликације</string>
     <string name="whats_new_core_look_and_feel_desc">Тема, плејер, мини-плејер, текстови и Почетна, уз преглед уживо.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> пушта музички спот</string>
-    <string name="whats_new_core_video_art_desc">Прави спот песме свира иза плејера, без звука и усклађено.</string>
     <string name="whats_new_import_title">Пребаци плејлисте из <annotation type="accent">било које апликације</annotation></string>
     <string name="whats_new_import_desc">Налепи линк из апликације Spotify, Apple Music, YouTube Music, JioSaavn, Deezer или Gaana. Blazify препознаје апликацију и проналази сваку песму.</string>
     <string name="wrapped_msg_1_tease">Стварно се надам да ниси разочаран...</string>

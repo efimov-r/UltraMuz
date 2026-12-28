@@ -37,7 +37,6 @@ fun FeatureDemo(
         DemoId.TOGETHER -> TogetherDemo(playing, quiet)
         DemoId.LOCAL_MUSIC -> LocalMusicDemo(playing, quiet)
         DemoId.LOOK_AND_FEEL -> LookAndFeelDemo(playing, quiet)
-        DemoId.VIDEO_ART -> VideoArtDemo(playing, quiet)
         DemoId.CAR_SCREENS -> CarScreensDemo(playing, quiet)
         DemoId.LYRIC_VIDEO -> LyricVideoDemo(playing, quiet)
         DemoId.WRAPPED -> WrappedDemo(playing, quiet)

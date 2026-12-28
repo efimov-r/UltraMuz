@@ -1086,11 +1086,6 @@
     <string name="player_design_full_art">ফুল আর্ট</string>
     <string name="player_design_record">রেকর্ড</string>
     <string name="player_design_cassette">ক্যাসেট</string>
-    <string name="player_design_video">ভিডিও আর্ট</string>
-    <string name="video_on_mobile_title">আপনি মোবাইল ডেটায় আছেন</string>
-    <string name="video_on_mobile_desc">আর্টওয়ার্কের চেয়ে ভিডিওতে অনেক বেশি ডেটা লাগে, তাই এর বদলে আর্টওয়ার্ক দেখানো হচ্ছে। গান দুই ক্ষেত্রেই চলতে থাকবে।</string>
-    <string name="video_on_mobile_switch">মোবাইল ডেটায় ভিডিও চালান</string>
-    <string name="video_on_mobile_switch_desc">ভিডিও আর্ট প্লেয়ারে। আর্টওয়ার্কের চেয়ে ভিডিওতে অনেক বেশি ডেটা লাগে</string>
     <string name="mini_player_design">মিনি-প্লেয়ারের ডিজাইন</string>
     <string name="mini_player_design_desc">মিনি-প্লেয়ার দেখতে কেমন হবে বেছে নিন</string>
     <string name="mini_player_design_flat">ফ্ল্যাট</string>
@@ -1247,8 +1242,6 @@
     <string name="whats_new_trending_desc">চার্ট এবং হোমের একটি নতুন শেলফ দেখায় আপনার এলাকায় কী জনপ্রিয়।</string>
     <string name="whats_new_keeps_playing_title">এরপরের গান <annotation type="accent">আপনার মুডের সঙ্গে মেলে</annotation></string>
     <string name="whats_new_keeps_playing_desc">হোম থেকে চালানো গানের পরে আসে তার ভাষা ও ধরনের আরও গান, আর লিস্ট শেষ হলেও গান চলতে থাকে।</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">ভিডিও আর্ট</annotation> আসল মিউজিক ভিডিও খুঁজে নেয়</string>
-    <string name="whats_new_video_art_finder_desc">গানের নিজের ভিডিও থাকলে আর কভার, লাইভ বা লিরিক ভিডিও নয়।</string>
     <string name="whats_new_accounts_title">এক ট্যাপে <annotation type="accent">অ্যাকাউন্ট বদলান</annotation></string>
     <string name="whats_new_accounts_desc">আপনি যেসব Google অ্যাকাউন্টে সাইন ইন করেন সেগুলো রাখা থাকে, তাই সহজেই একটি থেকে অন্যটিতে যেতে পারেন।</string>
     <string name="whats_new_queue_swipe_title">পরের গান হিসেবে চালাতে <annotation type="accent">ডানে সোয়াইপ করুন</annotation></string>
@@ -1259,8 +1252,8 @@
     <string name="whats_new_core_downloads_desc">কোনো গান, অ্যালবাম বা প্লেলিস্টের তীর চিহ্নে ট্যাপ করুন, তাহলে কানেকশন ছাড়াই চলবে।</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">সিঙ্ক করা লিরিক্স</annotation> শব্দে শব্দে জ্বলে ওঠে</string>
     <string name="whats_new_core_lyrics_desc">অনুবাদ ও রোমান অক্ষরসহ, আপনার বেছে নেওয়া সোর্স থেকে।</string>
-    <string name="whats_new_core_player_designs_title">বেছে নেওয়ার জন্য <annotation type="accent">সাতটি প্লেয়ার ডিজাইন</annotation></string>
-    <string name="whats_new_core_player_designs_desc">ক্লাসিক, রিং, ফুল আর্ট, রেকর্ড, ক্যাসেট, রেডিও ও ভিডিও আর্ট, গানের রঙে রাঙানো।</string>
+    <string name="whats_new_core_player_designs_title">বেছে নেওয়ার জন্য <annotation type="accent">ছয়টি প্লেয়ার ডিজাইন</annotation></string>
+    <string name="whats_new_core_player_designs_desc">ক্লাসিক, রিং, ফুল আর্ট, রেকর্ড, ক্যাসেট ও রেডিও, গানের রঙে রাঙানো।</string>
     <string name="whats_new_core_equalizer_title">প্রিসেটসহ <annotation type="accent">১০-ব্যান্ড ইকুয়ালাইজার</annotation></string>
     <string name="whats_new_core_equalizer_desc">প্রতিটি ব্যান্ড টেনে সাজান, একটি প্রিসেট বেছে নিন, বা আপনার হেডফোনের জন্য একটি AutoEQ প্রোফাইল ইমপোর্ট করুন।</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">স্লিপ টাইমার</annotation> আপনার হয়ে গান বন্ধ করে</string>
@@ -1273,8 +1266,6 @@
     <string name="whats_new_core_local_music_desc">আপনার ফোনের গানের ফাইলগুলো একই লাইব্রেরি, কিউ ও প্লেয়ার ব্যবহার করে।</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">লুক ও ফিল</annotation> অ্যাপের স্টাইল বদলে দেয়</string>
     <string name="whats_new_core_look_and_feel_desc">থিম, প্লেয়ার, মিনি-প্লেয়ার, লিরিক্স ও হোম, সাথে সাথে লাইভ প্রিভিউসহ।</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">ভিডিও আর্ট</annotation> মিউজিক ভিডিও চালায়</string>
-    <string name="whats_new_core_video_art_desc">প্লেয়ারের পেছনে গানের নিজের ভিডিও চলে, মিউট করা এবং তালে তাল মিলিয়ে।</string>
     <string name="player_design_radio">রেডিও</string>
     <string name="whats_new_radio_player_title">আপনার গান বাজায় একটি <annotation type="accent">পুরোনো দিনের রেডিও</annotation></string>
     <string name="whats_new_radio_player_desc">নতুন প্লেয়ার ডিজাইন: জানালায় কভার, গানের সঙ্গে এগোয় ডায়ালের কাঁটা, একটি নব চালানো ও পজের জন্য আর একটি ভলিউমের জন্য।</string>

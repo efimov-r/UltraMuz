@@ -1097,11 +1097,6 @@
     <string name="blocked_artists_desc">你選擇不想聽到的藝人</string>
     <string name="blocked_artists_empty">沒有已封鎖的藝人。在藝人或歌曲的選單中選擇「封鎖」即可封鎖。</string>
     <string name="about_open_source">以 GPL-3.0 授權的免費開放原始碼軟體</string>
-    <string name="player_design_video">影片封面</string>
-    <string name="video_on_mobile_title">你正在使用行動數據</string>
-    <string name="video_on_mobile_desc">影片比封面圖片耗用多得多的數據，因此改為顯示封面圖片。無論如何，歌曲都會繼續播放。</string>
-    <string name="video_on_mobile_switch">使用行動數據時播放影片</string>
-    <string name="video_on_mobile_switch_desc">適用於影片封面播放器。影片比封面圖片耗用多得多的數據</string>
     <string name="local_music_reason">原因：%1$s</string>
     <string name="sync_lyrics_title">同步歌詞</string>
     <string name="sync_lyrics_menu_desc">隨著歌曲播放輕觸，為每一行設定時間</string>
@@ -1238,8 +1233,6 @@
     <string name="whats_new_trending_desc">排行榜和首頁的新區塊會顯示你所在地區的熱門內容。</string>
     <string name="whats_new_keeps_playing_title">接下來的歌曲<annotation type="accent">契合你的心情</annotation></string>
     <string name="whats_new_keeps_playing_desc">從首頁播放一首歌後，會接著播放同語言、同風格的歌曲；清單結束後音樂也會繼續播放。</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">影片封面</annotation>會找到真正的音樂影片</string>
-    <string name="whats_new_video_art_finder_desc">只要歌曲有自己的官方影片，就不會再出現翻唱、現場或歌詞影片。</string>
     <string name="whats_new_accounts_title">輕觸一下就能<annotation type="accent">切換帳號</annotation></string>
     <string name="whats_new_accounts_desc">你登入過的 Google 帳號都會保留，方便在它們之間切換。</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">向右滑動</annotation>即可下一首播放</string>
@@ -1250,8 +1243,8 @@
     <string name="whats_new_core_downloads_desc">輕觸歌曲、專輯或播放清單上的箭頭，沒有網路也能播放。</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">同步歌詞</annotation>逐字亮起</string>
     <string name="whats_new_core_lyrics_desc">支援翻譯和羅馬化，歌詞來源由你選擇。</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">七種播放器樣式</annotation>任你挑選</string>
-    <string name="whats_new_core_player_designs_desc">經典、圓環、滿版封面、黑膠唱片、卡帶、收音機和影片封面，顏色隨歌曲變化。</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">六種播放器樣式</annotation>任你挑選</string>
+    <string name="whats_new_core_player_designs_desc">經典、圓環、滿版封面、黑膠唱片、卡帶和收音機，顏色隨歌曲變化。</string>
     <string name="whats_new_core_equalizer_title">附預設組合的<annotation type="accent">十段等化器</annotation></string>
     <string name="whats_new_core_equalizer_desc">拖曳每個頻段、選擇預設組合，或為你的耳機匯入 AutoEQ 設定檔。</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">睡眠定時器</annotation>幫你停止音樂</string>
@@ -1264,8 +1257,6 @@
     <string name="whats_new_core_local_music_desc">手機上的音樂檔案共用同一個媒體庫、播放佇列和播放器。</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">外觀與風格</annotation>改變應用程式的樣貌</string>
     <string name="whats_new_core_look_and_feel_desc">主題、播放器、迷你播放器、歌詞和首頁，調整時可即時預覽。</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">影片封面</annotation>播放音樂影片</string>
-    <string name="whats_new_core_video_art_desc">歌曲的官方影片在播放器後方靜音同步播放。</string>
     <string name="player_design_radio">收音機</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">復古收音機</annotation>為你播放歌曲</string>
     <string name="whats_new_radio_player_desc">全新播放器樣式：封面嵌在視窗中，調頻指針隨歌曲移動，一個旋鈕用來播放和暫停，另一個用來調整音量。</string>

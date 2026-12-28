@@ -112,8 +112,8 @@
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">En <annotation type="accent">gammeldags radio</annotation> spiller sangene dine</string>
     <string name="whats_new_radio_player_desc">Et nytt spillerdesign: omslaget i et vindu, en skalanål som følger sangen, én knott for avspilling og pause og én for lydstyrken.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sju spillerdesign</annotation> å velge mellom</string>
-    <string name="whats_new_core_player_designs_desc">Klassisk, Ring, Fullt omslag, Plate, Kassett, Radio og Video Art, farget etter sangen.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seks spillerdesign</annotation> å velge mellom</string>
+    <string name="whats_new_core_player_designs_desc">Klassisk, Ring, Fullt omslag, Plate, Kassett og Radio, farget etter sangen.</string>
     <string name="mixes">Mikser</string>
     <string name="parsed_from_link">Hentet fra lenke</string>
     <string name="weekly_most_playlist_name">Ukens mest</string>
@@ -1091,11 +1091,6 @@
     <string name="player_design_full_art">Fullt omslag</string>
     <string name="player_design_record">Plate</string>
     <string name="player_design_cassette">Kassett</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Du bruker mobildata</string>
-    <string name="video_on_mobile_desc">Videoer bruker mye mer data enn omslagsbilder, så omslaget vises i stedet. Sangen spilles uansett videre.</string>
-    <string name="video_on_mobile_switch">Spill videoer på mobildata</string>
-    <string name="video_on_mobile_switch_desc">I Video Art-spilleren. Videoer bruker mye mer data enn omslagsbilder</string>
     <string name="mini_player_design">Minispillerdesign</string>
     <string name="mini_player_design_desc">Velg hvordan minispilleren ser ut</string>
     <string name="mini_player_design_flat">Flat</string>
@@ -1244,8 +1239,6 @@
     <string name="whats_new_trending_desc">Hitlister og en ny hylle på Hjem viser hva som er populært der du bor.</string>
     <string name="whats_new_keeps_playing_title">Neste sang <annotation type="accent">passer humøret ditt</annotation></string>
     <string name="whats_new_keeps_playing_desc">En sang fra Hjem følges av flere på samme språk og i samme stil, og musikken fortsetter når en liste er slutt.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> finner den ekte musikkvideoen</string>
-    <string name="whats_new_video_art_finder_desc">Ingen flere coverversjoner, liveopptak eller lyrikkvideoer når sangens egen video finnes.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Bytt konto</annotation> med ett trykk</string>
     <string name="whats_new_accounts_desc">Google-kontoene du logger inn på, blir husket, så du kan bytte mellom dem.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Sveip til høyre</annotation> for å spille en sang som neste</string>
@@ -1268,8 +1261,6 @@
     <string name="whats_new_core_local_music_desc">Musikkfiler på telefonen deler samme bibliotek, kø og spiller.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Utseende og følelse</annotation> gir appen ny stil</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, spiller, minispiller, sangtekster og Hjem, med forhåndsvisning underveis.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> spiller musikkvideoen</string>
-    <string name="whats_new_core_video_art_desc">Sangens egen video spilles bak spilleren, uten lyd og i takt.</string>
     <string name="whats_new_import_title">Hent spillelister fra <annotation type="accent">hvilken som helst app</annotation></string>
     <string name="whats_new_import_desc">Lim inn en lenke fra Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana. Blazify kjenner igjen appen og finner hver sang.</string>
     <string name="wrapped_msg_1_tease">Jeg håper virkelig at du ikke blir skuffet...</string>

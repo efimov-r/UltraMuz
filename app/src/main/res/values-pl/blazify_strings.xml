@@ -1100,11 +1100,6 @@
     <string name="player_design_full_art">Pełna okładka</string>
     <string name="player_design_record">Płyta</string>
     <string name="player_design_cassette">Kaseta</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Używasz danych komórkowych</string>
-    <string name="video_on_mobile_desc">Filmy zużywają dużo więcej danych niż okładki, więc zamiast filmu wyświetlana jest okładka. Utwór gra dalej tak czy inaczej.</string>
-    <string name="video_on_mobile_switch">Odtwarzaj filmy na danych komórkowych</string>
-    <string name="video_on_mobile_switch_desc">W odtwarzaczu Video Art. Filmy zużywają dużo więcej danych niż okładki</string>
     <string name="mini_player_design">Wygląd miniodtwarzacza</string>
     <string name="mini_player_design_desc">Wybierz, jak wygląda miniodtwarzacz</string>
     <string name="mini_player_design_flat">Płaski</string>
@@ -1265,8 +1260,6 @@
     <string name="whats_new_trending_desc">Listy przebojów i nowa półka na stronie głównej pokazują, co jest popularne tam, gdzie mieszkasz.</string>
     <string name="whats_new_keeps_playing_title">Kolejne utwory <annotation type="accent">pasują do twojego nastroju</annotation></string>
     <string name="whats_new_keeps_playing_desc">Po utworze ze strony głównej grają kolejne w tym samym języku i stylu, a muzyka gra dalej, gdy lista się kończy.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> znajduje prawdziwy teledysk</string>
-    <string name="whats_new_video_art_finder_desc">Koniec z coverami, nagraniami na żywo i filmami z tekstem, gdy istnieje oryginalny teledysk.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Przełączaj konta</annotation> jednym stuknięciem</string>
     <string name="whats_new_accounts_desc">Konta Google, na które się logujesz, są zapamiętywane, więc możesz się między nimi przełączać.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Przesuń w prawo</annotation>, aby odtworzyć utwór jako następny</string>
@@ -1277,8 +1270,8 @@
     <string name="whats_new_core_downloads_desc">Stuknij strzałkę przy utworze, albumie lub playliście, a zagra bez połączenia.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Synchronizowane teksty</annotation> podświetlają się słowo po słowie</string>
     <string name="whats_new_core_lyrics_desc">Z tłumaczeniem i romanizacją, z wybranych przez Ciebie źródeł.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Siedem wyglądów odtwarzacza</annotation> do wyboru</string>
-    <string name="whats_new_core_player_designs_desc">Klasyczny, Pierścień, Pełna okładka, Płyta, Kaseta, Radio i Video Art, w kolorach utworu.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sześć wyglądów odtwarzacza</annotation> do wyboru</string>
+    <string name="whats_new_core_player_designs_desc">Klasyczny, Pierścień, Pełna okładka, Płyta, Kaseta i Radio, w kolorach utworu.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">10-pasmowy korektor</annotation> z ustawieniami wstępnymi</string>
     <string name="whats_new_core_equalizer_desc">Przeciągaj każde pasmo, wybierz ustawienie wstępne lub zaimportuj profil AutoEQ dla swoich słuchawek.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Wyłącznik czasowy</annotation> zatrzyma muzykę za Ciebie</string>
@@ -1291,8 +1284,6 @@
     <string name="whats_new_core_local_music_desc">Pliki muzyczne z telefonu mają tę samą bibliotekę, kolejkę i odtwarzacz.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Wygląd i styl</annotation> odmienia aplikację</string>
     <string name="whats_new_core_look_and_feel_desc">Motyw, odtwarzacz, miniodtwarzacz, tekst i strona główna, z podglądem na żywo.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> odtwarza teledysk</string>
-    <string name="whats_new_core_video_art_desc">Oryginalny teledysk utworu gra za odtwarzaczem, wyciszony i zsynchronizowany.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Stare radio</annotation> odtwarza utwory</string>
     <string name="whats_new_radio_player_desc">Nowy wygląd odtwarzacza: okładka w okienku, wskazówka skali, która podąża za utworem, jedno pokrętło do odtwarzania i wstrzymywania, a drugie do głośności.</string>

@@ -38,7 +38,6 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 - `NetworkRoute.kt`, `NetworkConfig.kt` — proxy и Secure DNS (DNS поверх HTTPS) для всех соединений.
 - `models/` — ответы API (`response/`), тела запросов (`body/`), renderers; `YouTubeClient.kt` — какими клиентами YouTube можно представляться.
 - `pages/` — разбор ответов в страницы: альбом, артист, главная, поиск, подкасты.
-- `videoart/` — поиск видео к песне.
 - `pages/NewPipe.kt` — мост к библиотеке `com.github.rajendra7169:BlazifyExtractor` (JitPack; цепочка происхождения: Metrolist ← PipePipe Extractor ← NewPipe Extractor).
 
 ## Пакеты `app`
@@ -219,4 +218,4 @@ Gradle: heap 4 ГБ, параллельная сборка, configuration cache;
 
 ## Тесты
 
-Unit-тесты — `app/src/test` (52 файла), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет. `VideoArtLiveCheck` в `innertube` предназначен для проверки на живом YouTube.
+Unit-тесты — `app/src/test` (51 файл), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.

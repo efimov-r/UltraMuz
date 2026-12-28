@@ -1097,11 +1097,6 @@
     <string name="blocked_artists_desc">聴きたくないと指定したアーティスト</string>
     <string name="blocked_artists_empty">ブロックしたアーティストはいません。アーティストや曲のメニューで「ブロック」を選ぶとブロックできます。</string>
     <string name="about_open_source">GPL-3.0ライセンスの無料オープンソースソフトウェア</string>
-    <string name="player_design_video">ビデオアート</string>
-    <string name="video_on_mobile_title">モバイルデータ通信中です</string>
-    <string name="video_on_mobile_desc">動画はアートワークよりはるかに多くのデータを使うため、代わりにアートワークを表示しています。曲はどちらでも再生され続けます。</string>
-    <string name="video_on_mobile_switch">モバイルデータで動画を再生</string>
-    <string name="video_on_mobile_switch_desc">ビデオアートのプレーヤーで使用します。動画はアートワークよりはるかに多くのデータを使います</string>
     <string name="local_music_reason">理由：%1$s</string>
     <string name="sync_lyrics_title">歌詞を同期</string>
     <string name="sync_lyrics_menu_desc">曲に合わせてタップし、各行のタイミングを設定します</string>
@@ -1238,8 +1233,6 @@
     <string name="whats_new_trending_desc">チャートとホームの新しい棚で、あなたの住む地域の人気曲がわかります。</string>
     <string name="whats_new_keeps_playing_title">次に流れる曲が<annotation type="accent">気分にぴったり</annotation></string>
     <string name="whats_new_keeps_playing_desc">ホームから再生した曲のあとに、同じ言語やスタイルの曲が続きます。リストが終わっても音楽は再生され続けます。</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">ビデオアート</annotation>が本物のミュージックビデオを見つける</string>
-    <string name="whats_new_video_art_finder_desc">その曲の公式ビデオがあれば、カバーやライブ、歌詞動画が使われることはもうありません。</string>
     <string name="whats_new_accounts_title">ワンタップで<annotation type="accent">アカウントを切り替え</annotation></string>
     <string name="whats_new_accounts_desc">ログインした Google アカウントは保存されるので、すぐに切り替えられます。</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">右にスワイプ</annotation>で次に再生</string>
@@ -1250,8 +1243,8 @@
     <string name="whats_new_core_downloads_desc">曲、アルバム、プレイリストの矢印をタップすれば、接続なしで再生できます。</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">同期歌詞</annotation>が一語ずつ光る</string>
     <string name="whats_new_core_lyrics_desc">翻訳とローマ字表記つき。歌詞のソースは自由に選べます。</string>
-    <string name="whats_new_core_player_designs_title">選べる<annotation type="accent">7 つのプレーヤーデザイン</annotation></string>
-    <string name="whats_new_core_player_designs_desc">クラシック、リング、フルアート、レコード、カセット、ラジオ、ビデオアート。曲に合わせて色が変わります。</string>
+    <string name="whats_new_core_player_designs_title">選べる<annotation type="accent">6 つのプレーヤーデザイン</annotation></string>
+    <string name="whats_new_core_player_designs_desc">クラシック、リング、フルアート、レコード、カセット、ラジオ。曲に合わせて色が変わります。</string>
     <string name="whats_new_core_equalizer_title">プリセット付き<annotation type="accent">10 バンドイコライザー</annotation></string>
     <string name="whats_new_core_equalizer_desc">各バンドをドラッグしたり、プリセットを選んだり、ヘッドホン用の AutoEQ プロファイルを読み込んだりできます。</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">スリープタイマー</annotation>で音楽を自動で停止</string>
@@ -1264,8 +1257,6 @@
     <string name="whats_new_core_local_music_desc">スマホ内の音楽ファイルも、同じライブラリ、再生キュー、プレーヤーで使えます。</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">デザイン</annotation>でアプリの見た目を変更</string>
     <string name="whats_new_core_look_and_feel_desc">テーマ、プレーヤー、ミニプレーヤー、歌詞、ホームを、ライブプレビューを見ながら調整できます。</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">ビデオアート</annotation>でミュージックビデオを再生</string>
-    <string name="whats_new_core_video_art_desc">その曲の公式ビデオがプレーヤーの背景で、ミュートのまま曲に合わせて流れます。</string>
     <string name="player_design_radio">ラジオ</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">レトロなラジオ</annotation>で曲を再生</string>
     <string name="whats_new_radio_player_desc">新しいプレーヤーデザイン。窓の中にカバーが映り、ダイヤルの針が曲に合わせて動きます。ノブの一つで再生と一時停止、もう一つで音量を操作できます。</string>

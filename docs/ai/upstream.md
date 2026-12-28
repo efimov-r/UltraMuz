@@ -135,4 +135,11 @@ Google Cast и flavor `gms` удалены тогда же ([decisions.md](decis
 - В коде автора ветку `if (isCasting)` отбросить, оставить ту, что после `else`. `isEffectivelyPlaying` заменить на `isPlaying`, `effectivePosition` в `Player.kt` — на `position`.
 - Новый экран автора с `isEffectivelyPlaying` вольётся без конфликта, но не соберётся. Исправление то же.
 
+Тема плеера Video Art удалена тогда же ([decisions.md](decisions.md)):
+
+- `VideoArt.kt`, `VideoArtDemo.kt` и папки `videoart/` в `innertube` (код, тесты, ресурсы) оставить удалёнными. Новый файл в `videoart/` приходит без конфликта: после слияния проверить, что этих папок нет.
+- В `Player.kt` и `PlayerDesignScreen.kt` автора ветки `PlayerDesign.VIDEO` отбросить, `fillsScreen` заменить на `== PlayerDesign.FULL_ART`.
+- В `YTPlayerUtils.kt`, `InnerTube.kt`, `YouTube.kt` и `YouTubeClient.kt` не возвращать `videoStreamUrl`, `videoArtMusicSearch`, `webSearch`, `videoArtMusicRows`, `videoArtWebRows` и `ORIGIN_YOUTUBE`. Остальные правки автора в этих файлах брать целиком.
+- Автор добавил новую тему плеера — исправить число и список в `whats_new_core_player_designs_title` и `_desc`: у нас их шесть, у него семь.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

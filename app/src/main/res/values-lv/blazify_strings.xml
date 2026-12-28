@@ -4,8 +4,8 @@
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Vecs radio</annotation> atskaņo jūsu dziesmas</string>
     <string name="whats_new_radio_player_desc">Jauns atskaņotāja dizains: vāciņš savā lodziņā, skalas adata, kas seko dziesmai, viena poga atskaņošanai un pauzei, otra skaļumam.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Septiņi atskaņotāja dizaini</annotation>, no kuriem izvēlēties</string>
-    <string name="whats_new_core_player_designs_desc">Klasisks, Gredzens, Pilns vāciņš, Plate, Kasete, Radio un Video Art, dziesmas krāsās.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seši atskaņotāja dizaini</annotation>, no kuriem izvēlēties</string>
+    <string name="whats_new_core_player_designs_desc">Klasisks, Gredzens, Pilns vāciņš, Plate, Kasete un Radio, dziesmas krāsās.</string>
     <string name="whats_new_import_title">Pārnesiet sarakstus no <annotation type="accent">jebkuras lietotnes</annotation></string>
     <string name="whats_new_import_desc">Ielīmējiet saiti no Spotify, Apple Music, YouTube Music, JioSaavn, Deezer vai Gaana. Blazify atpazīst lietotni un atrod katru dziesmu.</string>
     <string name="import_spotify_reading">Nolasa sarakstu…</string>

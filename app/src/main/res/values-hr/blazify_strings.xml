@@ -124,8 +124,8 @@
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Stari radio</annotation> pušta tvoje pjesme</string>
     <string name="whats_new_radio_player_desc">Novi izgled playera: naslovnica u prozorčiću, kazaljka skale koja prati pjesmu, jedan gumb za reprodukciju i pauzu i jedan za glasnoću.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sedam izgleda playera</annotation> za odabir</string>
-    <string name="whats_new_core_player_designs_desc">Klasični, Prsten, Cijela naslovnica, Ploča, Kaseta, Radio i Video Art, u bojama pjesme.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Šest izgleda playera</annotation> za odabir</string>
+    <string name="whats_new_core_player_designs_desc">Klasični, Prsten, Cijela naslovnica, Ploča, Kaseta i Radio, u bojama pjesme.</string>
     <string name="mixes">Mixevi</string>
     <string name="parsed_from_link">Preuzeto iz veze</string>
     <string name="weekly_most_playlist_name">Najviše ovaj tjedan</string>
@@ -1097,11 +1097,6 @@
     <string name="player_design_full_art">Cijela naslovnica</string>
     <string name="player_design_record">Ploča</string>
     <string name="player_design_cassette">Kaseta</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Koristite mobilne podatke</string>
-    <string name="video_on_mobile_desc">Videozapisi troše mnogo više podataka od naslovnice, pa se umjesto toga prikazuje naslovnica. Pjesma se svakako nastavlja reproducirati.</string>
-    <string name="video_on_mobile_switch">Reproduciraj videozapise na mobilnim podacima</string>
-    <string name="video_on_mobile_switch_desc">U reproduktoru Video Art. Videozapisi troše mnogo više podataka od naslovnice</string>
     <string name="mini_player_design">Izgled mini reproduktora</string>
     <string name="mini_player_design_desc">Odaberite kako izgleda mini reproduktor</string>
     <string name="mini_player_design_flat">Ravni</string>
@@ -1250,8 +1245,6 @@
     <string name="whats_new_trending_desc">Liste i nova polica na Početnoj pokazuju što je popularno tamo gdje živite.</string>
     <string name="whats_new_keeps_playing_title">Sljedeće pjesme <annotation type="accent">prate vaše raspoloženje</annotation></string>
     <string name="whats_new_keeps_playing_desc">Nakon pjesme s Početne slijede druge na istom jeziku i u istom stilu, a glazba svira i kada popis završi.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> pronalazi pravi glazbeni spot</string>
-    <string name="whats_new_video_art_finder_desc">Nema više obrada, snimki uživo ni videa s tekstom kada postoji pravi spot pjesme.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Promijenite račun</annotation> jednim dodirom</string>
     <string name="whats_new_accounts_desc">Google računi na koje se prijavite ostaju spremljeni, pa se možete prebacivati između njih.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Povucite udesno</annotation> da pjesma svira sljedeća</string>
@@ -1274,8 +1267,6 @@
     <string name="whats_new_core_local_music_desc">Glazbene datoteke na telefonu dijele istu zbirku, red i reproduktor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Izgled i dojam</annotation> preuređuje aplikaciju</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, reproduktor, mini reproduktor, tekst i Početna, uz pregled uživo.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> pušta glazbeni spot</string>
-    <string name="whats_new_core_video_art_desc">Spot pjesme svira iza reproduktora, bez zvuka i usklađeno.</string>
     <string name="whats_new_import_title">Prenesite playliste iz <annotation type="accent">bilo koje aplikacije</annotation></string>
     <string name="whats_new_import_desc">Zalijepite vezu iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ili Gaana. Blazify prepoznaje aplikaciju i pronalazi svaku pjesmu.</string>
     <string name="wrapped_msg_1_tease">Stvarno se nadam da nećete biti razočarani...</string>

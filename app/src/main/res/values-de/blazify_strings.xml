@@ -1105,11 +1105,6 @@
     <string name="blocked_artists_desc">Künstler, die du nicht hören willst</string>
     <string name="blocked_artists_empty">Keine blockierten Künstler. Wähle im Menü eines Künstlers oder Songs „Blockieren“, um einen zu blockieren.</string>
     <string name="about_open_source">Frei und quelloffen unter GPL-3.0</string>
-    <string name="player_design_video">Videocover</string>
-    <string name="video_on_mobile_title">Du nutzt mobile Daten</string>
-    <string name="video_on_mobile_desc">Videos verbrauchen viel mehr Daten als Cover, daher wird stattdessen das Cover angezeigt. Der Song läuft so oder so weiter.</string>
-    <string name="video_on_mobile_switch">Videos über mobile Daten abspielen</string>
-    <string name="video_on_mobile_switch_desc">Im Videocover-Player. Videos verbrauchen viel mehr Daten als Cover</string>
     <string name="local_music_reason">Grund: %1$s</string>
     <string name="sync_lyrics_title">Songtext synchronisieren</string>
     <string name="sync_lyrics_menu_desc">Tippe während des Songs mit, um jede Zeile zeitlich festzulegen</string>
@@ -1247,8 +1242,6 @@
     <string name="whats_new_trending_desc">Charts und ein neuer Bereich auf der Startseite zeigen, was dort beliebt ist, wo du lebst.</string>
     <string name="whats_new_keeps_playing_title">Als Nächstes läuft, <annotation type="accent">was zu deiner Stimmung passt</annotation></string>
     <string name="whats_new_keeps_playing_desc">Auf einen Song von der Startseite folgen weitere in seiner Sprache und seinem Stil, und die Musik spielt weiter, wenn eine Liste endet.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Videocover</annotation> findet das echte Musikvideo</string>
-    <string name="whats_new_video_art_finder_desc">Keine Cover-Versionen, Live- oder Lyric-Uploads mehr, wenn es das eigene Video des Songs gibt.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Konten wechseln</annotation> mit einem Tippen</string>
     <string name="whats_new_accounts_desc">Die Google-Konten, mit denen du dich anmeldest, bleiben gespeichert, sodass du zwischen ihnen wechseln kannst.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Nach rechts wischen</annotation>, um einen Song als Nächstes abzuspielen</string>
@@ -1259,8 +1252,8 @@
     <string name="whats_new_core_downloads_desc">Tippe auf den Pfeil bei einem Song, Album oder einer Playlist, dann läuft er auch ohne Verbindung.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Synchronisierte Songtexte</annotation> leuchten Wort für Wort auf</string>
     <string name="whats_new_core_lyrics_desc">Mit Übersetzung und Romanisierung, aus den Quellen deiner Wahl.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sieben Player-Designs</annotation> zur Auswahl</string>
-    <string name="whats_new_core_player_designs_desc">Klassisch, Ring, Vollbild-Cover, Schallplatte, Kassette, Radio und Videocover, in den Farben des Songs.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sechs Player-Designs</annotation> zur Auswahl</string>
+    <string name="whats_new_core_player_designs_desc">Klassisch, Ring, Vollbild-Cover, Schallplatte, Kassette und Radio, in den Farben des Songs.</string>
     <string name="whats_new_core_equalizer_title">Ein <annotation type="accent">10-Band-Equalizer</annotation> mit Presets</string>
     <string name="whats_new_core_equalizer_desc">Zieh jedes Band, wähle ein Preset oder importiere ein AutoEQ-Profil für deine Kopfhörer.</string>
     <string name="whats_new_core_sleep_timer_title">Der <annotation type="accent">Schlaf-Timer</annotation> stoppt die Musik für dich</string>
@@ -1273,8 +1266,6 @@
     <string name="whats_new_core_local_music_desc">Musikdateien auf deinem Telefon nutzen dieselbe Bibliothek, Warteschlange und denselben Player.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aussehen</annotation> gestaltet die App neu</string>
     <string name="whats_new_core_look_and_feel_desc">Thema, Player, Mini-Player, Songtexte und Startseite, mit Live-Vorschau beim Anpassen.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Videocover</annotation> spielt das Musikvideo ab</string>
-    <string name="whats_new_core_video_art_desc">Das eigene Video des Songs läuft stumm und synchron hinter dem Player.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Ein <annotation type="accent">Vintage-Radio</annotation> spielt deine Songs</string>
     <string name="whats_new_radio_player_desc">Ein neues Player-Design: das Cover im Sichtfenster, ein Skalenzeiger, der dem Song folgt, ein Drehknopf für Wiedergabe und Pause und einer für die Lautstärke.</string>

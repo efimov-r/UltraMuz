@@ -39,7 +39,7 @@ Every change is in the [commit history](https://github.com/efimov-r/UltraMuz/com
 - **Downloads:** save songs, albums and playlists to listen without a connection.
 - **Lyrics:** synced word by word when the source has it, with translation.
 - **Equalizer:** ten bands, 13 presets, bass boost, surround and reverb.
-- **Player designs:** Classic, Ring, Full Art, Record, Cassette, Radio and Video Art, with colours from the album art.
+- **Player designs:** Classic, Ring, Full Art, Record, Cassette and Radio, with colours from the album art.
 
 ## Install
 

@@ -1086,11 +1086,6 @@
     <string name="player_design_full_art">Πλήρες εξώφυλλο</string>
     <string name="player_design_record">Δίσκος</string>
     <string name="player_design_cassette">Κασέτα</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Χρησιμοποιείτε δεδομένα κινητής</string>
-    <string name="video_on_mobile_desc">Τα βίντεο καταναλώνουν πολύ περισσότερα δεδομένα από τα εξώφυλλα, γι\' αυτό εμφανίζεται το εξώφυλλο. Το τραγούδι συνεχίζει να παίζει σε κάθε περίπτωση.</string>
-    <string name="video_on_mobile_switch">Αναπαραγωγή βίντεο με δεδομένα κινητής</string>
-    <string name="video_on_mobile_switch_desc">Στον αναπαραγωγέα Video Art. Τα βίντεο καταναλώνουν πολύ περισσότερα δεδομένα από τα εξώφυλλα</string>
     <string name="mini_player_design">Σχεδίαση μίνι αναπαραγωγέα</string>
     <string name="mini_player_design_desc">Επιλέξτε την εμφάνιση του μίνι αναπαραγωγέα</string>
     <string name="mini_player_design_flat">Επίπεδο</string>
@@ -1247,8 +1242,6 @@
     <string name="whats_new_trending_desc">Οι κατατάξεις και ένα νέο ράφι στην Αρχική δείχνουν τι είναι δημοφιλές εκεί που ζείτε.</string>
     <string name="whats_new_keeps_playing_title">Τα επόμενα τραγούδια <annotation type="accent">ταιριάζουν στη διάθεσή σας</annotation></string>
     <string name="whats_new_keeps_playing_desc">Μετά από ένα τραγούδι από την Αρχική ακολουθούν κι άλλα στη γλώσσα και στο ύφος του, και η μουσική συνεχίζει να παίζει όταν τελειώνει μια λίστα.</string>
-    <string name="whats_new_video_art_finder_title">Το <annotation type="accent">Video Art</annotation> βρίσκει το πραγματικό μουσικό βίντεο</string>
-    <string name="whats_new_video_art_finder_desc">Τέλος οι διασκευές, οι ζωντανές εκτελέσεις και τα βίντεο με στίχους όταν υπάρχει το επίσημο βίντεο του τραγουδιού.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Αλλαγή λογαριασμού</annotation> με ένα πάτημα</string>
     <string name="whats_new_accounts_desc">Οι λογαριασμοί Google στους οποίους συνδέεστε διατηρούνται, ώστε να μετακινείστε ανάμεσά τους.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Σύρετε δεξιά</annotation> για να παίξει ένα τραγούδι αμέσως μετά</string>
@@ -1259,8 +1252,8 @@
     <string name="whats_new_core_downloads_desc">Πατήστε το βέλος σε ένα τραγούδι, άλμπουμ ή λίστα και θα παίζει χωρίς σύνδεση.</string>
     <string name="whats_new_core_lyrics_title">Οι <annotation type="accent">συγχρονισμένοι στίχοι</annotation> φωτίζονται λέξη προς λέξη</string>
     <string name="whats_new_core_lyrics_desc">Με μετάφραση και λατινοποίηση, από τις πηγές που επιλέγετε.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Επτά σχέδια αναπαραγωγέα</annotation> για να διαλέξετε</string>
-    <string name="whats_new_core_player_designs_desc">Κλασικό, Δακτύλιος, Πλήρες εξώφυλλο, Δίσκος, Κασέτα, Ραδιόφωνο και Video Art, χρωματισμένα από το τραγούδι.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Έξι σχέδια αναπαραγωγέα</annotation> για να διαλέξετε</string>
+    <string name="whats_new_core_player_designs_desc">Κλασικό, Δακτύλιος, Πλήρες εξώφυλλο, Δίσκος, Κασέτα και Ραδιόφωνο, χρωματισμένα από το τραγούδι.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">Ισοσταθμιστής 10 ζωνών</annotation> με προεπιλογές</string>
     <string name="whats_new_core_equalizer_desc">Σύρετε κάθε ζώνη, διαλέξτε μια προεπιλογή ή εισαγάγετε ένα προφίλ AutoEQ για τα ακουστικά σας.</string>
     <string name="whats_new_core_sleep_timer_title">Ο <annotation type="accent">χρονοδιακόπτης ύπνου</annotation> σταματά τη μουσική για εσάς</string>
@@ -1273,8 +1266,6 @@
     <string name="whats_new_core_local_music_desc">Τα αρχεία μουσικής στο τηλέφωνό σας μοιράζονται την ίδια βιβλιοθήκη, ουρά και αναπαραγωγέα.</string>
     <string name="whats_new_core_look_and_feel_title">Το <annotation type="accent">Εμφάνιση &amp; Αίσθηση</annotation> αλλάζει το στυλ της εφαρμογής</string>
     <string name="whats_new_core_look_and_feel_desc">Θέμα, αναπαραγωγέας, μίνι αναπαραγωγέας, στίχοι και Αρχική, με ζωντανή προεπισκόπηση.</string>
-    <string name="whats_new_core_video_art_title">Το <annotation type="accent">Video Art</annotation> παίζει το μουσικό βίντεο</string>
-    <string name="whats_new_core_video_art_desc">Το επίσημο βίντεο του τραγουδιού παίζει πίσω από τον αναπαραγωγέα, σε σίγαση και συγχρονισμένα.</string>
     <string name="player_design_radio">Ραδιόφωνο</string>
     <string name="whats_new_radio_player_title">Ένα <annotation type="accent">παλιό ραδιόφωνο</annotation> παίζει τα τραγούδια σας</string>
     <string name="whats_new_radio_player_desc">Νέο σχέδιο αναπαραγωγέα: το εξώφυλλο στο παράθυρό του, μια βελόνα κλίμακας που ακολουθεί το τραγούδι, ένα περιστροφικό κουμπί για αναπαραγωγή και παύση κι ένα για την ένταση.</string>

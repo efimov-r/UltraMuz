@@ -1082,12 +1082,7 @@
     <string name="player_design_full_art">ഫുൾ ആർട്ട്</string>
     <string name="player_design_record">റെക്കോർഡ്</string>
     <string name="player_design_cassette">കാസറ്റ്</string>
-    <string name="player_design_video">വീഡിയോ ആർട്ട്</string>
     <string name="player_design_radio">റേഡിയോ</string>
-    <string name="video_on_mobile_title">നിങ്ങൾ മൊബൈൽ ഡാറ്റയിലാണ്</string>
-    <string name="video_on_mobile_desc">വീഡിയോകൾ ആർട്ട്‌വർക്കിനേക്കാൾ വളരെ കൂടുതൽ ഡാറ്റ ഉപയോഗിക്കുന്നു, അതിനാൽ പകരം ആർട്ട്‌വർക്ക് കാണിക്കുന്നു. പാട്ട് എന്തായാലും പ്ലേ ചെയ്തുകൊണ്ടിരിക്കും.</string>
-    <string name="video_on_mobile_switch">മൊബൈൽ ഡാറ്റയിൽ വീഡിയോകൾ പ്ലേ ചെയ്യുക</string>
-    <string name="video_on_mobile_switch_desc">വീഡിയോ ആർട്ട് പ്ലെയറിൽ. വീഡിയോകൾ ആർട്ട്‌വർക്കിനേക്കാൾ വളരെ കൂടുതൽ ഡാറ്റ ഉപയോഗിക്കുന്നു</string>
     <string name="mini_player_design">മിനി-പ്ലെയർ ഡിസൈൻ</string>
     <string name="mini_player_design_desc">മിനി-പ്ലെയർ എങ്ങനെ കാണപ്പെടണമെന്ന് തിരഞ്ഞെടുക്കുക</string>
     <string name="mini_player_design_flat">ഫ്ലാറ്റ്</string>
@@ -1238,8 +1233,6 @@
     <string name="whats_new_trending_desc">നിങ്ങൾ താമസിക്കുന്നിടത്ത് എന്താണ് ജനപ്രിയമെന്ന് ചാർട്ടുകളും ഹോമിലെ പുതിയ ഷെൽഫും കാണിക്കുന്നു.</string>
     <string name="whats_new_keeps_playing_title">അടുത്തത് <annotation type="accent">നിങ്ങളുടെ മൂഡിന് ചേരുന്നു</annotation></string>
     <string name="whats_new_keeps_playing_desc">ഹോമിൽ നിന്നുള്ള ഒരു പാട്ടിന് ശേഷം അതേ ഭാഷയിലും ശൈലിയിലുമുള്ള കൂടുതൽ പാട്ടുകൾ വരും, ഒരു ലിസ്റ്റ് തീർന്നാലും സംഗീതം തുടരും.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">വീഡിയോ ആർട്ട്</annotation> യഥാർത്ഥ മ്യൂസിക് വീഡിയോ കണ്ടെത്തുന്നു</string>
-    <string name="whats_new_video_art_finder_desc">പാട്ടിന്റെ സ്വന്തം വീഡിയോ ഉള്ളപ്പോൾ ഇനി കവറുകളോ ലൈവോ ലിറിക് അപ്‌ലോഡുകളോ ഇല്ല.</string>
     <string name="whats_new_accounts_title">ഒറ്റ ടാപ്പിൽ <annotation type="accent">അക്കൗണ്ടുകൾ മാറുക</annotation></string>
     <string name="whats_new_accounts_desc">നിങ്ങൾ സൈൻ ഇൻ ചെയ്യുന്ന Google അക്കൗണ്ടുകൾ സൂക്ഷിക്കുന്നു, അതിനാൽ അവയ്ക്കിടയിൽ മാറാം.</string>
     <string name="whats_new_queue_swipe_title">ഒരു പാട്ട് അടുത്തതായി പ്ലേ ചെയ്യാൻ <annotation type="accent">വലത്തോട്ട് സ്വൈപ്പ് ചെയ്യുക</annotation></string>
@@ -1250,8 +1243,8 @@
     <string name="whats_new_core_downloads_desc">ഒരു പാട്ടിലോ ആൽബത്തിലോ പ്ലേലിസ്റ്റിലോ ഉള്ള അമ്പടയാളം ടാപ്പ് ചെയ്യുക, അത് കണക്ഷനില്ലാതെ പ്ലേ ചെയ്യും.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">സിങ്ക് ചെയ്ത വരികൾ</annotation> വാക്ക് തോറും തെളിയുന്നു</string>
     <string name="whats_new_core_lyrics_desc">നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ഉറവിടങ്ങളിൽ നിന്ന്, വിവർത്തനവും റോമനൈസേഷനും സഹിതം.</string>
-    <string name="whats_new_core_player_designs_title">തിരഞ്ഞെടുക്കാൻ <annotation type="accent">ഏഴ് പ്ലെയർ ഡിസൈനുകൾ</annotation></string>
-    <string name="whats_new_core_player_designs_desc">ക്ലാസിക്, റിംഗ്, ഫുൾ ആർട്ട്, റെക്കോർഡ്, കാസറ്റ്, റേഡിയോ, വീഡിയോ ആർട്ട്, പാട്ടിനനുസരിച്ച് നിറം മാറുന്നവ.</string>
+    <string name="whats_new_core_player_designs_title">തിരഞ്ഞെടുക്കാൻ <annotation type="accent">ആറ് പ്ലെയർ ഡിസൈനുകൾ</annotation></string>
+    <string name="whats_new_core_player_designs_desc">ക്ലാസിക്, റിംഗ്, ഫുൾ ആർട്ട്, റെക്കോർഡ്, കാസറ്റ്, റേഡിയോ, പാട്ടിനനുസരിച്ച് നിറം മാറുന്നവ.</string>
     <string name="whats_new_core_equalizer_title">പ്രീസെറ്റുകളോടുകൂടിയ <annotation type="accent">10-ബാൻഡ് ഇക്വലൈസർ</annotation></string>
     <string name="whats_new_core_equalizer_desc">ഓരോ ബാൻഡും വലിക്കുക, ഒരു പ്രീസെറ്റ് തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ നിങ്ങളുടെ ഹെഡ്‌ഫോണിനായി ഒരു AutoEQ പ്രൊഫൈൽ ഇമ്പോർട്ട് ചെയ്യുക.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">സ്ലീപ്പ് ടൈമർ</annotation> നിങ്ങൾക്കായി സംഗീതം നിർത്തുന്നു</string>
@@ -1264,8 +1257,6 @@
     <string name="whats_new_core_local_music_desc">നിങ്ങളുടെ ഫോണിലെ മ്യൂസിക് ഫയലുകൾ അതേ ലൈബ്രറിയും ക്യൂവും പ്ലെയറും പങ്കിടുന്നു.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">രൂപവും ഭാവവും</annotation> ആപ്പിനെ പുതിയ ശൈലിയിലാക്കുന്നു</string>
     <string name="whats_new_core_look_and_feel_desc">തീം, പ്ലെയർ, മിനി-പ്ലെയർ, വരികൾ, ഹോം എന്നിവ, ലൈവ് പ്രിവ്യൂവോടെ.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">വീഡിയോ ആർട്ട്</annotation> മ്യൂസിക് വീഡിയോ പ്ലേ ചെയ്യുന്നു</string>
-    <string name="whats_new_core_video_art_desc">പാട്ടിന്റെ സ്വന്തം വീഡിയോ പ്ലെയറിന് പിന്നിൽ, മ്യൂട്ട് ചെയ്ത്, ഒരേ താളത്തിൽ പ്ലേ ചെയ്യുന്നു.</string>
     <string name="whats_new_import_title"><annotation type="accent">ഏത് ആപ്പിൽ</annotation> നിന്നും പ്ലേലിസ്റ്റുകൾ കൊണ്ടുവരാം</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer അല്ലെങ്കിൽ Gaana എന്നിവയിൽ നിന്നുള്ള ഒരു ലിങ്ക് പേസ്റ്റ് ചെയ്യുക. Blazify ആപ്പ് തിരിച്ചറിഞ്ഞ് എല്ലാ പാട്ടും കണ്ടെത്തും.</string>
     <string name="wrapped_msg_1_tease">നിങ്ങൾ നിരാശരാകില്ലെന്ന് ഞാൻ ശരിക്കും പ്രതീക്ഷിക്കുന്നു...</string>

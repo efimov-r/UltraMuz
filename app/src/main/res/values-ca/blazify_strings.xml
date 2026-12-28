@@ -620,8 +620,8 @@
     <string name="player_design_radio">Ràdio</string>
     <string name="whats_new_radio_player_title">Una <annotation type="accent">ràdio antiga</annotation> reprodueix les teves cançons</string>
     <string name="whats_new_radio_player_desc">Un nou disseny del reproductor: la portada a la seva finestra, una agulla del dial que segueix la cançó, un botó giratori per reproduir i posar en pausa i un altre per al volum.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Set dissenys de reproductor</annotation> per triar</string>
-    <string name="whats_new_core_player_designs_desc">Clàssic, Anell, Portada completa, Vinil, Casset, Ràdio i Video Art, amb els colors de la cançó.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sis dissenys de reproductor</annotation> per triar</string>
+    <string name="whats_new_core_player_designs_desc">Clàssic, Anell, Portada completa, Vinil, Casset i Ràdio, amb els colors de la cançó.</string>
     <string name="seek_amount">Salt de cerca</string>
     <string name="seek_amount_description">Quant salta un doble toc a la portada o un gir del disc: %1$d segons</string>
     <string name="seek_amount_seconds">%1$d segons</string>
@@ -1107,11 +1107,6 @@
     <string name="player_design_full_art">Portada completa</string>
     <string name="player_design_record">Disc</string>
     <string name="player_design_cassette">Casset</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Fas servir dades mòbils</string>
-    <string name="video_on_mobile_desc">Els vídeos gasten moltes més dades que les portades, així que es mostra la portada. La cançó continua sonant igualment.</string>
-    <string name="video_on_mobile_switch">Reprodueix vídeos amb dades mòbils</string>
-    <string name="video_on_mobile_switch_desc">Al reproductor Video Art. Els vídeos gasten moltes més dades que les portades</string>
     <string name="mini_player_design">Disseny del minireproductor</string>
     <string name="mini_player_design_desc">Tria l\'aspecte del minireproductor</string>
     <string name="mini_player_design_flat">Pla</string>
@@ -1260,8 +1255,6 @@
     <string name="whats_new_trending_desc">Les llistes d\'èxits i una nova fila a l\'Inici mostren què és popular on vius.</string>
     <string name="whats_new_keeps_playing_title">El que ve a continuació <annotation type="accent">s\'adapta al teu estat d\'ànim</annotation></string>
     <string name="whats_new_keeps_playing_desc">Després d\'una cançó de l\'Inici en sonen més del mateix idioma i estil, i la música continua quan s\'acaba una llista.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> troba el videoclip real</string>
-    <string name="whats_new_video_art_finder_desc">Prou versions, directes o vídeos amb lletra quan existeix el vídeo propi de la cançó.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Canvia de compte</annotation> amb un toc</string>
     <string name="whats_new_accounts_desc">Es conserven els comptes de Google amb què inicies la sessió, així que pots passar d\'un a l\'altre.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Llisca a la dreta</annotation> per reproduir una cançó a continuació</string>
@@ -1284,8 +1277,6 @@
     <string name="whats_new_core_local_music_desc">Els fitxers de música del telèfon comparteixen la mateixa col·lecció, cua i reproductor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspecte i estil</annotation> renova l\'aplicació</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, reproductor, minireproductor, lletres i Inici, amb previsualització en directe.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> reprodueix el videoclip</string>
-    <string name="whats_new_core_video_art_desc">El vídeo propi de la cançó sona darrere del reproductor, sense so i sincronitzat.</string>
     <string name="whats_new_import_title">Porta llistes de <annotation type="accent">qualsevol app</annotation></string>
     <string name="whats_new_import_desc">Enganxa un enllaç de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Blazify reconeix l\'app i troba cada cançó.</string>
     <string name="wrapped_msg_1_tease">Espero de veritat que no et decebi...</string>

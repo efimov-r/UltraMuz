@@ -127,7 +127,6 @@ internal class PhoneAssets(
     val listening: String,
     val searchOffline: String,
     val offlineNotice: String,
-    val videoArt: String,
 )
 
 @Composable
@@ -207,7 +206,6 @@ internal fun rememberPhoneAssets(): PhoneAssets {
         listening = stringResource(R.string.recognition_notification_listening),
         searchOffline = stringResource(R.string.search_offline),
         offlineNotice = stringResource(R.string.search_offline_notice),
-        videoArt = stringResource(R.string.player_design_video),
     )
 }
 

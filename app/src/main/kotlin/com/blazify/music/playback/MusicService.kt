@@ -1808,9 +1808,9 @@ class MusicService :
                 .setDeviceVolumeControlEnabled(true)
                 .build()
 
-        // This player never shows a picture (Video Art has a player of its own), and the last
-        // backup source answers with a file that carries a small video track: without this its
-        // frames would be decoded for nothing, costing battery on every song it plays.
+        // This player never shows a picture, and the last backup source answers with a file that
+        // carries a small video track: without this its frames would be decoded for nothing,
+        // costing battery on every song it plays.
         player.trackSelectionParameters =
             player.trackSelectionParameters.buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true).build()
 

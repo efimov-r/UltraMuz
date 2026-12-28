@@ -1090,11 +1090,6 @@
     <string name="player_design_full_art">Capa inteira</string>
     <string name="player_design_record">Disco</string>
     <string name="player_design_cassette">Cassete</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Está a usar dados móveis</string>
-    <string name="video_on_mobile_desc">Os vídeos gastam muito mais dados do que as capas, por isso é mostrada a capa. A música continua a tocar na mesma.</string>
-    <string name="video_on_mobile_switch">Reproduzir vídeos com dados móveis</string>
-    <string name="video_on_mobile_switch_desc">No leitor Video Art. Os vídeos gastam muito mais dados do que as capas</string>
     <string name="mini_player_design">Design do mini-leitor</string>
     <string name="mini_player_design_desc">Escolha o aspeto do mini-leitor</string>
     <string name="mini_player_design_flat">Plano</string>
@@ -1251,8 +1246,6 @@
     <string name="whats_new_trending_desc">Os tops e uma nova secção no Início mostram o que é popular onde vive.</string>
     <string name="whats_new_keeps_playing_title">O que toca a seguir <annotation type="accent">combina com o seu estado de espírito</annotation></string>
     <string name="whats_new_keeps_playing_desc">Depois de uma música do Início vêm outras na mesma língua e estilo, e a reprodução continua quando uma lista acaba.</string>
-    <string name="whats_new_video_art_finder_title">O <annotation type="accent">Video Art</annotation> encontra o videoclipe verdadeiro</string>
-    <string name="whats_new_video_art_finder_desc">Acabaram-se as versões, atuações ao vivo ou vídeos com letra quando existe o vídeo da própria música.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Mude de conta</annotation> com um toque</string>
     <string name="whats_new_accounts_desc">As contas Google em que inicia sessão ficam guardadas, para poder alternar entre elas.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Deslize para a direita</annotation> para tocar uma música a seguir</string>
@@ -1263,8 +1256,8 @@
     <string name="whats_new_core_downloads_desc">Toque na seta de uma música, álbum ou lista de reprodução e ela toca sem ligação.</string>
     <string name="whats_new_core_lyrics_title">As <annotation type="accent">letras sincronizadas</annotation> acendem palavra a palavra</string>
     <string name="whats_new_core_lyrics_desc">Com tradução e romanização, das fontes que escolher.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sete designs de leitor</annotation> à escolha</string>
-    <string name="whats_new_core_player_designs_desc">Clássico, Anel, Capa inteira, Disco, Cassete, Rádio e Video Art, com as cores da música.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seis designs de leitor</annotation> à escolha</string>
+    <string name="whats_new_core_player_designs_desc">Clássico, Anel, Capa inteira, Disco, Cassete e Rádio, com as cores da música.</string>
     <string name="whats_new_core_equalizer_title">Um <annotation type="accent">equalizador de 10 bandas</annotation> com predefinições</string>
     <string name="whats_new_core_equalizer_desc">Arraste cada banda, escolha uma predefinição ou importe um perfil AutoEQ para os seus auscultadores.</string>
     <string name="whats_new_core_sleep_timer_title">O <annotation type="accent">temporizador</annotation> para a música por si</string>
@@ -1277,8 +1270,6 @@
     <string name="whats_new_core_local_music_desc">Os ficheiros de música do telemóvel partilham a mesma biblioteca, fila e leitor.</string>
     <string name="whats_new_core_look_and_feel_title">O <annotation type="accent">Aspeto e estilo</annotation> muda o visual da app</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, leitor, mini-leitor, letras e Início, com pré-visualização em direto.</string>
-    <string name="whats_new_core_video_art_title">O <annotation type="accent">Video Art</annotation> mostra o videoclipe</string>
-    <string name="whats_new_core_video_art_desc">O vídeo da própria música toca por trás do leitor, sem som e em sincronia.</string>
     <string name="player_design_radio">Rádio</string>
     <string name="whats_new_radio_player_title">Um <annotation type="accent">rádio antigo</annotation> toca as suas músicas</string>
     <string name="whats_new_radio_player_desc">Um novo design de leitor: a capa na sua janela, um ponteiro de sintonia que acompanha a música, um botão para reproduzir e pausar e outro para o volume.</string>

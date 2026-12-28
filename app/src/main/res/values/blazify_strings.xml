@@ -1258,12 +1258,7 @@
     <string name="player_design_full_art">Full Art</string>
     <string name="player_design_record">Record</string>
     <string name="player_design_cassette">Cassette</string>
-    <string name="player_design_video">Video Art</string>
     <string name="player_design_radio">Radio</string>
-    <string name="video_on_mobile_title">You are on mobile data</string>
-    <string name="video_on_mobile_desc">Videos use far more data than artwork, so the artwork is showing instead. The song keeps playing either way.</string>
-    <string name="video_on_mobile_switch">Play videos on mobile data</string>
-    <string name="video_on_mobile_switch_desc">In the Video Art player. Videos use far more data than artwork</string>
 
     <!-- Mini-player design picker -->
     <string name="mini_player_design">Mini-player design</string>
@@ -1461,8 +1456,6 @@
     <string name="whats_new_trending_desc">Charts and a new shelf on Home show what is popular where you live.</string>
     <string name="whats_new_keeps_playing_title">Up next <annotation type="accent">matches your mood</annotation></string>
     <string name="whats_new_keeps_playing_desc">A song from Home is followed by more in its language and style, and music keeps playing when a list ends.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> finds the real music video</string>
-    <string name="whats_new_video_art_finder_desc">No more covers, live or lyric uploads when the song\'s own video exists.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Switch accounts</annotation> with one tap</string>
     <string name="whats_new_accounts_desc">The Google accounts you sign in to are kept, so you can move between them.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Swipe right</annotation> to play a song next</string>
@@ -1474,8 +1467,8 @@
     <string name="whats_new_core_downloads_desc">Tap the arrow on a song, album or playlist, and it plays with no connection.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Synced lyrics</annotation> light up word by word</string>
     <string name="whats_new_core_lyrics_desc">With translation and romanization, from the sources you choose.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seven player designs</annotation> to choose from</string>
-    <string name="whats_new_core_player_designs_desc">Classic, Ring, Full Art, Record, Cassette, Radio and Video Art, coloured by the song.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Six player designs</annotation> to choose from</string>
+    <string name="whats_new_core_player_designs_desc">Classic, Ring, Full Art, Record, Cassette and Radio, coloured by the song.</string>
     <string name="whats_new_core_equalizer_title">A <annotation type="accent">10-band equalizer</annotation> with presets</string>
     <string name="whats_new_core_equalizer_desc">Drag each band, pick a preset, or import an AutoEQ profile for your headphones.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Sleep timer</annotation> stops the music for you</string>
@@ -1489,8 +1482,6 @@
     <string name="whats_new_core_local_music_desc">Music files on your phone share the same library, queue and player.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Look &amp; Feel</annotation> restyles the app</string>
     <string name="whats_new_core_look_and_feel_desc">Theme, player, mini-player, lyrics and Home, with a live preview as you go.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> plays the music video</string>
-    <string name="whats_new_core_video_art_desc">The song\'s own video plays behind the player, muted and in step.</string>
     <!-- Wrapped: the line before the minutes count, and the one after it. **…** is shown bold in amber; %d is the minutes. -->
     <string name="wrapped_msg_1_tease">I really hope you are not disappointed...</string>
     <string name="wrapped_msg_1_reveal">That\'s **%d minutes**. Just warming up?</string>

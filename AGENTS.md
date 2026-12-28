@@ -23,7 +23,7 @@ gradlew.bat :innertube:testDebugUnitTest
 gradlew.bat :betterlyrics:testDebugUnitTest
 ```
 
-`:app:assembleFossDebug` и `:app:testFossDebugUnitTest` проверены 2026-12-25: первая сборка вместе с тестами — около 16 минут. `:betterlyrics:testDebugUnitTest` проверена 2026-12-28, `:innertube` ещё не запускалась. Путь к Android SDK — в `local.properties` (не в git), в каждой рабочей папке свой.
+`:app:assembleFossDebug` и `:app:testFossDebugUnitTest` проверены 2026-12-25: первая сборка вместе с тестами — около 16 минут. `:betterlyrics:testDebugUnitTest` и `:innertube:testDebugUnitTest` проверены 2026-12-28. Путь к Android SDK — в `local.properties` (не в git), в каждой рабочей папке свой.
 
 Из `main` собирается UltraMuz, он ставится рядом с Blazify. Ветки от `upstream/main` собираются как Blazify, с id автора.
 

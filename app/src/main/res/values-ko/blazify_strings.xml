@@ -1097,11 +1097,6 @@
     <string name="blocked_artists_desc">듣고 싶지 않다고 지정한 아티스트</string>
     <string name="blocked_artists_empty">차단한 아티스트가 없습니다. 아티스트나 노래 메뉴에서 차단을 선택하면 차단할 수 있습니다.</string>
     <string name="about_open_source">GPL-3.0 라이선스의 무료 오픈 소스 소프트웨어</string>
-    <string name="player_design_video">비디오 아트</string>
-    <string name="video_on_mobile_title">모바일 데이터 사용 중</string>
-    <string name="video_on_mobile_desc">동영상은 아트워크보다 데이터를 훨씬 많이 사용하므로 대신 아트워크를 표시합니다. 노래는 어느 쪽이든 계속 재생됩니다.</string>
-    <string name="video_on_mobile_switch">모바일 데이터에서 동영상 재생</string>
-    <string name="video_on_mobile_switch_desc">비디오 아트 플레이어에 적용됩니다. 동영상은 아트워크보다 데이터를 훨씬 많이 사용합니다</string>
     <string name="local_music_reason">이유: %1$s</string>
     <string name="sync_lyrics_title">가사 싱크 맞추기</string>
     <string name="sync_lyrics_menu_desc">노래에 맞춰 탭하여 각 줄의 타이밍을 맞춥니다</string>
@@ -1238,8 +1233,6 @@
     <string name="whats_new_trending_desc">차트와 홈의 새 섹션에서 내가 사는 곳의 인기 음악을 보여 줘요.</string>
     <string name="whats_new_keeps_playing_title">다음 곡이 <annotation type="accent">내 기분에 딱 맞아요</annotation></string>
     <string name="whats_new_keeps_playing_desc">홈에서 튼 노래 뒤에는 같은 언어와 스타일의 노래가 이어지고, 목록이 끝나도 음악이 계속 재생돼요.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">비디오 아트</annotation>가 진짜 뮤직비디오를 찾아요</string>
-    <string name="whats_new_video_art_finder_desc">노래의 공식 영상이 있으면 커버, 라이브, 가사 영상은 더 이상 나오지 않아요.</string>
     <string name="whats_new_accounts_title">한 번의 탭으로 <annotation type="accent">계정 전환</annotation></string>
     <string name="whats_new_accounts_desc">로그인한 Google 계정이 저장되어 계정 사이를 오갈 수 있어요.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">오른쪽으로 스와이프</annotation>해서 다음 곡으로 재생</string>
@@ -1250,8 +1243,8 @@
     <string name="whats_new_core_downloads_desc">노래, 앨범, 재생목록의 화살표를 탭하면 연결 없이도 재생돼요.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">싱크 가사</annotation>가 단어마다 빛나요</string>
     <string name="whats_new_core_lyrics_desc">번역과 로마자 표기를 지원하고, 가사 출처도 직접 고를 수 있어요.</string>
-    <string name="whats_new_core_player_designs_title">고를 수 있는 <annotation type="accent">7가지 플레이어 디자인</annotation></string>
-    <string name="whats_new_core_player_designs_desc">클래식, 링, 풀 아트, 레코드, 카세트, 라디오, 비디오 아트. 노래에 맞춰 색이 바뀌어요.</string>
+    <string name="whats_new_core_player_designs_title">고를 수 있는 <annotation type="accent">6가지 플레이어 디자인</annotation></string>
+    <string name="whats_new_core_player_designs_desc">클래식, 링, 풀 아트, 레코드, 카세트, 라디오. 노래에 맞춰 색이 바뀌어요.</string>
     <string name="whats_new_core_equalizer_title">프리셋이 있는 <annotation type="accent">10밴드 이퀄라이저</annotation></string>
     <string name="whats_new_core_equalizer_desc">밴드를 하나씩 드래그하거나 프리셋을 고르거나, 헤드폰용 AutoEQ 프로필을 가져오세요.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">수면 타이머</annotation>가 음악을 대신 꺼 줘요</string>
@@ -1264,8 +1257,6 @@
     <string name="whats_new_core_local_music_desc">휴대폰 속 음악 파일도 같은 보관함, 대기열, 플레이어를 함께 써요.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">디자인</annotation>에서 앱 스타일을 바꿔요</string>
     <string name="whats_new_core_look_and_feel_desc">테마, 플레이어, 미니 플레이어, 가사, 홈을 실시간 미리보기로 바꿔 보세요.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">비디오 아트</annotation>가 뮤직비디오를 재생해요</string>
-    <string name="whats_new_core_video_art_desc">노래의 공식 영상이 플레이어 뒤에서 음소거된 채 박자에 맞춰 재생돼요.</string>
     <string name="player_design_radio">라디오</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">빈티지 라디오</annotation>로 노래를 들어요</string>
     <string name="whats_new_radio_player_desc">새 플레이어 디자인: 창 안에 커버가 보이고, 다이얼 바늘이 노래를 따라 움직여요. 노브 하나로 재생과 일시정지를, 다른 하나로 음량을 조절해요.</string>

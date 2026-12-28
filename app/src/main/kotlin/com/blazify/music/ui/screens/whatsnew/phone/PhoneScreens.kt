@@ -43,8 +43,6 @@ import kotlin.math.sin
  * the screens and sheets the journeys open.
  */
 
-private val VideoDark = Color(0xFF0E0B14)
-
 // Songs the offline search finds, all by the artist that was typed.
 internal val OFFLINE_RESULTS =
     listOf(
@@ -214,64 +212,43 @@ internal val PLAYER_ROW_X = floatArrayOf(29.4f, 75f, 120.6f)
 /**
  * The Classic player as Blazify draws it: Now Playing over the playlist, the cover, the song
  * with like, colours and more, the seek bar, the controls, and Queue, Sleep timer and
- * Lyrics along the bottom. [video] fades the song's video in behind it, as Video Art does.
+ * Lyrics along the bottom.
  */
-internal fun DrawScope.player(
-    p: Ph,
-    video: Float = 0f,
-) = with(p) {
-    drawRect(c.panel)
-    drawRect(Brush.verticalGradient(listOf(lerp(c.accent, c.panel, 0.45f), c.panel), 0f, 300f * u))
-    if (video > 0f) videoBackdrop(p, video)
-    val words = lerp(c.ink, Color.White, video)
-    val soft = lerp(c.inkSoft, Color.White.fade(0.8f), video)
+internal fun DrawScope.player(p: Ph) =
+    with(p) {
+        drawRect(c.panel)
+        drawRect(Brush.verticalGradient(listOf(lerp(c.accent, c.panel, 0.45f), c.panel), 0f, 300f * u))
 
-    centredText(m, a.nowPlaying, 75f, 19.4f, 5.8f, words, u)
-    centredText(m, PLAYLIST, 75f, 27.7f, 5f, soft, u, bold = false)
-    cover(c, 0, a.note, 11.6f, 51.4f, 126.8f, 12.5f, u, alpha = 1f - video)
+        centredText(m, a.nowPlaying, 75f, 19.4f, 5.8f, c.ink, u)
+        centredText(m, PLAYLIST, 75f, 27.7f, 5f, c.inkSoft, u, bold = false)
+        cover(c, 0, a.note, 11.6f, 51.4f, 126.8f, 12.5f, u)
 
-    text(m, SAMPLE_SONGS[0].title, 11.6f, 192.6f, 7.5f, words, u, bold = true, maxWidth = 72f)
-    text(m, SAMPLE_SONGS[0].artist, 11.6f, 202.6f, 5.6f, soft, u, maxWidth = 72f)
-    icon(a.heart, 92.8f, PLAYER_ACTIONS_Y, 8f, words, u)
-    drawCircle(words, 7.2f * u, Offset(112f * u, PLAYER_ACTIONS_Y * u))
-    icon(a.palette, 112f, PLAYER_ACTIONS_Y, 6.4f, c.panel, u)
-    drawCircle(words, 7.2f * u, Offset(PLAYER_MORE_X * u, PLAYER_ACTIONS_Y * u))
-    icon(a.moreRound, PLAYER_MORE_X, PLAYER_ACTIONS_Y, 6.4f, c.panel, u)
+        text(m, SAMPLE_SONGS[0].title, 11.6f, 192.6f, 7.5f, c.ink, u, bold = true, maxWidth = 72f)
+        text(m, SAMPLE_SONGS[0].artist, 11.6f, 202.6f, 5.6f, c.inkSoft, u, maxWidth = 72f)
+        icon(a.heart, 92.8f, PLAYER_ACTIONS_Y, 8f, c.ink, u)
+        drawCircle(c.ink, 7.2f * u, Offset(112f * u, PLAYER_ACTIONS_Y * u))
+        icon(a.palette, 112f, PLAYER_ACTIONS_Y, 6.4f, c.panel, u)
+        drawCircle(c.ink, 7.2f * u, Offset(PLAYER_MORE_X * u, PLAYER_ACTIONS_Y * u))
+        icon(a.moreRound, PLAYER_MORE_X, PLAYER_ACTIONS_Y, 6.4f, c.panel, u)
 
-    pill(soft.fade(0.35f), 11.6f, 224.6f, 126.8f, 3.7f, u)
-    pill(if (video > 0.5f) words else lerp(c.accent, Color.White, 0.35f), 11.6f, 224.6f, 126.8f * (0.22f + 0.06f * t), 3.7f, u)
-    text(m, "0:45", 12.5f, 234.6f, 4.8f, words, u)
-    text(m, "3:49", 138.4f - textWidth(m, "3:49", 4.8f, u), 234.6f, 4.8f, words, u)
+        pill(c.inkSoft.fade(0.35f), 11.6f, 224.6f, 126.8f, 3.7f, u)
+        pill(lerp(c.accent, Color.White, 0.35f), 11.6f, 224.6f, 126.8f * (0.22f + 0.06f * t), 3.7f, u)
+        text(m, "0:45", 12.5f, 234.6f, 4.8f, c.ink, u)
+        text(m, "3:49", 138.4f - textWidth(m, "3:49", 4.8f, u), 234.6f, 4.8f, c.ink, u)
 
-    icon(a.shuffle, 23.4f, 263.4f, 8f, words, u)
-    icon(a.previous, 47.2f, 263.4f, 8.5f, words, u)
-    drawRoundRect(lerp(c.accent, Color.White, 0.5f), Offset(61.8f * u, 250.4f * u), Size(26f * u, 26f * u), CornerRadius(8.5f * u))
-    icon(a.pause, 74.8f, 263.4f, 10f, lerp(c.accent, Color.Black, 0.65f), u)
-    icon(a.next, 102.8f, 263.4f, 8.5f, words, u)
-    icon(a.repeat, 126.25f, 263.4f, 8f, words, u)
+        icon(a.shuffle, 23.4f, 263.4f, 8f, c.ink, u)
+        icon(a.previous, 47.2f, 263.4f, 8.5f, c.ink, u)
+        drawRoundRect(lerp(c.accent, Color.White, 0.5f), Offset(61.8f * u, 250.4f * u), Size(26f * u, 26f * u), CornerRadius(8.5f * u))
+        icon(a.pause, 74.8f, 263.4f, 10f, lerp(c.accent, Color.Black, 0.65f), u)
+        icon(a.next, 102.8f, 263.4f, 8.5f, c.ink, u)
+        icon(a.repeat, 126.25f, 263.4f, 8f, c.ink, u)
 
-    listOf(a.queue to a.queueLabel, a.moon to a.sleepTimer, a.lyrics to a.lyricsLabel)
-        .forEachIndexed { i, (button, label) ->
-            icon(button, PLAYER_ROW_X[i], PLAYER_ROW_Y, 7f, words, u)
-            centredText(m, label, PLAYER_ROW_X[i], 303.7f, 4.6f, words, u, bold = false)
-        }
-}
-
-/** The song's video, in the mock: soft light drifting over a dark picture. */
-private fun DrawScope.videoBackdrop(
-    p: Ph,
-    video: Float,
-) = with(p) {
-    drawRect(VideoDark.fade(video))
-    for (k in 0 until 3) {
-        val angle = t * 2f * PI.toFloat() + k * 2.1f
-        val centre = Offset((75f + 55f * sin(angle)) * u, (100f + 50f * cos(angle * 1.3f)) * u)
-        val (shade, _) = c.covers[k]
-        val radius = (60f + k * 14f) * u
-        drawCircle(Brush.radialGradient(listOf(shade.fade(0.8f * video), Color.Transparent), centre, radius), radius, centre)
+        listOf(a.queue to a.queueLabel, a.moon to a.sleepTimer, a.lyrics to a.lyricsLabel)
+            .forEachIndexed { i, (button, label) ->
+                icon(button, PLAYER_ROW_X[i], PLAYER_ROW_Y, 7f, c.ink, u)
+                centredText(m, label, PLAYER_ROW_X[i], 303.7f, 4.6f, c.ink, u, bold = false)
+            }
     }
-    drawRect(Brush.verticalGradient(listOf(Color.Transparent, Color.Black.fade(0.6f * video)), 120f * u, SCREEN_H * u))
-}
 
 /** The player menu's last rows: sleep timer, equalizer, and 3D sound with its three modes. */
 internal fun DrawScope.playerMenu(

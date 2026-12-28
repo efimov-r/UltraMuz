@@ -1097,11 +1097,6 @@
     <string name="blocked_artists_desc">Những nghệ sĩ bạn không muốn nghe</string>
     <string name="blocked_artists_empty">Không có nghệ sĩ nào bị chặn. Chọn Chặn trong menu của nghệ sĩ hoặc bài hát để chặn.</string>
     <string name="about_open_source">Miễn phí và mã nguồn mở theo giấy phép GPL-3.0</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Bạn đang dùng dữ liệu di động</string>
-    <string name="video_on_mobile_desc">Video tốn dữ liệu hơn ảnh bìa rất nhiều, nên ảnh bìa đang được hiển thị thay thế. Bài hát vẫn tiếp tục phát dù thế nào.</string>
-    <string name="video_on_mobile_switch">Phát video khi dùng dữ liệu di động</string>
-    <string name="video_on_mobile_switch_desc">Trong trình phát Video Art. Video tốn dữ liệu hơn ảnh bìa rất nhiều</string>
     <string name="local_music_reason">Lý do: %1$s</string>
     <string name="sync_lyrics_title">Đồng bộ lời bài hát</string>
     <string name="sync_lyrics_menu_desc">Chạm theo nhịp khi bài hát phát để căn thời gian cho từng dòng</string>
@@ -1238,8 +1233,6 @@
     <string name="whats_new_trending_desc">Biểu đồ và một mục mới trên Trang chủ cho thấy những gì đang phổ biến nơi bạn sống.</string>
     <string name="whats_new_keeps_playing_title">Bài tiếp theo <annotation type="accent">hợp với tâm trạng của bạn</annotation></string>
     <string name="whats_new_keeps_playing_desc">Sau một bài hát từ Trang chủ là những bài cùng ngôn ngữ và phong cách, và nhạc vẫn tiếp tục phát khi danh sách kết thúc.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> tìm đúng video âm nhạc gốc</string>
-    <string name="whats_new_video_art_finder_desc">Không còn bản cover, bản live hay video lời bài hát khi bài hát đã có video chính thức.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Chuyển tài khoản</annotation> chỉ với một chạm</string>
     <string name="whats_new_accounts_desc">Các tài khoản Google bạn đã đăng nhập được giữ lại để bạn chuyển qua lại giữa chúng.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Vuốt sang phải</annotation> để phát bài hát tiếp theo</string>
@@ -1250,8 +1243,8 @@
     <string name="whats_new_core_downloads_desc">Chạm vào mũi tên trên bài hát, album hoặc danh sách phát, và nó sẽ phát không cần kết nối.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Lời bài hát đồng bộ</annotation> sáng lên theo từng từ</string>
     <string name="whats_new_core_lyrics_desc">Có bản dịch và La-tinh hóa, từ các nguồn bạn chọn.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Bảy kiểu trình phát</annotation> để bạn chọn</string>
-    <string name="whats_new_core_player_designs_desc">Cổ điển, Vòng tròn, Ảnh bìa toàn màn hình, Đĩa than, Băng cassette, Radio và Video Art, mang màu của bài hát.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sáu kiểu trình phát</annotation> để bạn chọn</string>
+    <string name="whats_new_core_player_designs_desc">Cổ điển, Vòng tròn, Ảnh bìa toàn màn hình, Đĩa than, Băng cassette và Radio, mang màu của bài hát.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">Bộ cân bằng 10 dải</annotation> có cấu hình sẵn</string>
     <string name="whats_new_core_equalizer_desc">Kéo từng dải, chọn cấu hình sẵn hoặc nhập hồ sơ AutoEQ cho tai nghe của bạn.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Hẹn giờ ngủ</annotation> tự dừng nhạc giúp bạn</string>
@@ -1264,8 +1257,6 @@
     <string name="whats_new_core_local_music_desc">Tệp nhạc trên điện thoại dùng chung thư viện, hàng đợi và trình phát.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Giao diện</annotation> thay đổi phong cách ứng dụng</string>
     <string name="whats_new_core_look_and_feel_desc">Chủ đề, trình phát, trình phát mini, lời bài hát và Trang chủ, có xem trước trực tiếp khi bạn chỉnh.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> phát video âm nhạc</string>
-    <string name="whats_new_core_video_art_desc">Video chính thức của bài hát phát phía sau trình phát, tắt tiếng và khớp nhịp.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Chiếc radio cổ</annotation> phát nhạc của bạn</string>
     <string name="whats_new_radio_player_desc">Một kiểu trình phát mới: ảnh bìa trong ô kính, kim dò đài chạy theo bài hát, một núm để phát và tạm dừng, một núm để chỉnh âm lượng.</string>

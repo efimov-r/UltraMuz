@@ -125,8 +125,8 @@
     <string name="player_design_radio">رادیو</string>
     <string name="whats_new_radio_player_title">یک <annotation type="accent">رادیوی قدیمی</annotation> آهنگ‌های شما را پخش می‌کند</string>
     <string name="whats_new_radio_player_desc">طرح تازه پخش‌کننده: کاور در پنجره‌اش، عقربه‌ای روی صفحه که همراه آهنگ حرکت می‌کند، یک پیچ برای پخش و مکث و یکی برای بلندی صدا.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">هفت طرح پخش‌کننده</annotation> برای انتخاب</string>
-    <string name="whats_new_core_player_designs_desc">کلاسیک، حلقه، کاور کامل، صفحه گرامافون، کاست، رادیو و Video Art، با رنگ‌های آهنگ.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">شش طرح پخش‌کننده</annotation> برای انتخاب</string>
+    <string name="whats_new_core_player_designs_desc">کلاسیک، حلقه، کاور کامل، صفحه گرامافون، کاست و رادیو، با رنگ‌های آهنگ.</string>
     <string name="mixes">میکس‌ها</string>
     <string name="parsed_from_link">برگرفته از پیوند</string>
     <string name="weekly_most_playlist_name">پرشنونده‌های هفته</string>
@@ -1095,11 +1095,6 @@
     <string name="player_design_full_art">کاور کامل</string>
     <string name="player_design_record">صفحه گرامافون</string>
     <string name="player_design_cassette">کاست</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">از داده موبایل استفاده می‌کنید</string>
-    <string name="video_on_mobile_desc">ویدیوها خیلی بیشتر از تصویر کاور داده مصرف می‌کنند، برای همین کاور نمایش داده می‌شود. آهنگ در هر حال پخش می‌شود.</string>
-    <string name="video_on_mobile_switch">پخش ویدیو روی داده موبایل</string>
-    <string name="video_on_mobile_switch_desc">در پخش‌کننده Video Art. ویدیوها خیلی بیشتر از تصویر کاور داده مصرف می‌کنند</string>
     <string name="mini_player_design">طراحی مینی‌پخش‌کننده</string>
     <string name="mini_player_design_desc">ظاهر مینی‌پخش‌کننده را انتخاب کنید</string>
     <string name="mini_player_design_flat">تخت</string>
@@ -1248,8 +1243,6 @@
     <string name="whats_new_trending_desc">نمودارها و یک قفسه جدید در خانه نشان می‌دهند در محل زندگی شما چه چیزی محبوب است.</string>
     <string name="whats_new_keeps_playing_title">آهنگ بعدی <annotation type="accent">با حال‌وهوای شما جور است</annotation></string>
     <string name="whats_new_keeps_playing_desc">بعد از آهنگی از خانه، آهنگ‌های بیشتری به همان زبان و سبک می‌آیند و وقتی فهرست تمام شد موسیقی ادامه دارد.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> موزیک‌ویدیوی اصلی را پیدا می‌کند</string>
-    <string name="whats_new_video_art_finder_desc">وقتی ویدیوی خود آهنگ وجود دارد، دیگر خبری از کاور، اجرای زنده یا ویدیوی متن‌دار نیست.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">تغییر حساب</annotation> با یک ضربه</string>
     <string name="whats_new_accounts_desc">حساب‌های Google که با آن‌ها وارد می‌شوید نگه داشته می‌شوند تا بتوانید بینشان جابه‌جا شوید.</string>
     <string name="whats_new_queue_swipe_title">برای پخش بعدی آهنگ <annotation type="accent">به راست بکشید</annotation></string>
@@ -1272,8 +1265,6 @@
     <string name="whats_new_core_local_music_desc">فایل‌های موسیقی گوشی شما از همان کتابخانه، صف و پخش‌کننده استفاده می‌کنند.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">ظاهر و حس</annotation> سبک برنامه را تغییر می‌دهد</string>
     <string name="whats_new_core_look_and_feel_desc">پوسته، پخش‌کننده، مینی‌پخش‌کننده، متن آهنگ و خانه، با پیش‌نمایش زنده.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> موزیک‌ویدیو را پخش می‌کند</string>
-    <string name="whats_new_core_video_art_desc">ویدیوی خود آهنگ پشت پخش‌کننده، بی‌صدا و هماهنگ پخش می‌شود.</string>
     <string name="whats_new_import_title">فهرست‌های پخش را از <annotation type="accent">هر برنامه‌ای</annotation> بیاورید</string>
     <string name="whats_new_import_desc">پیوندی از Spotify، Apple Music، YouTube Music، JioSaavn، Deezer یا Gaana جای‌گذاری کنید. Blazify برنامه را می‌شناسد و تک‌تک آهنگ‌ها را پیدا می‌کند.</string>
     <string name="wrapped_msg_1_tease">واقعاً امیدوارم ناامید نشوید...</string>

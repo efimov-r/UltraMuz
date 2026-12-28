@@ -36,8 +36,6 @@ import com.blazify.music.constants.PlayerBackgroundStyleKey
 import com.blazify.music.ui.player.CassetteTape
 import com.blazify.music.ui.player.RadioDial
 import com.blazify.music.ui.player.SeekableAlbumRing
-import com.blazify.music.ui.player.VideoStage
-import com.blazify.music.ui.player.VideoStageShare
 import com.blazify.music.ui.player.VinylTurntable
 import com.blazify.music.ui.theme.PlayerColorExtractor
 import com.blazify.music.constants.SliderStyle
@@ -145,10 +143,12 @@ fun PlayerDesignScreen(navController: NavController) {
     val scope = rememberCoroutineScope()
     // Read the saved design before the first frame. The usual preference state starts on the
     // default for a frame, which showed Classic and "Apply" before jumping to the real design.
-    val storedId = remember { context.dataStore.get(PlayerDesignKey, PlayerDesign.CLASSIC.id) }
+    // A design this app does not have, as Video Art from a Blazify backup, is Classic here as it
+    // is in the player.
+    val storedId = remember { PlayerDesign.fromId(context.dataStore.get(PlayerDesignKey, PlayerDesign.CLASSIC.id)).id }
     val activeId by remember {
         context.dataStore.data
-            .map { it[PlayerDesignKey] ?: PlayerDesign.CLASSIC.id }
+            .map { PlayerDesign.fromId(it[PlayerDesignKey]).id }
             .distinctUntilChanged()
     }.collectAsStateWithLifecycle(storedId)
     val setActiveId: (String) -> Unit = { id ->
@@ -415,7 +415,7 @@ internal fun LivePreview(design: PlayerDesign, pc: PlayerConnection?) {
         else -> Color.White
     }
     Box(Modifier.fillMaxSize()) {
-        if (!design.fillsScreen) {
+        if (design != PlayerDesign.FULL_ART) {
             PreviewBackground(bgStyle, meta?.thumbnailUrl, gradient)
         }
         when (design) {
@@ -425,7 +425,6 @@ internal fun LivePreview(design: PlayerDesign, pc: PlayerConnection?) {
             PlayerDesign.RECORD -> RecordPreview(meta, pc, textColor)
             PlayerDesign.CASSETTE -> CassettePreview(meta, pc, textColor)
             PlayerDesign.RADIO -> RadioPreview(meta, pc, textColor)
-            PlayerDesign.VIDEO -> VideoPreview(meta, pc)
         }
     }
 }
@@ -1108,43 +1107,6 @@ private fun FullArtPreview(meta: MediaMetadata?, pc: PlayerConnection?) {
             PreviewTransport(pc, Color.White)
             Spacer(Modifier.height(12.dp))
             PreviewQueuePeek(Color.White)
-        }
-    }
-}
-
-/* ---------- VIDEO ---------- */
-
-/**
- * The real thing, small: the playing song's video filling the top of the screen and fading into
- * the plain page where the controls stand.
- */
-@Composable
-private fun VideoPreview(meta: MediaMetadata?, pc: PlayerConnection?) {
-    val cs = MaterialTheme.colorScheme
-    val page = cs.background
-    val ink = cs.onBackground
-    Box(Modifier.fillMaxSize().background(page)) {
-        val stage = Modifier.fillMaxWidth().fillMaxHeight(VideoStageShare)
-        if (pc != null) {
-            VideoStage(song = meta, playerConnection = pc, background = page, modifier = stage)
-        } else {
-            PreviewArt(meta?.thumbnailUrl, RoundedCornerShape(0.dp), stage)
-        }
-        Box(Modifier.padding(16.dp)) { PreviewHeader(meta, Color.White) }
-        Column(
-            modifier = Modifier.fillMaxWidth().align(Alignment.BottomCenter).padding(16.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) { PreviewTitle(meta, ink) }
-                PreviewTitleActions(pc, ink)
-            }
-            Spacer(Modifier.height(10.dp))
-            PreviewSlider(pc, cs.primary, ink.copy(alpha = 0.22f), ink)
-            Spacer(Modifier.height(10.dp))
-            PreviewTransport(pc, ink)
-            Spacer(Modifier.height(12.dp))
-            PreviewQueuePeek(ink)
         }
     }
 }

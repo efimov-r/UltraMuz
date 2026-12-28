@@ -454,8 +454,8 @@
     <string name="player_design_radio">Irratia</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Irrati zahar</annotation> batek zure abestiak jotzen ditu</string>
     <string name="whats_new_radio_player_desc">Erreproduzitzailearen diseinu berria: estalkia bere leihoan, abestiari jarraitzen dion orratz bat, botoi bat erreproduzitu eta pausatzeko eta beste bat bolumenerako.</string>
-    <string name="whats_new_core_player_designs_title">Aukeratzeko <annotation type="accent">zazpi erreproduzitzaile-diseinu</annotation></string>
-    <string name="whats_new_core_player_designs_desc">Klasikoa, Eraztuna, Estalki osoa, Diskoa, Kasetea, Irratia eta Video Art, abestiaren koloreekin.</string>
+    <string name="whats_new_core_player_designs_title">Aukeratzeko <annotation type="accent">sei erreproduzitzaile-diseinu</annotation></string>
+    <string name="whats_new_core_player_designs_desc">Klasikoa, Eraztuna, Estalki osoa, Diskoa, Kasetea eta Irratia, abestiaren koloreekin.</string>
     <string name="whats_new_import_title">Ekarri zerrendak <annotation type="accent">edozein aplikaziotatik</annotation></string>
     <string name="whats_new_import_desc">Itsatsi Spotify, Apple Music, YouTube Music, JioSaavn, Deezer edo Gaana esteka bat. Blazifyk aplikazioa ezagutzen du eta abesti guztiak aurkitzen ditu.</string>
     <string name="import_spotify_reading">Zerrenda irakurtzen…</string>

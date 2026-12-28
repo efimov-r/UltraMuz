@@ -144,8 +144,8 @@
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">En <annotation type="accent">gammaldags radio</annotation> spelar dina låtar</string>
     <string name="whats_new_radio_player_desc">En ny spelardesign: omslaget i sitt fönster, en skalnål som följer låten, en ratt för att spela och pausa och en för volymen.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sju spelardesigner</annotation> att välja mellan</string>
-    <string name="whats_new_core_player_designs_desc">Klassisk, Ring, Helt omslag, Skiva, Kassett, Radio och Video Art, färgade efter låten.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sex spelardesigner</annotation> att välja mellan</string>
+    <string name="whats_new_core_player_designs_desc">Klassisk, Ring, Helt omslag, Skiva, Kassett och Radio, färgade efter låten.</string>
     <string name="mixes">Mixar</string>
     <string name="parsed_from_link">Hämtat från länk</string>
     <string name="and">och</string>
@@ -1095,11 +1095,6 @@
     <string name="player_design_full_art">Helt omslag</string>
     <string name="player_design_record">Skiva</string>
     <string name="player_design_cassette">Kassett</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Du använder mobildata</string>
-    <string name="video_on_mobile_desc">Videor drar mycket mer data än omslagsbilder, så omslaget visas i stället. Låten fortsätter spela i vilket fall.</string>
-    <string name="video_on_mobile_switch">Spela videor på mobildata</string>
-    <string name="video_on_mobile_switch_desc">I Video Art-spelaren. Videor drar mycket mer data än omslagsbilder</string>
     <string name="mini_player_design">Minispelarens design</string>
     <string name="mini_player_design_desc">Välj hur minispelaren ser ut</string>
     <string name="mini_player_design_flat">Platt</string>
@@ -1248,8 +1243,6 @@
     <string name="whats_new_trending_desc">Listor och en ny hylla på Hem visar vad som är populärt där du bor.</string>
     <string name="whats_new_keeps_playing_title">Nästa låt <annotation type="accent">passar ditt humör</annotation></string>
     <string name="whats_new_keeps_playing_desc">En låt från Hem följs av fler på samma språk och i samma stil, och musiken fortsätter när en lista tar slut.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> hittar den riktiga musikvideon</string>
-    <string name="whats_new_video_art_finder_desc">Inga fler covers, liveklipp eller textvideor när låtens egen video finns.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Byt konto</annotation> med ett tryck</string>
     <string name="whats_new_accounts_desc">Google-kontona du loggar in på sparas, så att du kan växla mellan dem.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Svep åt höger</annotation> för att spela en låt härnäst</string>
@@ -1272,8 +1265,6 @@
     <string name="whats_new_core_local_music_desc">Musikfilerna på din telefon delar samma bibliotek, kö och spelare.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Utseende och känsla</annotation> ger appen ny stil</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, spelare, minispelare, låttext och Hem, med förhandsvisning medan du håller på.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> spelar musikvideon</string>
-    <string name="whats_new_core_video_art_desc">Låtens egen video spelas bakom spelaren, utan ljud och i takt.</string>
     <string name="whats_new_import_title">Hämta spellistor från <annotation type="accent">vilken app som helst</annotation></string>
     <string name="whats_new_import_desc">Klistra in en länk från Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana. Blazify känner igen appen och hittar varje låt.</string>
     <string name="wrapped_msg_1_tease">Jag hoppas verkligen att du inte blir besviken...</string>

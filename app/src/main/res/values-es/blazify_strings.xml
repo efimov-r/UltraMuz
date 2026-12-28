@@ -1094,11 +1094,6 @@
     <string name="blocked_artists_desc">Artistas que pediste no escuchar</string>
     <string name="blocked_artists_empty">No hay artistas bloqueados. Elige Bloquear en el menú de un artista o de una canción.</string>
     <string name="about_open_source">Libre y de código abierto bajo GPL-3.0</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Estás usando datos móviles</string>
-    <string name="video_on_mobile_desc">Los videos gastan muchos más datos que la portada, así que se muestra la portada. La canción sigue sonando igual.</string>
-    <string name="video_on_mobile_switch">Reproducir videos con datos móviles</string>
-    <string name="video_on_mobile_switch_desc">En el reproductor Video Art. Los videos gastan muchos más datos que la portada</string>
     <string name="local_music_reason">Motivo: %1$s</string>
     <string name="sync_lyrics_title">Sincronizar la letra</string>
     <string name="sync_lyrics_menu_desc">Toca al ritmo de la canción para marcar el tiempo de cada línea</string>
@@ -1255,8 +1250,6 @@
     <string name="whats_new_trending_desc">Las listas de éxitos y una nueva sección en Inicio muestran lo que se escucha donde vives.</string>
     <string name="whats_new_keeps_playing_title">Lo siguiente <annotation type="accent">va con tu estado de ánimo</annotation></string>
     <string name="whats_new_keeps_playing_desc">Tras una canción de Inicio suenan más en su idioma y estilo, y la música sigue sonando cuando termina una lista.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> encuentra el videoclip real</string>
-    <string name="whats_new_video_art_finder_desc">Se acabaron las versiones, los directos y los vídeos con letra cuando existe el vídeo oficial de la canción.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Cambia de cuenta</annotation> con un toque</string>
     <string name="whats_new_accounts_desc">Las cuentas de Google con las que inicias sesión se guardan para que puedas pasar de una a otra.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Desliza a la derecha</annotation> para reproducir una canción a continuación</string>
@@ -1267,8 +1260,8 @@
     <string name="whats_new_core_downloads_desc">Toca la flecha de una canción, un álbum o una lista, y sonará sin conexión.</string>
     <string name="whats_new_core_lyrics_title">La <annotation type="accent">letra sincronizada</annotation> se ilumina palabra por palabra</string>
     <string name="whats_new_core_lyrics_desc">Con traducción y romanización, de las fuentes que elijas.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Siete diseños de reproductor</annotation> para elegir</string>
-    <string name="whats_new_core_player_designs_desc">Clásico, Anillo, Portada completa, Vinilo, Casete, Radio y Video Art, con los colores de la canción.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seis diseños de reproductor</annotation> para elegir</string>
+    <string name="whats_new_core_player_designs_desc">Clásico, Anillo, Portada completa, Vinilo, Casete y Radio, con los colores de la canción.</string>
     <string name="whats_new_core_equalizer_title">Un <annotation type="accent">ecualizador de 10 bandas</annotation> con preajustes</string>
     <string name="whats_new_core_equalizer_desc">Arrastra cada banda, elige un preajuste o importa un perfil de AutoEQ para tus auriculares.</string>
     <string name="whats_new_core_sleep_timer_title">El <annotation type="accent">temporizador de apagado</annotation> detiene la música por ti</string>
@@ -1281,8 +1274,6 @@
     <string name="whats_new_core_local_music_desc">Los archivos de música de tu teléfono comparten la misma biblioteca, cola y reproductor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspecto</annotation> cambia el estilo de la app</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, reproductor, minirreproductor, letra e Inicio, con vista previa en directo mientras ajustas.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> reproduce el videoclip</string>
-    <string name="whats_new_core_video_art_desc">El vídeo oficial de la canción se ve detrás del reproductor, silenciado y sincronizado.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Una <annotation type="accent">radio antigua</annotation> reproduce tus canciones</string>
     <string name="whats_new_radio_player_desc">Un nuevo diseño de reproductor: la portada en su ventana, una aguja del dial que sigue la canción, un mando para reproducir y pausar y otro para el volumen.</string>

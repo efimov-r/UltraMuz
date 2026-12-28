@@ -1086,11 +1086,6 @@
     <string name="player_design_full_art">Volledige hoes</string>
     <string name="player_design_record">Plaat</string>
     <string name="player_design_cassette">Cassette</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Je gebruikt mobiele data</string>
-    <string name="video_on_mobile_desc">Video\'s gebruiken veel meer data dan een hoes, dus wordt in plaats daarvan de hoes getoond. Het nummer blijft hoe dan ook spelen.</string>
-    <string name="video_on_mobile_switch">Video\'s afspelen via mobiele data</string>
-    <string name="video_on_mobile_switch_desc">In de Video Art-speler. Video\'s gebruiken veel meer data dan een hoes</string>
     <string name="mini_player_design">Ontwerp minispeler</string>
     <string name="mini_player_design_desc">Kies hoe de minispeler eruitziet</string>
     <string name="mini_player_design_flat">Plat</string>
@@ -1247,8 +1242,6 @@
     <string name="whats_new_trending_desc">Hitlijsten en een nieuwe rij op Thuis tonen wat populair is waar jij woont.</string>
     <string name="whats_new_keeps_playing_title">Wat hierna komt, <annotation type="accent">past bij je stemming</annotation></string>
     <string name="whats_new_keeps_playing_desc">Na een nummer van Thuis volgen er meer in dezelfde taal en stijl, en muziek blijft spelen als een lijst afloopt.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> vindt de echte muziekvideo</string>
-    <string name="whats_new_video_art_finder_desc">Geen covers, liveopnames of lyricvideo\'s meer als het nummer een eigen video heeft.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Wissel van account</annotation> met één tik</string>
     <string name="whats_new_accounts_desc">De Google-accounts waarmee je inlogt worden bewaard, zodat je ertussen kunt wisselen.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Veeg naar rechts</annotation> om een nummer hierna af te spelen</string>
@@ -1259,8 +1252,8 @@
     <string name="whats_new_core_downloads_desc">Tik op de pijl bij een nummer, album of afspeellijst en het speelt zonder verbinding.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Gesynchroniseerde songteksten</annotation> lichten woord voor woord op</string>
     <string name="whats_new_core_lyrics_desc">Met vertaling en romanisering, uit de bronnen die jij kiest.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Zeven spelerontwerpen</annotation> om uit te kiezen</string>
-    <string name="whats_new_core_player_designs_desc">Klassiek, Ring, Volledige hoes, Plaat, Cassette, Radio en Video Art, gekleurd door het nummer.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Zes spelerontwerpen</annotation> om uit te kiezen</string>
+    <string name="whats_new_core_player_designs_desc">Klassiek, Ring, Volledige hoes, Plaat, Cassette en Radio, gekleurd door het nummer.</string>
     <string name="whats_new_core_equalizer_title">Een <annotation type="accent">equalizer met 10 banden</annotation> en voorinstellingen</string>
     <string name="whats_new_core_equalizer_desc">Sleep elke band, kies een voorinstelling of importeer een AutoEQ-profiel voor je koptelefoon.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Slaaptimer</annotation> stopt de muziek voor je</string>
@@ -1273,8 +1266,6 @@
     <string name="whats_new_core_local_music_desc">Muziekbestanden op je telefoon delen dezelfde bibliotheek, wachtrij en speler.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Look &amp; Feel</annotation> geeft de app een nieuwe stijl</string>
     <string name="whats_new_core_look_and_feel_desc">Thema, speler, minispeler, songtekst en Thuis, met een live voorbeeld terwijl je bezig bent.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> speelt de muziekvideo af</string>
-    <string name="whats_new_core_video_art_desc">De eigen video van het nummer speelt achter de speler, zonder geluid en synchroon.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Een <annotation type="accent">ouderwetse radio</annotation> speelt je nummers</string>
     <string name="whats_new_radio_player_desc">Een nieuw spelerontwerp: de hoes in het venster, een afstemnaald die het nummer volgt, één knop voor afspelen en pauzeren en één voor het volume.</string>

@@ -1113,11 +1113,6 @@
     <string name="blocked_artists_desc">Les artistes que vous ne voulez pas entendre</string>
     <string name="blocked_artists_empty">Aucun artiste bloqué. Choisissez Bloquer dans le menu d\'un artiste ou d\'un titre pour en bloquer un.</string>
     <string name="about_open_source">Libre et open source sous GPL-3.0</string>
-    <string name="player_design_video">Pochette vidéo</string>
-    <string name="video_on_mobile_title">Vous êtes en données mobiles</string>
-    <string name="video_on_mobile_desc">Les vidéos consomment bien plus de données que les pochettes, la pochette s\'affiche donc à la place. Le titre continue de jouer dans tous les cas.</string>
-    <string name="video_on_mobile_switch">Lire les vidéos en données mobiles</string>
-    <string name="video_on_mobile_switch_desc">Dans le lecteur Pochette vidéo. Les vidéos consomment bien plus de données que les pochettes</string>
     <string name="local_music_reason">Raison : %1$s</string>
     <string name="sync_lyrics_title">Synchroniser les paroles</string>
     <string name="sync_lyrics_menu_desc">Appuyez en rythme pendant la lecture pour caler chaque ligne</string>
@@ -1240,8 +1235,6 @@
     <string name="whats_new_trending_desc">Les classements et une nouvelle section sur la page d\'accueil vous indiquent les contenus les plus populaires dans votre région.</string>
     <string name="whats_new_keeps_playing_title">La suite <annotation type="accent">s\'accorde à votre humeur</annotation></string>
     <string name="whats_new_keeps_playing_desc">Un titre lancé depuis l\'Accueil est suivi d\'autres dans sa langue et son style, et la musique continue quand une liste se termine.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Pochette vidéo</annotation> trouve le vrai clip</string>
-    <string name="whats_new_video_art_finder_desc">Fini les reprises, les versions live ou les vidéos de paroles quand le clip officiel du titre existe.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Changez de compte</annotation> en un geste</string>
     <string name="whats_new_accounts_desc">Les comptes Google auxquels vous vous connectez sont conservés, pour passer de l\'un à l\'autre.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Balayez vers la droite</annotation> pour lire un titre ensuite</string>
@@ -1252,8 +1245,8 @@
     <string name="whats_new_core_downloads_desc">Touchez la flèche d\'un titre, d\'un album ou d\'une playlist, et il se lit sans connexion.</string>
     <string name="whats_new_core_lyrics_title">Les <annotation type="accent">paroles synchronisées</annotation> s\'illuminent mot par mot</string>
     <string name="whats_new_core_lyrics_desc">Avec traduction et romanisation, depuis les sources de votre choix.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sept designs de lecteur</annotation> au choix</string>
-    <string name="whats_new_core_player_designs_desc">Classique, Anneau, Pochette pleine, Vinyle, Cassette, Radio et Pochette vidéo, aux couleurs du titre.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Six designs de lecteur</annotation> au choix</string>
+    <string name="whats_new_core_player_designs_desc">Classique, Anneau, Pochette pleine, Vinyle, Cassette et Radio, aux couleurs du titre.</string>
     <string name="whats_new_core_equalizer_title">Un <annotation type="accent">égaliseur à 10 bandes</annotation> avec des préréglages</string>
     <string name="whats_new_core_equalizer_desc">Faites glisser chaque bande, choisissez un préréglage ou importez un profil AutoEQ pour votre casque.</string>
     <string name="whats_new_core_sleep_timer_title">La <annotation type="accent">minuterie de sommeil</annotation> arrête la musique pour vous</string>
@@ -1266,8 +1259,6 @@
     <string name="whats_new_core_local_music_desc">Les fichiers musicaux de votre téléphone partagent la même bibliothèque, file d\'attente et lecteur.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Apparence</annotation> relooke l\'application</string>
     <string name="whats_new_core_look_and_feel_desc">Thème, lecteur, mini-lecteur, paroles et Accueil, avec un aperçu en temps réel au fur et à mesure.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Pochette vidéo</annotation> lit le clip</string>
-    <string name="whats_new_core_video_art_desc">Le clip du titre défile derrière le lecteur, en sourdine et en rythme.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Une <annotation type="accent">radio vintage</annotation> joue vos titres</string>
     <string name="whats_new_radio_player_desc">Un nouveau design de lecteur : la pochette dans sa fenêtre, une aiguille de cadran qui suit le titre, un bouton pour lire et mettre en pause et un autre pour le volume.</string>

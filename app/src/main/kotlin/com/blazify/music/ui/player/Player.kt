@@ -89,7 +89,6 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -181,8 +180,6 @@ import com.blazify.music.constants.HideStatusBarOnFullscreenKey
 import com.blazify.music.constants.KeepScreenOn
 import com.blazify.music.constants.PlayerBackgroundStyle
 import com.blazify.music.constants.PlayerBackgroundStyleKey
-import com.blazify.music.constants.VideoOnMobileAskedKey
-import com.blazify.music.constants.VideoOnMobileKey
 import com.blazify.music.constants.PlayerButtonsStyle
 import com.blazify.music.constants.PlayerButtonsStyleKey
 import com.blazify.music.constants.PlayerHorizontalPadding
@@ -318,15 +315,10 @@ fun BottomSheetPlayer(
         mutableStateOf(false)
     }
 
-    val chosenPlayerBackground by rememberEnumPreference(
+    val playerBackground by rememberEnumPreference(
         key = PlayerBackgroundStyleKey,
         defaultValue = PlayerBackgroundStyle.GRADIENT,
     )
-    // Standing up, the Video design puts its video on a plain background — black, or light in
-    // light mode — so it takes the plain colours; sideways the video fills the screen and the
-    // chosen style comes back.
-    val playerBackground =
-        if (playerDesign == PlayerDesign.VIDEO && !isLandscape) PlayerBackgroundStyle.DEFAULT else chosenPlayerBackground
     val playerButtonsStyle by rememberEnumPreference(
         key = PlayerButtonsStyleKey,
         defaultValue = PlayerButtonsStyle.DEFAULT,
@@ -341,12 +333,9 @@ fun BottomSheetPlayer(
 
     val isPlaying by playerConnection.isPlaying.collectAsState()
     val isKeepScreenOn by rememberPreference(KeepScreenOn, false)
-    // Video Art keeps the screen awake whatever the setting says. Every other design is
-    // something to listen to with the phone face down; this one is something to watch,
-    // and it used to go dark mid-video unless the setting had been found and turned on.
-    val keepScreenOn = isPlaying && (isKeepScreenOn || playerDesign == PlayerDesign.VIDEO)
+    val keepScreenOn = isPlaying && isKeepScreenOn
 
-    DisposableEffect(playerBackground, playerDesign, state.isExpanded, useDarkTheme, keepScreenOn, isFullScreen, hideStatusBarOnFullscreen) {
+    DisposableEffect(playerBackground, state.isExpanded, useDarkTheme, keepScreenOn, isFullScreen, hideStatusBarOnFullscreen) {
         val window = (context as? android.app.Activity)?.window
         if (window != null && state.isExpanded) {
             val insetsController = WindowCompat.getInsetsController(window, window.decorView)
@@ -357,8 +346,7 @@ fun BottomSheetPlayer(
                 }
 
                 PlayerBackgroundStyle.DEFAULT -> {
-                    // The Video design's status bar sits over its video, so it stays light.
-                    insetsController.isAppearanceLightStatusBars = !useDarkTheme && playerDesign != PlayerDesign.VIDEO
+                    insetsController.isAppearanceLightStatusBars = !useDarkTheme
                 }
             }
 
@@ -1647,9 +1635,8 @@ fun BottomSheetPlayer(
                         }
                     }
                 }
-                if (playerDesign.fillsScreen && !showInlineLyrics) {
+                if (playerDesign == PlayerDesign.FULL_ART && !showInlineLyrics) {
                     FullArtPortrait(
-                        design = playerDesign,
                         mediaMetadata = mediaMetadata,
                         playerConnection = playerConnection,
                         playerSeeker = playerSeeker,
@@ -2368,10 +2355,9 @@ private fun BoxScope.LandscapePlayer(
             val verticalPaddingDp = with(density) { verticalPadding.toDp() }
             val verticalWindowInsets = WindowInsets(left = 0.dp, top = verticalPaddingDp, right = 0.dp, bottom = verticalPaddingDp)
 
-            if (playerDesign.fillsScreen && !showInlineLyrics) {
+            if (playerDesign == PlayerDesign.FULL_ART && !showInlineLyrics) {
                 FullArtBackground(
-                    song = mediaMetadata,
-                    design = playerDesign,
+                    thumbnailUrl = mediaMetadata?.thumbnailUrl,
                     modifier = Modifier
                         .fillMaxSize()
                         .doubleTapToSeek(playerSeeker, isRtlLayout, enabled = !isListenTogetherGuest),
@@ -2556,7 +2542,7 @@ private fun BoxScope.LandscapePlayer(
 
                                 // Full art covers the whole screen behind this Row, so its
                                 // half is left to the artwork itself.
-                                PlayerDesign.FULL_ART, PlayerDesign.VIDEO -> Box(Modifier.fillMaxSize())
+                                PlayerDesign.FULL_ART -> Box(Modifier.fillMaxSize())
 
                                 PlayerDesign.CLASSIC ->
                                     Thumbnail(
@@ -3084,16 +3070,9 @@ private fun RingIconButton(
     }
 }
 
-/**
- * FULL_ART and VIDEO standing up.
- *
- * Full Art lays the artwork over the whole screen, controls on a dark scrim at the bottom. Video
- * fills the top of the screen with the song's video, fading at its foot into a plain page — dark
- * or light with the app — where the controls stand.
- */
+/** FULL_ART standing up: the artwork over the whole screen, controls on a dark scrim at the bottom. */
 @Composable
 private fun FullArtPortrait(
-    design: PlayerDesign,
     mediaMetadata: MediaMetadata?,
     playerConnection: PlayerConnection,
     playerSeeker: PlayerSeeker,
@@ -3103,7 +3082,6 @@ private fun FullArtPortrait(
     bottomPadding: Dp,
     controlsContent: @Composable ColumnScope.(MediaMetadata) -> Unit,
 ) {
-    val video = design == PlayerDesign.VIDEO
     Box(
         modifier =
             Modifier
@@ -3111,32 +3089,12 @@ private fun FullArtPortrait(
                 .animateContentSize()
                 .doubleTapToSeek(playerSeeker, isRtlLayout, enabled = !isListenTogetherGuest),
     ) {
-        if (video) {
-            val page = MaterialTheme.colorScheme.background
-            Box(Modifier.fillMaxSize().background(page))
-            VideoStage(
-                song = mediaMetadata,
-                playerConnection = playerConnection,
-                background = page,
-                modifier = Modifier.fillMaxWidth().fillMaxHeight(VideoStageShare),
-            )
-            // On mobile data the artwork stands in for the video, and the listener is told once
-            // that they can have the video anyway.
-            val onMobile = rememberOnMobileData()
-            val (videoOnMobile) = rememberPreference(VideoOnMobileKey, defaultValue = false)
-            val (asked, setAsked) = rememberPreference(VideoOnMobileAskedKey, defaultValue = false)
-            if (onMobile && !videoOnMobile && !asked) {
-                MobileDataVideoDialog(onDismiss = { setAsked(true) })
-            }
-        } else {
-            FullArtBackground(song = mediaMetadata, design = design, modifier = Modifier.fillMaxSize())
-        }
+        FullArtBackground(thumbnailUrl = mediaMetadata?.thumbnailUrl, modifier = Modifier.fillMaxSize())
         SeekMessage(playerSeeker, Modifier.align(Alignment.Center))
-        // "Now Playing" + source header centred at the top, over the picture (same as the classic
-        // ThumbnailHeader, white with shadows for readability).
+        // "Now Playing" + source header centred at the top, over the artwork (same as the classic
+        // ThumbnailHeader, with shadows for readability).
         val queueTitle by playerConnection.queueTitle.collectAsStateWithLifecycle()
         val headerStyle = MaterialTheme.typography.titleMedium.copy(shadow = Shadow(Color.Black.copy(alpha = 0.7f), Offset(0f, 2f), 6f))
-        val headerColor = if (video) Color.White else textColor
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,
             modifier =
@@ -3149,7 +3107,7 @@ private fun FullArtPortrait(
                 text = stringResource(R.string.now_playing),
                 style = headerStyle,
                 fontWeight = FontWeight.Bold,
-                color = headerColor,
+                color = textColor,
             )
             val playingFrom = queueTitle ?: mediaMetadata?.album?.title
             if (!playingFrom.isNullOrBlank()) {
@@ -3157,7 +3115,7 @@ private fun FullArtPortrait(
                 Text(
                     text = playingFrom,
                     style = headerStyle,
-                    color = headerColor.copy(alpha = 0.8f),
+                    color = textColor.copy(alpha = 0.8f),
                     maxLines = 1,
                     modifier = Modifier.titleMarquee(),
                 )
@@ -3180,18 +3138,10 @@ private fun FullArtPortrait(
     }
 }
 
-/** How much of the screen, from the top, the Video design's picture fills standing up. */
-internal const val VideoStageShare = 0.70f
-
-/**
- * FULL_ART and VIDEO backgrounds over the whole screen: album art behind a scrim. In VIDEO —
- * sideways — the song's video plays over the artwork once one is found; until then, or when there
- * is none, it looks just like Full Art.
- */
+/** FULL_ART design: album art over the whole screen, behind a scrim. */
 @Composable
 private fun FullArtBackground(
-    song: MediaMetadata?,
-    design: PlayerDesign,
+    thumbnailUrl: String?,
     modifier: Modifier = Modifier,
     // Sideways the controls stand on the right, so the artwork is darkened towards that side
     // instead of towards the bottom.
@@ -3199,20 +3149,11 @@ private fun FullArtBackground(
 ) {
     Box(modifier = modifier) {
         AsyncImage(
-            model = song?.thumbnailUrl,
+            model = thumbnailUrl,
             contentDescription = null,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize(),
         )
-        if (design == PlayerDesign.VIDEO) {
-            val video = rememberSongVideo(song)
-            val playerConnection = LocalPlayerConnection.current
-            if (video != null && playerConnection != null) {
-                key(video.streamUrl) {
-                    VideoArt(video, playerConnection, Modifier.fillMaxSize())
-                }
-            }
-        }
         val stops = arrayOf(
             0.0f to Color.Black.copy(alpha = 0.40f),
             0.35f to Color.Transparent,

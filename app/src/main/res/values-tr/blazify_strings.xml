@@ -1105,11 +1105,6 @@
     <string name="blocked_artists_desc">Dinlemek istemediğiniz sanatçılar</string>
     <string name="blocked_artists_empty">Engellenen sanatçı yok. Birini engellemek için bir sanatçının ya da şarkının menüsünden Engelle\'yi seçin.</string>
     <string name="about_open_source">GPL-3.0 lisansıyla özgür ve açık kaynak</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Mobil veri kullanıyorsunuz</string>
-    <string name="video_on_mobile_desc">Videolar kapak görselinden çok daha fazla veri harcar, bu yüzden kapak gösteriliyor. Şarkı her durumda çalmaya devam eder.</string>
-    <string name="video_on_mobile_switch">Mobil veride videoları oynat</string>
-    <string name="video_on_mobile_switch_desc">Video Art oynatıcısında. Videolar kapak görselinden çok daha fazla veri harcar</string>
     <string name="local_music_reason">Neden: %1$s</string>
     <string name="sync_lyrics_title">Sözleri eşitle</string>
     <string name="sync_lyrics_menu_desc">Her satırın zamanını belirlemek için şarkı çalarken ona eşlik ederek dokunun</string>
@@ -1247,8 +1242,6 @@
     <string name="whats_new_trending_desc">Listeler ve Ana Sayfa\'daki yeni bir bölüm, yaşadığın yerde neyin popüler olduğunu gösterir.</string>
     <string name="whats_new_keeps_playing_title">Sıradakiler <annotation type="accent">ruh haline uyar</annotation></string>
     <string name="whats_new_keeps_playing_desc">Ana Sayfa\'dan bir şarkının ardından aynı dilde ve tarzda başkaları gelir, bir liste bitince de müzik çalmaya devam eder.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> gerçek müzik videosunu bulur</string>
-    <string name="whats_new_video_art_finder_desc">Şarkının kendi videosu varken artık cover, canlı veya sözlü yüklemeler yok.</string>
     <string name="whats_new_accounts_title">Tek dokunuşla <annotation type="accent">hesap değiştir</annotation></string>
     <string name="whats_new_accounts_desc">Giriş yaptığın Google hesapları saklanır, böylece aralarında geçiş yapabilirsin.</string>
     <string name="whats_new_queue_swipe_title">Bir şarkıyı sıradaki yapmak için <annotation type="accent">sağa kaydır</annotation></string>
@@ -1259,8 +1252,8 @@
     <string name="whats_new_core_downloads_desc">Bir şarkı, albüm veya çalma listesindeki oka dokun, bağlantı olmadan da çalsın.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Senkronize sözler</annotation> kelime kelime parlar</string>
     <string name="whats_new_core_lyrics_desc">Çeviri ve Latinleştirme ile, seçtiğin kaynaklardan.</string>
-    <string name="whats_new_core_player_designs_title">Seçebileceğin <annotation type="accent">yedi oynatıcı tasarımı</annotation></string>
-    <string name="whats_new_core_player_designs_desc">Klasik, Halka, Tam Kapak, Plak, Kaset, Radyo ve Video Art, şarkının renkleriyle.</string>
+    <string name="whats_new_core_player_designs_title">Seçebileceğin <annotation type="accent">altı oynatıcı tasarımı</annotation></string>
+    <string name="whats_new_core_player_designs_desc">Klasik, Halka, Tam Kapak, Plak, Kaset ve Radyo, şarkının renkleriyle.</string>
     <string name="whats_new_core_equalizer_title">Hazır ayarlı <annotation type="accent">10 bantlı ekolayzer</annotation></string>
     <string name="whats_new_core_equalizer_desc">Her bandı sürükle, bir hazır ayar seç ya da kulaklığın için bir AutoEQ profili içe aktar.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Uyku zamanlayıcısı</annotation> müziği senin için durdurur</string>
@@ -1273,8 +1266,6 @@
     <string name="whats_new_core_local_music_desc">Telefonundaki müzik dosyaları aynı kitaplığı, sırayı ve oynatıcıyı paylaşır.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Görünüm</annotation> uygulamanın tarzını değiştirir</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, oynatıcı, mini oynatıcı, şarkı sözleri ve Ana Sayfa, ayar yaparken canlı önizlemeyle.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> müzik videosunu oynatır</string>
-    <string name="whats_new_core_video_art_desc">Şarkının kendi videosu oynatıcının arkasında sessiz ve senkronize oynar.</string>
     <string name="player_design_radio">Radyo</string>
     <string name="whats_new_radio_player_title">Şarkılarını <annotation type="accent">eski bir radyo</annotation> çalıyor</string>
     <string name="whats_new_radio_player_desc">Yeni bir oynatıcı tasarımı: kapak kendi penceresinde, şarkıyı takip eden bir kadran ibresi, çalıp duraklatan bir düğme ve sesi ayarlayan bir düğme daha.</string>

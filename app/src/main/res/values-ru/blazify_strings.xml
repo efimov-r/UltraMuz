@@ -1121,11 +1121,6 @@
     <string name="blocked_artists_desc">Исполнители, которых вы не хотите слышать</string>
     <string name="blocked_artists_empty">Заблокированных исполнителей нет. Чтобы заблокировать, выберите «Заблокировать» в меню исполнителя или песни.</string>
     <string name="about_open_source">Свободное ПО с открытым исходным кодом под лицензией GPL-3.0</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Вы используете мобильный интернет</string>
-    <string name="video_on_mobile_desc">Видео расходует гораздо больше трафика, чем обложка, поэтому показывается обложка. Песня в любом случае продолжает играть.</string>
-    <string name="video_on_mobile_switch">Видео через мобильный интернет</string>
-    <string name="video_on_mobile_switch_desc">В плеере Video Art. Видео расходует гораздо больше трафика, чем обложка</string>
     <string name="local_music_reason">Причина: %1$s</string>
     <string name="sync_lyrics_title">Синхронизировать текст</string>
     <string name="sync_lyrics_menu_desc">Нажимайте в такт песне, чтобы задать время каждой строки</string>
@@ -1265,8 +1260,6 @@
     <string name="whats_new_trending_desc">Чарты и новая подборка на Главной показывают, что популярно там, где вы живёте.</string>
     <string name="whats_new_keeps_playing_title">Следующие песни <annotation type="accent">под ваше настроение</annotation></string>
     <string name="whats_new_keeps_playing_desc">После песни с Главной звучат другие на том же языке и в том же стиле, а когда список заканчивается, музыка играет дальше.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> находит настоящий клип</string>
-    <string name="whats_new_video_art_finder_desc">Больше никаких каверов, живых записей и лирик-видео, если у песни есть собственный клип.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Смена аккаунта</annotation> одним касанием</string>
     <string name="whats_new_accounts_desc">Аккаунты Google, в которые вы входите, сохраняются, и между ними можно переключаться.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Смахните вправо</annotation>, чтобы песня играла следующей</string>
@@ -1277,8 +1270,8 @@
     <string name="whats_new_core_downloads_desc">Нажмите на стрелку у песни, альбома или плейлиста, и они будут играть без подключения.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Синхронный текст</annotation> подсвечивается слово за словом</string>
     <string name="whats_new_core_lyrics_desc">С переводом и романизацией, из выбранных вами источников.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Семь дизайнов плеера</annotation> на выбор</string>
-    <string name="whats_new_core_player_designs_desc">Классический, Кольцо, Во всю обложку, Пластинка, Кассета, Радио и Video Art, в цветах песни.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Шесть дизайнов плеера</annotation> на выбор</string>
+    <string name="whats_new_core_player_designs_desc">Классический, Кольцо, Во всю обложку, Пластинка, Кассета и Радио, в цветах песни.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">10-полосный эквалайзер</annotation> с пресетами</string>
     <string name="whats_new_core_equalizer_desc">Двигайте каждую полосу, выберите пресет или импортируйте профиль AutoEQ для своих наушников.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Таймер сна</annotation> сам остановит музыку</string>
@@ -1291,8 +1284,6 @@
     <string name="whats_new_core_local_music_desc">Музыкальные файлы на телефоне используют ту же библиотеку, очередь и плеер.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Оформление</annotation> меняет стиль приложения</string>
     <string name="whats_new_core_look_and_feel_desc">Тема, плеер, мини-плеер, текст и Главная, с живым предпросмотром по ходу настройки.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> показывает клип</string>
-    <string name="whats_new_core_video_art_desc">Собственный клип песни идёт за плеером, без звука и в такт.</string>
     <string name="player_design_radio">Радио</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Винтажное радио</annotation> играет ваши песни</string>
     <string name="whats_new_radio_player_desc">Новый дизайн плеера: обложка в окошке, стрелка шкалы движется вместе с песней, одна ручка включает воспроизведение и паузу, другая регулирует громкость.</string>

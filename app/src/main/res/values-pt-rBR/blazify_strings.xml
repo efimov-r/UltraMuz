@@ -1113,11 +1113,6 @@
     <string name="blocked_artists_desc">Artistas que você pediu para não ouvir</string>
     <string name="blocked_artists_empty">Nenhum artista bloqueado. Escolha Bloquear no menu de um artista ou de uma música para bloquear.</string>
     <string name="about_open_source">Livre e de código aberto sob a GPL-3.0</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Você está usando dados móveis</string>
-    <string name="video_on_mobile_desc">Vídeos gastam muito mais dados que a capa, por isso a capa está sendo exibida. A música continua tocando de qualquer jeito.</string>
-    <string name="video_on_mobile_switch">Reproduzir vídeos nos dados móveis</string>
-    <string name="video_on_mobile_switch_desc">No player Video Art. Vídeos gastam muito mais dados que a capa</string>
     <string name="local_music_reason">Motivo: %1$s</string>
     <string name="sync_lyrics_title">Sincronizar a letra</string>
     <string name="sync_lyrics_menu_desc">Toque no ritmo da música para marcar o tempo de cada linha</string>
@@ -1255,8 +1250,6 @@
     <string name="whats_new_trending_desc">Os ranques e uma nova seção no Início mostram o que está fazendo sucesso onde você mora.</string>
     <string name="whats_new_keeps_playing_title">O que toca em seguida <annotation type="accent">combina com seu humor</annotation></string>
     <string name="whats_new_keeps_playing_desc">Depois de uma música do Início vêm outras no mesmo idioma e estilo, e a música continua tocando quando uma lista acaba.</string>
-    <string name="whats_new_video_art_finder_title">O <annotation type="accent">Video Art</annotation> encontra o clipe oficial</string>
-    <string name="whats_new_video_art_finder_desc">Chega de covers, versões ao vivo ou vídeos com letra quando o clipe da própria música existe.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Troque de conta</annotation> com um toque</string>
     <string name="whats_new_accounts_desc">As contas Google em que você entra ficam salvas, para você alternar entre elas.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Deslize para a direita</annotation> para tocar uma música em seguida</string>
@@ -1267,8 +1260,8 @@
     <string name="whats_new_core_downloads_desc">Toque na seta de uma música, álbum ou playlist, e ela toca sem conexão.</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">Letras sincronizadas</annotation> acendem palavra por palavra</string>
     <string name="whats_new_core_lyrics_desc">Com tradução e romanização, das fontes que você escolher.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sete visuais de tocador</annotation> para escolher</string>
-    <string name="whats_new_core_player_designs_desc">Clássico, Anel, Capa inteira, Vinil, Fita cassete, Rádio e Video Art, com as cores da música.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seis visuais de tocador</annotation> para escolher</string>
+    <string name="whats_new_core_player_designs_desc">Clássico, Anel, Capa inteira, Vinil, Fita cassete e Rádio, com as cores da música.</string>
     <string name="whats_new_core_equalizer_title">Um <annotation type="accent">equalizador de 10 bandas</annotation> com predefinições</string>
     <string name="whats_new_core_equalizer_desc">Arraste cada banda, escolha uma predefinição ou importe um perfil AutoEQ para seus fones.</string>
     <string name="whats_new_core_sleep_timer_title">O <annotation type="accent">timer para soneca</annotation> para a música por você</string>
@@ -1281,8 +1274,6 @@
     <string name="whats_new_core_local_music_desc">Os arquivos de música do seu celular usam a mesma biblioteca, fila e tocador.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aparência</annotation> muda o estilo do app</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, tocador, mini-reprodutor, letras e Início, com prévia ao vivo enquanto você ajusta.</string>
-    <string name="whats_new_core_video_art_title">O <annotation type="accent">Video Art</annotation> toca o clipe</string>
-    <string name="whats_new_core_video_art_desc">O clipe da própria música passa atrás do tocador, sem som e em sincronia.</string>
     <string name="player_design_radio">Rádio</string>
     <string name="whats_new_radio_player_title">Um <annotation type="accent">rádio antigo</annotation> toca suas músicas</string>
     <string name="whats_new_radio_player_desc">Um novo visual de tocador: a capa na janelinha, um ponteiro de sintonia que acompanha a música, um botão para tocar e pausar e outro para o volume.</string>

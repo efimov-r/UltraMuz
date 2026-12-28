@@ -15,7 +15,6 @@ import androidx.compose.ui.graphics.drawscope.translate
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.rememberTextMeasurer
 import com.blazify.music.ui.screens.whatsnew.demos.DemoCanvas
-import com.blazify.music.ui.screens.whatsnew.demos.centredText
 import com.blazify.music.ui.screens.whatsnew.demos.ease
 import com.blazify.music.ui.screens.whatsnew.demos.easeOut
 import com.blazify.music.ui.screens.whatsnew.demos.fade
@@ -24,7 +23,6 @@ import com.blazify.music.ui.screens.whatsnew.demos.mix
 import com.blazify.music.ui.screens.whatsnew.demos.pill
 import com.blazify.music.ui.screens.whatsnew.demos.seg
 import com.blazify.music.ui.screens.whatsnew.demos.text
-import com.blazify.music.ui.screens.whatsnew.demos.textWidth
 import com.blazify.music.whatsnew.DemoId
 
 /*
@@ -46,7 +44,6 @@ private val JOURNEYS: Map<DemoId, Journey> =
         DemoId.SEARCH_OFFLINE to Journey(7600, 0.64f) { offlineSearchJourney(it) },
         DemoId.TRENDING to Journey(7600, 0.62f) { trending(it) },
         DemoId.KEEPS_PLAYING to Journey(8400, 0.76f) { keepsPlaying(it) },
-        DemoId.VIDEO_ART to Journey(7600, 0.66f) { videoArt(it) },
         DemoId.ACCOUNTS to Journey(7200, 0.55f) { accounts(it) },
         DemoId.QUEUE_SWIPE to Journey(8000, 0.60f) { queueSwipe(it) },
         DemoId.RECOGNITION to Journey(7600, 0.45f) { recognition(it) },
@@ -85,10 +82,9 @@ private fun DrawScope.backToHome(p: Ph) = faded(p, seg(p.t, 0.94f, 1f)) { home(p
 private fun DrawScope.homeThenPlayer(
     p: Ph,
     open: Float,
-    video: Float = 0f,
 ) {
     home(p)
-    fromMiniPlayer(p, open) { player(p, video) }
+    fromMiniPlayer(p, open) { player(p) }
 }
 
 /** 3D sound: player › menu › 8D, and the note circles the cover. */
@@ -182,21 +178,6 @@ private fun DrawScope.keepsPlaying(p: Ph) {
         visible = seg(t, 0.04f, 0.07f) * (1f - seg(t, 0.46f, 0.50f)),
         tap = if (t < 0.30f) seg(t, 0.14f, 0.18f) else seg(t, 0.38f, 0.42f),
     )
-    backToHome(p)
-}
-
-/** Video Art finds the real video: player › the song's own video fades in behind it. */
-private fun DrawScope.videoArt(p: Ph) {
-    val t = p.t
-    val video = ease(seg(t, 0.40f, 0.54f))
-    homeThenPlayer(p, ease(seg(t, 0.18f, 0.30f)), video)
-    if (video > 0f && t < 0.94f) {
-        val width = textWidth(p.m, p.a.videoArt, 6.5f, p.u, bold = true) + 14f
-        pill(p.c.accent.fade(video), 75f - width / 2f, 36f, width, 11f, p.u)
-        centredText(p.m, p.a.videoArt, 75f, 41.5f, 6f, p.c.onAccent.fade(video), p.u)
-    }
-    val k = ease(seg(t, 0.06f, 0.14f))
-    tapAt(p, mix(120f, 60f, k), mix(230f, 272.4f, k), seg(t, 0.04f, 0.07f) * (1f - seg(t, 0.22f, 0.26f)), seg(t, 0.14f, 0.18f))
     backToHome(p)
 }
 

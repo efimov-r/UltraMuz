@@ -61,8 +61,8 @@
     <string name="player_design_radio">Radyo</string>
     <string name="whats_new_radio_player_title">Isang <annotation type="accent">lumang radyo</annotation> ang tumutugtog ng mga kanta mo</string>
     <string name="whats_new_radio_player_desc">Bagong disenyo ng player: ang cover sa sariling bintana nito, isang karayom sa dial na sumusunod sa kanta, isang knob para magpatugtog at mag-pause at isa para sa volume.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Pitong disenyo ng player</annotation> na mapagpipilian</string>
-    <string name="whats_new_core_player_designs_desc">Classic, Ring, Full Art, Record, Cassette, Radyo at Video Art, kulay ayon sa kanta.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Anim na disenyo ng player</annotation> na mapagpipilian</string>
+    <string name="whats_new_core_player_designs_desc">Classic, Ring, Full Art, Record, Cassette at Radyo, kulay ayon sa kanta.</string>
     <string name="mixes">Mga mix</string>
     <string name="parsed_from_link">Kinuha mula sa link</string>
     <string name="weekly_most_playlist_name">Pinakamadalas ngayong linggo</string>
@@ -1087,11 +1087,6 @@
     <string name="player_design_full_art">Full Art</string>
     <string name="player_design_record">Record</string>
     <string name="player_design_cassette">Cassette</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Nasa mobile data ka</string>
-    <string name="video_on_mobile_desc">Mas malaki ang data na kinakain ng video kaysa artwork, kaya artwork muna ang ipinapakita. Patuloy pa ring tumutugtog ang kanta.</string>
-    <string name="video_on_mobile_switch">Magpatugtog ng video sa mobile data</string>
-    <string name="video_on_mobile_switch_desc">Sa Video Art player. Mas malaki ang data na kinakain ng video kaysa artwork</string>
     <string name="mini_player_design">Disenyo ng mini-player</string>
     <string name="mini_player_design_desc">Piliin ang hitsura ng mini-player</string>
     <string name="mini_player_design_flat">Patag</string>
@@ -1240,8 +1235,6 @@
     <string name="whats_new_trending_desc">Ipinapakita ng mga tsart at bagong shelf sa Home kung ano ang sikat kung saan ka nakatira.</string>
     <string name="whats_new_keeps_playing_title">Ang susunod ay <annotation type="accent">tugma sa mood mo</annotation></string>
     <string name="whats_new_keeps_playing_desc">Ang kanta mula sa Home ay sinusundan ng iba pa sa parehong wika at istilo, at patuloy ang musika kapag natapos ang listahan.</string>
-    <string name="whats_new_video_art_finder_title">Hinahanap ng <annotation type="accent">Video Art</annotation> ang tunay na music video</string>
-    <string name="whats_new_video_art_finder_desc">Wala nang cover, live o lyric upload kapag may sariling video ang kanta.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Magpalit ng account</annotation> sa isang tap</string>
     <string name="whats_new_accounts_desc">Naitatabi ang mga Google account na pinag-sign in-an mo, kaya makakalipat ka sa pagitan ng mga ito.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Mag-swipe pakanan</annotation> para patugtugin ang kanta sa susunod</string>
@@ -1264,8 +1257,6 @@
     <string name="whats_new_core_local_music_desc">Iisang aklatan, pila at player ang gamit ng mga music file sa telepono mo.</string>
     <string name="whats_new_core_look_and_feel_title">Binabago ng <annotation type="accent">Hitsura at Pakiramdam</annotation> ang istilo ng app</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, player, mini-player, liriko at Home, may live na preview habang ginagawa mo.</string>
-    <string name="whats_new_core_video_art_title">Pinapatugtog ng <annotation type="accent">Video Art</annotation> ang music video</string>
-    <string name="whats_new_core_video_art_desc">Tumutugtog ang sariling video ng kanta sa likod ng player, naka-mute at kasabay.</string>
     <string name="whats_new_import_title">Ilipat ang mga playlist mula sa <annotation type="accent">kahit anong app</annotation></string>
     <string name="whats_new_import_desc">I-paste ang link mula sa Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Kilala ng Blazify ang app at hahanapin nito ang bawat kanta.</string>
     <string name="wrapped_msg_1_tease">Sana talaga hindi ka madismaya...</string>

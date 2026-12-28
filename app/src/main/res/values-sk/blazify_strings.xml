@@ -271,8 +271,8 @@
     <string name="player_design_radio">Rádio</string>
     <string name="whats_new_radio_player_title">Vaše skladby hrá <annotation type="accent">staré rádio</annotation></string>
     <string name="whats_new_radio_player_desc">Nový vzhľad prehrávača: obal v okienku, ručička stupnice, ktorá sleduje skladbu, jeden gombík na prehrávanie a pozastavenie a druhý na hlasitosť.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sedem vzhľadov prehrávača</annotation> na výber</string>
-    <string name="whats_new_core_player_designs_desc">Klasický, Prstenec, Celý obal, Platňa, Kazeta, Rádio a Video Art, zafarbené podľa skladby.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Šesť vzhľadov prehrávača</annotation> na výber</string>
+    <string name="whats_new_core_player_designs_desc">Klasický, Prstenec, Celý obal, Platňa, Kazeta a Rádio, zafarbené podľa skladby.</string>
     <string name="mixes">Mixy</string>
     <string name="parsed_from_link">Načítané z odkazu</string>
     <string name="weekly_most_playlist_name">Najviac za týždeň</string>
@@ -1105,11 +1105,6 @@
     <string name="player_design_full_art">Celý obal</string>
     <string name="player_design_record">Platňa</string>
     <string name="player_design_cassette">Kazeta</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Používate mobilné dáta</string>
-    <string name="video_on_mobile_desc">Videá spotrebujú oveľa viac dát ako obal, preto sa namiesto nich zobrazuje obal. Skladba hrá ďalej v každom prípade.</string>
-    <string name="video_on_mobile_switch">Prehrávať videá cez mobilné dáta</string>
-    <string name="video_on_mobile_switch_desc">V prehrávači Video Art. Videá spotrebujú oveľa viac dát ako obal</string>
     <string name="mini_player_design">Dizajn mini prehrávača</string>
     <string name="mini_player_design_desc">Vyberte, ako bude mini prehrávač vyzerať</string>
     <string name="mini_player_design_flat">Plochý</string>
@@ -1258,8 +1253,6 @@
     <string name="whats_new_trending_desc">Rebríčky a nová polica na domovskej stránke ukazujú, čo je populárne tam, kde žijete.</string>
     <string name="whats_new_keeps_playing_title">Ďalej v poradí <annotation type="accent">podľa vašej nálady</annotation></string>
     <string name="whats_new_keeps_playing_desc">Po skladbe z domovskej stránky nasledujú ďalšie v jej jazyku a štýle a hudba hrá ďalej, aj keď sa zoznam skončí.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> nájde skutočný videoklip</string>
-    <string name="whats_new_video_art_finder_desc">Už žiadne coververzie, živé nahrávky ani videá s textom, keď existuje vlastné video skladby.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Prepínajte účty</annotation> jedným klepnutím</string>
     <string name="whats_new_accounts_desc">Účty Google, do ktorých sa prihlásite, sa uchovajú, takže medzi nimi môžete prepínať.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Potiahnite doprava</annotation> a skladba sa prehrá ako ďalšia</string>
@@ -1282,8 +1275,6 @@
     <string name="whats_new_core_local_music_desc">Hudobné súbory v telefóne zdieľajú tú istú knižnicu, front aj prehrávač.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Vzhľad a dojem</annotation> zmení štýl aplikácie</string>
     <string name="whats_new_core_look_and_feel_desc">Téma, prehrávač, mini prehrávač, texty a domovská stránka so živou ukážkou.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> prehrá videoklip</string>
-    <string name="whats_new_core_video_art_desc">Vlastné video skladby hrá za prehrávačom, stlmené a synchronizované.</string>
     <string name="whats_new_import_title">Preneste playlisty z <annotation type="accent">akejkoľvek aplikácie</annotation></string>
     <string name="whats_new_import_desc">Vložte odkaz zo Spotify, Apple Music, YouTube Music, JioSaavn, Deezer alebo Gaana. Blazify spozná aplikáciu a nájde každú skladbu.</string>
     <string name="wrapped_msg_1_tease">Naozaj dúfam, že nebudete sklamaní...</string>

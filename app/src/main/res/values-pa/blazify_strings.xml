@@ -1082,12 +1082,7 @@
     <string name="player_design_full_art">ਪੂਰੀ ਆਰਟ</string>
     <string name="player_design_record">ਰਿਕਾਰਡ</string>
     <string name="player_design_cassette">ਕੈਸੇਟ</string>
-    <string name="player_design_video">ਵੀਡੀਓ ਆਰਟ</string>
     <string name="player_design_radio">ਰੇਡੀਓ</string>
-    <string name="video_on_mobile_title">ਤੁਸੀਂ ਮੋਬਾਈਲ ਡਾਟਾ ’ਤੇ ਹੋ</string>
-    <string name="video_on_mobile_desc">ਵੀਡੀਓ ਆਰਟਵਰਕ ਨਾਲੋਂ ਕਿਤੇ ਵੱਧ ਡਾਟਾ ਵਰਤਦੇ ਹਨ, ਇਸ ਲਈ ਉਸ ਦੀ ਥਾਂ ਆਰਟਵਰਕ ਦਿਖ ਰਿਹਾ ਹੈ। ਗੀਤ ਦੋਵਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਚੱਲਦਾ ਰਹਿੰਦਾ ਹੈ।</string>
-    <string name="video_on_mobile_switch">ਮੋਬਾਈਲ ਡਾਟਾ ’ਤੇ ਵੀਡੀਓ ਚਲਾਓ</string>
-    <string name="video_on_mobile_switch_desc">ਵੀਡੀਓ ਆਰਟ ਪਲੇਅਰ ਵਿੱਚ। ਵੀਡੀਓ ਆਰਟਵਰਕ ਨਾਲੋਂ ਕਿਤੇ ਵੱਧ ਡਾਟਾ ਵਰਤਦੇ ਹਨ</string>
     <string name="mini_player_design">ਮਿੰਨੀ-ਪਲੇਅਰ ਡਿਜ਼ਾਈਨ</string>
     <string name="mini_player_design_desc">ਚੁਣੋ ਕਿ ਮਿੰਨੀ-ਪਲੇਅਰ ਕਿਵੇਂ ਦਿਖੇ</string>
     <string name="mini_player_design_flat">ਸਪਾਟ</string>
@@ -1238,8 +1233,6 @@
     <string name="whats_new_trending_desc">ਚਾਰਟ ਅਤੇ ਘਰ ’ਤੇ ਇੱਕ ਨਵੀਂ ਕਤਾਰ ਦਿਖਾਉਂਦੇ ਹਨ ਕਿ ਤੁਹਾਡੇ ਇਲਾਕੇ ਵਿੱਚ ਕੀ ਪ੍ਰਸਿੱਧ ਹੈ।</string>
     <string name="whats_new_keeps_playing_title">ਅਗਲਾ ਗੀਤ <annotation type="accent">ਤੁਹਾਡੇ ਮੂਡ ਨਾਲ ਮਿਲਦਾ ਹੈ</annotation></string>
     <string name="whats_new_keeps_playing_desc">ਘਰ ਤੋਂ ਚਲਾਏ ਗੀਤ ਤੋਂ ਬਾਅਦ ਉਸੇ ਭਾਸ਼ਾ ਅਤੇ ਸ਼ੈਲੀ ਦੇ ਹੋਰ ਗੀਤ ਆਉਂਦੇ ਹਨ, ਅਤੇ ਸੂਚੀ ਖ਼ਤਮ ਹੋਣ ’ਤੇ ਵੀ ਸੰਗੀਤ ਚੱਲਦਾ ਰਹਿੰਦਾ ਹੈ।</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">ਵੀਡੀਓ ਆਰਟ</annotation> ਅਸਲ ਸੰਗੀਤ ਵੀਡੀਓ ਲੱਭਦਾ ਹੈ</string>
-    <string name="whats_new_video_art_finder_desc">ਜਦੋਂ ਗੀਤ ਦਾ ਆਪਣਾ ਵੀਡੀਓ ਮੌਜੂਦ ਹੋਵੇ ਤਾਂ ਕਵਰ, ਲਾਈਵ ਜਾਂ ਬੋਲਾਂ ਵਾਲੇ ਅੱਪਲੋਡ ਹੋਰ ਨਹੀਂ।</string>
     <string name="whats_new_accounts_title">ਇੱਕ ਟੈਪ ਨਾਲ <annotation type="accent">ਖਾਤੇ ਬਦਲੋ</annotation></string>
     <string name="whats_new_accounts_desc">ਤੁਹਾਡੇ ਸਾਈਨ ਇਨ ਕੀਤੇ Google ਖਾਤੇ ਰੱਖੇ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਉਹਨਾਂ ਵਿਚਕਾਰ ਜਾ ਸਕੋ।</string>
     <string name="whats_new_queue_swipe_title">ਗੀਤ ਅਗਲਾ ਚਲਾਉਣ ਲਈ <annotation type="accent">ਸੱਜੇ ਸਵਾਈਪ ਕਰੋ</annotation></string>
@@ -1250,8 +1243,8 @@
     <string name="whats_new_core_downloads_desc">ਕਿਸੇ ਗੀਤ, ਐਲਬਮ ਜਾਂ ਪਲੇਲਿਸਟ ’ਤੇ ਤੀਰ ਟੈਪ ਕਰੋ, ਅਤੇ ਇਹ ਬਿਨਾਂ ਕਨੈਕਸ਼ਨ ਚੱਲਦਾ ਹੈ।</string>
     <string name="whats_new_core_lyrics_title"><annotation type="accent">ਸਿੰਕ ਹੋਏ ਬੋਲ</annotation> ਸ਼ਬਦ-ਦਰ-ਸ਼ਬਦ ਚਮਕਦੇ ਹਨ</string>
     <string name="whats_new_core_lyrics_desc">ਤੁਹਾਡੇ ਚੁਣੇ ਸਰੋਤਾਂ ਤੋਂ, ਅਨੁਵਾਦ ਅਤੇ ਰੋਮਨ ਲਿਪੀ ਸਮੇਤ।</string>
-    <string name="whats_new_core_player_designs_title">ਚੁਣਨ ਲਈ <annotation type="accent">ਸੱਤ ਪਲੇਅਰ ਡਿਜ਼ਾਈਨ</annotation></string>
-    <string name="whats_new_core_player_designs_desc">ਕਲਾਸਿਕ, ਰਿੰਗ, ਪੂਰੀ ਆਰਟ, ਰਿਕਾਰਡ, ਕੈਸੇਟ, ਰੇਡੀਓ ਅਤੇ ਵੀਡੀਓ ਆਰਟ, ਗੀਤ ਦੇ ਰੰਗਾਂ ਵਿੱਚ।</string>
+    <string name="whats_new_core_player_designs_title">ਚੁਣਨ ਲਈ <annotation type="accent">ਛੇ ਪਲੇਅਰ ਡਿਜ਼ਾਈਨ</annotation></string>
+    <string name="whats_new_core_player_designs_desc">ਕਲਾਸਿਕ, ਰਿੰਗ, ਪੂਰੀ ਆਰਟ, ਰਿਕਾਰਡ, ਕੈਸੇਟ ਅਤੇ ਰੇਡੀਓ, ਗੀਤ ਦੇ ਰੰਗਾਂ ਵਿੱਚ।</string>
     <string name="whats_new_core_equalizer_title">ਪ੍ਰੀਸੈੱਟਾਂ ਵਾਲਾ <annotation type="accent">10-ਬੈਂਡ ਈਕੋਲਾਈਜ਼ਰ</annotation></string>
     <string name="whats_new_core_equalizer_desc">ਹਰ ਬੈਂਡ ਨੂੰ ਖਿੱਚੋ, ਕੋਈ ਪ੍ਰੀਸੈੱਟ ਚੁਣੋ, ਜਾਂ ਆਪਣੇ ਹੈੱਡਫ਼ੋਨਾਂ ਲਈ AutoEQ ਪ੍ਰੋਫਾਈਲ ਇੰਪੋਰਟ ਕਰੋ।</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">ਸਲੀਪ ਟਾਈਮਰ</annotation> ਤੁਹਾਡੇ ਲਈ ਸੰਗੀਤ ਬੰਦ ਕਰਦਾ ਹੈ</string>
@@ -1264,8 +1257,6 @@
     <string name="whats_new_core_local_music_desc">ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੀਆਂ ਸੰਗੀਤ ਫਾਈਲਾਂ ਉਹੀ ਲਾਇਬ੍ਰੇਰੀ, ਕਤਾਰ ਅਤੇ ਪਲੇਅਰ ਵਰਤਦੀਆਂ ਹਨ।</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">ਦਿੱਖ ਅਤੇ ਅਹਿਸਾਸ</annotation> ਐਪ ਦੀ ਸ਼ੈਲੀ ਬਦਲਦਾ ਹੈ</string>
     <string name="whats_new_core_look_and_feel_desc">ਥੀਮ, ਪਲੇਅਰ, ਮਿੰਨੀ-ਪਲੇਅਰ, ਬੋਲ ਅਤੇ ਘਰ, ਨਾਲ-ਨਾਲ ਲਾਈਵ ਝਲਕ ਨਾਲ।</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">ਵੀਡੀਓ ਆਰਟ</annotation> ਸੰਗੀਤ ਵੀਡੀਓ ਚਲਾਉਂਦਾ ਹੈ</string>
-    <string name="whats_new_core_video_art_desc">ਗੀਤ ਦਾ ਆਪਣਾ ਵੀਡੀਓ ਪਲੇਅਰ ਦੇ ਪਿੱਛੇ, ਬਿਨਾਂ ਆਵਾਜ਼ ਅਤੇ ਤਾਲ ਨਾਲ ਚੱਲਦਾ ਹੈ।</string>
     <string name="whats_new_import_title"><annotation type="accent">ਕਿਸੇ ਵੀ ਐਪ</annotation> ਤੋਂ ਪਲੇਲਿਸਟਾਂ ਲਿਆਓ</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ਜਾਂ Gaana ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ। Blazify ਐਪ ਨੂੰ ਪਛਾਣ ਲੈਂਦਾ ਹੈ ਅਤੇ ਹਰ ਗੀਤ ਲੱਭ ਲੈਂਦਾ ਹੈ।</string>
     <string name="wrapped_msg_1_tease">ਮੈਨੂੰ ਸੱਚਮੁੱਚ ਉਮੀਦ ਹੈ ਕਿ ਤੁਸੀਂ ਨਿਰਾਸ਼ ਨਹੀਂ ਹੋ...</string>

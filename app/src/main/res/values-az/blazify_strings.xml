@@ -112,8 +112,8 @@
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Mahnılarını <annotation type="accent">köhnə radio</annotation> çalır</string>
     <string name="whats_new_radio_player_desc">Yeni pleyer dizaynı: üzlük öz pəncərəsində, mahnını izləyən şkala əqrəbi, bir fırlanan düymə oxutmaq və dayandırmaq üçün, digəri səs səviyyəsi üçün.</string>
-    <string name="whats_new_core_player_designs_title">Seçmək üçün <annotation type="accent">yeddi pleyer dizaynı</annotation></string>
-    <string name="whats_new_core_player_designs_desc">Klassik, Halqa, Tam üzlük, Plastinka, Kaset, Radio və Video Art, mahnının rənglərində.</string>
+    <string name="whats_new_core_player_designs_title">Seçmək üçün <annotation type="accent">altı pleyer dizaynı</annotation></string>
+    <string name="whats_new_core_player_designs_desc">Klassik, Halqa, Tam üzlük, Plastinka, Kaset və Radio, mahnının rənglərində.</string>
     <string name="mixes">Miksler</string>
     <string name="and">və</string>
     <string name="show_artist_description">Sənətçi təsvirini göstər</string>
@@ -1091,11 +1091,6 @@
     <string name="player_design_full_art">Tam üzlük</string>
     <string name="player_design_record">Plastinka</string>
     <string name="player_design_cassette">Kaset</string>
-    <string name="player_design_video">Video Art</string>
-    <string name="video_on_mobile_title">Mobil internetdəsiniz</string>
-    <string name="video_on_mobile_desc">Videolar üzlükdən qat-qat çox trafik sərf edir, ona görə onun əvəzinə üzlük göstərilir. Mahnı hər halda oxunmağa davam edir.</string>
-    <string name="video_on_mobile_switch">Mobil internetdə videoları oxut</string>
-    <string name="video_on_mobile_switch_desc">Video Art pleyerində. Videolar üzlükdən qat-qat çox trafik sərf edir</string>
     <string name="mini_player_design">Mini pleyer dizaynı</string>
     <string name="mini_player_design_desc">Mini pleyerin görünüşünü seçin</string>
     <string name="mini_player_design_flat">Düz</string>
@@ -1244,8 +1239,6 @@
     <string name="whats_new_trending_desc">Çartlar və Ana səhifədəki yeni rəf yaşadığınız yerdə nəyin populyar olduğunu göstərir.</string>
     <string name="whats_new_keeps_playing_title">Növbəti mahnılar <annotation type="accent">əhvalınıza uyğundur</annotation></string>
     <string name="whats_new_keeps_playing_desc">Ana səhifədən seçilən mahnının ardınca eyni dildə və üslubda başqaları gəlir, siyahı bitəndə musiqi oxunmağa davam edir.</string>
-    <string name="whats_new_video_art_finder_title"><annotation type="accent">Video Art</annotation> əsl musiqi videosunu tapır</string>
-    <string name="whats_new_video_art_finder_desc">Mahnının öz videosu varsa, daha cover, canlı ifa və ya sözlü yükləmələr yoxdur.</string>
     <string name="whats_new_accounts_title">Bir toxunuşla <annotation type="accent">hesab dəyişin</annotation></string>
     <string name="whats_new_accounts_desc">Daxil olduğunuz Google hesabları saxlanılır, beləliklə onlar arasında keçid edə bilərsiniz.</string>
     <string name="whats_new_queue_swipe_title">Mahnını növbəti oxutmaq üçün <annotation type="accent">sağa sürüşdürün</annotation></string>
@@ -1268,8 +1261,6 @@
     <string name="whats_new_core_local_music_desc">Telefonunuzdakı musiqi faylları eyni kitabxana, növbə və pleyerdən istifadə edir.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Görünüş və hiss</annotation> tətbiqin üslubunu dəyişir</string>
     <string name="whats_new_core_look_and_feel_desc">Tema, pleyer, mini pleyer, mahnı sözləri və Ana səhifə, canlı önizləmə ilə.</string>
-    <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> musiqi videosunu oxudur</string>
-    <string name="whats_new_core_video_art_desc">Mahnının öz videosu pleyerin arxasında səssiz və sinxron oxunur.</string>
     <string name="whats_new_import_title">Pleylistləri <annotation type="accent">istənilən tətbiqdən</annotation> gətirin</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer və ya Gaana linkini yapışdırın. Blazify tətbiqi tanıyır və hər mahnını tapır.</string>
     <string name="wrapped_msg_1_tease">Ümid edirəm, məyus olmamısınız...</string>

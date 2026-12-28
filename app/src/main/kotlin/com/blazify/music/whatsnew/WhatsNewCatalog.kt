@@ -28,7 +28,6 @@ enum class DemoId {
     TOGETHER,
     LOCAL_MUSIC,
     LOOK_AND_FEEL,
-    VIDEO_ART,
 
     /** Real Android Auto screens, For you and Playlists, side by side. */
     CAR_SCREENS,
@@ -251,14 +250,6 @@ object WhatsNewCatalog {
                             icon = R.drawable.queue_music,
                             kind = FeatureKind.FIXED,
                         ),
-                        FeatureEntry(
-                            id = "video_art_finder",
-                            heading = R.string.whats_new_video_art_finder_title,
-                            description = R.string.whats_new_video_art_finder_desc,
-                            demo = DemoId.VIDEO_ART,
-                            icon = R.drawable.slow_motion_video,
-                            kind = FeatureKind.FIXED,
-                        ),
                     ),
             ),
             WhatsNewRelease(
@@ -357,13 +348,6 @@ object WhatsNewCatalog {
                 description = R.string.whats_new_core_look_and_feel_desc,
                 demo = DemoId.LOOK_AND_FEEL,
                 icon = R.drawable.gradient,
-            ),
-            FeatureEntry(
-                id = "video_art",
-                heading = R.string.whats_new_core_video_art_title,
-                description = R.string.whats_new_core_video_art_desc,
-                demo = DemoId.VIDEO_ART,
-                icon = R.drawable.slow_motion_video,
             ),
         )
 

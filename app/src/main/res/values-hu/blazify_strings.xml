@@ -1086,11 +1086,6 @@
     <string name="player_design_full_art">Teljes borító</string>
     <string name="player_design_record">Hanglemez</string>
     <string name="player_design_cassette">Kazetta</string>
-    <string name="player_design_video">Videós borító</string>
-    <string name="video_on_mobile_title">Mobiladatot használsz</string>
-    <string name="video_on_mobile_desc">A videók sokkal több adatot használnak, mint a borítók, ezért most a borító látszik. A dal mindenképpen szól tovább.</string>
-    <string name="video_on_mobile_switch">Videók lejátszása mobiladaton</string>
-    <string name="video_on_mobile_switch_desc">A Videós borító lejátszóban. A videók sokkal több adatot használnak, mint a borítók</string>
     <string name="mini_player_design">Minilejátszó kinézete</string>
     <string name="mini_player_design_desc">Válaszd ki, hogyan nézzen ki a minilejátszó</string>
     <string name="mini_player_design_flat">Lapos</string>
@@ -1247,8 +1242,6 @@
     <string name="whats_new_trending_desc">A slágerlisták és egy új sáv a Kezdőlapon megmutatják, mi népszerű ott, ahol élsz.</string>
     <string name="whats_new_keeps_playing_title">A következő dalok <annotation type="accent">illenek a hangulatodhoz</annotation></string>
     <string name="whats_new_keeps_playing_desc">Egy Kezdőlapról indított dalt további, azonos nyelvű és stílusú dalok követnek, és a zene tovább szól, amikor egy lista véget ér.</string>
-    <string name="whats_new_video_art_finder_title">A <annotation type="accent">Videós borító</annotation> megtalálja az igazi videoklipet</string>
-    <string name="whats_new_video_art_finder_desc">Nincs több feldolgozás, élő vagy dalszöveges feltöltés, ha a dalnak van saját videója.</string>
     <string name="whats_new_accounts_title"><annotation type="accent">Fiókváltás</annotation> egyetlen koppintással</string>
     <string name="whats_new_accounts_desc">A Google-fiókok, amelyekkel bejelentkezel, megmaradnak, így válthatsz közöttük.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Húzd jobbra</annotation> a dalt, hogy következőként szóljon</string>
@@ -1259,8 +1252,8 @@
     <string name="whats_new_core_downloads_desc">Koppints a nyílra egy dalon, albumon vagy lejátszási listán, és kapcsolat nélkül is szól.</string>
     <string name="whats_new_core_lyrics_title">A <annotation type="accent">szinkronizált dalszöveg</annotation> szóról szóra kigyullad</string>
     <string name="whats_new_core_lyrics_desc">Fordítással és latin betűs átírással, a választott forrásokból.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Hét lejátszódizájn</annotation> közül választhatsz</string>
-    <string name="whats_new_core_player_designs_desc">Klasszikus, Gyűrű, Teljes borító, Hanglemez, Kazetta, Rádió és Videós borító, a dalhoz igazodó színekkel.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Hat lejátszódizájn</annotation> közül választhatsz</string>
+    <string name="whats_new_core_player_designs_desc">Klasszikus, Gyűrű, Teljes borító, Hanglemez, Kazetta és Rádió, a dalhoz igazodó színekkel.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">10 sávos hangszínszabályzó</annotation> előbeállításokkal</string>
     <string name="whats_new_core_equalizer_desc">Húzd az egyes sávokat, válassz előbeállítást, vagy importálj AutoEQ profilt a fejhallgatódhoz.</string>
     <string name="whats_new_core_sleep_timer_title">Az <annotation type="accent">alvásidőzítő</annotation> leállítja helyetted a zenét</string>
@@ -1273,8 +1266,6 @@
     <string name="whats_new_core_local_music_desc">A telefonodon lévő zenefájlok ugyanazt a könyvtárat, lejátszási sort és lejátszót használják.</string>
     <string name="whats_new_core_look_and_feel_title">A <annotation type="accent">Megjelenés és hangulat</annotation> újraformálja az alkalmazást</string>
     <string name="whats_new_core_look_and_feel_desc">Téma, lejátszó, minilejátszó, dalszöveg és Kezdőlap, közben élő előnézettel.</string>
-    <string name="whats_new_core_video_art_title">A <annotation type="accent">Videós borító</annotation> lejátssza a videoklipet</string>
-    <string name="whats_new_core_video_art_desc">A dal saját videója a lejátszó mögött fut, némítva és szinkronban.</string>
     <string name="player_design_radio">Rádió</string>
     <string name="whats_new_radio_player_title">Egy <annotation type="accent">régi rádió</annotation> játssza a dalaidat</string>
     <string name="whats_new_radio_player_desc">Új lejátszódizájn: a borító az ablakában, a skálamutató követi a dalt, az egyik forgatógomb lejátszik és szüneteltet, a másik a hangerőt állítja.</string>

@@ -173,7 +173,6 @@
     <string name="show_wrapped_card">Wrappedカードを表示</string>
     <string name="skip_silence_instant">無音の部分をスキップ</string>
     <string name="skip_silence_instant_desc">無音の部分は早送りせずに自動でスキップします</string>
-    <string name="google_cast">Google Cast</string>
     <string name="logging_in">ログインしています…</string>
     <string name="hide_video_songs">動画の曲を非表示</string>
     <string name="details_desc">この曲の詳細を表示します</string>
@@ -186,7 +185,6 @@
     <string name="pause_music_when_media_is_muted">ミュート時に再生を停止</string>
     <string name="keep_screen_on_when_player_is_expanded">プレーヤーを展開中は画面をオンに保つ</string>
     <string name="lyrics_offset">歌詞のタイミングを調整</string>
-    <string name="google_cast_description">Chromecastなどのキャスト対応のデバイスに音声をキャストできます</string>
     <string name="last_fm_send_likes">高評価/低評価を反映</string>
     <string name="last_fm_send_likes_description">Blazifyで曲に高評価/低評価をつけると、Last.fmでもラブ/アンラブされます</string>
     <string name="edit_desc">タイトルやアーティスト名を編集します</string>
@@ -345,7 +343,6 @@
     <string name="error_file_read">ファイルを読み取れませんでした</string>
     <string name="error_file_open">ファイルを開けません：%1$s</string>
     <string name="error_eq_apply_failed">イコライザープロファイルを適用できません：%1$s</string>
-    <string name="casting_to">%sにキャスト中</string>
     <string name="progress_percent">進行状況：%s%%</string>
     <string name="failed_to_create_image">画像の作成に失敗しました：%s</string>
     <string name="error_playing">再生中にエラーが発生しました</string>
@@ -1011,7 +1008,6 @@
     <string name="local_music_cannot_play">このファイルを再生できませんでした。形式に対応していない可能性があります。</string>
     <string name="browse">見つける</string>
     <string name="clear_all">クリア</string>
-    <string name="cast">キャスト</string>
     <string name="beta_updates">ベータ版のアップデートを受け取る</string>
     <string name="beta_updates_desc">新しいバージョンをいち早く試せます。ベータ版には不具合があることがあります。オフにすると次の安定版を待ちます。</string>
     <string name="home_greeting_morning">おはよう\nございます 🌅</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">テーマ、プレーヤー、ミニプレーヤー、歌詞、ホームを、ライブプレビューを見ながら調整できます。</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">ビデオアート</annotation>でミュージックビデオを再生</string>
     <string name="whats_new_core_video_art_desc">その曲の公式ビデオがプレーヤーの背景で、ミュートのまま曲に合わせて流れます。</string>
-    <string name="whats_new_core_cast_title">テレビに<annotation type="accent">キャスト</annotation></string>
-    <string name="whats_new_core_cast_desc">プレーヤーから Chromecast や Google TV に音楽を送れます。</string>
     <string name="player_design_radio">ラジオ</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">レトロなラジオ</annotation>で曲を再生</string>
     <string name="whats_new_radio_player_desc">新しいプレーヤーデザイン。窓の中にカバーが映り、ダイヤルの針が曲に合わせて動きます。ノブの一つで再生と一時停止、もう一つで音量を操作できます。</string>

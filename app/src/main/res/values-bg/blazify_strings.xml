@@ -151,8 +151,6 @@
     <string name="primary_color_style">Основен цвят</string>
     <string name="tertiary_color_style">Третичен цвят</string>
     <string name="auto_scroll">Повторно синхронизиране</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Активиране на предаване на звук към Chromecast и други устройства поддържащи Cast</string>
     <string name="last_fm_send_likes">Изпращане на харесвания/нехаресвания</string>
     <string name="last_fm_send_likes_description">Добавяне/премахване на любими в Last.fm, когато харесате/премахнете песен в Blazify</string>
     <string name="logging_in">Влизане…</string>
@@ -353,7 +351,6 @@
     <string name="found_in_settings_content">В Настройки &gt; Съдържание</string>
     <string name="your_daily_discover">Вашите дневни открития</string>
     <string name="plays">слушания</string>
-    <string name="casting_to">Предаване към %s</string>
     <string name="progress_percent">Прогрес %s%%</string>
     <string name="open">Отвори</string>
     <string name="failed_to_create_image">Неуспешно създаване на снимка: %s</string>
@@ -1127,7 +1124,6 @@
     <string name="local_music_reason">Причина: %1$s</string>
     <string name="browse">Разглеждане</string>
     <string name="clear_all">Изчисти</string>
-    <string name="cast">Предаване</string>
     <string name="beta_updates">Получавай бета актуализации</string>
     <string name="beta_updates_desc">Изпробвайте новите версии преди всички останали. Бета версиите може да имат грешки; изключете това, за да изчакате следващата стабилна актуализация.</string>
     <string name="sync_lyrics_title">Синхронизиране на текста</string>
@@ -1282,8 +1278,6 @@
     <string name="whats_new_core_look_and_feel_desc">Тема, плейър, мини-плейър, текстове и Начало с преглед на живо, докато променяте.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Видео обложката</annotation> пуска музикалния клип</string>
     <string name="whats_new_core_video_art_desc">Собственият клип на песента върви зад плейъра, без звук и в синхрон.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Предавайте</annotation> към телевизора си</string>
-    <string name="whats_new_core_cast_desc">Изпратете музиката към Chromecast или Google TV от плейъра.</string>
     <string name="whats_new_import_title">Пренесете плейлисти от <annotation type="accent">всяко приложение</annotation></string>
     <string name="whats_new_import_desc">Поставете линк от Spotify, Apple Music, YouTube Music, JioSaavn, Deezer или Gaana. Blazify разпознава приложението и намира всяка песен.</string>
     <string name="wrapped_msg_1_tease">Наистина се надявам да не сте разочаровани...</string>

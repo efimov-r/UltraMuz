@@ -161,8 +161,6 @@
     <string name="shuffle_playlist_first">先对播放列表或专辑进行随机播放</string>
     <string name="shuffle_playlist_first_desc">随机播放时，先播放当前播放列表或专辑中的所有歌曲，然后再播放相似内容的歌曲</string>
     <string name="show_wrapped_card">显示年度总结卡片</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">向 Chromecast 和其他支持投屏功能的设备投屏音频</string>
     <string name="last_fm_send_likes">同步喜欢和取消喜欢</string>
     <string name="last_fm_send_likes_description">在 Blazify 中对歌曲点赞或取消点赞时，Last.fm 中的喜欢或取消喜欢歌曲会同步更新</string>
     <string name="logging_in">正在登录…</string>
@@ -220,7 +218,6 @@
     <string name="wrapped_playlist_title">您的 %s 年度总结</string>
     <string name="wrapped_create_playlist">创建播放列表</string>
     <string name="wrapped_playlist_saved">播放列表已保存</string>
-    <string name="casting_to">转换为 %s</string>
     <string name="progress_percent">进度 %s%%</string>
     <string name="open">打开</string>
     <string name="failed_to_create_image">无法创建图片：%s</string>
@@ -1011,7 +1008,6 @@
     <string name="local_music_cannot_play">无法播放此文件，可能是格式不受支持。</string>
     <string name="browse">浏览</string>
     <string name="clear_all">清除</string>
-    <string name="cast">投放</string>
     <string name="beta_updates">获取测试版更新</string>
     <string name="beta_updates_desc">抢先试用新版本。测试版可能有问题；关闭后将等待下一个正式版本。</string>
     <string name="home_greeting_morning">早上\n好 🌅</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">主题、播放器、迷你播放器、歌词和首页，调整时可实时预览。</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">视频封面</annotation>播放音乐视频</string>
     <string name="whats_new_core_video_art_desc">歌曲的官方视频在播放器背后静音同步播放。</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">投放</annotation>到电视</string>
-    <string name="whats_new_core_cast_desc">从播放器把音乐发送到 Chromecast 或 Google TV。</string>
     <string name="player_design_radio">收音机</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">复古收音机</annotation>为你播放歌曲</string>
     <string name="whats_new_radio_player_desc">全新播放器样式：封面嵌在窗口里，调频指针随歌曲移动，一个旋钮用来播放和暂停，另一个用来调节音量。</string>

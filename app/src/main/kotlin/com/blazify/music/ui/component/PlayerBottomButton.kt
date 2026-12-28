@@ -26,10 +26,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 /**
- * One button of the player's bottom row: queue, cast, sleep timer, lyrics.
+ * One button of the player's bottom row: queue, sleep timer, lyrics.
  *
- * The icon sits above its name so the row reads as four equal columns rather
- * than four labels of different widths, and so the state of each is legible at
+ * The icon sits above its name so the row reads as three equal columns rather
+ * than three labels of different widths, and so the state of each is legible at
  * a glance. That state is the point of the thing. A lyrics button that looks
  * identical whether lyrics are showing or not leaves you tapping it to find
  * out, which is how you end up turning off what you meant to turn on.

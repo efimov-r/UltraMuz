@@ -230,8 +230,6 @@
     <string name="speed">প্লেব্যাক গতি</string>
     <string name="varispeed">Varispeed সক্রিয় করুন</string>
     <string name="varispeed_description">পিচকে প্লেব্যাক গতির সাথে সংযোগ করে, যার ফলে টেপ-স্টাইলের গতি বৃদ্ধি এবং হ্রাসের প্রভাব তৈরি হয়</string>
-    <string name="google_cast">গুগল কাস্ট</string>
-    <string name="google_cast_description">Chromecast এবং অন্যান্য কাস্ট-সক্ষম ডিভাইসে অডিও কাস্ট করুন</string>
     <string name="lyrics_romanize_as_main">রোমান হরফে লেখা লিরিক্স প্রধান লিরিক্স হিসেবে দেখান</string>
     <string name="integrations">ইন্টিগ্রেশন</string>
     <string name="username">ব্যবহারকারীর নাম</string>
@@ -281,7 +279,6 @@
     <string name="wizard_save_profiles">প্রোফাইল সেভ করুন</string>
     <string name="found_in_settings_content">সেটিংস &gt; কন্টেন্ট-এ পাওয়া</string>
     <string name="your_daily_discover">আপনার দৈনন্দিন ডিসকভার</string>
-    <string name="casting_to">%s-এ কাস্ট করা হচ্ছে</string>
     <string name="progress_percent">অগ্রগতি %s%%</string>
     <string name="open">খুলুন</string>
     <string name="failed_to_create_image">ছবি তৈরি ব্যর্থ হয়েছে: %s</string>
@@ -1118,7 +1115,6 @@
     <string name="local_music_reason">কারণ: %1$s</string>
     <string name="browse">ব্রাউজ</string>
     <string name="clear_all">মুছুন</string>
-    <string name="cast">কাস্ট</string>
     <string name="beta_updates">বেটা আপডেট নিন</string>
     <string name="beta_updates_desc">সবার আগে নতুন ভার্সন ব্যবহার করে দেখুন। বেটাতে বাগ থাকতে পারে; পরের স্টেবল আপডেটের জন্য অপেক্ষা করতে এটি বন্ধ করুন।</string>
     <string name="sync_lyrics_title">লিরিক্স সিঙ্ক করুন</string>
@@ -1279,8 +1275,6 @@
     <string name="whats_new_core_look_and_feel_desc">থিম, প্লেয়ার, মিনি-প্লেয়ার, লিরিক্স ও হোম, সাথে সাথে লাইভ প্রিভিউসহ।</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">ভিডিও আর্ট</annotation> মিউজিক ভিডিও চালায়</string>
     <string name="whats_new_core_video_art_desc">প্লেয়ারের পেছনে গানের নিজের ভিডিও চলে, মিউট করা এবং তালে তাল মিলিয়ে।</string>
-    <string name="whats_new_core_cast_title">আপনার টিভিতে <annotation type="accent">কাস্ট করুন</annotation></string>
-    <string name="whats_new_core_cast_desc">প্লেয়ার থেকে গান Chromecast বা Google TV-তে পাঠান।</string>
     <string name="player_design_radio">রেডিও</string>
     <string name="whats_new_radio_player_title">আপনার গান বাজায় একটি <annotation type="accent">পুরোনো দিনের রেডিও</annotation></string>
     <string name="whats_new_radio_player_desc">নতুন প্লেয়ার ডিজাইন: জানালায় কভার, গানের সঙ্গে এগোয় ডায়ালের কাঁটা, একটি নব চালানো ও পজের জন্য আর একটি ভলিউমের জন্য।</string>

@@ -229,9 +229,6 @@ val DiscordButton2LabelKey = stringPreferencesKey("discordButton2Label")
 val DiscordButton2UrlKey = stringPreferencesKey("discordButton2Url")
 val DiscordUserStatusKey = stringPreferencesKey("discordUserStatus")
 
-// Google Cast
-val EnableGoogleCastKey = booleanPreferencesKey("enableGoogleCast")
-
 // Listen Together
 val ListenTogetherServerUrlKey = stringPreferencesKey("listenTogetherServerUrl")
 val ListenTogetherUsernameKey = stringPreferencesKey("listenTogetherUsername")

@@ -155,8 +155,6 @@
     <string name="primary_color_style">Color primario</string>
     <string name="tertiary_color_style">Color terciario</string>
     <string name="auto_scroll">Re-sincronizar</string>
-    <string name="google_cast">Transmitir con Google Cast</string>
-    <string name="google_cast_description">Transmitir audio a Chromecast y otros dispositivos compatibles con Cast</string>
     <string name="hide_video_songs">Ocultar canciones de vídeo</string>
     <string name="details_desc">Ver los detalles de la canción</string>
     <string name="edit_desc">Editar el título o el artista</string>
@@ -222,7 +220,6 @@
     <string name="wrapped_playlist_title">Tu Recap %s</string>
     <string name="wrapped_create_playlist">Crear lista de reproducción</string>
     <string name="wrapped_playlist_saved">Lista de reproducción guardada</string>
-    <string name="casting_to">Transmitiendo a %s</string>
     <string name="progress_percent">Progreso %s%%</string>
     <string name="open">Abrir</string>
     <string name="failed_to_create_image">No se pudo crear la imagen: %s</string>
@@ -1025,7 +1022,6 @@
     <string name="local_music_cannot_play">No se pudo reproducir este archivo. Puede que su formato no sea compatible.</string>
     <string name="browse">Explorar</string>
     <string name="clear_all">Borrar</string>
-    <string name="cast">Enviar</string>
     <string name="beta_updates">Recibir versiones beta</string>
     <string name="beta_updates_desc">Prueba las versiones nuevas antes que nadie. Las beta pueden tener fallos; desactívalo para esperar a la próxima versión estable.</string>
     <string name="home_greeting_morning">Buenos\ndías 🌅</string>
@@ -1287,8 +1283,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, reproductor, minirreproductor, letra e Inicio, con vista previa en directo mientras ajustas.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> reproduce el videoclip</string>
     <string name="whats_new_core_video_art_desc">El vídeo oficial de la canción se ve detrás del reproductor, silenciado y sincronizado.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Envía</annotation> a tu televisor</string>
-    <string name="whats_new_core_cast_desc">Envía la música a un Chromecast o Google TV desde el reproductor.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Una <annotation type="accent">radio antigua</annotation> reproduce tus canciones</string>
     <string name="whats_new_radio_player_desc">Un nuevo diseño de reproductor: la portada en su ventana, una aguja del dial que sigue la canción, un mando para reproducir y pausar y otro para el volumen.</string>

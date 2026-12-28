@@ -153,8 +153,6 @@
     <string name="update_channel_desc">Értesítések új app verziókról</string>
     <string name="audio_offload">Hang tehermentesítés bekapcsolása</string>
     <string name="audio_offload_description">A zene hardver használata a lejátszáshoz, ezzel tehermentesítve a processzort. Kikapcsolása növelheti az akkumulátor használatot, de segíthet ha lejátszási vagy zenefeldolgozási hibákba ütközik</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Hangátvitel engedélyezése Chromecast-ra és egyéb Cast-képes eszközre</string>
     <string name="integrations">Integrációk</string>
     <string name="username">Felhasználónév</string>
     <string name="password">Jelszó</string>
@@ -513,7 +511,6 @@
     <string name="error_eq_apply_failed">%1$s hangszínprofil alkalmazása sikertelen</string>
     <string name="found_in_settings_content">Megtalálható a Beállítások &gt; Taralom menüben</string>
     <string name="plays">játssza</string>
-    <string name="casting_to">Átküldés %s-re</string>
     <string name="progress_percent">Állapot %s%%</string>
     <string name="open">Megnyitás</string>
     <string name="failed_to_create_image">%s kép létrehozása sikertelen</string>
@@ -1118,7 +1115,6 @@
     <string name="local_music_reason">Ok: %1$s</string>
     <string name="browse">Böngészés</string>
     <string name="clear_all">Törlés</string>
-    <string name="cast">Átküldés</string>
     <string name="beta_updates">Béta frissítések fogadása</string>
     <string name="beta_updates_desc">Próbáld ki az új verziókat mindenki más előtt. A béták hibásak lehetnek; kapcsold ki, ha inkább a következő stabil frissítést várnád.</string>
     <string name="sync_lyrics_title">Dalszöveg szinkronizálása</string>
@@ -1279,8 +1275,6 @@
     <string name="whats_new_core_look_and_feel_desc">Téma, lejátszó, minilejátszó, dalszöveg és Kezdőlap, közben élő előnézettel.</string>
     <string name="whats_new_core_video_art_title">A <annotation type="accent">Videós borító</annotation> lejátssza a videoklipet</string>
     <string name="whats_new_core_video_art_desc">A dal saját videója a lejátszó mögött fut, némítva és szinkronban.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Küldd át</annotation> a TV-dre</string>
-    <string name="whats_new_core_cast_desc">Küldd a zenét Chromecastra vagy Google TV-re a lejátszóból.</string>
     <string name="player_design_radio">Rádió</string>
     <string name="whats_new_radio_player_title">Egy <annotation type="accent">régi rádió</annotation> játssza a dalaidat</string>
     <string name="whats_new_radio_player_desc">Új lejátszódizájn: a borító az ablakában, a skálamutató követi a dalt, az egyik forgatógomb lejátszik és szüneteltet, a másik a hangerőt állítja.</string>

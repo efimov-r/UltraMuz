@@ -204,7 +204,7 @@ android {
 
     flavorDimensions += listOf("variant")
     productFlavors {
-        // FOSS - no gcast. The updater is on: it was off while it pointed at the
+        // FOSS - the updater is on: it was off while it pointed at the
         // repository this project was forked from, where a "new version" was
         // somebody else's app. It reads this project's own releases now, and
         // this is the build people are handed directly, so it is also the build
@@ -212,21 +212,12 @@ android {
         create("foss") {
             dimension = "variant"
             isDefault = true
-            buildConfigField("Boolean", "CAST_AVAILABLE", "false")
             buildConfigField("Boolean", "UPDATER_AVAILABLE", "true")
         }
 
-        // GMS - Updater and gcast
-        create("gms") {
-            dimension = "variant"
-            buildConfigField("Boolean", "CAST_AVAILABLE", "true")
-            buildConfigField("Boolean", "UPDATER_AVAILABLE", "true")
-        }
-
-        // IzzyOnDroid - no gcast, no updater - the ONLY F-droid compliant build
+        // IzzyOnDroid - no updater - the ONLY F-droid compliant build
         create("izzy") {
             dimension = "variant"
-            buildConfigField("Boolean", "CAST_AVAILABLE", "false")
             buildConfigField("Boolean", "UPDATER_AVAILABLE", "false")
             // F-Droid builds this from the public source and must get the same APK as ours,
             // so it never carries the private Last.fm key; users can add their own instead.
@@ -524,11 +515,6 @@ dependencies {
     // Live broadcasts are served as a playlist of segments rather than one file.
     implementation(libs.media3.hls)
     implementation(libs.media3.okhttp)
-
-    // Google Cast - only included in GMS flavor (not available in F-Droid/FOSS builds)
-    "gmsImplementation"(libs.media3.cast)
-    "gmsImplementation"(libs.mediarouter)
-    "gmsImplementation"(libs.cast.framework)
 
     implementation(libs.room.runtime)
     implementation(libs.kuromoji.ipadic)

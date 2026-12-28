@@ -7,17 +7,14 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class WhatsNewGateTest {
-    private fun entry(
-        id: String,
-        available: Boolean = true,
-    ) = FeatureEntry(
-        id = id,
-        heading = 0,
-        description = 0,
-        demo = DemoId.TAP_ICON,
-        icon = 0,
-        available = { available },
-    )
+    private fun entry(id: String) =
+        FeatureEntry(
+            id = id,
+            heading = 0,
+            description = 0,
+            demo = DemoId.TAP_ICON,
+            icon = 0,
+        )
 
     private val catalog =
         listOf(
@@ -33,8 +30,7 @@ class WhatsNewGateTest {
         current: String,
         freshInstall: Boolean = false,
         onboardingDone: Boolean = true,
-        releases: List<WhatsNewRelease> = catalog,
-    ) = WhatsNewGate.decide(stored, current, freshInstall, onboardingDone, releases)
+    ) = WhatsNewGate.decide(stored, current, freshInstall, onboardingDone, catalog)
 
     private fun WhatsNewGate.Decision.versions() = show.map { it.version }
 
@@ -98,21 +94,6 @@ class WhatsNewGateTest {
         val decision = decide(stored = null, current = "9.20.5")
         assertTrue(decision.show.isEmpty())
         assertEquals("9.20.5", decision.store)
-    }
-
-    @Test
-    fun entriesThisBuildDoesNotHaveAreLeftOut() {
-        val releases = listOf(WhatsNewRelease("9.21.0", listOf(entry("cast", available = false), entry("ok"))))
-        val decision = decide(stored = "9.20.0", current = "9.21.0", releases = releases)
-        assertEquals(listOf("ok"), decision.show.single().entries.map { it.id })
-    }
-
-    @Test
-    fun aReleaseWithOnlyUnavailableEntriesDoesNotOpenThePage() {
-        val releases = listOf(WhatsNewRelease("9.21.0", listOf(entry("cast", available = false))))
-        val decision = decide(stored = "9.20.0", current = "9.21.0", releases = releases)
-        assertTrue(decision.show.isEmpty())
-        assertEquals("9.21.0", decision.store)
     }
 
     @Test

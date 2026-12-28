@@ -152,8 +152,6 @@
     <string name="update_channel_name">Actualitzacions de l\'aplicació</string>
     <string name="update_channel_desc">Notificacions sobre les noves versions</string>
     <string name="audio_offload">Habilitar descàrrega (offload)</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Habilitar la transmissió d\'àudio a Chromecast i altres dispositius compatibles amb Cast</string>
     <string name="integrations">Integracions</string>
     <string name="username">Nom d\'usuari</string>
     <string name="password">Contrasenya</string>
@@ -220,7 +218,6 @@
     <string name="wrapped_playlist_title">El teu Recopilatori %s</string>
     <string name="wrapped_create_playlist">Crear llista de reproducció</string>
     <string name="wrapped_playlist_saved">Llista de reproducció desada</string>
-    <string name="casting_to">Transmetent a %s</string>
     <string name="progress_percent">Progrés %s%%</string>
     <string name="open">Obrir</string>
     <string name="failed_to_create_image">No s\'ha pogut generar la imatge: %s</string>
@@ -1135,7 +1132,6 @@
     <string name="local_music_reason">Motiu: %1$s</string>
     <string name="browse">Explora</string>
     <string name="clear_all">Esborra</string>
-    <string name="cast">Emet</string>
     <string name="beta_updates">Rep actualitzacions beta</string>
     <string name="beta_updates_desc">Prova les versions noves abans que ningú. Les beta poden tenir errors; desactiva-ho per esperar la propera actualització estable.</string>
     <string name="sync_lyrics_title">Sincronitza la lletra</string>
@@ -1290,8 +1286,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, reproductor, minireproductor, lletres i Inici, amb previsualització en directe.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> reprodueix el videoclip</string>
     <string name="whats_new_core_video_art_desc">El vídeo propi de la cançó sona darrere del reproductor, sense so i sincronitzat.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Emet</annotation> a la tele</string>
-    <string name="whats_new_core_cast_desc">Envia la música a un Chromecast o a Google TV des del reproductor.</string>
     <string name="whats_new_import_title">Porta llistes de <annotation type="accent">qualsevol app</annotation></string>
     <string name="whats_new_import_desc">Enganxa un enllaç de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Blazify reconeix l\'app i troba cada cançó.</string>
     <string name="wrapped_msg_1_tease">Espero de veritat que no et decebi...</string>

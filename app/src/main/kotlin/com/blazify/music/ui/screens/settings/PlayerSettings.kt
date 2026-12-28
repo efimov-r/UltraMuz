@@ -43,7 +43,6 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import com.blazify.music.BuildConfig
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.R
 import com.blazify.music.constants.AudioNormalizationKey
@@ -64,7 +63,6 @@ import com.blazify.music.constants.AutoRadioQueueKey
 import com.blazify.music.constants.AutoSkipNextOnErrorKey
 import com.blazify.music.constants.AutoplayKey
 import com.blazify.music.constants.DisableLoadMoreWhenRepeatAllKey
-import com.blazify.music.constants.EnableGoogleCastKey
 import com.blazify.music.constants.HistoryDuration
 import com.blazify.music.constants.KeepScreenOn
 import com.blazify.music.constants.LoudnessLevel
@@ -202,11 +200,6 @@ fun PlayerSettings(
     val (varispeed, onVarispeedChange) = rememberPreference(
         key = VarispeedKey,
         defaultValue = false
-    )
-
-    val (enableGoogleCast, onEnableGoogleCastChange) = rememberPreference(
-        key = EnableGoogleCastKey,
-        defaultValue = true
     )
 
     val (seekExtraSeconds, onSeekExtraSeconds) = rememberPreference(
@@ -726,30 +719,6 @@ fun PlayerSettings(
                     },
                     onClick = { onAudioTrackPlaybackParamsChange(!audioTrackPlaybackParams) }
                 ))
-                // Only show Cast setting in GMS builds (not in F-Droid/FOSS)
-                if (BuildConfig.CAST_AVAILABLE) {
-                    add(Material3SettingsItem(
-                        icon = painterResource(R.drawable.cast),
-                        title = { Text(stringResource(R.string.google_cast)) },
-                        description = { Text(stringResource(R.string.google_cast_description)) },
-                        trailingContent = {
-                            Switch(
-                                checked = enableGoogleCast,
-                                onCheckedChange = onEnableGoogleCastChange,
-                                thumbContent = {
-                                    Icon(
-                                        painter = painterResource(
-                                            id = if (enableGoogleCast) R.drawable.check else R.drawable.close
-                                        ),
-                                        contentDescription = null,
-                                        modifier = Modifier.size(SwitchDefaults.IconSize)
-                                    )
-                                }
-                            )
-                        },
-                        onClick = { onEnableGoogleCastChange(!enableGoogleCast) }
-                    ))
-                }
                 add(Material3SettingsItem(
                     icon = painterResource(R.drawable.fast_forward),
                     title = { Text(stringResource(R.string.seek_amount)) },

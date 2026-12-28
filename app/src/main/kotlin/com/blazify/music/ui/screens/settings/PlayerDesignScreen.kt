@@ -113,7 +113,6 @@ import coil3.compose.AsyncImage
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.LocalPlayerBottomSheetState
 import com.blazify.music.LocalPlayerConnection
-import com.blazify.music.BuildConfig
 import com.blazify.music.R
 import com.blazify.music.constants.PlayerDesignKey
 import com.blazify.music.models.MediaMetadata
@@ -726,15 +725,13 @@ private fun PreviewHeader(meta: MediaMetadata?, textColor: Color) {
     }
 }
 
-// Cast only where the real player has it: the builds without Google services leave it out.
-private val PreviewBottomItems = listOfNotNull(
+private val PreviewBottomItems = listOf(
     R.drawable.queue_music to R.string.queue,
-    (R.drawable.cast to R.string.cast).takeIf { BuildConfig.CAST_AVAILABLE },
     R.drawable.bedtime to R.string.sleep_timer,
     R.drawable.lyrics to R.string.lyrics,
 )
 
-/** The player's bottom row: Queue · Cast · Sleep timer · Lyrics, each label under its icon. */
+/** The player's bottom row: Queue · Sleep timer · Lyrics, each label under its icon. */
 @Composable
 private fun PreviewQueuePeek(color: Color, modifier: Modifier = Modifier) {
     Row(
@@ -1050,7 +1047,7 @@ private fun CassettePreview(meta: MediaMetadata?, pc: PlayerConnection?, textCol
             Box(Modifier.size(20.dp), contentAlignment = Alignment.Center) { MiniIcon(R.drawable.repeat, textColor, 15) }
         }
         Spacer(Modifier.weight(0.3f))
-        // The dark tape-shell strip with Queue · Cast · Sleep timer · Lyrics.
+        // The dark tape-shell strip with Queue · Sleep timer · Lyrics.
         Row(
             modifier = Modifier
                 .fillMaxWidth()

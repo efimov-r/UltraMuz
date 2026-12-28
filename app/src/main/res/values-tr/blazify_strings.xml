@@ -152,8 +152,6 @@
     <string name="last_fm_send_likes_description">Blazify\'te bir şarkıyı beğendiğinizde veya beğenmediğinizde bu Last.fm\'de güncellenir</string>
     <string name="primary_color_style">Ana renk</string>
     <string name="auto_scroll">Yeniden eşitle</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Sesi Chromecast ve diğer Cast özellikli cihazlara aktarın</string>
     <string name="hide_video_songs">Video şarkılarını gizle</string>
     <string name="details_desc">Şarkı ayrıntılarını görüntüle</string>
     <string name="edit_desc">Başlığı veya sanatçıyı düzenle</string>
@@ -221,7 +219,6 @@
     <string name="wrapped_playlist_title">%s Özetin</string>
     <string name="wrapped_create_playlist">Oynatma listesi oluştur</string>
     <string name="wrapped_playlist_saved">Oynatma listesi kaydedildi</string>
-    <string name="casting_to">%s cihazına yansıtılıyor</string>
     <string name="progress_percent">İlerleme %s%%</string>
     <string name="open">Aç</string>
     <string name="failed_to_create_image">Görsel oluşturulamadı: %s</string>
@@ -1018,7 +1015,6 @@
     <string name="local_music_cannot_play">Bu dosya oynatılamadı. Biçimi desteklenmiyor olabilir.</string>
     <string name="browse">Göz at</string>
     <string name="clear_all">Temizle</string>
-    <string name="cast">Yayınla</string>
     <string name="beta_updates">Beta güncellemelerini al</string>
     <string name="beta_updates_desc">Yeni sürümleri herkesten önce deneyin. Beta sürümlerde hata olabilir; bir sonraki kararlı sürümü beklemek için kapatın.</string>
     <string name="home_greeting_morning">Günaydın\n🌅</string>
@@ -1279,8 +1275,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, oynatıcı, mini oynatıcı, şarkı sözleri ve Ana Sayfa, ayar yaparken canlı önizlemeyle.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> müzik videosunu oynatır</string>
     <string name="whats_new_core_video_art_desc">Şarkının kendi videosu oynatıcının arkasında sessiz ve senkronize oynar.</string>
-    <string name="whats_new_core_cast_title">Televizyonuna <annotation type="accent">yayınla</annotation></string>
-    <string name="whats_new_core_cast_desc">Müziği oynatıcıdan bir Chromecast\'e veya Google TV\'ye gönder.</string>
     <string name="player_design_radio">Radyo</string>
     <string name="whats_new_radio_player_title">Şarkılarını <annotation type="accent">eski bir radyo</annotation> çalıyor</string>
     <string name="whats_new_radio_player_desc">Yeni bir oynatıcı tasarımı: kapak kendi penceresinde, şarkıyı takip eden bir kadran ibresi, çalıp duraklatan bir düğme ve sesi ayarlayan bir düğme daha.</string>

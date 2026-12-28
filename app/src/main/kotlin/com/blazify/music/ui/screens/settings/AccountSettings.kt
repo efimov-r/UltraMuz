@@ -100,7 +100,7 @@ fun AccountSettings(
                 ?.takeIf {
                     BuildConfig.UPDATER_AVAILABLE &&
                         Updater.isUpdateAvailable(BuildConfig.VERSION_NAME, it.versionName) &&
-                        Updater.getDownloadUrlForCurrentVariant(it) != null
+                        Updater.getDownloadUrl(it) != null
                 }?.let { UpdateCheck.Available(it) }
                 ?: UpdateCheck.Idle,
         )
@@ -117,7 +117,7 @@ fun AccountSettings(
     LaunchedEffect(Unit) {
         if (BuildConfig.UPDATER_AVAILABLE && updateState == UpdateCheck.Idle) {
             Updater.checkForUpdate(includeBetas = betaUpdates).onSuccess { (release, isNewer) ->
-                if (isNewer && release != null && Updater.getDownloadUrlForCurrentVariant(release) != null) {
+                if (isNewer && release != null && Updater.getDownloadUrl(release) != null) {
                     updateState = UpdateCheck.Available(release)
                 }
             }
@@ -396,7 +396,7 @@ fun AccountSettings(
                             updateState =
                                 result.fold(
                                     onSuccess = { (release, isNewer) ->
-                                        val url = release?.let(Updater::getDownloadUrlForCurrentVariant)
+                                        val url = release?.let(Updater::getDownloadUrl)
                                         if (isNewer && release != null && url != null) {
                                             UpdateCheck.Available(release)
                                         } else {

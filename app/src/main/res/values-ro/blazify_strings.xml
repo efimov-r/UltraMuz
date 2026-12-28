@@ -155,8 +155,6 @@
     <string name="primary_color_style">Culoare principală</string>
     <string name="tertiary_color_style">Culoare terțiară</string>
     <string name="auto_scroll">Resincronizare</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Difuzează audio către Chromecast și alte dispozitive compatibile cu Cast</string>
     <string name="logging_in">Se conectează…</string>
     <string name="hide_video_songs">Ascunde melodiile video</string>
     <string name="details_desc">Vezi detaliile melodiei</string>
@@ -224,7 +222,6 @@
     <string name="wrapped_playlist_title">Wrapped-ul tău %s</string>
     <string name="wrapped_create_playlist">Creează playlist</string>
     <string name="wrapped_playlist_saved">Playlist salvat</string>
-    <string name="casting_to">Se difuzează către %s</string>
     <string name="progress_percent">Progres: %s%%</string>
     <string name="open">Deschide</string>
     <string name="failed_to_create_image">Nu s-a putut crea imaginea: %s</string>
@@ -1126,7 +1123,6 @@
     <string name="local_music_reason">Motiv: %1$s</string>
     <string name="browse">Explorează</string>
     <string name="clear_all">Șterge</string>
-    <string name="cast">Proiectează</string>
     <string name="beta_updates">Primește actualizări beta</string>
     <string name="beta_updates_desc">Încearcă versiunile noi înaintea tuturor. Versiunile beta pot avea erori; dezactivează opțiunea pentru a aștepta următoarea actualizare stabilă.</string>
     <string name="sync_lyrics_title">Sincronizează versurile</string>
@@ -1288,8 +1284,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, playerul, mini-playerul, versurile și ecranul Acasă, cu previzualizare live pe parcurs.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Artă video</annotation> redă videoclipul muzical</string>
     <string name="whats_new_core_video_art_desc">Videoclipul melodiei rulează în spatele playerului, fără sunet și sincronizat.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Proiectează</annotation> pe televizor</string>
-    <string name="whats_new_core_cast_desc">Trimite muzica pe un Chromecast sau Google TV din player.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Un <annotation type="accent">radio de epocă</annotation> îți cântă melodiile</string>
     <string name="whats_new_radio_player_desc">Un nou design de player: coperta în fereastra ei, un ac de scală care urmează melodia, un buton pentru redare și pauză și unul pentru volum.</string>

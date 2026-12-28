@@ -493,10 +493,6 @@
     <string name="audio_track_playback_params">Use hardware audio processing</string>
     <string name="audio_track_playback_params_description">Use Android\'s AudioTrack for speed/pitch changes instead of software processing. More reliable for extreme pitch values</string>
 
-    <!-- Google Cast -->
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Cast audio to Chromecast and other Cast-enabled devices</string>
-
     <string name="lyrics_romanize_as_main">Show romanized lyrics as main</string>
 
     <string name="integrations">Integrations</string>
@@ -637,7 +633,6 @@
     <string name="found_in_settings_content">Found in Settings &gt; Content</string>
     <string name="your_daily_discover">Your daily discover</string>
     <string name="plays">plays</string>
-    <string name="casting_to">Casting to %s</string>
     <string name="progress_percent">Progress %s%%</string>
     <string name="open">Open</string>
     <string name="failed_to_create_image">Failed to create image: %s</string>
@@ -1302,7 +1297,6 @@
     <string name="clear_all">Clear</string>
 
     <!-- Player bottom row -->
-    <string name="cast">Cast</string>
 
     <!-- Updater -->
     <string name="beta_updates">Get beta updates</string>
@@ -1497,8 +1491,6 @@
     <string name="whats_new_core_look_and_feel_desc">Theme, player, mini-player, lyrics and Home, with a live preview as you go.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> plays the music video</string>
     <string name="whats_new_core_video_art_desc">The song\'s own video plays behind the player, muted and in step.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Cast</annotation> to your TV</string>
-    <string name="whats_new_core_cast_desc">Send the music to a Chromecast or Google TV from the player.</string>
     <!-- Wrapped: the line before the minutes count, and the one after it. **…** is shown bold in amber; %d is the minutes. -->
     <string name="wrapped_msg_1_tease">I really hope you are not disappointed...</string>
     <string name="wrapped_msg_1_reveal">That\'s **%d minutes**. Just warming up?</string>

@@ -163,7 +163,6 @@
     <string name="shuffle_playlist_first">隨機播放清單/專輯</string>
     <string name="shuffle_playlist_first_desc">隨機播放時，先播放原播放清單/專輯中的所有歌曲，然後再播放內容相似的歌曲</string>
     <string name="show_wrapped_card">展示「年度播放」卡片</string>
-    <string name="google_cast_description">啟用向 Chromecast 和其他支援投影功能的裝置投屏音頻</string>
     <string name="logging_in">正在登錄…</string>
     <string name="hide_video_songs">隱藏帶影片的音樂</string>
     <string name="details_desc">瀏覽歌曲詳情</string>
@@ -185,7 +184,6 @@
     <string name="error_playing">撥放時發生錯誤</string>
     <string name="failed_to_parse_proxy">無法解析 proxy</string>
     <string name="like">喜歡</string>
-    <string name="google_cast">Google Cast</string>
     <string name="failed_to_create_image">無法創建影像：%s</string>
     <string name="copied_title">已複製標題</string>
     <string name="import_profile">匯入設定檔</string>
@@ -489,7 +487,6 @@
     <string name="error_title">錯誤</string>
     <string name="error_eq_apply_failed">應用均衡器設定檔失敗：%1$s</string>
     <string name="found_in_settings_content">位於「設定」&gt;「內容」中</string>
-    <string name="casting_to">轉換為 %s</string>
     <string name="error_playback_failed">播放失敗</string>
     <string name="error_podcast_subscribe">訂閱播客失敗</string>
     <string name="error_podcast_unsubscribe">取消訂閱播客失敗</string>
@@ -1011,7 +1008,6 @@
     <string name="local_music_cannot_play">無法播放這個檔案，可能是格式不受支援。</string>
     <string name="browse">瀏覽</string>
     <string name="clear_all">清除</string>
-    <string name="cast">投放</string>
     <string name="beta_updates">取得測試版更新</string>
     <string name="beta_updates_desc">搶先試用新版本。測試版可能有錯誤；關閉後會等待下一個正式版本。</string>
     <string name="home_greeting_morning">早安\n你好 🌅</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">主題、播放器、迷你播放器、歌詞和首頁，調整時可即時預覽。</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">影片封面</annotation>播放音樂影片</string>
     <string name="whats_new_core_video_art_desc">歌曲的官方影片在播放器後方靜音同步播放。</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">投放</annotation>到電視</string>
-    <string name="whats_new_core_cast_desc">從播放器將音樂傳送到 Chromecast 或 Google TV。</string>
     <string name="player_design_radio">收音機</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">復古收音機</annotation>為你播放歌曲</string>
     <string name="whats_new_radio_player_desc">全新播放器樣式：封面嵌在視窗中，調頻指針隨歌曲移動，一個旋鈕用來播放和暫停，另一個用來調整音量。</string>

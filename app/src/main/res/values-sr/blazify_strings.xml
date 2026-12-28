@@ -413,8 +413,6 @@
     <string name="varispeed_description">Повежи висину тона са брзином репродукције, за ефекат убрзавања и успоравања као код траке</string>
     <string name="audio_track_playback_params">Користи хардверску обраду звука</string>
     <string name="audio_track_playback_params_description">Користи Android AudioTrack за промене брзине и висине тона уместо софтверске обраде. Поузданије за екстремне вредности висине тона</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Пребаци звук на Chromecast и друге уређаје са подршком за Cast</string>
     <string name="lyrics_romanize_as_main">Прикажи латинизован текст као главни</string>
     <string name="integrations">Интеграције</string>
     <string name="username">Корисничко име</string>
@@ -532,7 +530,6 @@
     <string name="found_in_settings_content">Налази се у Подешавања &gt; Садржај</string>
     <string name="your_daily_discover">Твоја дневна открића</string>
     <string name="plays">пуштања</string>
-    <string name="casting_to">Пребацује се на %s</string>
     <string name="progress_percent">Напредак %s%%</string>
     <string name="open">Отвори</string>
     <string name="failed_to_create_image">Прављење слике није успело: %s</string>
@@ -1111,7 +1108,6 @@
     <string name="local_music_reason">Разлог: %1$s</string>
     <string name="browse">Прегледај</string>
     <string name="clear_all">Обриши</string>
-    <string name="cast">Пребаци</string>
     <string name="beta_updates">Добијај бета ажурирања</string>
     <string name="beta_updates_desc">Испробај нове верзије пре свих. Бета верзије могу имати грешке; искључи ово да сачекаш следеће стабилно ажурирање.</string>
     <string name="sync_lyrics_title">Синхронизуј текст</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">Тема, плејер, мини-плејер, текстови и Почетна, уз преглед уживо.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> пушта музички спот</string>
     <string name="whats_new_core_video_art_desc">Прави спот песме свира иза плејера, без звука и усклађено.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Пребаци</annotation> на телевизор</string>
-    <string name="whats_new_core_cast_desc">Пошаљи музику на Chromecast или Google TV из плејера.</string>
     <string name="whats_new_import_title">Пребаци плејлисте из <annotation type="accent">било које апликације</annotation></string>
     <string name="whats_new_import_desc">Налепи линк из апликације Spotify, Apple Music, YouTube Music, JioSaavn, Deezer или Gaana. Blazify препознаје апликацију и проналази сваку песму.</string>
     <string name="wrapped_msg_1_tease">Стварно се надам да ниси разочаран...</string>

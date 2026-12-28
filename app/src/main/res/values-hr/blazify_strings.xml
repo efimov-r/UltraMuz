@@ -429,8 +429,6 @@
     <string name="varispeed_description">Povezuje visinu tona s brzinom reprodukcije, kao ubrzavanje i usporavanje na kazeti</string>
     <string name="audio_track_playback_params">Koristi hardversku obradu zvuka</string>
     <string name="audio_track_playback_params_description">Koristi Androidov AudioTrack za promjenu brzine i visine tona umjesto softverske obrade. Pouzdanije za ekstremne vrijednosti visine tona</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Emitirajte zvuk na Chromecast i druge uređaje s podrškom za Cast</string>
     <string name="lyrics_romanize_as_main">Prikaži romanizirani tekst kao glavni</string>
     <string name="username">Korisničko ime</string>
     <string name="password">Lozinka</string>
@@ -547,7 +545,6 @@
     <string name="found_in_settings_content">Nalazi se u Postavke &gt; Sadržaj</string>
     <string name="your_daily_discover">Vaša dnevna otkrića</string>
     <string name="plays">reprodukcija</string>
-    <string name="casting_to">Emitiranje na %s</string>
     <string name="progress_percent">Napredak %s%%</string>
     <string name="open">Otvori</string>
     <string name="failed_to_create_image">Izrada slike nije uspjela: %s</string>
@@ -1125,7 +1122,6 @@
     <string name="local_music_reason">Razlog: %1$s</string>
     <string name="browse">Pregledaj</string>
     <string name="clear_all">Očisti</string>
-    <string name="cast">Emitiraj</string>
     <string name="beta_updates">Primaj beta ažuriranja</string>
     <string name="beta_updates_desc">Isprobajte nove verzije prije svih ostalih. Beta verzije mogu imati greške; isključite ovo da biste čekali sljedeće stabilno ažuriranje.</string>
     <string name="sync_lyrics_title">Uskladi tekst</string>
@@ -1280,8 +1276,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, reproduktor, mini reproduktor, tekst i Početna, uz pregled uživo.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> pušta glazbeni spot</string>
     <string name="whats_new_core_video_art_desc">Spot pjesme svira iza reproduktora, bez zvuka i usklađeno.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Emitirajte</annotation> na televizor</string>
-    <string name="whats_new_core_cast_desc">Pošaljite glazbu na Chromecast ili Google TV iz reproduktora.</string>
     <string name="whats_new_import_title">Prenesite playliste iz <annotation type="accent">bilo koje aplikacije</annotation></string>
     <string name="whats_new_import_desc">Zalijepite vezu iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ili Gaana. Blazify prepoznaje aplikaciju i pronalazi svaku pjesmu.</string>
     <string name="wrapped_msg_1_tease">Stvarno se nadam da nećete biti razočarani...</string>

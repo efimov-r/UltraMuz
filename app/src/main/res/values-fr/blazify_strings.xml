@@ -152,8 +152,6 @@
     <string name="swipe_song_to_remove">Faites glisser pour supprimer le titre de la playlist</string>
     <string name="last_fm_send_likes">Synchroniser les favoris et les éléments non favoris</string>
     <string name="last_fm_send_likes_description">Ajoutez ou retirez des titres de vos favoris sur Last.fm lorsque vous les ajoutez ou les retirez de vos favoris dans Blazify</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Diffusez du contenu audio sur Chromecast et d\'autres appareils compatibles avec Cast</string>
     <string name="hide_video_songs">Masquer les chansons vidéo</string>
     <string name="primary_color_style">Couleur primaire</string>
     <string name="auto_scroll">Resynchroniser</string>
@@ -223,7 +221,6 @@
     <string name="wrapped_playlist_title">Votre %s en résumé</string>
     <string name="wrapped_create_playlist">Créer une playlist</string>
     <string name="wrapped_playlist_saved">Playlist enregistrée</string>
-    <string name="casting_to">Conversion en %s</string>
     <string name="progress_percent">Progression %s%%</string>
     <string name="open">Ouvrir</string>
     <string name="failed_to_create_image">Échec de la création de l\'image : %s</string>
@@ -1025,7 +1022,6 @@
     <string name="local_music_cannot_play">Impossible de lire ce fichier. Son format n\'est peut-être pas pris en charge.</string>
     <string name="browse">Parcourir</string>
     <string name="clear_all">Effacer</string>
-    <string name="cast">Caster</string>
     <string name="beta_updates">Recevoir les versions bêta</string>
     <string name="beta_updates_desc">Essayez les nouvelles versions avant tout le monde. Les bêtas peuvent contenir des bugs ; désactivez pour attendre la prochaine version stable.</string>
     <string name="home_greeting_morning">Bonjour 🌅</string>
@@ -1272,8 +1268,6 @@
     <string name="whats_new_core_look_and_feel_desc">Thème, lecteur, mini-lecteur, paroles et Accueil, avec un aperçu en temps réel au fur et à mesure.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Pochette vidéo</annotation> lit le clip</string>
     <string name="whats_new_core_video_art_desc">Le clip du titre défile derrière le lecteur, en sourdine et en rythme.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Castez</annotation> sur votre TV</string>
-    <string name="whats_new_core_cast_desc">Envoyez la musique vers un Chromecast ou une Google TV depuis le lecteur.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Une <annotation type="accent">radio vintage</annotation> joue vos titres</string>
     <string name="whats_new_radio_player_desc">Un nouveau design de lecteur : la pochette dans sa fenêtre, une aiguille de cadran qui suit le titre, un bouton pour lire et mettre en pause et un autre pour le volume.</string>

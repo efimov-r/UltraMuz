@@ -81,13 +81,13 @@ fun BlazeSleepTimerDialog(
     var useSongs by remember { mutableStateOf(false) }
     val accent = MaterialTheme.colorScheme.primary
 
-    // A sheet up from the bottom, like Queue and Cast beside it. It used to be the one
+    // A sheet up from the bottom, like Queue beside it. It used to be the one
     // control on that row that arrived as a box in the middle of the screen.
     AnimatedBottomSheet(
         isVisible = true,
         onDismissRequest = onDismiss,
-        // The same ground and the same handle the Cast and menu sheets use, so the row
-        // of keys does not open three different-looking sheets.
+        // The same ground and the same handle the menu sheet uses, so the player's keys
+        // do not open different-looking sheets.
         containerColor = MaterialTheme.colorScheme.surface,
         contentColor = MaterialTheme.colorScheme.onSurface,
         dragHandle = {
@@ -111,7 +111,7 @@ fun BlazeSleepTimerDialog(
                     .padding(horizontal = 20.dp)
                     .padding(bottom = 24.dp),
         ) {
-            // Icon then heading along the left, the way the Cast sheet opens.
+            // Icon then heading along the left.
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier

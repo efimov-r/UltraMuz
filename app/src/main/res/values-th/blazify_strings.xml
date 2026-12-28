@@ -177,8 +177,6 @@
     <string name="audio_offload">เปิดใช้งาน Audio Offload</string>
     <string name="audio_offload_description">ใช้เส้นทางการเล่นเสียงแบบ Hardware Audio Offload การปิดใช้งานอาจทำให้ใช้พลังงานแบตเตอรี่มากขึ้น แต่สามารถช่วยได้หากคุณพบปัญหาเกี่ยวกับการเล่นเสียงหรือการประมวลผลเสียงภายหลัง</string>
     <string name="audio_offload_disabled_by_crossfade">ปิดใช้งานเนื่องจากเปิดครอสเฟดอยู่</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">ส่งเสียงไปยัง Chromecast และอุปกรณ์อื่นที่รองรับ Cast</string>
     <string name="integrations">การเชื่อมต่อบริการ</string>
     <string name="username">ชื่อผู้ใช้</string>
     <string name="password">รหัสผ่าน</string>
@@ -262,7 +260,6 @@
     <string name="import_error_title">ข้อผิดพลาดในการนำเข้า</string>
     <string name="error_title">ข้อผิดพลาด</string>
     <string name="error_eq_apply_failed">ไม่สามารถใช้โปรไฟล์อีควอไลเซอร์: %1$s</string>
-    <string name="casting_to">กำลังแคสต์ไปยัง %s</string>
     <string name="progress_percent">ความคืบหน้า %s%%</string>
     <string name="open">เปิด</string>
     <string name="failed_to_create_image">ไม่สามารถสร้างรูปภาพ: %s</string>
@@ -1110,7 +1107,6 @@
     <string name="local_music_reason">สาเหตุ: %1$s</string>
     <string name="browse">เรียกดู</string>
     <string name="clear_all">ล้าง</string>
-    <string name="cast">แคสต์</string>
     <string name="beta_updates">รับอัปเดตเบต้า</string>
     <string name="beta_updates_desc">ลองเวอร์ชันใหม่ก่อนใคร เวอร์ชันเบต้าอาจมีข้อผิดพลาด ปิดตัวเลือกนี้เพื่อรออัปเดตเวอร์ชันเสถียรถัดไป</string>
     <string name="sync_lyrics_title">ซิงค์เนื้อเพลง</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">ธีม เครื่องเล่น มินิเพลเยอร์ เนื้อเพลง และหน้าแรก พร้อมดูตัวอย่างแบบสดขณะปรับ</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">วิดีโออาร์ต</annotation> เล่นมิวสิกวิดีโอ</string>
     <string name="whats_new_core_video_art_desc">วิดีโอของเพลงนั้นจะเล่นอยู่ด้านหลังเครื่องเล่น โดยปิดเสียงและเล่นตรงจังหวะ</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">แคสต์</annotation>ไปยังทีวีของคุณ</string>
-    <string name="whats_new_core_cast_desc">ส่งเพลงไปยัง Chromecast หรือ Google TV จากเครื่องเล่น</string>
     <string name="player_design_radio">วิทยุ</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">วิทยุวินเทจ</annotation>เล่นเพลงของคุณ</string>
     <string name="whats_new_radio_player_desc">ดีไซน์เครื่องเล่นใหม่: ปกอยู่ในหน้าต่างของวิทยุ เข็มหน้าปัดเคลื่อนตามเพลง ปุ่มหมุนหนึ่งใช้เล่นและหยุดชั่วคราว อีกปุ่มใช้ปรับระดับเสียง</string>

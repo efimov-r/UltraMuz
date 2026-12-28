@@ -105,7 +105,6 @@ import com.blazify.music.listentogether.RoomRole
 import com.blazify.music.ui.component.ActionPromptDialog
 import com.blazify.music.ui.component.BlazeSleepTimerDialog
 import com.blazify.music.ui.component.BlazeSnackbarHost
-import com.blazify.music.ui.component.CastButton
 import com.blazify.music.ui.component.BottomSheet
 import com.blazify.music.ui.component.BottomSheetState
 import com.blazify.music.ui.component.LocalBottomSheetPageState
@@ -166,22 +165,10 @@ fun Queue(
     val isListenTogetherGuest = listenTogetherRoleState?.value == RoomRole.GUEST
 
     val playerConnection = LocalPlayerConnection.current ?: return
-    val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
+    val isPlaying by playerConnection.isPlaying.collectAsStateWithLifecycle()
     val repeatMode by playerConnection.repeatMode.collectAsStateWithLifecycle()
 
     val currentWindowIndex by playerConnection.currentWindowIndex.collectAsStateWithLifecycle()
-
-    // Cast state - safely access castConnectionHandler to prevent crashes during service lifecycle changes
-    val castHandler =
-        remember(playerConnection) {
-            try {
-                playerConnection.service.castConnectionHandler
-            } catch (e: Exception) {
-                null
-            }
-        }
-    val isCasting by castHandler?.isCasting?.collectAsStateWithLifecycle() ?: remember { mutableStateOf(false) }
-    val castIsPlaying by castHandler?.castIsPlaying?.collectAsStateWithLifecycle() ?: remember { mutableStateOf(false) }
 
     var inSelectMode by rememberSaveable { mutableStateOf(false) }
     val selection =
@@ -238,7 +225,7 @@ fun Queue(
         },
         collapsedContent = collapsed@{
             if (!showCollapsedContent) return@collapsed
-            // Four equal columns, the icon above its name, each one lit amber
+            // Three equal columns, the icon above its name, each one lit amber
             // while what it controls is on. Without that a tap on Lyrics gave no
             // sign of anything having happened.
             Row(
@@ -261,16 +248,6 @@ fun Queue(
                     activeTint = BlazeThemeColor,
                     modifier = Modifier.weight(1f),
                     onClick = { state.expandSoft() },
-                )
-
-                // Nothing is drawn where Cast is unavailable, so the row is
-                // three columns on builds without Play Services rather than
-                // four with a dead one.
-                CastButton(
-                    modifier = Modifier.weight(1f),
-                    tintColor = TextBackgroundColor,
-                    label = stringResource(R.string.cast),
-                    activeTint = BlazeThemeColor,
                 )
 
                 PlayerBottomButton(
@@ -668,28 +645,12 @@ fun Queue(
                                                         onCheckedChange(window.mediaItem.mediaId !in selection)
                                                     } else if (!isListenTogetherGuest) {
                                                         if (index == currentWindowIndex) {
-                                                            if (isCasting) {
-                                                                if (castIsPlaying) {
-                                                                    castHandler?.pause()
-                                                                } else {
-                                                                    castHandler?.play()
-                                                                }
-                                                            } else {
-                                                                playerConnection.togglePlayPause()
-                                                            }
+                                                            playerConnection.togglePlayPause()
                                                         } else {
-                                                            if (isCasting) {
-                                                                val mediaId = window.mediaItem.mediaId
-                                                                val navigated = castHandler?.navigateToMediaIfInQueue(mediaId) ?: false
-                                                                if (!navigated) {
-                                                                    playerConnection.player.seekToDefaultPosition(window.firstPeriodIndex)
-                                                                }
-                                                            } else {
-                                                                playerConnection.player.seekToDefaultPosition(
-                                                                    window.firstPeriodIndex,
-                                                                )
-                                                                playerConnection.player.playWhenReady = true
-                                                            }
+                                                            playerConnection.player.seekToDefaultPosition(
+                                                                window.firstPeriodIndex,
+                                                            )
+                                                            playerConnection.player.playWhenReady = true
                                                         }
                                                     }
                                                 },

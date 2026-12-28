@@ -164,11 +164,6 @@
 -keep class com.yalantis.ucrop** { *; }
 -keep interface com.yalantis.ucrop** { *; }
 
-## Google Cast Rules
--keep class com.blazify.music.cast.** { *; }
--keep class com.google.android.gms.cast.** { *; }
--keep class androidx.mediarouter.** { *; }
-
 ## JSoup re2j optional dependency
 -dontwarn com.google.re2j.**
 

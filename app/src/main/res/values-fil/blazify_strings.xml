@@ -418,8 +418,6 @@
     <string name="varispeed_description">Iugnay ang tono sa bilis ng pagtugtog, para sa epektong parang bumibilis at bumabagal na tape</string>
     <string name="audio_track_playback_params">Gumamit ng hardware audio processing</string>
     <string name="audio_track_playback_params_description">Gamitin ang AudioTrack ng Android para sa pagbabago ng bilis/tono sa halip na software processing. Mas maaasahan sa matinding tono</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">I-cast ang tunog sa Chromecast at iba pang device na may Cast</string>
     <string name="lyrics_romanize_as_main">Ipakita ang naka-romanize na liriko bilang pangunahin</string>
     <string name="integrations">Mga integration</string>
     <string name="username">Username</string>
@@ -537,7 +535,6 @@
     <string name="found_in_settings_content">Makikita sa Mga pagpipilian &gt; Nilalaman</string>
     <string name="your_daily_discover">Ang iyong pang-araw-araw na tuklas</string>
     <string name="plays">beses tinugtog</string>
-    <string name="casting_to">Nagka-cast sa %s</string>
     <string name="progress_percent">Progreso %s%%</string>
     <string name="open">Buksan</string>
     <string name="failed_to_create_image">Nabigong gumawa ng larawan: %s</string>
@@ -1115,7 +1112,6 @@
     <string name="local_music_reason">Dahilan: %1$s</string>
     <string name="browse">Mag-browse</string>
     <string name="clear_all">Burahin</string>
-    <string name="cast">I-cast</string>
     <string name="beta_updates">Kumuha ng mga beta update</string>
     <string name="beta_updates_desc">Subukan ang mga bagong bersyon bago ang lahat. Maaaring may bug ang mga beta; i-off ito para hintayin ang susunod na stable na update.</string>
     <string name="sync_lyrics_title">I-sync ang liriko</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, player, mini-player, liriko at Home, may live na preview habang ginagawa mo.</string>
     <string name="whats_new_core_video_art_title">Pinapatugtog ng <annotation type="accent">Video Art</annotation> ang music video</string>
     <string name="whats_new_core_video_art_desc">Tumutugtog ang sariling video ng kanta sa likod ng player, naka-mute at kasabay.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">I-cast</annotation> sa iyong TV</string>
-    <string name="whats_new_core_cast_desc">Ipadala ang musika sa Chromecast o Google TV mula sa player.</string>
     <string name="whats_new_import_title">Ilipat ang mga playlist mula sa <annotation type="accent">kahit anong app</annotation></string>
     <string name="whats_new_import_desc">I-paste ang link mula sa Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Kilala ng Blazify ang app at hahanapin nito ang bawat kanta.</string>
     <string name="wrapped_msg_1_tease">Sana talaga hindi ka madismaya...</string>

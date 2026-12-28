@@ -426,8 +426,6 @@
     <string name="varispeed_description">Koppla tonhöjden till uppspelningshastigheten, för bandspelarlik uppsnabbning och nedsaktning</string>
     <string name="audio_track_playback_params">Använd hårdvarans ljudbearbetning</string>
     <string name="audio_track_playback_params_description">Använd Androids AudioTrack för ändringar av hastighet och tonhöjd i stället för mjukvarubearbetning. Pålitligare vid extrema tonhöjdsvärden</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Casta ljud till Chromecast och andra enheter med stöd för Cast</string>
     <string name="lyrics_romanize_as_main">Visa romaniserad låttext som huvudtext</string>
     <string name="integrations">Integrationer</string>
     <string name="username">Användarnamn</string>
@@ -545,7 +543,6 @@
     <string name="found_in_settings_content">Finns under Inställningar &gt; Innehåll</string>
     <string name="your_daily_discover">Dina dagliga upptäckter</string>
     <string name="plays">spelningar</string>
-    <string name="casting_to">Castar till %s</string>
     <string name="progress_percent">Förlopp %s%%</string>
     <string name="open">Öppna</string>
     <string name="failed_to_create_image">Kunde inte skapa bild: %s</string>
@@ -1123,7 +1120,6 @@
     <string name="local_music_reason">Orsak: %1$s</string>
     <string name="browse">Bläddra</string>
     <string name="clear_all">Rensa</string>
-    <string name="cast">Casta</string>
     <string name="beta_updates">Få betauppdateringar</string>
     <string name="beta_updates_desc">Testa nya versioner före alla andra. Betaversioner kan ha buggar; stäng av detta för att vänta på nästa stabila uppdatering.</string>
     <string name="sync_lyrics_title">Synka låttexten</string>
@@ -1278,8 +1274,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, spelare, minispelare, låttext och Hem, med förhandsvisning medan du håller på.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> spelar musikvideon</string>
     <string name="whats_new_core_video_art_desc">Låtens egen video spelas bakom spelaren, utan ljud och i takt.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Casta</annotation> till din tv</string>
-    <string name="whats_new_core_cast_desc">Skicka musiken till en Chromecast eller Google TV från spelaren.</string>
     <string name="whats_new_import_title">Hämta spellistor från <annotation type="accent">vilken app som helst</annotation></string>
     <string name="whats_new_import_desc">Klistra in en länk från Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana. Blazify känner igen appen och hittar varje låt.</string>
     <string name="wrapped_msg_1_tease">Jag hoppas verkligen att du inte blir besviken...</string>

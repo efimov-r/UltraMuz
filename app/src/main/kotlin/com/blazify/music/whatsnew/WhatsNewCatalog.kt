@@ -29,7 +29,6 @@ enum class DemoId {
     LOCAL_MUSIC,
     LOOK_AND_FEEL,
     VIDEO_ART,
-    CAST,
 
     /** Real Android Auto screens, For you and Playlists, side by side. */
     CAR_SCREENS,
@@ -78,8 +77,6 @@ data class FeatureEntry(
     val kind: FeatureKind = FeatureKind.NEW,
     /** Where a "Try it" button would go. Not shown yet. */
     val route: String? = null,
-    /** False for a feature this build does not have, such as casting outside the gms build. */
-    val available: () -> Boolean = { true },
 )
 
 data class WhatsNewRelease(
@@ -368,18 +365,7 @@ object WhatsNewCatalog {
                 demo = DemoId.VIDEO_ART,
                 icon = R.drawable.slow_motion_video,
             ),
-            FeatureEntry(
-                id = "cast",
-                heading = R.string.whats_new_core_cast_title,
-                description = R.string.whats_new_core_cast_desc,
-                demo = DemoId.CAST,
-                icon = R.drawable.cast,
-                available = { BuildConfig.CAST_AVAILABLE },
-            ),
         )
-
-    /** The core features this build has. */
-    fun availableCore(features: List<FeatureEntry> = coreFeatures): List<FeatureEntry> = features.filter { it.available() }
 
     /**
      * Every release's cards, newest first and with no limit. Debug builds show these from
@@ -388,7 +374,6 @@ object WhatsNewCatalog {
     fun previewEntries(releases: List<WhatsNewRelease> = this.releases): List<FeatureEntry> =
         releases
             .flatMap { it.entries }
-            .filter { it.available() }
             .distinctBy { it.id }
 
     /**
@@ -404,13 +389,12 @@ object WhatsNewCatalog {
     fun newEntries(releases: List<WhatsNewRelease>): List<FeatureEntry> =
         releases
             .flatMap { it.entries }
-            .filter { it.available() }
             .distinctBy { it.id }
             .take(MAX_NEW)
 
     /**
      * What Settings › What's new shows: the newest release that is not newer than the running
-     * app and has something for this build, whatever was seen before.
+     * app and has something to show, whatever was seen before.
      */
     fun latestUpTo(
         version: String,
@@ -418,7 +402,7 @@ object WhatsNewCatalog {
     ): List<WhatsNewRelease> =
         listOfNotNull(
             releases.firstOrNull { release ->
-                Updater.compareVersions(release.version, version) <= 0 && release.entries.any { it.available() }
+                Updater.compareVersions(release.version, version) <= 0 && release.entries.isNotEmpty()
             },
         )
 }

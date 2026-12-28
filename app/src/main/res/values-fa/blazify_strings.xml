@@ -426,8 +426,6 @@
     <string name="varispeed_description">گام صدا به سرعت پخش وابسته می‌شود و جلوه تند و کند شدن مثل نوار کاست ایجاد می‌کند</string>
     <string name="audio_track_playback_params">استفاده از پردازش سخت‌افزاری صدا</string>
     <string name="audio_track_playback_params_description">به‌جای پردازش نرم‌افزاری، از AudioTrack اندروید برای تغییر سرعت و گام استفاده می‌کند. برای مقادیر گام خیلی زیاد یا کم مطمئن‌تر است</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">پخش صدا روی Chromecast و دیگر دستگاه‌های دارای Cast</string>
     <string name="lyrics_romanize_as_main">نمایش متن لاتین‌نویسی‌شده به‌عنوان متن اصلی</string>
     <string name="integrations">یکپارچه‌سازی‌ها</string>
     <string name="username">نام کاربری</string>
@@ -545,7 +543,6 @@
     <string name="found_in_settings_content">در تنظیمات &gt; محتوا</string>
     <string name="your_daily_discover">کشف روزانه شما</string>
     <string name="plays">بار پخش</string>
-    <string name="casting_to">در حال پخش روی %s</string>
     <string name="progress_percent">پیشرفت %s%%</string>
     <string name="open">باز کردن</string>
     <string name="failed_to_create_image">ساخت تصویر ناموفق بود: %s</string>
@@ -1123,7 +1120,6 @@
     <string name="local_music_reason">دلیل: %1$s</string>
     <string name="browse">مرور</string>
     <string name="clear_all">پاک کردن</string>
-    <string name="cast">پخش روی دستگاه</string>
     <string name="beta_updates">دریافت به‌روزرسانی‌های بتا</string>
     <string name="beta_updates_desc">نسخه‌های جدید را زودتر از همه امتحان کنید. نسخه‌های بتا ممکن است اشکال داشته باشند؛ برای انتظار تا به‌روزرسانی پایدار بعدی این را خاموش کنید.</string>
     <string name="sync_lyrics_title">همگام‌سازی متن آهنگ</string>
@@ -1278,8 +1274,6 @@
     <string name="whats_new_core_look_and_feel_desc">پوسته، پخش‌کننده، مینی‌پخش‌کننده، متن آهنگ و خانه، با پیش‌نمایش زنده.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> موزیک‌ویدیو را پخش می‌کند</string>
     <string name="whats_new_core_video_art_desc">ویدیوی خود آهنگ پشت پخش‌کننده، بی‌صدا و هماهنگ پخش می‌شود.</string>
-    <string name="whats_new_core_cast_title">روی تلویزیون <annotation type="accent">پخش کنید</annotation></string>
-    <string name="whats_new_core_cast_desc">موسیقی را از پخش‌کننده به Chromecast یا Google TV بفرستید.</string>
     <string name="whats_new_import_title">فهرست‌های پخش را از <annotation type="accent">هر برنامه‌ای</annotation> بیاورید</string>
     <string name="whats_new_import_desc">پیوندی از Spotify، Apple Music، YouTube Music، JioSaavn، Deezer یا Gaana جای‌گذاری کنید. Blazify برنامه را می‌شناسد و تک‌تک آهنگ‌ها را پیدا می‌کند.</string>
     <string name="wrapped_msg_1_tease">واقعاً امیدوارم ناامید نشوید...</string>

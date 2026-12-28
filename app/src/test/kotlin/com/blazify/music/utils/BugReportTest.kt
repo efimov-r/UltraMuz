@@ -9,13 +9,13 @@ class BugReportTest {
     @Test
     fun opensTheBugFormWithVersionAndPhoneFilledIn() {
         val url = BugReport.issueUrl(
-            version = "9.13.3 (156, gms)",
+            version = "9.13.3 (156, foss)",
             device = "Google Pixel 8, Android 16 (API 36), language en_US",
         )
 
         assertEquals(
             "https://github.com/efimov-r/UltraMuz/issues/new?template=bug_report.yml" +
-                "&version=9.13.3%20%28156%2C%20gms%29" +
+                "&version=9.13.3%20%28156%2C%20foss%29" +
                 "&device=Google%20Pixel%208%2C%20Android%2016%20%28API%2036%29%2C%20language%20en_US",
             url,
         )

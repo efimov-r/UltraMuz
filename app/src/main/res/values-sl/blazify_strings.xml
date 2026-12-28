@@ -183,8 +183,6 @@
     <string name="update_available_title">Na voljo je posodobitev</string>
     <string name="update_channel_name">Posodobitve aplikacije</string>
     <string name="hide_video_songs">Skrij videospote</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Omogoči predvajanje zvoka na Chromecast in druge naprave s funkcijo Cast</string>
     <string name="details_desc">Prikaži podatke o skladbi</string>
     <string name="edit_desc">Spremeni naslov ali izvajalca</string>
     <string name="start_radio_desc">Ustvari radijsko postajo na podlagi tega elementa</string>
@@ -227,7 +225,6 @@
     <string name="wrapped_top_song_listening_time">Poslušal si jo %d minut</string>
     <string name="wrapped_total_artists_title">Poslušal si</string>
     <string name="wrapped_total_artists_subtitle">različnih izvajalcev</string>
-    <string name="casting_to">Predvajanje na %s</string>
     <string name="progress_percent">Napredek: %s%%</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Star radio</annotation> predvaja vaše skladbe</string>

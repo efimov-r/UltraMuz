@@ -76,7 +76,7 @@ fun WhatsNewPage(
     modifier: Modifier = Modifier,
     onPreviewPopup: (() -> Unit)? = null,
 ) {
-    val core = remember { WhatsNewCatalog.availableCore() }
+    val core = WhatsNewCatalog.coreFeatures
     var showAll by rememberSaveable { mutableStateOf(false) }
     val listState = rememberLazyListState()
     // Changes only when a different card becomes one of the most visible, not on every scroll frame.

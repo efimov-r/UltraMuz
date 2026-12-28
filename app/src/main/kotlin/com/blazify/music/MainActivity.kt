@@ -418,10 +418,9 @@ class MainActivity : ComponentActivity() {
             listenTogetherManager.disconnect()
         }
         super.onDestroy()
-        // Use effective playing state so Cast (local player paused, remote playing) is included.
         val stopServiceOnClear =
             dataStore.get(StopMusicOnTaskClearKey, false) &&
-                playerConnection?.isEffectivelyPlaying?.value == true &&
+                playerConnection?.isPlaying?.value == true &&
                 isFinishing
 
         // Full cleanup - only on actual destroy
@@ -580,8 +579,7 @@ class MainActivity : ComponentActivity() {
                         description = "",
                         releaseDate = "",
                         assets = listOf(
-                            com.blazify.music.utils.ReleaseAsset("UltraMuz-gms.apk", "$PROJECT_URL/releases/latest/download/UltraMuz-gms.apk", 0, "universal", "gms"),
-                            com.blazify.music.utils.ReleaseAsset("UltraMuz.apk", "$PROJECT_URL/releases/latest/download/UltraMuz.apk", 0, "universal", "foss"),
+                            com.blazify.music.utils.ReleaseAsset("UltraMuz.apk", "$PROJECT_URL/releases/latest/download/UltraMuz.apk", 0, "universal"),
                         ),
                     )
             }
@@ -626,7 +624,7 @@ class MainActivity : ComponentActivity() {
                                 if (hasUpdate && notifEnabled &&
                                     UpdatePrompt.shouldNotify(tag, dataStore.get(UpdateNotifiedVersionKey, "").ifEmpty { null })
                                 ) {
-                                    val downloadUrl = Updater.getDownloadUrlForCurrentVariant(releaseInfo)
+                                    val downloadUrl = Updater.getDownloadUrl(releaseInfo)
                                     if (downloadUrl != null) {
                                         val intent = Intent(Intent.ACTION_VIEW, downloadUrl.toUri())
 

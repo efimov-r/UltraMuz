@@ -144,19 +144,6 @@ class PlayerConnection(
         Timber.tag(TAG).d("PlayerConnection state flows initialized successfully")
     }
 
-    val isEffectivelyPlaying =
-        combine(
-            isPlaying,
-            service.castConnectionHandler?.isCasting ?: MutableStateFlow(false),
-            service.castConnectionHandler?.castIsPlaying ?: MutableStateFlow(false),
-        ) { localPlaying, isCasting, castPlaying ->
-            if (isCasting) castPlaying else localPlaying
-        }.stateIn(
-            scope,
-            SharingStarted.Lazily,
-            initialState.third,
-        )
-
     val mediaMetadata = MutableStateFlow(getPlayerOrNull()?.currentMetadata)
     // stateIn so the latest DB result is cached and shared: on resume / re-subscription the value
     // is available immediately instead of re-running the Room query (which delayed now-playing
@@ -335,73 +322,37 @@ class PlayerConnection(
         }
     }
 
-    /**
-     * Toggle play/pause - handles Cast when active
-     */
     fun togglePlayPause() {
         if (!allowInternalSync && shouldBlockPlaybackChanges?.invoke() == true) return
         try {
-            val castHandler = service.castConnectionHandler
-            if (castHandler?.isCasting?.value == true) {
-                if (castHandler.castIsPlaying.value) {
-                    castHandler.pause()
-                } else {
-                    castHandler.play()
-                }
-            } else {
-                player.togglePlayPause()
-            }
+            player.togglePlayPause()
         } catch (e: Exception) {
             Timber.tag(TAG).e(e, "Error in togglePlayPause")
         }
     }
 
-    /**
-     * Start playback - handles Cast when active
-     */
     fun play() {
         try {
-            val castHandler = service.castConnectionHandler
-            if (castHandler?.isCasting?.value == true) {
-                castHandler.play()
-            } else {
-                if (player.playbackState == Player.STATE_IDLE || player.playbackState == Player.STATE_ENDED) {
-                    player.prepare()
-                }
-                player.playWhenReady = true
+            if (player.playbackState == Player.STATE_IDLE || player.playbackState == Player.STATE_ENDED) {
+                player.prepare()
             }
+            player.playWhenReady = true
         } catch (e: Exception) {
             Timber.tag(TAG).e(e, "Error in play")
         }
     }
 
-    /**
-     * Pause playback - handles Cast when active
-     */
     fun pause() {
         try {
-            val castHandler = service.castConnectionHandler
-            if (castHandler?.isCasting?.value == true) {
-                castHandler.pause()
-            } else {
-                player.playWhenReady = false
-            }
+            player.playWhenReady = false
         } catch (e: Exception) {
             Timber.tag(TAG).e(e, "Error in pause")
         }
     }
 
-    /**
-     * Seek to position - handles Cast when active
-     */
     fun seekTo(position: Long) {
         try {
-            val castHandler = service.castConnectionHandler
-            if (castHandler?.isCasting?.value == true) {
-                castHandler.seekTo(position)
-            } else {
-                player.seekTo(position)
-            }
+            player.seekTo(position)
         } catch (e: Exception) {
             Timber.tag(TAG).e(e, "Error in seekTo")
         }
@@ -409,12 +360,6 @@ class PlayerConnection(
 
     fun seekToNext() {
         try {
-            // When casting, use Cast skip instead of local player
-            val castHandler = service.castConnectionHandler
-            if (castHandler?.isCasting?.value == true) {
-                castHandler.skipToNext()
-                return
-            }
             player.seekToNext()
             if (player.playbackState == Player.STATE_IDLE || player.playbackState == Player.STATE_ENDED) {
                 player.prepare()
@@ -430,13 +375,6 @@ class PlayerConnection(
 
     fun seekToPrevious() {
         try {
-            // When casting, use Cast skip instead of local player
-            val castHandler = service.castConnectionHandler
-            if (castHandler?.isCasting?.value == true) {
-                castHandler.skipToPrevious()
-                return
-            }
-
             // Logic to mimic standard seekToPrevious behavior but with explicit callbacks
             // If we are more than 3 seconds in, just restart the song
             if (player.currentPosition > 3000 || !player.hasPreviousMediaItem()) {

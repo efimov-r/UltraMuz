@@ -413,8 +413,6 @@
     <string name="varispeed_description">Sido sävelkorkeus toistonopeuteen, jolloin nopeutus ja hidastus kuulostavat nauhalta</string>
     <string name="audio_track_playback_params">Käytä laitteiston äänenkäsittelyä</string>
     <string name="audio_track_playback_params_description">Käytä nopeuden ja sävelkorkeuden muutoksiin Androidin AudioTrackia ohjelmistokäsittelyn sijaan. Luotettavampi äärimmäisillä sävelkorkeuksilla</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Suoratoista ääntä Chromecastiin ja muihin Cast-yhteensopiviin laitteisiin</string>
     <string name="lyrics_romanize_as_main">Näytä latinisoidut sanoitukset pääsanoituksina</string>
     <string name="integrations">Integraatiot</string>
     <string name="username">Käyttäjätunnus</string>
@@ -532,7 +530,6 @@
     <string name="found_in_settings_content">Löytyy kohdasta Asetukset &gt; Sisältö</string>
     <string name="your_daily_discover">Päivän löytösi</string>
     <string name="plays">toistoa</string>
-    <string name="casting_to">Suoratoistetaan laitteeseen %s</string>
     <string name="progress_percent">Edistyminen %s %%</string>
     <string name="open">Avaa</string>
     <string name="failed_to_create_image">Kuvan luominen epäonnistui: %s</string>
@@ -1111,7 +1108,6 @@
     <string name="local_music_reason">Syy: %1$s</string>
     <string name="browse">Selaa</string>
     <string name="clear_all">Tyhjennä</string>
-    <string name="cast">Suoratoista</string>
     <string name="beta_updates">Hanki beta-päivitykset</string>
     <string name="beta_updates_desc">Kokeile uusia versioita ennen muita. Betoissa voi olla virheitä; poista tämä käytöstä odottaaksesi seuraavaa vakaata päivitystä.</string>
     <string name="sync_lyrics_title">Synkronoi sanoitukset</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">Teema, soitin, minisoitin, sanoitukset ja etusivu reaaliaikaisella esikatselulla.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Videotaide</annotation> toistaa musiikkivideon</string>
     <string name="whats_new_core_video_art_desc">Kappaleen oma video soi soittimen taustalla mykistettynä ja tahdissa.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Suoratoista</annotation> televisioosi</string>
-    <string name="whats_new_core_cast_desc">Lähetä musiikki soittimesta Chromecastiin tai Google TV:hen.</string>
     <string name="whats_new_import_title">Tuo soittolistat <annotation type="accent">mistä tahansa sovelluksesta</annotation></string>
     <string name="whats_new_import_desc">Liitä linkki jostakin näistä: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer tai Gaana. Blazify tunnistaa sovelluksen ja löytää jokaisen kappaleen.</string>
     <string name="wrapped_msg_1_tease">Toivottavasti et pety...</string>

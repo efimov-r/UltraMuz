@@ -37,7 +37,7 @@ BLAZIFY_APPLICATION_ID=com.blazify.music.deb BLAZIFY_APP_NAME="Blazify deb" ./gr
 
 APK — `app/build/outputs/apk/foss/release/app-foss-release.apk`. Debug-ключом подписывается, пока нет `app/keystore/release.keystore`.
 
-Flavors: `foss` (по умолчанию), `gms` (с Google Cast), `izzy` (F-Droid и IzzyOnDroid, без Cast и без апдейтера). Подробности — [docs/ai/architecture.md](docs/ai/architecture.md), «Сборка».
+Flavors: `foss` (по умолчанию) и `izzy` (F-Droid и IzzyOnDroid, без апдейтера). Авторский `gms` удалён вместе с Google Cast. Подробности — [docs/ai/architecture.md](docs/ai/architecture.md), «Сборка».
 
 ## Структура кода
 

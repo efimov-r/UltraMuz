@@ -155,8 +155,6 @@
     <string name="update_channel_desc">Notificaciones de nuevas versiones</string>
     <string name="audio_offload">Habilitar descarga de audio</string>
     <string name="audio_offload_description">Usar la ruta de descarga de audio para la reproducción. Desactivar esto puede aumentar el consumo de batería, pero podría ser útil si estás experimentando problemas con la reproducción o posprocesado de audio</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Habilitar la transmisión de audio a Chromecast y otros dispositivos compatibles con Cast</string>
     <string name="integrations">Integraciones</string>
     <string name="username">Nombre de usuario</string>
     <string name="password">Contraseña</string>
@@ -256,7 +254,6 @@
     <string name="error_file_read">No se pudo leer el archivo</string>
     <string name="error_file_open">No se pudo abrir el archivo: %1$s</string>
     <string name="import_error_title">Error al importar</string>
-    <string name="casting_to">Transmitiendo a %s</string>
     <string name="open">Abrir</string>
     <string name="failed_to_create_image">No se pudo crear la imagen: %s</string>
     <string name="copied_title">Se copió el título</string>
@@ -1025,7 +1022,6 @@
     <string name="local_music_cannot_play">No se pudo reproducir este archivo. Puede que su formato no sea compatible.</string>
     <string name="browse">Explorar</string>
     <string name="clear_all">Borrar</string>
-    <string name="cast">Transmitir</string>
     <string name="beta_updates">Recibir versiones beta</string>
     <string name="beta_updates_desc">Prueba las versiones nuevas antes que nadie. Las beta pueden tener fallos; desactívalo para esperar a la próxima versión estable.</string>
     <string name="home_greeting_morning">Buenos\ndías 🌅</string>
@@ -1287,8 +1283,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, reproductor, mini reproductor, letras e Inicio, con vista previa en vivo mientras ajustas.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> reproduce el video musical</string>
     <string name="whats_new_core_video_art_desc">El video oficial de la canción se ve detrás del reproductor, silenciado y sincronizado.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Transmite</annotation> a tu TV</string>
-    <string name="whats_new_core_cast_desc">Envía la música a un Chromecast o Google TV desde el reproductor.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Un <annotation type="accent">radio antiguo</annotation> reproduce tus canciones</string>
     <string name="whats_new_radio_player_desc">Un nuevo diseño de reproductor: la portada en su ventana, una aguja del dial que sigue la canción, una perilla para reproducir y pausar y otra para el volumen.</string>

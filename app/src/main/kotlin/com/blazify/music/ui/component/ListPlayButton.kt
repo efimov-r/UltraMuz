@@ -62,7 +62,7 @@ fun ListPlayButton(
     shadowElevation: Dp = 0.dp,
 ) {
     val playerConnection = LocalPlayerConnection.current ?: return
-    val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
+    val isPlaying by playerConnection.isPlaying.collectAsStateWithLifecycle()
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
     val hasCurrentSong = remember(songIds, mediaMetadata) { songIds.any { it == mediaMetadata?.id } }
     val isInPlayer = isListInPlayer(title, hasCurrentSong)

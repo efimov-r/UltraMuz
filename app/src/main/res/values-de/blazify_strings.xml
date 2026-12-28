@@ -162,8 +162,6 @@
     <string name="shuffle_playlist_first">Playliste oder Album zuerst mischen</string>
     <string name="shuffle_playlist_first_desc">Gibt beim Mischen zuerst alle Songs der aktuellen Playliste oder des aktuellen Albums wieder, bevor ähnliche Inhalte kommen</string>
     <string name="show_wrapped_card">Wrapped-Tab anzeigen</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Audioübertragung auf Chromecast und andere Cast-fähige Geräte aktivieren</string>
     <string name="last_fm_send_likes">Likes/Dislikes synchronisieren</string>
     <string name="last_fm_send_likes_description">Lieder bei Last.fm als „Gefällt mir“/„Gefällt mir nicht“ markieren, wenn sie in Blazify als „Gefällt mir“/„Gefällt mir nicht“ markiert werden</string>
     <string name="logging_in">Anmelden…</string>
@@ -220,7 +218,6 @@
     <string name="wrapped_playlist_title">Dein %s Wrapped</string>
     <string name="wrapped_create_playlist">Playlist erstellen</string>
     <string name="wrapped_playlist_saved">Playlist gespeichert</string>
-    <string name="casting_to">Übertragung auf %s</string>
     <string name="progress_percent">Fortschritt %s%%</string>
     <string name="open">Öffnen</string>
     <string name="failed_to_create_image">Bild konnte nicht erstellt werden: %s</string>
@@ -1018,7 +1015,6 @@
     <string name="local_music_cannot_play">Diese Datei konnte nicht abgespielt werden. Ihr Format wird möglicherweise nicht unterstützt.</string>
     <string name="browse">Entdecken</string>
     <string name="clear_all">Löschen</string>
-    <string name="cast">Streamen</string>
     <string name="beta_updates">Beta-Updates erhalten</string>
     <string name="beta_updates_desc">Neue Versionen vor allen anderen ausprobieren. Betas können Fehler haben; ausschalten, um auf die nächste stabile Version zu warten.</string>
     <string name="home_greeting_morning">Guten\nMorgen 🌅</string>
@@ -1279,8 +1275,6 @@
     <string name="whats_new_core_look_and_feel_desc">Thema, Player, Mini-Player, Songtexte und Startseite, mit Live-Vorschau beim Anpassen.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Videocover</annotation> spielt das Musikvideo ab</string>
     <string name="whats_new_core_video_art_desc">Das eigene Video des Songs läuft stumm und synchron hinter dem Player.</string>
-    <string name="whats_new_core_cast_title">Auf deinen Fernseher <annotation type="accent">streamen</annotation></string>
-    <string name="whats_new_core_cast_desc">Schick die Musik vom Player aus an einen Chromecast oder Google TV.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Ein <annotation type="accent">Vintage-Radio</annotation> spielt deine Songs</string>
     <string name="whats_new_radio_player_desc">Ein neues Player-Design: das Cover im Sichtfenster, ein Skalenzeiger, der dem Song folgt, ein Drehknopf für Wiedergabe und Pause und einer für die Lautstärke.</string>

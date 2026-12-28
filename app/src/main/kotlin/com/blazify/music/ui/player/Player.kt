@@ -12,7 +12,6 @@ import com.blazify.music.ui.utils.titleMarquee
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import com.blazify.music.ui.component.PlayerBottomButton
-import com.blazify.music.ui.component.CastButton
 import com.blazify.music.ui.component.BlazeLoader
 import androidx.activity.compose.BackHandler
 import android.content.ClipData
@@ -88,7 +87,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -442,20 +440,6 @@ fun BottomSheetPlayer(
     val playerSeeker = rememberPlayerSeeker(playerConnection)
     val isRtlLayout = LocalLayoutDirection.current == LayoutDirection.Rtl
 
-    // Cast state - safely access castConnectionHandler to prevent crashes during service lifecycle changes
-    val castHandler =
-        remember(playerConnection) {
-            try {
-                playerConnection.service.castConnectionHandler
-            } catch (e: Exception) {
-                null
-            }
-        }
-    val isCasting by castHandler?.isCasting?.collectAsStateWithLifecycle() ?: remember { mutableStateOf(false) }
-    val castPosition by castHandler?.castPosition?.collectAsStateWithLifecycle() ?: remember { mutableLongStateOf(0L) }
-    val castDuration by castHandler?.castDuration?.collectAsStateWithLifecycle() ?: remember { mutableLongStateOf(0L) }
-    val castIsPlaying by castHandler?.castIsPlaying?.collectAsState() ?: remember { mutableStateOf(false) }
-
     val focusRequester = remember { FocusRequester() }
 
     LaunchedEffect(state.isExpanded) {
@@ -468,9 +452,6 @@ fun BottomSheetPlayer(
             }
         }
     }
-
-    // Use Cast state when casting, otherwise local player
-    val effectiveIsPlaying = if (isCasting) castIsPlaying else isPlaying
 
     // Use State objects for position/duration to pass to MiniPlayer without causing recomposition
     // These states persist across playback state changes to ensure continuous progress updates.
@@ -489,21 +470,9 @@ fun BottomSheetPlayer(
     var position by positionState
     var duration by durationState
 
-    val effectivePosition by remember {
-        derivedStateOf {
-            if (isCasting) {
-                castPosition
-            } else {
-                position
-            }
-        }
-    }
-
     var sliderPosition by remember {
         mutableStateOf<Long?>(null)
     }
-    // Track when we last manually set position to avoid Cast overwriting it
-    var lastManualSeekTime by remember { mutableLongStateOf(0L) }
 
     var gradientColors by remember {
         mutableStateOf<List<Color>>(emptyList())
@@ -694,12 +663,11 @@ fun BottomSheetPlayer(
         )
     }
 
-    // Position update - only for local playback
-    // When casting, we use castPosition directly to avoid sync issues
+    // Position update
     // Use isPlaying instead of playbackState to ensure continuous updates during playback
     val collapsed = state.isCollapsed
-    LaunchedEffect(isPlaying, isCasting, collapsed) {
-        if (!isCasting && isPlaying) {
+    LaunchedEffect(isPlaying, collapsed) {
+        if (isPlaying) {
             // Restarted on opening and closing the player, so the seek bar is right at once
             // rather than after the rest of a half-second wait.
             if (sliderPosition == null) position = playerConnection.player.currentPosition
@@ -720,14 +688,12 @@ fun BottomSheetPlayer(
 
     // Also update position when playback state changes (e.g., song change, seek)
     LaunchedEffect(playbackState, mediaMetadata?.id) {
-        if (!isCasting) {
-            position = playerConnection.player.currentPosition
-            // Prefer the song's known duration (from metadata, available instantly from the restored
-            // queue) so the slider range is right even when restored paused / before the stream
-            // resolves; fall back to the player's duration once it is known.
-            duration = (mediaMetadata?.duration?.takeIf { it > 0 }?.toLong()?.times(1000L))
-                ?: playerConnection.player.duration
-        }
+        position = playerConnection.player.currentPosition
+        // Prefer the song's known duration (from metadata, available instantly from the restored
+        // queue) so the slider range is right even when restored paused / before the stream
+        // resolves; fall back to the player's duration once it is known.
+        duration = (mediaMetadata?.duration?.takeIf { it > 0 }?.toLong()?.times(1000L))
+            ?: playerConnection.player.duration
     }
 
     // Auto-switch from repeat one to repeat all when song ends naturally
@@ -749,19 +715,6 @@ fun BottomSheetPlayer(
         }
 
         previousMediaId = currentId
-    }
-
-    // When casting, use Cast position/duration directly
-    // But wait a bit after manual seeks to let Cast catch up
-    LaunchedEffect(isCasting, castPosition, castDuration) {
-        if (isCasting && sliderPosition == null) {
-            val timeSinceManualSeek = System.currentTimeMillis() - lastManualSeekTime
-            if (timeSinceManualSeek > 1500) {
-                // Only update from Cast if we haven't manually seeked recently
-                position = castPosition
-                if (castDuration > 0) duration = castDuration
-            }
-        }
     }
 
     val dismissedBound = QueuePeekHeight + WindowInsets.systemBars.asPaddingValues().calculateBottomPadding()
@@ -908,16 +861,11 @@ fun BottomSheetPlayer(
             when (sliderStyle) {
                 SliderStyle.DEFAULT -> {
                     CapsuleSeekBar(
-                        position = sliderPosition ?: effectivePosition,
+                        position = sliderPosition ?: position,
                         duration = if (duration == C.TIME_UNSET) 0L else duration,
                         onSeek = {
                             if (!isListenTogetherGuest) {
-                                if (isCasting) {
-                                    castHandler?.seekTo(it)
-                                    lastManualSeekTime = System.currentTimeMillis()
-                                } else {
-                                    playerConnection.player.seekTo(it)
-                                }
+                                playerConnection.player.seekTo(it)
                                 position = it
                                 sliderPosition = null
                             }
@@ -932,56 +880,46 @@ fun BottomSheetPlayer(
                 SliderStyle.WAVY -> {
                     if (squigglySlider) {
                         SquigglySlider(
-                            value = (sliderPosition ?: effectivePosition).toFloat(),
+                            value = (sliderPosition ?: position).toFloat(),
                             valueRange = 0f..(if (duration == C.TIME_UNSET) 0f else duration.toFloat()),
                             onValueChange = {
                                 sliderPosition = it.toLong()
                             },
                             onValueChangeFinished = {
                                 sliderPosition?.let {
-                                    if (isCasting) {
-                                        castHandler?.seekTo(it)
-                                        lastManualSeekTime = System.currentTimeMillis()
-                                    } else {
-                                        playerConnection.player.seekTo(it)
-                                    }
+                                    playerConnection.player.seekTo(it)
                                     position = it
                                 }
                                 sliderPosition = null
                             },
                             modifier = seekModifier,
                             colors = seekColors,
-                            isPlaying = effectiveIsPlaying,
+                            isPlaying = isPlaying,
                         )
                     } else {
                         WavySlider(
-                            value = (sliderPosition ?: effectivePosition).toFloat(),
+                            value = (sliderPosition ?: position).toFloat(),
                             valueRange = 0f..(if (duration == C.TIME_UNSET) 0f else duration.toFloat()),
                             onValueChange = {
                                 sliderPosition = it.toLong()
                             },
                             onValueChangeFinished = {
                                 sliderPosition?.let {
-                                    if (isCasting) {
-                                        castHandler?.seekTo(it)
-                                        lastManualSeekTime = System.currentTimeMillis()
-                                    } else {
-                                        playerConnection.player.seekTo(it)
-                                    }
+                                    playerConnection.player.seekTo(it)
                                     position = it
                                 }
                                 sliderPosition = null
                             },
                             colors = seekColors,
                             modifier = seekModifier,
-                            isPlaying = effectiveIsPlaying,
+                            isPlaying = isPlaying,
                         )
                     }
                 }
 
                 SliderStyle.SLIM -> {
                     Slider(
-                        value = (sliderPosition ?: effectivePosition).toFloat(),
+                        value = (sliderPosition ?: position).toFloat(),
                         valueRange = 0f..(if (duration == C.TIME_UNSET) 0f else duration.toFloat()),
                         onValueChange = {
                             if (!isListenTogetherGuest) {
@@ -991,12 +929,7 @@ fun BottomSheetPlayer(
                         onValueChangeFinished = {
                             if (!isListenTogetherGuest) {
                                 sliderPosition?.let {
-                                    if (isCasting) {
-                                        castHandler?.seekTo(it)
-                                        lastManualSeekTime = System.currentTimeMillis()
-                                    } else {
-                                        playerConnection.player.seekTo(it)
-                                    }
+                                    playerConnection.player.seekTo(it)
                                     position = it
                                 }
                                 sliderPosition = null
@@ -1024,7 +957,7 @@ fun BottomSheetPlayer(
             remember {
                 {
                     val total = duration
-                    if (total > 0) ((sliderPosition ?: effectivePosition).toFloat() / total).coerceIn(0f, 1f) else 0f
+                    if (total > 0) ((sliderPosition ?: position).toFloat() / total).coerceIn(0f, 1f) else 0f
                 }
             }
         val radioCanSeek = !isListenTogetherGuest && !isLive
@@ -1034,12 +967,7 @@ fun BottomSheetPlayer(
         val radioSeek: (Float) -> Unit = { f ->
             if (duration > 0) {
                 val to = (f * duration).toLong()
-                if (isCasting) {
-                    castHandler?.seekTo(to)
-                    lastManualSeekTime = System.currentTimeMillis()
-                } else {
-                    playerConnection.player.seekTo(to)
-                }
+                playerConnection.player.seekTo(to)
                 position = to
             }
             sliderPosition = null
@@ -1051,9 +979,7 @@ fun BottomSheetPlayer(
                 null
             } else {
                 {
-                    if (isCasting) {
-                        if (castIsPlaying) castHandler?.pause() else castHandler?.play()
-                    } else if (playbackState == STATE_ENDED) {
+                    if (playbackState == STATE_ENDED) {
                         playerConnection.player.seekTo(0, 0)
                         playerConnection.player.playWhenReady = true
                     } else {
@@ -1407,7 +1333,7 @@ fun BottomSheetPlayer(
                         LiveBadge()
                     } else {
                         Text(
-                            text = makeTimeString(sliderPosition ?: effectivePosition),
+                            text = makeTimeString(sliderPosition ?: position),
                             style = MaterialTheme.typography.labelMedium,
                             color = TextBackgroundColor,
                             maxLines = 1,
@@ -1486,13 +1412,7 @@ fun BottomSheetPlayer(
                                             playerConnection.toggleMute()
                                             return@clickable
                                         }
-                                        if (isCasting) {
-                                            if (castIsPlaying) {
-                                                castHandler?.pause()
-                                            } else {
-                                                castHandler?.play()
-                                            }
-                                        } else if (playbackState == STATE_ENDED) {
+                                        if (playbackState == STATE_ENDED) {
                                             playerConnection.player.seekTo(0, 0)
                                             playerConnection.player.playWhenReady = true
                                         } else {
@@ -1510,7 +1430,7 @@ fun BottomSheetPlayer(
                                             STATE_ENDED
                                         ) {
                                             R.drawable.replay
-                                        } else if (effectiveIsPlaying) {
+                                        } else if (isPlaying) {
                                             R.drawable.pause
                                         } else {
                                             R.drawable.play
@@ -1580,8 +1500,8 @@ fun BottomSheetPlayer(
                     isLive = isLive,
                     isRtlLayout = isRtlLayout,
                     isListenTogetherGuest = isListenTogetherGuest,
-                    effectiveIsPlaying = effectiveIsPlaying,
-                    effectivePosition = effectivePosition,
+                    isPlaying = isPlaying,
+                    position = position,
                     sliderPosition = sliderPosition,
                     duration = duration,
                     playerSeeker = playerSeeker,
@@ -1688,7 +1608,7 @@ fun BottomSheetPlayer(
 
                     // Retro waveform progress card (times + seekable bars).
                     RetroWaveformCard(
-                        position = sliderPosition ?: effectivePosition,
+                        position = sliderPosition ?: position,
                         duration = duration,
                         isLive = isLive,
                         accent = MaterialTheme.colorScheme.primary,
@@ -1710,7 +1630,7 @@ fun BottomSheetPlayer(
                         Column {
                             Spacer(Modifier.height(CassetteSectionGap))
                             RetroTransportRow(
-                        isPlaying = effectiveIsPlaying,
+                        isPlaying = isPlaying,
                         shuffleOn = cassetteShuffle,
                         repeatMode = repeatMode,
                         accent = MaterialTheme.colorScheme.primary,
@@ -1754,9 +1674,9 @@ fun BottomSheetPlayer(
                         isLive = isLive,
                         nowPlayingFrom = ringQueueTitle ?: mediaMetadata?.album?.title,
                         isFavorite = ringIsFavorite,
-                        position = sliderPosition ?: effectivePosition,
+                        position = sliderPosition ?: position,
                         duration = duration,
-                        isPlaying = effectiveIsPlaying,
+                        isPlaying = isPlaying,
                         repeatMode = repeatMode,
                         shuffleOn = ringShuffle,
                         textColor = TextBackgroundColor,
@@ -1847,7 +1767,7 @@ fun BottomSheetPlayer(
                         ) {
                             VinylTurntable(
                                 thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                isPlaying = effectiveIsPlaying,
+                                isPlaying = isPlaying,
                                 onTurn = if (isListenTogetherGuest) null else { forward -> playerSeeker.seek(forward) },
                                 modifier = Modifier.fillMaxSize().padding(horizontal = PlayerHorizontalPadding),
                                 fallbackBrush = Brush.linearGradient(
@@ -1855,7 +1775,7 @@ fun BottomSheetPlayer(
                                 ),
                                 progress =
                                     if (duration > 0) {
-                                        ((sliderPosition ?: effectivePosition).toFloat() / duration).coerceIn(0f, 1f)
+                                        ((sliderPosition ?: position).toFloat() / duration).coerceIn(0f, 1f)
                                     } else {
                                         0f
                                     },
@@ -1915,10 +1835,10 @@ fun BottomSheetPlayer(
                                 .doubleTapToSeek(playerSeeker, isRtlLayout, enabled = !isListenTogetherGuest),
                         ) {
                             CassetteTape(
-                                isPlaying = effectiveIsPlaying,
+                                isPlaying = isPlaying,
                                 progress =
                                     if (duration > 0) {
-                                        ((sliderPosition ?: effectivePosition).toFloat() / duration).coerceIn(0f, 1f)
+                                        ((sliderPosition ?: position).toFloat() / duration).coerceIn(0f, 1f)
                                     } else {
                                         0f
                                     },
@@ -1985,7 +1905,7 @@ fun BottomSheetPlayer(
                                 .doubleTapToSeek(playerSeeker, isRtlLayout, enabled = !isListenTogetherGuest),
                         ) {
                             RadioDial(
-                                isPlaying = effectiveIsPlaying,
+                                isPlaying = isPlaying,
                                 progress = radioProgress,
                                 modifier = Modifier.padding(horizontal = PlayerHorizontalPadding, vertical = 8.dp),
                                 seed = MaterialTheme.colorScheme.primary,
@@ -2029,7 +1949,7 @@ fun BottomSheetPlayer(
                                     InlineLyricsView(
                                         mediaMetadata = mediaMetadata,
                                         showLyrics = showLyrics,
-                                        positionProvider = { effectivePosition },
+                                        positionProvider = { position },
                                         isFullScreen = isFullScreen,
                                     )
                                 } else {
@@ -2125,12 +2045,12 @@ fun BottomSheetPlayer(
                     RingLyricsCard(
                         lyricsText = overlayLyrics?.lyrics,
                         isLoading = overlayLyrics == null,
-                        position = sliderPosition ?: effectivePosition,
+                        position = sliderPosition ?: position,
                         textColor = TextBackgroundColor,
                         onClick = { showInlineLyrics = true },
                     )
                 }
-                // The same four controls as every other design, in the same place at the very bottom.
+                // The same three controls as every other design, in the same place at the very bottom.
                 Row(
                     horizontalArrangement = Arrangement.spacedBy(4.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -2148,12 +2068,6 @@ fun BottomSheetPlayer(
                         activeTint = BlazeThemeColor,
                         modifier = Modifier.weight(1f),
                         onClick = { queueSheetState.expandSoft() },
-                    )
-                    CastButton(
-                        modifier = Modifier.weight(1f),
-                        tintColor = TextBackgroundColor,
-                        label = stringResource(R.string.cast),
-                        activeTint = BlazeThemeColor,
                     )
                     PlayerBottomButton(
                         icon = R.drawable.bedtime,
@@ -2425,8 +2339,8 @@ private fun BoxScope.LandscapePlayer(
     isLive: Boolean,
     isRtlLayout: Boolean,
     isListenTogetherGuest: Boolean,
-    effectiveIsPlaying: Boolean,
-    effectivePosition: Long,
+    isPlaying: Boolean,
+    position: Long,
     sliderPosition: Long?,
     duration: Long,
     playerSeeker: PlayerSeeker,
@@ -2493,7 +2407,7 @@ private fun BoxScope.LandscapePlayer(
                             InlineLyricsView(
                                 mediaMetadata = mediaMetadata,
                                 showLyrics = showLyrics,
-                                positionProvider = { effectivePosition },
+                                positionProvider = { position },
                                 isFullScreen = isFullScreen,
                             )
                         } else {
@@ -2501,7 +2415,7 @@ private fun BoxScope.LandscapePlayer(
                             // turntable, the tape — not everything falling back to a square.
                             val landscapeProgress =
                                 if (duration > 0) {
-                                    ((sliderPosition ?: effectivePosition).toFloat() / duration).coerceIn(0f, 1f)
+                                    ((sliderPosition ?: position).toFloat() / duration).coerceIn(0f, 1f)
                                 } else {
                                     0f
                                 }
@@ -2540,7 +2454,7 @@ private fun BoxScope.LandscapePlayer(
                                                 } else {
                                                     Row(verticalAlignment = Alignment.CenterVertically) {
                                                         Text(
-                                                            text = makeTimeString(sliderPosition ?: effectivePosition),
+                                                            text = makeTimeString(sliderPosition ?: position),
                                                             style = MaterialTheme.typography.labelLarge,
                                                             fontWeight = FontWeight.SemiBold,
                                                             color = MaterialTheme.colorScheme.primary,
@@ -2574,7 +2488,7 @@ private fun BoxScope.LandscapePlayer(
                                     ) {
                                         VinylTurntable(
                                             thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                            isPlaying = effectiveIsPlaying,
+                                            isPlaying = isPlaying,
                                             onTurn =
                                                 if (isListenTogetherGuest) {
                                                     null
@@ -2606,7 +2520,7 @@ private fun BoxScope.LandscapePlayer(
                                             ),
                                     ) {
                                         CassetteTape(
-                                            isPlaying = effectiveIsPlaying,
+                                            isPlaying = isPlaying,
                                             progress = landscapeProgress,
                                             modifier = Modifier.fillMaxWidth(),
                                             accent = MaterialTheme.colorScheme.primary,
@@ -2629,7 +2543,7 @@ private fun BoxScope.LandscapePlayer(
                                             ),
                                     ) {
                                         RadioDial(
-                                            isPlaying = effectiveIsPlaying,
+                                            isPlaying = isPlaying,
                                             progress = radioProgress,
                                             seed = MaterialTheme.colorScheme.primary,
                                             thumbnailUrl = mediaMetadata?.thumbnailUrl,
@@ -2671,7 +2585,7 @@ private fun BoxScope.LandscapePlayer(
                         controlsContent(it)
                     }
 
-                    // Queue · Cast · Sleep timer · Lyrics, under this half's controls rather
+                    // Queue · Sleep timer · Lyrics, under this half's controls rather
                     // than across the whole screen, where they covered the artwork.
                     if (!isFullScreen && !showInlineLyrics) {
                         Spacer(Modifier.height(10.dp))
@@ -2701,12 +2615,6 @@ private fun BoxScope.LandscapePlayer(
                                     activeTint = BlazeThemeColor,
                                     modifier = Modifier.weight(1f),
                                     onClick = { queueSheetState.expandSoft() },
-                                )
-                                CastButton(
-                                    modifier = Modifier.weight(1f),
-                                    tintColor = textBackgroundColor,
-                                    label = stringResource(R.string.cast),
-                                    activeTint = BlazeThemeColor,
                                 )
                                 PlayerBottomButton(
                                     icon = R.drawable.bedtime,
@@ -3581,11 +3489,10 @@ private fun RetroTransportRow(
 }
 
 /**
- * Retro segmented bottom row: queue · cast · sleep timer · lyrics.
+ * Retro segmented bottom row: queue · sleep timer · lyrics.
  *
- * The same four controls, in the same order, as the bottom row of every other design, drawn
- * as a cream strip matching this design's other keys. Cast is left out where it is unavailable, as it is
- * elsewhere. Lyrics lights up while the lyrics page is open.
+ * The same three controls, in the same order, as the bottom row of every other design, drawn
+ * as a cream strip matching this design's other keys. Lyrics lights up while the lyrics page is open.
  */
 @Composable
 private fun RetroBottomRow(
@@ -3619,12 +3526,6 @@ private fun RetroBottomRow(
             activeTint = accent,
             modifier = key,
             onClick = onQueue,
-        )
-        CastButton(
-            modifier = key,
-            tintColor = RetroCream,
-            label = stringResource(R.string.cast),
-            activeTint = accent,
         )
         PlayerBottomButton(
             icon = R.drawable.bedtime,

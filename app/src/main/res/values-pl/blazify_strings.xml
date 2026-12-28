@@ -152,8 +152,6 @@
     <string name="swipe_song_to_remove">Przesuń, aby usunąć utwór z listy odtwarzania</string>
     <string name="auto_scroll">Ponowna synchronizacja</string>
     <string name="update_channel_name">Aktualizacje aplikacji</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Włącz przesyłanie dźwięku do Chromecasta i innych urządzeń obsługujących Cast</string>
     <string name="last_fm_send_likes">Wyślij polubienia/niepolubienia</string>
     <string name="last_fm_send_likes_description">Polub/niepolub piosenki w Last.fm, gdy są polubione/niepolubione w Blazify</string>
     <string name="logging_in">Logowanie…</string>
@@ -242,7 +240,6 @@
     <string name="error_file_read">Nie można odczytać pliku</string>
     <string name="error_file_open">Nie udało się otworzyć pliku: %1$s</string>
     <string name="import_error_title">Błąd importu</string>
-    <string name="casting_to">Wysyłanie do %s</string>
     <string name="progress_percent">Postęp %s%%</string>
     <string name="open">Otwórz</string>
     <string name="failed_to_create_image">Nie udało się utworzyć obrazu: %s</string>
@@ -1134,7 +1131,6 @@
     <string name="local_music_reason">Powód: %1$s</string>
     <string name="browse">Przeglądaj</string>
     <string name="clear_all">Wyczyść</string>
-    <string name="cast">Przesyłaj</string>
     <string name="beta_updates">Otrzymuj wersje beta</string>
     <string name="beta_updates_desc">Wypróbuj nowe wersje przed innymi. Wersje beta mogą mieć błędy; wyłącz, aby czekać na następną stabilną aktualizację.</string>
     <string name="sync_lyrics_title">Synchronizuj tekst</string>
@@ -1297,8 +1293,6 @@
     <string name="whats_new_core_look_and_feel_desc">Motyw, odtwarzacz, miniodtwarzacz, tekst i strona główna, z podglądem na żywo.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> odtwarza teledysk</string>
     <string name="whats_new_core_video_art_desc">Oryginalny teledysk utworu gra za odtwarzaczem, wyciszony i zsynchronizowany.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Przesyłaj</annotation> na telewizor</string>
-    <string name="whats_new_core_cast_desc">Wyślij muzykę z odtwarzacza na Chromecast lub Google TV.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Stare radio</annotation> odtwarza utwory</string>
     <string name="whats_new_radio_player_desc">Nowy wygląd odtwarzacza: okładka w okienku, wskazówka skali, która podąża za utworem, jedno pokrętło do odtwarzania i wstrzymywania, a drugie do głośności.</string>

@@ -13,7 +13,7 @@ class PlaybackErrorReportTest {
         errorCodeName = "IO_BAD_HTTP_STATUS",
         errorCode = 2004,
         timestampMs = 0L,
-        app = "9.13.3 (156) gms, universal",
+        app = "9.13.3 (156) foss, universal",
         android = "16 (API 36)",
         device = "Xiaomi Redmi Note 8",
         song = "Shape of You - Ed Sheeran (JGwWNGJdvx8)",

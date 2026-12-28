@@ -147,7 +147,7 @@ fun OnlineSearchScreen(
     val coroutineScope = rememberCoroutineScope()
 
     val haptic = LocalHapticFeedback.current
-    val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
+    val isPlaying by playerConnection.isPlaying.collectAsStateWithLifecycle()
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
     // Ahead of reading the suggestions below, so the ones for the old words are never drawn.
     remember { replacedQuery?.takeIf { it == query }?.also(viewModel::replaceQuery) }

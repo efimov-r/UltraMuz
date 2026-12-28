@@ -181,13 +181,12 @@ WebSocket и protobuf (`proto/listentogether.proto`; Java-код создаёт 
 
 ### Flavors
 
-| Flavor | Cast | Апдейтер | Для чего |
-|---|---|---|---|
-| `foss` (по умолчанию) | нет | есть | `Blazify.apk` на GitHub |
-| `gms` | есть | есть | `Blazify-gms.apk` |
-| `izzy` | нет | нет | F-Droid, IzzyOnDroid; воспроизводимая, без ключей Last.fm |
+| Flavor | Апдейтер | Для чего |
+|---|---|---|
+| `foss` (по умолчанию) | есть | основная сборка |
+| `izzy` | нет | F-Droid, IzzyOnDroid; воспроизводимая, без ключей Last.fm |
 
-Различия — в `app/src/{foss,gms,izzy}`: `CastOptionsProvider`, `CastConnectionHandler`, `CastButton`. Меняется интерфейс одного — менять во всех трёх.
+Код у обоих один, отличия — в `app/build.gradle.kts`. В `app/src/izzy` только manifest: он снимает разрешение на установку APK. Третий flavor автора, `gms`, удалён вместе с Google Cast ([decisions.md](decisions.md)).
 
 ### Параметры
 

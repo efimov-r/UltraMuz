@@ -765,9 +765,6 @@ class MusicService :
     private val recentlyFailedSongs = mutableSetOf<String>()
     private var failedSongsClearJob: Job? = null
 
-    var castConnectionHandler: CastConnectionHandler? = null
-        private set
-
     private val screenStateReceiver =
         object : BroadcastReceiver() {
             override fun onReceive(
@@ -1016,8 +1013,6 @@ class MusicService :
             else com.blazify.music.constants.AudioQuality.entries.find { it.name == value }
         } ?: com.blazify.music.constants.AudioQuality.AUTO
         playerVolume = MutableStateFlow((startupPrefs!![PlayerVolumeKey] ?: 1f).coerceIn(0f, 1f))
-
-        initializeCast()
 
         // Collecting this flow activates the internal map that updates lyricsProviders in LyricsHelper
         lyricsHelper.preferred.collectLatest(scope) {}
@@ -1885,9 +1880,7 @@ class MusicService :
                     scope.launch {
                         delay(300)
                         if (hasAudioFocus && wasPlayingBeforeAudioFocusLoss && !player.isPlaying) {
-                            if (castConnectionHandler?.isCasting?.value != true) {
-                                player.play()
-                            }
+                            player.play()
                             wasPlayingBeforeAudioFocusLoss = false
                         }
                         reentrantFocusGain = false
@@ -2094,9 +2087,7 @@ class MusicService :
                 movingOnItself = false
             }
             player.prepare()
-            if (castConnectionHandler?.isCasting?.value != true) {
-                player.play()
-            }
+            player.play()
             return
         }
 
@@ -3010,9 +3001,7 @@ class MusicService :
             pendingPlayNextIds.clear()
             player.setMediaItems(items)
             player.prepare()
-            if (castConnectionHandler?.isCasting?.value != true) {
-                player.play()
-            }
+            player.play()
             return
         }
 
@@ -3707,22 +3696,6 @@ class MusicService :
             scrobbleManager?.onSongStart(player.currentMetadata, duration = player.duration)
         }
 
-        // Skip if this change was triggered by Cast sync (to prevent loops)
-        if (castConnectionHandler?.isCasting?.value == true &&
-            castConnectionHandler?.isSyncingFromCast != true &&
-            mediaItem != null
-        ) {
-            val metadata = mediaItem.metadata
-            if (metadata != null) {
-                // Try to navigate to the item if it's already in Cast queue
-                // This avoids a full reload which causes the widget to refresh
-                val navigated = castConnectionHandler?.navigateToMediaIfInQueue(metadata.id) ?: false
-                if (!navigated) {
-                    castConnectionHandler?.loadMedia(metadata)
-                }
-            }
-        }
-
         if (reason != Player.MEDIA_ITEM_TRANSITION_REASON_REPEAT) {
             maybeLoadMore()
             // An album, a playlist or a list from the library has an end, and reaching it used to
@@ -3863,9 +3836,7 @@ class MusicService :
             if (cachedAutoplay && player.hasNextMediaItem()) {
                 player.seekToNextMediaItem()
                 player.prepare()
-                if (castConnectionHandler?.isCasting?.value != true) {
-                    player.play()
-                }
+                player.play()
             }
         }
 
@@ -3905,11 +3876,6 @@ class MusicService :
         // the car, where pause "did not hold".
         if (!playWhenReady && !pausingForFocus && reason == Player.PLAY_WHEN_READY_CHANGE_REASON_USER_REQUEST) {
             wasPlayingBeforeAudioFocusLoss = false
-        }
-        // Safety net: if local player tries to start while casting, immediately pause it
-        if (playWhenReady && castConnectionHandler?.isCasting?.value == true) {
-            player.pause()
-            return
         }
 
         // Pressing play on a song that is already buffering does not change the playback state,
@@ -4582,7 +4548,7 @@ class MusicService :
                             lastAudioFocusState == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT
                         if ((resume && !focusLost) || (wasPlayingBeforeAudioFocusLoss && hasAudioFocus)) {
                             delay(500) // Brief delay to allow renderer to be ready
-                            if (playerInitialized.value && castConnectionHandler?.isCasting?.value != true) {
+                            if (playerInitialized.value) {
                                 player.play()
                             }
                         }
@@ -4795,7 +4761,7 @@ class MusicService :
                 player.pause()
             }
         } else if (volume > 0 && !muted && pauseOnMute) {
-            if (wasPlayingBeforeVolumeMute && !player.isPlaying && castConnectionHandler?.isCasting?.value != true) {
+            if (wasPlayingBeforeVolumeMute && !player.isPlaying) {
                 wasPlayingBeforeVolumeMute = false
                 isPausedByVolumeMute = false
                 player.play()
@@ -6203,7 +6169,7 @@ class MusicService :
             appendLine(
                 "Speed ${player.playbackParameters.speed}, pitch ${player.playbackParameters.pitch}, " +
                     "skip silence ${player.skipSilenceEnabled}, offload ${player.trackSelectionParameters.audioOffloadPreferences.audioOffloadMode == androidx.media3.common.TrackSelectionParameters.AudioOffloadPreferences.AUDIO_OFFLOAD_MODE_ENABLED}, " +
-                    "crossfade $crossfadeEnabled, casting ${castConnectionHandler?.isCasting?.value == true}",
+                    "crossfade $crossfadeEnabled",
             )
             player.playerError?.let { append("Player error: ${it.errorCodeName}: ${it.message}") }
         }.trimEnd()
@@ -6241,7 +6207,6 @@ class MusicService :
             }
             audioModeChangedListener = null
         }
-        castConnectionHandler?.release()
         if (dataStore.get(PersistentQueueKey, true)) {
             saveQueueToDisk()
         }
@@ -6279,12 +6244,7 @@ class MusicService :
                 stopSelf()
                 return
             }
-            // Remote playback (Cast) is independent of the local ExoPlayer; ending the session
-            // is required or audio keeps playing on the Cast device.
             runCatching {
-                if (castConnectionHandler?.isCasting?.value == true) {
-                    castConnectionHandler?.disconnect()
-                }
                 player.stop()
                 ServiceCompat.stopForeground(this, ServiceCompat.STOP_FOREGROUND_REMOVE)
                 controllerFuture?.let { MediaController.releaseFuture(it) }
@@ -6311,7 +6271,7 @@ class MusicService :
             stopSelf()
             return
         }
-        if (!playbackWanted() && castConnectionHandler?.isCasting?.value != true) {
+        if (!playbackWanted()) {
             stopWhilePaused()
         }
     }
@@ -6761,42 +6721,6 @@ class MusicService :
     private fun stopWidgetUpdates() {
         widgetUpdateJob?.cancel()
         widgetUpdateJob = null
-    }
-
-    /**
-     * Get the stream URL for a given media ID.
-     * This is used for Google Cast to send the audio URL to Chromecast.
-     */
-    suspend fun getStreamUrl(mediaId: String): String? =
-        withContext(Dispatchers.IO) {
-            try {
-                val playbackData =
-                    YTPlayerUtils
-                        .playerResponseForPlayback(
-                            videoId = mediaId,
-                            audioQuality = audioQuality,
-                            connectivityManager = connectivityManager,
-                        ).getOrNull()
-                playbackData?.streamUrl
-            } catch (e: Exception) {
-                timber.log.Timber.e(e, "Failed to get stream URL for Cast")
-                null
-            }
-        }
-
-    /**
-     * Initialize Google Cast support
-     */
-    private fun initializeCast() {
-        if (dataStore.get(com.blazify.music.constants.EnableGoogleCastKey, true)) {
-            try {
-                castConnectionHandler = CastConnectionHandler(this, scope, this)
-                castConnectionHandler?.initialize()
-                timber.log.Timber.d("Google Cast initialized")
-            } catch (e: Exception) {
-                timber.log.Timber.e(e, "Failed to initialize Google Cast")
-            }
-        }
     }
 
     override fun onPositionDiscontinuity(

@@ -418,8 +418,6 @@
     <string name="varispeed_description">சுருதியை இயக்க வேகத்துடன் இணைக்கும், இதனால் டேப் போன்ற வேகக்கூட்டல் மற்றும் குறைப்பு விளைவுகள் கிடைக்கும்</string>
     <string name="audio_track_playback_params">ஹார்டுவேர் ஆடியோ செயலாக்கத்தைப் பயன்படுத்து</string>
     <string name="audio_track_playback_params_description">வேகம்/சுருதி மாற்றங்களுக்கு மென்பொருள் செயலாக்கத்திற்குப் பதிலாக Android இன் AudioTrack ஐப் பயன்படுத்தும். அதீத சுருதி மதிப்புகளுக்கு அதிக நம்பகமானது</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Chromecast மற்றும் பிற Cast வசதியுள்ள சாதனங்களுக்கு ஆடியோவை அனுப்பு</string>
     <string name="lyrics_romanize_as_main">ரோமனாக்கிய வரிகளை முதன்மையாகக் காட்டு</string>
     <string name="integrations">ஒருங்கிணைப்புகள்</string>
     <string name="username">பயனர்பெயர்</string>
@@ -537,7 +535,6 @@
     <string name="found_in_settings_content">அமைப்புகள் &gt; உள்ளடக்கம் இல் உள்ளது</string>
     <string name="your_daily_discover">உங்கள் தினசரி கண்டுபிடிப்பு</string>
     <string name="plays">முறை கேட்கப்பட்டது</string>
-    <string name="casting_to">%s க்கு அனுப்புகிறது</string>
     <string name="progress_percent">முன்னேற்றம் %s%%</string>
     <string name="open">திற</string>
     <string name="failed_to_create_image">படத்தை உருவாக்க முடியவில்லை: %s</string>
@@ -1115,7 +1112,6 @@
     <string name="local_music_reason">காரணம்: %1$s</string>
     <string name="browse">உலாவு</string>
     <string name="clear_all">அழி</string>
-    <string name="cast">Cast</string>
     <string name="beta_updates">பீட்டா புதுப்பிப்புகளைப் பெறு</string>
     <string name="beta_updates_desc">மற்றவர்களுக்கு முன் புதிய பதிப்புகளை முயற்சிக்கவும். பீட்டாக்களில் பிழைகள் இருக்கலாம்; அடுத்த நிலையான புதுப்பிப்புக்குக் காத்திருக்க இதை அணைக்கவும்.</string>
     <string name="sync_lyrics_title">பாடல் வரிகளை ஒத்திசை</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">தீம், பிளேயர், மினி-பிளேயர், பாடல் வரிகள் மற்றும் முகப்பு, நேரடி முன்னோட்டத்துடன்.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">வீடியோ ஆர்ட்</annotation> இசை வீடியோவை இயக்கும்</string>
     <string name="whats_new_core_video_art_desc">பாடலின் சொந்த வீடியோ பிளேயரின் பின்னால், ஒலியின்றி ஒத்திசைவுடன் ஓடும்.</string>
-    <string name="whats_new_core_cast_title">உங்கள் டிவிக்கு <annotation type="accent">Cast</annotation> செய்யுங்கள்</string>
-    <string name="whats_new_core_cast_desc">பிளேயரிலிருந்து Chromecast அல்லது Google TV க்கு இசையை அனுப்புங்கள்.</string>
     <string name="whats_new_import_title"><annotation type="accent">எந்த ஆப்பிலிருந்தும்</annotation> பிளேலிஸ்ட்களைக் கொண்டு வாருங்கள்</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer அல்லது Gaana இணைப்பை ஒட்டவும். Blazify ஆப்பைக் கண்டறிந்து ஒவ்வொரு பாடலையும் தேடி எடுக்கும்.</string>
     <string name="wrapped_msg_1_tease">நீங்கள் ஏமாற்றமடையவில்லை என்று உண்மையாக நம்புகிறேன்...</string>

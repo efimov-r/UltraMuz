@@ -274,7 +274,6 @@
     <string name="error_eq_apply_failed">이퀄라이저 프로필을 적용하지 못했습니다: %1$s</string>
     <string name="your_daily_discover">오늘의 발견</string>
     <string name="plays">회 재생</string>
-    <string name="casting_to">%s(으)로 전송 중</string>
     <string name="progress_percent">진행률 %s%%</string>
     <string name="failed_to_create_image">이미지를 생성하지 못했습니다: %s</string>
     <string name="error_playing">재생 오류</string>
@@ -299,8 +298,6 @@
     <string name="audio_offload_description">재생 시 하드웨어 오디오 오프로드 경로를 사용합니다. 이 기능을 끄면 배터리 소모가 늘어날 수 있지만, 재생이나 오디오 후처리 문제가 발생할 때 도움이 될 수 있습니다</string>
     <string name="audio_offload_disabled_by_crossfade">크로스페이드 기능이 활성화되어 사용할 수 없습니다</string>
     <string name="speed">재생 속도</string>
-    <string name="google_cast">구글 캐스트</string>
-    <string name="google_cast_description">크롬캐스트 및 기타 Cast 지원 기기로 오디오를 전송합니다</string>
     <string name="lyrics_romanize_as_main">로마자 표기를 기본 가사 위치에 표시</string>
     <string name="integrations">서비스 연동</string>
     <string name="varispeed">배리스피드 활성화</string>
@@ -1011,7 +1008,6 @@
     <string name="local_music_cannot_play">이 파일을 재생할 수 없습니다. 지원되지 않는 형식일 수 있습니다.</string>
     <string name="browse">둘러보기</string>
     <string name="clear_all">지우기</string>
-    <string name="cast">전송</string>
     <string name="beta_updates">베타 업데이트 받기</string>
     <string name="beta_updates_desc">새 버전을 가장 먼저 사용해 보세요. 베타 버전에는 버그가 있을 수 있으며, 끄면 다음 안정 버전을 기다립니다.</string>
     <string name="home_greeting_morning">좋은\n아침이에요 🌅</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">테마, 플레이어, 미니 플레이어, 가사, 홈을 실시간 미리보기로 바꿔 보세요.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">비디오 아트</annotation>가 뮤직비디오를 재생해요</string>
     <string name="whats_new_core_video_art_desc">노래의 공식 영상이 플레이어 뒤에서 음소거된 채 박자에 맞춰 재생돼요.</string>
-    <string name="whats_new_core_cast_title">TV로 <annotation type="accent">전송</annotation></string>
-    <string name="whats_new_core_cast_desc">플레이어에서 Chromecast나 Google TV로 음악을 보내세요.</string>
     <string name="player_design_radio">라디오</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">빈티지 라디오</annotation>로 노래를 들어요</string>
     <string name="whats_new_radio_player_desc">새 플레이어 디자인: 창 안에 커버가 보이고, 다이얼 바늘이 노래를 따라 움직여요. 노브 하나로 재생과 일시정지를, 다른 하나로 음량을 조절해요.</string>

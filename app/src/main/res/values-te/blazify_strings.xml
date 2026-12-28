@@ -423,8 +423,6 @@
     <string name="varispeed_description">పిచ్‌ను ప్లేబ్యాక్ వేగానికి లింక్ చేస్తుంది, దీనివల్ల టేప్ లాంటి వేగం పెరగడం, తగ్గడం ఎఫెక్ట్‌లు వస్తాయి</string>
     <string name="audio_track_playback_params">హార్డ్‌వేర్ ఆడియో ప్రాసెసింగ్ ఉపయోగించు</string>
     <string name="audio_track_playback_params_description">వేగం/పిచ్ మార్పులకు సాఫ్ట్‌వేర్ ప్రాసెసింగ్‌కు బదులుగా Android AudioTrack ఉపయోగించు. చాలా ఎక్కువ పిచ్ విలువలకు మరింత విశ్వసనీయం</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Chromecast మరియు ఇతర Cast పరికరాలకు ఆడియోను క్యాస్ట్ చేయి</string>
     <string name="lyrics_romanize_as_main">రోమనైజ్ చేసిన సాహిత్యాన్ని ప్రధానంగా చూపు</string>
     <string name="integrations">ఇంటిగ్రేషన్‌లు</string>
     <string name="username">యూజర్‌నేమ్</string>
@@ -542,7 +540,6 @@
     <string name="found_in_settings_content">సెట్టింగ్‌లు &gt; కంటెంట్‌లో ఉంది</string>
     <string name="your_daily_discover">మీ రోజువారీ ఆవిష్కరణ</string>
     <string name="plays">ప్లేలు</string>
-    <string name="casting_to">%sకి క్యాస్ట్ చేస్తోంది</string>
     <string name="progress_percent">పురోగతి %s%%</string>
     <string name="open">తెరువు</string>
     <string name="failed_to_create_image">చిత్రాన్ని సృష్టించడం విఫలమైంది: %s</string>
@@ -1119,7 +1116,6 @@
     <string name="local_music_reason">కారణం: %1$s</string>
     <string name="browse">బ్రౌజ్ చేయి</string>
     <string name="clear_all">క్లియర్ చేయి</string>
-    <string name="cast">క్యాస్ట్</string>
     <string name="beta_updates">బీటా అప్‌డేట్‌లు పొందండి</string>
     <string name="beta_updates_desc">అందరికంటే ముందే కొత్త వెర్షన్‌లను ప్రయత్నించండి. బీటాల్లో లోపాలు ఉండవచ్చు; తదుపరి స్థిరమైన అప్‌డేట్ కోసం వేచి ఉండాలంటే దీన్ని ఆఫ్ చేయండి.</string>
     <string name="sync_lyrics_title">సాహిత్యాన్ని సింక్ చేయండి</string>
@@ -1274,8 +1270,6 @@
     <string name="whats_new_core_look_and_feel_desc">థీమ్, ప్లేయర్, మినీ-ప్లేయర్, సాహిత్యం మరియు హోమ్, మార్చేటప్పుడే లైవ్ ప్రివ్యూతో.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">వీడియో ఆర్ట్</annotation> మ్యూజిక్ వీడియోను ప్లే చేస్తుంది</string>
     <string name="whats_new_core_video_art_desc">పాట సొంత వీడియో ప్లేయర్ వెనుక, మ్యూట్‌లో, పాటతో పాటే ప్లే అవుతుంది.</string>
-    <string name="whats_new_core_cast_title">మీ TVకి <annotation type="accent">క్యాస్ట్ చేయండి</annotation></string>
-    <string name="whats_new_core_cast_desc">ప్లేయర్ నుండి సంగీతాన్ని Chromecast లేదా Google TVకి పంపండి.</string>
     <string name="whats_new_import_title"><annotation type="accent">ఏ యాప్ నుండైనా</annotation> ప్లేలిస్ట్‌లు తెచ్చుకోండి</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer లేదా Gaana లింక్‌ను పేస్ట్ చేయండి. Blazify యాప్‌ను గుర్తించి ప్రతి పాటను కనుగొంటుంది.</string>
     <string name="wrapped_msg_1_tease">మీరు నిరాశ చెందరని నిజంగా ఆశిస్తున్నాను...</string>

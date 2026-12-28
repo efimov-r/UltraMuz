@@ -242,7 +242,7 @@ fun CommunityPlaylistCard(
     val dbPlaylist by database.playlistByBrowseId(item.playlist.id).collectAsStateWithLifecycle(initialValue = null)
     val isBookmarked = dbPlaylist?.playlist?.bookmarkedAt != null
 
-    val isPlaying = playerConnection?.isEffectivelyPlaying?.collectAsStateWithLifecycle()?.value == true
+    val isPlaying = playerConnection?.isPlaying?.collectAsStateWithLifecycle()?.value == true
     // The card knows only the first songs of the playlist, so looking the current one up in them
     // would bring Play back a few songs in: here the queue's name alone has to do.
     val isInPlayer = isListInPlayer(title = item.playlist.title, hasCurrentSong = true)
@@ -665,7 +665,7 @@ fun HomeScreen(
     val listenTogetherManager = LocalListenTogetherManager.current
     val isListenTogetherGuest = listenTogetherManager?.let { it.isInRoom && !it.isHost } ?: false
 
-    val isPlaying by playerConnection.isEffectivelyPlaying.collectAsStateWithLifecycle()
+    val isPlaying by playerConnection.isPlaying.collectAsStateWithLifecycle()
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
 
     val quickPicks by viewModel.quickPicks.collectAsStateWithLifecycle()

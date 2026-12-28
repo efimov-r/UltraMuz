@@ -201,7 +201,6 @@
     <string name="wrapped_playlist_title">Wrapped %s Anda</string>
     <string name="wrapped_create_playlist">Buat playlist</string>
     <string name="wrapped_playlist_saved">Playlist tersimpan</string>
-    <string name="casting_to">Casting ke %s</string>
     <string name="progress_percent">Progres %s%%</string>
     <string name="open">Buka</string>
     <string name="failed_to_create_image">Gagal membuat gambar: %s</string>
@@ -210,8 +209,6 @@
     <string name="error_playing">Kesalahan pemutaran</string>
     <string name="failed_to_parse_proxy">Gagal mengurai URL proksi</string>
     <string name="show_wrapped_card">Tampilkan kartu Wrapped</string>
-    <string name="google_cast">Google Cast</string>
-    <string name="google_cast_description">Kirim audio ke Chromecast dan perangkat berkemampuan Cast lainnya</string>
     <string name="last_fm_send_likes">Sinkronkan Loved dan Unloved</string>
     <string name="last_fm_send_likes_description">Love atau unlove lagu di Last.fm saat Anda menyukai atau tidak menyukai lagu di Blazify</string>
     <string name="logging_in">Sedang login…</string>
@@ -1011,7 +1008,6 @@
     <string name="local_music_cannot_play">File ini tidak dapat diputar. Formatnya mungkin tidak didukung.</string>
     <string name="browse">Jelajahi</string>
     <string name="clear_all">Hapus</string>
-    <string name="cast">Transmisi</string>
     <string name="beta_updates">Dapatkan pembaruan beta</string>
     <string name="beta_updates_desc">Coba versi baru lebih dulu daripada yang lain. Versi beta bisa memiliki bug; matikan untuk menunggu versi stabil berikutnya.</string>
     <string name="home_greeting_morning">Selamat\nPagi 🌅</string>
@@ -1270,8 +1266,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, pemutar, pemutar mini, lirik, dan Beranda, dengan pratinjau langsung saat Anda mengatur.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Sampul Video</annotation> memutar video musiknya</string>
     <string name="whats_new_core_video_art_desc">Video resmi lagu diputar di belakang pemutar, tanpa suara dan selaras dengan lagu.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Transmisikan</annotation> ke TV Anda</string>
-    <string name="whats_new_core_cast_desc">Kirim musik ke Chromecast atau Google TV dari pemutar.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Radio antik</annotation> memutar lagu Anda</string>
     <string name="whats_new_radio_player_desc">Desain pemutar baru: sampul di jendelanya, jarum penunjuk yang mengikuti lagu, satu kenop untuk memutar dan menjeda, satu lagi untuk volume.</string>

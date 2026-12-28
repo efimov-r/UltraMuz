@@ -31,7 +31,6 @@ data class ReleaseAsset(
     val downloadUrl: String,
     val size: Long,
     val architecture: String,
-    val variant: String, // "foss" or "gms"
     /** The same file elsewhere, tried in order if [downloadUrl] fails. */
     val mirrors: List<String> = emptyList(),
 ) {
@@ -167,15 +166,6 @@ object Updater {
             .maxWithOrNull { a, b -> compareVersions(a.tagName, b.tagName) }
 
     /**
-     * Get the current app's architecture and variant
-     */
-    private fun getCurrentAppVariant(): Pair<String, String> {
-        val architecture = BuildConfig.ARCHITECTURE
-        val variant = if (BuildConfig.CAST_AVAILABLE) "gms" else "foss"
-        return architecture to variant
-    }
-
-    /**
      * Read the downloadable builds off a release.
      *
      * This used to insist on a handful of exact filenames inherited from the
@@ -202,10 +192,6 @@ object Updater {
             // so anybody who took it by mistake would never be told about a
             // release again.
             if ("-izzy" in lower) continue
-            val variant = when {
-                "google-cast" in lower || "-gms" in lower -> "gms"
-                else -> "foss"
-            }
             val arch = ARCHITECTURES.firstOrNull { it in lower } ?: "universal"
 
             assets.add(
@@ -217,7 +203,6 @@ object Updater {
                         .orEmpty(),
                     size = asset.optLong("size", 0L),
                     architecture = arch,
-                    variant = variant,
                 ),
             )
         }
@@ -230,18 +215,14 @@ object Updater {
     /**
      * The build to offer somebody, out of whatever a release happens to carry.
      *
-     * Preferring an exact match on architecture and variant, then the universal
-     * build, then simply the first one there — a release with a single APK on it
-     * is the common case and should not need to match anything to be offered.
+     * Preferring an exact match on architecture, then the universal build, then
+     * simply the first one there — a release with a single APK on it is the
+     * common case and should not need to match anything to be offered.
      */
-    fun pickAsset(assets: List<ReleaseAsset>): ReleaseAsset? {
-        if (assets.isEmpty()) return null
-        val (arch, variant) = getCurrentAppVariant()
-        return assets.firstOrNull { it.architecture == arch && it.variant == variant }
-            ?: assets.firstOrNull { it.architecture == "universal" && it.variant == variant }
-            ?: assets.firstOrNull { it.variant == variant }
-            ?: assets.first()
-    }
+    fun pickAsset(assets: List<ReleaseAsset>): ReleaseAsset? =
+        assets.firstOrNull { it.architecture == BuildConfig.ARCHITECTURE }
+            ?: assets.firstOrNull { it.architecture == "universal" }
+            ?: assets.firstOrNull()
 
     private fun parseRelease(json: JSONObject): ReleaseInfo {
         val tag = json.getString("tag_name")
@@ -307,15 +288,10 @@ object Updater {
         }
 
     /**
-     * Get the download URL for the correct app variant
+     * Get the download URL for this app's architecture
      */
-    fun getDownloadUrlForCurrentVariant(releaseInfo: ReleaseInfo): String? {
-        val (currentArch, currentVariant) = getCurrentAppVariant()
-
-        return releaseInfo.assets
-            .find { it.architecture == currentArch && it.variant == currentVariant }
-            ?.downloadUrl
-    }
+    fun getDownloadUrl(releaseInfo: ReleaseInfo): String? =
+        releaseInfo.assets.find { it.architecture == BuildConfig.ARCHITECTURE }?.downloadUrl
 
     /**
      * Check if update is needed (respects 2-hour cache)

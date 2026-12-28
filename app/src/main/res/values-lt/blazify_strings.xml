@@ -114,8 +114,6 @@
     <string name="update_channel_desc">Pranešimai apie naujas versijas</string>
     <string name="audio_offload">Įjungti perkėlimą</string>
     <string name="audio_offload_description">Naudoti kitą garso atkūrimo metodą. Išjungiant šį nustatymą gali padidėti baterijos sąnaudos, tačiau gali būti naudinga, jei patiriate problemų su garso atkūrimu arba garso apdorojimu</string>
-    <string name="google_cast">„Google Cast”</string>
-    <string name="google_cast_description">Įjungti garso perdavimą „Chromecast” ir kitiems perdavimą palaikantiems įrenginiams</string>
     <string name="integrations">Integracijos</string>
     <string name="views">Peržiūros</string>
     <string name="likes">Mėgiami</string>
@@ -572,7 +570,6 @@
     <string name="found_in_settings_content">Rasite: Nustatymai &gt; Turinys</string>
     <string name="your_daily_discover">Jūsų dienos atradimai</string>
     <string name="plays">grojimai</string>
-    <string name="casting_to">Perduodama į %s</string>
     <string name="error_age_restricted">Šiai dainai taikomas amžiaus apribojimas, o Blazify kol kas negali groti tokių dainų.</string>
     <string name="error_job_cancelled">Vaizdo įrašo negalima atkurti. Bandykite dar kartą arba pereikite prie kitos dainos.</string>
     <string name="error_episode_save">Nepavyko išsaugoti epizodo</string>
@@ -1133,7 +1130,6 @@
     <string name="local_music_reason">Priežastis: %1$s</string>
     <string name="browse">Naršyti</string>
     <string name="clear_all">Išvalyti</string>
-    <string name="cast">Perduoti</string>
     <string name="beta_updates">Gauti beta atnaujinimus</string>
     <string name="beta_updates_desc">Išbandykite naujas versijas anksčiau už kitus. Beta versijose gali būti klaidų; išjunkite, kad lauktumėte kito stabilaus atnaujinimo.</string>
     <string name="sync_lyrics_title">Sinchronizuoti dainos žodžius</string>
@@ -1288,8 +1284,6 @@
     <string name="whats_new_core_look_and_feel_desc">Tema, grotuvas, mini grotuvas, dainos žodžiai ir pradžios ekranas su tiesiogine peržiūra.</string>
     <string name="whats_new_core_video_art_title"><annotation type="accent">Video Art</annotation> rodo muzikinį klipą</string>
     <string name="whats_new_core_video_art_desc">Dainos klipas rodomas už grotuvo, be garso ir sinchroniškai.</string>
-    <string name="whats_new_core_cast_title"><annotation type="accent">Perduokite</annotation> į televizorių</string>
-    <string name="whats_new_core_cast_desc">Siųskite muziką į Chromecast ar Google TV tiesiai iš grotuvo.</string>
     <string name="whats_new_import_title">Perkelkite grojaraščius iš <annotation type="accent">bet kurios programėlės</annotation></string>
     <string name="whats_new_import_desc">Įklijuokite nuorodą iš Spotify, Apple Music, YouTube Music, JioSaavn, Deezer arba Gaana. Blazify atpažįsta programėlę ir suranda kiekvieną dainą.</string>
     <string name="wrapped_msg_1_tease">Labai tikiuosi, kad nenusivylėte...</string>

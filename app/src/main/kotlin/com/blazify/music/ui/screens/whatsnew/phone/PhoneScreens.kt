@@ -209,11 +209,11 @@ internal fun DrawScope.navBar(p: Ph) =
 internal const val PLAYER_MORE_X = 131f
 internal const val PLAYER_ACTIONS_Y = 201.5f
 internal const val PLAYER_ROW_Y = 293.9f
-internal val PLAYER_ROW_X = floatArrayOf(23.75f, 57.8f, 91.9f, 126.25f)
+internal val PLAYER_ROW_X = floatArrayOf(29.4f, 75f, 120.6f)
 
 /**
  * The Classic player as Blazify draws it: Now Playing over the playlist, the cover, the song
- * with like, colours and more, the seek bar, the controls, and Queue, Cast, Sleep timer and
+ * with like, colours and more, the seek bar, the controls, and Queue, Sleep timer and
  * Lyrics along the bottom. [video] fades the song's video in behind it, as Video Art does.
  */
 internal fun DrawScope.player(
@@ -250,7 +250,7 @@ internal fun DrawScope.player(
     icon(a.next, 102.8f, 263.4f, 8.5f, words, u)
     icon(a.repeat, 126.25f, 263.4f, 8f, words, u)
 
-    listOf(a.queue to a.queueLabel, a.cast to a.castLabel, a.moon to a.sleepTimer, a.lyrics to a.lyricsLabel)
+    listOf(a.queue to a.queueLabel, a.moon to a.sleepTimer, a.lyrics to a.lyricsLabel)
         .forEachIndexed { i, (button, label) ->
             icon(button, PLAYER_ROW_X[i], PLAYER_ROW_Y, 7f, words, u)
             centredText(m, label, PLAYER_ROW_X[i], 303.7f, 4.6f, words, u, bold = false)

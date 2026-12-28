@@ -103,7 +103,6 @@ import com.blazify.music.constants.MiniPlayerDesignKey
 import com.blazify.music.db.entities.ArtistEntity
 import com.blazify.music.listentogether.ListenTogetherManager
 import com.blazify.music.models.MediaMetadata
-import com.blazify.music.playback.CastConnectionHandler
 import com.blazify.music.playback.PlayerConnection
 import com.blazify.music.ui.screens.settings.DarkMode
 import com.blazify.music.ui.utils.resize
@@ -220,17 +219,6 @@ private fun NewMiniPlayer(
     val isOnAir = mediaMetadata?.id in liveBroadcasts
     val canSkipNext by playerConnection.canSkipNext.collectAsStateWithLifecycle()
     val canSkipPrevious by playerConnection.canSkipPrevious.collectAsStateWithLifecycle()
-
-    // Cast state - safely access castConnectionHandler to prevent crashes during service lifecycle changes
-    val castHandler =
-        remember(playerConnection) {
-            try {
-                playerConnection.service.castConnectionHandler
-            } catch (e: Exception) {
-                null
-            }
-        }
-    val isCasting by castHandler?.isCasting?.collectAsStateWithLifecycle() ?: remember { mutableStateOf(false) }
 
     // Swipe settings
     val swipeSensitivity by rememberPreference(SwipeSensitivityKey, 0.73f)
@@ -471,8 +459,6 @@ private fun NewMiniPlayer(
                 NewMiniPlayerPlayButton(
                     progressState = progressState,
                     playbackState = playbackState,
-                    isCasting = isCasting,
-                    castHandler = castHandler,
                     playerConnection = playerConnection,
                     mediaMetadata = mediaMetadata,
                     primaryColor = primaryColor,
@@ -491,17 +477,6 @@ private fun NewMiniPlayer(
                 )
 
                 Spacer(modifier = Modifier.width(12.dp))
-
-                // Cast indicator
-                if (isCasting) {
-                    Icon(
-                        painter = painterResource(R.drawable.cast_connected),
-                        contentDescription = "Casting",
-                        tint = primaryColor,
-                        modifier = Modifier.size(20.dp),
-                    )
-                    Spacer(modifier = Modifier.width(12.dp))
-                }
 
                 // The buttons this design shows, or the ones chosen for it in Look & Feel.
                 mediaMetadata?.let { metadata ->
@@ -529,8 +504,6 @@ private fun NewMiniPlayer(
 private fun NewMiniPlayerPlayButton(
     progressState: ProgressState,
     playbackState: Int,
-    isCasting: Boolean,
-    castHandler: CastConnectionHandler?,
     playerConnection: PlayerConnection,
     mediaMetadata: MediaMetadata?,
     primaryColor: Color,
@@ -538,8 +511,6 @@ private fun NewMiniPlayerPlayButton(
     listenTogetherManager: ListenTogetherManager?,
 ) {
     val isPlaying by playerConnection.isPlaying.collectAsState()
-    val castIsPlaying by castHandler?.castIsPlaying?.collectAsState() ?: remember { mutableStateOf(false) }
-    val effectiveIsPlaying = if (isCasting) castIsPlaying else isPlaying
     val isListenTogetherGuest = listenTogetherManager?.let { it.isInRoom && !it.isHost } ?: false
     val isMuted by playerConnection.isMuted.collectAsStateWithLifecycle()
 
@@ -596,9 +567,7 @@ private fun NewMiniPlayerPlayButton(
                             playerConnection.toggleMute()
                             return@clickable
                         }
-                        if (isCasting) {
-                            if (castIsPlaying) castHandler?.pause() else castHandler?.play()
-                        } else if (playbackState == Player.STATE_ENDED) {
+                        if (playbackState == Player.STATE_ENDED) {
                             playerConnection.player.seekTo(0, 0)
                             playerConnection.player.playWhenReady = true
                         } else {
@@ -621,7 +590,7 @@ private fun NewMiniPlayerPlayButton(
 
             // Overlay for paused state or muted (guest)
             if (isListenTogetherGuest && isMuted ||
-                (!isListenTogetherGuest && (!effectiveIsPlaying || playbackState == Player.STATE_ENDED))
+                (!isListenTogetherGuest && (!isPlaying || playbackState == Player.STATE_ENDED))
             ) {
                 Box(
                     modifier =
@@ -742,16 +711,6 @@ private fun LegacyMiniPlayer(
     val canSkipNext by playerConnection.canSkipNext.collectAsStateWithLifecycle()
     val canSkipPrevious by playerConnection.canSkipPrevious.collectAsStateWithLifecycle()
     val miniActions = rememberMiniPlayerActions(MiniPlayerDesign.FLAT)
-
-    val castHandler =
-        remember(playerConnection) {
-            try {
-                playerConnection.service.castConnectionHandler
-            } catch (e: Exception) {
-                null
-            }
-        }
-    val isCasting by castHandler?.isCasting?.collectAsStateWithLifecycle() ?: remember { mutableStateOf(false) }
 
     val swipeSensitivity by rememberPreference(SwipeSensitivityKey, 0.73f)
     val swipeThumbnailPref by rememberPreference(SwipeThumbnailKey, true)
@@ -914,7 +873,7 @@ private fun LegacyMiniPlayer(
             }
 
             // The flat bar's buttons, or the ones chosen for it; its own play button stays,
-            // as it also handles casting and Blaze Together.
+            // as it also handles Blaze Together.
             mediaMetadata?.let { metadata ->
                 MiniPlayerActionRow(
                     actions = miniActions,
@@ -933,8 +892,6 @@ private fun LegacyMiniPlayer(
                     flatPlayButton = {
                         LegacyPlayPauseButton(
                             playbackState = playbackState,
-                            isCasting = isCasting,
-                            castHandler = castHandler,
                             playerConnection = playerConnection,
                             listenTogetherManager = listenTogetherManager,
                         )
@@ -950,14 +907,10 @@ private fun LegacyMiniPlayer(
 @Composable
 internal fun LegacyPlayPauseButton(
     playbackState: Int,
-    isCasting: Boolean,
-    castHandler: CastConnectionHandler?,
     playerConnection: PlayerConnection,
     listenTogetherManager: ListenTogetherManager?,
 ) {
     val isPlaying by playerConnection.isPlaying.collectAsState()
-    val castIsPlaying by castHandler?.castIsPlaying?.collectAsState() ?: remember { mutableStateOf(false) }
-    val effectiveIsPlaying = if (isCasting) castIsPlaying else isPlaying
     val isListenTogetherGuest = listenTogetherManager?.let { it.isInRoom && !it.isHost } ?: false
     val isMuted by playerConnection.isMuted.collectAsStateWithLifecycle()
 
@@ -967,9 +920,7 @@ internal fun LegacyPlayPauseButton(
                 playerConnection.toggleMute()
                 return@IconButton
             }
-            if (isCasting) {
-                if (castIsPlaying) castHandler?.pause() else castHandler?.play()
-            } else if (playbackState == Player.STATE_ENDED) {
+            if (playbackState == Player.STATE_ENDED) {
                 playerConnection.player.seekTo(0, 0)
                 playerConnection.player.playWhenReady = true
             } else {
@@ -983,7 +934,7 @@ internal fun LegacyPlayPauseButton(
                     when {
                         isListenTogetherGuest -> if (isMuted) R.drawable.volume_off else R.drawable.volume_up
                         playbackState == Player.STATE_ENDED -> R.drawable.replay
-                        effectiveIsPlaying -> R.drawable.pause
+                        isPlaying -> R.drawable.pause
                         else -> R.drawable.play
                     },
                 ),

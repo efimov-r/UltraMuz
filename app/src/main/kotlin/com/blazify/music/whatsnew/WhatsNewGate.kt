@@ -59,8 +59,7 @@ object WhatsNewGate {
                             Updater.compareVersions(release.version, stored) > 0
                         }
                     notNewerThanApp && unseen
-                }.map { release -> release.copy(entries = release.entries.filter { it.available() }) }
-                .filter { it.entries.isNotEmpty() }
+                }.filter { it.entries.isNotEmpty() }
 
         // Either way this version now counts as seen, so a bug-fix release with nothing to show
         // still moves the stored version forward.

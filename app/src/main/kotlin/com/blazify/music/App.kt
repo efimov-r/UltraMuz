@@ -12,7 +12,6 @@ import android.app.Application
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.content.Context
-import android.os.Build
 import android.widget.Toast
 import coil3.ImageLoader
 import coil3.PlatformContext
@@ -427,7 +426,7 @@ class App :
             .Builder(this)
             .apply {
                 crossfade(true)
-                allowHardware(Build.VERSION.SDK_INT >= Build.VERSION_CODES.P)
+                allowHardware(true)
                 // Every cover, while it loads and when there is none: the logo in black and white.
                 placeholder { ArtPlaceholderDrawable(this@App).asImage() }
                 error { ArtPlaceholderDrawable(this@App).asImage() }

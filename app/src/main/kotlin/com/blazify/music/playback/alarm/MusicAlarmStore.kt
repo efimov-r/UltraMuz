@@ -1,7 +1,6 @@
 package com.blazify.music.playback.alarm
 
 import android.content.Context
-import android.os.Build
 import com.blazify.music.constants.AlarmEnabledKey
 import com.blazify.music.constants.AlarmEntriesKey
 import com.blazify.music.constants.AlarmHourKey
@@ -165,10 +164,6 @@ object MusicAlarmStore {
     }
 
     private fun alarmPrefsContext(context: Context): Context {
-        return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
-            context.createDeviceProtectedStorageContext()
-        } else {
-            context
-        }
+        return context.createDeviceProtectedStorageContext()
     }
 }

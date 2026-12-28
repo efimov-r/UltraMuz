@@ -5,7 +5,7 @@
 ## Стек
 
 - **Язык и сборка:** Kotlin 2.3.21, AGP 9.2.1, KSP 2.3.6, Gradle 9.4.1, JDK 21 (нужен локально).
-- **Android:** compileSdk 37, targetSdk 36, minSdk 26; `applicationId` — `io.github.efimov_r.ultramuz` (debug: `.debug`), `namespace` и пакеты — `com.blazify.music`, их не переименовываем.
+- **Android:** compileSdk 37, targetSdk 36, minSdk 29 (в остальных модулях 26); `applicationId` — `io.github.efimov_r.ultramuz` (debug: `.debug`), `namespace` и пакеты — `com.blazify.music`, их не переименовываем.
 - **Библиотеки:** Compose 1.11.2, Material 3, Media3 1.10.1, Room 2.8.4, Hilt 2.59.2, Ktor 3.5.0 на OkHttp, Coil 3, DataStore, protobuf-javalite, Timber.
 - **Тесты:** JUnit 4, Robolectric.
 

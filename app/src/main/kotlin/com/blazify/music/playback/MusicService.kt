@@ -2571,7 +2571,7 @@ class MusicService :
     /** Every song that plays without a connection: saved whole, downloaded, or the listener's own files. */
     private suspend fun songsOnPhone(): List<Song> {
         val ids = (playerCache.keys + downloadCache.keys).filterNot { LocalMusic.isLocal(it) }
-        // A few hundred at a time: Android 8's database takes at most 999 values in one query.
+        // A few hundred at a time: Android 10's database takes at most 999 values in one query.
         val saved =
             ids.chunked(500).flatMap { database.getSongsByIds(it) }.filter { song ->
                 val length =
@@ -6196,15 +6196,11 @@ class MusicService :
         stopOnFailure: Boolean = true,
     ): Boolean =
         try {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                startForeground(
-                    NOTIFICATION_ID,
-                    notification,
-                    ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK,
-                )
-            } else {
-                startForeground(NOTIFICATION_ID, notification)
-            }
+            startForeground(
+                NOTIFICATION_ID,
+                notification,
+                ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK,
+            )
             true
         } catch (e: ForegroundServiceStartNotAllowedException) {
             Timber.tag(TAG).w(e, deniedMessage)
@@ -6418,14 +6414,14 @@ class MusicService :
         flags: Int,
         startId: Int,
     ): Int {
-        // On Android O+, every startForegroundService() call requires
+        // Every startForegroundService() call requires
         // Service.startForeground() to be called within a short timeout.
         // Some OEMs (e.g. MIUI) strictly enforce this even when the
         // service is already in the foreground, so promote here, unless Media3 is handling the
         // notification being swiped away: promoting that intent put the dismissed controls back.
         val isNotificationDismissal =
             intent?.getBooleanExtra(MediaNotification.NOTIFICATION_DISMISSED_EVENT_KEY, false) == true
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !isNotificationDismissal) {
+        if (!isNotificationDismissal) {
             if (!ensureForegroundWithLatestNotificationOrStop()) {
                 return START_NOT_STICKY
             }

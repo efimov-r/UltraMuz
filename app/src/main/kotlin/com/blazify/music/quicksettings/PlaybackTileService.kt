@@ -7,7 +7,6 @@ package com.blazify.music.quicksettings
 
 import android.content.ComponentName
 import android.graphics.drawable.Icon
-import android.os.Build
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
 import androidx.core.content.ContextCompat
@@ -102,10 +101,8 @@ class PlaybackTileService : TileService() {
         tile.state = if (playing) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
         tile.icon = Icon.createWithResource(this, if (playing) R.drawable.pause else R.drawable.play)
         tile.label = getString(R.string.qs_tile_playback)
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            tile.subtitle = current?.mediaMetadata?.title?.toString()
-                ?: getString(R.string.qs_tile_nothing_playing)
-        }
+        tile.subtitle = current?.mediaMetadata?.title?.toString()
+            ?: getString(R.string.qs_tile_nothing_playing)
         tile.updateTile()
     }
 }

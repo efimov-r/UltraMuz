@@ -43,7 +43,7 @@ Every change is in the [commit history](https://github.com/efimov-r/UltraMuz/com
 
 ## Install
 
-There are no releases yet, so for now you build the app yourself. It runs on **Android 8.0** or newer.
+There are no releases yet, so for now you build the app yourself. It runs on **Android 10** or newer.
 
 You need JDK 21 and the Android SDK, with its path in `local.properties` as `sdk.dir`.
 

@@ -69,7 +69,7 @@ constructor(
     suspend fun all(): List<SavedSong> =
         withContext(Dispatchers.IO) {
             val ids = (playerCache.keys + downloadCache.keys).filterNot { LocalMusic.isLocal(it) }
-            // A few hundred at a time: Android 8's database takes at most 999 values in one query.
+            // A few hundred at a time: Android 10's database takes at most 999 values in one query.
             val saved =
                 ids.chunked(500).flatMap { database.getSongsByIds(it) }.mapNotNull { song ->
                     val id = song.id

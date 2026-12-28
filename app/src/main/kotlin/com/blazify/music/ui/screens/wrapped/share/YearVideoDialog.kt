@@ -10,7 +10,6 @@ import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
-import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore
 import android.widget.Toast
@@ -384,11 +383,9 @@ private fun Done(
         Spacer(Modifier.height(16.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
             Pill(stringResource(R.string.year_video_share), primary = true, modifier = Modifier.weight(1f)) { shareVideo(context, s.file) }
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                Pill(stringResource(R.string.year_video_save), primary = false, modifier = Modifier.weight(1f)) {
-                    val ok = runCatching { saveVideo(context, s.file) }.isSuccess
-                    Toast.makeText(context, if (ok) R.string.year_video_saved else R.string.year_video_failed, Toast.LENGTH_SHORT).show()
-                }
+            Pill(stringResource(R.string.year_video_save), primary = false, modifier = Modifier.weight(1f)) {
+                val ok = runCatching { saveVideo(context, s.file) }.isSuccess
+                Toast.makeText(context, if (ok) R.string.year_video_saved else R.string.year_video_failed, Toast.LENGTH_SHORT).show()
             }
         }
         Spacer(Modifier.height(6.dp))

@@ -166,7 +166,7 @@ android {
 
     defaultConfig {
         applicationId = applicationIdOverride ?: baseApplicationId
-        minSdk = 26
+        minSdk = 29
         targetSdk = 36
         // This app's own numbers. The code went on from Blazify's 166: Android refuses to install a
         // lower one over what is already on the phone.

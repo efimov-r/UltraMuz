@@ -13,7 +13,6 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.graphics.BitmapFactory
-import android.os.Build
 import android.os.Bundle
 import android.view.View
 import android.widget.RemoteViews
@@ -126,11 +125,7 @@ class MusicRecognizerWidgetReceiver : AppWidgetProvider() {
         val serviceIntent = Intent(context, MusicRecognizerWidgetService::class.java).apply {
             action = MusicRecognizerWidgetService.ACTION_START_RECOGNITION
         }
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            context.startForegroundService(serviceIntent)
-        } else {
-            context.startService(serviceIntent)
-        }
+        context.startForegroundService(serviceIntent)
     }
 
     // ─── Widget update ────────────────────────────────────────────────────────

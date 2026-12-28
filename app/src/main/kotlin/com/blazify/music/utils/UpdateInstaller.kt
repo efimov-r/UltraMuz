@@ -11,11 +11,8 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
-import android.os.Build
-import android.os.Environment
 import android.provider.MediaStore
 import android.provider.Settings
-import androidx.core.content.FileProvider
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import timber.log.Timber
@@ -285,66 +282,50 @@ object UpdateInstaller {
         val abandon: () -> Unit,
     )
 
-    private fun openDownloadsSink(context: Context, displayName: String): Sink =
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            val resolver = context.contentResolver
-            val uri = resolver.insert(
-                MediaStore.Downloads.EXTERNAL_CONTENT_URI,
-                ContentValues().apply {
-                    put(MediaStore.Downloads.DISPLAY_NAME, displayName)
-                    put(MediaStore.Downloads.MIME_TYPE, APK_MIME)
-                    put(MediaStore.Downloads.IS_PENDING, 1)
-                },
-            ) ?: error("The Downloads folder would not accept the file")
+    private fun openDownloadsSink(context: Context, displayName: String): Sink {
+        val resolver = context.contentResolver
+        val uri = resolver.insert(
+            MediaStore.Downloads.EXTERNAL_CONTENT_URI,
+            ContentValues().apply {
+                put(MediaStore.Downloads.DISPLAY_NAME, displayName)
+                put(MediaStore.Downloads.MIME_TYPE, APK_MIME)
+                put(MediaStore.Downloads.IS_PENDING, 1)
+            },
+        ) ?: error("The Downloads folder would not accept the file")
 
-            Sink(
-                uri = uri,
-                stream = resolver.openOutputStream(uri) ?: error("Could not write to Downloads"),
-                publish = {
-                    // The name can be held by an entry whose file is gone (deleted by
-                    // something that did not tell the media store), and Android then
-                    // refuses it. Take the next free "Blazify (1).apk" rather than
-                    // throw away a finished download over its name.
-                    val base = displayName.substringBeforeLast('.')
-                    val ext = displayName.substringAfterLast('.', "")
-                    val names = sequenceOf(displayName) +
-                        (1..20).asSequence().map { "$base ($it)" + if (ext.isEmpty()) "" else ".$ext" }
-                    names.firstOrNull { name ->
-                        runCatching {
-                            resolver.update(
-                                uri,
-                                ContentValues().apply {
-                                    put(MediaStore.Downloads.DISPLAY_NAME, name)
-                                    put(MediaStore.Downloads.IS_PENDING, 0)
-                                },
-                                null,
-                                null,
-                            )
-                        }.onFailure { Timber.tag(TAG).w("Downloads would not take the name $name: ${it.message}") }
-                            .isSuccess
-                    } ?: error("The Downloads folder would not take the file under any name")
-                    // Android may still pick its own free name; report the one it kept.
+        return Sink(
+            uri = uri,
+            stream = resolver.openOutputStream(uri) ?: error("Could not write to Downloads"),
+            publish = {
+                // The name can be held by an entry whose file is gone (deleted by
+                // something that did not tell the media store), and Android then
+                // refuses it. Take the next free "Blazify (1).apk" rather than
+                // throw away a finished download over its name.
+                val base = displayName.substringBeforeLast('.')
+                val ext = displayName.substringAfterLast('.', "")
+                val names = sequenceOf(displayName) +
+                    (1..20).asSequence().map { "$base ($it)" + if (ext.isEmpty()) "" else ".$ext" }
+                names.firstOrNull { name ->
                     runCatching {
-                        resolver.query(uri, arrayOf(MediaStore.Downloads.DISPLAY_NAME), null, null, null)
-                            ?.use { c -> if (c.moveToFirst()) c.getString(0) else null }
-                    }.getOrNull() ?: displayName
-                },
-                abandon = { runCatching { resolver.delete(uri, null, null) } },
-            )
-        } else {
-            @Suppress("DEPRECATION")
-            val dir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
-            dir.mkdirs()
-            val file = File(dir, displayName)
-            Sink(
-                uri = FileProvider.getUriForFile(
-                    context,
-                    "${context.packageName}.FileProvider",
-                    file,
-                ),
-                stream = file.outputStream(),
-                publish = { displayName },
-                abandon = { file.delete() },
-            )
-        }
+                        resolver.update(
+                            uri,
+                            ContentValues().apply {
+                                put(MediaStore.Downloads.DISPLAY_NAME, name)
+                                put(MediaStore.Downloads.IS_PENDING, 0)
+                            },
+                            null,
+                            null,
+                        )
+                    }.onFailure { Timber.tag(TAG).w("Downloads would not take the name $name: ${it.message}") }
+                        .isSuccess
+                } ?: error("The Downloads folder would not take the file under any name")
+                // Android may still pick its own free name; report the one it kept.
+                runCatching {
+                    resolver.query(uri, arrayOf(MediaStore.Downloads.DISPLAY_NAME), null, null, null)
+                        ?.use { c -> if (c.moveToFirst()) c.getString(0) else null }
+                }.getOrNull() ?: displayName
+            },
+            abandon = { runCatching { resolver.delete(uri, null, null) } },
+        )
+    }
 }

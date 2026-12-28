@@ -13,7 +13,6 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.RectF
 import android.net.Uri
-import android.os.Build
 import android.widget.Toast
 import android.widget.VideoView
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -1298,16 +1297,14 @@ private fun Done(
             Button(onClick = { shareVideo(context, file) }, shape = RoundedCornerShape(28.dp), modifier = Modifier.weight(1f).height(52.dp)) {
                 Text(stringResource(R.string.year_video_share), fontWeight = FontWeight.Bold)
             }
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                OutlinedButton(
-                    onClick = {
-                        val ok = runCatching { saveVideo(context, file) }.isSuccess
-                        Toast.makeText(context, if (ok) R.string.year_video_saved else R.string.year_video_failed, Toast.LENGTH_SHORT).show()
-                    },
-                    shape = RoundedCornerShape(28.dp),
-                    modifier = Modifier.weight(1f).height(52.dp),
-                ) { Text(stringResource(R.string.year_video_save), fontWeight = FontWeight.Bold) }
-            }
+            OutlinedButton(
+                onClick = {
+                    val ok = runCatching { saveVideo(context, file) }.isSuccess
+                    Toast.makeText(context, if (ok) R.string.year_video_saved else R.string.year_video_failed, Toast.LENGTH_SHORT).show()
+                },
+                shape = RoundedCornerShape(28.dp),
+                modifier = Modifier.weight(1f).height(52.dp),
+            ) { Text(stringResource(R.string.year_video_save), fontWeight = FontWeight.Bold) }
         }
         Spacer(Modifier.height(4.dp))
         TextButton(onClick = onAnother) { Text(stringResource(R.string.year_video_another), color = cs.onSurfaceVariant) }

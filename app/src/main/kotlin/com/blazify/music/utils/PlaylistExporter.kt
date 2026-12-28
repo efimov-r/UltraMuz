@@ -3,7 +3,6 @@ package com.blazify.music.utils
 import android.content.ContentValues
 import android.content.Context
 import android.net.Uri
-import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore
 import androidx.core.content.FileProvider
@@ -203,40 +202,34 @@ fun saveToPublicDocuments(
     subdirectory: String = "UltraMuzExports",
 ): Result<Uri> {
     return try {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            val resolver = context.contentResolver
-            val relativePath = Environment.DIRECTORY_DOCUMENTS + "/" + subdirectory
+        val resolver = context.contentResolver
+        val relativePath = Environment.DIRECTORY_DOCUMENTS + "/" + subdirectory
 
-            val values =
-                ContentValues().apply {
-                    put(MediaStore.MediaColumns.DISPLAY_NAME, source.name)
-                    put(MediaStore.MediaColumns.MIME_TYPE, mimeType)
-                    put(MediaStore.MediaColumns.RELATIVE_PATH, relativePath)
-                    put(MediaStore.MediaColumns.IS_PENDING, 1)
-                }
+        val values =
+            ContentValues().apply {
+                put(MediaStore.MediaColumns.DISPLAY_NAME, source.name)
+                put(MediaStore.MediaColumns.MIME_TYPE, mimeType)
+                put(MediaStore.MediaColumns.RELATIVE_PATH, relativePath)
+                put(MediaStore.MediaColumns.IS_PENDING, 1)
+            }
 
-            // Use the primary external volume for generic files
-            val collection = MediaStore.Files.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
-            val destUri =
-                resolver.insert(collection, values)
-                    ?: return Result.failure(IOException("Failed to create destination in MediaStore"))
+        // Use the primary external volume for generic files
+        val collection = MediaStore.Files.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
+        val destUri =
+            resolver.insert(collection, values)
+                ?: return Result.failure(IOException("Failed to create destination in MediaStore"))
 
-            resolver.openOutputStream(destUri)?.use { out ->
-                source.inputStream().use { input ->
-                    input.copyTo(out)
-                }
-            } ?: return Result.failure(IOException("Failed to open output stream for MediaStore uri"))
+        resolver.openOutputStream(destUri)?.use { out ->
+            source.inputStream().use { input ->
+                input.copyTo(out)
+            }
+        } ?: return Result.failure(IOException("Failed to open output stream for MediaStore uri"))
 
-            // Mark as not pending so it becomes visible
-            val complete = ContentValues().apply { put(MediaStore.MediaColumns.IS_PENDING, 0) }
-            resolver.update(destUri, complete, null, null)
+        // Mark as not pending so it becomes visible
+        val complete = ContentValues().apply { put(MediaStore.MediaColumns.IS_PENDING, 0) }
+        resolver.update(destUri, complete, null, null)
 
-            Result.success(destUri)
-        } else {
-            // Best-effort fallback: keep the file in app-scoped Documents and return a sharable uri
-            // Older Android versions would require WRITE_EXTERNAL_STORAGE for true public Documents
-            Result.success(getExportFileUri(context, source))
-        }
+        Result.success(destUri)
     } catch (e: Exception) {
         Result.failure(e)
     }

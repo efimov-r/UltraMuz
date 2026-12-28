@@ -38,7 +38,7 @@
 - **Своя обложка плейлиста:** `LocalPlaylistScreen.kt` узнаёт её по адресу `content://<id>`. Старый id тоже оставлен: такие адреса приходят в копии из Blazify, самой картинки в ней нет (по коду).
 - **Версия:** своя, с 0.1.0 (2026-12-28). «Что нового» остаётся и считает по `BLAZIFY_VERSION` ([decisions.md](decisions.md)).
 - **Имя:** `resValue("string", "app_name", …)` там же, два места (обычное и debug), и `res/values/app_name.xml`.
-- **Android 10+:** `minSdk` 29 в `app`. В модулях можно оставить 26, `innertube/` ради этого не трогать. Из manifest уходит `WRITE_EXTERNAL_STORAGE`.
+- **Android 10+:** сделано 2026-12-28, `minSdk` 29 в `app`, в модулях остался 26. `WRITE_EXTERNAL_STORAGE` в manifest больше нет, файлы в общие папки пишутся только через MediaStore ([decisions.md](decisions.md)).
 - **Ярлыки на значке приложения:** `res/xml/shortcuts.xml` в `src/main` и `src/debug`, в них id записан строкой ([gotchas.md](gotchas.md)).
 - **Адреса автора:** таблица ниже. Полный список даёт поиск `rajendra` по `app/src/main`: им находятся и GitHub, и сайт автора.
 - Интерфейс, базу и остальное — на усмотрение пользователя, согласие автора не нужно.

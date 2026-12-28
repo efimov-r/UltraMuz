@@ -321,11 +321,6 @@
             android:exported="false" />
 
         <receiver
-            android:name=".playback.alarm.MusicAlarmReceiver"
-            android:enabled="true"
-            android:exported="false" />
-
-        <receiver
             android:name=".playback.alarm.MusicAlarmRescheduleReceiver"
             android:enabled="true"
             android:exported="true">

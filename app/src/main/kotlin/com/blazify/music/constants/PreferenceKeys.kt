@@ -72,7 +72,6 @@ val SwipeToSongKey = booleanPreferencesKey("SwipeToSong")
 val SwipeToRemoveSongKey = booleanPreferencesKey("SwipeToRemoveSong")
 val UseNewPlayerDesignKey = booleanPreferencesKey("useNewPlayerDesign")
 val PlayerDesignKey = stringPreferencesKey("playerDesign")
-val UseNewMiniPlayerDesignKey = booleanPreferencesKey("useNewMiniPlayerDesign")
 val MiniPlayerDesignKey = stringPreferencesKey("miniPlayerDesign")
 val FestivalTouchesKey = booleanPreferencesKey("festivalTouches")
 val HidePlayerThumbnailKey = booleanPreferencesKey("hidePlayerThumbnail")
@@ -87,12 +86,6 @@ val SeekAmountSecondsKey = intPreferencesKey("seekAmountSeconds")
 val PauseOnMute = booleanPreferencesKey("pauseOnMute")
 val ResumeOnBluetoothConnectKey = booleanPreferencesKey("resumeOnBluetoothConnect")
 val KeepScreenOn = booleanPreferencesKey("keepScreenOn")
-val AlarmEnabledKey = booleanPreferencesKey("alarmEnabled")
-val AlarmHourKey = intPreferencesKey("alarmHour")
-val AlarmMinuteKey = intPreferencesKey("alarmMinute")
-val AlarmPlaylistIdKey = stringPreferencesKey("alarmPlaylistId")
-val AlarmRandomSongKey = booleanPreferencesKey("alarmRandomSong")
-val AlarmNextTriggerAtKey = longPreferencesKey("alarmNextTriggerAt")
 val AlarmEntriesKey = stringPreferencesKey("alarmEntries")
 
 enum class SliderStyle {
@@ -206,9 +199,6 @@ val EnableSongCacheKey = booleanPreferencesKey("enableSongCache")
 
 val PauseListenHistoryKey = booleanPreferencesKey("pauseListenHistory")
 
-// Set once the made-up artists saved before names were read properly (", ", " & ") are removed.
-val NonArtistsRemovedKey = booleanPreferencesKey("nonArtistsRemoved")
-
 // The covers chosen for each Search > Browse tile, and when they were chosen (see BrowseArt).
 val BrowseArtKey = stringPreferencesKey("browseCovers")
 val BrowseArtSavedAtKey = longPreferencesKey("browseCoversSavedAt")
@@ -313,9 +303,7 @@ val PlaylistViewTypeKey = stringPreferencesKey("playlistViewType")
 
 val PlaylistEditLockKey = booleanPreferencesKey("playlistEditLock")
 val QuickPicksKey = stringPreferencesKey("discover")
-val PreferredLyricsProviderKey = stringPreferencesKey("lyricsProvider")
 val LyricsProviderOrderKey = stringPreferencesKey("lyricsProviderOrder")
-val SimpMusicMigrationDoneKey = booleanPreferencesKey("simpMusicMigrationDone")
 val ShowWrappedCardKey = booleanPreferencesKey("show_wrapped_card")
 // The Wrapped year that has been opened, so each new Wrapped gets its own card.
 val WrappedSeenYearKey = intPreferencesKey("wrapped_seen_year")
@@ -472,14 +460,6 @@ enum class QuickPicks {
     LAST_LISTEN,
 }
 
-enum class PreferredLyricsProvider {
-    LRCLIB,
-    KUGOU,
-    BETTER_LYRICS,
-    PAXSENIX,
-    LYRICSPLUS
-}
-
 enum class PlayerButtonsStyle {
     DEFAULT,
     PRIMARY,
@@ -497,9 +477,6 @@ val HistoryDuration = floatPreferencesKey("historyDuration")
 
 val PlayerButtonsStyleKey = stringPreferencesKey("player_buttons_style")
 val PlayerBackgroundStyleKey = stringPreferencesKey("playerBackgroundStyle")
-// Ninth cleanup: refetch with Paxsenix (Apple Music) as the primary source.
-val LyricsCacheCleanupV9Key = booleanPreferencesKey("lyricsCacheCleanupV9")
-val LyricsCacheCleanupV10Key = booleanPreferencesKey("lyricsCacheCleanupV10")
 val LyricsTextPositionKey = stringPreferencesKey("lyricsTextPosition")
 val LyricsClickKey = booleanPreferencesKey("lyricsClick")
 val HideStatusBarOnFullscreenKey = booleanPreferencesKey("hideStatusBarOnFullscreen")

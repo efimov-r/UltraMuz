@@ -164,22 +164,17 @@ import com.blazify.music.constants.UpdateRemindedVersionKey
 import com.blazify.music.utils.UpdatePrompt
 import com.blazify.music.constants.ListenTogetherInTopBarKey
 import com.blazify.music.constants.ListenTogetherUsernameKey
-import com.blazify.music.constants.LyricsProviderOrderKey
 import com.blazify.music.constants.MiniPlayerBottomSpacing
 import com.blazify.music.constants.MiniPlayerHeight
 import com.blazify.music.constants.NavigationBarAnimationSpec
 import com.blazify.music.constants.NavigationBarHeight
-import com.blazify.music.constants.PreferredLyricsProvider
-import com.blazify.music.constants.PreferredLyricsProviderKey
 import com.blazify.music.constants.PureBlackKey
 import com.blazify.music.constants.SYSTEM_DEFAULT
 import com.blazify.music.constants.SelectedThemeColorKey
-import com.blazify.music.constants.SimpMusicMigrationDoneKey
 import com.blazify.music.constants.SlimNavBarHeight
 import com.blazify.music.constants.SlimNavBarKey
 import com.blazify.music.constants.StopMusicOnTaskClearKey
 import com.blazify.music.constants.UpdateNotificationsEnabledKey
-import com.blazify.music.constants.UseNewMiniPlayerDesignKey
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.extensions.toEnum
 import com.blazify.music.lyrics.LyricsProviderRegistry
@@ -531,37 +526,7 @@ class MainActivity : ComponentActivity() {
                 }
         }
 
-        // Defer migration and version tracking to avoid blocking first frame
-        lifecycleScope.launch(Dispatchers.IO) {
-            val preferences = dataStore.data.first()
-            val currentVersion = BuildConfig.VERSION_NAME
-
-            // SimpMusic Removal Migration
-            if (preferences[SimpMusicMigrationDoneKey] != true) {
-                safeDataStoreEdit { settings ->
-                    val currentOrder = settings[LyricsProviderOrderKey] ?: ""
-                    if (currentOrder.contains("SimpMusic")) {
-                        val orderList =
-                            currentOrder
-                                .split(",")
-                                .map { it.trim() }
-                                .filter { it.isNotBlank() && it != "SimpMusic" }
-                                .toMutableList()
-                        if (orderList.isEmpty()) {
-                            settings[LyricsProviderOrderKey] = ""
-                        } else {
-                            settings[LyricsProviderOrderKey] = orderList.joinToString(",")
-                        }
-                    }
-                    if (settings[PreferredLyricsProviderKey] == "SIMPMUSIC") {
-                        settings[PreferredLyricsProviderKey] = PreferredLyricsProvider.LRCLIB.name
-                    }
-                    settings[SimpMusicMigrationDoneKey] = true
-                    settings[LastSeenVersionKey] = currentVersion
-                }
-            }
-        }
-
+        // Defer version tracking to avoid blocking first frame
         lifecycleScope.launch(Dispatchers.IO) {
             safeDataStoreEdit { settings ->
                 settings[LastSeenVersionKey] = BuildConfig.VERSION_NAME
@@ -945,7 +910,6 @@ class MainActivity : ComponentActivity() {
                     navigationItems.mapIndexed { i, s -> s.route to i }.toMap()
                 }
                 val (slimNav) = rememberPreference(SlimNavBarKey, defaultValue = false)
-                val (useNewMiniPlayerDesign) = rememberPreference(UseNewMiniPlayerDesignKey, defaultValue = true)
                 val (defaultOpenTabInt) = rememberPreference(DefaultOpenTabKey, defaultValue = NavigationTab.HOME.name)
                 val defaultOpenTab = remember(defaultOpenTabInt) {
                     try {
@@ -1017,7 +981,7 @@ class MainActivity : ComponentActivity() {
                         collapsedBound =
                             bottomInset +
                                 (if (!showRail && shouldShowNavigationBar) navPadding else 0.dp) +
-                                (if (useNewMiniPlayerDesign) MiniPlayerBottomSpacing else 0.dp) +
+                                MiniPlayerBottomSpacing +
                                 MiniPlayerHeight,
                         expandedBound = maxHeight,
                     )
@@ -1035,11 +999,10 @@ class MainActivity : ComponentActivity() {
                         playerBottomSheetState.isDismissed,
                         showRail,
                         navPadding,
-                        useNewMiniPlayerDesign,
                     ) {
                         // Has to match the player sheet's collapsedBound exactly,
                         // or the last row of every list ends up under the mini
-                        // player. It was short by the spacing the new design
+                        // player. It was short by the spacing the mini player
                         // leaves beneath itself, and used the full navigation
                         // bar height where the sheet uses the slim one — so the
                         // two disagreed in both directions at once.
@@ -1048,8 +1011,7 @@ class MainActivity : ComponentActivity() {
                             bottom += navPadding
                         }
                         if (!playerBottomSheetState.isDismissed) {
-                            bottom += MiniPlayerHeight
-                            if (useNewMiniPlayerDesign) bottom += MiniPlayerBottomSpacing
+                            bottom += MiniPlayerHeight + MiniPlayerBottomSpacing
                         }
                         windowsInsets
                             .only(WindowInsetsSides.Horizontal + WindowInsetsSides.Top)
@@ -1546,13 +1508,7 @@ class MainActivity : ComponentActivity() {
                                                 .graphicsLayer {
                                                     val progress = playerBottomSheetState.progress
                                                     alpha =
-                                                        if (progress > 0f ||
-                                                            (useNewMiniPlayerDesign && !shouldShowNavigationBar)
-                                                        ) {
-                                                            0f
-                                                        } else {
-                                                            1f
-                                                        }
+                                                        if (progress > 0f || !shouldShowNavigationBar) 0f else 1f
                                                 }.background(baseBg),
                                     )
                                 }
@@ -1577,7 +1533,7 @@ class MainActivity : ComponentActivity() {
                                             .graphicsLayer {
                                                 val progress = playerBottomSheetState.progress
                                                 alpha =
-                                                    if (progress > 0f || (useNewMiniPlayerDesign && !shouldShowNavigationBar)) 0f else 1f
+                                                    if (progress > 0f || !shouldShowNavigationBar) 0f else 1f
                                             }.background(baseBg),
                                 )
                             }

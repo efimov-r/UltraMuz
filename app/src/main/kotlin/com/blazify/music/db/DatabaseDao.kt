@@ -730,9 +730,6 @@ interface DatabaseDao {
     @Query("SELECT * FROM lyrics WHERE id = :id")
     fun lyrics(id: String?): Flow<LyricsEntity?>
 
-    @Query("DELETE FROM lyrics")
-    fun clearAllLyrics()
-
     // ---- Music that lives on the phone ----------------------------------
     // A scan has to know what it already knows about, refresh rows for files
     // that were retagged, and drop rows for files that are gone.
@@ -1673,19 +1670,6 @@ interface DatabaseDao {
     @Transaction
     @Query("SELECT * FROM artist WHERE name = :name")
     fun artistByName(name: String): ArtistEntity?
-
-    // Artists the app made up an id for ("LA..." or none at all), as opposed to YouTube's own.
-    @Query("SELECT * FROM artist WHERE id LIKE 'LA%' OR id = ''")
-    fun artistsWithMadeUpIds(): List<ArtistEntity>
-
-    @Query("DELETE FROM song_artist_map WHERE artistId IN (:ids)")
-    fun deleteSongArtistMaps(ids: List<String>)
-
-    @Query("DELETE FROM album_artist_map WHERE artistId IN (:ids)")
-    fun deleteAlbumArtistMaps(ids: List<String>)
-
-    @Query("DELETE FROM artist WHERE id IN (:ids)")
-    fun deleteArtistsByIds(ids: List<String>)
 
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     fun insert(song: SongEntity): Long

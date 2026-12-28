@@ -104,7 +104,6 @@ import com.blazify.music.constants.NavBarStyleKey
 import com.blazify.music.constants.ShowHomeGreetingKey
 import com.blazify.music.constants.ShowHomeSearchBarKey
 import com.blazify.music.constants.SlimNavBarKey
-import com.blazify.music.constants.UseNewMiniPlayerDesignKey
 import com.blazify.music.ui.player.MiniPlayerDesign
 import com.blazify.music.ui.theme.BlazeThemeColor
 import com.blazify.music.ui.theme.DefaultThemeColor
@@ -673,14 +672,7 @@ internal fun ThemePhonePreview(
     }
     // Reflect the chosen mini-player design + background in the preview.
     val (miniDesignId) = rememberPreference(MiniPlayerDesignKey, defaultValue = "")
-    val (useNewMini) = rememberPreference(UseNewMiniPlayerDesignKey, defaultValue = true)
-    val miniDesign = remember(miniDesignId, useNewMini) {
-        if (miniDesignId.isBlank()) {
-            if (useNewMini) MiniPlayerDesign.MODERN else MiniPlayerDesign.FLAT
-        } else {
-            MiniPlayerDesign.fromId(miniDesignId)
-        }
-    }
+    val miniDesign = remember(miniDesignId) { MiniPlayerDesign.fromId(miniDesignId) }
     val (miniBgStyle) = rememberEnumPreference(MiniPlayerBackgroundStyleKey, MiniPlayerBackgroundStyle.GRADIENT)
     // Reflect the home-layout settings too, so the preview updates when they change.
     val (defaultTab) = rememberEnumPreference(DefaultOpenTabKey, NavigationTab.HOME)

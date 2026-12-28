@@ -90,7 +90,6 @@ import com.blazify.music.constants.SquigglySliderKey
 import com.blazify.music.constants.ShowHomeGreetingKey
 import com.blazify.music.constants.ShowHomeSearchBarKey
 import com.blazify.music.constants.SlimNavBarKey
-import com.blazify.music.constants.UseNewMiniPlayerDesignKey
 import com.blazify.music.models.MediaMetadata
 import com.blazify.music.ui.component.EnumDialog
 import com.blazify.music.ui.component.Material3SettingsGroup
@@ -144,15 +143,7 @@ fun LookAndFeelScreen(
     // ── Mini-player state ──
     val (miniPlayerDesignId, onMiniPlayerDesignChange) =
         rememberPreference(MiniPlayerDesignKey, defaultValue = "")
-    val (useNewMiniPlayerDesign) = rememberPreference(UseNewMiniPlayerDesignKey, defaultValue = true)
-    val selectedMiniPlayerDesign =
-        remember(miniPlayerDesignId, useNewMiniPlayerDesign) {
-            if (miniPlayerDesignId.isBlank()) {
-                if (useNewMiniPlayerDesign) MiniPlayerDesign.MODERN else MiniPlayerDesign.FLAT
-            } else {
-                MiniPlayerDesign.fromId(miniPlayerDesignId)
-            }
-        }
+    val selectedMiniPlayerDesign = remember(miniPlayerDesignId) { MiniPlayerDesign.fromId(miniPlayerDesignId) }
 
     // ── Player state ──
     val (playerDesignId) = rememberPreference(PlayerDesignKey, PlayerDesign.CLASSIC.id)

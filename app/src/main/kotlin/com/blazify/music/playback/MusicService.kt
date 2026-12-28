@@ -41,7 +41,6 @@ import android.os.SystemClock
 import android.widget.Toast
 import androidx.core.app.NotificationCompat
 import androidx.datastore.preferences.core.Preferences
-import androidx.datastore.preferences.core.edit
 import androidx.core.app.ServiceCompat
 import androidx.core.content.getSystemService
 import androidx.core.net.toUri
@@ -181,8 +180,6 @@ import com.blazify.music.constants.ShuffleModeKey
 import com.blazify.music.constants.ShufflePlaylistFirstKey
 import com.blazify.music.constants.SimilarContent
 import com.blazify.music.constants.SkipSilenceInstantKey
-import com.blazify.music.constants.LyricsCacheCleanupV9Key
-import com.blazify.music.constants.LyricsCacheCleanupV10Key
 import com.blazify.music.constants.SponsorBlockCategoriesKey
 import com.blazify.music.constants.SponsorBlockEnabledKey
 import com.blazify.music.utils.SponsorBlock
@@ -1155,29 +1152,6 @@ class MusicService :
         currentSong.debounce(1000).collect(scope) { song ->
             updateNotification()
             updateWidgetUI(player.isPlaying)
-        }
-
-        // One-time cleanup: an earlier build preloaded lyrics before the song
-        // duration was known, letting fuzzy providers cache WRONG lyrics in the
-        // DB. Wipe the lyrics cache once so everything refetches correctly.
-        scope.launch {
-            val cleaned = dataStore.data.map { it[LyricsCacheCleanupV9Key] ?: false }.first()
-            if (!cleaned) {
-                database.query { clearAllLyrics() }
-                dataStore.edit { it[LyricsCacheCleanupV9Key] = true }
-            }
-        }
-
-        // One-time cleanup V10: a bad earlier build stripped the timestamps out of
-        // many trusted SYNCED lyrics (over-eager "drift" detection), leaving good
-        // songs stuck on a blind plain-text estimate. Wipe once so they refetch and
-        // get their real synced timelines back.
-        scope.launch {
-            val cleaned = dataStore.data.map { it[LyricsCacheCleanupV10Key] ?: false }.first()
-            if (!cleaned) {
-                database.query { clearAllLyrics() }
-                dataStore.edit { it[LyricsCacheCleanupV10Key] = true }
-            }
         }
 
         // Warm the Better Lyrics JWT (solves the Turnstile challenge once in the

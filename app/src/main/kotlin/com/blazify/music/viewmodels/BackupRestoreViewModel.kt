@@ -197,9 +197,10 @@ class BackupRestoreViewModel @Inject constructor(
                     // Read current database version dynamically — this matches whatever Room
                     // annotation says, even when the schema version changes in future builds.
                     currentDbVersion = database.openHelper.writableDatabase.version
-                    if (backupDbVersion > currentDbVersion) {
+                    if (backupDbVersion > currentDbVersion || backupDbVersion < InternalDatabase.OLDEST_VERSION) {
                         Timber.tag("RESTORE").w(
-                            "Backup DB version $backupDbVersion > current $currentDbVersion, incompatible"
+                            "Backup DB version $backupDbVersion, current $currentDbVersion, " +
+                                "oldest ${InternalDatabase.OLDEST_VERSION}, incompatible"
                         )
                         kotlinx.coroutines.withContext(Dispatchers.Main) {
                             Toast.makeText(context, R.string.restore_database_incompatible, Toast.LENGTH_LONG).show()

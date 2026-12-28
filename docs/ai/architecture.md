@@ -123,7 +123,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 - **Таблицы (19):** Song, Artist, Album, Playlist; связи SongArtistMap, SongAlbumMap, AlbumArtistMap, PlaylistSongMap, RelatedSongMap; Format, Lyrics, Event, PlayCount, SearchHistory, SetVideoId, RecognitionHistory, SpeedDialItem, Podcast, LocalTagOverride.
 - **Views (3):** SortedSongArtistMap, SortedSongAlbumMap, PlaylistSongMapPreview.
 - **Обёртка `MusicDatabase`** делегирует методы DAO. `query { }` и `transaction { }` выполняются асинхронно, ошибку пишут в лог и дальше не передают. Нужен результат или ошибка — `withTransaction`.
-- **Миграции:** в основном AutoMigration, ручные — `MIGRATION_1_2`, `21_24`, `22_24`, `24_25`. Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.
+- **Миграции:** сейчас ни одной, UltraMuz начался с версии 40, миграции автора 1→40 удалены ([decisions.md](decisions.md)). Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.
 - Включён `fallbackToDestructiveMigration()` — см. [gotchas.md](gotchas.md).
 
 ## Настройки
@@ -148,7 +148,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 **Восстановление:**
 
 1. `previewBackup()` достаёт cookie из файла, `fetchAccountInfoFromBackup()` спрашивает по нему аккаунт у YouTube для окна подтверждения.
-2. Версия базы из копии сравнивается с текущей: новее — отказ, старее — после перезапуска сработают миграции.
+2. Проверяется версия базы из копии: новее текущей или старше `InternalDatabase.OLDEST_VERSION` (40) — отказ, прежние данные остаются. Между ними — после перезапуска сработают миграции.
 3. Сервис плеера останавливается, база и настройки заменяются целиком, без слияния. Сохранённая очередь удаляется, приложение перезапускается.
 
 - **Осторожно:** cookie YouTube лежит в файле открытым текстом, это доступ к аккаунту. Чужим не передавать, к issue не прикладывать.

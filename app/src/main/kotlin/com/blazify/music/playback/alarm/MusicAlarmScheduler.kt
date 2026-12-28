@@ -41,7 +41,6 @@ object MusicAlarmScheduler {
     fun cancel(context: Context, alarmId: String) {
         val alarmManager = context.getSystemService(AlarmManager::class.java) ?: return
         alarmManager.cancel(alarmPendingIntent(context, alarmId))
-        alarmManager.cancel(legacyAlarmPendingIntent(context, alarmId))
     }
 
     private fun alarmPendingIntent(
@@ -71,19 +70,6 @@ object MusicAlarmScheduler {
         intent: Intent
     ): PendingIntent {
         return PendingIntent.getForegroundService(
-            context,
-            requestCode(alarmId),
-            intent,
-            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
-        )
-    }
-
-    private fun legacyAlarmPendingIntent(context: Context, alarmId: String): PendingIntent {
-        val intent = Intent(context, MusicAlarmReceiver::class.java)
-            .setAction(MusicAlarmReceiver.ACTION_TRIGGER_ALARM)
-            .putExtra(MusicService.EXTRA_ALARM_ID, alarmId)
-
-        return PendingIntent.getBroadcast(
             context,
             requestCode(alarmId),
             intent,

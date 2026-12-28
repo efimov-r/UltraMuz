@@ -99,7 +99,6 @@ import com.blazify.music.constants.PureBlackMiniPlayerKey
 import com.blazify.music.constants.SwipeSensitivityKey
 import com.blazify.music.constants.SwipeThumbnailKey
 import com.blazify.music.constants.ThumbnailCornerRadius
-import com.blazify.music.constants.UseNewMiniPlayerDesignKey
 import com.blazify.music.constants.MiniPlayerDesignKey
 import com.blazify.music.db.entities.ArtistEntity
 import com.blazify.music.listentogether.ListenTogetherManager
@@ -155,18 +154,8 @@ fun MiniPlayer(
     modifier: Modifier = Modifier,
     onClick: () -> Unit = {},
 ) {
-    // Migration: honour the legacy on/off toggle until the user picks a design.
-    // Old ON -> Modern, old OFF -> Flat. New installs default to Modern.
     val designId by rememberPreference(MiniPlayerDesignKey, "")
-    val legacyNewDesign by rememberPreference(UseNewMiniPlayerDesignKey, true)
-    val design =
-        remember(designId, legacyNewDesign) {
-            if (designId.isBlank()) {
-                if (legacyNewDesign) MiniPlayerDesign.MODERN else MiniPlayerDesign.FLAT
-            } else {
-                MiniPlayerDesign.fromId(designId)
-            }
-        }
+    val design = remember(designId) { MiniPlayerDesign.fromId(designId) }
 
     // Create stable progress state - doesn't cause recomposition on position changes
     val progressState = remember { ProgressState(positionState, durationState) }

@@ -1,13 +1,7 @@
 package com.blazify.music.playback.alarm
 
 import android.content.Context
-import com.blazify.music.constants.AlarmEnabledKey
 import com.blazify.music.constants.AlarmEntriesKey
-import com.blazify.music.constants.AlarmHourKey
-import com.blazify.music.constants.AlarmMinuteKey
-import com.blazify.music.constants.AlarmNextTriggerAtKey
-import com.blazify.music.constants.AlarmPlaylistIdKey
-import com.blazify.music.constants.AlarmRandomSongKey
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.safeDataStoreEdit
 import kotlinx.coroutines.flow.first
@@ -39,21 +33,7 @@ object MusicAlarmStore {
         }
 
         return runCatching {
-            val prefs = context.dataStore.data.first()
-            val raw = prefs[AlarmEntriesKey].orEmpty()
-            if (raw.isNotBlank()) {
-                parse(raw)
-                    ?: migrateLegacy(
-                        prefs[AlarmEnabledKey] ?: false,
-                        prefs[AlarmHourKey] ?: 7,
-                        prefs[AlarmMinuteKey] ?: 0,
-                        prefs[AlarmPlaylistIdKey].orEmpty(),
-                        prefs[AlarmRandomSongKey] ?: false,
-                        prefs[AlarmNextTriggerAtKey] ?: -1L
-                    )
-            } else {
-                migrateLegacy(prefs[AlarmEnabledKey] ?: false, prefs[AlarmHourKey] ?: 7, prefs[AlarmMinuteKey] ?: 0, prefs[AlarmPlaylistIdKey].orEmpty(), prefs[AlarmRandomSongKey] ?: false, prefs[AlarmNextTriggerAtKey] ?: -1L)
-            }
+            parse(context.dataStore.data.first()[AlarmEntriesKey].orEmpty()).orEmpty()
         }.getOrElse {
             emptyList()
         }.also { entries ->
@@ -73,8 +53,6 @@ object MusicAlarmStore {
         saveProtected(context, entries)
         context.safeDataStoreEdit { prefs ->
             prefs[AlarmEntriesKey] = serialize(entries)
-            prefs[AlarmNextTriggerAtKey] = entries.filter { it.enabled }.minOfOrNull { it.nextTriggerAt.takeIf { time -> time > 0L } ?: Long.MAX_VALUE }
-                ?.takeIf { it != Long.MAX_VALUE } ?: -1L
         }
     }
 
@@ -93,28 +71,6 @@ object MusicAlarmStore {
             playlistId = "",
             randomSong = false,
             nextTriggerAt = -1L
-        )
-    }
-
-    private fun migrateLegacy(
-        enabled: Boolean,
-        hour: Int,
-        minute: Int,
-        playlistId: String,
-        randomSong: Boolean,
-        nextTriggerAt: Long
-    ): List<MusicAlarmEntry> {
-        if (playlistId.isBlank()) return emptyList()
-        return listOf(
-            MusicAlarmEntry(
-                id = "legacy-main-alarm",
-                enabled = enabled,
-                hour = hour,
-                minute = minute,
-                playlistId = playlistId,
-                randomSong = randomSong,
-                nextTriggerAt = nextTriggerAt
-            )
         )
     }
 

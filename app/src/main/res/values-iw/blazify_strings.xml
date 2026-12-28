@@ -550,7 +550,6 @@
     <string name="auto_radio_queue_desc">צור תור רדיו אוטומטית כשמנגנים שיר מהחיפוש או ממסך הבית</string>
     <string name="import_spotify">ייבוא מ-Spotify</string>
     <string name="sponsorblock">דלג על החלקים שאינם השיר</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">נגן את זה כמה פעמים</string>
     <string name="repeat_times_hint">חזור על השיר מספר פעמים קבוע ואז המשך הלאה</string>
     <string name="repeat_times_left">עוד %1$d</string>
@@ -561,19 +560,6 @@
         <item quantity="two">%1$d פעמים</item>
         <item quantity="other">%1$d פעמים</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">שלח את ההאזנות שלי ל-ListenBrainz</string>
-    <string name="listenbrainz_desc">היסטוריית האזנה פתוחה שבבעלותך ושאפשר לקחת איתך, מבית האנשים של MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">נשלח בתור %1$s</string>
-    <string name="listenbrainz_token">טוקן משתמש</string>
-    <string name="listenbrainz_token_hint">העתק את טוקן המשתמש מדף ההגדרות שלך ב-ListenBrainz והדבק אותו כאן.</string>
-    <string name="listenbrainz_checking">בודק את הטוקן…</string>
-    <string name="listenbrainz_refused">ListenBrainz לא קיבל את הטוקן הזה.</string>
-    <string name="listenbrainz_save">בדוק ושמור</string>
-    <string name="listenbrainz_save_desc">מוודא שהטוקן עובד לפני שנשלח משהו</string>
-    <string name="listenbrainz_get_token">קבל טוקן</string>
-    <string name="listenbrainz_get_token_desc">פותח את דף ההגדרות שלך ב-ListenBrainz</string>
-    <string name="listenbrainz_forget">שכח את הטוקן הזה</string>
-    <string name="listenbrainz_forget_desc">מפסיק את השליחה ומסיר את הטוקן מהטלפון הזה</string>
     <string name="sponsorblock_desc">משתמש בסימונים הקהילתיים של SponsorBlock כדי לדלג על דיבורים, קרדיטים ופרסומות בקליפים. Blazify שואלת לפי כמה תווים בלבד של קוד, כך שהשרת אף פעם לא יודע מה אתה מנגן.</string>
     <string name="sponsorblock_categories">על מה לדלג</string>
     <string name="sponsorblock_non_music">כל מה שאינו מוזיקה</string>

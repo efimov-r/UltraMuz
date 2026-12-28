@@ -312,7 +312,6 @@
     <string name="persistent_shuffle_desc">Laat shuffle aan staan bij het starten van nieuwe nummers of afspeellijsten</string>
     <string name="import_spotify">Importeren uit Spotify</string>
     <string name="sponsorblock">Sla de stukken over die niet bij het nummer horen</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Een paar keer afspelen</string>
     <string name="repeat_times_hint">Herhaal het nummer een bepaald aantal keer en ga dan verder</string>
     <string name="repeat_times_left">Nog %1$d te gaan</string>
@@ -322,19 +321,6 @@
         <item quantity="one">%1$d keer</item>
         <item quantity="other">%1$d keer</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Wat ik luister naar ListenBrainz sturen</string>
-    <string name="listenbrainz_desc">Een open luistergeschiedenis die van jou is en die je kunt meenemen, beheerd door de makers van MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Verzonden als %1$s</string>
-    <string name="listenbrainz_token">Gebruikerstoken</string>
-    <string name="listenbrainz_token_hint">Kopieer het gebruikerstoken van je ListenBrainz-instellingenpagina en plak het hier.</string>
-    <string name="listenbrainz_checking">Token controleren…</string>
-    <string name="listenbrainz_refused">ListenBrainz heeft dat token niet geaccepteerd.</string>
-    <string name="listenbrainz_save">Controleren en opslaan</string>
-    <string name="listenbrainz_save_desc">Controleert of het token werkt voordat er iets wordt verzonden</string>
-    <string name="listenbrainz_get_token">Token ophalen</string>
-    <string name="listenbrainz_get_token_desc">Opent je ListenBrainz-instellingenpagina</string>
-    <string name="listenbrainz_forget">Token vergeten</string>
-    <string name="listenbrainz_forget_desc">Stopt het verzenden en verwijdert het token van deze telefoon</string>
     <string name="sponsorblock_desc">Gebruikt de markeringen van de SponsorBlock-community om praatstukken, aftiteling en sponsorblokken in muziekvideo\'s over te slaan. Blazify vraagt met een paar tekens van een code, zodat de server nooit weet wat je afspeelt.</string>
     <string name="sponsorblock_categories">Wat overslaan</string>
     <string name="sponsorblock_non_music">Alles wat geen muziek is</string>

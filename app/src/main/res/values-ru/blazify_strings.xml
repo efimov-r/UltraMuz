@@ -892,7 +892,6 @@
     <string name="no_recognition_history">Истории распознавания нет</string>
     <string name="import_spotify">Импорт из Spotify</string>
     <string name="sponsorblock">Пропускать всё, что не песня</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Повторить несколько раз</string>
     <string name="repeat_times_hint">Повторить песню заданное число раз, а затем продолжить</string>
     <string name="repeat_times_left">Осталось: %1$d</string>
@@ -904,19 +903,6 @@
         <item quantity="many">%1$d раз</item>
         <item quantity="other">%1$d раза</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Отправлять прослушивания в ListenBrainz</string>
-    <string name="listenbrainz_desc">Открытая история прослушиваний, которая принадлежит вам и которую можно забрать с собой. Её ведут создатели MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Отправка от имени %1$s</string>
-    <string name="listenbrainz_token">Токен пользователя</string>
-    <string name="listenbrainz_token_hint">Скопируйте токен пользователя со страницы настроек ListenBrainz и вставьте его сюда.</string>
-    <string name="listenbrainz_checking">Проверка токена…</string>
-    <string name="listenbrainz_refused">ListenBrainz не принял этот токен.</string>
-    <string name="listenbrainz_save">Проверить и сохранить</string>
-    <string name="listenbrainz_save_desc">Убедиться, что токен работает, прежде чем что-либо отправлять</string>
-    <string name="listenbrainz_get_token">Получить токен</string>
-    <string name="listenbrainz_get_token_desc">Открывает страницу настроек ListenBrainz</string>
-    <string name="listenbrainz_forget">Забыть этот токен</string>
-    <string name="listenbrainz_forget_desc">Остановить отправку и удалить токен с этого телефона</string>
     <string name="sponsorblock_desc">Использует отметки сообщества SponsorBlock, чтобы пропускать разговоры, титры и рекламные вставки в клипах. Blazify запрашивает данные лишь по нескольким символам кода, поэтому сервер никогда не узнаёт, что вы слушаете.</string>
     <string name="sponsorblock_categories">Что пропускать</string>
     <string name="sponsorblock_non_music">Всё, что не музыка</string>

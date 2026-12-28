@@ -360,7 +360,6 @@
     <string name="auto_radio_queue_desc">Αυτόματη δημιουργία ουράς ραδιοφώνου όταν παίζετε ένα τραγούδι από την αναζήτηση ή την αρχική</string>
     <string name="import_spotify">Εισαγωγή από Spotify</string>
     <string name="sponsorblock">Παράλειψη των τμημάτων που δεν είναι το τραγούδι</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Αναπαραγωγή μερικές φορές</string>
     <string name="repeat_times_hint">Επανάληψη του τραγουδιού ορισμένες φορές και μετά συνέχεια</string>
     <string name="repeat_times_left">Απομένουν %1$d ακόμη</string>
@@ -370,19 +369,6 @@
         <item quantity="one">%1$d φορά</item>
         <item quantity="other">%1$d φορές</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Αποστολή των ακροάσεών μου στο ListenBrainz</string>
-    <string name="listenbrainz_desc">Ένα ανοιχτό ιστορικό ακρόασης που σας ανήκει και μπορείτε να το πάρετε μαζί σας, από τους δημιουργούς του MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Αποστολή ως %1$s</string>
-    <string name="listenbrainz_token">Token χρήστη</string>
-    <string name="listenbrainz_token_hint">Αντιγράψτε το token χρήστη από τη σελίδα ρυθμίσεων του ListenBrainz και επικολλήστε το εδώ.</string>
-    <string name="listenbrainz_checking">Έλεγχος του token…</string>
-    <string name="listenbrainz_refused">Το ListenBrainz δεν δέχτηκε αυτό το token.</string>
-    <string name="listenbrainz_save">Έλεγχος και αποθήκευση</string>
-    <string name="listenbrainz_save_desc">Βεβαιώνεται ότι το token λειτουργεί πριν σταλεί οτιδήποτε</string>
-    <string name="listenbrainz_get_token">Λήψη token</string>
-    <string name="listenbrainz_get_token_desc">Ανοίγει τη σελίδα ρυθμίσεων του ListenBrainz</string>
-    <string name="listenbrainz_forget">Διαγραφή αυτού του token</string>
-    <string name="listenbrainz_forget_desc">Σταματά την αποστολή και αφαιρεί το token από αυτό το τηλέφωνο</string>
     <string name="sponsorblock_desc">Χρησιμοποιεί τις σημάνσεις της κοινότητας του SponsorBlock για να παραλείπει ομιλίες, τίτλους τέλους και διαφημιστικά διαλείμματα στα μουσικά βίντεο. Το Blazify ρωτά με λίγους μόνο χαρακτήρες ενός κωδικού, έτσι ο διακομιστής δεν μαθαίνει ποτέ τι ακούτε.</string>
     <string name="sponsorblock_categories">Τι να παραλείπεται</string>
     <string name="sponsorblock_non_music">Οτιδήποτε δεν είναι μουσική</string>

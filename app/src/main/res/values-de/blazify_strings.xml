@@ -878,7 +878,6 @@
     <string name="no_recognition_history">Kein Erkennungsverlauf</string>
     <string name="import_spotify">Aus Spotify importieren</string>
     <string name="sponsorblock">Teile überspringen, die nicht zum Song gehören</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Ein paar Mal abspielen</string>
     <string name="repeat_times_hint">Den Song so oft wie gewählt wiederholen, dann geht es weiter</string>
     <string name="repeat_times_left">Noch %1$d Mal</string>
@@ -888,19 +887,6 @@
         <item quantity="one">%1$d Mal</item>
         <item quantity="other">%1$d Mal</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Meine gehörten Songs an ListenBrainz senden</string>
-    <string name="listenbrainz_desc">Ein offener Hörverlauf, der dir gehört und den du mitnehmen kannst – betrieben von den Leuten hinter MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Gesendet als %1$s</string>
-    <string name="listenbrainz_token">Benutzer-Token</string>
-    <string name="listenbrainz_token_hint">Kopiere das Benutzer-Token von deiner ListenBrainz-Einstellungsseite und füge es hier ein.</string>
-    <string name="listenbrainz_checking">Token wird geprüft…</string>
-    <string name="listenbrainz_refused">ListenBrainz hat dieses Token nicht akzeptiert.</string>
-    <string name="listenbrainz_save">Prüfen und speichern</string>
-    <string name="listenbrainz_save_desc">Stellt sicher, dass das Token funktioniert, bevor etwas gesendet wird</string>
-    <string name="listenbrainz_get_token">Token holen</string>
-    <string name="listenbrainz_get_token_desc">Öffnet deine ListenBrainz-Einstellungen</string>
-    <string name="listenbrainz_forget">Token vergessen</string>
-    <string name="listenbrainz_forget_desc">Beendet das Senden und entfernt das Token von diesem Telefon</string>
     <string name="sponsorblock_desc">Nutzt die Community-Markierungen von SponsorBlock, um Gerede, Abspann und Sponsorenpausen in Musikvideos zu überspringen. Blazify fragt nur mit wenigen Zeichen eines Codes, sodass der Server nie erfährt, was du hörst.</string>
     <string name="sponsorblock_categories">Was überspringen</string>
     <string name="sponsorblock_non_music">Alles, was keine Musik ist</string>

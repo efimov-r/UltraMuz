@@ -440,7 +440,6 @@
     <string name="auto_radio_queue_desc">Criar automaticamente uma fila de rádio ao reproduzir uma música da pesquisa ou do início</string>
     <string name="import_spotify">Importar do Spotify</string>
     <string name="sponsorblock">Saltar as partes que não são a música</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Reproduzir algumas vezes</string>
     <string name="repeat_times_hint">Repete a música um número definido de vezes e depois continua</string>
     <string name="repeat_times_left">Faltam %1$d</string>
@@ -450,19 +449,6 @@
         <item quantity="one">%1$d vez</item>
         <item quantity="other">%1$d vezes</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Enviar o que ouço para o ListenBrainz</string>
-    <string name="listenbrainz_desc">Um histórico de audição aberto, que é seu e pode levar consigo, mantido pela equipa do MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">A enviar como %1$s</string>
-    <string name="listenbrainz_token">Token de utilizador</string>
-    <string name="listenbrainz_token_hint">Copie o token de utilizador da página de definições do ListenBrainz e cole-o aqui.</string>
-    <string name="listenbrainz_checking">A verificar o token…</string>
-    <string name="listenbrainz_refused">O ListenBrainz não aceitou esse token.</string>
-    <string name="listenbrainz_save">Verificar e guardar</string>
-    <string name="listenbrainz_save_desc">Garante que o token funciona antes de enviar qualquer coisa</string>
-    <string name="listenbrainz_get_token">Obter um token</string>
-    <string name="listenbrainz_get_token_desc">Abre a página de definições do ListenBrainz</string>
-    <string name="listenbrainz_forget">Esquecer este token</string>
-    <string name="listenbrainz_forget_desc">Deixa de enviar e remove o token deste telemóvel</string>
     <string name="sponsorblock_desc">Usa as marcações da comunidade do SponsorBlock para saltar conversa, créditos e patrocínios nos vídeos musicais. O Blazify pergunta apenas com alguns caracteres de um código, por isso o servidor nunca sabe o que está a ouvir.</string>
     <string name="sponsorblock_categories">O que saltar</string>
     <string name="sponsorblock_non_music">Tudo o que não é música</string>

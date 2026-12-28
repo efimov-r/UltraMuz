@@ -871,7 +871,6 @@
     <string name="no_recognition_history">認識履歴はありません</string>
     <string name="import_spotify">Spotifyからインポート</string>
     <string name="sponsorblock">曲以外の部分をスキップ</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">回数を指定してリピート</string>
     <string name="repeat_times_hint">指定した回数だけ曲をリピートしてから、次へ進みます</string>
     <string name="repeat_times_left">あと%1$d回</string>
@@ -880,19 +879,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d回</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">再生履歴をListenBrainzに送信</string>
-    <string name="listenbrainz_desc">MusicBrainzのチームが運営する、自分で所有して持ち出せるオープンな再生履歴サービスです。</string>
-    <string name="listenbrainz_signed_in">%1$sとして送信中</string>
-    <string name="listenbrainz_token">ユーザートークン</string>
-    <string name="listenbrainz_token_hint">ListenBrainzの設定ページからユーザートークンをコピーして、ここに貼り付けてください。</string>
-    <string name="listenbrainz_checking">トークンを確認中…</string>
-    <string name="listenbrainz_refused">ListenBrainzがこのトークンを受け付けませんでした。</string>
-    <string name="listenbrainz_save">確認して保存</string>
-    <string name="listenbrainz_save_desc">送信を始める前に、トークンが使えるか確認します</string>
-    <string name="listenbrainz_get_token">トークンを取得</string>
-    <string name="listenbrainz_get_token_desc">ListenBrainzの設定ページを開きます</string>
-    <string name="listenbrainz_forget">このトークンを削除</string>
-    <string name="listenbrainz_forget_desc">送信を停止し、このスマートフォンからトークンを削除します</string>
     <string name="sponsorblock_desc">SponsorBlockのコミュニティによるマークを使って、ミュージックビデオのトーク、クレジット、スポンサー部分をスキップします。Blazifyはコードの先頭数文字だけで問い合わせるため、何を再生しているかがサーバーに伝わることはありません。</string>
     <string name="sponsorblock_categories">スキップする内容</string>
     <string name="sponsorblock_non_music">音楽以外のすべて</string>

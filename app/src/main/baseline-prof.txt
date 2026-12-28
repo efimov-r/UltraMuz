@@ -50886,9 +50886,6 @@ Lcom/blazify/music/utils/DataStoreKt$safeDataStoreEdit$1;
 Lcom/blazify/music/utils/DataStoreKt;
 Lcom/blazify/music/utils/KeptHome;
 Lcom/blazify/music/utils/LaunchSignal;
-Lcom/blazify/music/utils/ListenBrainz$$ExternalSyntheticLambda3;
-Lcom/blazify/music/utils/ListenBrainz$$ExternalSyntheticLambda4;
-Lcom/blazify/music/utils/ListenBrainz;
 Lcom/blazify/music/utils/NetworkConnectivityObserver$networkCallback$1;
 Lcom/blazify/music/utils/NetworkConnectivityObserver;
 Lcom/blazify/music/utils/OfflineCovers$$ExternalSyntheticLambda0;
@@ -72690,7 +72687,6 @@ SPLcom/blazify/music/constants/PreferenceKeysKt;->getEnableGoogleCastKey()Landro
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getEnableHighRefreshRateKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getEnableLandscapeScalingKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getEnableLastFMScrobblingKey()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getEnableListenBrainzKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getGridItemsSizeKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getHiddenSongIdsKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getHideExplicitKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -75152,13 +75148,6 @@ SPLcom/blazify/music/utils/LaunchSignal;-><init>()V
 SPLcom/blazify/music/utils/LaunchSignal;->getHeaderLogo()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/utils/LaunchSignal;->getHeaderLogoShown()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/utils/LaunchSignal;->getHomeSettled()Lkotlinx/coroutines/flow/MutableStateFlow;
-SPLcom/blazify/music/utils/ListenBrainz$$ExternalSyntheticLambda3;-><init>()V
-SPLcom/blazify/music/utils/ListenBrainz$$ExternalSyntheticLambda3;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-SPLcom/blazify/music/utils/ListenBrainz$$ExternalSyntheticLambda4;-><init>()V
-SPLcom/blazify/music/utils/ListenBrainz;-><clinit>()V
-SPLcom/blazify/music/utils/ListenBrainz;-><init>()V
-SPLcom/blazify/music/utils/ListenBrainz;->json$lambda$0(Lkotlinx/serialization/json/JsonBuilder;)Lkotlin/Unit;
-SPLcom/blazify/music/utils/ListenBrainz;->setToken(Ljava/lang/String;)V
 SPLcom/blazify/music/utils/NetworkConnectivityObserver$networkCallback$1;-><init>(Lcom/blazify/music/utils/NetworkConnectivityObserver;)V
 SPLcom/blazify/music/utils/NetworkConnectivityObserver$networkCallback$1;->onAvailable(Landroid/net/Network;)V
 SPLcom/blazify/music/utils/NetworkConnectivityObserver$networkCallback$1;->onCapabilitiesChanged(Landroid/net/Network;Landroid/net/NetworkCapabilities;)V

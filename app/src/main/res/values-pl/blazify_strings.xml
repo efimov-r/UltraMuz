@@ -651,7 +651,6 @@
     <string name="auto_radio_queue_desc">Automatycznie twórz kolejkę radia po odtworzeniu utworu z wyszukiwania lub strony głównej</string>
     <string name="import_spotify">Importuj ze Spotify</string>
     <string name="sponsorblock">Pomijaj fragmenty, które nie są utworem</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Odtwórz kilka razy</string>
     <string name="repeat_times_hint">Powtórz utwór określoną liczbę razy, a potem graj dalej</string>
     <string name="repeat_times_left">Jeszcze %1$d</string>
@@ -663,19 +662,6 @@
         <item quantity="many">%1$d razy</item>
         <item quantity="other">%1$d razy</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Wysyłaj moje odsłuchania do ListenBrainz</string>
-    <string name="listenbrainz_desc">Otwarta historia słuchania, która należy do Ciebie i którą możesz zabrać ze sobą, prowadzona przez twórców MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Wysyłanie jako %1$s</string>
-    <string name="listenbrainz_token">Token użytkownika</string>
-    <string name="listenbrainz_token_hint">Skopiuj token użytkownika ze strony ustawień ListenBrainz i wklej go tutaj.</string>
-    <string name="listenbrainz_checking">Sprawdzanie tokenu…</string>
-    <string name="listenbrainz_refused">ListenBrainz nie zaakceptował tego tokenu.</string>
-    <string name="listenbrainz_save">Sprawdź i zapisz</string>
-    <string name="listenbrainz_save_desc">Sprawdza, czy token działa, zanim cokolwiek zostanie wysłane</string>
-    <string name="listenbrainz_get_token">Uzyskaj token</string>
-    <string name="listenbrainz_get_token_desc">Otwiera stronę ustawień ListenBrainz</string>
-    <string name="listenbrainz_forget">Zapomnij ten token</string>
-    <string name="listenbrainz_forget_desc">Wstrzymuje wysyłanie i usuwa token z tego telefonu</string>
     <string name="sponsorblock_desc">Korzysta ze znaczników społeczności SponsorBlock, aby przeskakiwać gadanie, napisy końcowe i przerwy sponsorskie w teledyskach. Blazify pyta tylko o kilka znaków kodu, więc serwer nigdy nie wie, czego słuchasz.</string>
     <string name="sponsorblock_categories">Co pomijać</string>
     <string name="sponsorblock_non_music">Wszystko, co nie jest muzyką</string>

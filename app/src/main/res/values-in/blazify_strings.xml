@@ -871,7 +871,6 @@
     <string name="no_recognition_history">Belum ada riwayat pengenalan</string>
     <string name="import_spotify">Impor dari Spotify</string>
     <string name="sponsorblock">Lewati bagian yang bukan lagu</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Putar beberapa kali</string>
     <string name="repeat_times_hint">Ulangi lagu sebanyak yang dipilih, lalu lanjutkan</string>
     <string name="repeat_times_left">%1$d kali lagi</string>
@@ -880,19 +879,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d kali</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Kirim riwayat dengar saya ke ListenBrainz</string>
-    <string name="listenbrainz_desc">Riwayat dengar terbuka yang menjadi milik Anda dan bisa Anda bawa ke mana saja, dikelola oleh tim MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Mengirim sebagai %1$s</string>
-    <string name="listenbrainz_token">Token pengguna</string>
-    <string name="listenbrainz_token_hint">Salin token pengguna dari halaman pengaturan ListenBrainz Anda dan tempel di sini.</string>
-    <string name="listenbrainz_checking">Memeriksa token…</string>
-    <string name="listenbrainz_refused">ListenBrainz tidak menerima token itu.</string>
-    <string name="listenbrainz_save">Periksa dan simpan</string>
-    <string name="listenbrainz_save_desc">Memastikan token berfungsi sebelum ada yang dikirim</string>
-    <string name="listenbrainz_get_token">Dapatkan token</string>
-    <string name="listenbrainz_get_token_desc">Membuka halaman pengaturan ListenBrainz Anda</string>
-    <string name="listenbrainz_forget">Lupakan token ini</string>
-    <string name="listenbrainz_forget_desc">Berhenti mengirim dan menghapus token dari ponsel ini</string>
     <string name="sponsorblock_desc">Memakai tanda komunitas SponsorBlock untuk melompati obrolan, kredit, dan jeda sponsor di video musik. Blazify hanya bertanya dengan beberapa karakter sebuah kode, jadi server tidak pernah tahu apa yang Anda putar.</string>
     <string name="sponsorblock_categories">Yang dilewati</string>
     <string name="sponsorblock_non_music">Apa pun yang bukan musik</string>

@@ -885,7 +885,6 @@
     <string name="no_recognition_history">Aucun historique de reconnaissance</string>
     <string name="import_spotify">Importer depuis Spotify</string>
     <string name="sponsorblock">Passer ce qui n\'est pas la chanson</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Lire plusieurs fois</string>
     <string name="repeat_times_hint">Répéter le titre un nombre de fois choisi, puis continuer</string>
     <string name="repeat_times_left">Encore %1$d</string>
@@ -896,19 +895,6 @@
         <item quantity="many">%1$d fois</item>
         <item quantity="other">%1$d fois</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Envoyer mes écoutes à ListenBrainz</string>
-    <string name="listenbrainz_desc">Un historique d\'écoute ouvert, qui vous appartient et que vous pouvez emporter, géré par l\'équipe de MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Envoi en tant que %1$s</string>
-    <string name="listenbrainz_token">Jeton utilisateur</string>
-    <string name="listenbrainz_token_hint">Copiez le jeton utilisateur depuis la page des paramètres ListenBrainz et collez-le ici.</string>
-    <string name="listenbrainz_checking">Vérification du jeton…</string>
-    <string name="listenbrainz_refused">ListenBrainz n\'a pas accepté ce jeton.</string>
-    <string name="listenbrainz_save">Vérifier et enregistrer</string>
-    <string name="listenbrainz_save_desc">S\'assure que le jeton fonctionne avant tout envoi</string>
-    <string name="listenbrainz_get_token">Obtenir un jeton</string>
-    <string name="listenbrainz_get_token_desc">Ouvre la page des paramètres ListenBrainz</string>
-    <string name="listenbrainz_forget">Oublier ce jeton</string>
-    <string name="listenbrainz_forget_desc">Arrête l\'envoi et supprime le jeton de ce téléphone</string>
     <string name="sponsorblock_desc">Utilise les repères communautaires de SponsorBlock pour sauter les passages parlés, les génériques et les pauses sponsorisées des clips. Blazify ne demande qu\'avec quelques caractères d\'un code, le serveur ne sait donc jamais ce que vous écoutez.</string>
     <string name="sponsorblock_categories">Quoi passer</string>
     <string name="sponsorblock_non_music">Tout ce qui n\'est pas de la musique</string>

@@ -904,7 +904,6 @@
     <string name="no_recognition_history">لا يوجد سجل للتعرّف</string>
     <string name="import_spotify">استيراد من Spotify</string>
     <string name="sponsorblock">تخطَّ الأجزاء التي ليست من الأغنية</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">شغّلها عدة مرات</string>
     <string name="repeat_times_hint">كرر الأغنية عددًا محددًا من المرات، ثم تابع</string>
     <string name="repeat_times_left">المتبقي: %1$d</string>
@@ -918,19 +917,6 @@
         <item quantity="many">%1$d مرة</item>
         <item quantity="other">%1$d مرة</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">أرسل ما أستمع إليه إلى ListenBrainz</string>
-    <string name="listenbrainz_desc">سجل استماع مفتوح تملكه ويمكنك أخذه معك، يديره فريق MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">يتم الإرسال باسم %1$s</string>
-    <string name="listenbrainz_token">رمز المستخدم</string>
-    <string name="listenbrainz_token_hint">انسخ رمز المستخدم من صفحة إعدادات ListenBrainz والصقه هنا.</string>
-    <string name="listenbrainz_checking">جارٍ التحقق من الرمز…</string>
-    <string name="listenbrainz_refused">لم يقبل ListenBrainz هذا الرمز.</string>
-    <string name="listenbrainz_save">تحقق واحفظ</string>
-    <string name="listenbrainz_save_desc">يتأكد من أن الرمز يعمل قبل إرسال أي شيء</string>
-    <string name="listenbrainz_get_token">احصل على رمز</string>
-    <string name="listenbrainz_get_token_desc">يفتح صفحة إعدادات ListenBrainz</string>
-    <string name="listenbrainz_forget">انسَ هذا الرمز</string>
-    <string name="listenbrainz_forget_desc">يوقف الإرسال ويحذف الرمز من هذا الهاتف</string>
     <string name="sponsorblock_desc">يستخدم علامات مجتمع SponsorBlock لتخطي الكلام والشارات وفواصل الرعاة في مقاطع الفيديو الموسيقية. يسأل Blazify ببضعة أحرف من رمز فقط، لذا لا يعرف الخادم أبدًا ما الذي تشغّله.</string>
     <string name="sponsorblock_categories">ما يتم تخطيه</string>
     <string name="sponsorblock_non_music">كل ما ليس موسيقى</string>

@@ -137,7 +137,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 | | Что |
 |---|---|
-| Попадает | все таблицы базы; все ключи DataStore, в том числе будильники, cookie YouTube, сессия Last.fm, токен ListenBrainz, API-ключи переводчиков, пароль proxy |
+| Попадает | все таблицы базы; все ключи DataStore, в том числе будильники, cookie YouTube, сессия Last.fm, API-ключи переводчиков, пароль proxy |
 | Не попадает: файлы | скачанное и кэш плеера, индекс загрузок (`exoplayer_internal.db`), сами локальные файлы, свои обложки локальных плейлистов (лежат в `cacheDir`, в базе только ссылка) |
 | Не попадает: SharedPreferences | профили эквалайзера (`nanosonic_eq_profiles`), bass boost, virtualizer и реверберация (`blazify_audio_effects`) |
 
@@ -164,7 +164,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 | тексты | LRCLIB, KuGou, Better Lyrics, LyricsPlus, Paxsenix |
 | перевод текстов | DeepL, OpenRouter, Mistral |
 | импорт плейлистов | Spotify, Deezer, JioSaavn, Gaana и другие (`utils/PlaylistSources`, `Spotify*`) |
-| история прослушивания | Last.fm, ListenBrainz |
+| история прослушивания | Last.fm |
 | звук | AutoEQ (данные с GitHub) |
 | распознавание | Shazam |
 | обновления | GitHub Releases форка |

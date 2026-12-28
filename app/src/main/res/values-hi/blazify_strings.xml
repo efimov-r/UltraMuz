@@ -878,7 +878,6 @@
     <string name="no_recognition_history">पहचान का कोई इतिहास नहीं</string>
     <string name="import_spotify">Spotify से इंपोर्ट करें</string>
     <string name="sponsorblock">गाने के अलावा वाले हिस्से छोड़ें</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">इसे कुछ बार चलाएँ</string>
     <string name="repeat_times_hint">गाने को चुनी गई बार दोहराएँ, फिर आगे बढ़ें</string>
     <string name="repeat_times_left">%1$d बार और</string>
@@ -888,19 +887,6 @@
         <item quantity="one">%1$d बार</item>
         <item quantity="other">%1$d बार</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">मेरी सुनी हुई चीज़ें ListenBrainz को भेजें</string>
-    <string name="listenbrainz_desc">सुनने का एक खुला इतिहास, जो आपका अपना है और जिसे आप कहीं भी ले जा सकते हैं। इसे MusicBrainz वाले लोग चलाते हैं।</string>
-    <string name="listenbrainz_signed_in">%1$s के रूप में भेजा जा रहा है</string>
-    <string name="listenbrainz_token">यूज़र टोकन</string>
-    <string name="listenbrainz_token_hint">अपने ListenBrainz सेटिंग पेज से यूज़र टोकन कॉपी करें और यहाँ पेस्ट करें।</string>
-    <string name="listenbrainz_checking">टोकन जाँचा जा रहा है…</string>
-    <string name="listenbrainz_refused">ListenBrainz ने यह टोकन स्वीकार नहीं किया।</string>
-    <string name="listenbrainz_save">जाँचें और सेव करें</string>
-    <string name="listenbrainz_save_desc">कुछ भी भेजने से पहले पक्का करता है कि टोकन काम करता है</string>
-    <string name="listenbrainz_get_token">टोकन पाएँ</string>
-    <string name="listenbrainz_get_token_desc">आपका ListenBrainz सेटिंग पेज खोलता है</string>
-    <string name="listenbrainz_forget">यह टोकन भूल जाएँ</string>
-    <string name="listenbrainz_forget_desc">भेजना बंद करता है और टोकन को इस फ़ोन से हटा देता है</string>
     <string name="sponsorblock_desc">म्यूज़िक वीडियो में बातचीत, क्रेडिट और स्पॉन्सर वाले हिस्से छोड़ने के लिए SponsorBlock समुदाय के निशानों का इस्तेमाल करता है। Blazify एक कोड के बस कुछ अक्षरों से पूछता है, इसलिए सर्वर को कभी पता नहीं चलता कि आप क्या सुन रहे हैं।</string>
     <string name="sponsorblock_categories">क्या छोड़ना है</string>
     <string name="sponsorblock_non_music">जो कुछ भी संगीत नहीं है</string>

@@ -659,7 +659,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="import_spotify">นำเข้าจาก Spotify</string>
     <string name="sponsorblock">ข้ามช่วงที่ไม่ใช่เพลง</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">เล่นซ้ำหลายรอบ</string>
     <string name="repeat_times_hint">เล่นเพลงซ้ำตามจำนวนครั้งที่กำหนด แล้วเล่นต่อตามปกติ</string>
     <string name="repeat_times_left">เหลืออีก %1$d ครั้ง</string>
@@ -668,19 +667,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d ครั้ง</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">ส่งประวัติการฟังของฉันไปยัง ListenBrainz</string>
-    <string name="listenbrainz_desc">ประวัติการฟังแบบเปิดที่คุณเป็นเจ้าของและนำติดตัวไปได้ ดูแลโดยทีมผู้สร้าง MusicBrainz</string>
-    <string name="listenbrainz_signed_in">กำลังส่งในชื่อ %1$s</string>
-    <string name="listenbrainz_token">โทเค็นผู้ใช้</string>
-    <string name="listenbrainz_token_hint">คัดลอกโทเค็นผู้ใช้จากหน้าการตั้งค่า ListenBrainz ของคุณ แล้ววางที่นี่</string>
-    <string name="listenbrainz_checking">กำลังตรวจสอบโทเค็น…</string>
-    <string name="listenbrainz_refused">ListenBrainz ไม่ยอมรับโทเค็นนี้</string>
-    <string name="listenbrainz_save">ตรวจสอบและบันทึก</string>
-    <string name="listenbrainz_save_desc">ตรวจสอบว่าโทเค็นใช้งานได้ก่อนส่งข้อมูลใด ๆ</string>
-    <string name="listenbrainz_get_token">รับโทเค็น</string>
-    <string name="listenbrainz_get_token_desc">เปิดหน้าการตั้งค่า ListenBrainz ของคุณ</string>
-    <string name="listenbrainz_forget">ลืมโทเค็นนี้</string>
-    <string name="listenbrainz_forget_desc">หยุดการส่งและลบโทเค็นออกจากโทรศัพท์เครื่องนี้</string>
     <string name="sponsorblock_desc">ใช้การทำเครื่องหมายจากชุมชนของ SponsorBlock เพื่อข้ามช่วงพูดคุย เครดิต และช่วงสปอนเซอร์ในมิวสิกวิดีโอ Blazify ส่งคำขอด้วยรหัสเพียงไม่กี่ตัวอักษร เซิร์ฟเวอร์จึงไม่รู้ว่าคุณกำลังเล่นอะไรอยู่</string>
     <string name="sponsorblock_categories">สิ่งที่จะข้าม</string>
     <string name="sponsorblock_non_music">ทุกอย่างที่ไม่ใช่เพลง</string>

@@ -871,7 +871,6 @@
     <string name="no_recognition_history">没有识别记录</string>
     <string name="import_spotify">从 Spotify 导入</string>
     <string name="sponsorblock">跳过非歌曲部分</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">指定次数循环</string>
     <string name="repeat_times_hint">将歌曲循环播放指定次数，然后继续往下播放</string>
     <string name="repeat_times_left">还剩 %1$d 次</string>
@@ -880,19 +879,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d 次</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">将收听记录发送到 ListenBrainz</string>
-    <string name="listenbrainz_desc">由 MusicBrainz 团队运营的开放收听记录，数据归你所有，可以随时带走。</string>
-    <string name="listenbrainz_signed_in">正在以 %1$s 的身份发送</string>
-    <string name="listenbrainz_token">用户令牌</string>
-    <string name="listenbrainz_token_hint">从 ListenBrainz 的设置页面复制用户令牌，然后粘贴到这里。</string>
-    <string name="listenbrainz_checking">正在检查令牌…</string>
-    <string name="listenbrainz_refused">ListenBrainz 不接受该令牌。</string>
-    <string name="listenbrainz_save">检查并保存</string>
-    <string name="listenbrainz_save_desc">发送任何内容之前先确认令牌可用</string>
-    <string name="listenbrainz_get_token">获取令牌</string>
-    <string name="listenbrainz_get_token_desc">打开 ListenBrainz 设置页面</string>
-    <string name="listenbrainz_forget">移除此令牌</string>
-    <string name="listenbrainz_forget_desc">停止发送，并从本机删除令牌</string>
     <string name="sponsorblock_desc">使用 SponsorBlock 社区的标记，跳过音乐视频中的谈话、片尾字幕和赞助广告。Blazify 只用代码的前几个字符进行查询，因此服务器永远不会知道你在播放什么。</string>
     <string name="sponsorblock_categories">要跳过的内容</string>
     <string name="sponsorblock_non_music">所有非音乐内容</string>

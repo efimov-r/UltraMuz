@@ -180,4 +180,11 @@ Discord удалён 2026-12-29 ([decisions.md](decisions.md)):
 - Новые строки автора `widget_*` не брать.
 - После слияния искать `widget` по `app/src` без учёта регистра: остаться должны `android.widget.Toast`, `ic_widget_play`, `ic_widget_pause`, `ic_widget_mic`, `setToolbarWidgetColor`, комментарий в `CipherDeobfuscator.kt` и классы `android` и `androidx` в `baseline-prof.txt`.
 
+ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
+
+- `ListenBrainz.kt`, `ListenBrainzSettings.kt` и `ListenBrainzTest.kt` оставить удалёнными.
+- В `ScrobbleManager.kt` не возвращать вызовы `ListenBrainz`, правки автора для Last.fm брать. Не возвращать ключи `ListenBrainz*` и `EnableListenBrainzKey` в `PreferenceKeys.kt`, чтение токена в `App.kt`, маршрут и пункт в «Интеграциях».
+- Новые строки автора `listenbrainz_*` не брать.
+- После слияния искать `listenbrainz` по `app/src` без учёта регистра: остаться ничего не должно.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

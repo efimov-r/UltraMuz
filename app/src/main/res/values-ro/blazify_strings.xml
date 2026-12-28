@@ -669,7 +669,6 @@
     <string name="custom_color_hsv">N %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="import_spotify">Importă din Spotify</string>
     <string name="sponsorblock">Omite părțile care nu fac parte din melodie</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Redă de câteva ori</string>
     <string name="repeat_times_hint">Repetă melodia de un anumit număr de ori, apoi continuă</string>
     <string name="repeat_times_left">Mai rămân %1$d</string>
@@ -680,19 +679,6 @@
         <item quantity="few">%1$d ori</item>
         <item quantity="other">%1$d de ori</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Trimite ascultările mele la ListenBrainz</string>
-    <string name="listenbrainz_desc">Un istoric de ascultare deschis, care îți aparține și pe care îl poți lua cu tine, administrat de echipa MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Se trimite ca %1$s</string>
-    <string name="listenbrainz_token">Token de utilizator</string>
-    <string name="listenbrainz_token_hint">Copiază tokenul de utilizator din pagina de setări ListenBrainz și lipește-l aici.</string>
-    <string name="listenbrainz_checking">Se verifică tokenul…</string>
-    <string name="listenbrainz_refused">ListenBrainz nu a acceptat acest token.</string>
-    <string name="listenbrainz_save">Verifică și salvează</string>
-    <string name="listenbrainz_save_desc">Se asigură că tokenul funcționează înainte să fie trimis ceva</string>
-    <string name="listenbrainz_get_token">Obține un token</string>
-    <string name="listenbrainz_get_token_desc">Deschide pagina ta de setări ListenBrainz</string>
-    <string name="listenbrainz_forget">Uită acest token</string>
-    <string name="listenbrainz_forget_desc">Oprește trimiterea și elimină tokenul de pe acest telefon</string>
     <string name="sponsorblock_desc">Folosește marcajele comunității SponsorBlock pentru a sări peste discuții, generice și pauzele cu sponsori din videoclipurile muzicale. Blazify întreabă doar după câteva caractere dintr-un cod, așa că serverul nu află niciodată ce asculți.</string>
     <string name="sponsorblock_categories">Ce să fie omis</string>
     <string name="sponsorblock_non_music">Tot ce nu este muzică</string>

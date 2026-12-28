@@ -878,7 +878,6 @@
     <string name="no_recognition_history">Tanıma geçmişi yok</string>
     <string name="import_spotify">Spotify\'dan içe aktar</string>
     <string name="sponsorblock">Şarkı olmayan kısımları atla</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Birkaç kez çal</string>
     <string name="repeat_times_hint">Şarkıyı belirlenen sayıda tekrarlar, ardından devam eder</string>
     <string name="repeat_times_left">%1$d kez daha</string>
@@ -888,19 +887,6 @@
         <item quantity="one">%1$d kez</item>
         <item quantity="other">%1$d kez</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Dinlediklerimi ListenBrainz\'e gönder</string>
-    <string name="listenbrainz_desc">Size ait olan ve yanınızda götürebileceğiniz açık bir dinleme geçmişi. MusicBrainz ekibi tarafından yürütülür.</string>
-    <string name="listenbrainz_signed_in">%1$s olarak gönderiliyor</string>
-    <string name="listenbrainz_token">Kullanıcı tokeni</string>
-    <string name="listenbrainz_token_hint">Kullanıcı tokenini ListenBrainz ayarlar sayfanızdan kopyalayıp buraya yapıştırın.</string>
-    <string name="listenbrainz_checking">Token kontrol ediliyor…</string>
-    <string name="listenbrainz_refused">ListenBrainz bu tokeni kabul etmedi.</string>
-    <string name="listenbrainz_save">Kontrol et ve kaydet</string>
-    <string name="listenbrainz_save_desc">Bir şey gönderilmeden önce tokenin çalıştığından emin olur</string>
-    <string name="listenbrainz_get_token">Token al</string>
-    <string name="listenbrainz_get_token_desc">ListenBrainz ayarlar sayfanızı açar</string>
-    <string name="listenbrainz_forget">Bu tokeni unut</string>
-    <string name="listenbrainz_forget_desc">Göndermeyi durdurur ve tokeni bu telefondan siler</string>
     <string name="sponsorblock_desc">Müzik videolarındaki konuşmaları, jenerikleri ve sponsor aralarını atlamak için SponsorBlock topluluğunun işaretlerini kullanır. Blazify yalnızca bir kodun birkaç karakteriyle sorgu yapar, böylece sunucu ne dinlediğinizi asla öğrenmez.</string>
     <string name="sponsorblock_categories">Neler atlansın</string>
     <string name="sponsorblock_non_music">Müzik olmayan her şey</string>

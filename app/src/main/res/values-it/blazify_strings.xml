@@ -667,7 +667,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="import_spotify">Importa da Spotify</string>
     <string name="sponsorblock">Salta le parti che non sono il brano</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Riproduci qualche volta</string>
     <string name="repeat_times_hint">Ripeti il brano un numero di volte, poi continua</string>
     <string name="repeat_times_left">Ancora %1$d</string>
@@ -677,19 +676,6 @@
         <item quantity="one">%1$d volta</item>
         <item quantity="other">%1$d volte</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Invia i miei ascolti a ListenBrainz</string>
-    <string name="listenbrainz_desc">Una cronologia di ascolto aperta, tua e che puoi portare con te, gestita dalle persone di MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Invio come %1$s</string>
-    <string name="listenbrainz_token">Token utente</string>
-    <string name="listenbrainz_token_hint">Copia il token utente dalla pagina delle impostazioni di ListenBrainz e incollalo qui.</string>
-    <string name="listenbrainz_checking">Verifica del token…</string>
-    <string name="listenbrainz_refused">ListenBrainz non ha accettato quel token.</string>
-    <string name="listenbrainz_save">Verifica e salva</string>
-    <string name="listenbrainz_save_desc">Controlla che il token funzioni prima di inviare qualcosa</string>
-    <string name="listenbrainz_get_token">Ottieni un token</string>
-    <string name="listenbrainz_get_token_desc">Apre la pagina delle impostazioni di ListenBrainz</string>
-    <string name="listenbrainz_forget">Dimentica questo token</string>
-    <string name="listenbrainz_forget_desc">Smette di inviare e rimuove il token da questo telefono</string>
     <string name="sponsorblock_desc">Usa i segni della comunità di SponsorBlock per saltare parlato, titoli di coda e sponsor nei video musicali. Blazify chiede solo pochi caratteri di un codice, così il server non sa mai cosa stai ascoltando.</string>
     <string name="sponsorblock_categories">Cosa saltare</string>
     <string name="sponsorblock_non_music">Tutto ciò che non è musica</string>

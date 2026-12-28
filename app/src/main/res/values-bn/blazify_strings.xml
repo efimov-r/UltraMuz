@@ -657,7 +657,6 @@
     <string name="auto_radio_queue_desc">সার্চ বা হোম থেকে গান চালালে নিজে থেকেই একটি রেডিও কিউ তৈরি করুন</string>
     <string name="import_spotify">Spotify থেকে ইমপোর্ট করুন</string>
     <string name="sponsorblock">গানের বাইরের অংশগুলো স্কিপ করুন</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">এটি কয়েকবার চালান</string>
     <string name="repeat_times_hint">গানটি নির্দিষ্ট সংখ্যক বার রিপিট করুন, তারপর পরের গানে যান</string>
     <string name="repeat_times_left">আরও %1$d বার বাকি</string>
@@ -667,19 +666,6 @@
         <item quantity="one">%1$d বার</item>
         <item quantity="other">%1$d বার</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">আমার শোনা গান ListenBrainz-এ পাঠান</string>
-    <string name="listenbrainz_desc">একটি উন্মুক্ত শোনার হিস্ট্রি, যার মালিক আপনি এবং যেটি আপনি সঙ্গে নিয়ে যেতে পারেন, MusicBrainz-এর লোকেরা এটি চালান।</string>
-    <string name="listenbrainz_signed_in">%1$s হিসেবে পাঠানো হচ্ছে</string>
-    <string name="listenbrainz_token">ইউজার টোকেন</string>
-    <string name="listenbrainz_token_hint">আপনার ListenBrainz সেটিংস পেজ থেকে ইউজার টোকেন কপি করে এখানে পেস্ট করুন।</string>
-    <string name="listenbrainz_checking">টোকেন চেক করা হচ্ছে…</string>
-    <string name="listenbrainz_refused">ListenBrainz এই টোকেনটি গ্রহণ করেনি।</string>
-    <string name="listenbrainz_save">চেক করে সেভ করুন</string>
-    <string name="listenbrainz_save_desc">কিছু পাঠানোর আগে টোকেনটি কাজ করছে কিনা নিশ্চিত করে</string>
-    <string name="listenbrainz_get_token">টোকেন নিন</string>
-    <string name="listenbrainz_get_token_desc">আপনার ListenBrainz সেটিংস পেজ খোলে</string>
-    <string name="listenbrainz_forget">এই টোকেন ভুলে যান</string>
-    <string name="listenbrainz_forget_desc">পাঠানো বন্ধ করে এবং এই ফোন থেকে টোকেনটি মুছে দেয়</string>
     <string name="sponsorblock_desc">মিউজিক ভিডিওতে কথা, ক্রেডিট আর স্পনসর ব্রেক পার হয়ে যেতে SponsorBlock-এর কমিউনিটি মার্ক ব্যবহার করে। Blazify একটি কোডের মাত্র কয়েকটি অক্ষর দিয়ে জিজ্ঞেস করে, তাই আপনি কী শুনছেন তা সার্ভার কখনো জানতে পারে না।</string>
     <string name="sponsorblock_categories">কী স্কিপ করবেন</string>
     <string name="sponsorblock_non_music">গান নয় এমন সবকিছু</string>

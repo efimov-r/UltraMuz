@@ -659,7 +659,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="import_spotify">Importálás Spotifyból</string>
     <string name="sponsorblock">A nem zenei részek átugrása</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Lejátszás többször</string>
     <string name="repeat_times_hint">A dal ismétlése adott számú alkalommal, utána folytatás</string>
     <string name="repeat_times_left">Még %1$d van hátra</string>
@@ -669,19 +668,6 @@
         <item quantity="one">%1$d alkalom</item>
         <item quantity="other">%1$d alkalom</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Hallgatásaim küldése a ListenBrainznek</string>
-    <string name="listenbrainz_desc">Nyílt hallgatási előzmények, amelyek a tieid és bárhová magaddal viheted őket. A MusicBrainz csapata üzemelteti.</string>
-    <string name="listenbrainz_signed_in">Küldés mint: %1$s</string>
-    <string name="listenbrainz_token">Felhasználói token</string>
-    <string name="listenbrainz_token_hint">Másold ki a felhasználói tokent a ListenBrainz beállításai oldaláról, és illeszd be ide.</string>
-    <string name="listenbrainz_checking">Token ellenőrzése…</string>
-    <string name="listenbrainz_refused">A ListenBrainz nem fogadta el ezt a tokent.</string>
-    <string name="listenbrainz_save">Ellenőrzés és mentés</string>
-    <string name="listenbrainz_save_desc">Meggyőződik róla, hogy a token működik, mielőtt bármit elküldene</string>
-    <string name="listenbrainz_get_token">Token beszerzése</string>
-    <string name="listenbrainz_get_token_desc">Megnyitja a ListenBrainz beállításai oldaladat</string>
-    <string name="listenbrainz_forget">Token elfelejtése</string>
-    <string name="listenbrainz_forget_desc">Leállítja a küldést, és törli a tokent erről a telefonról</string>
     <string name="sponsorblock_desc">A SponsorBlock közösségi jelöléseivel átugorja a beszédet, a stáblistát és a szponzorált részeket a zenei videókban. A Blazify csak egy kód első néhány karakterével kérdez, így a szerver sosem tudja meg, mit hallgatsz.</string>
     <string name="sponsorblock_categories">Mit ugorjon át</string>
     <string name="sponsorblock_non_music">Bármi, ami nem zene</string>

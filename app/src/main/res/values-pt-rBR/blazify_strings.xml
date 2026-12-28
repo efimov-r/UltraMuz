@@ -885,7 +885,6 @@
     <string name="no_recognition_history">Nenhum histórico de reconhecimento</string>
     <string name="import_spotify">Importar do Spotify</string>
     <string name="sponsorblock">Pular as partes que não são a música</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Tocar algumas vezes</string>
     <string name="repeat_times_hint">Repete a música um número definido de vezes e depois continua</string>
     <string name="repeat_times_left">Faltam %1$d</string>
@@ -896,19 +895,6 @@
         <item quantity="many">%1$d vezes</item>
         <item quantity="other">%1$d vezes</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Enviar o que eu ouço para o ListenBrainz</string>
-    <string name="listenbrainz_desc">Um histórico de reprodução aberto, que é seu e vai com você para onde quiser, mantido pelo pessoal do MusicBrainz.</string>
-    <string name="listenbrainz_signed_in">Enviando como %1$s</string>
-    <string name="listenbrainz_token">Token de usuário</string>
-    <string name="listenbrainz_token_hint">Copie o token de usuário na página de configurações do ListenBrainz e cole aqui.</string>
-    <string name="listenbrainz_checking">Verificando o token…</string>
-    <string name="listenbrainz_refused">O ListenBrainz não aceitou esse token.</string>
-    <string name="listenbrainz_save">Verificar e salvar</string>
-    <string name="listenbrainz_save_desc">Confirma que o token funciona antes de enviar qualquer coisa</string>
-    <string name="listenbrainz_get_token">Obter um token</string>
-    <string name="listenbrainz_get_token_desc">Abre sua página de configurações do ListenBrainz</string>
-    <string name="listenbrainz_forget">Esquecer este token</string>
-    <string name="listenbrainz_forget_desc">Para de enviar e remove o token deste celular</string>
     <string name="sponsorblock_desc">Usa as marcações da comunidade do SponsorBlock para pular falas, créditos e patrocínios em videoclipes. O Blazify consulta só pelos primeiros caracteres de um código, então o servidor nunca sabe o que você está ouvindo.</string>
     <string name="sponsorblock_categories">O que pular</string>
     <string name="sponsorblock_non_music">Tudo o que não for música</string>

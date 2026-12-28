@@ -871,7 +871,6 @@
     <string name="no_recognition_history">Chưa có lịch sử nhận dạng</string>
     <string name="import_spotify">Nhập từ Spotify</string>
     <string name="sponsorblock">Bỏ qua phần không phải bài hát</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">Phát lại vài lần</string>
     <string name="repeat_times_hint">Lặp lại bài hát theo số lần đã chọn, rồi phát tiếp</string>
     <string name="repeat_times_left">Còn %1$d lần nữa</string>
@@ -880,19 +879,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d lần</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">Gửi lịch sử nghe của tôi đến ListenBrainz</string>
-    <string name="listenbrainz_desc">Lịch sử nghe nhạc mở, thuộc về bạn và bạn có thể mang theo, do đội ngũ MusicBrainz vận hành.</string>
-    <string name="listenbrainz_signed_in">Đang gửi với tên %1$s</string>
-    <string name="listenbrainz_token">Token người dùng</string>
-    <string name="listenbrainz_token_hint">Sao chép token người dùng từ trang cài đặt ListenBrainz của bạn và dán vào đây.</string>
-    <string name="listenbrainz_checking">Đang kiểm tra token…</string>
-    <string name="listenbrainz_refused">ListenBrainz không chấp nhận token này.</string>
-    <string name="listenbrainz_save">Kiểm tra và lưu</string>
-    <string name="listenbrainz_save_desc">Đảm bảo token hoạt động trước khi gửi bất cứ thứ gì</string>
-    <string name="listenbrainz_get_token">Lấy token</string>
-    <string name="listenbrainz_get_token_desc">Mở trang cài đặt ListenBrainz của bạn</string>
-    <string name="listenbrainz_forget">Xoá token này</string>
-    <string name="listenbrainz_forget_desc">Ngừng gửi và xoá token khỏi điện thoại này</string>
     <string name="sponsorblock_desc">Dùng các đánh dấu từ cộng đồng SponsorBlock để bỏ qua đoạn nói chuyện, phần danh đề và quảng cáo tài trợ trong video ca nhạc. Blazify chỉ hỏi bằng vài ký tự đầu của một mã, nên máy chủ không bao giờ biết bạn đang phát gì.</string>
     <string name="sponsorblock_categories">Những gì cần bỏ qua</string>
     <string name="sponsorblock_non_music">Mọi thứ không phải âm nhạc</string>

@@ -871,7 +871,6 @@
     <string name="no_recognition_history">沒有辨識記錄</string>
     <string name="import_spotify">從 Spotify 匯入</string>
     <string name="sponsorblock">略過不是歌曲的部分</string>
-    <string name="listenbrainz_integration">ListenBrainz</string>
     <string name="repeat_times">指定次數重複播放</string>
     <string name="repeat_times_hint">將歌曲重複播放指定的次數，然後繼續往下播</string>
     <string name="repeat_times_left">還剩 %1$d 次</string>
@@ -880,19 +879,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d 次</item>
     </plurals>
-    <string name="listenbrainz_scrobbling">將我的收聽紀錄傳送到 ListenBrainz</string>
-    <string name="listenbrainz_desc">由 MusicBrainz 團隊經營的開放式收聽紀錄，資料歸你所有，隨時都能帶走。</string>
-    <string name="listenbrainz_signed_in">正在以 %1$s 的身分傳送</string>
-    <string name="listenbrainz_token">使用者權杖</string>
-    <string name="listenbrainz_token_hint">從 ListenBrainz 的設定頁面複製使用者權杖，然後貼到這裡。</string>
-    <string name="listenbrainz_checking">正在檢查權杖…</string>
-    <string name="listenbrainz_refused">ListenBrainz 不接受這個權杖。</string>
-    <string name="listenbrainz_save">檢查並儲存</string>
-    <string name="listenbrainz_save_desc">傳送任何內容前，先確認權杖可以使用</string>
-    <string name="listenbrainz_get_token">取得權杖</string>
-    <string name="listenbrainz_get_token_desc">開啟 ListenBrainz 設定頁面</string>
-    <string name="listenbrainz_forget">移除這個權杖</string>
-    <string name="listenbrainz_forget_desc">停止傳送，並從這支手機刪除權杖</string>
     <string name="sponsorblock_desc">使用 SponsorBlock 社群的標記，略過音樂影片中的談話、片尾名單和贊助廣告。Blazify 只用代碼的前幾個字元查詢，因此伺服器永遠不會知道你在播放什麼。</string>
     <string name="sponsorblock_categories">要略過的內容</string>
     <string name="sponsorblock_non_music">所有非音樂內容</string>

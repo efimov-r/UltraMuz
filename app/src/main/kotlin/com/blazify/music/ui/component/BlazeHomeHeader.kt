@@ -115,8 +115,8 @@ fun BlazeHomeHeader(
     forYouArt: String? = null,
     onSpeedDialClick: (() -> Unit)? = null,
     speedDialArt: String? = null,
-    // The year video, in the card's bottom-right corner while it is offered. Null hides it.
-    onWrappedVideoClick: (() -> Unit)? = null,
+    // Wrapped, in the card's bottom-right corner while it is offered. Null hides it.
+    onWrappedClick: (() -> Unit)? = null,
 ) {
     val darkMode by rememberEnumPreference(DarkModeKey, defaultValue = DarkMode.AUTO)
     val isDark = if (darkMode == DarkMode.AUTO) isSystemInDarkTheme() else darkMode == DarkMode.ON
@@ -302,7 +302,7 @@ fun BlazeHomeHeader(
 
             // In the card's corner, in front of her: a "Wrapped 2026" pill in the Blaze amber, so
             // the year's recap reads as what it is at a glance (a bare share mark did not).
-            onWrappedVideoClick?.let { onClick ->
+            onWrappedClick?.let { onClick ->
                 val label = stringResource(R.string.wrapped_group_title) + " " +
                     com.blazify.music.ui.screens.wrapped.WrappedConstants.year()
                 Box(

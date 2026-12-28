@@ -87,7 +87,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 - `screens/NavigationBuilder.kt` — все маршруты, строками: `artist/{artistId}`, `settings/connection` и т. д.
 - `screens/` — главная, поиск, библиотека, артист, плейлисты, подкасты, эквалайзер, `settings/`, `wrapped/`, `whatsnew/`.
 - `player/` — варианты плеера, мини-плеер, очередь, ошибки воспроизведения.
-- `component/`, `menu/` — общие элементы и нижние меню; `lyricvideo/` — видео из текста песни; `theme/`, `utils/`.
+- `component/`, `menu/` — общие элементы и нижние меню; `theme/`, `utils/`.
 - Общие объекты передаются через CompositionLocal, например `LocalPlayerAwareWindowInsets`.
 
 ## Воспроизведение

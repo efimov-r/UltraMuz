@@ -120,7 +120,6 @@ fun WrappedHomeCard(
     minutes: Long,
     topArtist: String?,
     onOpen: () -> Unit,
-    onVideo: () -> Unit,
     onHide: () -> Unit,
 ) {
     WrappedTheme {
@@ -144,7 +143,7 @@ fun WrappedHomeCard(
                     .clip(RoundedCornerShape(ThumbnailCornerRadius * 2))
                     .background(container)
                     .heightIn(min = 186.dp)
-                    // The whole card opens Wrapped; the ✕ and Video keep their own taps.
+                    // The whole card opens Wrapped; the ✕ keeps its own tap.
                     .clickable(role = Role.Button, onClick = onOpen)
                     .onSizeChanged { size = it },
         ) {
@@ -248,43 +247,21 @@ fun WrappedHomeCard(
                     overflow = TextOverflow.Ellipsis,
                 )
                 Spacer(Modifier.size(11.dp))
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                    val song = animated(rememberSongColors(isDark))
-                    Box(
-                        contentAlignment = Alignment.Center,
-                        modifier =
-                            Modifier
-                                .heightIn(min = 40.dp)
-                                .songFill(song, RoundedCornerShape(50))
-                                .then(if (ready) Modifier.clickable(role = Role.Button, onClick = onOpen) else Modifier)
-                                .graphicsLayer { alpha = if (ready) 1f else 0.6f }
-                                .padding(horizontal = 24.dp, vertical = 9.dp),
-                    ) {
-                        if (ready) {
-                            Text(stringResource(R.string.open), color = song.ink, fontWeight = FontWeight.Bold, fontSize = 15.sp, maxLines = 1)
-                        } else {
-                            com.blazify.music.ui.component.BlazeLoader(modifier = Modifier.size(18.dp), strokeWidth = 2.dp, color = song.ink)
-                        }
-                    }
+                val song = animated(rememberSongColors(isDark))
+                Box(
+                    contentAlignment = Alignment.Center,
+                    modifier =
+                        Modifier
+                            .heightIn(min = 40.dp)
+                            .songFill(song, RoundedCornerShape(50))
+                            .then(if (ready) Modifier.clickable(role = Role.Button, onClick = onOpen) else Modifier)
+                            .graphicsLayer { alpha = if (ready) 1f else 0.6f }
+                            .padding(horizontal = 24.dp, vertical = 9.dp),
+                ) {
                     if (ready) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            modifier =
-                                Modifier
-                                    .clip(RoundedCornerShape(50))
-                                    .clickable(role = Role.Button, onClick = onVideo)
-                                    .padding(horizontal = 6.dp, vertical = 8.dp),
-                        ) {
-                            Icon(painterResource(R.drawable.play), contentDescription = null, tint = onContainer.copy(alpha = 0.85f), modifier = Modifier.size(18.dp))
-                            Spacer(Modifier.width(4.dp))
-                            Text(
-                                stringResource(R.string.wrapped_card_video),
-                                color = onContainer.copy(alpha = 0.85f),
-                                fontWeight = FontWeight.Bold,
-                                fontSize = 14.sp,
-                                maxLines = 1,
-                            )
-                        }
+                        Text(stringResource(R.string.open), color = song.ink, fontWeight = FontWeight.Bold, fontSize = 15.sp, maxLines = 1)
+                    } else {
+                        com.blazify.music.ui.component.BlazeLoader(modifier = Modifier.size(18.dp), strokeWidth = 2.dp, color = song.ink)
                     }
                 }
             }

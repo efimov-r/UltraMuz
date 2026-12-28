@@ -1059,14 +1059,10 @@
     <string name="whats_new_kind_improved">Dipertingkat</string>
     <string name="whats_new_kind_fixed">Dibaiki</string>
     <string name="whats_new_card_position">%1$d daripada %2$d</string>
-    <string name="whats_new_lyric_video_title">Lirik <annotation type="accent">sebagai video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Jadikan lirik sebuah video: pilih bahagiannya, kemudian gayakan perkataan atau letakkannya pada foto anda. Ketik perkataan untuk mengalih atau mengubah saiznya.</string>
     <string name="whats_new_android_auto_title">Lebih baik dalam <annotation type="accent">kereta</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto dibuka pada Untuk anda, menunjukkan lagu, album dan artis anda sebagai kulit dan dimuatkan serta-merta. Ia tidak lagi terus memuatkan pada sesetengah telefon.</string>
     <string name="whats_new_wrapped_title">Tahun anda, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Lagu teratas anda dimainkan sebagai satu campuran yang lancar dan setiap halaman bergerak mengikut rentak. Bukanya dari kad di Utama.</string>
-    <string name="whats_new_year_video_title">Tahun anda <annotation type="accent">dalam video</annotation></string>
-    <string name="whats_new_year_video_desc">30 saat daripada lima lagu teratas anda dengan bunyi dan lirik sebenar. Kongsikannya dari kad ucapan.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 bahasa baharu</annotation></string>
     <string name="whats_new_languages_desc">Setiap skrin kini dalam bahasa Sweden, Finland, Norway, Tamil, Telugu, Malayalam, Punjabi, Parsi, Melayu dan banyak lagi.</string>
     <string name="whats_new_report_title">Laporan yang <annotation type="accent">menerangkan sendiri</annotation></string>
@@ -1177,8 +1173,6 @@
     <string name="report_problem_hide">Sembunyikan butiran</string>
     <string name="report_problem_copied">Laporan disalin. Tampal dalam mesej anda, tiada apa-apa lagi diperlukan.</string>
     <string name="report_problem_paste_in_issue">Laporan disalin. Tampal ke dalam kotak penerangan.</string>
-    <string name="whats_new_any_lyrics_title">Video daripada <annotation type="accent">sebarang lirik</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Lirik tanpa pemasaan, seperti kebanyakan lagu Nepal dan Hindi, kini boleh dijadikan video juga. Alihkan bahagian itu sehingga perkataan sepadan dengan nyanyian.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> hanya satu ketikan</string>
     <string name="whats_new_wrapped_button_desc">Butang Wrapped pada kad ucapan membuka tahun anda, dan menutup kad Wrapped kini bertanya dahulu.</string>
     <string name="whats_new_report_language_title">Laporkan masalah <annotation type="accent">dalam bahasa anda</annotation></string>

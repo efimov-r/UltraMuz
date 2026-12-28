@@ -1095,14 +1095,10 @@
     <string name="whats_new_kind_improved">Îmbunătățit</string>
     <string name="whats_new_kind_fixed">Remediat</string>
     <string name="whats_new_card_position">%1$d din %2$d</string>
-    <string name="whats_new_lyric_video_title">Versuri <annotation type="accent">ca video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Fă un video din versuri: alege fragmentul, apoi stilizează cuvintele sau pune-le pe fotografiile tale. Atinge cuvintele ca să le muți sau să le redimensionezi.</string>
     <string name="whats_new_android_auto_title">Mai bine în <annotation type="accent">mașină</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto se deschide pe Pentru tine, arată melodiile, albumele și artiștii tăi cu coperte și se încarcă imediat. Pe unele telefoane nu mai rămâne blocat la încărcare.</string>
     <string name="whats_new_wrapped_title">Anul tău, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Melodiile tale de top cântă ca un singur mix fluid și fiecare pagină se mișcă pe ritm. Deschide-l din cardul de pe ecranul Acasă.</string>
-    <string name="whats_new_year_video_title">Anul tău <annotation type="accent">ca video</annotation></string>
-    <string name="whats_new_year_video_desc">30 de secunde din top cinci cu sunetul și versurile lor reale. Distribuie-l din cardul de salut.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Încă 18 limbi</annotation></string>
     <string name="whats_new_languages_desc">Fiecare ecran acum în suedeză, finlandeză, norvegiană, tamilă, telugu, malayalam, punjabi, persană, malaeză și altele.</string>
     <string name="whats_new_report_title">Rapoarte care <annotation type="accent">se explică singure</annotation></string>
@@ -1195,8 +1191,6 @@
     <string name="report_problem_hide">Ascunde detaliile</string>
     <string name="report_problem_copied">Raport copiat. Lipește-l în mesajul tău, nu mai e nevoie de nimic altceva.</string>
     <string name="report_problem_paste_in_issue">Raport copiat. Lipește-l în caseta de descriere.</string>
-    <string name="whats_new_any_lyrics_title">Un video din <annotation type="accent">orice versuri</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Versurile fără sincronizare, ca la majoritatea pieselor nepaleze și hindi, pot deveni și ele un video. Mută fragmentul până când cuvintele se potrivesc cu cântecul.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> e la o atingere distanță</string>
     <string name="whats_new_wrapped_button_desc">Butonul Wrapped de pe cardul de salut îți deschide anul, iar închiderea cardului Wrapped cere acum mai întâi confirmarea.</string>
     <string name="whats_new_report_language_title">Raportează o problemă <annotation type="accent">în limba ta</annotation></string>

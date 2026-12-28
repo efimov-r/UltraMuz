@@ -60,9 +60,7 @@ internal fun WrappedDemo(
             stringResource(R.string.wrapped_card_minutes, number.format(YEAR_MINUTES)) + " · " +
                 stringResource(R.string.wrapped_card_top_artist, SAMPLE_SONGS[0].artist)
         val open = stringResource(R.string.open)
-        val video = stringResource(R.string.wrapped_card_video)
         val topSong = stringResource(R.string.wrapped_top_song_title)
-        val play = painterResource(R.drawable.play)
         val resources = LocalContext.current.resources
         DemoCanvas(loopMs = 6800, stillAt = 0.82f, playing = playing, modifier = modifier) { t, c ->
             inDesignBox { u ->
@@ -117,8 +115,6 @@ internal fun WrappedDemo(
                     val tap = press(seg(t, 0.22f, 0.30f))
                     pill(p.accent.fade(card), 20f - tap, 90f - tap * 0.5f, 52f + tap * 2f, 20f + tap, u)
                     centredText(measurer, open, 46f, 100f, 8.5f, p.onAccent.fade(card), u)
-                    icon(play, 86f, 100f, 9f, p.text.fade(card), u)
-                    text(measurer, video, 93f, 95.5f, 8.5f, p.text.fade(card), u, bold = true, maxWidth = 60f)
                 }
 
                 if (page > 0f) {

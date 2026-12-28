@@ -1086,14 +1086,10 @@
     <string name="whats_new_kind_improved">Verbessert</string>
     <string name="whats_new_kind_fixed">Behoben</string>
     <string name="whats_new_card_position">%1$d von %2$d</string>
-    <string name="whats_new_lyric_video_title">Songtexte <annotation type="accent">als Video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Mach aus dem Songtext ein Video: Wähle den Teil, gestalte die Wörter oder lege sie auf deine Fotos. Tippe auf die Wörter, um sie zu verschieben oder ihre Größe zu ändern.</string>
     <string name="whats_new_android_auto_title">Besser im <annotation type="accent">Auto</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto öffnet sich bei Für dich, zeigt deine Songs, Alben und Künstler als Cover und lädt sofort. Auf manchen Handys lädt es nicht mehr endlos.</string>
     <string name="whats_new_wrapped_title">Dein Jahr, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Deine Top-Songs laufen als ein fließender Mix, und jede Seite bewegt sich im Takt. Öffne es über die Karte auf der Startseite.</string>
-    <string name="whats_new_year_video_title">Dein Jahr <annotation type="accent">als Video</annotation></string>
-    <string name="whats_new_year_video_desc">30 Sekunden deiner Top 5 mit echtem Sound und Songtext. Teile es über die Begrüßungskarte.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 weitere Sprachen</annotation></string>
     <string name="whats_new_languages_desc">Jeder Bildschirm jetzt auf Schwedisch, Finnisch, Norwegisch, Tamil, Telugu, Malayalam, Punjabi, Persisch, Malaiisch und mehr.</string>
     <string name="whats_new_report_title">Berichte, die <annotation type="accent">sich selbst erklären</annotation></string>
@@ -1186,8 +1182,6 @@
     <string name="report_problem_hide">Details ausblenden</string>
     <string name="report_problem_copied">Bericht kopiert. Füg ihn in deine Nachricht ein, mehr ist nicht nötig.</string>
     <string name="report_problem_paste_in_issue">Bericht kopiert. Füg ihn in das Beschreibungsfeld ein.</string>
-    <string name="whats_new_any_lyrics_title">Ein Video aus <annotation type="accent">jedem Songtext</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Songtexte ohne Timing, wie bei den meisten nepalesischen und Hindi-Songs, werden jetzt auch zum Video. Verschiebe den Teil, bis die Wörter zum Gesang passen.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> ist nur einen Tipp entfernt</string>
     <string name="whats_new_wrapped_button_desc">Der Wrapped-Button auf der Begrüßungskarte öffnet dein Jahr, und beim Schließen der Wrapped-Karte wird jetzt erst nachgefragt.</string>
     <string name="whats_new_report_language_title">Problem melden <annotation type="accent">in deiner Sprache</annotation></string>

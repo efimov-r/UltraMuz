@@ -6,13 +6,11 @@
 
 package com.blazify.music.ui.screens.wrapped
 
-import com.blazify.innertube.models.AccountInfo
 import com.blazify.music.db.entities.Album
 import com.blazify.music.db.entities.Artist
 import com.blazify.music.db.entities.SongWithStats
 
 data class WrappedState(
-    val accountInfo: AccountInfo? = null,
     val totalMinutes: Long = 0,
     val topSongs: List<SongWithStats> = emptyList(),
     val topArtists: List<Artist> = emptyList(),

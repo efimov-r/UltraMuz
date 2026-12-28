@@ -1104,14 +1104,10 @@
     <string name="whats_new_kind_improved">Vylepšeno</string>
     <string name="whats_new_kind_fixed">Opraveno</string>
     <string name="whats_new_card_position">%1$d z %2$d</string>
-    <string name="whats_new_lyric_video_title">Texty <annotation type="accent">jako video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Udělejte z textu video: vyberte část, pak upravte styl slov nebo je dejte na své fotky. Klepnutím na slova je přesunete nebo změníte jejich velikost.</string>
     <string name="whats_new_android_auto_title">Lepší v <annotation type="accent">autě</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto se otevře na Pro vás, ukáže vaše skladby, alba a interprety jako obaly a načte se hned. Na některých telefonech už se nenačítá donekonečna.</string>
     <string name="whats_new_wrapped_title">Váš rok, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Vaše nejoblíbenější skladby hrají jako jeden plynulý mix a každá stránka se hýbe do rytmu. Otevřete ho z karty na Domů.</string>
-    <string name="whats_new_year_video_title">Váš rok <annotation type="accent">jako video</annotation></string>
-    <string name="whats_new_year_video_desc">30 sekund z vaší top pětky s jejich skutečným zvukem a textem. Sdílejte ho z uvítací karty.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 dalších jazyků</annotation></string>
     <string name="whats_new_languages_desc">Každá obrazovka nově ve švédštině, finštině, norštině, tamilštině, telugštině, malajálamštině, paňdžábštině, perštině, malajštině a dalších.</string>
     <string name="whats_new_report_title">Hlášení, která <annotation type="accent">mluví sama za sebe</annotation></string>
@@ -1204,8 +1200,6 @@
     <string name="report_problem_hide">Skrýt podrobnosti</string>
     <string name="report_problem_copied">Hlášení zkopírováno. Vložte ho do zprávy, nic dalšího není potřeba.</string>
     <string name="report_problem_paste_in_issue">Hlášení zkopírováno. Vložte ho do pole s popisem.</string>
-    <string name="whats_new_any_lyrics_title">Video z <annotation type="accent">jakéhokoli textu</annotation></string>
-    <string name="whats_new_any_lyrics_desc">I texty bez časování, jako u většiny nepálských a hindských písní, se teď dají proměnit ve video. Posouvejte část, dokud slova nesedí se zpěvem.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> na jedno klepnutí</string>
     <string name="whats_new_wrapped_button_desc">Tlačítko Wrapped na uvítací kartě otevře váš rok a zavření karty Wrapped se teď nejdřív zeptá.</string>
     <string name="whats_new_report_language_title">Nahlaste problém <annotation type="accent">ve svém jazyce</annotation></string>

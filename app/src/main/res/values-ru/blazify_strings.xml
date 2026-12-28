@@ -1104,14 +1104,10 @@
     <string name="whats_new_kind_improved">Улучшено</string>
     <string name="whats_new_kind_fixed">Исправлено</string>
     <string name="whats_new_card_position">%1$d из %2$d</string>
-    <string name="whats_new_lyric_video_title">Текст песни <annotation type="accent">в видео</annotation></string>
-    <string name="whats_new_lyric_video_desc">Сделайте видео из текста песни: выберите фрагмент, затем оформите слова или наложите их на свои фото. Нажмите на слова, чтобы переместить их или изменить размер.</string>
     <string name="whats_new_android_auto_title">Лучше в <annotation type="accent">машине</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto открывается на разделе «Для вас», показывает ваши песни, альбомы и исполнителей с обложками и загружается сразу. На некоторых телефонах больше не грузится бесконечно.</string>
     <string name="whats_new_wrapped_title">Ваш год, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Ваши любимые песни звучат одним плавным миксом, а каждая страница движется в ритм. Откройте его с карточки на Главной.</string>
-    <string name="whats_new_year_video_title">Ваш год <annotation type="accent">в видео</annotation></string>
-    <string name="whats_new_year_video_desc">30 секунд из вашей пятёрки лучших с настоящим звуком и текстом. Поделитесь им с карточки приветствия.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Ещё 18 языков</annotation></string>
     <string name="whats_new_languages_desc">Все экраны теперь на шведском, финском, норвежском, тамильском, телугу, малаялам, панджаби, персидском, малайском и других языках.</string>
     <string name="whats_new_report_title">Отчёты, которые <annotation type="accent">говорят сами за себя</annotation></string>
@@ -1204,8 +1200,6 @@
     <string name="report_problem_hide">Скрыть подробности</string>
     <string name="report_problem_copied">Отчёт скопирован. Вставьте его в сообщение, больше ничего не нужно.</string>
     <string name="report_problem_paste_in_issue">Отчёт скопирован. Вставьте его в поле описания.</string>
-    <string name="whats_new_any_lyrics_title">Видео из <annotation type="accent">любого текста</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Тексты без синхронизации, как у большинства песен на непальском и хинди, тоже можно превратить в видео. Сдвигайте фрагмент, пока слова не совпадут с пением.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> — в одно касание</string>
     <string name="whats_new_wrapped_button_desc">Кнопка Wrapped на карточке приветствия открывает ваш год, а при закрытии карточки Wrapped теперь сначала появляется вопрос.</string>
     <string name="whats_new_report_language_title">Сообщить о проблеме <annotation type="accent">на вашем языке</annotation></string>

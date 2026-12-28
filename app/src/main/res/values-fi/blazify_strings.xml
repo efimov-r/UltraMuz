@@ -1052,14 +1052,10 @@
     <string name="whats_new_kind_improved">Parannettu</string>
     <string name="whats_new_kind_fixed">Korjattu</string>
     <string name="whats_new_card_position">%1$d/%2$d</string>
-    <string name="whats_new_lyric_video_title">Sanoitukset <annotation type="accent">videona</annotation></string>
-    <string name="whats_new_lyric_video_desc">Tee sanoituksista video: valitse kohta, muotoile sanat tai aseta ne omien kuviesi päälle. Napauta sanoja siirtääksesi niitä tai muuttaaksesi kokoa.</string>
     <string name="whats_new_android_auto_title">Parempi <annotation type="accent">autossa</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto avautuu Sinulle-näkymään, näyttää kappaleesi, albumisi ja artistisi kansikuvina ja latautuu heti. Joillain puhelimilla se ei enää jää lataamaan loputtomiin.</string>
     <string name="whats_new_wrapped_title">Vuotesi, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Suosikkikappaleesi soivat yhtenä sulavana miksauksena ja jokainen sivu liikkuu tahdissa. Avaa se etusivun kortista.</string>
-    <string name="whats_new_year_video_title">Vuotesi <annotation type="accent">videona</annotation></string>
-    <string name="whats_new_year_video_desc">30 sekuntia top viidestäsi aidolla äänellä ja sanoituksilla. Jaa se tervehdyskortista.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 uutta kieltä</annotation></string>
     <string name="whats_new_languages_desc">Jokainen näkymä nyt ruotsiksi, suomeksi, norjaksi, tamiliksi, teluguksi, malajalamiksi, punjabiksi, persiaksi, malaijiksi ja muilla kielillä.</string>
     <string name="whats_new_report_title">Raportit, jotka <annotation type="accent">selittävät itsensä</annotation></string>
@@ -1186,8 +1182,6 @@
     <string name="report_problem_hide">Piilota tiedot</string>
     <string name="report_problem_copied">Raportti kopioitu. Liitä se viestiisi, muuta ei tarvita.</string>
     <string name="report_problem_paste_in_issue">Raportti kopioitu. Liitä se kuvauskenttään.</string>
-    <string name="whats_new_any_lyrics_title">Video <annotation type="accent">mistä tahansa sanoituksesta</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Ajoittamattomista sanoituksista, kuten useimmissa nepalilaisissa ja hindinkielisissä kappaleissa, voi nyt myös tehdä videon. Siirrä kohtaa, kunnes sanat osuvat lauluun.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> yhden napautuksen päässä</string>
     <string name="whats_new_wrapped_button_desc">Tervehdyskortin Wrapped-painike avaa vuotesi, ja Wrapped-kortin sulkeminen kysyy nyt ensin.</string>
     <string name="whats_new_report_language_title">Ilmoita ongelmasta <annotation type="accent">omalla kielelläsi</annotation></string>

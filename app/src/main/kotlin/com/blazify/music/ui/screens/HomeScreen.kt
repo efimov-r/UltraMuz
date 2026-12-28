@@ -706,8 +706,8 @@ fun HomeScreen(
     val shouldShowWrappedCard by viewModel.showWrappedCard.collectAsStateWithLifecycle()
     val wrappedState by viewModel.wrappedManager.state.collectAsStateWithLifecycle()
     val isWrappedDataReady = wrappedState.isDataReady
-    // The greeting card's Wrapped pill opens Wrapped, which ends on the year video.
-    val showWrappedVideoButton by viewModel.showWrappedVideoButton.collectAsStateWithLifecycle()
+    // The greeting card's Wrapped pill opens Wrapped.
+    val showWrappedButton by viewModel.showWrappedButton.collectAsStateWithLifecycle()
     // The Wrapped card's ✕ asks first: once hidden it stays gone for the year.
     var confirmHideWrapped by remember { mutableStateOf(false) }
 
@@ -1395,7 +1395,7 @@ fun HomeScreen(
                             } else {
                                 null
                             },
-                        onWrappedVideoClick = if (showWrappedVideoButton) {
+                        onWrappedClick = if (showWrappedButton) {
                             { navController.navigate("wrapped") }
                         } else {
                             null
@@ -1618,7 +1618,6 @@ fun HomeScreen(
                                 minutes = wrappedState.totalMinutes,
                                 topArtist = wrappedState.topArtists.firstOrNull()?.artist?.name,
                                 onOpen = { navController.navigate("wrapped") },
-                                onVideo = { navController.navigate("wrapped?video=true") },
                                 onHide = { confirmHideWrapped = true },
                             )
                         }

@@ -1086,14 +1086,10 @@
     <string name="whats_new_kind_improved">İyileştirildi</string>
     <string name="whats_new_kind_fixed">Düzeltildi</string>
     <string name="whats_new_card_position">%1$d. kart, toplam %2$d</string>
-    <string name="whats_new_lyric_video_title">Şarkı sözleri <annotation type="accent">video olarak</annotation></string>
-    <string name="whats_new_lyric_video_desc">Şarkı sözlerinden video yap: bölümü seç, ardından kelimelere stil ver ya da fotoğraflarının üzerine yerleştir. Taşımak veya boyutlandırmak için kelimelere dokun.</string>
     <string name="whats_new_android_auto_title"><annotation type="accent">Arabada</annotation> daha iyi</string>
     <string name="whats_new_android_auto_desc">Android Auto Sizin için bölümünde açılır, şarkılarını, albümlerini ve sanatçılarını kapaklarıyla gösterir ve hemen yüklenir. Bazı telefonlarda artık sonsuza dek yüklenmiyor.</string>
     <string name="whats_new_wrapped_title">Senin yılın, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">En sevdiğin şarkılar tek bir akıcı miks olarak çalar ve her sayfa ritimle hareket eder. Ana Sayfa\'daki karttan aç.</string>
-    <string name="whats_new_year_video_title">Senin yılın <annotation type="accent">video olarak</annotation></string>
-    <string name="whats_new_year_video_desc">En iyi beşinden 30 saniye, gerçek sesi ve sözleriyle. Karşılama kartından paylaş.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 yeni dil</annotation></string>
     <string name="whats_new_languages_desc">Her ekran artık İsveççe, Fince, Norveççe, Tamilce, Telugu, Malayalam, Pencapça, Farsça, Malayca ve daha fazlasında.</string>
     <string name="whats_new_report_title"><annotation type="accent">Kendini anlatan</annotation> raporlar</string>
@@ -1186,8 +1182,6 @@
     <string name="report_problem_hide">Ayrıntıları gizle</string>
     <string name="report_problem_copied">Rapor kopyalandı. Mesajınıza yapıştırın, başka bir şey gerekmez.</string>
     <string name="report_problem_paste_in_issue">Rapor kopyalandı. Açıklama kutusuna yapıştırın.</string>
-    <string name="whats_new_any_lyrics_title"><annotation type="accent">Her şarkı sözünden</annotation> video</string>
-    <string name="whats_new_any_lyrics_desc">Çoğu Nepalce ve Hintçe şarkı gibi zamanlaması olmayan sözler de artık videoya dönüşebilir. Sözler şarkıyla eşleşene kadar bölümü kaydır.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> bir dokunuş uzağında</string>
     <string name="whats_new_wrapped_button_desc">Karşılama kartındaki Wrapped düğmesi yılını açar, Wrapped kartını kapatırken de artık önce sorulur.</string>
     <string name="whats_new_report_language_title">Sorunu <annotation type="accent">kendi dilinde</annotation> bildir</string>

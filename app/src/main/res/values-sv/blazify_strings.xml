@@ -1064,14 +1064,10 @@
     <string name="whats_new_kind_improved">Förbättrat</string>
     <string name="whats_new_kind_fixed">Åtgärdat</string>
     <string name="whats_new_card_position">%1$d av %2$d</string>
-    <string name="whats_new_lyric_video_title">Låttexter <annotation type="accent">som video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Gör en video av låttexten: välj delen, ge orden stil eller lägg dem på dina foton. Tryck på orden för att flytta dem eller ändra storlek.</string>
     <string name="whats_new_android_auto_title">Bättre i <annotation type="accent">bilen</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto öppnas på För dig, visar dina låtar, album och artister som omslag och laddar direkt. Den fastnar inte längre i laddning på vissa telefoner.</string>
     <string name="whats_new_wrapped_title">Ditt år, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Dina topplåtar spelas som en enda flytande mix och varje sida rör sig i takt. Öppna den från kortet på Hem.</string>
-    <string name="whats_new_year_video_title">Ditt år <annotation type="accent">som video</annotation></string>
-    <string name="whats_new_year_video_desc">30 sekunder av din topp fem med riktigt ljud och text. Dela den från hälsningskortet.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 nya språk</annotation></string>
     <string name="whats_new_languages_desc">Varje skärm nu på svenska, finska, norska, tamil, telugu, malayalam, punjabi, persiska, malajiska och fler.</string>
     <string name="whats_new_report_title">Rapporter som <annotation type="accent">förklarar sig själva</annotation></string>
@@ -1186,8 +1182,6 @@
     <string name="report_problem_hide">Dölj detaljerna</string>
     <string name="report_problem_copied">Rapporten har kopierats. Klistra in den i ditt meddelande, inget mer behövs.</string>
     <string name="report_problem_paste_in_issue">Rapporten har kopierats. Klistra in den i beskrivningsrutan.</string>
-    <string name="whats_new_any_lyrics_title">En video av <annotation type="accent">vilken låttext som helst</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Låttexter utan tidsangivelse, som de flesta nepalesiska och hindispråkiga låtar, kan också bli en video. Flytta delen tills orden stämmer med sången.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> är ett tryck bort</string>
     <string name="whats_new_wrapped_button_desc">Wrapped-knappen på hälsningskortet öppnar ditt år, och när du stänger Wrapped-kortet frågar appen nu först.</string>
     <string name="whats_new_report_language_title">Rapportera ett problem <annotation type="accent">på ditt språk</annotation></string>

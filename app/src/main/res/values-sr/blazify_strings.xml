@@ -1052,14 +1052,10 @@
     <string name="whats_new_kind_improved">Побољшано</string>
     <string name="whats_new_kind_fixed">Исправљено</string>
     <string name="whats_new_card_position">%1$d од %2$d</string>
-    <string name="whats_new_lyric_video_title">Текстови <annotation type="accent">као видео</annotation></string>
-    <string name="whats_new_lyric_video_desc">Направи видео од текста: изабери део, па уреди речи или их стави на своје фотографије. Додирни речи да их помериш или промениш величину.</string>
     <string name="whats_new_android_auto_title">Боље у <annotation type="accent">колима</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto се отвара на „За тебе“, приказује твоје песме, албуме и извођаче као омоте и учитава се одмах. На неким телефонима више не учитава без краја.</string>
     <string name="whats_new_wrapped_title">Твоја година, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Твоје омиљене песме свирају као један течан микс, а свака страница се креће у ритму. Отвори га са картице на Почетној.</string>
-    <string name="whats_new_year_video_title">Твоја година <annotation type="accent">као видео</annotation></string>
-    <string name="whats_new_year_video_desc">30 секунди твојих топ пет песама са правим звуком и текстом. Подели га са картице поздрава.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Још 18 језика</annotation></string>
     <string name="whats_new_languages_desc">Сваки екран сада и на шведском, финском, норвешком, тамилском, телугуу, малајаламу, панџапском, персијском, малајском и другим језицима.</string>
     <string name="whats_new_report_title">Пријаве које <annotation type="accent">саме објашњавају</annotation></string>
@@ -1195,8 +1191,6 @@
     <string name="report_problem_hide">Сакриј детаље</string>
     <string name="report_problem_copied">Извештај је копиран. Налепи га у своју поруку, ништа друго није потребно.</string>
     <string name="report_problem_paste_in_issue">Извештај је копиран. Налепи га у поље за опис.</string>
-    <string name="whats_new_any_lyrics_title">Видео од <annotation type="accent">било ког текста</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Текстови без тајминга, као код већине непалских и хинди песама, сада могу постати видео. Помери део док се речи не поклопе са певањем.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> на један додир</string>
     <string name="whats_new_wrapped_button_desc">Дугме Wrapped на картици поздрава отвара твоју годину, а затварање картице Wrapped сада прво тражи потврду.</string>
     <string name="whats_new_report_language_title">Пријави проблем <annotation type="accent">на свом језику</annotation></string>

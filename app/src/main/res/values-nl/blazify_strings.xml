@@ -1086,14 +1086,10 @@
     <string name="whats_new_kind_improved">Verbeterd</string>
     <string name="whats_new_kind_fixed">Opgelost</string>
     <string name="whats_new_card_position">%1$d van %2$d</string>
-    <string name="whats_new_lyric_video_title">Songteksten <annotation type="accent">als video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Maak een video van de songtekst: kies het stuk, geef de woorden stijl of zet ze op je foto\'s. Tik op de woorden om ze te verplaatsen of van grootte te veranderen.</string>
     <string name="whats_new_android_auto_title">Beter in de <annotation type="accent">auto</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto opent op Voor jou, toont je nummers, albums en artiesten als hoesjes en laadt meteen. Op sommige telefoons blijft het niet meer eindeloos laden.</string>
     <string name="whats_new_wrapped_title">Jouw jaar, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Je topnummers spelen als één vloeiende mix en elke pagina beweegt op de beat. Open het via de kaart op Thuis.</string>
-    <string name="whats_new_year_video_title">Jouw jaar <annotation type="accent">als video</annotation></string>
-    <string name="whats_new_year_video_desc">30 seconden van je top vijf met hun echte geluid en tekst. Deel het via de begroetingskaart.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 nieuwe talen</annotation></string>
     <string name="whats_new_languages_desc">Elk scherm nu in het Zweeds, Fins, Noors, Tamil, Telugu, Malayalam, Punjabi, Perzisch, Maleis en meer.</string>
     <string name="whats_new_report_title">Meldingen die <annotation type="accent">zichzelf uitleggen</annotation></string>
@@ -1186,8 +1182,6 @@
     <string name="report_problem_hide">Details verbergen</string>
     <string name="report_problem_copied">Rapport gekopieerd. Plak het in je bericht, meer is niet nodig.</string>
     <string name="report_problem_paste_in_issue">Rapport gekopieerd. Plak het in het beschrijvingsveld.</string>
-    <string name="whats_new_any_lyrics_title">Een video van <annotation type="accent">elke songtekst</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Songteksten zonder timing, zoals bij de meeste Nepalese en Hindi nummers, kunnen nu ook een video worden. Verschuif het stuk tot de woorden bij de zang passen.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> met één tik</string>
     <string name="whats_new_wrapped_button_desc">De Wrapped-knop op de begroetingskaart opent je jaar, en bij het sluiten van de Wrapped-kaart wordt nu eerst gevraagd of je het zeker weet.</string>
     <string name="whats_new_report_language_title">Meld een probleem <annotation type="accent">in je eigen taal</annotation></string>

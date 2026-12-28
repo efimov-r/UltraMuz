@@ -1056,14 +1056,10 @@
     <string name="whats_new_kind_improved">Pinahusay</string>
     <string name="whats_new_kind_fixed">Inayos</string>
     <string name="whats_new_card_position">%1$d ng %2$d</string>
-    <string name="whats_new_lyric_video_title">Lyrics bilang <annotation type="accent">video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Gawing video ang lyrics: piliin ang bahagi, saka i-style ang mga salita o ilagay sa iyong mga larawan. I-tap ang mga salita para ilipat o baguhin ang laki.</string>
     <string name="whats_new_android_auto_title">Mas maganda sa <annotation type="accent">kotse</annotation></string>
     <string name="whats_new_android_auto_desc">Bumubukas ang Android Auto sa Para sa iyo, ipinapakita ang iyong mga kanta, album at artist bilang cover at agad na naglo-load. Hindi na ito naiipit sa pag-load sa ilang phone.</string>
     <string name="whats_new_wrapped_title">Ang taon mo, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Tumutugtog ang iyong mga top song bilang isang tuloy-tuloy na mix at gumagalaw ang bawat pahina sa beat. Buksan ito mula sa card sa Home.</string>
-    <string name="whats_new_year_video_title">Ang taon mo bilang <annotation type="accent">video</annotation></string>
-    <string name="whats_new_year_video_desc">30 segundo ng iyong top five na may tunay na tunog at lyrics. I-share ito mula sa greeting card.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 pang wika</annotation></string>
     <string name="whats_new_languages_desc">Bawat screen ay nasa Swedish, Finnish, Norwegian, Tamil, Telugu, Malayalam, Punjabi, Persian, Malay at iba pa.</string>
     <string name="whats_new_report_title">Mga report na <annotation type="accent">nagpapaliwanag na</annotation></string>
@@ -1186,8 +1182,6 @@
     <string name="report_problem_hide">Itago ang mga detalye</string>
     <string name="report_problem_copied">Nakopya ang report. I-paste ito sa mensahe mo, wala nang ibang kailangan.</string>
     <string name="report_problem_paste_in_issue">Nakopya ang report. I-paste ito sa kahon ng paglalarawan.</string>
-    <string name="whats_new_any_lyrics_title">Video mula sa <annotation type="accent">anumang lyrics</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Pwede na ring gawing video ang lyrics na walang timing, gaya ng karamihan sa mga kantang Nepali at Hindi. Ilipat ang bahagi hanggang tumugma ang mga salita sa pagkanta.</string>
     <string name="whats_new_wrapped_button_title">Isang tap na lang ang <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_button_desc">Binubuksan ng Wrapped button sa greeting card ang taon mo, at nagtatanong muna ngayon bago isara ang Wrapped card.</string>
     <string name="whats_new_report_language_title">Mag-report ng problema <annotation type="accent">sa iyong wika</annotation></string>

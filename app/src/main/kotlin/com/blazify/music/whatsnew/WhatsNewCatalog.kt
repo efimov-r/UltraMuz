@@ -30,14 +30,8 @@ enum class DemoId {
     /** Real Android Auto screens, For you and Playlists, side by side. */
     CAR_SCREENS,
 
-    /** Make video on the lyrics, the editor with its words lighting up, and Poster picked. */
-    LYRIC_VIDEO,
-
     /** The Home Wrapped card, then the most played song with its disc and the minutes counting. */
     WRAPPED,
-
-    /** The year video picker, the wait screen, then the finished video with Share. */
-    YEAR_VIDEO,
 
     /** App language: the list in each language's own name, and Home switching to it. */
     LANGUAGES,
@@ -101,14 +95,6 @@ object WhatsNewCatalog {
                 entries =
                     listOf(
                         FeatureEntry(
-                            id = "any_lyrics_video",
-                            heading = R.string.whats_new_any_lyrics_title,
-                            description = R.string.whats_new_any_lyrics_desc,
-                            demo = DemoId.LYRIC_VIDEO,
-                            icon = R.drawable.lyric_movie,
-                            kind = FeatureKind.IMPROVED,
-                        ),
-                        FeatureEntry(
                             id = "wrapped_button",
                             heading = R.string.whats_new_wrapped_button_title,
                             description = R.string.whats_new_wrapped_button_desc,
@@ -139,13 +125,6 @@ object WhatsNewCatalog {
                 entries =
                     listOf(
                         FeatureEntry(
-                            id = "lyric_video",
-                            heading = R.string.whats_new_lyric_video_title,
-                            description = R.string.whats_new_lyric_video_desc,
-                            demo = DemoId.LYRIC_VIDEO,
-                            icon = R.drawable.lyric_movie,
-                        ),
-                        FeatureEntry(
                             id = "playlist_import",
                             heading = R.string.whats_new_import_title,
                             description = R.string.whats_new_import_desc,
@@ -166,13 +145,6 @@ object WhatsNewCatalog {
                             description = R.string.whats_new_wrapped_desc,
                             demo = DemoId.WRAPPED,
                             icon = R.drawable.celebration,
-                        ),
-                        FeatureEntry(
-                            id = "year_video",
-                            heading = R.string.whats_new_year_video_title,
-                            description = R.string.whats_new_year_video_desc,
-                            demo = DemoId.YEAR_VIDEO,
-                            icon = R.drawable.slow_motion_video,
                         ),
                         FeatureEntry(
                             id = "fewer_stops",

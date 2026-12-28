@@ -393,9 +393,9 @@ class HomeViewModel @Inject constructor(
         WrappedConstants.isSeason() && (!seen || showWrappedPref)
     }.stateIn(viewModelScope, SharingStarted.Lazily, false)
 
-    // The greeting card's year-video button: its own season, and only with five songs to show.
-    val showWrappedVideoButton: StateFlow<Boolean> = wrappedManager.state.map { state ->
-        WrappedConstants.isVideoSeason() && state.isDataReady && state.topSongs.size >= 5
+    // The greeting card's Wrapped button: its own season, and only with five songs to show.
+    val showWrappedButton: StateFlow<Boolean> = wrappedManager.state.map { state ->
+        WrappedConstants.isButtonSeason() && state.isDataReady && state.topSongs.size >= 5
     }.stateIn(viewModelScope, SharingStarted.Lazily, false)
 
     /**
@@ -999,9 +999,9 @@ class HomeViewModel @Inject constructor(
 
         // Prepare wrapped data in background
         viewModelScope.launch(Dispatchers.IO) {
-            // The card needs the data, and so does the greeting card's video button, which stays
+            // The card needs the data, and so does the greeting card's Wrapped button, which stays
             // when the Wrapped card is closed.
-            showWrappedCard.map { it || WrappedConstants.isVideoSeason() }.distinctUntilChanged().collect { shouldShow ->
+            showWrappedCard.map { it || WrappedConstants.isButtonSeason() }.distinctUntilChanged().collect { shouldShow ->
                 if (shouldShow && !wrappedManager.state.value.isDataReady) {
                     try {
                         wrappedManager.prepare()
@@ -1017,7 +1017,7 @@ class HomeViewModel @Inject constructor(
         }
 
         // Songs played since the year was counted: count again a little after the plays settle,
-        // so the Wrapped card and the year-video button follow without reopening the app.
+        // so the Wrapped card and the Wrapped button follow without reopening the app.
         viewModelScope.launch(Dispatchers.IO) {
             val year = WrappedConstants.year()
             database

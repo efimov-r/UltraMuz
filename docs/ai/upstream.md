@@ -163,4 +163,13 @@ Discord удалён 2026-12-29 ([decisions.md](decisions.md)):
 - Не возвращать `DiscordOAuthActivity` в manifest, `DISCORD_APP_ID` и `libs.browser` в `app/build.gradle.kts`, ключи `Discord*` в `PreferenceKeys.kt`, строки `discord_*` и `enable_discord_rpc`.
 - После слияния искать `discord` по `app/src` без учёта регистра: остаться должна только `ignore_audio_focus_description`, где это пример приложения для звонков.
 
+Видео итогов года и видео из текста песни удалены 2026-12-29 ([decisions.md](decisions.md)):
+
+- `ui/lyricvideo/`, `ui/screens/wrapped/share/` (код и тесты), `assets/yearvideo/`, `LyricVideoDemo.kt`, `YearVideoDemo.kt` и иконки `lyric_*.xml` оставить удалёнными. Новый файл там приходит без конфликта: после слияния проверить, что этих папок нет.
+- Правки автора в `chorusMs()` и `pickChorus()` из `YearVideoMaker.kt` переносить в наш `wrapped/ChorusFinder.kt`: от них зависит музыка на страницах итогов.
+- У нас переименованы `showWrappedVideoButton` → `showWrappedButton`, `onWrappedVideoClick` → `onWrappedClick`, `isVideoSeason` → `isButtonSeason`.
+- В `DownloadUtil.kt` не возвращать `songReader()` и `FRESH_ADDRESS`, в `WrappedState` — `accountInfo`.
+- Новые строки автора `year_video_*`, `yv_*`, `lyric_*` (не `lyrics_*`) не брать.
+- После слияния искать `lyricvideo`, `yearvideo` и `year_video` по `app/src` без учёта регистра: остаться ничего не должно.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

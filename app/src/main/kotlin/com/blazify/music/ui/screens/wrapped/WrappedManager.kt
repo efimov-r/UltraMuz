@@ -9,7 +9,6 @@ package com.blazify.music.ui.screens.wrapped
 import android.content.Context
 import android.graphics.Bitmap
 import com.blazify.innertube.YouTube
-import com.blazify.innertube.models.AccountInfo
 import com.blazify.music.constants.ArtistSongSortType
 import com.blazify.music.db.DatabaseDao
 import com.blazify.music.db.entities.Artist
@@ -196,7 +195,6 @@ class WrappedManager(
         val toTimestamp = WrappedConstants.end(year)
 
         withContext(Dispatchers.IO) {
-            val accountInfoDeferred = async { YouTube.accountInfo().getOrNull() }
             val topSongsDeferred = async { databaseDao.mostPlayedSongsStats(fromTimestamp, toTimeStamp = toTimestamp, limit = 30).first() }
             val topArtistsDeferred = async { databaseDao.mostPlayedArtists(fromTimestamp, toTimeStamp = toTimestamp, limit = 5).first() }
             // A folder that Android filed untagged files under ("Download") is not an album, even
@@ -215,7 +213,6 @@ class WrappedManager(
             val totalPlayTimeMsDeferred = async { databaseDao.getTotalPlayTimeInRange(fromTimestamp, toTimestamp).first() ?: 0L }
 
             val results = awaitAll(
-                accountInfoDeferred,
                 topSongsDeferred,
                 topArtistsDeferred,
                 topAlbumsDeferred,
@@ -226,22 +223,21 @@ class WrappedManager(
             )
 
             @Suppress("UNCHECKED_CAST")
-            val topSongsResult = results[1] as List<SongWithStats>
+            val topSongsResult = results[0] as List<SongWithStats>
             @Suppress("UNCHECKED_CAST")
-            val topAlbumsResult = results[3] as List<com.blazify.music.db.entities.Album>
+            val topAlbumsResult = results[2] as List<com.blazify.music.db.entities.Album>
             @Suppress("UNCHECKED_CAST")
-            val topArtistsResult = withPictures(results[2] as List<Artist>, fromTimestamp, toTimestamp)
+            val topArtistsResult = withPictures(results[1] as List<Artist>, fromTimestamp, toTimestamp)
             _state.update {
                 it.copy(
-                    accountInfo = results[0] as AccountInfo?,
                     topSongs = topSongsResult,
                     topArtists = topArtistsResult,
                     top5Albums = topAlbumsResult,
                     topAlbum = topAlbumsResult.firstOrNull(),
-                    uniqueSongCount = results[4] as Int,
-                    uniqueArtistCount = results[5] as Int,
-                    totalAlbums = results[6] as Int,
-                    totalMinutes = (results[7] as Long) / 1000 / 60
+                    uniqueSongCount = results[3] as Int,
+                    uniqueArtistCount = results[4] as Int,
+                    totalAlbums = results[5] as Int,
+                    totalMinutes = (results[6] as Long) / 1000 / 60
                 )
             }
         }

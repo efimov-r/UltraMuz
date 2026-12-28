@@ -1086,14 +1086,10 @@
     <string name="whats_new_kind_improved">Továbbfejlesztve</string>
     <string name="whats_new_kind_fixed">Javítva</string>
     <string name="whats_new_card_position">%1$d / %2$d</string>
-    <string name="whats_new_lyric_video_title">Dalszöveg <annotation type="accent">videóként</annotation></string>
-    <string name="whats_new_lyric_video_desc">Készíts videót a dalszövegből: válaszd ki a részt, formázd a szavakat, vagy tedd őket a fotóidra. Koppints a szavakra az áthelyezéshez vagy átméretezéshez.</string>
     <string name="whats_new_android_auto_title">Jobb az <annotation type="accent">autóban</annotation></string>
     <string name="whats_new_android_auto_desc">Az Android Auto a Neked oldalon nyílik meg, borítóként mutatja a dalaidat, albumaidat és előadóidat, és azonnal betölt. Egyes telefonokon már nem tölt a végtelenségig.</string>
     <string name="whats_new_wrapped_title">Az éved <annotation type="accent">Wrapped</annotation> összegzése</string>
     <string name="whats_new_wrapped_desc">A kedvenc dalaid egyetlen folyamatos mixként szólnak, és minden oldal a ritmusra mozog. A Kezdőlap kártyájáról nyithatod meg.</string>
-    <string name="whats_new_year_video_title">Az éved <annotation type="accent">videóban</annotation></string>
-    <string name="whats_new_year_video_desc">30 másodperc a top ötödből, valódi hanggal és dalszöveggel. Oszd meg az üdvözlőkártyáról.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 új nyelv</annotation></string>
     <string name="whats_new_languages_desc">Minden képernyő már svédül, finnül, norvégul, tamilul, teluguul, malajálamul, pandzsábiul, perzsául, malájul és más nyelveken is.</string>
     <string name="whats_new_report_title">Jelentések, amelyek <annotation type="accent">magukért beszélnek</annotation></string>
@@ -1186,8 +1182,6 @@
     <string name="report_problem_hide">Részletek elrejtése</string>
     <string name="report_problem_copied">Jelentés másolva. Illeszd be az üzenetedbe, más nem kell.</string>
     <string name="report_problem_paste_in_issue">Jelentés másolva. Illeszd be a leírás mezőbe.</string>
-    <string name="whats_new_any_lyrics_title">Videó <annotation type="accent">bármilyen dalszövegből</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Az időzítés nélküli dalszövegekből, mint a legtöbb nepáli és hindi dalé, is lehet videó. Mozgasd a részt, amíg a szavak egyeznek az énekkel.</string>
     <string name="whats_new_wrapped_button_title">A <annotation type="accent">Wrapped</annotation> egy koppintásra van</string>
     <string name="whats_new_wrapped_button_desc">Az üdvözlőkártyán lévő Wrapped gomb megnyitja az évedet, a Wrapped kártya bezárása pedig most előbb rákérdez.</string>
     <string name="whats_new_report_language_title">Hibajelentés <annotation type="accent">a saját nyelveden</annotation></string>

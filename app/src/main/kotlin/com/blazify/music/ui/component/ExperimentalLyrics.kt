@@ -7,7 +7,6 @@
 package com.blazify.music.ui.component
 
 import androidx.media3.common.C
-import androidx.compose.runtime.produceState
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Intent
@@ -267,30 +266,6 @@ fun ExperimentalLyrics(
     // the view model only puts the head entry in front when timestamps were parsed. Anything
     // else gets the scroll that follows playback progress instead of waiting for a line time.
     val isSynced = remember(lines) { lines.firstOrNull() === LyricsEntry.HEAD_LYRICS_ENTRY }
-    // The lines a lyric video can use: synced ones as they are, plain ones spread over the song.
-    // Null when there is nothing to make a video from.
-    // The song's length: from its details, or from the player once it knows (a song opened
-    // from search can come without one).
-    val playerDurationMs by produceState(0L, mediaMetadata?.id) {
-        value = 0L
-        while (true) {
-            val d = playerConnection.player.duration
-            if (d != C.TIME_UNSET && d > 0) {
-                value = d
-                break
-            }
-            delay(500)
-        }
-    }
-    val videoDurationMs = playerDurationMs.takeIf { it > 0 }
-        ?: ((mediaMetadata?.duration ?: 0).coerceAtLeast(0) * 1000L)
-    val videoEntries: List<LyricsEntry>? = remember(lines, isSynced, videoDurationMs) {
-        when {
-            lines.isEmpty() -> null
-            isSynced -> lines.toList().takeIf { com.blazify.music.ui.lyricvideo.LyricClip.synced(it) }
-            else -> com.blazify.music.ui.lyricvideo.LyricClip.estimated(lines.toList(), videoDurationMs, PLAIN_LYRIC_LAG_MS)
-        }
-    }
 
     // For PLAIN (un-timestamped) lyrics we drive the scroll from playback progress.
     // Weight each line by how much text it carries (long lines linger, short ones
@@ -381,7 +356,6 @@ fun ExperimentalLyrics(
     var isSeeking by remember { mutableStateOf(false) }
     var showProgressDialog by remember { mutableStateOf(false) }
     var showShareDialog by remember { mutableStateOf(false) }
-    var lyricVideoRequest by remember { mutableStateOf<com.blazify.music.ui.lyricvideo.LyricVideoRequest?>(null) }
     var showColorPickerDialog by remember { mutableStateOf(false) }
     var shareDialogData by remember { mutableStateOf<Triple<String, String, String>?>(null) }
     var isSelectionModeActive by rememberSaveable { mutableStateOf(false) }
@@ -928,25 +902,6 @@ fun ExperimentalLyrics(
                 val text = selectedIndices.sorted().mapNotNull { lines.getOrNull(it)?.text }.joinToString("\n")
                 if (text.isNotBlank()) {
                     shareDialogData = Triple(text, mediaMetadata?.title ?: "", mediaMetadata?.artists?.joinToString { it.name } ?: "")
-                    // The lines themselves, for a lyric video: it needs their times, not just words.
-                    val meta = mediaMetadata
-                    // Lyrics that came with times, or plain ones with their lines spread over the song.
-                    val timed = videoEntries
-                    lyricVideoRequest =
-                        if (meta != null && timed != null) {
-                            com.blazify.music.ui.lyricvideo.LyricVideoRequest(
-                                id = meta.id,
-                                title = meta.title,
-                                artist = meta.artists.joinToString { it.name },
-                                thumbnailUrl = meta.thumbnailUrl,
-                                durationMs = videoDurationMs,
-                                entries = timed,
-                                selected = selectedIndices.sorted(),
-                                estimated = !isSynced,
-                            )
-                        } else {
-                            null
-                        }
                     showShareDialog = true
                 }
                 isSelectionModeActive = false; selectedIndices.clear()
@@ -955,9 +910,6 @@ fun ExperimentalLyrics(
 
         // The source picker — top-centre of the lyrics pane, and gone in full screen,
         // which is the one place somebody asked for nothing but the words.
-        // Make video sits beside it, for every song with lyrics: plain ones get their lines
-        // spread over the song (see videoEntries).
-        val canMakeVideo = videoEntries != null
         AnimatedVisibility(
             visible = !isFullScreen && !isSelectionModeActive &&
                 lyrics != null && lyrics != LYRICS_NOT_FOUND && mediaMetadata != null,
@@ -968,34 +920,7 @@ fun ExperimentalLyrics(
                 .statusBarsPadding()
                 .padding(top = 8.dp),
         ) {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                LyricsLanguageButton(onClick = { showSourcePicker = true })
-                if (canMakeVideo) {
-                    LyricsMakeVideoButton(onClick = {
-                        val meta = mediaMetadata ?: return@LyricsMakeVideoButton
-                        val all = videoEntries ?: return@LyricsMakeVideoButton
-                        fun usable(i: Int) = com.blazify.music.ui.lyricvideo.LyricClip.usable(all[i])
-                        // From the line being sung (or the first one) on, about 15 s of the song.
-                        val first = activeLineIndices.filter { it in all.indices && usable(it) }.minOrNull()
-                            ?: all.indices.firstOrNull { usable(it) }
-                            ?: return@LyricsMakeVideoButton
-                        val until = all[first].time + 15_000
-                        val last = all.indices.lastOrNull { it >= first && usable(it) && all[it].time < until } ?: first
-                        lyricVideoRequest = com.blazify.music.ui.lyricvideo.LyricVideoRequest(
-                            id = meta.id,
-                            title = meta.title,
-                            artist = meta.artists.joinToString { it.name },
-                            thumbnailUrl = meta.thumbnailUrl,
-                            durationMs = videoDurationMs,
-                            entries = all,
-                            selected = listOf(first, last).distinct(),
-                            direct = true,
-                            estimated = !isSynced,
-                        )
-                        lyricVideoRequest?.let { com.blazify.music.ui.lyricvideo.LyricVideoSessions.open(context, it) }
-                    })
-                }
-            }
+            LyricsLanguageButton(onClick = { showSourcePicker = true })
         }
 
         // Japanese lyrics but no reading dictionary yet: offer the one-time download
@@ -1090,10 +1015,6 @@ fun ExperimentalLyrics(
                 showShareDialog = false
                 showColorPickerDialog = true
             },
-            onShareAsVideo = lyricVideoRequest?.let { req -> {
-                showShareDialog = false
-                com.blazify.music.ui.lyricvideo.LyricVideoSessions.open(context, req)
-            } },
         )
     }
 

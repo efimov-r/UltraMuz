@@ -1091,14 +1091,10 @@
     <string name="whats_new_kind_improved">Migliorato</string>
     <string name="whats_new_kind_fixed">Corretto</string>
     <string name="whats_new_card_position">%1$d di %2$d</string>
-    <string name="whats_new_lyric_video_title">Testi <annotation type="accent">in video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Crea un video dal testo: scegli la parte, poi dai stile alle parole o mettile sulle tue foto. Tocca le parole per spostarle o ridimensionarle.</string>
     <string name="whats_new_android_auto_title">Meglio in <annotation type="accent">auto</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto si apre su Per te, mostra brani, album e artisti con le copertine e si carica subito. Su alcuni telefoni non resta più a caricare all\'infinito.</string>
     <string name="whats_new_wrapped_title">Il tuo anno, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">I tuoi brani preferiti suonano come un unico mix fluido e ogni pagina si muove a tempo. Aprilo dalla scheda nella Home.</string>
-    <string name="whats_new_year_video_title">Il tuo anno <annotation type="accent">in video</annotation></string>
-    <string name="whats_new_year_video_desc">30 secondi della tua top 5 con suono e testo veri. Condividilo dalla scheda di benvenuto.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 lingue in più</annotation></string>
     <string name="whats_new_languages_desc">Ogni schermata ora in svedese, finlandese, norvegese, tamil, telugu, malayalam, punjabi, persiano, malese e altre.</string>
     <string name="whats_new_report_title">Segnalazioni che <annotation type="accent">si spiegano da sole</annotation></string>
@@ -1191,8 +1187,6 @@
     <string name="report_problem_hide">Nascondi i dettagli</string>
     <string name="report_problem_copied">Segnalazione copiata. Incollala nel tuo messaggio, non serve altro.</string>
     <string name="report_problem_paste_in_issue">Segnalazione copiata. Incollala nella casella della descrizione.</string>
-    <string name="whats_new_any_lyrics_title">Un video da <annotation type="accent">qualsiasi testo</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Anche i testi senza tempi, come quelli della maggior parte delle canzoni nepalesi e hindi, possono diventare un video. Sposta la parte finché le parole non seguono il canto.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> è a un tocco</string>
     <string name="whats_new_wrapped_button_desc">Il pulsante Wrapped sulla scheda di benvenuto apre il tuo anno, e chiudere la scheda Wrapped ora chiede prima conferma.</string>
     <string name="whats_new_report_language_title">Segnala un problema <annotation type="accent">nella tua lingua</annotation></string>

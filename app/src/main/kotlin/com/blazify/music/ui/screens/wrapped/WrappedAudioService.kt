@@ -14,7 +14,6 @@ import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
 import com.blazify.music.constants.AudioQuality
-import com.blazify.music.ui.screens.wrapped.share.YearVideoMaker
 import com.blazify.music.utils.YTPlayerUtils
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.get
@@ -57,7 +56,7 @@ class WrappedAudioService(
     private val context = context.applicationContext
     private val scope = CoroutineScope(Dispatchers.Main + SupervisorJob())
     private val connectivityManager = this.context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
-    private val chorusFinder by lazy { YearVideoMaker(this.context) }
+    private val chorusFinder by lazy { ChorusFinder(this.context) }
 
     private class Clip(
         val uri: android.net.Uri,

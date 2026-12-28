@@ -1066,14 +1066,10 @@
     <string name="whats_new_kind_improved">Poboljšano</string>
     <string name="whats_new_kind_fixed">Ispravljeno</string>
     <string name="whats_new_card_position">%1$d od %2$d</string>
-    <string name="whats_new_lyric_video_title">Tekstovi <annotation type="accent">kao video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Napravi video od teksta: izaberi deo, pa uredi reči ili ih stavi na svoje fotografije. Dodirni reči da ih pomeriš ili promeniš veličinu.</string>
     <string name="whats_new_android_auto_title">Bolje u <annotation type="accent">kolima</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto se otvara na „Za tebe“, prikazuje tvoje pesme, albume i izvođače kao omote i učitava se odmah. Na nekim telefonima više ne učitava bez kraja.</string>
     <string name="whats_new_wrapped_title">Tvoja godina, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Tvoje omiljene pesme sviraju kao jedan tečan miks, a svaka stranica se kreće u ritmu. Otvori ga sa kartice na Početnoj.</string>
-    <string name="whats_new_year_video_title">Tvoja godina <annotation type="accent">kao video</annotation></string>
-    <string name="whats_new_year_video_desc">30 sekundi tvojih top pet pesama sa pravim zvukom i tekstom. Podeli ga sa kartice pozdrava.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Još 18 jezika</annotation></string>
     <string name="whats_new_languages_desc">Svaki ekran sada i na švedskom, finskom, norveškom, tamilskom, teluguu, malajalamu, pandžapskom, persijskom, malajskom i drugim jezicima.</string>
     <string name="whats_new_report_title">Prijave koje <annotation type="accent">same objašnjavaju</annotation></string>
@@ -1195,8 +1191,6 @@
     <string name="report_problem_hide">Sakrij detalje</string>
     <string name="report_problem_copied">Izveštaj je kopiran. Nalepi ga u svoju poruku, ništa drugo nije potrebno.</string>
     <string name="report_problem_paste_in_issue">Izveštaj je kopiran. Nalepi ga u polje za opis.</string>
-    <string name="whats_new_any_lyrics_title">Video od <annotation type="accent">bilo kog teksta</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Tekstovi bez tajminga, kao kod većine nepalskih i hindi pesama, takođe mogu postati video. Pomeraj deo dok se reči ne poklope sa pevanjem.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> je na jedan dodir</string>
     <string name="whats_new_wrapped_button_desc">Dugme Wrapped na kartici sa pozdravom otvara tvoju godinu, a zatvaranje kartice Wrapped sada prvo traži potvrdu.</string>
     <string name="whats_new_report_language_title">Prijavi problem <annotation type="accent">na svom jeziku</annotation></string>

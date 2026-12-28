@@ -1120,14 +1120,10 @@
     <string name="whats_new_kind_improved">محسَّن</string>
     <string name="whats_new_kind_fixed">تم الإصلاح</string>
     <string name="whats_new_card_position">%1$d من %2$d</string>
-    <string name="whats_new_lyric_video_title">الكلمات <annotation type="accent">كفيديو</annotation></string>
-    <string name="whats_new_lyric_video_desc">حوّل الكلمات إلى فيديو: اختر المقطع، ثم نسّق الكلمات أو ضعها على صورك. اضغط على الكلمات لتحريكها أو تغيير حجمها.</string>
     <string name="whats_new_android_auto_title">تجربة أفضل في <annotation type="accent">السيارة</annotation></string>
     <string name="whats_new_android_auto_desc">يفتح Android Auto على «لك»، ويعرض أغانيك وألبوماتك وفنانيك كأغلفة ويُحمَّل فورًا. ولم يعد يعلق في التحميل على بعض الهواتف.</string>
     <string name="whats_new_wrapped_title">عامك، <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">تُشغَّل أغانيك المفضلة كمزيج واحد متدفق، وتتحرك كل صفحة مع الإيقاع. افتحه من البطاقة في الرئيسية.</string>
-    <string name="whats_new_year_video_title">عامك <annotation type="accent">في فيديو</annotation></string>
-    <string name="whats_new_year_video_desc">30 ثانية من أفضل خمس أغانٍ لديك بصوتها الحقيقي وكلماتها. شاركه من بطاقة الترحيب.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 لغة إضافية</annotation></string>
     <string name="whats_new_languages_desc">كل الشاشات الآن بالسويدية والفنلندية والنرويجية والتاميلية والتيلوغوية والمالايالامية والبنجابية والفارسية والملايوية وغيرها.</string>
     <string name="whats_new_report_title">تقارير <annotation type="accent">تشرح نفسها</annotation></string>
@@ -1220,8 +1216,6 @@
     <string name="report_problem_hide">إخفاء التفاصيل</string>
     <string name="report_problem_copied">تم نسخ التقرير. الصقه في رسالتك، ولا حاجة لأي شيء آخر.</string>
     <string name="report_problem_paste_in_issue">تم نسخ التقرير. الصقه في مربع الوصف.</string>
-    <string name="whats_new_any_lyrics_title">فيديو من <annotation type="accent">أي كلمات</annotation></string>
-    <string name="whats_new_any_lyrics_desc">الكلمات بلا توقيت، مثل معظم الأغاني النيبالية والهندية، يمكن أن تصبح فيديو أيضًا. حرّك المقطع حتى تطابق الكلمات الغناء.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> على بُعد نقرة واحدة</string>
     <string name="whats_new_wrapped_button_desc">زر Wrapped على بطاقة الترحيب يفتح عامك، وإغلاق بطاقة Wrapped يطلب التأكيد أولًا الآن.</string>
     <string name="whats_new_report_language_title">الإبلاغ عن مشكلة <annotation type="accent">بلغتك</annotation></string>

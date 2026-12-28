@@ -113,9 +113,7 @@ constructor(
             // YouTube — checking just its first byte sent those downloads out with no address for
             // the rest, and they failed. That is most of a playlist someone has been listening to.
             val knownLength = runBlocking(Dispatchers.IO) { database.format(mediaId).first()?.contentLength }
-            // A reader that already met a hole in the player's copy asks for an address anyway.
-            if (dataSpec.customData != FRESH_ADDRESS &&
-                knownLength != null &&
+            if (knownLength != null &&
                 knownLength > dataSpec.position &&
                 playerCache.isCached(mediaId, dataSpec.position, knownLength - dataSpec.position)
             ) {
@@ -219,19 +217,6 @@ constructor(
             songUrlCache[mediaId] = streamUrl to (now + playbackData.streamExpiresInSeconds * 1000L)
             dataSpec.withUri(streamUrl.toUri())
         }
-
-    /**
-     * Reads a song's audio the way a download does: the downloaded copy first, then what the
-     * player kept, and only then YouTube. The Year in Music video takes its chorus clips from here,
-     * so songs listened to a lot usually need no network at all. Open it with the song id as both
-     * the uri and the key.
-     */
-    fun songReader(): CacheDataSource.Factory =
-        CacheDataSource
-            .Factory()
-            .setCache(downloadCache)
-            .setUpstreamDataSourceFactory(dataSourceFactory)
-            .setCacheWriteDataSinkFactory(null)
 
     val downloadNotificationHelper =
         DownloadNotificationHelper(context, ExoDownloadService.CHANNEL_ID)
@@ -423,13 +408,6 @@ constructor(
     }
 
     companion object {
-        /**
-         * Set as a [DataSpec]'s custom data to always look the song's address up, even when the
-         * player's copy looks whole: a copy with a hole in it otherwise leaves the reader with
-         * nothing but the song id to fetch the rest from.
-         */
-        const val FRESH_ADDRESS = "blazify:fresh-address"
-
         /** Starts at which an unfinished download is asked for again before it is let go. */
         private const val MAX_RETRIES = 3
     }

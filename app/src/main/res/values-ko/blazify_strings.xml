@@ -1077,14 +1077,10 @@
     <string name="whats_new_kind_improved">개선됨</string>
     <string name="whats_new_kind_fixed">수정됨</string>
     <string name="whats_new_card_position">%2$d개 중 %1$d번째</string>
-    <string name="whats_new_lyric_video_title">가사를 <annotation type="accent">동영상</annotation>으로</string>
-    <string name="whats_new_lyric_video_desc">가사로 동영상을 만들어 보세요. 구간을 고르고 글자를 꾸미거나 사진 위에 올릴 수 있어요. 글자를 탭하면 옮기거나 크기를 바꿀 수 있어요.</string>
     <string name="whats_new_android_auto_title"><annotation type="accent">차</annotation>에서 더 좋아졌어요</string>
     <string name="whats_new_android_auto_desc">Android Auto가 맞춤 추천에서 열리고, 노래·앨범·아티스트를 커버로 보여 주며 바로 로드돼요. 일부 휴대전화에서 계속 로딩되던 문제도 해결했어요.</string>
     <string name="whats_new_wrapped_title">나의 한 해, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">인기곡이 하나로 이어지는 믹스로 재생되고 모든 페이지가 비트에 맞춰 움직여요. 홈의 카드에서 열어 보세요.</string>
-    <string name="whats_new_year_video_title">나의 한 해를 <annotation type="accent">동영상</annotation>으로</string>
-    <string name="whats_new_year_video_desc">나의 톱 5를 실제 사운드와 가사로 담은 30초. 인사 카드에서 공유하세요.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18개 언어 추가</annotation></string>
     <string name="whats_new_languages_desc">이제 모든 화면을 스웨덴어, 핀란드어, 노르웨이어, 타밀어, 텔루구어, 말라얄람어, 펀자브어, 페르시아어, 말레이어 등으로 볼 수 있어요.</string>
     <string name="whats_new_report_title"><annotation type="accent">스스로 설명하는</annotation> 문제 신고</string>
@@ -1177,8 +1173,6 @@
     <string name="report_problem_hide">세부정보 숨기기</string>
     <string name="report_problem_copied">보고서가 복사되었습니다. 메시지에 붙여넣기만 하면 됩니다.</string>
     <string name="report_problem_paste_in_issue">보고서가 복사되었습니다. 설명란에 붙여넣으세요.</string>
-    <string name="whats_new_any_lyrics_title"><annotation type="accent">어떤 가사로도</annotation> 동영상을</string>
-    <string name="whats_new_any_lyrics_desc">대부분의 네팔어·힌디어 노래처럼 타이밍이 없는 가사도 이제 동영상으로 만들 수 있어요. 가사가 노래와 맞을 때까지 구간을 옮겨 보세요.</string>
     <string name="whats_new_wrapped_button_title">탭 한 번으로 <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_button_desc">인사 카드의 Wrapped 버튼으로 나의 한 해를 열 수 있고, 이제 Wrapped 카드를 닫기 전에 먼저 물어봐요.</string>
     <string name="whats_new_report_language_title"><annotation type="accent">내 언어로</annotation> 문제 신고</string>

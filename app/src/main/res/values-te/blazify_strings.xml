@@ -1060,14 +1060,10 @@
     <string name="whats_new_kind_improved">మెరుగుపడింది</string>
     <string name="whats_new_kind_fixed">సరిచేయబడింది</string>
     <string name="whats_new_card_position">%2$dలో %1$d</string>
-    <string name="whats_new_lyric_video_title">సాహిత్యం <annotation type="accent">వీడియోగా</annotation></string>
-    <string name="whats_new_lyric_video_desc">సాహిత్యం నుండి వీడియో చేయండి: భాగాన్ని ఎంచుకుని, పదాలకు స్టైల్ ఇవ్వండి లేదా మీ ఫోటోలపై ఉంచండి. కదిలించడానికి లేదా పరిమాణం మార్చడానికి పదాలను నొక్కండి.</string>
     <string name="whats_new_android_auto_title"><annotation type="accent">కారులో</annotation> ఇంకా మెరుగ్గా</string>
     <string name="whats_new_android_auto_desc">Android Auto “మీ కోసం”లో తెరుచుకుంటుంది, మీ పాటలు, ఆల్బమ్‌లు, కళాకారులను కవర్‌లుగా చూపిస్తుంది, వెంటనే లోడ్ అవుతుంది. కొన్ని ఫోన్‌లలో ఇక ఆగకుండా లోడ్ అవుతూ ఉండదు.</string>
     <string name="whats_new_wrapped_title">మీ సంవత్సరం, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">మీ టాప్ పాటలు ఒకే ప్రవాహంలా మిక్స్‌గా ప్లే అవుతాయి, ప్రతి పేజీ బీట్‌కు తగ్గట్టు కదులుతుంది. హోమ్‌లోని కార్డ్ నుండి తెరవండి.</string>
-    <string name="whats_new_year_video_title">మీ సంవత్సరం <annotation type="accent">వీడియోగా</annotation></string>
-    <string name="whats_new_year_video_desc">మీ టాప్ ఐదు పాటల 30 సెకన్లు, అసలు శబ్దం మరియు సాహిత్యంతో. శుభాకాంక్షల కార్డ్ నుండి షేర్ చేయండి.</string>
     <string name="whats_new_languages_title"><annotation type="accent">మరో 18 భాషలు</annotation></string>
     <string name="whats_new_languages_desc">ప్రతి స్క్రీన్ ఇప్పుడు స్వీడిష్, ఫిన్నిష్, నార్వేజియన్, తమిళం, తెలుగు, మలయాళం, పంజాబీ, పర్షియన్, మలయ్ మరియు మరిన్ని భాషల్లో.</string>
     <string name="whats_new_report_title"><annotation type="accent">తమను తాము వివరించే</annotation> నివేదికలు</string>
@@ -1186,8 +1182,6 @@
     <string name="report_problem_hide">వివరాలను దాచండి</string>
     <string name="report_problem_copied">నివేదిక కాపీ అయింది. మీ మెసేజ్‌లో పేస్ట్ చేయండి, ఇంకేమీ అవసరం లేదు.</string>
     <string name="report_problem_paste_in_issue">నివేదిక కాపీ అయింది. దాన్ని డిస్క్రిప్షన్ బాక్స్‌లో పేస్ట్ చేయండి.</string>
-    <string name="whats_new_any_lyrics_title"><annotation type="accent">ఏ సాహిత్యం నుండైనా</annotation> వీడియో</string>
-    <string name="whats_new_any_lyrics_desc">చాలా నేపాలీ, హిందీ పాటల లాగా టైమింగ్ లేని సాహిత్యం కూడా ఇప్పుడు వీడియోగా మారవచ్చు. పదాలు పాటతో సరిపోయే వరకు భాగాన్ని జరపండి.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> ఒక్క ట్యాప్ దూరంలో</string>
     <string name="whats_new_wrapped_button_desc">గ్రీటింగ్ కార్డ్‌లోని Wrapped బటన్ మీ సంవత్సరాన్ని తెరుస్తుంది, Wrapped కార్డ్‌ను మూసేటప్పుడు ఇప్పుడు ముందుగా అడుగుతుంది.</string>
     <string name="whats_new_report_language_title"><annotation type="accent">మీ భాషలో</annotation> సమస్యను నివేదించండి</string>

@@ -1095,14 +1095,10 @@
     <string name="whats_new_kind_improved">שופר</string>
     <string name="whats_new_kind_fixed">תוקן</string>
     <string name="whats_new_card_position">%1$d מתוך %2$d</string>
-    <string name="whats_new_lyric_video_title">מילים <annotation type="accent">כסרטון</annotation></string>
-    <string name="whats_new_lyric_video_desc">צור סרטון מהמילים: בחר את הקטע, ואז עצב את המילים או שים אותן על התמונות שלך. הקש על המילים כדי להזיז אותן או לשנות את גודלן.</string>
     <string name="whats_new_android_auto_title">טוב יותר <annotation type="accent">ברכב</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto נפתח ב„בשבילך”, מציג את השירים, האלבומים והאמנים שלך עם עטיפות ונטען מיד. בחלק מהטלפונים הוא כבר לא נתקע בטעינה.</string>
     <string name="whats_new_wrapped_title">השנה שלך, <annotation type="accent">סיכום שנתי</annotation></string>
     <string name="whats_new_wrapped_desc">השירים המובילים שלך מתנגנים כמיקס אחד זורם וכל עמוד זז לפי הקצב. פתח אותו מהכרטיס במסך הבית.</string>
-    <string name="whats_new_year_video_title">השנה שלך <annotation type="accent">בסרטון</annotation></string>
-    <string name="whats_new_year_video_desc">30 שניות מחמשת המובילים שלך עם הצליל והמילים האמיתיים. שתף אותו מכרטיס הברכה.</string>
     <string name="whats_new_languages_title"><annotation type="accent">עוד 18 שפות</annotation></string>
     <string name="whats_new_languages_desc">כל מסך עכשיו גם בשוודית, פינית, נורווגית, טמילית, טלוגו, מלאיאלאם, פנג׳אבי, פרסית, מלאית ועוד.</string>
     <string name="whats_new_report_title">דיווחים <annotation type="accent">שמסבירים את עצמם</annotation></string>
@@ -1195,8 +1191,6 @@
     <string name="report_problem_hide">הסתר את הפרטים</string>
     <string name="report_problem_copied">הדוח הועתק. הדבק אותו בהודעה שלך, לא צריך שום דבר נוסף.</string>
     <string name="report_problem_paste_in_issue">הדוח הועתק. הדבק אותו בתיבת התיאור.</string>
-    <string name="whats_new_any_lyrics_title">סרטון <annotation type="accent">מכל מילות שיר</annotation></string>
-    <string name="whats_new_any_lyrics_desc">גם מילים בלי תזמון, כמו ברוב השירים בנפאלית ובהינדית, יכולות להפוך לסרטון. הזז את הקטע עד שהמילים יתאימו לשירה.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">הסיכום השנתי</annotation> במרחק הקשה אחת</string>
     <string name="whats_new_wrapped_button_desc">כפתור הסיכום השנתי בכרטיס הברכה פותח את השנה שלך, וסגירת כרטיס הסיכום השנתי שואלת עכשיו קודם.</string>
     <string name="whats_new_report_language_title">דיווח על בעיה <annotation type="accent">בשפה שלך</annotation></string>

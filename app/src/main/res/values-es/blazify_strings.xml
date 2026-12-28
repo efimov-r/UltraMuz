@@ -1094,14 +1094,10 @@
     <string name="whats_new_kind_improved">Mejorado</string>
     <string name="whats_new_kind_fixed">Corregido</string>
     <string name="whats_new_card_position">%1$d de %2$d</string>
-    <string name="whats_new_lyric_video_title">Letras <annotation type="accent">en vídeo</annotation></string>
-    <string name="whats_new_lyric_video_desc">Haz un vídeo con la letra: elige el fragmento y luego da estilo a las palabras o ponlas sobre tus fotos. Toca las palabras para moverlas o cambiar su tamaño.</string>
     <string name="whats_new_android_auto_title">Mejor en el <annotation type="accent">coche</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto se abre en Para ti, muestra tus canciones, álbumes y artistas con portadas y carga al instante. Ya no se queda cargando en algunos teléfonos.</string>
     <string name="whats_new_wrapped_title">Tu año, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Tus canciones favoritas suenan como una sola mezcla fluida y cada página se mueve al ritmo. Ábrelo desde la tarjeta de Inicio.</string>
-    <string name="whats_new_year_video_title">Tu año <annotation type="accent">en vídeo</annotation></string>
-    <string name="whats_new_year_video_desc">30 segundos de tus cinco favoritas con su sonido y letra reales. Compártelo desde la tarjeta de saludo.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 idiomas más</annotation></string>
     <string name="whats_new_languages_desc">Todas las pantallas ahora en sueco, finés, noruego, tamil, telugu, malayalam, panyabí, persa, malayo y más.</string>
     <string name="whats_new_report_title">Informes que <annotation type="accent">se explican solos</annotation></string>
@@ -1194,8 +1190,6 @@
     <string name="report_problem_hide">Ocultar los detalles</string>
     <string name="report_problem_copied">Informe copiado. Pégalo en tu mensaje, no hace falta nada más.</string>
     <string name="report_problem_paste_in_issue">Informe copiado. Pégalo en el cuadro de descripción.</string>
-    <string name="whats_new_any_lyrics_title">Un vídeo con <annotation type="accent">cualquier letra</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Las letras sin sincronizar, como las de la mayoría de canciones en nepalí e hindi, también pueden ser un vídeo. Mueve el fragmento hasta que las palabras coincidan con el canto.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> a un toque</string>
     <string name="whats_new_wrapped_button_desc">El botón Wrapped de la tarjeta de saludo abre tu año, y cerrar la tarjeta de Wrapped ahora pide confirmación.</string>
     <string name="whats_new_report_language_title">Informa de un problema <annotation type="accent">en tu idioma</annotation></string>

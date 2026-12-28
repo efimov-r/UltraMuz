@@ -581,7 +581,6 @@
     <string name="wrapped_ready_subtitle">Time to see what you loved all this year…</string>
     <string name="wrapped_card_minutes">%1$s minutes</string>
     <string name="wrapped_card_top_artist">%1$s on top</string>
-    <string name="wrapped_card_video">Video</string>
     <string name="wrapped_card_hide">Hide Wrapped for this year</string>
     <string name="wrapped_hide_confirm_title">Hide Wrapped for this year?</string>
     <string name="wrapped_hide_confirm_body">The Wrapped card goes from Home until next December. You can bring it back in Settings › Content › Show Wrapped card.</string>
@@ -1259,22 +1258,16 @@
     <string name="whats_new_card_position">%1$d of %2$d</string>
     <string name="whats_new_preview_popup" translatable="false">Show the popup (debug builds only)</string>
 
-    <string name="whats_new_any_lyrics_title">A video from <annotation type="accent">any lyrics</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Lyrics without timing, like most Nepali and Hindi songs, can become a video too. Move the part until the words match the singing.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> is one tap away</string>
     <string name="whats_new_wrapped_button_desc">The Wrapped button on the greeting card opens your year, and closing the Wrapped card now asks first.</string>
     <string name="whats_new_report_language_title">Report a problem <annotation type="accent">in your language</annotation></string>
     <string name="whats_new_report_language_desc">What went wrong and what gets sent are now in 59 languages.</string>
     <string name="whats_new_long_words_title">Library fits <annotation type="accent">long words</annotation></string>
     <string name="whats_new_long_words_desc">In Russian and other long languages, the Import button shortens to fit and titles no longer break in the middle of a word.</string>
-    <string name="whats_new_lyric_video_title">Lyrics as a <annotation type="accent">video</annotation></string>
-    <string name="whats_new_lyric_video_desc">Tap Make video on the lyrics, choose the part, then style the words or set them on your photos. Tap the words to move or resize them.</string>
     <string name="whats_new_android_auto_title">Better in the <annotation type="accent">car</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto opens on For you, shows your songs, albums and artists as covers and loads at once. It no longer keeps loading on some phones.</string>
     <string name="whats_new_wrapped_title">Your year, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Your top songs play as one flowing mix and every page moves with the beat. Open it from the card on Home.</string>
-    <string name="whats_new_year_video_title">Your year as a <annotation type="accent">video</annotation></string>
-    <string name="whats_new_year_video_desc">30 seconds of your top five with their real sound and lyrics. Share it from the greeting card.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 more languages</annotation></string>
     <string name="whats_new_languages_desc">Every screen now in Swedish, Finnish, Norwegian, Tamil, Telugu, Malayalam, Punjabi, Persian, Malay and more.</string>
     <string name="whats_new_report_title">Reports that <annotation type="accent">explain themselves</annotation></string>
@@ -1358,188 +1351,6 @@
     <string name="wrapped_msg_fallback_tease">Looks like we lost count!</string>
     <string name="wrapped_msg_fallback_reveal">But you definitely listened to **%d minutes** of music.</string>
 
-    <!-- Year in Music video (Wrapped share) -->
-    <string name="year_video_make">Make my year video</string>
-    <string name="year_video_title">Your year as a video</string>
-    <string name="year_video_ready">Ready</string>
-    <string name="year_video_intro">30 seconds of your top five songs, with their real sound and lyrics. Pick a look.</string>
-    <string name="year_video_theme_vinyl">Vinyl</string>
-    <string name="year_video_theme_neon">Neon</string>
-    <string name="year_video_theme_paper">Paper</string>
-    <string name="year_video_create">Make video</string>
-    <string name="year_video_getting_ready">Getting your songs ready…</string>
-    <string name="year_video_keep_open">Keep Blazify open until it\'s done.</string>
-    <string name="lyric_video_share">Share as video</string>
-    <string name="lyric_video_title">Lyrics as a video</string>
-    <string name="lyric_video_meta">%1$s · %2$d s</string>
-    <string name="lyric_video_look_cover">Cover</string>
-    <string name="lyric_video_look_poster">Poster</string>
-    <string name="lyric_video_sound">Song in the video</string>
-    <string name="lyric_video_sound_on">Ready for WhatsApp Status and anywhere else.</string>
-    <string name="lyric_video_sound_off">Add the song yourself in TikTok or Instagram, so the video joins the song\'s page.</string>
-    <string name="lyric_video_start_at">Add the song in the app you post to and start it at %s.</string>
-    <string name="lyric_video_step_song">Getting the song</string>
-    <string name="lyric_video_step_line">Drawing line %1$d of %2$d</string>
-    <string name="lyric_video_no_timing">These lyrics have no timing, so a video can\'t follow them. Try lyrics from another source in the lyrics menu.</string>
-    <string name="lyric_video_look_custom">Your style</string>
-    <string name="lyric_video_look_photos">Photos</string>
-    <string name="lyric_photos_even_hint">Add up to %d. Each one gets an equal share of the video, with just the words on top.</string>
-    <string name="lyric_video_photos_hint">Add up to %d. They change on the song\'s beat.</string>
-    <string name="lyric_video_photos_add">Add photos</string>
-    <string name="lyric_video_photo_remove">Remove photo</string>
-    <string name="lyric_video_text_hint">Drag the words to move them. Pinch or use A− and A+ to resize.</string>
-    <string name="lyric_video_smaller">Smaller words</string>
-    <string name="lyric_video_bigger">Bigger words</string>
-    <string name="lyric_video_reset">Reset</string>
-    <string name="lyric_style_karaoke">Karaoke</string>
-    <string name="lyric_style_pop">Pop</string>
-    <string name="lyric_style_typewriter">Typewriter</string>
-    <string name="lyric_style_blur">Focus</string>
-    <string name="lyric_style_rise">Rise</string>
-    <string name="lyric_style_neon">Neon</string>
-    <string name="lyric_style_one_word">One word</string>
-    <string name="lyric_tool_animation">Animation</string>
-    <string name="lyric_tool_font">Font</string>
-    <string name="lyric_tool_colour">Colour</string>
-    <string name="lyric_tool_effect">Effect</string>
-    <string name="lyric_tool_photos">Photos</string>
-    <string name="lyric_tool_shape">Shape</string>
-    <string name="lyric_tool_length">Length</string>
-    <string name="lyric_tool_timing">Timing</string>
-    <string name="lyric_tool_words">Words</string>
-    <string name="lyric_tool_look">Looks</string>
-    <string name="lyric_video_text_tap">Tap the words to move or resize them</string>
-    <string name="lyric_tool_text">Text</string>
-    <string name="lyric_tool_fix">Lyrics</string>
-    <string name="lyric_tool_sound">Sound</string>
-    <string name="lyric_tool_size">Size</string>
-    <string name="lyric_tool_close">Close tool</string>
-    <string name="lyric_speed">Speed</string>
-    <string name="lyric_speed_slow">Slow</string>
-    <string name="lyric_speed_normal">Normal</string>
-    <string name="lyric_speed_fast">Fast</string>
-    <string name="lyric_font_auto">Auto</string>
-    <string name="lyric_font_hint">Auto uses the animation\'s own font.</string>
-    <string name="lyric_colour_words">Words</string>
-    <string name="lyric_colour_highlight">Highlight</string>
-    <string name="lyric_colour_auto">From the song</string>
-    <string name="lyric_effect_none">None</string>
-    <string name="lyric_effect_outline">Outline</string>
-    <string name="lyric_effect_box">Box</string>
-    <string name="lyric_effect_shadow">Shadow</string>
-    <string name="lyric_effect_glow">Glow</string>
-    <string name="lyric_effect_hint">Makes the words easy to read on busy photos.</string>
-    <string name="lyric_filter">Filter</string>
-    <string name="lyric_filter_none">Original</string>
-    <string name="lyric_filter_warm">Warm</string>
-    <string name="lyric_filter_cool">Cool</string>
-    <string name="lyric_filter_mono">Black &amp; white</string>
-    <string name="lyric_filter_faded">Faded</string>
-    <string name="lyric_filter_vivid">Vivid</string>
-    <string name="lyric_vignette">Dark edges</string>
-    <string name="lyric_grain">Film grain</string>
-    <string name="lyric_photos_order">Hold a photo and drag it to change the order.</string>
-    <string name="lyric_shape_tall">Tall</string>
-    <string name="lyric_shape_tall_for">Status, Reels, TikTok, Shorts</string>
-    <string name="lyric_shape_portrait">Feed</string>
-    <string name="lyric_shape_portrait_for">Instagram and Facebook posts</string>
-    <string name="lyric_shape_square">Square</string>
-    <string name="lyric_shape_square_for">Any feed</string>
-    <string name="lyric_length_picked">Lines you picked</string>
-    <string name="lyric_length_seconds">%d s</string>
-    <string name="lyric_length_hint">Longer videos take a little longer to make.</string>
-    <string name="lyric_length_custom">Choose part</string>
-    <string name="lyric_range_start">Start</string>
-    <string name="lyric_range_end">End</string>
-    <string name="lyric_range_earlier">%s 1 second earlier</string>
-    <string name="lyric_range_later">%s 1 second later</string>
-    <string name="lyric_range_listen">Listen</string>
-    <string name="lyric_range_stop">Stop</string>
-    <string name="lyric_range_no_words">No words in this part. Move it over the lyrics.</string>
-    <string name="lyric_range_hint">Drag an end to change it, or the middle to move it. Up to 60 s.</string>
-    <string name="lyric_range_estimated">These lyrics have no timing, so the lines are spread over the song. Move the part until the words match the singing.</string>
-    <plurals name="lyric_range_lines">
-        <item quantity="one">%d line</item>
-        <item quantity="other">%d lines</item>
-    </plurals>
-    <string name="lyric_make_video">Make video</string>
-    <string name="lyric_timing_hint">Words coming too early or too late? Move them until they match the song.</string>
-    <string name="lyric_timing_earlier">Earlier</string>
-    <string name="lyric_timing_later">Later</string>
-    <string name="lyric_timing_value">%1$s s</string>
-    <string name="lyric_words_hint">Tap a line to fix a word.</string>
-    <string name="lyric_words_edit">Fix this line</string>
-    <string name="lyric_words_original">Original</string>
-    <string name="lyric_video_personal">For personal sharing. Songs and lyrics belong to their owners, and apps may mute or claim videos with music.</string>
-    <string name="year_video_step_songs">Getting song %1$d of %2$d</string>
-    <string name="year_video_step_mixing">Mixing the soundtrack</string>
-    <string name="year_video_step_minutes">Counting your minutes</string>
-    <string name="year_video_step_song">Drawing #%1$d · %2$s</string>
-    <string name="year_video_step_five">Lining up your top five</string>
-    <string name="year_video_step_end">Signing off your year</string>
-    <string name="year_video_step_finishing">Finishing the video</string>
-    <string name="year_video_left">About %d s left</string>
-    <string-array name="year_video_verbs">
-        <item>Spinning</item>
-        <item>Mixing</item>
-        <item>Grooving</item>
-        <item>Tuning</item>
-        <item>Layering</item>
-        <item>Beat-matching</item>
-        <item>Polishing</item>
-        <item>Remixing</item>
-        <item>Humming along</item>
-        <item>Pressing the record</item>
-        <item>Turning it up</item>
-        <item>Adding sparkle</item>
-    </string-array>
-    <string name="year_video_done">Your video is ready</string>
-    <string name="year_video_share">Share</string>
-    <string name="year_video_save">Save to gallery</string>
-    <string name="year_video_saved">Saved to Movies/Blazify</string>
-    <string name="year_video_another">Try another look</string>
-    <string name="year_video_failed">Couldn\'t make the video. Check your connection and try again.</string>
-    <string name="year_video_some_silent">%d of the songs couldn\'t be fetched, so their part is silent.</string>
-    <string name="year_video_need_five">Play at least five different songs this year to make a video.</string>
-    <string name="year_video_try_again">Try again</string>
-
-    <!-- Words inside the Year in Music video -->
-    <string name="yv_your_year">Your %1$d</string>
-    <string name="yv_name_year">%1$s\'s %2$d</string>
-    <string name="yv_in_music">in music.</string>
-    <string name="yv_minutes_label">Minutes listened</string>
-    <plurals name="yv_days">
-        <item quantity="one">That\'s %1$d day of sound.</item>
-        <item quantity="other">That\'s %1$d days of sound.</item>
-    </plurals>
-    <plurals name="yv_hours">
-        <item quantity="one">That\'s %1$d hour of sound.</item>
-        <item quantity="other">That\'s %1$d hours of sound.</item>
-    </plurals>
-    <string name="yv_songs_played">songs played</string>
-    <string name="yv_artists">artists</string>
-    <string name="yv_top_song">Your top song</string>
-    <plurals name="yv_plays">
-        <item quantity="one">%1$d play this year</item>
-        <item quantity="other">%1$d plays this year</item>
-    </plurals>
-    <plurals name="yv_plays_short">
-        <item quantity="one">%1$d play</item>
-        <item quantity="other">%1$d plays</item>
-    </plurals>
-    <string name="yv_artist_of_year">Artist of the year</string>
-    <string name="yv_artist_of_year_line">%1$s was your artist of the year</string>
-    <string name="yv_folio">BLAZIFY — YEAR IN MUSIC</string>
-    <string name="yv_numbers">THE NUMBERS</string>
-    <string name="yv_contents">CONTENTS</string>
-    <string name="yv_number">NO. %1$s</string>
-    <string name="yv_in_this_issue">In this issue</string>
-    <string name="yv_issue_for">Five songs, one year.</string>
-    <plurals name="yv_no_lyrics">
-        <item quantity="one">No synced lyrics for this one. It played %1$d time anyway.</item>
-        <item quantity="other">No synced lyrics for this one. It played %1$d times anyway.</item>
-    </plurals>
-    <string name="yv_recap">%1$s minutes · %2$s songs · %3$s artists</string>
     <string name="remove_from_playlist_failed">Couldn\'t remove from the playlist. Check your connection and try again</string>
     <!-- Artist page redesign -->
     <string name="artist_follow">Follow</string>

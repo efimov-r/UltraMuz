@@ -1104,14 +1104,10 @@
     <string name="whats_new_kind_improved">Покращено</string>
     <string name="whats_new_kind_fixed">Виправлено</string>
     <string name="whats_new_card_position">%1$d з %2$d</string>
-    <string name="whats_new_lyric_video_title">Текст пісні <annotation type="accent">у відео</annotation></string>
-    <string name="whats_new_lyric_video_desc">Зробіть відео з тексту пісні: виберіть фрагмент, потім оформіть слова або накладіть їх на свої фото. Торкніться слів, щоб перемістити їх чи змінити розмір.</string>
     <string name="whats_new_android_auto_title">Краще в <annotation type="accent">авто</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto відкривається на «Для вас», показує ваші пісні, альбоми й виконавців з обкладинками та завантажується одразу. На деяких телефонах більше не вантажиться безкінечно.</string>
     <string name="whats_new_wrapped_title">Ваш рік: <annotation type="accent">Підсумки</annotation></string>
     <string name="whats_new_wrapped_desc">Ваші улюблені пісні звучать одним плавним міксом, а кожна сторінка рухається в ритм. Відкрийте їх з картки на головній.</string>
-    <string name="whats_new_year_video_title">Ваш рік <annotation type="accent">у відео</annotation></string>
-    <string name="whats_new_year_video_desc">30 секунд з вашої п’ятірки найкращих зі справжнім звуком і текстом. Поділіться ним з картки привітання.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Ще 18 мов</annotation></string>
     <string name="whats_new_languages_desc">Усі екрани тепер шведською, фінською, норвезькою, тамільською, телугу, малаялам, панджабі, перською, малайською та іншими мовами.</string>
     <string name="whats_new_report_title">Звіти, що <annotation type="accent">говорять самі за себе</annotation></string>
@@ -1204,8 +1200,6 @@
     <string name="report_problem_hide">Сховати подробиці</string>
     <string name="report_problem_copied">Звіт скопійовано. Вставте його в повідомлення, більше нічого не потрібно.</string>
     <string name="report_problem_paste_in_issue">Звіт скопійовано. Вставте його в поле опису.</string>
-    <string name="whats_new_any_lyrics_title">Відео з <annotation type="accent">будь-якого тексту</annotation></string>
-    <string name="whats_new_any_lyrics_desc">Тексти без синхронізації, як у більшості пісень мовами непалі та гінді, теж можуть стати відео. Посувайте фрагмент, доки слова не збігатимуться зі співом.</string>
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Підсумки</annotation> в один дотик</string>
     <string name="whats_new_wrapped_button_desc">Кнопка Підсумки на картці привітання відкриває ваш рік, а під час закриття картки Підсумків тепер спершу з\'являється запитання.</string>
     <string name="whats_new_report_language_title">Повідомте про проблему <annotation type="accent">своєю мовою</annotation></string>

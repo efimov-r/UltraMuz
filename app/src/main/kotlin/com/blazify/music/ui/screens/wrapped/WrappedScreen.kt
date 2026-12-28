@@ -41,7 +41,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.foundation.background
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.Color
@@ -104,18 +103,18 @@ sealed class WrappedScreenType {
 }
 
 @Composable
-fun WrappedScreen(startWithVideo: Boolean = false) {
+fun WrappedScreen() {
     val context = LocalContext.current
     val manager = remember { provideWrappedManager(context) }
 
     CompositionLocalProvider(LocalWrappedManager provides manager) {
-        WrappedScreenContent(startWithVideo)
+        WrappedScreenContent()
     }
 }
 
 @OptIn(ExperimentalFoundationApi::class, ExperimentalMaterial3Api::class)
 @Composable
-fun WrappedScreenContent(startWithVideo: Boolean = false) {
+fun WrappedScreenContent() {
     val navController = LocalNavController.current
     // Closing Wrapped leaves its card on Home for the rest of the season, so it can be opened
     // again (people wrote in when it vanished after one look). The card's own ✕ hides it.
@@ -139,8 +138,6 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
     val scope = rememberCoroutineScope()
     val manager = LocalWrappedManager.current
     val audioService = remember { WrappedAudioService(view.context) }
-    // Read by the lifecycle observer below, which is set up before the video maker's state.
-    val videoUp = remember { androidx.compose.runtime.mutableStateOf(false) }
     val lifecycleOwner = LocalLifecycleOwner.current
 
     DisposableEffect(Unit) {
@@ -156,8 +153,7 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
                     }
 
                     Lifecycle.Event.ON_RESUME -> {
-                        // Not under the video maker, which plays the songs itself.
-                        if (!videoUp.value) audioService.resume()
+                        audioService.resume()
                     }
 
                     else -> {}
@@ -196,8 +192,6 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
             )
         }
     val pagerState = rememberPagerState(pageCount = { screens.size })
-    var showVideo by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
-    androidx.compose.runtime.SideEffect { videoUp.value = showVideo }
     val isMuted by audioService.isMuted.collectAsStateWithLifecycle()
     val messagePair =
         rememberSaveable(state.totalMinutes, saver = messagePairSaver) {
@@ -206,18 +200,6 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
 
     LaunchedEffect(Unit) {
         manager.prepare()
-    }
-
-    // Opened from the Home card's Video: straight to the last page with the video maker up,
-    // once the year has been counted. Only the first time, not again after turning the phone.
-    var videoOpened by rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
-    LaunchedEffect(startWithVideo, state.isDataReady) {
-        if (startWithVideo && !videoOpened && state.isDataReady) {
-            videoOpened = true
-            showVideo = true
-            audioService.pause()
-            pagerState.scrollToPage(screens.lastIndex)
-        }
     }
 
     LaunchedEffect(pagerState, state.trackMap) {
@@ -230,12 +212,9 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
 
         snapshotFlow { pagerState.currentPage }.distinctUntilChanged().collect { page ->
             val screen = screens.getOrNull(page)
-            // The video maker plays the songs itself; nothing should start under it.
-            if (!showVideo) {
-                audioService.playTrack(state.trackMap[screen])
-                // The next page's song waits buffered at its chorus, so the swipe fades straight in.
-                screens.getOrNull(page + 1)?.let { audioService.preload(state.trackMap[it]) }
-            }
+            audioService.playTrack(state.trackMap[screen])
+            // The next page's song waits buffered at its chorus, so the swipe fades straight in.
+            screens.getOrNull(page + 1)?.let { audioService.preload(state.trackMap[it]) }
         }
     }
 
@@ -309,16 +288,6 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
                             .padding(horizontal = 3.dp)
                             .size(36.dp)
                             .background(palette.text.copy(alpha = 0.10f), androidx.compose.foundation.shape.CircleShape)
-                    // Share makes and shares the year video.
-                    RoundButton(
-                        onClick = {
-                            audioService.pause()
-                            showVideo = true
-                        },
-                        modifier = round,
-                    ) {
-                        Icon(painterResource(R.drawable.share), stringResource(R.string.year_video_title), tint = palette.text, modifier = androidx.compose.ui.Modifier.size(20.dp))
-                    }
                     RoundButton(onClick = { audioService.toggleMute() }, modifier = round) {
                         val icon = if (isMuted) R.drawable.volume_off else R.drawable.volume_up
                         Icon(painterResource(icon), stringResource(if (isMuted) R.string.unmute else R.string.mute), tint = palette.text, modifier = androidx.compose.ui.Modifier.size(20.dp))
@@ -475,10 +444,6 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
                     ConclusionPage(
                         isVisible = pagerState.currentPage == page,
                         onClose = onClose,
-                        onMakeVideo = {
-                            audioService.pause()
-                            showVideo = true
-                        },
                     )
                 }
             }
@@ -499,15 +464,6 @@ fun WrappedScreenContent(startWithVideo: Boolean = false) {
             modifier = Modifier.align(androidx.compose.ui.Alignment.BottomCenter).padding(bottom = 18.dp),
         ) {
             com.blazify.music.ui.screens.wrapped.components.SwipeHint()
-        }
-        if (showVideo) {
-            com.blazify.music.ui.screens.wrapped.share.YearVideoDialog(
-                state = state,
-                onDismiss = {
-                    showVideo = false
-                    audioService.resume()
-                },
-            )
         }
         }
     }

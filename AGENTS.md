@@ -25,15 +25,15 @@ gradlew.bat :betterlyrics:testDebugUnitTest
 
 `:app:assembleFossDebug` и `:app:testFossDebugUnitTest` проверены 2026-12-25: первая сборка вместе с тестами — около 16 минут. `:betterlyrics:testDebugUnitTest` и `:innertube:testDebugUnitTest` проверены 2026-12-28. Путь к Android SDK — в `local.properties` (не в git), в каждой рабочей папке свой.
 
-Из `main` собирается UltraMuz, он ставится рядом с Blazify. Ветки от `upstream/main` собираются как Blazify, с id автора.
+Из `main` собирается UltraMuz, он ставится рядом с Blazify.
 
-**Сборка ветки задачи для проверки на телефоне** — release с debug-подписью, своим именем и id, чтобы стояла рядом с основным приложением. Код не менять, всё задают переменные окружения (Git Bash):
+**Сборка для проверки на телефоне** — первая команда списка: release с debug-подписью. Нужна отдельная копия рядом с основным приложением — имя и id задают переменные окружения, код не менять (Git Bash):
 
 ```
 BLAZIFY_APPLICATION_ID=com.blazify.music.deb BLAZIFY_APP_NAME="Blazify deb" ./gradlew.bat :app:assembleFossRelease -x lintVitalFossRelease
 ```
 
-Первая команда списка собирает так же UltraMuz из `main`. `-x lintVitalFossRelease` пропускает lint, чтобы сборка для телефона шла быстрее; сборку для релиза делать без этого ключа. Что ещё замедляет сборку — [docs/ai/decisions.md](docs/ai/decisions.md), 2026-12-28.
+`-x lintVitalFossRelease` пропускает lint, чтобы сборка для телефона шла быстрее; сборку для релиза делать без этого ключа. Что ещё замедляет сборку — [docs/ai/decisions.md](docs/ai/decisions.md), 2026-12-28.
 
 APK — `app/build/outputs/apk/foss/release/app-foss-release.apk`. Debug-ключом подписывается, пока нет `app/keystore/release.keystore`.
 
@@ -58,22 +58,15 @@ Flavor один — `foss`. Авторские `gms` (Google Cast) и `izzy` (F-
 - **Всё — в стиле приложения:** и вид, и код. Перед правкой посмотреть, как похожее уже сделано в приложении, и брать готовое: компоненты из `ui/component/` (`DefaultDialog`, `ListDialog`, `Material3SettingsGroup`), цвета и шрифты темы, существующие строки и иконки. Своё — только если подходящего нет. Код и комментарии — по [docs/ai/style.md](docs/ai/style.md).
 - **Коммиты:** коммитит агент, но **только по прямой просьбе пользователя**. Сообщения — в стиле автора upstream ([docs/ai/style.md](docs/ai/style.md), «Коммиты»). Строку `Co-Authored-By` и другие подписи агента не добавлять. Push делает только пользователь.
 - **Тесты:** не запускать перед каждым коммитом. Только после крупных изменений, когда они действительно нужны.
-- **Ветки:** каждая задача — в своей ветке, `main` — общая сборка со всеми правками и памятью проекта. Схема — [docs/ai/decisions.md](docs/ai/decisions.md), «Ветка на каждую задачу».
+- **Ветки:** работаем сразу в `main`, веток под задачи не создаём. Одна тема — один коммит. Почему — [docs/ai/decisions.md](docs/ai/decisions.md), «Работаем сразу в `main`».
 - **Доступ к YouTube не менять без необходимости** (`innertube/`, `YTPlayerUtils.kt`, `utils/cipher/`, `utils/potoken/`): так легче вливать исправления автора. Остальное — на усмотрение пользователя. Подробнее — [docs/ai/music-files.md](docs/ai/music-files.md), раздел 3.
-- **PR в upstream** — сначала issue, затем небольшой PR на одну тему из чистой ветки от `upstream/main`: файлов памяти и других правок форка в ней быть не должно. Порядок — [docs/ai/pull-requests.md](docs/ai/pull-requests.md).
+- **PR в upstream не делаем:** автор отказался их принимать. Его исправления по-прежнему вливаем к себе ([docs/ai/upstream.md](docs/ai/upstream.md), «Как подтянуть изменения»).
 
-## Рабочие папки
+## Рабочая папка
 
-Две папки одного репозитория (`git worktree`), история и ветки общие:
-
-| Папка | Ветка | Зачем |
-|---|---|---|
-| `C:\Proj\blazify` | всегда `main` | общая сборка; отсюда пользователь делает push, в том числе веток задач |
-| `C:\Proj\blazify-task` | ветка текущей задачи | код задачи; отдельно, чтобы в ветку для PR не попали память проекта и другие правки форка |
-
-- **Память** (`AGENTS.md`, `CLAUDE.md`, `docs/ai/`) править в `blazify-task`. Там она не отслеживается git (`.git/info/exclude`), в ветку задачи её не добавлять.
-- **Переносить** изменённые файлы памяти в `blazify`: когда задача закончена, перед коммитом в `main` и обязательно перед сменой ветки в `blazify-task`. После смены ветки проверить, что файлы на месте; если нет — скопировать из `blazify`.
-- Новый файл памяти в `main` добавлять через `git add -f`: исключение действует на обе папки.
+- Код и память (`AGENTS.md`, `CLAUDE.md`, `docs/ai/`) правим в `C:\Proj\blazify`, на ветке `main`.
+- Вторая папка, `C:\Proj\blazify-task`, осталась от веток под задачи и больше не нужна. Файлы памяти в ней — старые копии: не читать и не править.
+- Новый файл памяти добавлять через `git add -f`: эти пути исключены в `.git/info/exclude`.
 
 ## Память проекта
 
@@ -87,4 +80,4 @@ Flavor один — `foss`. Авторские `gms` (Google Cast) и `izzy` (F-
 | [docs/ai/style.md](docs/ai/style.md) | стиль автора: код, тексты, коммиты | перед написанием кода, текстов и коммитов |
 | [docs/ai/architecture.md](docs/ai/architecture.md) | модули, пакеты, потоки данных, база, сборка | когда нужно найти место в коде |
 | [docs/ai/upstream.md](docs/ai/upstream.md) | автор, история, релизы, issues, связь с Metrolist | перед слиянием с upstream |
-| [docs/ai/pull-requests.md](docs/ai/pull-requests.md) | требования автора к PR, разбор принятых и закрытых, порядок и заготовка | до начала работы, которую хотим отдать автору |
+| [docs/ai/pull-requests.md](docs/ai/pull-requests.md) | справка: как автор принимал PR; сейчас их не делаем | если снова решим отдать правку автору |

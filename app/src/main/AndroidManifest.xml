@@ -265,11 +265,6 @@
             android:exported="true"
             android:permission="android.permission.BIND_JOB_SERVICE" />
 
-        <!-- Receiver for Listen Together notification actions (Approve/Reject) -->
-        <receiver
-            android:name=".listentogether.ListenTogetherActionReceiver"
-            android:exported="false" />
-
         <receiver
             android:name=".playback.alarm.MusicAlarmRescheduleReceiver"
             android:enabled="true"

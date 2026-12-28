@@ -38,7 +38,6 @@ Blazify adalah pemutar musik untuk perangkat Android, dibuat dengan Kotlin dan J
 <b>Pustaka dan berbagi</b>
 
 * Lagu yang disukai, riwayat mendengarkan, playlist Anda sendiri, dan Top 50 dari lagu yang benar-benar Anda putar
-* Dengarkan Bersama: bagikan kode ruang dan putar musik secara sinkron bersama teman
 * Impor playlist dari file atau tautan
 * Scrobbling last.fm dan status Discord, keduanya opsional dengan kredensial Anda sendiri
 * Pengenalan musik: angkat ponsel Anda dan ketahui lagu yang sedang diputar

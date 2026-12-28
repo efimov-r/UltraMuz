@@ -448,7 +448,6 @@
     <string name="home_enjoy_music">Enjoy the music 🎵</string>
     <string name="home_for_you">For you</string>
     <string name="home_search_hint">Search songs, artists…</string>
-    <string name="reconnect">Reconnect</string>
     <string name="no_recognition_history">No recognition history</string>
 
     <!-- Live broadcasts -->
@@ -539,7 +538,6 @@
     <string name="copy_link_hint">A link to this song on YouTube Music</string>
     <string name="add_to_library_hint">Keep it in Your library</string>
     <string name="remove_from_library_hint">Take it out of Your library</string>
-    <string name="listen_together_song_hint">Play in step with friends in a room</string>
     <string name="add_to_queue_desc">Add to the end of the queue</string>
     <string name="add_to_library_desc">Save to your library</string>
     <string name="download_desc">Download for offline playback</string>
@@ -686,68 +684,8 @@
 
     <!-- Decryption Library Settings -->
 
-    <!-- Listen Together -->
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
-    <string name="listen_together_server_url">Server URL</string>
-    <string name="listen_together_choose_server">Choose server</string>
-    <string name="listen_together_custom_server">Custom server</string>
-    <string name="listen_together_use_custom_server">Use custom server</string>
-    <string name="listen_together_username">Username</string>
-    <string name="listen_together_connected">Connected</string>
-    <string name="listen_together_reconnecting">Reconnecting…</string>
-    <string name="listen_together_disconnected">Disconnected</string>
-    <string name="listen_together_connecting">Connecting…</string>
-    <string name="listen_together_error">Connection error</string>
-    <string name="listen_together_host_not_allowed">This server doesn\'t let Blazify host rooms yet. You can still join a room someone else made.</string>
-    <string name="listen_together_create_room">Create room</string>
-    <string name="listen_together_create_room_desc">Create a room and share the code with your friends</string>
-    <string name="listen_together_join_room">Join room</string>
-    <string name="listen_together_room_code">Room code</string>
-    <string name="listen_together_you_are_host">You are the host</string>
-    <string name="listen_together_you_are_guest">You are a guest</string>
     <string name="mute">Mute</string>
     <string name="unmute">Unmute</string>
-    <string name="listen_together_join_requests">Join requests</string>
-    <string name="listen_together_view_logs">View logs</string>
-    <string name="listen_together_view_logs_desc">Debug connection events and messages</string>
-    <string name="listen_together_logs">Connection logs</string>
-    <string name="listen_together_no_logs">No logs yet</string>
-    <string name="listen_together_auto_approval_joins">Auto-approve join requests</string>
-    <string name="listen_together_auto_approval_joins_desc">Automatically approve join requests without reviewing them manually</string>
-    <string name="listen_together_auto_approval_suggestions">Auto-approve song suggestions</string>
-    <string name="listen_together_auto_approval_suggestions_desc">Automatically approve and queue song suggestions from guests</string>
-    <string name="listen_together_sync_volume">Sync host volume</string>
-    <string name="listen_together_sync_volume_desc">Guests will match the host\'s volume level</string>
-    <string name="listen_together_in_top_bar">Blaze Together in top bar</string>
-    <string name="listen_together_in_top_bar_desc">Show Blaze Together in the top app bar instead of the navigation bar</string>
-    <string name="listen_together_description">Listen to music with your friends in real time. Create a room to host, or join an existing room with a code</string>
-    <string name="listen_together_background_disconnect_note">NOTE: When you are connected but not in a room, Blaze Together disconnects after 30 minutes in the background to save battery</string>
-    <string name="listen_together_not_configured">Blaze Together is not set up. Please configure the server URL in: Blaze Together &gt; Settings &gt; Server URL</string>
-    <string name="listen_together_suggestion_received">%1$s suggested %2$s</string>
-    <string name="listen_together_suggestion_sent">Suggestion sent to host!</string>
-    <string name="listen_together_join_request_notification">%1$s wants to join the room</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Notifications for Blaze Together events</string>
-    <string name="listen_together_room_created">Room created: %s</string>
-    <string name="listen_together_cannot_edit_username_in_room">The username cannot be changed while in a room</string>
-    <string name="waiting_for_approval">Waiting for host approval…</string>
-    <string name="invalid_room_code">Invalid room code</string>
-    <string name="join_request_denied">Join request denied</string>
-    <string name="join_existing_room">Join existing room</string>
-    <string name="room_code">Room code</string>
-    <string name="leave_room">Leave room</string>
-    <string name="join_room">Join</string>
-    <string name="create_room">Create</string>
-    <string name="joining_room">Joining room %s…</string>
-    <string name="creating_room">Creating room…</string>
-    <string name="connect">Connect</string>
-    <string name="disconnect">Disconnect</string>
-    <string name="create">Create</string>
-    <string name="join">Join</string>
-    <string name="approve">Approve</string>
-    <string name="reject">Reject</string>
     <string name="clear">Clear</string>
     <string name="copy">Copy</string>
     <string name="copied_to_clipboard">Copied to clipboard</string>
@@ -755,55 +693,8 @@
     <string name="add_to_playlist_top">Add new songs to the top of playlists</string>
     <string name="add_to_playlist_top_desc">Turn off to add them to the end instead</string>
     <string name="not_set">Not set</string>
-    <string name="hosting_room">Hosting room</string>
-    <string name="in_room">In room</string>
-    <string name="pending_requests">Pending requests</string>
-    <string name="pending_suggestions">Pending suggestions</string>
-    <string name="suggest_to_host">Suggest to host</string>
-    <string name="kick_user">Kick</string>
-    <string name="host_label">Host</string>
-    <string name="you_label">You</string>
-    <string name="connected_users">Connected users</string>
-    <string name="enter_username">Enter a username</string>
-    <string name="listen_together_settings_desc">Configure server, username, and more</string>
-    <string name="error_username_empty">A username is required</string>
-    <string name="resync">Re-sync</string>
-    <string name="copy_code">Copy code</string>
-    <string name="kick_user_desc">Remove this person from the session</string>
-    <string name="permanently_kick_user">Permanently block</string>
-    <string name="permanently_kick_user_desc">Block this person\'s join requests and hide their suggestions</string>
-    <string name="transfer_ownership">Transfer ownership</string>
-    <string name="transfer_ownership_desc">Make this person the host of the room</string>
-    <string name="manage_user">Manage user</string>
-    <string name="listen_together_blocked_users">Blocked users</string>
-    <string name="listen_together_blocked_users_count">%d user(s) blocked</string>
-    <string name="listen_together_no_blocked_users">No blocked users</string>
-    <string name="together_tagline">Hear the same song at the same moment as your friends, wherever they are.</string>
-    <string name="together_your_name">Your name</string>
-    <string name="together_name_hint">Friends see this name in the room</string>
-    <string name="together_start_room">Start a room</string>
-    <string name="together_code_hint">8-letter code from the host</string>
     <string name="together_paste">Paste</string>
-    <string name="together_how_title">How rooms work</string>
-    <string name="together_how_sync_title">Always in step</string>
-    <string name="together_how_sync_desc">Everyone hears the same second of the same song. Play, pause and skips follow the host.</string>
-    <string name="together_how_suggest_title">Everyone adds songs</string>
-    <string name="together_how_suggest_desc">Guests suggest songs from any song menu, and the host chooses what goes in the queue.</string>
-    <string name="together_how_free_title">Free, no account</string>
-    <string name="together_how_free_desc">Just pick a name. No sign-in and nothing to pay.</string>
-    <string name="together_listeners">Listeners · %d</string>
-    <string name="together_away">Away</string>
-    <string name="together_manage_hint">Tap a listener to manage them</string>
-    <string name="together_now_playing">Now playing</string>
-    <string name="together_playing">Playing</string>
-    <string name="together_paused">Paused</string>
-    <string name="together_nothing_playing">Nothing playing yet</string>
-    <string name="together_nothing_playing_host">Play any song and everyone in the room hears it.</string>
-    <string name="together_nothing_playing_guest">The host hasn\'t picked a song yet.</string>
-    <string name="together_up_next">%d up next</string>
-    <string name="together_suggested_by">Suggested by %s</string>
     <string name="unblock">Unblock</string>
-    <string name="user_blocked_by_host">Blocked by host</string>
 
     <!-- AI Lyrics Translation -->
     <string name="ai_lyrics_translation">AI lyrics translation</string>
@@ -1210,7 +1101,6 @@
     <string name="stop_downloading_confirm">Stop</string>
     <string name="keep_downloading">Keep downloading</string>
     <string name="removed_song_from_queue">Removed \"%s\" from the queue</string>
-    <string name="hint_together_settings">Blaze Together sync and room settings</string>
     <string name="quick_theme_auto">Auto</string>
     <string name="quick_theme_dark">Dark</string>
     <string name="quick_theme_light">Light</string>
@@ -1222,8 +1112,6 @@
     <string name="onboard_1_body">Search and stream millions of songs, albums and artists, and keep them for offline listening. No ads of its own.</string>
     <string name="onboard_2_title">Lyrics that keep up</string>
     <string name="onboard_2_body">Word-by-word synced lyrics from several sources, with translation and romanization when you want to sing along in any language.</string>
-    <string name="onboard_3_title">Listen together, in sync</string>
-    <string name="onboard_3_body">Share a room code and play the same song at the same moment with friends, wherever they are.</string>
     <string name="onboard_4_title">Make it yours</string>
     <string name="onboard_4_body">Colours follow your album art, and you can restyle the player, mini-player, lyrics and navigation, with a live preview as you go.</string>
     <string name="nav_bar_style">Navigation bar style</string>
@@ -1424,8 +1312,6 @@
     <string name="whats_new_wrapped_desc">Your top songs play as one flowing mix and every page moves with the beat. Open it from the card on Home.</string>
     <string name="whats_new_year_video_title">Your year as a <annotation type="accent">video</annotation></string>
     <string name="whats_new_year_video_desc">30 seconds of your top five with their real sound and lyrics. Share it from the greeting card.</string>
-    <string name="whats_new_together_page_title">A new <annotation type="accent">Blaze Together</annotation></string>
-    <string name="whats_new_together_page_desc">Host or join in one switch, paste a code or link, and see who is listening at a glance.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 more languages</annotation></string>
     <string name="whats_new_languages_desc">Every screen now in Swedish, Finnish, Norwegian, Tamil, Telugu, Malayalam, Punjabi, Persian, Malay and more.</string>
     <string name="whats_new_report_title">Reports that <annotation type="accent">explain themselves</annotation></string>
@@ -1459,9 +1345,6 @@
     <string name="whats_new_core_equalizer_desc">Drag each band, pick a preset, or import an AutoEQ profile for your headphones.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Sleep timer</annotation> stops the music for you</string>
     <string name="whats_new_core_sleep_timer_desc">Tap the moon in the player and pick the minutes, or stop at the end of the song.</string>
-    <!-- "Blaze" stays as it is; only "Together" may be translated -->
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> plays in sync with friends</string>
-    <string name="whats_new_core_together_desc">Share a room code and everyone hears the same song at the same moment.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Recognise</annotation> the song playing around you</string>
     <string name="whats_new_core_recognition_desc">Tap the sound wave in the search bar and Blazify names the song.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Your own music</annotation> plays beside streaming</string>

@@ -42,18 +42,10 @@ fun PlayerBottomButton(
     tint: Color,
     activeTint: Color,
     modifier: Modifier = Modifier,
-    enabled: Boolean = true,
     contentDescription: String? = null,
     onClick: () -> Unit,
 ) {
-    // Disabled is dimmer still, so a guest in a listening room can see that the
-    // control is not theirs rather than tapping at something inert.
-    val color =
-        when {
-            !enabled -> tint.copy(alpha = 0.35f)
-            active -> activeTint
-            else -> tint.copy(alpha = 0.85f)
-        }
+    val color = if (active) activeTint else tint.copy(alpha = 0.85f)
 
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -65,7 +57,6 @@ fun PlayerBottomButton(
                 // label is louder than the thing it is meant to acknowledge.
                 // The colour change is the acknowledgement.
                 .clickable(
-                    enabled = enabled,
                     indication = null,
                     interactionSource = remember { MutableInteractionSource() },
                     onClick = onClick,

@@ -177,9 +177,6 @@ fun SettingsScreen(
             SettingRow(R.drawable.link, stringResource(R.string.integrations), stringResource(R.string.hint_integrations)) {
                 navController.navigate("settings/integrations")
             },
-            SettingRow(R.drawable.group_outlined, stringResource(R.string.together), stringResource(R.string.hint_together_settings)) {
-                navController.navigate("settings/integrations/listen_together")
-            },
             SettingRow(R.drawable.wifi_proxy, stringResource(R.string.connection_title), stringResource(R.string.hint_connection)) {
                 navController.navigate("settings/connection")
             },

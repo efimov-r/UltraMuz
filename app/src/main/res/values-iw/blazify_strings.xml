@@ -393,92 +393,12 @@
     <string name="widget_recognizer_channel_name">זיהוי מוזיקה</string>
     <string name="widget_recognizer_channel_desc">מציג התראה בעת זיהוי שיר מהווידג\'ט</string>
     <string name="widget_recognizer_notification_text">הקלטת אודיו לזיהוי השיר…</string>
-    <string name="together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
-    <string name="listen_together_server_url">כתובת URL של השרת</string>
-    <string name="listen_together_choose_server">בחר שרת</string>
-    <string name="listen_together_custom_server">שרת מותאם אישית</string>
-    <string name="listen_together_use_custom_server">השתמש בשרת מותאם אישית</string>
-    <string name="listen_together_username">שם משתמש</string>
-    <string name="listen_together_connected">מחובר</string>
-    <string name="listen_together_reconnecting">מתחבר מחדש…</string>
-    <string name="listen_together_disconnected">מנותק</string>
-    <string name="listen_together_connecting">מקשר…</string>
-    <string name="listen_together_error">שגיאת חיבור</string>
-    <string name="listen_together_create_room">צור חדר</string>
-    <string name="listen_together_create_room_desc">צור חדר ושתף את הקוד עם חברים</string>
-    <string name="listen_together_join_room">הצטרפות לחדר</string>
-    <string name="listen_together_room_code">קוד החדר</string>
-    <string name="listen_together_you_are_host">אתה המארח</string>
-    <string name="listen_together_you_are_guest">אתה אורח</string>
     <string name="mute">השתק</string>
-    <string name="listen_together_join_requests">בקשות הצטרפות</string>
-    <string name="listen_together_view_logs">הצג יומני רישום</string>
-    <string name="listen_together_view_logs_desc">ניפוי באגים בחיבור ובהודעות</string>
-    <string name="listen_together_logs">יומני חיבור</string>
-    <string name="listen_together_no_logs">אין עדיין יומנים</string>
-    <string name="listen_together_auto_approval_joins">אישור אוטומטי של בקשות הצטרפות</string>
-    <string name="listen_together_auto_approval_joins_desc">אישור אוטומטי של בקשות הצטרפות במקום סקירה ידנית שלהן</string>
-    <string name="listen_together_auto_approval_suggestions">אישור אוטומטי של הצעות לשירים</string>
-    <string name="listen_together_auto_approval_suggestions_desc">אישור אוטומטי של הצעות לשירים מאורחים</string>
-    <string name="listen_together_sync_volume">סנכרון אמצעי אחסון מארח</string>
-    <string name="listen_together_sync_volume_desc">האורחים עוקבים אחר עוצמת הקול של המארח</string>
-    <string name="listen_together_in_top_bar">הצגת Blaze Together בסרגל העליון</string>
-    <string name="listen_together_in_top_bar_desc">הצג את \"Blaze Together\" בסרגל האפליקציה העליון במקום בסרגל הניווט</string>
-    <string name="listen_together_description">האזינו למוזיקה עם חבריכם בזמן אמת. צרו חדר כדי להיות המארח או הצטרפו לחדר קיים באמצעות קוד.</string>
-    <string name="listen_together_background_disconnect_note">הערה: כשאתם מחוברים אבל לא נמצאים בחדר, Blaze Together מתנתק אחרי 30 דקות ברקע כדי לחסוך בסוללה</string>
-    <string name="listen_together_not_configured">ההגדרה של Blaze Together אינה מוגדרת. אנא הגדר את כתובת ה-URL של השרת בהגדרות → אינטגרציות → Blaze Together.</string>
-    <string name="listen_together_suggestion_received">%1$s ביקשו %2$s</string>
-    <string name="listen_together_suggestion_sent">ההצעה נשלחה למארח!</string>
-    <string name="listen_together_join_request_notification">%1$s רוצה להצטרף לחדר</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">התראות עבור אירועי Blaze Together</string>
-    <string name="listen_together_room_created">חדר נוצר: %s</string>
-    <string name="listen_together_cannot_edit_username_in_room">לא ניתן לערוך שם משתמש בזמן נוכחות בחדר</string>
-    <string name="waiting_for_approval">ממתין לאישור מהמארח</string>
-    <string name="invalid_room_code">קוד חדר לא תקין</string>
-    <string name="join_request_denied">בקשת ההצטרפות נדחתה</string>
-    <string name="join_existing_room">הצטרף לחדר קיים</string>
-    <string name="room_code">קוד החדר</string>
-    <string name="leave_room">עזוב את החדר</string>
-    <string name="join_room">הצטרף</string>
-    <string name="create_room">יצירה</string>
-    <string name="joining_room">מצטרף לחדר %s…</string>
-    <string name="creating_room">יצירת חדר…</string>
-    <string name="connect">התחברות</string>
-    <string name="disconnect">ניתוק</string>
-    <string name="create">יצירה</string>
-    <string name="join">הצטרפות</string>
-    <string name="approve">אישור</string>
-    <string name="reject">לדחות</string>
     <string name="clear">ניקוי</string>
     <string name="copy">העתק</string>
     <string name="copied_to_clipboard">הועתק ללוח</string>
     <string name="not_set">לא מוגדר</string>
-    <string name="hosting_room">חדר אירוח</string>
-    <string name="in_room">בחדר</string>
-    <string name="pending_requests">בקשות ממתינות</string>
-    <string name="pending_suggestions">הצעות ממתינות</string>
-    <string name="suggest_to_host">הצעה לארח</string>
-    <string name="host_label">מארח</string>
-    <string name="you_label">אתה</string>
-    <string name="connected_users">משתמשים מחוברים</string>
-    <string name="enter_username">הזן שם משתמש</string>
-    <string name="listen_together_settings_desc">הגדרת שרת, שם משתמש ועוד</string>
-    <string name="error_username_empty">נדרש שם משתמש.</string>
-    <string name="resync">סנכרון מחדש</string>
-    <string name="copy_code">העתקת קוד</string>
-    <string name="kick_user_desc">הסר אדם זה מהסשן</string>
-    <string name="permanently_kick_user">חסימה לצמיתות</string>
-    <string name="permanently_kick_user_desc">חסום את בקשות ההצטרפות של אדם זה והסתר את ההצעות שלו</string>
-    <string name="transfer_ownership">העברת בעלות</string>
-    <string name="transfer_ownership_desc">הפכו את האדם הזה למארח החדר</string>
-    <string name="manage_user">ניהול משתמש</string>
-    <string name="listen_together_blocked_users">משתמשים חסומים</string>
-    <string name="listen_together_blocked_users_count">%d משתמשים חסומים</string>
-    <string name="listen_together_no_blocked_users">אין משתמשים חסומים</string>
     <string name="unblock">בטל חסימה</string>
-    <string name="user_blocked_by_host">המשתמש חסום על ידי המארח</string>
     <string name="ai_lyrics_translation">תרגום מילים באמצעות AI</string>
     <string name="ai_translating_lyrics">תרגום מילים...</string>
     <string name="ai_lyrics_translated">מילים מתורגמות</string>
@@ -488,7 +408,6 @@
     <string name="import_profile">ייבוא פרופיל</string>
     <string name="your_daily_discover">הסקירה היומית שלך</string>
     <string name="unmute">לא מרוצה</string>
-    <string name="kick_user">קיק</string>
     <string name="ai_base_url">כתובת האתר הבסיסית</string>
     <string name="ai_api_key">מפתח API</string>
     <string name="ai_model">מודל</string>
@@ -733,7 +652,6 @@
     <string name="home_enjoy_music">תהנה מהמוזיקה 🎵</string>
     <string name="home_for_you">בשבילך</string>
     <string name="home_search_hint">חפש שירים, אמנים…</string>
-    <string name="reconnect">התחבר מחדש</string>
     <string name="no_recognition_history">אין היסטוריית זיהוי</string>
     <string name="live">שידור חי</string>
     <string name="update_download">הורד</string>
@@ -781,7 +699,6 @@
     <string name="copy_link_hint">קישור לשיר הזה ב-YouTube Music</string>
     <string name="add_to_library_hint">שמור אותו בספרייה שלך</string>
     <string name="remove_from_library_hint">הוצא אותו מהספרייה שלך</string>
-    <string name="listen_together_song_hint">נגן בסנכרון עם חברים בחדר</string>
     <string name="wrapped_playlist_title">סיכום %s שלך</string>
     <string name="equalizer_header">אקולייזר</string>
     <string name="system_equalizer_desc">פתח את האקולייזר המובנה של Android</string>
@@ -801,8 +718,6 @@
     <string name="wizard_save_profiles">שמור פרופילים</string>
     <string name="error_age_restricted">השיר הזה מוגבל לפי גיל, ו-Blazify עדיין לא יכולה לנגן שירים מוגבלי גיל.</string>
     <string name="error_job_cancelled">הסרטון אינו זמין לניגון. נסה שוב או דלג לשיר הבא.</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together_host_not_allowed">השרת הזה עדיין לא מאפשר ל-Blazify לארח חדרים. עדיין אפשר להצטרף לחדר שמישהו אחר יצר.</string>
     <string name="copy_details">העתק פרטים</string>
     <string name="add_to_playlist_top">הוסף שירים חדשים לראש הפלייליסטים</string>
     <string name="add_to_playlist_top_desc">כבה כדי להוסיף אותם לסוף במקום</string>
@@ -1046,7 +961,6 @@
     <string name="stop_downloading_confirm">עצור</string>
     <string name="keep_downloading">המשך להוריד</string>
     <string name="removed_song_from_queue">\"%s\" הוסר מהתור</string>
-    <string name="hint_together_settings">סנכרון והגדרות חדר של Blaze Together</string>
     <string name="quick_theme_auto">אוטומטי</string>
     <string name="quick_theme_dark">כהה</string>
     <string name="quick_theme_light">בהיר</string>
@@ -1058,8 +972,6 @@
     <string name="onboard_1_body">חפש והזרם מיליוני שירים, אלבומים ואמנים, ושמור אותם להאזנה לא מקוונת. בלי פרסומות משלה.</string>
     <string name="onboard_2_title">מילות שיר שעומדות בקצב</string>
     <string name="onboard_2_body">מילות שיר מסונכרנות מילה אחר מילה ממספר מקורות, עם תרגום ותעתיק לטיני כשמתחשק לך לשיר יחד בכל שפה.</string>
-    <string name="onboard_3_title">להאזין יחד, בסנכרון</string>
-    <string name="onboard_3_body">שתף קוד חדר ונגן את אותו שיר באותו רגע עם חברים, איפה שהם לא יהיו.</string>
     <string name="onboard_4_title">שיהיה שלך</string>
     <string name="onboard_4_body">הצבעים עוקבים אחרי עטיפת האלבום, ואפשר לעצב מחדש את הנגן, המיני נגן, מילות השיר והניווט, עם תצוגה מקדימה חיה תוך כדי.</string>
     <string name="nav_bar_style">סגנון סרגל הניווט</string>
@@ -1228,8 +1140,6 @@
     <string name="whats_new_wrapped_desc">השירים המובילים שלך מתנגנים כמיקס אחד זורם וכל עמוד זז לפי הקצב. פתח אותו מהכרטיס במסך הבית.</string>
     <string name="whats_new_year_video_title">השנה שלך <annotation type="accent">בסרטון</annotation></string>
     <string name="whats_new_year_video_desc">30 שניות מחמשת המובילים שלך עם הצליל והמילים האמיתיים. שתף אותו מכרטיס הברכה.</string>
-    <string name="whats_new_together_page_title"><annotation type="accent">Blaze Together</annotation> חדש</string>
-    <string name="whats_new_together_page_desc">ארח או הצטרף במתג אחד, הדבק קוד או קישור, וראה במבט אחד מי מאזין.</string>
     <string name="whats_new_languages_title"><annotation type="accent">עוד 18 שפות</annotation></string>
     <string name="whats_new_languages_desc">כל מסך עכשיו גם בשוודית, פינית, נורווגית, טמילית, טלוגו, מלאיאלאם, פנג׳אבי, פרסית, מלאית ועוד.</string>
     <string name="whats_new_report_title">דיווחים <annotation type="accent">שמסבירים את עצמם</annotation></string>
@@ -1258,8 +1168,6 @@
     <string name="whats_new_core_equalizer_desc">גרור כל פס, בחר הגדרה מוכנה או ייבא פרופיל AutoEQ לאוזניות שלך.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">טיימר שינה</annotation> עוצר את המוזיקה בשבילך</string>
     <string name="whats_new_core_sleep_timer_desc">הקש על הירח בנגן ובחר את מספר הדקות, או עצור בסוף השיר.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> מנגן בסנכרון עם חברים</string>
-    <string name="whats_new_core_together_desc">שתף קוד חדר וכולם שומעים את אותו שיר באותו רגע.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">זהה</annotation> את השיר שמתנגן סביבך</string>
     <string name="whats_new_core_recognition_desc">הקש על גל הקול בשורת החיפוש ו-Blazify תגיד לך מה השיר.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">המוזיקה שלך</annotation> מתנגנת לצד ההזרמה</string>
@@ -1271,30 +1179,7 @@
     <string name="whats_new_radio_player_desc">עיצוב נגן חדש: העטיפה בחלון שלה, מחוג סקאלה שעוקב אחרי השיר, כפתור סיבובי אחד להפעלה ולהשהיה ואחד לעוצמת השמע.</string>
     <string name="whats_new_import_title">להביא פלייליסטים מ<annotation type="accent">כל אפליקציה</annotation></string>
     <string name="whats_new_import_desc">הדבק קישור מ-Spotify, Apple Music, YouTube Music, JioSaavn, Deezer או Gaana. Blazify מזהה את האפליקציה ומוצא כל שיר.</string>
-    <string name="together_tagline">שומעים את אותו שיר באותו רגע עם החברים, איפה שהם לא יהיו.</string>
-    <string name="together_your_name">השם שלך</string>
-    <string name="together_name_hint">החברים יראו את השם הזה בחדר</string>
-    <string name="together_start_room">יצירת חדר</string>
-    <string name="together_code_hint">קוד בן 8 אותיות מהמארח</string>
     <string name="together_paste">הדבקה</string>
-    <string name="together_how_title">איך חדרים עובדים</string>
-    <string name="together_how_sync_title">תמיד מסונכרנים</string>
-    <string name="together_how_sync_desc">כולם שומעים את אותה שנייה של אותו שיר. ניגון, השהיה ודילוגים נקבעים על ידי המארח.</string>
-    <string name="together_how_suggest_title">כולם מוסיפים שירים</string>
-    <string name="together_how_suggest_desc">אורחים מציעים שירים מהתפריט של כל שיר, והמארח בוחר מה נכנס לתור.</string>
-    <string name="together_how_free_title">חינם, בלי חשבון</string>
-    <string name="together_how_free_desc">רק בוחרים שם. בלי התחברות ובלי תשלום.</string>
-    <string name="together_listeners">מאזינים · %d</string>
-    <string name="together_away">לא פעיל</string>
-    <string name="together_manage_hint">הקישו על מאזין כדי לנהל אותו</string>
-    <string name="together_now_playing">מתנגן כעת</string>
-    <string name="together_playing">מתנגן</string>
-    <string name="together_paused">מושהה</string>
-    <string name="together_nothing_playing">עדיין לא מתנגן כלום</string>
-    <string name="together_nothing_playing_host">נגנו שיר כלשהו וכל מי שבחדר ישמע אותו.</string>
-    <string name="together_nothing_playing_guest">המארח עדיין לא בחר שיר.</string>
-    <string name="together_up_next">%d הבאים בתור</string>
-    <string name="together_suggested_by">הוצע על ידי %s</string>
     <string name="wrapped_msg_1_tease">ממש מקווים שלא תתאכזבו...</string>
     <string name="wrapped_msg_1_reveal">זה **%d דקות**. רק מתחממים?</string>
     <string name="wrapped_msg_2_tease">בודקים את המים, אה?</string>

@@ -19,8 +19,6 @@ import androidx.media3.datasource.cache.SimpleCache
 import com.blazify.music.constants.MaxSongCacheSizeKey
 import com.blazify.music.db.InternalDatabase
 import com.blazify.music.db.MusicDatabase
-import com.blazify.music.listentogether.ListenTogetherClient
-import com.blazify.music.listentogether.ListenTogetherManager
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.get
 import dagger.Module
@@ -196,17 +194,4 @@ object AppModule {
                 databaseProvider,
             )
         }
-
-    @Singleton
-    @Provides
-    fun provideListenTogetherClient(
-        @ApplicationContext context: Context,
-    ): ListenTogetherClient = ListenTogetherClient(context)
-
-    @Singleton
-    @Provides
-    fun provideListenTogetherManager(
-        @ApplicationContext context: Context,
-        client: ListenTogetherClient,
-    ): ListenTogetherManager = ListenTogetherManager(client, context)
 }

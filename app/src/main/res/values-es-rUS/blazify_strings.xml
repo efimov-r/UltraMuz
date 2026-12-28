@@ -276,67 +276,10 @@
     <string name="error_title">Error</string>
     <string name="error_eq_apply_failed">No se pudo aplicar el perfil de ecualización: %1$s</string>
     <string name="keep_screen_on_when_player_is_expanded">Mantener la pantalla encendida cuando el reproductor esté expandido</string>
-    <string name="listen_together">Blaze Together</string>
-    <string name="listen_together_server_url">URL del servidor</string>
-    <string name="listen_together_username">Nombre de usuario</string>
-    <string name="listen_together_connected">Conectado</string>
-    <string name="listen_together_reconnecting">Reconectando…</string>
-    <string name="listen_together_disconnected">Desconectado</string>
-    <string name="listen_together_connecting">Conectando…</string>
-    <string name="listen_together_error">Error de conexión</string>
-    <string name="listen_together_create_room">Crear sala</string>
-    <string name="listen_together_create_room_desc">Crea una sala y comparte el código con tus amigos</string>
-    <string name="listen_together_join_room">Unirse a la sala</string>
-    <string name="listen_together_room_code">Código de la sala</string>
-    <string name="listen_together_you_are_host">Eres el anfitrión</string>
-    <string name="listen_together_you_are_guest">Eres un invitado</string>
-    <string name="listen_together_join_requests">Solicitudes para unirse</string>
-    <string name="listen_together_view_logs">Ver registros</string>
-    <string name="listen_together_view_logs_desc">Depurar conexión y mensajes</string>
-    <string name="listen_together_logs">Registros de conexión</string>
-    <string name="listen_together_no_logs">Aún no hay registros</string>
-    <string name="listen_together_description">Escucha música con tus amigos en tiempo real. Crea una sala para ser el anfitrión o únete a una sala existente con un código.</string>
-    <string name="listen_together_background_disconnect_note">Nota: cuando estás conectado pero no estás en una sala, Blaze Together se desconecta tras 30 minutos en segundo plano para ahorrar batería</string>
-    <string name="listen_together_not_configured">Blaze Together no está configurado. Por favor, configura la URL del servidor en Ajustes → Integraciones → Blaze Together.</string>
-    <string name="listen_together_suggestion_received">%1$s solicitó %2$s</string>
-    <string name="listen_together_suggestion_sent">¡Sugerencia enviada al anfitrión!</string>
-    <string name="listen_together_join_request_notification">%1$s quiere unirse a la sala</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Notificaciones para eventos de Blaze Together</string>
-    <string name="listen_together_room_created">Sala creada: %s</string>
-    <string name="listen_together_cannot_edit_username_in_room">No puedes editar el nombre de usuario mientras estás en una sala</string>
-    <string name="waiting_for_approval">Esperando aprobación del anfitrión</string>
-    <string name="invalid_room_code">Código de sala inválido</string>
-    <string name="join_request_denied">Solicitud para unirse rechazada</string>
-    <string name="join_existing_room">Unirse a una sala existente</string>
-    <string name="room_code">Código de la sala</string>
-    <string name="leave_room">Salir de la sala</string>
-    <string name="join_room">Unirse</string>
-    <string name="create_room">Crear</string>
-    <string name="joining_room">Uniéndose a la sala %s…</string>
-    <string name="creating_room">Creando sala…</string>
-    <string name="connect">Conectar</string>
-    <string name="disconnect">Desconectar</string>
-    <string name="create">Crear</string>
-    <string name="join">Unirse</string>
-    <string name="approve">Aprobar</string>
-    <string name="reject">Rechazar</string>
     <string name="clear">Limpiar</string>
     <string name="copy">Copiar</string>
     <string name="copied_to_clipboard">Copiado al portapapeles</string>
     <string name="not_set">No configurado</string>
-    <string name="hosting_room">Alojando la sala</string>
-    <string name="in_room">En la sala</string>
-    <string name="pending_requests">Solicitudes pendientes</string>
-    <string name="pending_suggestions">Sugerencias pendientes</string>
-    <string name="suggest_to_host">Sugerir al anfitrión</string>
-    <string name="kick_user">Expulsar</string>
-    <string name="host_label">Anfitrión</string>
-    <string name="you_label">Tú</string>
-    <string name="connected_users">Usuarios conectados</string>
-    <string name="enter_username">Introducir nombre de usuario</string>
-    <string name="error_username_empty">El nombre de usuario es obligatorio.</string>
-    <string name="resync">Volver a sincronizar</string>
     <string name="player_background_solid">Sólido</string>
     <string name="prevent_duplicate_tracks_in_queue">Previene el duplicado de canciones en la cola de reproducción</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Al agregar una canción que ya está en la cola, se moverá desde su posición anterior en lugar de añadirse de nuevo</string>
@@ -353,31 +296,9 @@
     <string name="tap_to_play">Toca para abrir Blazify</string>
     <string name="widget_music_player">Reproductor de Música</string>
     <string name="widget_turntable">Disco giratorio</string>
-    <string name="together">Blaze Together</string>
-    <string name="listen_together_choose_server">Elije el servidor</string>
-    <string name="listen_together_custom_server">Servidor personalizado</string>
-    <string name="listen_together_use_custom_server">Usar servidor personalizado</string>
     <string name="mute">Silenciar</string>
     <string name="unmute">Activar sonido</string>
-    <string name="listen_together_auto_approval_joins">Aprobar automáticamente las solicitudes de ingreso</string>
-    <string name="listen_together_auto_approval_joins_desc">Aprobar automáticamente las solicitudes de ingreso en lugar de revisarlas manualmente</string>
-    <string name="listen_together_sync_volume">Sincronizar volumen del anfitrión</string>
-    <string name="listen_together_sync_volume_desc">Los invitados siguen el nivel de volumen del anfitrión</string>
-    <string name="listen_together_in_top_bar">Mover Blaze Together a la barra superior</string>
-    <string name="listen_together_in_top_bar_desc">Mostrar Blaze Together en la barra superior en lugar de la barra de navegación</string>
-    <string name="listen_together_settings_desc">Configurar servidor, nombre de usuario y más</string>
-    <string name="copy_code">Copiar código</string>
-    <string name="kick_user_desc">Remover a esta persona de la sesión</string>
-    <string name="permanently_kick_user">Bloquear permanentemente</string>
-    <string name="permanently_kick_user_desc">Bloquear y ocultar las solicitudes de ingreso para esta persona</string>
-    <string name="transfer_ownership">Transferir propiedad</string>
-    <string name="transfer_ownership_desc">Convertir esta persona en el anfitrión de la sala</string>
-    <string name="manage_user">Gestionar usuario</string>
-    <string name="listen_together_blocked_users">Usuarios bloqueados</string>
-    <string name="listen_together_blocked_users_count">%d usuario(s) bloqueado(s)</string>
-    <string name="listen_together_no_blocked_users">No hay usuarios bloqueados</string>
     <string name="unblock">Desbloquear</string>
-    <string name="user_blocked_by_host">Usuario bloqueado por el anfitrión</string>
     <string name="ai_lyrics_translation">Traducción de letras con IA</string>
     <string name="ai_translating_lyrics">Traduciendo letras...</string>
     <string name="ai_lyrics_translated">Letras traducidas</string>
@@ -639,8 +560,6 @@
     <string name="widget_recognizer_channel_name">Reconocimiento de musica</string>
     <string name="widget_recognizer_channel_desc">Muestra una notificación mientras se esta identificando una canción desde el widget</string>
     <string name="widget_recognizer_notification_text">Grabando audio para identificar la canción…</string>
-    <string name="listen_together_auto_approval_suggestions">Auto aprobar las sugerencias de musica</string>
-    <string name="listen_together_auto_approval_suggestions_desc">Aprueba y añade de forma automática las sugerencias de canciones de los invitados</string>
     <string name="ai_provider_mistral_help">Visita: https://console.mistral.ai/api-keys</string>
     <string name="ai_system_prompt">Instrucciones del sistema</string>
     <string name="ai_system_prompt_default">Por defecto</string>
@@ -817,7 +736,6 @@
     <string name="audio_track_playback_params_description">Usar AudioTrack de Android para los cambios de velocidad/tono en lugar del procesamiento por software. Más fiable para valores de tono extremos</string>
     <string name="error_age_restricted">Esta canción tiene restricción de edad y Blazify aún no puede reproducir canciones con restricción de edad.</string>
     <string name="error_job_cancelled">El video no está disponible para reproducirse. Vuelve a intentarlo o pasa a la siguiente canción.</string>
-    <string name="blaze_together">Blaze Together</string>
     <string name="copy_details">Copiar detalles</string>
     <string name="add_to_playlist_top">Agregar canciones nuevas al principio de las listas</string>
     <string name="add_to_playlist_top_desc">Desactívalo para agregarlas al final</string>
@@ -951,7 +869,6 @@
     <string name="star_prompt_yes">Darle una estrella</string>
     <string name="settings_group_connections">Conexiones</string>
     <string name="hint_integrations">Discord Rich Presence, scrobbling de Last.fm</string>
-    <string name="hint_together_settings">Sincronización y configuración de sala de Blaze Together</string>
     <string name="quick_theme_auto">Auto</string>
     <string name="quick_theme_dark">Oscuro</string>
     <string name="quick_theme_light">Claro</string>
@@ -963,8 +880,6 @@
     <string name="onboard_1_body">Millones de canciones, álbumes y artistas: búscalos, escúchalos y descárgalos para oírlos sin conexión, sin anuncios de por medio.</string>
     <string name="onboard_2_title">Letras que siguen el ritmo</string>
     <string name="onboard_2_body">Letras sincronizadas palabra por palabra de varias fuentes, con traducción y romanización para cantar en cualquier idioma.</string>
-    <string name="onboard_3_title">Escuchen juntos, en sincronía</string>
-    <string name="onboard_3_body">Comparte un código de sala y reproduce la misma canción al mismo tiempo que tus amigos, estén donde estén.</string>
     <string name="onboard_4_title">Hazlo tuyo</string>
     <string name="onboard_4_body">Los colores siguen la portada del álbum y puedes cambiar el estilo del reproductor, el minirreproductor, la letra y la navegación, con vista previa en directo.</string>
     <string name="nav_bar_style">Estilo de la barra de navegación</string>
@@ -1030,7 +945,6 @@
     <string name="home_greeting_night">Buenas\nnoches 🌙</string>
     <string name="home_enjoy_music">Disfruta la música 🎵</string>
     <string name="home_search_hint">Busca canciones, álbumes, artistas…</string>
-    <string name="reconnect">Volver a conectar</string>
     <string name="no_recognition_history">No hay historial de reconocimiento</string>
     <string name="import_spotify">Importar desde Spotify</string>
     <string name="sponsorblock">Saltar lo que no es la canción</string>
@@ -1082,8 +996,6 @@
     <string name="copy_link_hint">Un enlace a esta canción en YouTube Music</string>
     <string name="add_to_library_hint">Guárdala en tu biblioteca</string>
     <string name="remove_from_library_hint">Quítala de tu biblioteca</string>
-    <string name="listen_together_song_hint">Escucha al mismo tiempo con amigos en una sala</string>
-    <string name="listen_together_host_not_allowed">Este servidor todavía no permite que Blazify cree salas. Aún puedes unirte a la sala de otra persona.</string>
     <string name="block_artist">Bloquear a %1$s</string>
     <string name="block_artist_hint">Sus canciones no aparecerán en sugerencias, radio, Inicio ni búsquedas</string>
     <string name="unblock_artist">Desbloquear a %1$s</string>
@@ -1227,8 +1139,6 @@
     <string name="whats_new_wrapped_desc">Tus canciones favoritas suenan como una sola mezcla fluida y cada página se mueve al ritmo. Ábrelo desde la tarjeta de Inicio.</string>
     <string name="whats_new_year_video_title">Tu año <annotation type="accent">en video</annotation></string>
     <string name="whats_new_year_video_desc">30 segundos de tus cinco favoritas con su sonido y letra reales. Compártelo desde la tarjeta de saludo.</string>
-    <string name="whats_new_together_page_title">Un nuevo <annotation type="accent">Blaze Together</annotation></string>
-    <string name="whats_new_together_page_desc">Organiza o únete con un solo interruptor, pega un código o enlace y ve de un vistazo quién está escuchando.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 idiomas más</annotation></string>
     <string name="whats_new_languages_desc">Todas las pantallas ahora en sueco, finlandés, noruego, tamil, telugu, malayalam, panyabí, persa, malayo y más.</string>
     <string name="whats_new_report_title">Reportes que <annotation type="accent">se explican solos</annotation></string>
@@ -1257,8 +1167,6 @@
     <string name="whats_new_core_equalizer_desc">Arrastra cada banda, elige un preajuste o importa un perfil de AutoEQ para tus audífonos.</string>
     <string name="whats_new_core_sleep_timer_title">El <annotation type="accent">temporizador de apagado</annotation> detiene la música por ti</string>
     <string name="whats_new_core_sleep_timer_desc">Toca la luna en el reproductor y elige los minutos, o detenla al final de la canción.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> suena sincronizado con tus amigos</string>
-    <string name="whats_new_core_together_desc">Comparte un código de sala y todos escuchan la misma canción en el mismo momento.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Identifica</annotation> la canción que suena a tu alrededor</string>
     <string name="whats_new_core_recognition_desc">Toca la onda de sonido en la barra de búsqueda y Blazify te dice qué canción es.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Tu propia música</annotation> junto al streaming</string>
@@ -1270,30 +1178,7 @@
     <string name="whats_new_radio_player_desc">Un nuevo diseño de reproductor: la portada en su ventana, una aguja del dial que sigue la canción, una perilla para reproducir y pausar y otra para el volumen.</string>
     <string name="whats_new_import_title">Trae tus listas desde <annotation type="accent">cualquier app</annotation></string>
     <string name="whats_new_import_desc">Pega un enlace de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Blazify reconoce la app y encuentra cada canción.</string>
-    <string name="together_tagline">Escucha la misma canción en el mismo momento que tus amigos, estén donde estén.</string>
-    <string name="together_your_name">Tu nombre</string>
-    <string name="together_name_hint">Tus amigos verán este nombre en la sala</string>
-    <string name="together_start_room">Crear sala</string>
-    <string name="together_code_hint">Código de 8 letras del anfitrión</string>
     <string name="together_paste">Pegar</string>
-    <string name="together_how_title">Cómo funcionan las salas</string>
-    <string name="together_how_sync_title">Siempre sincronizados</string>
-    <string name="together_how_sync_desc">Todos escuchan el mismo segundo de la misma canción. La reproducción, las pausas y los saltos siguen al anfitrión.</string>
-    <string name="together_how_suggest_title">Todos agregan canciones</string>
-    <string name="together_how_suggest_desc">Los invitados sugieren canciones desde el menú de cualquier canción y el anfitrión decide qué entra en la cola.</string>
-    <string name="together_how_free_title">Gratis y sin cuenta</string>
-    <string name="together_how_free_desc">Solo elige un nombre. Sin iniciar sesión y sin pagar nada.</string>
-    <string name="together_listeners">Oyentes · %d</string>
-    <string name="together_away">Ausente</string>
-    <string name="together_manage_hint">Toca a un oyente para administrarlo</string>
-    <string name="together_now_playing">Reproduciendo ahora</string>
-    <string name="together_playing">Reproduciendo</string>
-    <string name="together_paused">En pausa</string>
-    <string name="together_nothing_playing">Todavía no suena nada</string>
-    <string name="together_nothing_playing_host">Reproduce cualquier canción y todos en la sala la escucharán.</string>
-    <string name="together_nothing_playing_guest">El anfitrión todavía no eligió una canción.</string>
-    <string name="together_up_next">%d a continuación</string>
-    <string name="together_suggested_by">Sugerida por %s</string>
     <string name="wrapped_msg_1_tease">Ojalá no te decepcione...</string>
     <string name="wrapped_msg_1_reveal">Son **%d minutos**. ¿Apenas calentando?</string>
     <string name="wrapped_msg_2_tease">Probando el agua, ¿eh?</string>

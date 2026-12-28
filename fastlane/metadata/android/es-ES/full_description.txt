@@ -38,7 +38,6 @@ Blazify es un reproductor de música para Android, creado con Kotlin y Jetpack C
 <b>Biblioteca y compartir</b>
 
 * Canciones que te gustan, historial, tus listas y un Top 50 basado en lo que de verdad escuchas
-* Escuchar juntos: comparte un código de sala y escucha en sincronía con tus amigos
 * Importa listas desde un archivo o un enlace
 * Scrobbling en last.fm y estado en Discord, ambos opcionales y con tus propias credenciales
 * Reconocimiento de música: acerca el móvil y descubre qué está sonando

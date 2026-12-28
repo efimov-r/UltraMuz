@@ -334,9 +334,6 @@ class MusicService :
     @Inject
     lateinit var widgetManager: BlazifyWidgetManager
 
-    @Inject
-    lateinit var listenTogetherManager: com.blazify.music.listentogether.ListenTogetherManager
-
     private lateinit var audioManager: AudioManager
     private val audioModeFlow = MutableStateFlow(AudioManager.MODE_NORMAL)
     private var audioModeChangedListener: Any? = null
@@ -439,30 +436,14 @@ class MusicService :
         }
 
     lateinit var playerVolume: MutableStateFlow<Float>
-    val isMuted = MutableStateFlow(false)
     private val sleepTimerVolumeMultiplier = MutableStateFlow(1f)
     private val audioFocusVolumeMultiplier = MutableStateFlow(1f)
 
-    fun toggleMute() {
-        val newMutedState = !isMuted.value
-        isMuted.value = newMutedState
-        applyEffectiveVolume()
-    }
-
-    fun setMuted(muted: Boolean) {
-        isMuted.value = muted
-        applyEffectiveVolume()
-    }
-
     private fun calculateEffectiveVolume(
         volume: Float = playerVolume.value,
-        muted: Boolean = isMuted.value,
         sleepTimerMultiplier: Float = sleepTimerVolumeMultiplier.value,
         focusMultiplier: Float = audioFocusVolumeMultiplier.value,
-    ): Float {
-        if (muted) return 0f
-        return (volume * sleepTimerMultiplier * focusMultiplier).coerceIn(0f, 1f)
-    }
+    ): Float = (volume * sleepTimerMultiplier * focusMultiplier).coerceIn(0f, 1f)
 
     private fun applyEffectiveVolume() {
         if (!::player.isInitialized || isCrossfading) return
@@ -1113,13 +1094,11 @@ class MusicService :
 
         combine(
             playerVolume,
-            isMuted,
             sleepTimerVolumeMultiplier,
             audioFocusVolumeMultiplier,
-        ) { volume, muted, timerMultiplier, focusMultiplier ->
+        ) { volume, timerMultiplier, focusMultiplier ->
             calculateEffectiveVolume(
                 volume = volume,
-                muted = muted,
                 sleepTimerMultiplier = timerMultiplier,
                 focusMultiplier = focusMultiplier,
             )
@@ -1525,18 +1504,14 @@ class MusicService :
                 }
             }
 
-        combine(
-            dataStore.data.map { prefs ->
+        dataStore.data
+            .map { prefs ->
                 Triple(
                     prefs[CrossfadeEnabledKey] ?: false,
                     prefs[CrossfadeDurationKey] ?: 5f,
                     prefs[CrossfadeGaplessKey] ?: true,
                 )
-            },
-            listenTogetherManager.roomState,
-        ) { (enabled, duration, gapless), roomState ->
-            Triple(enabled && roomState == null, duration, gapless)
-        }.distinctUntilChanged()
+            }.distinctUntilChanged()
             .collect(scope) { (enabled, duration, gapless) ->
                 crossfadeEnabled = enabled
                 crossfadeDuration = duration * 1000f // Convert to ms
@@ -2726,7 +2701,6 @@ class MusicService :
             // A queue that says it has more but just brought nothing new counts as finished.
             (queueRanDry || !currentQueue.hasNextPage()) &&
             !continuingWithSimilar &&
-            !inListenTogetherRoom() &&
             // Offline, a list plays to its end and stops: there is nothing similar to fetch.
             hasUsableNetwork() &&
             !ConnectionHealth.recentlyDead()
@@ -3426,19 +3400,11 @@ class MusicService :
     }
 
     /**
-     * Restore podcast episode playback position from database.
-     * Seeks to saved position if available.
-     */
-    private fun inListenTogetherRoom() = ::listenTogetherManager.isInitialized && listenTogetherManager.isInRoom
-
-    /**
      * Podcast speed per show: an episode plays at the speed last chosen for its show,
-     * and songs go back to the speed they had once episodes stop. Nothing changes in a
-     * Listen Together room, where the room sets the pace.
+     * and songs go back to the speed they had once episodes stop.
      */
     private fun applyPodcastSpeed(metadata: com.blazify.music.models.MediaMetadata?) {
         lastPodcastSpeed = null
-        if (inListenTogetherRoom()) return
         val current = player.playbackParameters
         val showId = metadata?.let(::podcastShowId)
         val target =
@@ -3460,8 +3426,6 @@ class MusicService :
     /** Saves a speed the listener picked during an episode for that episode's show. */
     private fun rememberPodcastSpeed(speed: Float) {
         if (speed == lastPodcastSpeed) return
-        // Listen Together nudges the speed to stay in sync; that isn't somebody's choice.
-        if (inListenTogetherRoom()) return
         val showId = player.currentMetadata?.let(::podcastShowId) ?: return
         lastPodcastSpeed = speed
         if (podcastSpeeds[showId] == speed) return
@@ -3487,6 +3451,10 @@ class MusicService :
     private fun encodePodcastSpeeds(speeds: Map<String, Float>): String =
         speeds.entries.joinToString(";") { "${it.key}=${it.value}" }
 
+    /**
+     * Restore podcast episode playback position from database.
+     * Seeks to saved position if available.
+     */
     private fun restoreEpisodePosition(episodeId: String) {
         scope.launch(Dispatchers.IO + SilentHandler) {
             val savedPosition = database.getPlaybackPosition(episodeId)
@@ -6136,7 +6104,7 @@ class MusicService :
             )
             appendLine(
                 "App volume: ${"%.2f".format(Locale.US, player.volume)} (slider ${"%.2f".format(Locale.US, playerVolume.value)}, " +
-                    "muted ${isMuted.value}, focus x${audioFocusVolumeMultiplier.value}, sleep timer x${sleepTimerVolumeMultiplier.value})",
+                    "focus x${audioFocusVolumeMultiplier.value}, sleep timer x${sleepTimerVolumeMultiplier.value})",
             )
             appendLine("Audio focus: ${if (hasAudioFocus) "held" else "not held"}, last ${BugReport.focusName(lastAudioFocusState)}")
             player.audioFormat?.let { appendLine("Song sound: ${it.sampleMimeType} ${it.sampleRate} Hz, ${it.channelCount} ch") }
@@ -6730,14 +6698,13 @@ class MusicService :
 
     /**
      * The listener moved on to another song within half a minute. Only recorded for now (see
-     * [SkipLog]); moving back a song, the service skipping a broken song and Listen Together
-     * do not count.
+     * [SkipLog]); moving back a song and the service skipping a broken song do not count.
      */
     private fun noteSkip(
         oldPosition: Player.PositionInfo,
         newPosition: Player.PositionInfo,
     ) {
-        if (movingOnItself || player.playerError != null || inListenTogetherRoom()) return
+        if (movingOnItself || player.playerError != null) return
         val from = oldPosition.mediaItemIndex
         val timeline = player.currentTimeline
         if (!timeline.isEmpty && from in 0 until timeline.windowCount &&

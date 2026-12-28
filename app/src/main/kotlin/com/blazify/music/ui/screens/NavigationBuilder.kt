@@ -95,7 +95,6 @@ import com.blazify.music.ui.screens.settings.UpdaterScreen
 import com.blazify.music.ui.screens.settings.integrations.DiscordSettings
 import com.blazify.music.ui.screens.settings.integrations.IntegrationScreen
 import com.blazify.music.ui.screens.settings.integrations.LastFMSettings
-import com.blazify.music.ui.screens.settings.integrations.ListenTogetherSettings
 
 import com.blazify.music.ui.screens.whatsnew.WhatsNewScreen
 import com.blazify.music.ui.screens.wrapped.WrappedScreen
@@ -203,16 +202,6 @@ fun NavGraphBuilder.navigationBuilder(
         YoursCategoryScreen(navController, R.string.artists) {
             LibraryArtistsScreen(navController, onDeselect = {})
         }
-    }
-
-    composable(Screens.ListenTogether.route) {
-        ListenTogetherScreen(navController, showTopBar = false)
-    }
-
-    composable(
-        route = "listen_together_from_topbar",
-    ) {
-        ListenTogetherScreen(navController, showTopBar = true)
     }
 
     composable("history") {
@@ -534,10 +523,6 @@ fun NavGraphBuilder.navigationBuilder(
     }
     composable("settings/integrations/listenbrainz") {
         ListenBrainzSettings(navController)
-    }
-
-    composable(route = "settings/integrations/listen_together") {
-        ListenTogetherSettings(navController)
     }
 
     composable("settings/updater") {

@@ -102,7 +102,6 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.blazify.music.LocalDatabase
-import com.blazify.music.LocalListenTogetherManager
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
 import com.blazify.music.constants.AiProviderKey
@@ -188,8 +187,6 @@ fun ExperimentalLyrics(
     val density = LocalDensity.current
     val context = LocalContext.current
     val configuration = LocalConfiguration.current
-    val listenTogetherManager = LocalListenTogetherManager.current
-    val isGuest = listenTogetherManager?.isInRoom == true && !listenTogetherManager.isHost
 
     val lyricsTextPosition by rememberEnumPreference(LyricsTextPositionKey, LyricsPosition.CENTER)
     val changeLyrics by rememberPreference(LyricsClickKey, true)
@@ -895,7 +892,7 @@ fun ExperimentalLyrics(
                                                     if (selectedIndices.isEmpty()) isSelectionModeActive = false
                                                 } else if (selectedIndices.size < maxSelectionLimit) selectedIndices.add(index)
                                                 else showMaxSelectionToast = true
-                                            } else if (changeLyrics && !isGuest) {
+                                            } else if (changeLyrics) {
                                                 if (item.time < playerConnection.player.duration + 30000L) {
                                                     playerConnection.seekTo((item.time - (currentSong?.song?.lyricsOffset ?: 0)).coerceAtLeast(0))
                                                 } else {
@@ -962,7 +959,7 @@ fun ExperimentalLyrics(
         // spread over the song (see videoEntries).
         val canMakeVideo = videoEntries != null
         AnimatedVisibility(
-            visible = !isFullScreen && !isSelectionModeActive && (!isGuest || canMakeVideo) &&
+            visible = !isFullScreen && !isSelectionModeActive &&
                 lyrics != null && lyrics != LYRICS_NOT_FOUND && mediaMetadata != null,
             enter = fadeIn() + slideInVertically { -it / 2 } + expandVertically(),
             exit = fadeOut() + slideOutVertically { -it / 2 } + shrinkVertically(),
@@ -972,7 +969,7 @@ fun ExperimentalLyrics(
                 .padding(top = 8.dp),
         ) {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                if (!isGuest) LyricsLanguageButton(onClick = { showSourcePicker = true })
+                LyricsLanguageButton(onClick = { showSourcePicker = true })
                 if (canMakeVideo) {
                     LyricsMakeVideoButton(onClick = {
                         val meta = mediaMetadata ?: return@LyricsMakeVideoButton

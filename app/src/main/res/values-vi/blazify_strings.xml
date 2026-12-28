@@ -162,26 +162,8 @@
     <string name="show_artist_description">Hiển thị mô tả nghệ sĩ</string>
     <string name="show_artist_subscriber_count">Hiện số lượng người đăng ký</string>
     <string name="show_artist_monthly_listeners">Hiển thị số lượt nghe hằng tháng</string>
-    <string name="listen_together_join_room">Tham gia phòng</string>
-    <string name="listen_together_create_room_desc">Tạo phòng và chia sẻ mã với bạn bè của bạn</string>
-    <string name="listen_together_room_code">Mã phòng</string>
-    <string name="listen_together_you_are_host">Bạn là chủ phòng</string>
-    <string name="listen_together_you_are_guest">Bạn là khách</string>
     <string name="mute">Tắt tiếng</string>
     <string name="unmute">Bật tiếng</string>
-    <string name="listen_together_join_requests">Yêu cầu tham gia</string>
-    <string name="listen_together_view_logs">Xem nhật ký</string>
-    <string name="listen_together_disconnected">Ngắt kết nối</string>
-    <string name="listen_together_connecting">Đang kết nối…</string>
-    <string name="listen_together_error">Lỗi kết nối</string>
-    <string name="listen_together_create_room">Tạo phòng</string>
-    <string name="listen_together_username">Tên người dùng</string>
-    <string name="listen_together_connected">Đã kết nối</string>
-    <string name="listen_together_reconnecting">Đang kết nối lại…</string>
-    <string name="listen_together_server_url">URL máy chủ</string>
-    <string name="listen_together_choose_server">Chọn máy chủ</string>
-    <string name="listen_together_custom_server">Máy chủ tùy chỉnh</string>
-    <string name="listen_together_use_custom_server">Sử dụng máy chủ tùy chỉnh</string>
     <string name="album_art">Cài đặt widget</string>
     <string name="no_song_playing">Không có bài hát đang phát</string>
     <string name="tap_to_open">Chạm để mở Blazify</string>
@@ -190,68 +172,11 @@
     <string name="next">Bài tiếp</string>
     <string name="like">Thích</string>
     <string name="widget_description">Widget trình phát nhạc với các nút điều khiển</string>
-    <string name="listen_together">Blaze Together</string>
-    <string name="listen_together_view_logs_desc">Gỡ lỗi các sự kiện kết nối và tin nhắn</string>
-    <string name="listen_together_logs">Nhật ký kết nối</string>
-    <string name="listen_together_no_logs">Chưa có nhật ký nào</string>
-    <string name="listen_together_auto_approval_joins">Tự động duyệt yêu cầu tham gia</string>
-    <string name="listen_together_auto_approval_joins_desc">Tự động phê duyệt yêu cầu tham gia thay vì xem xét thủ công</string>
-    <string name="listen_together_sync_volume">Đồng bộ âm lượng của chủ phòng</string>
-    <string name="listen_together_sync_volume_desc">Khách sẽ khớp với mức âm lượng của chủ phòng</string>
-    <string name="listen_together_description">Nghe nhạc cùng bạn bè trong thời gian thực. Hãy tạo phòng để làm chủ trì, hoặc tham gia phòng có sẵn bằng mã</string>
-    <string name="listen_together_background_disconnect_note">LƯU Ý: Khi bạn đã được kết nối nhưng không ở trong cùng một phòng, tính năng Blaze Together sẽ tự động ngắt kết nối sau 30 phút chạy ngầm để tiết kiệm pin</string>
-    <string name="listen_together_not_configured">Blaze Together chưa được thiết lập. Vui lòng cấu hình URL máy chủ tại: Blaze Together &gt; Cài đặt &gt; URL máy chủ</string>
-    <string name="listen_together_suggestion_received">%1$s đã gợi ý %2$s</string>
-    <string name="listen_together_suggestion_sent">Đã gửi gợi ý đến chủ phòng!</string>
-    <string name="listen_together_join_request_notification">%1$s muốn tham gia phòng</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Thông báo cho các sự kiện Blaze Together</string>
-    <string name="listen_together_room_created">Phòng đã được tạo: %s</string>
-    <string name="listen_together_cannot_edit_username_in_room">Không thể thay đổi tên người dùng khi đang ở trong phòng</string>
-    <string name="waiting_for_approval">Đang chờ chủ phòng phê duyệt…</string>
-    <string name="invalid_room_code">Mã phòng không hợp lệ</string>
-    <string name="join_request_denied">Yêu cầu tham gia bị từ chối</string>
-    <string name="join_existing_room">Tham gia phòng có sẵn</string>
-    <string name="room_code">Mã phòng</string>
-    <string name="leave_room">Rời phòng</string>
-    <string name="join_room">Tham gia</string>
-    <string name="create_room">Tạo</string>
-    <string name="joining_room">Đang tham gia phòng %s…</string>
-    <string name="creating_room">Đang tạo phòng…</string>
-    <string name="connect">Kết nối</string>
-    <string name="disconnect">Ngắt kết nối</string>
-    <string name="create">Tạo</string>
-    <string name="join">Tham gia</string>
-    <string name="approve">Duyệt</string>
-    <string name="reject">Từ chối</string>
     <string name="clear">Xóa</string>
     <string name="copy">Sao chép</string>
     <string name="copied_to_clipboard">Đã sao chép vào bộ nhớ tạm</string>
     <string name="not_set">Chưa thiết lập</string>
-    <string name="hosting_room">Đang làm chủ phòng</string>
-    <string name="in_room">Trong phòng</string>
-    <string name="pending_requests">Yêu cầu đang chờ</string>
-    <string name="pending_suggestions">Gợi ý chờ duyệt</string>
-    <string name="suggest_to_host">Gợi ý cho chủ phòng</string>
-    <string name="kick_user">Đuổi ra khỏi phòng</string>
-    <string name="host_label">Chủ phòng</string>
-    <string name="you_label">Bạn</string>
-    <string name="connected_users">Người dùng đã kết nối</string>
-    <string name="enter_username">Nhập tên người dùng</string>
-    <string name="error_username_empty">Bắt buộc nhập tên người dùng</string>
-    <string name="resync">Đồng bộ lại</string>
-    <string name="copy_code">Sao chép mã</string>
-    <string name="kick_user_desc">Loại người này khỏi phiên</string>
-    <string name="permanently_kick_user">Chặn vĩnh viễn</string>
-    <string name="permanently_kick_user_desc">Chặn yêu cầu tham gia của người này và ẩn các gợi ý của họ</string>
-    <string name="transfer_ownership">Chuyển quyền sở hữu</string>
-    <string name="transfer_ownership_desc">Chuyển người này làm chủ phòng</string>
-    <string name="manage_user">Quản lý người dùng</string>
-    <string name="listen_together_blocked_users">Người dùng bị chặn</string>
-    <string name="listen_together_blocked_users_count">Đã chặn %d người dùng</string>
-    <string name="listen_together_no_blocked_users">Không có người dùng bị chặn</string>
     <string name="unblock">Bỏ chặn</string>
-    <string name="user_blocked_by_host">Người dùng bị chặn bởi chủ phòng</string>
     <string name="crash_title">Ứng dụng bị sập</string>
     <string name="crash_description">Đã xảy ra lỗi không mong muốn. Vui lòng chia sẻ báo cáo sự cố để giúp chúng tôi khắc phục lỗi</string>
     <string name="crash_share_logs">Chia sẻ nhật ký</string>
@@ -320,7 +245,6 @@
     <string name="filter_podcasts">Podcasts</string>
     <string name="view_podcast">Xem podcast</string>
     <string name="no_account_found">Không tìm thấy tài khoản</string>
-    <string name="listen_together_settings_desc">Cấu hình server, username, và thêm nữa</string>
     <string name="ai_lyrics_translation">Dịch lời bài hát bằng AI</string>
     <string name="ai_translating_lyrics">Đang dịch lời bài hát…</string>
     <string name="ai_lyrics_translated">Lời đã dịch xong</string>
@@ -532,10 +456,6 @@
     <string name="widget_recognizer_channel_name">Nhận dạng Âm Nhạc</string>
     <string name="widget_recognizer_channel_desc">Hiển thị một thông báo trong khi đang nhân dạng bài hát từ widget</string>
     <string name="widget_recognizer_notification_text">Đang ghi âm để nhận dạng bài hát…</string>
-    <string name="together">Blaze Together</string>
-    <string name="listen_together_auto_approval_suggestions">Tự động chấp nhận gợi ý bài hát</string>
-    <string name="listen_together_auto_approval_suggestions_desc">Tự động chấp nhận và xếp hàng gợi ý bài hát từ khách</string>
-    <string name="listen_together_in_top_bar">Blaze Together trên thanh trên cùng</string>
     <string name="ai_provider">Nhà cung cấp</string>
     <string name="ai_base_url">URL ban đầu</string>
     <string name="ai_model">Mô hình</string>
@@ -600,7 +520,6 @@
     <string name="plays">phát</string>
     <string name="failed_to_parse_proxy">Không thể phân tích URL proxy</string>
     <string name="turntable_widget_description">Widget âm nhạc hình tròn có nút phát và nút thích</string>
-    <string name="listen_together_in_top_bar_desc">Hiển thị \"Blaze Together\" trên thanh ứng dụng trên cùng thay vì thanh điều hướng</string>
     <string name="ai_setup_guide">Thông tin xác thực API</string>
     <string name="palette_dynamic">Thích ứng</string>
     <string name="listening">Đang nghe…</string>
@@ -832,7 +751,6 @@
     <string name="update_up_to_date">Bạn đang dùng phiên bản mới nhất</string>
     <string name="error_age_restricted">Bài hát này bị giới hạn độ tuổi và Blazify chưa thể phát bài hát bị giới hạn độ tuổi.</string>
     <string name="error_job_cancelled">Video không phát được. Hãy thử lại hoặc chuyển sang bài tiếp theo.</string>
-    <string name="blaze_together">Blaze Together</string>
     <string name="copy_details">Sao chép chi tiết</string>
     <string name="add_to_playlist_top">Thêm bài hát mới lên đầu danh sách phát</string>
     <string name="add_to_playlist_top_desc">Tắt để thêm vào cuối danh sách</string>
@@ -939,7 +857,6 @@
     <string name="star_prompt_yes">Gắn sao</string>
     <string name="settings_group_connections">Kết nối</string>
     <string name="hint_integrations">Discord Rich Presence, scrobble Last.fm</string>
-    <string name="hint_together_settings">Đồng bộ và cài đặt phòng của Blaze Together</string>
     <string name="quick_theme_auto">Tự động</string>
     <string name="quick_theme_dark">Tối</string>
     <string name="quick_theme_light">Sáng</string>
@@ -951,8 +868,6 @@
     <string name="onboard_1_body">Hàng triệu bài hát, album và nghệ sĩ — tìm kiếm, nghe trực tuyến và tải về để nghe ngoại tuyến, không bị quảng cáo làm phiền.</string>
     <string name="onboard_2_title">Lời bài hát bắt kịp nhịp</string>
     <string name="onboard_2_body">Lời bài hát đồng bộ từng chữ từ nhiều nguồn, có dịch và La-tinh hóa khi bạn muốn hát theo bằng bất kỳ ngôn ngữ nào.</string>
-    <string name="onboard_3_title">Nghe cùng nhau, đồng bộ</string>
-    <string name="onboard_3_body">Chia sẻ mã phòng và phát cùng một bài vào cùng một lúc với bạn bè, dù họ ở bất cứ đâu.</string>
     <string name="onboard_4_title">Theo phong cách của bạn</string>
     <string name="onboard_4_body">Màu sắc thay đổi theo ảnh bìa album, và bạn có thể tùy biến trình phát, trình phát mini, lời bài hát và thanh điều hướng — kèm xem trước trực tiếp.</string>
     <string name="nav_bar_style">Kiểu thanh điều hướng</string>
@@ -1016,7 +931,6 @@
     <string name="home_greeting_night">Chúc\nngủ ngon 🌙</string>
     <string name="home_enjoy_music">Tận hưởng âm nhạc nhé 🎵</string>
     <string name="home_search_hint">Tìm bài hát, album, nghệ sĩ…</string>
-    <string name="reconnect">Kết nối lại</string>
     <string name="no_recognition_history">Chưa có lịch sử nhận dạng</string>
     <string name="import_spotify">Nhập từ Spotify</string>
     <string name="sponsorblock">Bỏ qua phần không phải bài hát</string>
@@ -1082,8 +996,6 @@
     <string name="copy_link_hint">Liên kết đến bài hát này trên YouTube Music</string>
     <string name="add_to_library_hint">Lưu vào Thư viện của bạn</string>
     <string name="remove_from_library_hint">Xoá khỏi Thư viện của bạn</string>
-    <string name="listen_together_song_hint">Phát cùng lúc với bạn bè trong một phòng</string>
-    <string name="listen_together_host_not_allowed">Máy chủ này chưa cho phép Blazify tạo phòng. Bạn vẫn có thể tham gia phòng do người khác tạo.</string>
     <string name="song_not_found">Không tìm thấy bài hát</string>
     <string name="song_not_found_hint">Đưa điện thoại lại gần nguồn nhạc, chờ đến đoạn có lời hát hoặc giai điệu rõ ràng rồi thử lại.</string>
     <string name="finding_the_song">Đang tìm bài hát…</string>
@@ -1210,8 +1122,6 @@
     <string name="whats_new_wrapped_desc">Các bài hát hàng đầu của bạn phát thành một bản mix liền mạch và mỗi trang chuyển động theo nhịp. Mở từ thẻ trên Trang chủ.</string>
     <string name="whats_new_year_video_title">Năm của bạn <annotation type="accent">thành video</annotation></string>
     <string name="whats_new_year_video_desc">30 giây từ top 5 của bạn với âm thanh và lời thật. Chia sẻ từ thẻ chào mừng.</string>
-    <string name="whats_new_together_page_title"><annotation type="accent">Blaze Together</annotation> hoàn toàn mới</string>
-    <string name="whats_new_together_page_desc">Làm chủ phòng hoặc tham gia chỉ với một công tắc, dán mã hoặc liên kết, và xem ngay ai đang nghe.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Thêm 18 ngôn ngữ</annotation></string>
     <string name="whats_new_languages_desc">Mọi màn hình giờ có tiếng Thụy Điển, Phần Lan, Na Uy, Tamil, Telugu, Malayalam, Punjab, Ba Tư, Mã Lai và nhiều hơn nữa.</string>
     <string name="whats_new_report_title">Báo cáo <annotation type="accent">tự nói lên vấn đề</annotation></string>
@@ -1240,8 +1150,6 @@
     <string name="whats_new_core_equalizer_desc">Kéo từng dải, chọn cấu hình sẵn hoặc nhập hồ sơ AutoEQ cho tai nghe của bạn.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Hẹn giờ ngủ</annotation> tự dừng nhạc giúp bạn</string>
     <string name="whats_new_core_sleep_timer_desc">Chạm vào mặt trăng trong trình phát và chọn số phút, hoặc dừng khi hết bài.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> phát đồng bộ cùng bạn bè</string>
-    <string name="whats_new_core_together_desc">Chia sẻ mã phòng và mọi người cùng nghe một bài hát vào cùng một lúc.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Nhận dạng</annotation> bài hát đang phát quanh bạn</string>
     <string name="whats_new_core_recognition_desc">Chạm vào sóng âm trên thanh tìm kiếm và Blazify sẽ cho biết tên bài hát.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Nhạc của riêng bạn</annotation> phát cùng nhạc trực tuyến</string>
@@ -1253,30 +1161,7 @@
     <string name="whats_new_radio_player_desc">Một kiểu trình phát mới: ảnh bìa trong ô kính, kim dò đài chạy theo bài hát, một núm để phát và tạm dừng, một núm để chỉnh âm lượng.</string>
     <string name="whats_new_import_title">Mang danh sách phát từ <annotation type="accent">mọi ứng dụng</annotation></string>
     <string name="whats_new_import_desc">Dán liên kết từ Spotify, Apple Music, YouTube Music, JioSaavn, Deezer hoặc Gaana. Blazify nhận ra ứng dụng và tìm từng bài hát.</string>
-    <string name="together_tagline">Nghe cùng một bài hát vào cùng một lúc với bạn bè, dù họ ở bất cứ đâu.</string>
-    <string name="together_your_name">Tên của bạn</string>
-    <string name="together_name_hint">Bạn bè sẽ thấy tên này trong phòng</string>
-    <string name="together_start_room">Tạo phòng</string>
-    <string name="together_code_hint">Mã 8 ký tự từ chủ phòng</string>
     <string name="together_paste">Dán</string>
-    <string name="together_how_title">Cách phòng hoạt động</string>
-    <string name="together_how_sync_title">Luôn đồng bộ</string>
-    <string name="together_how_sync_desc">Mọi người nghe cùng một giây của cùng một bài hát. Phát, tạm dừng và chuyển bài đều theo chủ phòng.</string>
-    <string name="together_how_suggest_title">Ai cũng thêm được bài hát</string>
-    <string name="together_how_suggest_desc">Khách gợi ý bài hát từ menu của bất kỳ bài nào, và chủ phòng chọn bài nào vào hàng đợi.</string>
-    <string name="together_how_free_title">Miễn phí, không cần tài khoản</string>
-    <string name="together_how_free_desc">Chỉ cần chọn một cái tên. Không cần đăng nhập, không phải trả tiền.</string>
-    <string name="together_listeners">Người nghe · %d</string>
-    <string name="together_away">Vắng mặt</string>
-    <string name="together_manage_hint">Nhấn vào một người nghe để quản lý</string>
-    <string name="together_now_playing">Đang phát</string>
-    <string name="together_playing">Đang phát</string>
-    <string name="together_paused">Đã tạm dừng</string>
-    <string name="together_nothing_playing">Chưa phát gì</string>
-    <string name="together_nothing_playing_host">Phát bài bất kỳ và mọi người trong phòng đều nghe thấy.</string>
-    <string name="together_nothing_playing_guest">Chủ phòng chưa chọn bài hát.</string>
-    <string name="together_up_next">%d bài tiếp theo</string>
-    <string name="together_suggested_by">Gợi ý bởi %s</string>
     <string name="wrapped_msg_1_tease">Hy vọng bạn sẽ không thất vọng...</string>
     <string name="wrapped_msg_1_reveal">Mới **%d phút** thôi. Đang khởi động à?</string>
     <string name="wrapped_msg_2_tease">Mới thử chân xuống nước thôi nhỉ?</string>

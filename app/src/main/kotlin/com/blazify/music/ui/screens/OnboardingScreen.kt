@@ -2,7 +2,7 @@
  * Blazify Project (C) 2026
  * Licensed under GPL-3.0 | See NOTICE for contributors
  *
- * First-run onboarding: four pages that show what Blazify does, each with a pair
+ * First-run onboarding: three pages that show what Blazify does, each with a pair
  * of phone frames illustrating the feature. Shown once, then never again.
  */
 
@@ -20,7 +20,6 @@ import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.horizontalScroll
@@ -40,7 +39,6 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -93,7 +91,7 @@ import com.materialkolor.rememberDynamicColorScheme
 import kotlinx.coroutines.launch
 
 /** Which mock the phone frames show — one per page, matching what the copy claims. */
-private enum class OnboardScreen { HOME, LYRICS, TOGETHER, THEME }
+private enum class OnboardScreen { HOME, LYRICS, THEME }
 
 private data class OnboardPage(
     val titleRes: Int,
@@ -114,7 +112,6 @@ fun OnboardingScreen(onFinish: () -> Unit) {
         listOf(
             OnboardPage(R.string.onboard_1_title, R.string.onboard_1_body, R.drawable.play, OnboardScreen.HOME, OnboardScreen.LYRICS),
             OnboardPage(R.string.onboard_2_title, R.string.onboard_2_body, R.drawable.lyrics, OnboardScreen.LYRICS, OnboardScreen.HOME),
-            OnboardPage(R.string.onboard_3_title, R.string.onboard_3_body, R.drawable.group_add, OnboardScreen.TOGETHER, OnboardScreen.HOME),
             OnboardPage(R.string.onboard_4_title, R.string.onboard_4_body, R.drawable.gradient, OnboardScreen.THEME, OnboardScreen.LYRICS),
         )
     }
@@ -365,8 +362,8 @@ private fun OnboardWords(page: OnboardPage) {
 
 /**
  * Picks the mock shown inside a phone frame. HOME and LYRICS reuse the same
- * previews the Look & Feel hub renders; TOGETHER and THEME are drawn after the
- * real Listen Together and Look & Feel screens, card for card.
+ * previews the Look & Feel hub renders; THEME is drawn after the real
+ * Look & Feel screen, card for card.
  */
 @Composable
 private fun OnboardInterior(screen: OnboardScreen) {
@@ -384,213 +381,7 @@ private fun OnboardInterior(screen: OnboardScreen) {
                 themeColor = accent,
                 position = LyricsPosition.CENTER,
             )
-        OnboardScreen.TOGETHER -> TogetherSampleInterior(accent, pureBlack)
         OnboardScreen.THEME -> LookAndFeelSampleInterior(accent, pureBlack)
-    }
-}
-
-/**
- * Listen Together as it looks once you're hosting a room: the connection card,
- * the room code with its copy buttons, and who's listening. Same cards, colours
- * and labels as the real screen, just smaller.
- */
-@Composable
-private fun TogetherSampleInterior(accent: Color, pureBlack: Boolean) {
-    BlazifyTheme(darkTheme = true, pureBlack = pureBlack, themeColor = accent) {
-        val cs = MaterialTheme.colorScheme
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(cs.background)
-                .padding(horizontal = 9.dp, vertical = 10.dp),
-            verticalArrangement = Arrangement.spacedBy(7.dp),
-        ) {
-            // Top bar: back · logo · Blaze Together.
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                modifier = Modifier.padding(top = 12.dp, bottom = 2.dp),
-            ) {
-                Icon(painterResource(R.drawable.arrow_back), null, tint = cs.onSurface, modifier = Modifier.size(10.dp))
-                Spacer(Modifier.width(6.dp))
-                Image(painterResource(R.drawable.blaze_logo), null, modifier = Modifier.size(9.dp))
-                Spacer(Modifier.width(4.dp))
-                Text(stringResource(R.string.blaze_together), color = cs.onSurface, fontSize = 9.sp, lineHeight = 10.sp)
-            }
-
-            // Connection card.
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(10.dp))
-                    .background(cs.primaryContainer)
-                    .padding(7.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Box(Modifier.size(5.dp).clip(CircleShape).background(cs.primary))
-                    Spacer(Modifier.width(4.dp))
-                    Text(
-                        stringResource(R.string.listen_together_connected),
-                        color = cs.primary, fontSize = 7.sp, lineHeight = 8.sp, fontWeight = FontWeight.Bold,
-                    )
-                }
-                Spacer(Modifier.height(5.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(5.dp), modifier = Modifier.fillMaxWidth()) {
-                    SamplePill(stringResource(R.string.disconnect), cs.primary, cs.onPrimary, Modifier.weight(1f))
-                    SamplePill("Reconnect", cs.secondaryContainer, cs.onSecondaryContainer, Modifier.weight(1f))
-                }
-            }
-
-            // Room code card.
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(cs.surfaceContainerHighest)
-                    .padding(horizontal = 7.dp, vertical = 9.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                Text(stringResource(R.string.room_code), color = cs.onSurfaceVariant, fontSize = 5.5.sp, lineHeight = 6.sp)
-                Spacer(Modifier.height(3.dp))
-                Text(
-                    "K7M2QX9P",
-                    color = cs.primary, fontSize = 13.sp, lineHeight = 14.sp,
-                    fontWeight = FontWeight.Bold, letterSpacing = 2.sp, maxLines = 1,
-                )
-                Spacer(Modifier.height(2.dp))
-                Text(stringResource(R.string.listen_together_you_are_host), color = cs.onSurfaceVariant, fontSize = 5.5.sp, lineHeight = 6.sp)
-                Spacer(Modifier.height(6.dp))
-                SamplePill(stringResource(R.string.copy_code), cs.secondaryContainer, cs.onSecondaryContainer, icon = R.drawable.content_copy)
-            }
-
-            // Who's in the room — the host gets the crown.
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(10.dp))
-                    .background(cs.surfaceContainerHigh)
-                    .padding(7.dp),
-            ) {
-                Text(
-                    "${stringResource(R.string.connected_users)} (3)",
-                    color = cs.primary, fontSize = 7.sp, lineHeight = 8.sp, fontWeight = FontWeight.Bold,
-                )
-                Spacer(Modifier.height(6.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    SampleListener("Alex", host = true)
-                    SampleListener("Maya", host = false)
-                    SampleListener("Sam", host = false)
-                }
-            }
-
-            // Leave room, in the error colour like the real button.
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(8.dp))
-                    .background(cs.error)
-                    .padding(vertical = 5.dp),
-                horizontalArrangement = Arrangement.Center,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Icon(painterResource(R.drawable.logout), null, tint = cs.onError, modifier = Modifier.size(8.dp))
-                Spacer(Modifier.width(4.dp))
-                Text(
-                    stringResource(R.string.leave_room),
-                    color = cs.onError, fontSize = 6.5.sp, lineHeight = 7.sp, fontWeight = FontWeight.SemiBold,
-                )
-            }
-
-            // Settings link card at the bottom of the screen.
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(8.dp))
-                    .background(cs.surfaceContainerHigh)
-                    .padding(7.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Icon(painterResource(R.drawable.settings), null, tint = cs.primary, modifier = Modifier.size(10.dp))
-                Spacer(Modifier.width(6.dp))
-                Column(Modifier.weight(1f)) {
-                    Text(
-                        stringResource(R.string.settings),
-                        color = cs.onSurface, fontSize = 7.sp, lineHeight = 8.sp, fontWeight = FontWeight.Medium,
-                    )
-                    Text(
-                        stringResource(R.string.listen_together_settings_desc),
-                        color = cs.onSurfaceVariant, fontSize = 5.sp, lineHeight = 6.sp, maxLines = 1,
-                    )
-                }
-                Icon(painterResource(R.drawable.arrow_forward), null, tint = cs.primary, modifier = Modifier.size(8.dp))
-            }
-        }
-    }
-}
-
-/** A small button shape from the room screen, optionally with a leading icon. */
-@Composable
-private fun SamplePill(
-    text: String,
-    container: Color,
-    content: Color,
-    modifier: Modifier = Modifier,
-    icon: Int? = null,
-) {
-    Row(
-        modifier = modifier
-            .clip(RoundedCornerShape(5.dp))
-            .background(container)
-            .padding(horizontal = 5.dp, vertical = 3.dp),
-        horizontalArrangement = Arrangement.Center,
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        if (icon != null) {
-            Icon(painterResource(icon), null, tint = content, modifier = Modifier.size(6.dp))
-            Spacer(Modifier.width(2.dp))
-        }
-        Text(text, color = content, fontSize = 5.5.sp, lineHeight = 6.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
-    }
-}
-
-/** One avatar from the connected users row: initial in a circle, name, and Host under the host. */
-@Composable
-private fun SampleListener(name: String, host: Boolean) {
-    val cs = MaterialTheme.colorScheme
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Box {
-            Box(
-                modifier = Modifier
-                    .size(22.dp)
-                    .clip(CircleShape)
-                    .background(if (host) cs.primary else cs.surfaceVariant),
-                contentAlignment = Alignment.Center,
-            ) {
-                Text(
-                    name.take(1),
-                    color = if (host) cs.onPrimary else cs.onSurfaceVariant,
-                    fontSize = 9.sp, lineHeight = 10.sp, fontWeight = FontWeight.Bold,
-                )
-            }
-            if (host) {
-                Box(
-                    modifier = Modifier
-                        .align(Alignment.BottomEnd)
-                        .offset(x = 2.dp, y = 2.dp)
-                        .size(9.dp)
-                        .clip(CircleShape)
-                        .background(cs.primary),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Icon(painterResource(R.drawable.crown), null, tint = cs.onPrimary, modifier = Modifier.size(5.dp))
-                }
-            }
-        }
-        Spacer(Modifier.height(3.dp))
-        Text(name, color = if (host) cs.primary else cs.onSurface, fontSize = 5.5.sp, lineHeight = 6.sp, fontWeight = FontWeight.Medium)
-        if (host) {
-            Text(stringResource(R.string.host_label), color = cs.primary.copy(alpha = 0.8f), fontSize = 4.5.sp, lineHeight = 5.sp)
-        }
     }
 }
 

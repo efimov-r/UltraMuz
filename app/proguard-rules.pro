@@ -183,10 +183,6 @@
 -keepclassmembers class io.ktor.** { *; }
 -dontwarn io.ktor.**
 
-## Listen Together Protobuf
--keep class com.blazify.music.listentogether.proto.** { *; }
--keepclassmembers class com.blazify.music.listentogether.proto.** { *; }
-
 ## Shazam Models
 -keep class com.blazify.shazamkit.models.** { *; }
 -keepclassmembers class com.blazify.shazamkit.models.** {

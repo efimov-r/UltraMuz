@@ -102,18 +102,14 @@ fun rememberPlayerSeeker(playerConnection: PlayerConnection): PlayerSeeker {
 }
 
 /** Double-tap the left half to go back and the right half to go forward (mirrored for RTL). */
-fun Modifier.doubleTapToSeek(seeker: PlayerSeeker, rtl: Boolean, enabled: Boolean = true): Modifier =
-    if (!enabled) {
-        this
-    } else {
-        pointerInput(seeker, rtl) {
-            detectTapGestures(
-                onDoubleTap = { offset ->
-                    val leftHalf = offset.x < size.width / 2
-                    seeker.seek(forward = leftHalf == rtl)
-                },
-            )
-        }
+fun Modifier.doubleTapToSeek(seeker: PlayerSeeker, rtl: Boolean): Modifier =
+    pointerInput(seeker, rtl) {
+        detectTapGestures(
+            onDoubleTap = { offset ->
+                val leftHalf = offset.x < size.width / 2
+                seeker.seek(forward = leftHalf == rtl)
+            },
+        )
     }
 
 /** The small "+10" note, gone a second after the last seek. */

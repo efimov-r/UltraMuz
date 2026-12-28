@@ -1,10 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="about_built_on">На нём основано это приложение. Автор: Rajendra Pandey</string>
-
-    <!-- Blaze Together: a room is joined by its code alone -->
-    <string name="together_host_code_hint">Музыку выбираете вы. Вы получите код, чтобы поделиться.</string>
-    <string name="together_join_by_code_hint">Попросите код у ведущего.</string>
-    <string name="together_how_code_title">Приглашайте по коду</string>
-    <string name="together_how_code_desc">Поделитесь кодом комнаты. Ведущий впускает каждого гостя вручную или включает в настройках автоматический вход для всех.</string>
 </resources>

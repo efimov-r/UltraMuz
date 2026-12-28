@@ -311,21 +311,7 @@
     <string name="wrapped_close">Összefoglaló bezárása</string>
     <string name="wrapped_playlist_title">Az Ön %s Összefoglalója</string>
     <string name="wrapped_create_playlist">Lejátszási lista létrehozása</string>
-    <string name="listen_together_settings_desc">Szerver, felhasználónév és egyebek beállítása</string>
-    <string name="error_username_empty">Felhasználónév szükséges</string>
-    <string name="resync">Újra szinkronizálás</string>
-    <string name="copy_code">Kód másolása</string>
-    <string name="kick_user_desc">Személy eltávolítása a munkamenetből</string>
-    <string name="permanently_kick_user">Végleges blokkolás</string>
-    <string name="permanently_kick_user_desc">Személy csatlakozási kérelmeinek letiltása és javaslatainak elrejtése</string>
-    <string name="transfer_ownership">Host jog átadása</string>
-    <string name="transfer_ownership_desc">Személy kinevezése a szoba gazdájává</string>
-    <string name="manage_user">Felhasználó kezelése</string>
-    <string name="listen_together_blocked_users">Letiltott felhasználók</string>
-    <string name="listen_together_blocked_users_count">%d felhasználó letiltva</string>
-    <string name="listen_together_no_blocked_users">Nincsenek letiltott felhasználók</string>
     <string name="unblock">Letiltás feloldása</string>
-    <string name="user_blocked_by_host">Felhasználó letiltva a host által</string>
     <string name="ai_lyrics_translation">AI dalszöveg fordítás</string>
     <string name="ai_translating_lyrics">Dalszöveg fordítása…</string>
     <string name="ai_lyrics_translated">Dalszöveg lefordítva</string>
@@ -551,79 +537,12 @@
     <string name="widget_recognizer_channel_name">Zene felismerés</string>
     <string name="widget_recognizer_channel_desc">Értesítés a widget-ből indított zenefelismerés közben</string>
     <string name="widget_recognizer_notification_text">Hang rögzítése a zenefelismeréshez…</string>
-    <string name="together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
-    <string name="listen_together_server_url">Szerver URL</string>
-    <string name="listen_together_choose_server">Szerver választása</string>
-    <string name="listen_together_custom_server">Egyedi szerver</string>
-    <string name="listen_together_use_custom_server">Egyedi szerver használata</string>
-    <string name="listen_together_username">Felhasználónév</string>
-    <string name="listen_together_connected">Csatlakozva</string>
-    <string name="listen_together_reconnecting">Újracsatlakozás…</string>
-    <string name="listen_together_disconnected">Lecsatlakozva</string>
-    <string name="listen_together_connecting">Csatlakozás…</string>
-    <string name="listen_together_error">Csatlakozási hiba</string>
-    <string name="listen_together_create_room">Szoba létrehozása</string>
-    <string name="listen_together_create_room_desc">Hozzon létre egy szobát és ossza meg a kódját a barátaival</string>
-    <string name="listen_together_join_room">Csatlakozás a szobához</string>
-    <string name="listen_together_room_code">Szoba kód</string>
-    <string name="listen_together_you_are_host">Ön host-ol</string>
-    <string name="listen_together_you_are_guest">Ön vendég</string>
     <string name="mute">Némítás</string>
     <string name="unmute">Némítás feloldás</string>
-    <string name="listen_together_join_requests">Csatlakozási kérelmek</string>
-    <string name="listen_together_view_logs">Naplók megtekintése</string>
-    <string name="listen_together_view_logs_desc">Kapcsolati történet és üzenetek debug-olása</string>
-    <string name="listen_together_logs">Csatlakozási naplók</string>
-    <string name="listen_together_no_logs">Még nem elérhető a napló</string>
-    <string name="listen_together_auto_approval_joins">Csatlakozási kérelmek automatikus elfogadása</string>
-    <string name="listen_together_auto_approval_joins_desc">Automatikusan fogadja el a csatlakozási kérelmeket a kézi átvizsgálás helyett</string>
-    <string name="listen_together_auto_approval_suggestions">Dal javaslatok automatikus elfogadása</string>
-    <string name="listen_together_auto_approval_suggestions_desc">A vendégek által javasolt dalok automatikus elfogadása és a lejátszási listába rakása</string>
-    <string name="listen_together_sync_volume">Host hangerő szinkronizálása</string>
-    <string name="listen_together_sync_volume_desc">A vendégek a host hangerejét követik</string>
-    <string name="listen_together_in_top_bar">Blaze Together a felső sávban</string>
-    <string name="listen_together_in_top_bar_desc">A Blaze Togethert a felső sávban jelenítse meg a navigációs sáv helyett</string>
-    <string name="listen_together_description">Hallgasson zenét közösen barátaival valós időben. Hozzon létre egy szobát, vagy csatlakozzon máséba egy kóddal</string>
-    <string name="listen_together_background_disconnect_note">MEGJEGYZÉS: Ha csatlakozott, de még nincs a szobában, a Blaze Together lekapcsolódik 30 percet követően az akkumulátor kímélése érdekében</string>
-    <string name="listen_together_not_configured">A Blaze Together nincs beállítva. Kérem állítsa be a szerver URL-t a Blaze Together &gt; Beállítások &gt; Szerver URL menüben</string>
-    <string name="listen_together_suggestion_received">%1$s a(z) %2$s dalt kérte</string>
-    <string name="listen_together_suggestion_sent">Javaslat elküldve a Host-nak!</string>
-    <string name="listen_together_join_request_notification">%1$s szeretne csatlakozni a szobához</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Értesítések a \"Blaze Together\" eseményekhez</string>
-    <string name="listen_together_room_created">%s szoba létrehozva</string>
-    <string name="listen_together_cannot_edit_username_in_room">A felhasználónév nem szerkeszthető, amíg egy szobában tartózkodik</string>
-    <string name="waiting_for_approval">A Host jóváhagyására vár…</string>
-    <string name="invalid_room_code">Érvénytelen szoba kód</string>
-    <string name="join_request_denied">Csatlakozási kérelem elutasítva</string>
-    <string name="join_existing_room">Meglévő szobához csatlakozás</string>
-    <string name="room_code">Szoba kód</string>
-    <string name="leave_room">Szoba elhagyása</string>
-    <string name="join_room">Csatlakozás</string>
-    <string name="create_room">Létrehozás</string>
-    <string name="joining_room">Csatlakozás a(z) %s szobához…</string>
-    <string name="creating_room">Szoba létrehozása…</string>
-    <string name="connect">Kapcsolódás</string>
-    <string name="disconnect">Lecsatlakozás</string>
-    <string name="create">Létrehozás</string>
-    <string name="join">Csatlakozás</string>
-    <string name="approve">Elfogadás</string>
-    <string name="reject">Elutasítás</string>
     <string name="clear">Törlés</string>
     <string name="copy">Másolás</string>
     <string name="copied_to_clipboard">Vágólapra másolva</string>
     <string name="not_set">Nincs beállítva</string>
-    <string name="hosting_room">Szoba hosztolása</string>
-    <string name="in_room">Szobában</string>
-    <string name="pending_requests">Várakozó kérelmek</string>
-    <string name="pending_suggestions">Várakozó ajánlatok</string>
-    <string name="suggest_to_host">Ajánlás a házigazdának</string>
-    <string name="kick_user">Kirúgás</string>
-    <string name="host_label">Host</string>
-    <string name="you_label">Ön</string>
-    <string name="connected_users">Csatlakozott felhasználók</string>
-    <string name="enter_username">Felhasználónév megadása</string>
     <string name="sort_ascending">Növekvő sorban</string>
     <string name="sort_descending">Csökkenő sorban</string>
     <string name="alarm">Ébresztő</string>
@@ -847,7 +766,6 @@
     <string name="home_enjoy_music">Élvezd a zenét 🎵</string>
     <string name="home_for_you">Neked</string>
     <string name="home_search_hint">Dalok, előadók keresése…</string>
-    <string name="reconnect">Újracsatlakozás</string>
     <string name="no_recognition_history">Nincsenek felismerési előzmények</string>
     <string name="live">ÉLŐ</string>
     <string name="update_download">Letöltés</string>
@@ -885,11 +803,8 @@
     <string name="copy_link_hint">Link ehhez a dalhoz a YouTube Musicon</string>
     <string name="add_to_library_hint">Megtartás a könyvtáradban</string>
     <string name="remove_from_library_hint">Eltávolítás a könyvtáradból</string>
-    <string name="listen_together_song_hint">Lejátszás a barátokkal egy szobában, összehangolva</string>
     <string name="error_age_restricted">Ez a dal korhatáros, és a Blazify egyelőre nem tud korhatáros dalokat lejátszani.</string>
     <string name="error_job_cancelled">A videó nem játszható le. Próbáld újra, vagy ugorj a következő dalra.</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together_host_not_allowed">Ez a szerver még nem engedi, hogy a Blazify szobát hozzon létre. Más által létrehozott szobához viszont csatlakozhatsz.</string>
     <string name="copy_details">Részletek másolása</string>
     <string name="add_to_playlist_top">Új dalok hozzáadása a lejátszási listák elejére</string>
     <string name="add_to_playlist_top_desc">Kapcsold ki, ha inkább a végére kerüljenek</string>
@@ -1039,7 +954,6 @@
     <string name="stop_downloading_confirm">Leállítás</string>
     <string name="keep_downloading">Letöltés folytatása</string>
     <string name="removed_song_from_queue">„%s” eltávolítva a lejátszási sorból</string>
-    <string name="hint_together_settings">Blaze Together szinkronizálás és szobabeállítások</string>
     <string name="quick_theme_auto">Automatikus</string>
     <string name="quick_theme_dark">Sötét</string>
     <string name="quick_theme_light">Világos</string>
@@ -1051,8 +965,6 @@
     <string name="onboard_1_body">Keress és hallgass dalok, albumok és előadók millióit, és mentsd el őket offline hallgatáshoz. Saját reklámok nélkül.</string>
     <string name="onboard_2_title">Dalszöveg, ami lépést tart</string>
     <string name="onboard_2_body">Szóról szóra szinkronizált dalszövegek több forrásból, fordítással és latin betűs átírással, ha bármilyen nyelven együtt énekelnél.</string>
-    <string name="onboard_3_title">Hallgassátok együtt, szinkronban</string>
-    <string name="onboard_3_body">Oszd meg a szoba kódját, és játsszátok le ugyanazt a dalt ugyanabban a pillanatban a barátaiddal, bárhol is vannak.</string>
     <string name="onboard_4_title">Legyen a tiéd</string>
     <string name="onboard_4_body">A színek követik az albumborítót, és átformálhatod a lejátszót, a minilejátszót, a dalszöveget és a navigációt, közben élő előnézettel.</string>
     <string name="nav_bar_style">Navigációs sáv stílusa</string>
@@ -1219,8 +1131,6 @@
     <string name="whats_new_wrapped_desc">A kedvenc dalaid egyetlen folyamatos mixként szólnak, és minden oldal a ritmusra mozog. A Kezdőlap kártyájáról nyithatod meg.</string>
     <string name="whats_new_year_video_title">Az éved <annotation type="accent">videóban</annotation></string>
     <string name="whats_new_year_video_desc">30 másodperc a top ötödből, valódi hanggal és dalszöveggel. Oszd meg az üdvözlőkártyáról.</string>
-    <string name="whats_new_together_page_title">Új <annotation type="accent">Blaze Together</annotation></string>
-    <string name="whats_new_together_page_desc">Egy kapcsolóval lehetsz házigazda vagy csatlakozhatsz, beilleszthetsz kódot vagy linket, és egy pillantással látod, ki hallgatja.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 új nyelv</annotation></string>
     <string name="whats_new_languages_desc">Minden képernyő már svédül, finnül, norvégul, tamilul, teluguul, malajálamul, pandzsábiul, perzsául, malájul és más nyelveken is.</string>
     <string name="whats_new_report_title">Jelentések, amelyek <annotation type="accent">magukért beszélnek</annotation></string>
@@ -1249,8 +1159,6 @@
     <string name="whats_new_core_equalizer_desc">Húzd az egyes sávokat, válassz előbeállítást, vagy importálj AutoEQ profilt a fejhallgatódhoz.</string>
     <string name="whats_new_core_sleep_timer_title">Az <annotation type="accent">alvásidőzítő</annotation> leállítja helyetted a zenét</string>
     <string name="whats_new_core_sleep_timer_desc">Koppints a holdra a lejátszóban, és válaszd ki a perceket, vagy állítsd le a dal végén.</string>
-    <string name="whats_new_core_together_title">A <annotation type="accent">Blaze Together</annotation> szinkronban játszik a barátaiddal</string>
-    <string name="whats_new_core_together_desc">Oszd meg a szoba kódját, és mindenki ugyanazt a dalt hallja ugyanabban a pillanatban.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Ismerd fel</annotation> a körülötted szóló dalt</string>
     <string name="whats_new_core_recognition_desc">Koppints a hanghullámra a keresősávban, és a Blazify megmondja, mi a dal.</string>
     <string name="whats_new_core_local_music_title">A <annotation type="accent">saját zenéid</annotation> a streaming mellett szólnak</string>
@@ -1262,30 +1170,7 @@
     <string name="whats_new_radio_player_desc">Új lejátszódizájn: a borító az ablakában, a skálamutató követi a dalt, az egyik forgatógomb lejátszik és szüneteltet, a másik a hangerőt állítja.</string>
     <string name="whats_new_import_title">Lejátszási listák <annotation type="accent">bármelyik appból</annotation></string>
     <string name="whats_new_import_desc">Illessz be egy linket ezek egyikéből: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer vagy Gaana. A Blazify felismeri az appot, és megtalál minden dalt.</string>
-    <string name="together_tagline">Hallgassa ugyanazt a dalt ugyanabban a pillanatban, mint a barátai, bárhol is vannak.</string>
-    <string name="together_your_name">Az Ön neve</string>
-    <string name="together_name_hint">A barátai ezt a nevet látják a szobában</string>
-    <string name="together_start_room">Szoba létrehozása</string>
-    <string name="together_code_hint">8 karakteres kód a házigazdától</string>
     <string name="together_paste">Beillesztés</string>
-    <string name="together_how_title">Hogyan működnek a szobák</string>
-    <string name="together_how_sync_title">Mindig összhangban</string>
-    <string name="together_how_sync_desc">Mindenki ugyanannak a dalnak ugyanazt a másodpercét hallja. A lejátszást, a szünetet és a léptetést a házigazda irányítja.</string>
-    <string name="together_how_suggest_title">Mindenki adhat hozzá dalt</string>
-    <string name="together_how_suggest_desc">A vendégek bármelyik dal menüjéből javasolhatnak dalokat, a házigazda pedig eldönti, mi kerül a listára.</string>
-    <string name="together_how_free_title">Ingyenes, fiók nélkül</string>
-    <string name="together_how_free_desc">Csak válasszon egy nevet. Nincs bejelentkezés, és nem kell fizetni.</string>
-    <string name="together_listeners">Hallgatók · %d</string>
-    <string name="together_away">Távol</string>
-    <string name="together_manage_hint">Koppintson egy hallgatóra a kezeléséhez</string>
-    <string name="together_now_playing">Most szól</string>
-    <string name="together_playing">Lejátszás</string>
-    <string name="together_paused">Szüneteltetve</string>
-    <string name="together_nothing_playing">Még nem szól semmi</string>
-    <string name="together_nothing_playing_host">Indítson el egy dalt, és a szobában mindenki hallani fogja.</string>
-    <string name="together_nothing_playing_guest">A házigazda még nem választott dalt.</string>
-    <string name="together_up_next">Következik: %d</string>
-    <string name="together_suggested_by">Javasolta: %s</string>
     <string name="wrapped_msg_1_tease">Nagyon reméljük, hogy nem fog csalódni...</string>
     <string name="wrapped_msg_1_reveal">Ez **%d perc**. Még csak bemelegít?</string>
     <string name="wrapped_msg_2_tease">Még csak tapogatózik, igaz?</string>

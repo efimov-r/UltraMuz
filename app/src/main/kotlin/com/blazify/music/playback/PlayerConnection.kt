@@ -177,20 +177,9 @@ class PlayerConnection(
     val repeatTimesLeft = service.repeatTimesLeft
 
     fun repeatCurrentSong(times: Int) = service.repeatCurrentSong(times)
-    val isMuted = service.isMuted
     val currentStreamClient = service.currentStreamClient
 
     val waitingForNetworkConnection = service.waitingForNetworkConnection
-
-    // Callback to check if playback changes should be blocked (e.g., Listen Together guest)
-    var shouldBlockPlaybackChanges: (() -> Boolean)? = null
-
-    // Flag to allow internal sync operations to bypass blocking (set by ListenTogetherManager)
-    @Volatile
-    var allowInternalSync: Boolean = false
-
-    var onSkipPrevious: (() -> Unit)? = null
-    var onSkipNext: (() -> Unit)? = null
 
     private var attachedPlayer: Player? = null
 
@@ -228,11 +217,6 @@ class PlayerConnection(
     }
 
     fun playQueue(queue: Queue) {
-        // Block if Listen Together guest (unless internal sync)
-        if (!allowInternalSync && shouldBlockPlaybackChanges?.invoke() == true) {
-            Timber.tag("PlayerConnection").d("playQueue blocked - Listen Together guest")
-            return
-        }
         if (!playerReadinessFlow.value) {
             Timber.tag(TAG).w("playQueue called before player ready; delegating to service")
         }
@@ -245,11 +229,6 @@ class PlayerConnection(
     }
 
     fun startRadioSeamlessly() {
-        // Block if Listen Together guest
-        if (shouldBlockPlaybackChanges?.invoke() == true) {
-            Timber.tag("PlayerConnection").d("startRadioSeamlessly blocked - Listen Together guest")
-            return
-        }
         if (!playerReadinessFlow.value) {
             Timber.tag(TAG).w("startRadioSeamlessly called before player ready; delegating to service")
         }
@@ -269,11 +248,6 @@ class PlayerConnection(
     fun playNext(item: MediaItem) = playNext(listOf(item))
 
     fun playNext(items: List<MediaItem>) {
-        // Block if Listen Together guest (unless internal sync)
-        if (!allowInternalSync && shouldBlockPlaybackChanges?.invoke() == true) {
-            Timber.tag("PlayerConnection").d("playNext blocked - Listen Together guest")
-            return
-        }
         try {
             service.playNext(items)
         } catch (e: Exception) {
@@ -285,11 +259,6 @@ class PlayerConnection(
     fun addToQueue(item: MediaItem) = addToQueue(listOf(item))
 
     fun addToQueue(items: List<MediaItem>) {
-        // Block if Listen Together guest (unless internal sync)
-        if (!allowInternalSync && shouldBlockPlaybackChanges?.invoke() == true) {
-            Timber.tag("PlayerConnection").d("addToQueue blocked - Listen Together guest")
-            return
-        }
         try {
             service.addToQueue(items)
         } catch (e: Exception) {
@@ -306,14 +275,6 @@ class PlayerConnection(
         }
     }
 
-    fun toggleMute() {
-        service.toggleMute()
-    }
-
-    fun setMuted(muted: Boolean) {
-        service.setMuted(muted)
-    }
-
     fun toggleLibrary() {
         try {
             service.toggleLibrary()
@@ -323,7 +284,6 @@ class PlayerConnection(
     }
 
     fun togglePlayPause() {
-        if (!allowInternalSync && shouldBlockPlaybackChanges?.invoke() == true) return
         try {
             player.togglePlayPause()
         } catch (e: Exception) {
@@ -365,17 +325,13 @@ class PlayerConnection(
                 player.prepare()
             }
             player.playWhenReady = true
-            onSkipNext?.invoke()
         } catch (e: Exception) {
             Timber.tag(TAG).e(e, "Error in seekToNext")
         }
     }
 
-    var onRestartSong: (() -> Unit)? = null
-
     fun seekToPrevious() {
         try {
-            // Logic to mimic standard seekToPrevious behavior but with explicit callbacks
             // If we are more than 3 seconds in, just restart the song
             if (player.currentPosition > 3000 || !player.hasPreviousMediaItem()) {
                 player.seekTo(0)
@@ -383,7 +339,6 @@ class PlayerConnection(
                     player.prepare()
                 }
                 player.playWhenReady = true
-                onRestartSong?.invoke()
             } else {
                 // Otherwise go to previous media item
                 player.seekToPreviousMediaItem()
@@ -391,7 +346,6 @@ class PlayerConnection(
                     player.prepare()
                 }
                 player.playWhenReady = true
-                onSkipPrevious?.invoke()
             }
         } catch (e: Exception) {
             Timber.tag(TAG).e(e, "Error in seekToPrevious")

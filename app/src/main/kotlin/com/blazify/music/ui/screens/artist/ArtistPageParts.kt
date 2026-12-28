@@ -316,7 +316,7 @@ fun formatListened(ms: Long, locale: Locale): String {
 fun YouAndArtistCard(
     artistName: String,
     you: YouAndArtist,
-    onPlayFavourites: (() -> Unit)?,
+    onPlayFavourites: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val scheme = MaterialTheme.colorScheme
@@ -392,23 +392,21 @@ fun YouAndArtistCard(
                         )
                     }
                 }
-                if (onPlayFavourites != null) {
-                    Surface(
-                        onClick = onPlayFavourites,
-                        shape = CircleShape,
-                        color = scheme.primary,
-                        contentColor = scheme.onPrimary,
-                    ) {
-                        Text(
-                            text = stringResource(R.string.artist_play_favourites),
-                            style = MaterialTheme.typography.labelMedium,
-                            fontWeight = FontWeight.Bold,
-                            textAlign = TextAlign.Center,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
-                        )
-                    }
+                Surface(
+                    onClick = onPlayFavourites,
+                    shape = CircleShape,
+                    color = scheme.primary,
+                    contentColor = scheme.onPrimary,
+                ) {
+                    Text(
+                        text = stringResource(R.string.artist_play_favourites),
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.Bold,
+                        textAlign = TextAlign.Center,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+                    )
                 }
             }
         }
@@ -439,7 +437,7 @@ fun LatestReleaseCard(
     release: AlbumItem,
     showPause: Boolean,
     onClick: () -> Unit,
-    onPlay: (() -> Unit)?,
+    onPlay: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val scheme = MaterialTheme.colorScheme
@@ -485,24 +483,22 @@ fun LatestReleaseCard(
                 )
             }
         }
-        if (onPlay != null) {
-            Spacer(Modifier.width(8.dp))
-            Box(
-                contentAlignment = Alignment.Center,
-                modifier =
-                    Modifier
-                        .size(44.dp)
-                        .clip(CircleShape)
-                        .background(scheme.onSurface)
-                        .clickable(onClick = onPlay),
-            ) {
-                Icon(
-                    painter = painterResource(if (showPause) R.drawable.pause else R.drawable.play),
-                    contentDescription = stringResource(if (showPause) R.string.pause else R.string.play),
-                    tint = scheme.surface,
-                    modifier = Modifier.size(22.dp),
-                )
-            }
+        Spacer(Modifier.width(8.dp))
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier =
+                Modifier
+                    .size(44.dp)
+                    .clip(CircleShape)
+                    .background(scheme.onSurface)
+                    .clickable(onClick = onPlay),
+        ) {
+            Icon(
+                painter = painterResource(if (showPause) R.drawable.pause else R.drawable.play),
+                contentDescription = stringResource(if (showPause) R.string.pause else R.string.play),
+                tint = scheme.surface,
+                modifier = Modifier.size(22.dp),
+            )
         }
     }
 }

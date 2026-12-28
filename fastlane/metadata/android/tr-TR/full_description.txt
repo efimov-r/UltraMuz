@@ -38,7 +38,6 @@ Blazify, Kotlin ve Jetpack Compose ile geliştirilmiş, Android cihazlar için b
 <b>Kitaplık ve paylaşım</b>
 
 * Beğenilen şarkılar, dinleme geçmişi, kendi çalma listeleriniz ve gerçekten dinlediklerinizden oluşan bir Top 50
-* Birlikte Dinle: oda kodunu paylaşın ve arkadaşlarınızla eş zamanlı dinleyin
 * Dosyadan veya bağlantıdan çalma listesi içe aktarma
 * last.fm scrobbling ve Discord durumu; ikisi de isteğe bağlı ve kendi kimlik bilgilerinizle
 * Müzik tanıma: telefonunuzu kaldırın ve çalan şarkıyı öğrenin

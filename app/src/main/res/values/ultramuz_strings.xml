@@ -2,10 +2,4 @@
 <!-- The texts UltraMuz adds. They are kept out of blazify_strings.xml, so upstream's changes there keep merging cleanly. -->
 <resources>
     <string name="about_built_on">This app is built on it. By Rajendra Pandey</string>
-
-    <!-- Blaze Together: a room is joined by its code alone -->
-    <string name="together_host_code_hint">You pick the music. You get a code to share.</string>
-    <string name="together_join_by_code_hint">Ask the host for their code.</string>
-    <string name="together_how_code_title">Invite with a code</string>
-    <string name="together_how_code_desc">Share the room code. The host lets each guest in, or lets everyone in automatically from settings.</string>
 </resources>

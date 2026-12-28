@@ -343,20 +343,6 @@ fun AccountSettings(
                 .clip(RoundedCornerShape(16.dp))
                 .background(MaterialTheme.colorScheme.surfaceContainerHigh)
         ) {
-            PreferenceEntry(
-                title = { Text(stringResource(R.string.together)) },
-                icon = { Icon(painterResource(R.drawable.group_outlined), null) },
-                onClick = {
-                    onClose()
-                    navController.navigate("listen_together_from_topbar")
-                },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .background(MaterialTheme.colorScheme.surfaceContainerHigh)
-            )
-
-            Spacer(Modifier.height(4.dp))
-
             // Integrations lives in settings and is set up once; checking for a
             // new version is the thing people come back to. The izzy build has
             // no updater at all, so there it simply is not offered.

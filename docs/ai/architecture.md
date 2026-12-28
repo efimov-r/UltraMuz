@@ -12,7 +12,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
                               │
                               ├─ playback/queues — откуда берутся песни
                               ├─ eq, playback/audio — обработка звука
-                              ├─ listentogether, discord, lastfm — интеграции
+                              ├─ discord, lastfm — интеграции
                               └─ MediaLibrarySessionCallback — Android Auto
 ```
 
@@ -56,7 +56,6 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | `eq` | эквалайзер, AutoEQ |
 | `extensions` | функции-расширения |
 | `festival` | праздничные оформления |
-| `listentogether` | Blaze Together: клиент, менеджер, кодек сообщений, часы сервера, список серверов |
 | `lyrics` | источники текстов и их порядок, разбор, романизация |
 | `models` | модели уровня приложения (`MediaMetadata` и другие) |
 | `playback` | сервис плеера, очереди, загрузки, Android Auto, таймер сна, будильник |
@@ -159,10 +158,6 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 `LyricsProviderRegistry` хранит источники и порядок. По умолчанию: Paxsenix → LrcLib → BetterLyrics → YouTubeSubtitle → YouTube → KuGou → LyricsPlus. Порядок обоснован комментарием в файле; пользователь может его менять.
 
-## Blaze Together (совместное прослушивание)
-
-WebSocket и protobuf (`proto/listentogether.proto`; Java-код создаёт задача `generateProto` в `app/src/main/java`, он в `.gitignore`). Серверы — в `ListenTogetherServers.kt`: свой сервер автора (по умолчанию) и общий сервер сообщества Metrolist, где создавать комнаты могут только разрешённые клиенты. В комнату зовут только по коду, ссылок и QR-кода в UltraMuz нет ([decisions.md](decisions.md)).
-
 ## Внешние сервисы
 
 | Для чего | Что |
@@ -218,4 +213,4 @@ Gradle: heap 4 ГБ, параллельная сборка, configuration cache;
 
 ## Тесты
 
-Unit-тесты — `app/src/test` (50 файлов), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.
+Unit-тесты — `app/src/test` (47 файлов), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.

@@ -33,7 +33,6 @@ fun FeatureDemo(
         DemoId.KEEPS_PLAYING -> KeepsPlayingDemo(playing, quiet)
         DemoId.ACCOUNTS -> AccountsDemo(playing, quiet)
         DemoId.PLAYER_DESIGNS -> PlayerDesignsDemo(playing, quiet)
-        DemoId.TOGETHER -> TogetherDemo(playing, quiet)
         DemoId.LOCAL_MUSIC -> LocalMusicDemo(playing, quiet)
         DemoId.LOOK_AND_FEEL -> LookAndFeelDemo(playing, quiet)
         DemoId.CAR_SCREENS -> CarScreensDemo(playing, quiet)

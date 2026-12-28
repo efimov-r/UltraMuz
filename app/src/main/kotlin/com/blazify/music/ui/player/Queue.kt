@@ -94,14 +94,12 @@ import androidx.media3.common.Player
 import androidx.media3.common.Timeline
 import androidx.media3.exoplayer.source.ShuffleOrder.DefaultShuffleOrder
 import com.blazify.music.LocalDatabase
-import com.blazify.music.LocalListenTogetherManager
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
 import com.blazify.music.constants.ListItemHeight
 import com.blazify.music.extensions.metadata
 import com.blazify.music.extensions.move
 import com.blazify.music.extensions.toggleRepeatMode
-import com.blazify.music.listentogether.RoomRole
 import com.blazify.music.ui.component.ActionPromptDialog
 import com.blazify.music.ui.component.BlazeSleepTimerDialog
 import com.blazify.music.ui.component.BlazeSnackbarHost
@@ -158,11 +156,6 @@ fun Queue(
     val haptic = LocalHapticFeedback.current
     val menuState = LocalMenuState.current
     val bottomSheetPageState = LocalBottomSheetPageState.current
-
-    // Listen Together state (reactive)
-    val listenTogetherManager = LocalListenTogetherManager.current
-    val listenTogetherRoleState = listenTogetherManager?.role?.collectAsStateWithLifecycle(initialValue = com.blazify.music.listentogether.RoomRole.NONE)
-    val isListenTogetherGuest = listenTogetherRoleState?.value == RoomRole.GUEST
 
     val playerConnection = LocalPlayerConnection.current ?: return
     val isPlaying by playerConnection.isPlaying.collectAsStateWithLifecycle()
@@ -261,7 +254,6 @@ fun Queue(
                     active = sleepTimerEnabled,
                     tint = TextBackgroundColor,
                     activeTint = BlazeThemeColor,
-                    enabled = !isListenTogetherGuest,
                     modifier = Modifier.weight(1f),
                     // Always open the dialog; a running timer shows countdown + END/RESET
                     onClick = { showSleepTimerDialog = true },
@@ -539,7 +531,7 @@ fun Queue(
                         var processedDismiss by remember { mutableStateOf(false) }
                         LaunchedEffect(dismissBoxState.currentValue) {
                             val dv = dismissBoxState.currentValue
-                            if (!processedDismiss && !isListenTogetherGuest && dv == SwipeToDismissBoxValue.EndToStart) {
+                            if (!processedDismiss && dv == SwipeToDismissBoxValue.EndToStart) {
                                 processedDismiss = true
                                 playerConnection.player.removeMediaItem(currentItem.firstPeriodIndex)
                                 dismissJob?.cancel()
@@ -594,44 +586,40 @@ fun Queue(
                                                 onCheckedChange = onCheckedChange,
                                             )
                                         } else {
-                                            if (!isListenTogetherGuest) {
-                                                IconButton(
-                                                    onClick = {
-                                                        menuState.show {
-                                                            QueueMenu(
-                                                                mediaMetadata = window.mediaItem.metadata!!,
-                                                                playerBottomSheetState = playerBottomSheetState,
-                                                                onShowDetailsDialog = {
-                                                                    window.mediaItem.mediaId.let {
-                                                                        bottomSheetPageState.show {
-                                                                            ShowMediaInfo(it)
-                                                                        }
+                                            IconButton(
+                                                onClick = {
+                                                    menuState.show {
+                                                        QueueMenu(
+                                                            mediaMetadata = window.mediaItem.metadata!!,
+                                                            playerBottomSheetState = playerBottomSheetState,
+                                                            onShowDetailsDialog = {
+                                                                window.mediaItem.mediaId.let {
+                                                                    bottomSheetPageState.show {
+                                                                        ShowMediaInfo(it)
                                                                     }
-                                                                },
-                                                                onDismiss = menuState::dismiss,
-                                                                onRemoveFromQueue = {
-                                                                    playerConnection.player.removeMediaItem(currentItem.firstPeriodIndex)
-                                                                },
-                                                            )
-                                                        }
-                                                    },
-                                                ) {
-                                                    Icon(
-                                                        painter = painterResource(R.drawable.more_vert),
-                                                        contentDescription = null,
-                                                    )
-                                                }
+                                                                }
+                                                            },
+                                                            onDismiss = menuState::dismiss,
+                                                            onRemoveFromQueue = {
+                                                                playerConnection.player.removeMediaItem(currentItem.firstPeriodIndex)
+                                                            },
+                                                        )
+                                                    }
+                                                },
+                                            ) {
+                                                Icon(
+                                                    painter = painterResource(R.drawable.more_vert),
+                                                    contentDescription = null,
+                                                )
                                             }
-                                            if (!isListenTogetherGuest) {
-                                                IconButton(
-                                                    onClick = { },
-                                                    modifier = Modifier.draggableHandle(),
-                                                ) {
-                                                    Icon(
-                                                        painter = painterResource(R.drawable.drag_handle),
-                                                        contentDescription = null,
-                                                    )
-                                                }
+                                            IconButton(
+                                                onClick = { },
+                                                modifier = Modifier.draggableHandle(),
+                                            ) {
+                                                Icon(
+                                                    painter = painterResource(R.drawable.drag_handle),
+                                                    contentDescription = null,
+                                                )
                                             }
                                         }
                                     },
@@ -643,15 +631,13 @@ fun Queue(
                                                 onClick = {
                                                     if (inSelectMode) {
                                                         onCheckedChange(window.mediaItem.mediaId !in selection)
-                                                    } else if (!isListenTogetherGuest) {
-                                                        if (index == currentWindowIndex) {
-                                                            playerConnection.togglePlayPause()
-                                                        } else {
-                                                            playerConnection.player.seekToDefaultPosition(
-                                                                window.firstPeriodIndex,
-                                                            )
-                                                            playerConnection.player.playWhenReady = true
-                                                        }
+                                                    } else if (index == currentWindowIndex) {
+                                                        playerConnection.togglePlayPause()
+                                                    } else {
+                                                        playerConnection.player.seekToDefaultPosition(
+                                                            window.firstPeriodIndex,
+                                                        )
+                                                        playerConnection.player.playWhenReady = true
                                                     }
                                                 },
                                                 onLongClick = {
@@ -669,8 +655,7 @@ fun Queue(
                         // Right for Play next, left to remove with an Undo offered straight after.
                         SwipeToDismissBox(
                             state = dismissBoxState,
-                            enableDismissFromStartToEnd = !isListenTogetherGuest && !isActive,
-                            enableDismissFromEndToStart = !isListenTogetherGuest,
+                            enableDismissFromStartToEnd = !isActive,
                             backgroundContent = {
                                 QueueSwipeBackground(direction = dismissBoxState.dismissDirection)
                             },
@@ -705,33 +690,31 @@ fun Queue(
                             MediaMetadataListItem(
                                 mediaMetadata = item.metadata!!,
                                 trailingContent = {
-                                    if (!isListenTogetherGuest) {
-                                        IconButton(
-                                            onClick = {
-                                                playerConnection.service.playNextAutomix(
-                                                    item,
-                                                    index,
-                                                )
-                                            },
-                                        ) {
-                                            Icon(
-                                                painter = painterResource(R.drawable.playlist_play),
-                                                contentDescription = null,
+                                    IconButton(
+                                        onClick = {
+                                            playerConnection.service.playNextAutomix(
+                                                item,
+                                                index,
                                             )
-                                        }
-                                        IconButton(
-                                            onClick = {
-                                                playerConnection.service.addToQueueAutomix(
-                                                    item,
-                                                    index,
-                                                )
-                                            },
-                                        ) {
-                                            Icon(
-                                                painter = painterResource(R.drawable.queue_music),
-                                                contentDescription = null,
+                                        },
+                                    ) {
+                                        Icon(
+                                            painter = painterResource(R.drawable.playlist_play),
+                                            contentDescription = null,
+                                        )
+                                    }
+                                    IconButton(
+                                        onClick = {
+                                            playerConnection.service.addToQueueAutomix(
+                                                item,
+                                                index,
                                             )
-                                        }
+                                        },
+                                    ) {
+                                        Icon(
+                                            painter = painterResource(R.drawable.queue_music),
+                                            contentDescription = null,
+                                        )
                                     }
                                 },
                                 modifier =
@@ -951,7 +934,6 @@ fun Queue(
                     active = shuffleModeEnabled,
                     tint = MaterialTheme.colorScheme.onSurface,
                     activeTint = BlazeThemeColor,
-                    enabled = !isListenTogetherGuest,
                     modifier = Modifier.weight(1f),
                     onClick = {
                         coroutineScope
@@ -994,7 +976,6 @@ fun Queue(
                     active = repeatMode != Player.REPEAT_MODE_OFF,
                     tint = MaterialTheme.colorScheme.onSurface,
                     activeTint = BlazeThemeColor,
-                    enabled = !isListenTogetherGuest,
                     modifier = Modifier.weight(1f),
                     onClick = playerConnection.player::toggleRepeatMode,
                 )

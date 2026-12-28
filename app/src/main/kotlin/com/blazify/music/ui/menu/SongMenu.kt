@@ -69,7 +69,6 @@ import com.blazify.music.LocalNavController
 import com.blazify.innertube.YouTube
 import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalDownloadUtil
-import com.blazify.music.LocalListenTogetherManager
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.LocalSyncUtils
 import com.blazify.music.R
@@ -78,7 +77,6 @@ import com.blazify.music.constants.HiddenSongIdsKey
 import com.blazify.music.constants.LocalMusicFoldersKey
 import com.blazify.music.utils.rememberPreference
 import com.blazify.music.constants.ListThumbnailSize
-import com.blazify.music.db.entities.ArtistEntity
 import com.blazify.music.db.entities.Event
 import com.blazify.music.db.entities.PlaylistSong
 import com.blazify.music.db.entities.PodcastEntity
@@ -130,7 +128,6 @@ fun SongMenu(
         .collectAsStateWithLifecycle(initialValue = null)
     val coroutineScope = rememberCoroutineScope()
     val syncUtils = LocalSyncUtils.current
-    val listenTogetherManager = LocalListenTogetherManager.current
     val scope = rememberCoroutineScope()
     var refetchIconDegree by remember { mutableFloatStateOf(0f) }
 
@@ -157,17 +154,6 @@ fun SongMenu(
         }
     }
     val isPodcastSubscribed = podcastEntity?.bookmarkedAt != null
-
-    val orderedArtists by produceState(initialValue = emptyList<ArtistEntity>(), song) {
-        withContext(Dispatchers.IO) {
-            val artistMaps = database.songArtistMap(song.id).sortedBy { it.position }
-            val sorted =
-                artistMaps.mapNotNull { map ->
-                    song.artists.firstOrNull { it.id == map.artistId }
-                }
-            value = sorted
-        }
-    }
 
     var showEditDialog by rememberSaveable {
         mutableStateOf(false)
@@ -551,8 +537,6 @@ fun SongMenu(
 
     val bottomSheetPageState = LocalBottomSheetPageState.current
 
-    val isGuest = listenTogetherManager?.isInRoom == true && !listenTogetherManager.isHost
-
     // A file on this phone has no page on the catalogue, no address anyone else
     // could open and nothing to re-fetch. The actions that only make sense for
     // a song the catalogue knows are left out rather than offered and then
@@ -691,34 +675,7 @@ fun SongMenu(
             Material3MenuGroup(
                 items =
                     listOfNotNull(
-                        if (listenTogetherManager != null && listenTogetherManager.isInRoom && !listenTogetherManager.isHost) {
-                            Material3MenuItemData(
-                                title = { Text(text = stringResource(R.string.suggest_to_host)) },
-                                icon = {
-                                    Icon(
-                                        painter = painterResource(R.drawable.queue_music),
-                                        contentDescription = null,
-                                    )
-                                },
-                                onClick = {
-                                    val durationMs = if (song.song.duration > 0) song.song.duration.toLong() * 1000 else 180000L
-                                    val trackInfo =
-                                        com.blazify.music.listentogether.TrackInfo(
-                                            id = song.id,
-                                            title = song.song.title,
-                                            artist = orderedArtists.joinToString(", ") { it.name },
-                                            album = song.song.albumName,
-                                            duration = durationMs,
-                                            thumbnail = song.thumbnailUrl,
-                                        )
-                                    listenTogetherManager.suggestTrack(trackInfo)
-                                    onDismiss()
-                                },
-                            )
-                        } else {
-                            null
-                        },
-                        if (!isGuest && !isLocal) {
+                        if (!isLocal) {
                             Material3MenuItemData(
                                 title = { Text(text = stringResource(R.string.start_radio)) },
                                 description = { Text(text = stringResource(R.string.start_radio_desc)) },
@@ -736,42 +693,34 @@ fun SongMenu(
                         } else {
                             null
                         },
-                        if (!isGuest) {
-                            Material3MenuItemData(
-                                title = { Text(text = stringResource(R.string.play_next)) },
-                                description = { Text(text = stringResource(R.string.play_next_desc)) },
-                                icon = {
-                                    Icon(
-                                        painter = painterResource(R.drawable.playlist_play),
-                                        contentDescription = null,
-                                    )
-                                },
-                                onClick = {
-                                    onDismiss()
-                                    playerConnection.playNext(song.toMediaItem())
-                                },
-                            )
-                        } else {
-                            null
-                        },
-                        if (!isGuest) {
-                            Material3MenuItemData(
-                                title = { Text(text = stringResource(R.string.add_to_queue)) },
-                                description = { Text(text = stringResource(R.string.add_to_queue_desc)) },
-                                icon = {
-                                    Icon(
-                                        painter = painterResource(R.drawable.queue_music),
-                                        contentDescription = null,
-                                    )
-                                },
-                                onClick = {
-                                    onDismiss()
-                                    playerConnection.addToQueue(song.toMediaItem())
-                                },
-                            )
-                        } else {
-                            null
-                        },
+                        Material3MenuItemData(
+                            title = { Text(text = stringResource(R.string.play_next)) },
+                            description = { Text(text = stringResource(R.string.play_next_desc)) },
+                            icon = {
+                                Icon(
+                                    painter = painterResource(R.drawable.playlist_play),
+                                    contentDescription = null,
+                                )
+                            },
+                            onClick = {
+                                onDismiss()
+                                playerConnection.playNext(song.toMediaItem())
+                            },
+                        ),
+                        Material3MenuItemData(
+                            title = { Text(text = stringResource(R.string.add_to_queue)) },
+                            description = { Text(text = stringResource(R.string.add_to_queue_desc)) },
+                            icon = {
+                                Icon(
+                                    painter = painterResource(R.drawable.queue_music),
+                                    contentDescription = null,
+                                )
+                            },
+                            onClick = {
+                                onDismiss()
+                                playerConnection.addToQueue(song.toMediaItem())
+                            },
+                        ),
                         Material3MenuItemData(
                             title = {
                                 Text(

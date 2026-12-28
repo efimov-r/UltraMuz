@@ -279,67 +279,10 @@
     <string name="crop_album_art">Oříznout obal alba</string>
     <string name="crop_album_art_desc">Vynutit čtvercový poměr stran oříznutím miniatur videí</string>
     <string name="keep_screen_on_when_player_is_expanded">Ponechat zapnutou obrazovku při zvětšeném přehrávači</string>
-    <string name="listen_together">Blaze Together</string>
-    <string name="listen_together_server_url">Adresa serveru</string>
-    <string name="listen_together_username">Uživatelské jméno</string>
-    <string name="listen_together_connected">Připojeno</string>
-    <string name="listen_together_disconnected">Odpojeno</string>
-    <string name="listen_together_connecting">Připojování…</string>
-    <string name="listen_together_error">Chyba spojení</string>
-    <string name="listen_together_create_room">Vytvořit místnost</string>
-    <string name="listen_together_create_room_desc">Vytvořte místnost a sdílejte její kód s vašimi přáteli</string>
-    <string name="listen_together_join_room">Připojit se k místnosti</string>
-    <string name="listen_together_room_code">Kód místnosti</string>
-    <string name="listen_together_join_requests">Žádosti o připojení</string>
-    <string name="listen_together_background_disconnect_note">UPOZORNĚNÍ: Když nejste připojeni do místnosti, služba Blaze Together se automaticky odpojí po 30 minutách na pozadí pro ušetření baterie</string>
-    <string name="listen_together_join_request_notification">%1$s se chce připojit do místnosti</string>
-    <string name="listen_together_room_created">Místnost vytvořena: %s</string>
-    <string name="invalid_room_code">Neplatný kód místnosti</string>
-    <string name="join_request_denied">Žádost o připojení odmítnuta</string>
-    <string name="join_existing_room">Připojit se k existující místnosti</string>
-    <string name="room_code">Kód místnosti</string>
-    <string name="leave_room">Opustit místnost</string>
-    <string name="join_room">Připojit se</string>
-    <string name="create_room">Vytvořit</string>
-    <string name="joining_room">Připojování k místnosti %s…</string>
-    <string name="creating_room">Vytvářím místnost…</string>
-    <string name="connect">Připojit se</string>
-    <string name="disconnect">Odpojit se</string>
-    <string name="create">Vytvořit</string>
-    <string name="listen_together_reconnecting">Obnovuji spojení…</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Oznámení pro události funkce Blaze Together</string>
-    <string name="listen_together_cannot_edit_username_in_room">Uživatelské jméno nelze změnit, když jste v místnosti</string>
-    <string name="join">Připojit se</string>
-    <string name="approve">Schválit</string>
-    <string name="reject">Zamítnout</string>
     <string name="clear">Vymazat</string>
     <string name="copy">Kopírovat</string>
     <string name="copied_to_clipboard">Zkopírováno do schránky</string>
     <string name="not_set">Nenastaveno</string>
-    <string name="in_room">V místnosti</string>
-    <string name="pending_requests">Čekající žádosti</string>
-    <string name="pending_suggestions">Čekající návrhy</string>
-    <string name="kick_user">Vyhodit</string>
-    <string name="you_label">Vy</string>
-    <string name="connected_users">Připojení uživatelé</string>
-    <string name="enter_username">Zadejte uživatelské jméno</string>
-    <string name="error_username_empty">Je vyžadováno uživatelské jméno</string>
-    <string name="listen_together_suggestion_received">%1$s navrhl/a %2$s</string>
-    <string name="listen_together_you_are_host">Jste hostitel</string>
-    <string name="listen_together_you_are_guest">Jste host</string>
-    <string name="listen_together_suggestion_sent">Návrh byl odeslán hostiteli!</string>
-    <string name="waiting_for_approval">Čeká se na schválení hostitelem…</string>
-    <string name="listen_together_view_logs">Zobrazit logy</string>
-    <string name="listen_together_view_logs_desc">Diagnostika událostí připojení a zpráv</string>
-    <string name="listen_together_logs">Logy připojení</string>
-    <string name="listen_together_no_logs">Zatím žádné logy</string>
-    <string name="listen_together_description">Poslouchejte hudbu s přáteli v reálném čase. Vytvořte místnost pro její hostování nebo se připojte k existující místnosti pomocí kódu</string>
-    <string name="listen_together_not_configured">Blaze Together není nastaven. Nastavte prosím adresu serveru v: Blaze Together &gt; Nastavení &gt; Adresa serveru</string>
-    <string name="suggest_to_host">Navrhnout hostiteli</string>
-    <string name="host_label">Hostitel</string>
-    <string name="resync">Znovu synchronizovat</string>
-    <string name="hosting_room">Hostování místnosti</string>
     <string name="mute">Ztlumit</string>
     <string name="unmute">Zrušit ztlumení</string>
     <string name="crash_title">Aplikace se zhroutila</string>
@@ -375,30 +318,11 @@
     <string name="cd_dark_mode">Tmavý režim</string>
     <string name="cd_system_mode">Systémový režim</string>
     <string name="cd_palette_item">%1$s paleta</string>
-    <string name="listen_together_choose_server">Vybrat server</string>
-    <string name="listen_together_custom_server">Vlastní server</string>
-    <string name="listen_together_use_custom_server">Použít vlastní server</string>
-    <string name="listen_together_auto_approval_joins">Automaticky schvalovat žádosti o připojení</string>
-    <string name="listen_together_auto_approval_joins_desc">Automaticky schvalovat žádosti o připojení bez ručního schvalování</string>
-    <string name="listen_together_sync_volume">Synchronizovat hlasitost s hostitelem</string>
-    <string name="listen_together_sync_volume_desc">Hlasitost hostů se bude shodovat s hlasitostí hostitele</string>
-    <string name="copy_code">Zkopírovat kód</string>
-    <string name="kick_user_desc">Odebrat tohoto uživatele z místnosti</string>
-    <string name="permanently_kick_user">Trvale zablokovat</string>
-    <string name="permanently_kick_user_desc">Žádosti o připojení tohoto uživatele budou zablokovány a jeho návrhy skryty</string>
-    <string name="transfer_ownership">Předat vlastnictví</string>
-    <string name="transfer_ownership_desc">Nastaví tohoto uživatele hostitelem místnosti</string>
-    <string name="manage_user">Spravovat uživatele</string>
-    <string name="listen_together_blocked_users">Zablokovaní uživatelé</string>
-    <string name="listen_together_blocked_users_count">%d uživatel(ů) zablokováno</string>
-    <string name="listen_together_no_blocked_users">Žádní zablokování uživatelé</string>
     <string name="unblock">Odblokovat</string>
-    <string name="user_blocked_by_host">Zablokován hostitelem</string>
     <string name="not_playing">Nehraje žádná skladba</string>
     <string name="tap_to_play">Klepněte pro otevření Blazifyu</string>
     <string name="widget_music_player">Hudební přehrávač</string>
     <string name="widget_turntable">Gramofon</string>
-    <string name="listen_together_settings_desc">Nastavit server, uživatelské jméno a další</string>
     <string name="recognize_music">Rozpoznat hudbu</string>
     <string name="youtube_url_column">Sloupec adresy YouTube (nepovinný)</string>
     <string name="ai_translation_mode">Režim překladu</string>
@@ -418,7 +342,6 @@
     <string name="ai_lyrics_translation">AI překlad textů</string>
     <string name="ai_error_translation_failed">Překlad selhal</string>
     <string name="map_csv_columns">Namapovat sloupce CSV</string>
-    <string name="together">Blaze Together</string>
     <string name="ai_error_no_lyrics">Žádné texty k překladu</string>
     <string name="ai_lyrics_translated">Texty přeloženy</string>
     <string name="column_label">Sloupec %d</string>
@@ -449,8 +372,6 @@
     <string name="crossfade_gapless_desc">Přeskočit křížové prolnutí u alb navržených pro přehrávání bez mezer</string>
     <string name="audio_offload_disabled_by_crossfade">Zakázáno z důvodu aktivního prolínání</string>
     <string name="hide_youtube_shorts">Skrýt YouTube Shorts</string>
-    <string name="listen_together_in_top_bar">Blaze Together v horní liště</string>
-    <string name="listen_together_in_top_bar_desc">Zobrazit Blaze Together v horní liště namísto navigační lišty</string>
     <string name="player_background_solid">Jednolité</string>
     <string name="prevent_duplicate_tracks_in_queue">Zabránit duplikovaným skladbám ve frontě</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Při přidávání skladby, která se již ve frontě nachází, bude přesunuta z její předchozí pozice namísto jejího opětovného přidání</string>
@@ -508,8 +429,6 @@
     <string name="from_the_community">Z komunity</string>
     <string name="enable_lrclib_desc">Komunitní databáze synchronizovaných textů</string>
     <string name="enable_kugou_desc">Získává texty z KuGou, populární čínské hudební platformy</string>
-    <string name="listen_together_auto_approval_suggestions">Automaticky schvalovat návrhy skladeb</string>
-    <string name="listen_together_auto_approval_suggestions_desc">Automaticky schvalovat a zařazovat do fronty návrhy skladeb od hostů</string>
     <string name="changelog">Seznam změn</string>
     <string name="changelog_empty">Seznam změn není k dispozici</string>
     <string name="list_bullet">•</string>
@@ -882,7 +801,6 @@
     <string name="home_enjoy_music">Užijte si hudbu 🎵</string>
     <string name="home_for_you">Pro vás</string>
     <string name="home_search_hint">Hledat skladby, interprety…</string>
-    <string name="reconnect">Znovu připojit</string>
     <string name="no_recognition_history">Žádná historie rozpoznávání</string>
     <string name="live">ŽIVĚ</string>
     <string name="update_download">Stáhnout</string>
@@ -920,11 +838,8 @@
     <string name="copy_link_hint">Odkaz na tuto skladbu v YouTube Music</string>
     <string name="add_to_library_hint">Ponechat ve vaší knihovně</string>
     <string name="remove_from_library_hint">Odebrat z vaší knihovny</string>
-    <string name="listen_together_song_hint">Přehrávat synchronně s přáteli v místnosti</string>
     <string name="error_age_restricted">Tato skladba má věkové omezení a Blazify zatím neumí přehrávat skladby s věkovým omezením.</string>
     <string name="error_job_cancelled">Video nelze přehrát. Zkuste to znovu nebo přeskočte na další skladbu.</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together_host_not_allowed">Tento server zatím Blazify nedovoluje zakládat místnosti. Stále se ale můžete připojit k místnosti, kterou vytvořil někdo jiný.</string>
     <string name="copy_details">Kopírovat podrobnosti</string>
     <string name="add_to_playlist_top">Přidávat nové skladby na začátek playlistů</string>
     <string name="add_to_playlist_top_desc">Vypněte, chcete-li je přidávat na konec</string>
@@ -1053,7 +968,6 @@
     <string name="stop_downloading_confirm">Zastavit</string>
     <string name="keep_downloading">Pokračovat ve stahování</string>
     <string name="removed_song_from_queue">Skladba „%s“ byla odebrána z fronty</string>
-    <string name="hint_together_settings">Synchronizace Blaze Together a nastavení místnosti</string>
     <string name="quick_theme_auto">Auto</string>
     <string name="quick_theme_dark">Tmavý</string>
     <string name="quick_theme_light">Světlý</string>
@@ -1065,8 +979,6 @@
     <string name="onboard_1_body">Hledejte a streamujte miliony skladeb, alb a interpretů a ukládejte si je k poslechu offline. Žádné vlastní reklamy.</string>
     <string name="onboard_2_title">Texty, které drží krok</string>
     <string name="onboard_2_body">Texty synchronizované slovo po slově z několika zdrojů, s překladem a přepisem do latinky, když si chcete zazpívat v jakémkoli jazyce.</string>
-    <string name="onboard_3_title">Poslouchejte společně a synchronně</string>
-    <string name="onboard_3_body">Sdílejte kód místnosti a pouštějte si s přáteli stejnou skladbu ve stejnou chvíli, ať jsou kdekoli.</string>
     <string name="onboard_4_title">Udělejte si ji po svém</string>
     <string name="onboard_4_body">Barvy se řídí obalem alba a přehrávač, mini přehrávač, texty i navigaci si můžete upravit s živým náhledem.</string>
     <string name="nav_bar_style">Styl navigační lišty</string>
@@ -1237,8 +1149,6 @@
     <string name="whats_new_wrapped_desc">Vaše nejoblíbenější skladby hrají jako jeden plynulý mix a každá stránka se hýbe do rytmu. Otevřete ho z karty na Domů.</string>
     <string name="whats_new_year_video_title">Váš rok <annotation type="accent">jako video</annotation></string>
     <string name="whats_new_year_video_desc">30 sekund z vaší top pětky s jejich skutečným zvukem a textem. Sdílejte ho z uvítací karty.</string>
-    <string name="whats_new_together_page_title">Nový <annotation type="accent">Blaze Together</annotation></string>
-    <string name="whats_new_together_page_desc">Hostujte nebo se připojte jedním přepínačem, vložte kód nebo odkaz a hned uvidíte, kdo poslouchá.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 dalších jazyků</annotation></string>
     <string name="whats_new_languages_desc">Každá obrazovka nově ve švédštině, finštině, norštině, tamilštině, telugštině, malajálamštině, paňdžábštině, perštině, malajštině a dalších.</string>
     <string name="whats_new_report_title">Hlášení, která <annotation type="accent">mluví sama za sebe</annotation></string>
@@ -1267,8 +1177,6 @@
     <string name="whats_new_core_equalizer_desc">Posouvejte jednotlivá pásma, vyberte předvolbu nebo importujte profil AutoEQ pro svá sluchátka.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Časovač spánku</annotation> za vás zastaví hudbu</string>
     <string name="whats_new_core_sleep_timer_desc">Klepněte v přehrávači na měsíc a vyberte minuty, nebo zastavte na konci skladby.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> hraje synchronně s přáteli</string>
-    <string name="whats_new_core_together_desc">Sdílejte kód místnosti a všichni uslyší stejnou skladbu ve stejnou chvíli.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Rozpoznejte</annotation> skladbu, která hraje kolem vás</string>
     <string name="whats_new_core_recognition_desc">Klepněte na zvukovou vlnu ve vyhledávací liště a Blazify skladbu pojmenuje.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Vaše vlastní hudba</annotation> hraje vedle streamování</string>
@@ -1280,30 +1188,7 @@
     <string name="whats_new_radio_player_desc">Nový vzhled přehrávače: obal v okénku, ručička stupnice, která sleduje skladbu, jeden knoflík pro přehrávání a pozastavení a druhý pro hlasitost.</string>
     <string name="whats_new_import_title">Přeneste playlisty z <annotation type="accent">jakékoli aplikace</annotation></string>
     <string name="whats_new_import_desc">Vložte odkaz ze Spotify, Apple Music, YouTube Music, JioSaavn, Deezer nebo Gaana. Blazify pozná aplikaci a najde každou skladbu.</string>
-    <string name="together_tagline">Poslouchejte stejnou skladbu ve stejnou chvíli jako vaši přátelé, ať jsou kdekoli.</string>
-    <string name="together_your_name">Vaše jméno</string>
-    <string name="together_name_hint">Přátelé uvidí toto jméno v místnosti</string>
-    <string name="together_start_room">Vytvořit místnost</string>
-    <string name="together_code_hint">Osmiznakový kód od hostitele</string>
     <string name="together_paste">Vložit</string>
-    <string name="together_how_title">Jak místnosti fungují</string>
-    <string name="together_how_sync_title">Vždy synchronně</string>
-    <string name="together_how_sync_desc">Všichni slyší stejnou sekundu stejné skladby. Přehrávání, pozastavení a přeskakování řídí hostitel.</string>
-    <string name="together_how_suggest_title">Skladby přidává každý</string>
-    <string name="together_how_suggest_desc">Hosté navrhují skladby z nabídky kterékoli skladby a hostitel rozhoduje, co se dostane do fronty.</string>
-    <string name="together_how_free_title">Zdarma, bez účtu</string>
-    <string name="together_how_free_desc">Stačí si zvolit jméno. Žádné přihlášení a nic se neplatí.</string>
-    <string name="together_listeners">Posluchači · %d</string>
-    <string name="together_away">Pryč</string>
-    <string name="together_manage_hint">Klepnutím na posluchače ho můžete spravovat</string>
-    <string name="together_now_playing">Právě hraje</string>
-    <string name="together_playing">Hraje</string>
-    <string name="together_paused">Pozastaveno</string>
-    <string name="together_nothing_playing">Zatím nic nehraje</string>
-    <string name="together_nothing_playing_host">Pusťte jakoukoli skladbu a uslyší ji všichni v místnosti.</string>
-    <string name="together_nothing_playing_guest">Hostitel zatím nevybral skladbu.</string>
-    <string name="together_up_next">Další: %d</string>
-    <string name="together_suggested_by">Navrhl/a %s</string>
     <string name="wrapped_msg_1_tease">Snad vás to nezklame...</string>
     <string name="wrapped_msg_1_reveal">To je **%d min**. Teprve se rozehříváte?</string>
     <string name="wrapped_msg_2_tease">Zatím jen zkoušíte vodu, co?</string>

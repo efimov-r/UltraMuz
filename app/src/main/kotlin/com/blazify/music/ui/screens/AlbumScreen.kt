@@ -75,7 +75,6 @@ import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalDownloadUtil
-import com.blazify.music.LocalListenTogetherManager
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
@@ -121,8 +120,6 @@ fun AlbumScreen(
     val haptic = LocalHapticFeedback.current
     val coroutineScope = rememberCoroutineScope()
     val playerConnection = LocalPlayerConnection.current ?: return
-    val listenTogetherManager = LocalListenTogetherManager.current
-    val isListenTogetherGuest = listenTogetherManager?.let { it.isInRoom && !it.isHost } ?: false
 
     val scope = rememberCoroutineScope()
 
@@ -329,22 +326,18 @@ fun AlbumScreen(
                             }
                         },
                         onPlay = {
-                            if (!isListenTogetherGuest) {
-                                playerConnection.service.getAutomix(playlistId)
-                                playerConnection.playQueue(
-                                    LocalAlbumRadio(albumWithSongs),
-                                )
-                            }
+                            playerConnection.service.getAutomix(playlistId)
+                            playerConnection.playQueue(
+                                LocalAlbumRadio(albumWithSongs),
+                            )
                         },
                         onShuffle = {
-                            if (!isListenTogetherGuest) {
-                                playerConnection.playQueue(
-                                    ListQueue(
-                                        title = albumWithSongs.album.title,
-                                        items = albumWithSongs.songs.shuffled().map { it.toMediaItem() },
-                                    ),
-                                )
-                            }
+                            playerConnection.playQueue(
+                                ListQueue(
+                                    title = albumWithSongs.album.title,
+                                    items = albumWithSongs.songs.shuffled().map { it.toMediaItem() },
+                                ),
+                            )
                         },
                         onMore = {
                             menuState.show {
@@ -413,15 +406,13 @@ fun AlbumScreen(
                                     onClick = {
                                         if (inSelectMode) {
                                             onCheckedChange(song.id !in selection)
-                                        } else if (!isListenTogetherGuest) {
-                                            if (song.id == mediaMetadata?.id) {
-                                                playerConnection.togglePlayPause()
-                                            } else {
-                                                playerConnection.service.getAutomix(playlistId)
-                                                playerConnection.playQueue(
-                                                    LocalAlbumRadio(albumWithSongs, startIndex = index),
-                                                )
-                                            }
+                                        } else if (song.id == mediaMetadata?.id) {
+                                            playerConnection.togglePlayPause()
+                                        } else {
+                                            playerConnection.service.getAutomix(playlistId)
+                                            playerConnection.playQueue(
+                                                LocalAlbumRadio(albumWithSongs, startIndex = index),
+                                            )
                                         }
                                     },
                                     onLongClick = {

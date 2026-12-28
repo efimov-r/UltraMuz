@@ -41,9 +41,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.Image
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.add
@@ -74,7 +71,6 @@ import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.contentColorFor
@@ -159,7 +155,6 @@ import com.blazify.music.constants.UpdateDeclinedVersionKey
 import com.blazify.music.constants.UpdateNotifiedVersionKey
 import com.blazify.music.constants.UpdateRemindedVersionKey
 import com.blazify.music.utils.UpdatePrompt
-import com.blazify.music.constants.ListenTogetherInTopBarKey
 import com.blazify.music.constants.MiniPlayerBottomSpacing
 import com.blazify.music.constants.MiniPlayerHeight
 import com.blazify.music.constants.NavigationBarAnimationSpec
@@ -277,9 +272,6 @@ class MainActivity : ComponentActivity() {
     @Inject
     lateinit var syncUtils: SyncUtils
 
-    @Inject
-    lateinit var listenTogetherManager: com.blazify.music.listentogether.ListenTogetherManager
-
     private lateinit var navController: NavHostController
     private var pendingIntent: Intent? = null
     private var latestVersionName by mutableStateOf(BuildConfig.VERSION_NAME)
@@ -318,13 +310,10 @@ class MainActivity : ComponentActivity() {
                 if (service is MusicBinder) {
                     playerConnection = PlayerConnection(this@MainActivity, service, database, lifecycleScope)
                     playerConnectionSnapshot = playerConnection
-                    listenTogetherManager.setPlayerConnection(playerConnection)
                 }
             }
 
             override fun onServiceDisconnected(name: ComponentName?) {
-                // Disconnect Listen Together manager
-                listenTogetherManager.setPlayerConnection(null)
                 playerConnection?.dispose()
                 // DO NOT null out playerConnection here - keep it for when service reconnects
                 // DO NOT update playerConnectionSnapshot - this is the key to preventing recomposition
@@ -339,7 +328,6 @@ class MainActivity : ComponentActivity() {
             Timber.tag("MainActivity").w(e, "Service was not bound when attempting to unbind in $source")
         } finally {
             isServiceBound = false
-            listenTogetherManager.setPlayerConnection(null)
             playerConnection?.dispose()
             // DO NOT null out playerConnection here - keep it for reconnection
             // DO NOT update playerConnectionSnapshot - this prevents UI recomposition
@@ -405,18 +393,12 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onStop() {
-        // Keep the service binding, PlayerConnection and Listen Together wiring alive while
-        // the Activity is backgrounded. The MusicService is a foreground service and keeps
-        // running, so the host must keep reporting playback state to the LT server; detaching
-        // the player listener here used to break LT for any host that wasn't staring at the
-        // app the whole session. Full teardown happens in onDestroy() via safeUnbindService().
+        // Keep the service binding and PlayerConnection alive while the Activity is
+        // backgrounded. Full teardown happens in onDestroy() via safeUnbindService().
         super.onStop()
     }
 
     override fun onDestroy() {
-        if (isFinishing) {
-            listenTogetherManager.disconnect()
-        }
         super.onDestroy()
         val stopServiceOnClear =
             dataStore.get(StopMusicOnTaskClearKey, false) &&
@@ -487,9 +469,6 @@ class MainActivity : ComponentActivity() {
         }
         window.decorView.layoutDirection = View.LAYOUT_DIRECTION_LTR
         WindowCompat.setDecorFitsSystemWindows(window, false)
-
-        // Initialize Listen Together manager
-        listenTogetherManager.initialize()
 
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
             val locale =
@@ -886,15 +865,7 @@ class MainActivity : ComponentActivity() {
                 val navBackStackEntry by navController.currentBackStackEntryAsState()
                 val (previousTab, setPreviousTab) = rememberSaveable { mutableStateOf("home") }
 
-                val (listenTogetherInTopBar) = rememberPreference(ListenTogetherInTopBarKey, defaultValue = true)
-                val navigationItems =
-                    remember(listenTogetherInTopBar) {
-                        if (listenTogetherInTopBar) {
-                            Screens.MainScreens.filter { it != Screens.ListenTogether }
-                        } else {
-                            Screens.MainScreens
-                        }
-                    }
+                val navigationItems = Screens.MainScreens
                 val routeIndexMap = remember(navigationItems) {
                     navigationItems.mapIndexed { i, s -> s.route to i }.toMap()
                 }
@@ -922,7 +893,6 @@ class MainActivity : ComponentActivity() {
                             Screens.Home.route,
                             Screens.Library.route,
                             Screens.Yours.route,
-                            Screens.ListenTogether.route,
                             "settings",
                         )
                     }
@@ -1093,16 +1063,12 @@ class MainActivity : ComponentActivity() {
 
                 var shouldShowTopBar by rememberSaveable { mutableStateOf(false) }
 
-                LaunchedEffect(navBackStackEntry, listenTogetherInTopBar) {
+                LaunchedEffect(navBackStackEntry) {
                     val currentRoute = navBackStackEntry?.destination?.route
-                    val isListenTogetherScreen =
-                        currentRoute == Screens.ListenTogether.route ||
-                            currentRoute == "listen_together_from_topbar"
                     // Home renders its own Blazify header inside the content
                     shouldShowTopBar = currentRoute in topLevelScreens &&
                         currentRoute != "settings" &&
-                        currentRoute != Screens.Home.route &&
-                        !(isListenTogetherScreen && listenTogetherInTopBar)
+                        currentRoute != Screens.Home.route
                 }
 
                 val coroutineScope = rememberCoroutineScope()
@@ -1146,7 +1112,6 @@ class MainActivity : ComponentActivity() {
                             Screens.Search.route -> R.string.search
                             Screens.Library.route -> R.string.filter_library
                             Screens.Yours.route -> R.string.yours
-                            Screens.ListenTogether.route -> R.string.together
                             else -> null
                         }
                     }
@@ -1167,7 +1132,6 @@ class MainActivity : ComponentActivity() {
                     LocalDownloadUtil provides downloadUtil,
                     LocalShimmerTheme provides ShimmerTheme,
                     LocalSyncUtils provides syncUtils,
-                    LocalListenTogetherManager provides listenTogetherManager,
                     LocalChangelogState provides showChangelog,
                 ) {
                     if (showChangelog.value) {
@@ -1259,26 +1223,13 @@ class MainActivity : ComponentActivity() {
                                         },
                                         actions = {
                                             // In the library, bringing a playlist over is the
-                                            // thing people come here to do; Blaze Together keeps
-                                            // its place on every other screen.
+                                            // thing people come here to do.
                                             if (currentRoute == Screens.Library.route) {
                                                 // Title inset, a gap, the account button and the bar's end padding.
                                                 LibraryImportButton(
                                                     maxWidth = topBarWidth - titleWidth - 16.dp - 16.dp - 48.dp - 4.dp,
                                                     onClick = { showSpotifyImportDialog = true },
                                                 )
-                                            } else {
-                                                TextButton(
-                                                    onClick = { navController.navigate("listen_together_from_topbar") },
-                                                ) {
-                                                    Image(
-                                                        painter = painterResource(R.drawable.blaze_logo),
-                                                        contentDescription = null,
-                                                        modifier = Modifier.size(20.dp),
-                                                    )
-                                                    Spacer(Modifier.width(6.dp))
-                                                    Text(stringResource(R.string.blaze_together))
-                                                }
                                             }
                                             IconButton(onClick = { showAccountDialog = true }) {
                                                 BadgedBox(badge = {
@@ -1881,6 +1832,5 @@ val LocalPlayerBottomSheetState = staticCompositionLocalOf<BottomSheetState?> { 
 val LocalPlayerAwareWindowInsets = compositionLocalOf<WindowInsets> { error("No WindowInsets provided") }
 val LocalDownloadUtil = staticCompositionLocalOf<DownloadUtil> { error("No DownloadUtil provided") }
 val LocalSyncUtils = staticCompositionLocalOf<SyncUtils> { error("No SyncUtils provided") }
-val LocalListenTogetherManager = staticCompositionLocalOf<com.blazify.music.listentogether.ListenTogetherManager?> { null }
 val LocalChangelogState = staticCompositionLocalOf<MutableState<Boolean>> { error("No LocalChangelogState provided") }
 val LocalIsPlayerExpanded = compositionLocalOf { false }

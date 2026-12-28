@@ -24,7 +24,6 @@ enum class DemoId {
     KEEPS_PLAYING,
     ACCOUNTS,
     PLAYER_DESIGNS,
-    TOGETHER,
     LOCAL_MUSIC,
     LOOK_AND_FEEL,
 
@@ -176,14 +175,6 @@ object WhatsNewCatalog {
                             icon = R.drawable.slow_motion_video,
                         ),
                         FeatureEntry(
-                            id = "together_page",
-                            heading = R.string.whats_new_together_page_title,
-                            description = R.string.whats_new_together_page_desc,
-                            demo = DemoId.TOGETHER,
-                            icon = R.drawable.group,
-                            kind = FeatureKind.IMPROVED,
-                        ),
-                        FeatureEntry(
                             id = "fewer_stops",
                             heading = R.string.whats_new_fewer_stops_title,
                             description = R.string.whats_new_fewer_stops_desc,
@@ -312,13 +303,6 @@ object WhatsNewCatalog {
                 description = R.string.whats_new_core_sleep_timer_desc,
                 demo = DemoId.SLEEP_TIMER,
                 icon = R.drawable.bedtime,
-            ),
-            FeatureEntry(
-                id = "together",
-                heading = R.string.whats_new_core_together_title,
-                description = R.string.whats_new_core_together_desc,
-                demo = DemoId.TOGETHER,
-                icon = R.drawable.group,
             ),
             FeatureEntry(
                 id = "recognition",

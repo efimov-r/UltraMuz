@@ -124,7 +124,6 @@ import com.blazify.innertube.models.YTItem
 import com.blazify.innertube.pages.ArtistSection
 import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalDownloadUtil
-import com.blazify.music.LocalListenTogetherManager
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
@@ -238,8 +237,6 @@ fun ArtistScreen(
     val haptic = LocalHapticFeedback.current
     val coroutineScope = rememberCoroutineScope()
     val playerConnection = LocalPlayerConnection.current ?: return
-    val listenTogetherManager = LocalListenTogetherManager.current
-    val isGuest = listenTogetherManager?.isInRoom == true && !listenTogetherManager.isHost
     val isPlaying by playerConnection.isPlaying.collectAsStateWithLifecycle()
     val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
     val artistPage = viewModel.artistPage
@@ -469,7 +466,6 @@ fun ArtistScreen(
 
         // Playing.
         val playAll: () -> Unit = playAll@{
-            if (isGuest) return@playAll
             if (showLocal) {
                 if (librarySongs.isNotEmpty()) {
                     playerConnection.playQueue(ListQueue(title = artistName, items = librarySongs.map { it.toMediaItem() }))
@@ -501,10 +497,8 @@ fun ArtistScreen(
             }
         }
         val canPlayAll =
-            !isGuest && (
-                (showLocal && librarySongs.isNotEmpty()) ||
-                    (!showLocal && (topSongs.isNotEmpty() || artistPage?.artist?.shuffleEndpoint != null))
-            )
+            (showLocal && librarySongs.isNotEmpty()) ||
+                (!showLocal && (topSongs.isNotEmpty() || artistPage?.artist?.shuffleEndpoint != null))
         // The wide Play and the small one in the bar. "Play all" by the songs always starts them.
         val onPlay: (() -> Unit)? =
             when {
@@ -513,9 +507,9 @@ fun ArtistScreen(
                 else -> playAll
             }
         val onShuffle: (() -> Unit)? =
-            if (!showLocal && !isGuest) artistPage?.artist?.shuffleEndpoint?.let { endpoint -> { playerConnection.playQueue(YouTubeQueue(endpoint)) } } else null
+            if (!showLocal) artistPage?.artist?.shuffleEndpoint?.let { endpoint -> { playerConnection.playQueue(YouTubeQueue(endpoint)) } } else null
         val onRadio: (() -> Unit)? =
-            if (!showLocal && !isGuest) artistPage?.artist?.radioEndpoint?.let { endpoint -> { playerConnection.playQueue(YouTubeQueue(endpoint)) } } else null
+            if (!showLocal) artistPage?.artist?.radioEndpoint?.let { endpoint -> { playerConnection.playQueue(YouTubeQueue(endpoint)) } } else null
         // One of their songs goes on through the rest of them: its own link says so, as in the full
         // list. The bare id would start a mix with other artists, which is still what a video gets.
         val playSong: (SongItem) -> Unit = { song ->
@@ -594,14 +588,12 @@ fun ArtistScreen(
         val openYTItem: (YTItem) -> Unit = { item ->
             when (item) {
                 is SongItem, is EpisodeItem ->
-                    if (!isGuest) {
-                        playerConnection.playQueue(
-                            YouTubeQueue(
-                                WatchEndpoint(videoId = item.id),
-                                if (item is SongItem) item.toMediaMetadata() else (item as EpisodeItem).toMediaMetadata(),
-                            ),
-                        )
-                    }
+                    playerConnection.playQueue(
+                        YouTubeQueue(
+                            WatchEndpoint(videoId = item.id),
+                            if (item is SongItem) item.toMediaMetadata() else (item as EpisodeItem).toMediaMetadata(),
+                        ),
+                    )
                 is AlbumItem -> navController.navigate("album/${item.id}")
                 is ArtistItem -> navController.navigate("artist/${item.id}")
                 is PlaylistItem -> navController.navigate("online_playlist/${item.id}")
@@ -632,7 +624,6 @@ fun ArtistScreen(
                 ArtistPageMenu(
                     topSongs = if (showLocal) librarySongs.map { it.toMediaMetadata() } else topSongs.map { it.toMediaMetadata() },
                     canDownload = !showLocal,
-                    isGuest = isGuest,
                     isPinned = isPinned,
                     canPin = !isLocalArtist && artistName.isNotEmpty(),
                     link = artistLink,
@@ -748,7 +739,7 @@ fun ArtistScreen(
                                     YouAndArtistCard(
                                         artistName = artistName,
                                         you = you,
-                                        onPlayFavourites = if (isGuest) null else playFavourites,
+                                        onPlayFavourites = playFavourites,
                                         modifier = Modifier.padding(horizontal = 16.dp).padding(top = 16.dp),
                                     )
                                 }
@@ -758,12 +749,9 @@ fun ArtistScreen(
                                     release = row.album,
                                     showPause = isReleaseInPlayer && isPlaying,
                                     onClick = { navController.navigate("album/${row.album.id}") },
-                                    onPlay =
-                                        when {
-                                            isGuest -> null
-                                            isReleaseInPlayer -> playerConnection::togglePlayPause
-                                            else -> { { playAlbum(row.album) } }
-                                        },
+                                    onPlay = {
+                                        if (isReleaseInPlayer) playerConnection.togglePlayPause() else playAlbum(row.album)
+                                    },
                                     modifier = Modifier.padding(horizontal = 16.dp).padding(top = 16.dp),
                                 )
 
@@ -796,12 +784,10 @@ fun ArtistScreen(
                                             .fillMaxWidth()
                                             .combinedClickable(
                                                 onClick = {
-                                                    if (!isGuest) {
-                                                        if (song.id == mediaMetadata?.id) {
-                                                            playerConnection.togglePlayPause()
-                                                        } else {
-                                                            playSong(song)
-                                                        }
+                                                    if (song.id == mediaMetadata?.id) {
+                                                        playerConnection.togglePlayPause()
+                                                    } else {
+                                                        playSong(song)
                                                     }
                                                 },
                                                 onLongClick = { showYTItemMenu(song) },
@@ -972,18 +958,16 @@ fun ArtistScreen(
                                             .fillMaxWidth()
                                             .combinedClickable(
                                                 onClick = {
-                                                    if (!isGuest) {
-                                                        if (song.id == mediaMetadata?.id) {
-                                                            playerConnection.togglePlayPause()
-                                                        } else {
-                                                            playerConnection.playQueue(
-                                                                ListQueue(
-                                                                    title = libraryArtist?.artist?.name ?: "Unknown Artist",
-                                                                    items = librarySongs.map { it.toMediaItem() },
-                                                                    startIndex = librarySongs.indexOfFirst { it.id == song.id }.coerceAtLeast(0),
-                                                                ),
-                                                            )
-                                                        }
+                                                    if (song.id == mediaMetadata?.id) {
+                                                        playerConnection.togglePlayPause()
+                                                    } else {
+                                                        playerConnection.playQueue(
+                                                            ListQueue(
+                                                                title = libraryArtist?.artist?.name ?: "Unknown Artist",
+                                                                items = librarySongs.map { it.toMediaItem() },
+                                                                startIndex = librarySongs.indexOfFirst { it.id == song.id }.coerceAtLeast(0),
+                                                            ),
+                                                        )
                                                     }
                                                 },
                                                 onLongClick = {
@@ -1095,19 +1079,17 @@ fun ArtistScreen(
                 contentPadding = PaddingValues(bottom = bottomPadding),
                 onClose = { searchOpen = false },
                 onPlay = { hit, shown ->
-                    if (!isGuest) {
-                        when (hit) {
-                            is ArtistSearchHit.Online -> playSong(hit.song)
-                            is ArtistSearchHit.Library -> {
-                                val library = shown.filterIsInstance<ArtistSearchHit.Library>()
-                                playerConnection.playQueue(
-                                    ListQueue(
-                                        title = artistName,
-                                        items = library.map { it.song.toMediaItem() },
-                                        startIndex = library.indexOf(hit).coerceAtLeast(0),
-                                    ),
-                                )
-                            }
+                    when (hit) {
+                        is ArtistSearchHit.Online -> playSong(hit.song)
+                        is ArtistSearchHit.Library -> {
+                            val library = shown.filterIsInstance<ArtistSearchHit.Library>()
+                            playerConnection.playQueue(
+                                ListQueue(
+                                    title = artistName,
+                                    items = library.map { it.song.toMediaItem() },
+                                    startIndex = library.indexOf(hit).coerceAtLeast(0),
+                                ),
+                            )
                         }
                     }
                 },
@@ -1613,7 +1595,6 @@ private fun ArtistAboutSheet(
 private fun ArtistPageMenu(
     topSongs: List<com.blazify.music.models.MediaMetadata>,
     canDownload: Boolean,
-    isGuest: Boolean,
     isPinned: Boolean,
     canPin: Boolean,
     link: String?,
@@ -1635,28 +1616,26 @@ private fun ArtistPageMenu(
                 Material3MenuGroup(
                     items =
                         buildList {
-                            if (!isGuest) {
-                                add(
-                                    Material3MenuItemData(
-                                        title = { Text(stringResource(R.string.artist_play_top_next)) },
-                                        icon = { Icon(painterResource(R.drawable.playlist_play), contentDescription = null) },
-                                        onClick = {
-                                            playerConnection.playNext(topSongs.map { it.toMediaItem() })
-                                            onDismiss()
-                                        },
-                                    ),
-                                )
-                                add(
-                                    Material3MenuItemData(
-                                        title = { Text(stringResource(R.string.artist_add_top_to_queue)) },
-                                        icon = { Icon(painterResource(R.drawable.queue_music), contentDescription = null) },
-                                        onClick = {
-                                            playerConnection.addToQueue(topSongs.map { it.toMediaItem() })
-                                            onDismiss()
-                                        },
-                                    ),
-                                )
-                            }
+                            add(
+                                Material3MenuItemData(
+                                    title = { Text(stringResource(R.string.artist_play_top_next)) },
+                                    icon = { Icon(painterResource(R.drawable.playlist_play), contentDescription = null) },
+                                    onClick = {
+                                        playerConnection.playNext(topSongs.map { it.toMediaItem() })
+                                        onDismiss()
+                                    },
+                                ),
+                            )
+                            add(
+                                Material3MenuItemData(
+                                    title = { Text(stringResource(R.string.artist_add_top_to_queue)) },
+                                    icon = { Icon(painterResource(R.drawable.queue_music), contentDescription = null) },
+                                    onClick = {
+                                        playerConnection.addToQueue(topSongs.map { it.toMediaItem() })
+                                        onDismiss()
+                                    },
+                                ),
+                            )
                             if (canDownload) {
                                 add(
                                     Material3MenuItemData(

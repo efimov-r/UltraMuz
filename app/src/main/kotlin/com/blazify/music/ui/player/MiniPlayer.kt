@@ -88,7 +88,6 @@ import androidx.compose.ui.unit.sp
 import androidx.media3.common.Player
 import coil3.compose.AsyncImage
 import com.blazify.music.LocalDatabase
-import com.blazify.music.LocalListenTogetherManager
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
 import com.blazify.music.constants.CropAlbumArtDefault
@@ -101,7 +100,6 @@ import com.blazify.music.constants.SwipeThumbnailKey
 import com.blazify.music.constants.ThumbnailCornerRadius
 import com.blazify.music.constants.MiniPlayerDesignKey
 import com.blazify.music.db.entities.ArtistEntity
-import com.blazify.music.listentogether.ListenTogetherManager
 import com.blazify.music.models.MediaMetadata
 import com.blazify.music.playback.PlayerConnection
 import com.blazify.music.ui.screens.settings.DarkMode
@@ -222,12 +220,7 @@ private fun NewMiniPlayer(
 
     // Swipe settings
     val swipeSensitivity by rememberPreference(SwipeSensitivityKey, 0.73f)
-    val swipeThumbnailPref by rememberPreference(SwipeThumbnailKey, true)
-
-    // Disable swipe for Listen Together guests
-    val listenTogetherManager = LocalListenTogetherManager.current
-    val isListenTogetherGuest = listenTogetherManager?.let { it.isInRoom && !it.isHost } ?: false
-    val swipeThumbnail = swipeThumbnailPref && !isListenTogetherGuest
+    val swipeThumbnail by rememberPreference(SwipeThumbnailKey, true)
 
     val layoutDirection = LocalLayoutDirection.current
     val coroutineScope = rememberCoroutineScope()
@@ -463,7 +456,6 @@ private fun NewMiniPlayer(
                     mediaMetadata = mediaMetadata,
                     primaryColor = primaryColor,
                     outlineColor = outlineColor,
-                    listenTogetherManager = listenTogetherManager,
                 )
 
                 Spacer(modifier = Modifier.width(16.dp))
@@ -508,11 +500,8 @@ private fun NewMiniPlayerPlayButton(
     mediaMetadata: MediaMetadata?,
     primaryColor: Color,
     outlineColor: Color,
-    listenTogetherManager: ListenTogetherManager?,
 ) {
     val isPlaying by playerConnection.isPlaying.collectAsState()
-    val isListenTogetherGuest = listenTogetherManager?.let { it.isInRoom && !it.isHost } ?: false
-    val isMuted by playerConnection.isMuted.collectAsStateWithLifecycle()
 
     val trackColor = outlineColor.copy(alpha = 0.2f)
     val strokeWidth = 3.dp
@@ -563,10 +552,6 @@ private fun NewMiniPlayerPlayButton(
                     .clip(CircleShape)
                     .border(1.dp, outlineColor.copy(alpha = 0.3f), CircleShape)
                     .clickable {
-                        if (isListenTogetherGuest) {
-                            playerConnection.toggleMute()
-                            return@clickable
-                        }
                         if (playbackState == Player.STATE_ENDED) {
                             playerConnection.player.seekTo(0, 0)
                             playerConnection.player.playWhenReady = true
@@ -588,10 +573,8 @@ private fun NewMiniPlayerPlayButton(
                 )
             }
 
-            // Overlay for paused state or muted (guest)
-            if (isListenTogetherGuest && isMuted ||
-                (!isListenTogetherGuest && (!isPlaying || playbackState == Player.STATE_ENDED))
-            ) {
+            // Overlay for paused state
+            if (!isPlaying || playbackState == Player.STATE_ENDED) {
                 Box(
                     modifier =
                         Modifier
@@ -601,9 +584,7 @@ private fun NewMiniPlayerPlayButton(
                 Icon(
                     painter =
                         painterResource(
-                            if (isListenTogetherGuest) {
-                                if (isMuted) R.drawable.volume_off else R.drawable.volume_up
-                            } else if (playbackState == Player.STATE_ENDED) {
+                            if (playbackState == Player.STATE_ENDED) {
                                 R.drawable.replay
                             } else {
                                 R.drawable.play
@@ -713,12 +694,7 @@ private fun LegacyMiniPlayer(
     val miniActions = rememberMiniPlayerActions(MiniPlayerDesign.FLAT)
 
     val swipeSensitivity by rememberPreference(SwipeSensitivityKey, 0.73f)
-    val swipeThumbnailPref by rememberPreference(SwipeThumbnailKey, true)
-
-    // Disable swipe for Listen Together guests
-    val listenTogetherManager = LocalListenTogetherManager.current
-    val isListenTogetherGuest = listenTogetherManager?.let { it.isInRoom && !it.isHost } ?: false
-    val swipeThumbnail = swipeThumbnailPref && !isListenTogetherGuest
+    val swipeThumbnail by rememberPreference(SwipeThumbnailKey, true)
 
     val layoutDirection = LocalLayoutDirection.current
     val coroutineScope = rememberCoroutineScope()
@@ -872,15 +848,14 @@ private fun LegacyMiniPlayer(
                 }
             }
 
-            // The flat bar's buttons, or the ones chosen for it; its own play button stays,
-            // as it also handles Blaze Together.
+            // The flat bar's buttons, or the ones chosen for it; its own play button stays.
             mediaMetadata?.let { metadata ->
                 MiniPlayerActionRow(
                     actions = miniActions,
                     mediaMetadata = metadata,
                     isOnAir = isOnAir,
-                    canSkipPrevious = canSkipPrevious && !isListenTogetherGuest,
-                    canSkipNext = canSkipNext && !isListenTogetherGuest,
+                    canSkipPrevious = canSkipPrevious,
+                    canSkipNext = canSkipNext,
                     colors =
                         MiniPlayerColors(
                             primary = primaryColor,
@@ -893,7 +868,6 @@ private fun LegacyMiniPlayer(
                         LegacyPlayPauseButton(
                             playbackState = playbackState,
                             playerConnection = playerConnection,
-                            listenTogetherManager = listenTogetherManager,
                         )
                     },
                 )
@@ -908,18 +882,11 @@ private fun LegacyMiniPlayer(
 internal fun LegacyPlayPauseButton(
     playbackState: Int,
     playerConnection: PlayerConnection,
-    listenTogetherManager: ListenTogetherManager?,
 ) {
     val isPlaying by playerConnection.isPlaying.collectAsState()
-    val isListenTogetherGuest = listenTogetherManager?.let { it.isInRoom && !it.isHost } ?: false
-    val isMuted by playerConnection.isMuted.collectAsStateWithLifecycle()
 
     IconButton(
         onClick = {
-            if (isListenTogetherGuest) {
-                playerConnection.toggleMute()
-                return@IconButton
-            }
             if (playbackState == Player.STATE_ENDED) {
                 playerConnection.player.seekTo(0, 0)
                 playerConnection.player.playWhenReady = true
@@ -932,7 +899,6 @@ internal fun LegacyPlayPauseButton(
             painter =
                 painterResource(
                     when {
-                        isListenTogetherGuest -> if (isMuted) R.drawable.volume_off else R.drawable.volume_up
                         playbackState == Player.STATE_ENDED -> R.drawable.replay
                         isPlaying -> R.drawable.pause
                         else -> R.drawable.play

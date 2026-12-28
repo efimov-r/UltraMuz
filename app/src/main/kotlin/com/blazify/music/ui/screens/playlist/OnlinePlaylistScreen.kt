@@ -85,7 +85,6 @@ import com.blazify.innertube.models.PlaylistItem
 import com.blazify.innertube.models.SongItem
 import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalDownloadUtil
-import com.blazify.music.LocalListenTogetherManager
 import com.blazify.music.LocalNavController
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.LocalPlayerConnection
@@ -527,8 +526,6 @@ private fun OnlinePlaylistHeader(
 ) {
     val navController = LocalNavController.current
     val playerConnection = LocalPlayerConnection.current ?: return
-    val listenTogetherManager = LocalListenTogetherManager.current
-    val isListenTogetherGuest = listenTogetherManager?.let { it.isInRoom && !it.isHost } ?: false
     val database = LocalDatabase.current
     val menuState = LocalMenuState.current
 
@@ -707,7 +704,7 @@ private fun OnlinePlaylistHeader(
                 }
             },
             onPlay = {
-                if (!isListenTogetherGuest && songs.isNotEmpty()) {
+                if (songs.isNotEmpty()) {
                     playerConnection.playQueue(
                         YouTubePlaylistQueue(
                             playlistId = playlist.id,
@@ -723,15 +720,13 @@ private fun OnlinePlaylistHeader(
                     null
                 } else {
                     {
-                        if (!isListenTogetherGuest) {
-                            val endpoint = playlist.shuffleEndpoint
-                            if (endpoint != null) {
-                                playerConnection.playQueue(YouTubeQueue(endpoint))
-                            } else {
-                                playerConnection.playQueue(
-                                    ListQueue(title = playlist.title, items = songs.shuffled().map { it.toMediaItem() }),
-                                )
-                            }
+                        val endpoint = playlist.shuffleEndpoint
+                        if (endpoint != null) {
+                            playerConnection.playQueue(YouTubeQueue(endpoint))
+                        } else {
+                            playerConnection.playQueue(
+                                ListQueue(title = playlist.title, items = songs.shuffled().map { it.toMediaItem() }),
+                            )
                         }
                     }
                 },

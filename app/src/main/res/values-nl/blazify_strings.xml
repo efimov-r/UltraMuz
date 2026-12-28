@@ -189,7 +189,6 @@
     <string name="add_to_queue_desc">Voeg toe aan het einde van je wachtrij</string>
     <string name="share_desc">Deel een link naar dit item</string>
     <string name="delete_desc">Dit item permanent verwijderen</string>
-    <string name="permanently_kick_user">Permanent Blokkeren</string>
     <string name="player_background_solid">Solide</string>
     <string name="restart">Herstart</string>
     <string name="restart_required">Herstart verplicht!</string>
@@ -457,7 +456,6 @@
     <string name="home_enjoy_music">Geniet van de muziek 🎵</string>
     <string name="home_for_you">Voor jou</string>
     <string name="home_search_hint">Zoek nummers, artiesten…</string>
-    <string name="reconnect">Opnieuw verbinden</string>
     <string name="no_recognition_history">Nog geen herkende nummers</string>
     <string name="live">LIVE</string>
     <string name="update_channel_name">App-updates</string>
@@ -513,7 +511,6 @@
     <string name="copy_link_hint">Een link naar dit nummer op YouTube Music</string>
     <string name="add_to_library_hint">Bewaar het in je bibliotheek</string>
     <string name="remove_from_library_hint">Haal het uit je bibliotheek</string>
-    <string name="listen_together_song_hint">Speel gelijk af met vrienden in een kamer</string>
     <string name="cache_size_warning_title">Wacht even!</string>
     <string name="cache_size_warning_message">De gekozen limiet (%1$s) is kleiner dan wat de app nu gebruikt. Als je doorgaat, kunnen sommige gecachte %2$s worden verwijderd. Toch doorgaan?</string>
     <string name="cache_size_warning_confirm">Doorgaan</string>
@@ -620,67 +617,8 @@
     <string name="widget_recognizer_channel_name">Muziekherkenning</string>
     <string name="widget_recognizer_channel_desc">Toont een melding terwijl de widget een nummer herkent</string>
     <string name="widget_recognizer_notification_text">Audio opnemen om het nummer te herkennen…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
-    <string name="listen_together_server_url">Server-URL</string>
-    <string name="listen_together_choose_server">Server kiezen</string>
-    <string name="listen_together_custom_server">Eigen server</string>
-    <string name="listen_together_use_custom_server">Eigen server gebruiken</string>
-    <string name="listen_together_username">Gebruikersnaam</string>
-    <string name="listen_together_connected">Verbonden</string>
-    <string name="listen_together_reconnecting">Opnieuw verbinden…</string>
-    <string name="listen_together_disconnected">Verbinding verbroken</string>
-    <string name="listen_together_connecting">Verbinden…</string>
-    <string name="listen_together_error">Verbindingsfout</string>
-    <string name="listen_together_host_not_allowed">Op deze server kan Blazify nog geen kamers hosten. Je kunt wel deelnemen aan een kamer die iemand anders heeft gemaakt.</string>
-    <string name="listen_together_create_room">Kamer maken</string>
-    <string name="listen_together_create_room_desc">Maak een kamer en deel de code met je vrienden</string>
-    <string name="listen_together_join_room">Kamer binnengaan</string>
-    <string name="listen_together_room_code">Kamercode</string>
-    <string name="listen_together_you_are_host">Jij bent de host</string>
-    <string name="listen_together_you_are_guest">Jij bent een gast</string>
     <string name="mute">Dempen</string>
     <string name="unmute">Dempen opheffen</string>
-    <string name="listen_together_join_requests">Deelnameverzoeken</string>
-    <string name="listen_together_view_logs">Logboek bekijken</string>
-    <string name="listen_together_view_logs_desc">Verbindingsgebeurtenissen en berichten debuggen</string>
-    <string name="listen_together_logs">Verbindingslogboek</string>
-    <string name="listen_together_no_logs">Nog geen logboek</string>
-    <string name="listen_together_auto_approval_joins">Deelnameverzoeken automatisch goedkeuren</string>
-    <string name="listen_together_auto_approval_joins_desc">Keur deelnameverzoeken automatisch goed zonder ze zelf te bekijken</string>
-    <string name="listen_together_auto_approval_suggestions">Suggesties automatisch goedkeuren</string>
-    <string name="listen_together_auto_approval_suggestions_desc">Keur nummersuggesties van gasten automatisch goed en zet ze in de wachtrij</string>
-    <string name="listen_together_sync_volume">Volume van host synchroniseren</string>
-    <string name="listen_together_sync_volume_desc">Gasten krijgen hetzelfde volume als de host</string>
-    <string name="listen_together_in_top_bar">Blaze Together in bovenbalk</string>
-    <string name="listen_together_in_top_bar_desc">Toon Blaze Together in de bovenbalk in plaats van in de navigatiebalk</string>
-    <string name="listen_together_description">Luister in realtime samen met je vrienden naar muziek. Maak een kamer om te hosten, of ga met een code een bestaande kamer binnen</string>
-    <string name="listen_together_background_disconnect_note">LET OP: als je verbonden bent maar niet in een kamer zit, verbreekt Blaze Together na 30 minuten op de achtergrond de verbinding om batterij te sparen</string>
-    <string name="listen_together_not_configured">Blaze Together is niet ingesteld. Stel de server-URL in via: Blaze Together &gt; Instellingen &gt; Server-URL</string>
-    <string name="listen_together_suggestion_received">%1$s stelde %2$s voor</string>
-    <string name="listen_together_suggestion_sent">Suggestie naar host verzonden!</string>
-    <string name="listen_together_join_request_notification">%1$s wil de kamer binnenkomen</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Meldingen over Blaze Together</string>
-    <string name="listen_together_room_created">Kamer gemaakt: %s</string>
-    <string name="listen_together_cannot_edit_username_in_room">Je kunt je gebruikersnaam niet wijzigen terwijl je in een kamer zit</string>
-    <string name="waiting_for_approval">Wachten op goedkeuring van de host…</string>
-    <string name="invalid_room_code">Ongeldige kamercode</string>
-    <string name="join_request_denied">Deelnameverzoek geweigerd</string>
-    <string name="join_existing_room">Bestaande kamer binnengaan</string>
-    <string name="room_code">Kamercode</string>
-    <string name="leave_room">Kamer verlaten</string>
-    <string name="join_room">Deelnemen</string>
-    <string name="create_room">Maken</string>
-    <string name="joining_room">Kamer %s binnengaan…</string>
-    <string name="creating_room">Kamer maken…</string>
-    <string name="connect">Verbinden</string>
-    <string name="disconnect">Verbinding verbreken</string>
-    <string name="create">Maken</string>
-    <string name="join">Deelnemen</string>
-    <string name="approve">Goedkeuren</string>
-    <string name="reject">Weigeren</string>
     <string name="clear">Wissen</string>
     <string name="copy">Kopiëren</string>
     <string name="copied_to_clipboard">Gekopieerd naar klembord</string>
@@ -688,30 +626,7 @@
     <string name="add_to_playlist_top">Nieuwe nummers bovenaan afspeellijsten toevoegen</string>
     <string name="add_to_playlist_top_desc">Zet uit om ze onderaan toe te voegen</string>
     <string name="not_set">Niet ingesteld</string>
-    <string name="hosting_room">Je host een kamer</string>
-    <string name="in_room">In kamer</string>
-    <string name="pending_requests">Openstaande verzoeken</string>
-    <string name="pending_suggestions">Openstaande suggesties</string>
-    <string name="suggest_to_host">Voorstellen aan host</string>
-    <string name="kick_user">Verwijderen</string>
-    <string name="host_label">Host</string>
-    <string name="you_label">Jij</string>
-    <string name="connected_users">Verbonden gebruikers</string>
-    <string name="enter_username">Voer een gebruikersnaam in</string>
-    <string name="listen_together_settings_desc">Server, gebruikersnaam en meer instellen</string>
-    <string name="error_username_empty">Een gebruikersnaam is verplicht</string>
-    <string name="resync">Opnieuw synchroniseren</string>
-    <string name="copy_code">Code kopiëren</string>
-    <string name="kick_user_desc">Deze persoon uit de sessie verwijderen</string>
-    <string name="permanently_kick_user_desc">Deelnameverzoeken van deze persoon blokkeren en diens suggesties verbergen</string>
-    <string name="transfer_ownership">Host overdragen</string>
-    <string name="transfer_ownership_desc">Maak deze persoon host van de kamer</string>
-    <string name="manage_user">Gebruiker beheren</string>
-    <string name="listen_together_blocked_users">Geblokkeerde gebruikers</string>
-    <string name="listen_together_blocked_users_count">%d gebruiker(s) geblokkeerd</string>
-    <string name="listen_together_no_blocked_users">Geen geblokkeerde gebruikers</string>
     <string name="unblock">Deblokkeren</string>
-    <string name="user_blocked_by_host">Geblokkeerd door host</string>
     <string name="ai_lyrics_translation">AI-vertaling van songteksten</string>
     <string name="ai_translating_lyrics">Songtekst vertalen…</string>
     <string name="ai_lyrics_translated">Songtekst vertaald</string>
@@ -1039,7 +954,6 @@
     <string name="stop_downloading_confirm">Stoppen</string>
     <string name="keep_downloading">Doorgaan met downloaden</string>
     <string name="removed_song_from_queue">\"%s\" uit de wachtrij verwijderd</string>
-    <string name="hint_together_settings">Synchronisatie en kamerinstellingen van Blaze Together</string>
     <string name="quick_theme_auto">Auto</string>
     <string name="quick_theme_dark">Donker</string>
     <string name="quick_theme_light">Licht</string>
@@ -1051,8 +965,6 @@
     <string name="onboard_1_body">Zoek en stream miljoenen nummers, albums en artiesten, en bewaar ze om offline te luisteren. Zonder eigen advertenties.</string>
     <string name="onboard_2_title">Songteksten die bijblijven</string>
     <string name="onboard_2_body">Woord voor woord gesynchroniseerde songteksten uit meerdere bronnen, met vertaling en romanisering als je in elke taal wilt meezingen.</string>
-    <string name="onboard_3_title">Samen luisteren, synchroon</string>
-    <string name="onboard_3_body">Deel een kamercode en speel hetzelfde nummer op hetzelfde moment af met vrienden, waar ze ook zijn.</string>
     <string name="onboard_4_title">Maak het helemaal van jou</string>
     <string name="onboard_4_body">Kleuren volgen je albumhoes, en je kunt de speler, minispeler, songtekst en navigatie aanpassen, met een live voorbeeld terwijl je bezig bent.</string>
     <string name="nav_bar_style">Stijl van navigatiebalk</string>
@@ -1219,8 +1131,6 @@
     <string name="whats_new_wrapped_desc">Je topnummers spelen als één vloeiende mix en elke pagina beweegt op de beat. Open het via de kaart op Thuis.</string>
     <string name="whats_new_year_video_title">Jouw jaar <annotation type="accent">als video</annotation></string>
     <string name="whats_new_year_video_desc">30 seconden van je top vijf met hun echte geluid en tekst. Deel het via de begroetingskaart.</string>
-    <string name="whats_new_together_page_title">Een nieuw <annotation type="accent">Blaze Together</annotation></string>
-    <string name="whats_new_together_page_desc">Host of doe mee met één schakelaar, plak een code of link en zie in één oogopslag wie er luistert.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 nieuwe talen</annotation></string>
     <string name="whats_new_languages_desc">Elk scherm nu in het Zweeds, Fins, Noors, Tamil, Telugu, Malayalam, Punjabi, Perzisch, Maleis en meer.</string>
     <string name="whats_new_report_title">Meldingen die <annotation type="accent">zichzelf uitleggen</annotation></string>
@@ -1249,8 +1159,6 @@
     <string name="whats_new_core_equalizer_desc">Sleep elke band, kies een voorinstelling of importeer een AutoEQ-profiel voor je koptelefoon.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Slaaptimer</annotation> stopt de muziek voor je</string>
     <string name="whats_new_core_sleep_timer_desc">Tik op de maan in de speler en kies de minuten, of stop aan het eind van het nummer.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> speelt synchroon met vrienden</string>
-    <string name="whats_new_core_together_desc">Deel een kamercode en iedereen hoort hetzelfde nummer op hetzelfde moment.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Herken</annotation> het nummer dat om je heen speelt</string>
     <string name="whats_new_core_recognition_desc">Tik op de geluidsgolf in de zoekbalk en Blazify noemt het nummer.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Je eigen muziek</annotation> speelt naast streaming</string>
@@ -1262,30 +1170,7 @@
     <string name="whats_new_radio_player_desc">Een nieuw spelerontwerp: de hoes in het venster, een afstemnaald die het nummer volgt, één knop voor afspelen en pauzeren en één voor het volume.</string>
     <string name="whats_new_import_title">Haal afspeellijsten uit <annotation type="accent">elke app</annotation></string>
     <string name="whats_new_import_desc">Plak een link uit Spotify, Apple Music, YouTube Music, JioSaavn, Deezer of Gaana. Blazify herkent de app en vindt elk nummer.</string>
-    <string name="together_tagline">Hoor hetzelfde nummer op hetzelfde moment als je vrienden, waar ze ook zijn.</string>
-    <string name="together_your_name">Je naam</string>
-    <string name="together_name_hint">Vrienden zien deze naam in de kamer</string>
-    <string name="together_start_room">Kamer maken</string>
-    <string name="together_code_hint">Code van 8 letters van de host</string>
     <string name="together_paste">Plakken</string>
-    <string name="together_how_title">Zo werken kamers</string>
-    <string name="together_how_sync_title">Altijd gelijk</string>
-    <string name="together_how_sync_desc">Iedereen hoort dezelfde seconde van hetzelfde nummer. Afspelen, pauzeren en overslaan volgen de host.</string>
-    <string name="together_how_suggest_title">Iedereen voegt nummers toe</string>
-    <string name="together_how_suggest_desc">Gasten stellen nummers voor via het menu van elk nummer, en de host kiest wat in de wachtrij komt.</string>
-    <string name="together_how_free_title">Gratis, geen account</string>
-    <string name="together_how_free_desc">Kies gewoon een naam. Niet inloggen en niets betalen.</string>
-    <string name="together_listeners">Luisteraars · %d</string>
-    <string name="together_away">Afwezig</string>
-    <string name="together_manage_hint">Tik op een luisteraar om die te beheren</string>
-    <string name="together_now_playing">Speelt nu</string>
-    <string name="together_playing">Speelt</string>
-    <string name="together_paused">Gepauzeerd</string>
-    <string name="together_nothing_playing">Er speelt nog niets</string>
-    <string name="together_nothing_playing_host">Speel een nummer af en iedereen in de kamer hoort het.</string>
-    <string name="together_nothing_playing_guest">De host heeft nog geen nummer gekozen.</string>
-    <string name="together_up_next">%d hierna</string>
-    <string name="together_suggested_by">Voorgesteld door %s</string>
     <string name="wrapped_msg_1_tease">Ik hoop echt dat je niet teleurgesteld bent...</string>
     <string name="wrapped_msg_1_reveal">Dat is **%d minuten**. Nog aan het opwarmen?</string>
     <string name="wrapped_msg_2_tease">Even voorzichtig het water testen, hè?</string>

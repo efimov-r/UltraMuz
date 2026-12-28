@@ -153,7 +153,6 @@ import coil3.request.ImageRequest
 import coil3.request.allowHardware
 import coil3.toBitmap
 import com.blazify.music.LocalDatabase
-import com.blazify.music.LocalListenTogetherManager
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
 import com.blazify.music.constants.CropAlbumArtDefault
@@ -197,7 +196,6 @@ import com.blazify.music.lyrics.lyricsTextLooksSynced
 import com.blazify.music.extensions.metadata
 import com.blazify.music.extensions.togglePlayPause
 import com.blazify.music.extensions.toggleRepeatMode
-import com.blazify.music.listentogether.RoomRole
 import com.blazify.music.models.MediaMetadata
 import com.blazify.music.ui.component.BottomSheet
 import com.blazify.music.ui.component.BlazeSleepTimerDialog
@@ -416,15 +414,10 @@ fun BottomSheetPlayer(
     val repeatMode by playerConnection.repeatMode.collectAsStateWithLifecycle()
     val canSkipPrevious by playerConnection.canSkipPrevious.collectAsStateWithLifecycle()
     val canSkipNext by playerConnection.canSkipNext.collectAsStateWithLifecycle()
-    val isMuted by playerConnection.isMuted.collectAsStateWithLifecycle()
 
     val sliderStyle by rememberEnumPreference(SliderStyleKey, SliderStyle.SLIM)
     val squigglySlider by rememberPreference(SquigglySliderKey, defaultValue = false)
 
-    // Listen Together state (reactive)
-    val listenTogetherManager = LocalListenTogetherManager.current
-    val listenTogetherRoleState = listenTogetherManager?.role?.collectAsStateWithLifecycle(initialValue = RoomRole.NONE)
-    val isListenTogetherGuest = listenTogetherRoleState?.value == RoomRole.GUEST
     val playerSeeker = rememberPlayerSeeker(playerConnection)
     val isRtlLayout = LocalLayoutDirection.current == LayoutDirection.Rtl
 
@@ -697,8 +690,7 @@ fun BottomSheetPlayer(
             currentId != previousMediaId &&
             previousMediaId != null &&
             playbackState == Player.STATE_ENDED &&
-            repeatMode == Player.REPEAT_MODE_ONE &&
-            !isListenTogetherGuest) {
+            repeatMode == Player.REPEAT_MODE_ONE) {
             playerConnection.player.setRepeatMode(Player.REPEAT_MODE_ALL)
         }
 
@@ -825,16 +817,11 @@ fun BottomSheetPlayer(
                 }
             }
         },
-        onDismiss =
-            if (!isListenTogetherGuest) {
-                {
-                    playerConnection.service.clearAutomix()
-                    playerConnection.player.stop()
-                    playerConnection.player.clearMediaItems()
-                }
-            } else {
-                null
-            },
+        onDismiss = {
+            playerConnection.service.clearAutomix()
+            playerConnection.player.stop()
+            playerConnection.player.clearMediaItems()
+        },
         collapsedContent = {
             MiniPlayer(
                 positionState = positionState,
@@ -852,15 +839,12 @@ fun BottomSheetPlayer(
                         position = sliderPosition ?: position,
                         duration = if (duration == C.TIME_UNSET) 0L else duration,
                         onSeek = {
-                            if (!isListenTogetherGuest) {
-                                playerConnection.player.seekTo(it)
-                                position = it
-                                sliderPosition = null
-                            }
+                            playerConnection.player.seekTo(it)
+                            position = it
+                            sliderPosition = null
                         },
                         colors = seekColors,
                         contentColor = onBackgroundColor,
-                        enabled = !isListenTogetherGuest,
                         modifier = seekModifier,
                     )
                 }
@@ -910,20 +894,15 @@ fun BottomSheetPlayer(
                         value = (sliderPosition ?: position).toFloat(),
                         valueRange = 0f..(if (duration == C.TIME_UNSET) 0f else duration.toFloat()),
                         onValueChange = {
-                            if (!isListenTogetherGuest) {
-                                sliderPosition = it.toLong()
-                            }
+                            sliderPosition = it.toLong()
                         },
                         onValueChangeFinished = {
-                            if (!isListenTogetherGuest) {
-                                sliderPosition?.let {
-                                    playerConnection.player.seekTo(it)
-                                    position = it
-                                }
-                                sliderPosition = null
+                            sliderPosition?.let {
+                                playerConnection.player.seekTo(it)
+                                position = it
                             }
+                            sliderPosition = null
                         },
-                        enabled = !isListenTogetherGuest,
                         thumb = { Spacer(modifier = Modifier.size(0.dp)) },
                         track = { sliderState ->
                             PlayerSliderTrack(
@@ -948,7 +927,7 @@ fun BottomSheetPlayer(
                     if (total > 0) ((sliderPosition ?: position).toFloat() / total).coerceIn(0f, 1f) else 0f
                 }
             }
-        val radioCanSeek = !isListenTogetherGuest && !isLive
+        val radioCanSeek = !isLive
         val radioScrub: (Float) -> Unit = { f ->
             if (duration > 0) sliderPosition = (f * duration).toLong()
         }
@@ -960,21 +939,15 @@ fun BottomSheetPlayer(
             }
             sliderPosition = null
         }
-        // The Radio's left knob is its power switch: the same as the play button, for everyone
-        // but a Listen Together guest, whose play button mutes instead.
-        val radioPlayPause: (() -> Unit)? =
-            if (isListenTogetherGuest) {
-                null
+        // The Radio's left knob is its power switch: the same as the play button.
+        val radioPlayPause: () -> Unit = {
+            if (playbackState == STATE_ENDED) {
+                playerConnection.player.seekTo(0, 0)
+                playerConnection.player.playWhenReady = true
             } else {
-                {
-                    if (playbackState == STATE_ENDED) {
-                        playerConnection.player.seekTo(0, 0)
-                        playerConnection.player.playWhenReady = true
-                    } else {
-                        playerConnection.togglePlayPause()
-                    }
-                }
+                playerConnection.togglePlayPause()
             }
+        }
 
         val controlsContent: @Composable ColumnScope.(MediaMetadata) -> Unit = { mediaMetadata ->
             val playPauseRoundness by animateDpAsState(
@@ -1364,9 +1337,7 @@ fun BottomSheetPlayer(
                                     Modifier
                                         .size(32.dp)
                                         .padding(4.dp)
-                                        .align(Alignment.Center)
-                                        .alpha(if (isListenTogetherGuest) 0.5f else 1f),
-                                enabled = !isListenTogetherGuest,
+                                        .align(Alignment.Center),
                                 onClick = {
                                     playerConnection.player.shuffleModeEnabled = !shuffleModeEnabled
                                 },
@@ -1376,13 +1347,12 @@ fun BottomSheetPlayer(
                         Box(modifier = Modifier.weight(1f)) {
                             ResizableIconButton(
                                 icon = R.drawable.skip_previous,
-                                enabled = canSkipPrevious && !isListenTogetherGuest,
+                                enabled = canSkipPrevious,
                                 color = TextBackgroundColor,
                                 modifier =
                                     Modifier
                                         .size(32.dp)
-                                        .align(Alignment.Center)
-                                        .alpha(if (isListenTogetherGuest) 0.5f else 1f),
+                                        .align(Alignment.Center),
                                 onClick = playerConnection::seekToPrevious,
                             )
                         }
@@ -1396,10 +1366,6 @@ fun BottomSheetPlayer(
                                     .clip(RoundedCornerShape(playPauseRoundness))
                                     .background(playButtonColor)
                                     .clickable {
-                                        if (isListenTogetherGuest) {
-                                            playerConnection.toggleMute()
-                                            return@clickable
-                                        }
                                         if (playbackState == STATE_ENDED) {
                                             playerConnection.player.seekTo(0, 0)
                                             playerConnection.player.playWhenReady = true
@@ -1412,11 +1378,7 @@ fun BottomSheetPlayer(
                             Image(
                                 painter =
                                     painterResource(
-                                        if (isListenTogetherGuest) {
-                                            if (isMuted) R.drawable.volume_off else R.drawable.volume_up
-                                        } else if (playbackState ==
-                                            STATE_ENDED
-                                        ) {
+                                        if (playbackState == STATE_ENDED) {
                                             R.drawable.replay
                                         } else if (isPlaying) {
                                             R.drawable.pause
@@ -1438,13 +1400,12 @@ fun BottomSheetPlayer(
                         Box(modifier = Modifier.weight(1f)) {
                             ResizableIconButton(
                                 icon = R.drawable.skip_next,
-                                enabled = canSkipNext && !isListenTogetherGuest,
+                                enabled = canSkipNext,
                                 color = TextBackgroundColor,
                                 modifier =
                                     Modifier
                                         .size(32.dp)
-                                        .align(Alignment.Center)
-                                        .alpha(if (isListenTogetherGuest) 0.5f else 1f),
+                                        .align(Alignment.Center),
                                 onClick = playerConnection::seekToNext,
                             )
                         }
@@ -1463,9 +1424,7 @@ fun BottomSheetPlayer(
                                     Modifier
                                         .size(32.dp)
                                         .padding(4.dp)
-                                        .align(Alignment.Center)
-                                        .alpha(if (isListenTogetherGuest) 0.5f else 1f),
-                                enabled = !isListenTogetherGuest,
+                                        .align(Alignment.Center),
                                 onClick = {
                                     playerConnection.player.toggleRepeatMode()
                                 },
@@ -1487,7 +1446,6 @@ fun BottomSheetPlayer(
                     isFullScreen = isFullScreen,
                     isLive = isLive,
                     isRtlLayout = isRtlLayout,
-                    isListenTogetherGuest = isListenTogetherGuest,
                     isPlaying = isPlaying,
                     position = position,
                     sliderPosition = sliderPosition,
@@ -1641,7 +1599,6 @@ fun BottomSheetPlayer(
                         playerConnection = playerConnection,
                         playerSeeker = playerSeeker,
                         isRtlLayout = isRtlLayout,
-                        isListenTogetherGuest = isListenTogetherGuest,
                         textColor = TextBackgroundColor,
                         bottomPadding = bottomPadding,
                         controlsContent = controlsContent,
@@ -1701,7 +1658,7 @@ fun BottomSheetPlayer(
                         onToggleShuffle = {
                             playerConnection.player.shuffleModeEnabled = !playerConnection.player.shuffleModeEnabled
                         },
-                        seeker = if (isListenTogetherGuest) null else playerSeeker,
+                        seeker = playerSeeker,
                         rtl = isRtlLayout,
                         modifier =
                             Modifier
@@ -1755,7 +1712,7 @@ fun BottomSheetPlayer(
                             VinylTurntable(
                                 thumbnailUrl = mediaMetadata?.thumbnailUrl,
                                 isPlaying = isPlaying,
-                                onTurn = if (isListenTogetherGuest) null else { forward -> playerSeeker.seek(forward) },
+                                onTurn = { forward -> playerSeeker.seek(forward) },
                                 modifier = Modifier.fillMaxSize().padding(horizontal = PlayerHorizontalPadding),
                                 fallbackBrush = Brush.linearGradient(
                                     listOf(MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.tertiary),
@@ -1819,7 +1776,7 @@ fun BottomSheetPlayer(
                             modifier = Modifier
                                 .weight(1f)
                                 .fillMaxWidth()
-                                .doubleTapToSeek(playerSeeker, isRtlLayout, enabled = !isListenTogetherGuest),
+                                .doubleTapToSeek(playerSeeker, isRtlLayout),
                         ) {
                             CassetteTape(
                                 isPlaying = isPlaying,
@@ -1889,7 +1846,7 @@ fun BottomSheetPlayer(
                             modifier = Modifier
                                 .weight(1f)
                                 .fillMaxWidth()
-                                .doubleTapToSeek(playerSeeker, isRtlLayout, enabled = !isListenTogetherGuest),
+                                .doubleTapToSeek(playerSeeker, isRtlLayout),
                         ) {
                             RadioDial(
                                 isPlaying = isPlaying,
@@ -1944,7 +1901,6 @@ fun BottomSheetPlayer(
                                         sliderPositionProvider = sliderPositionProvider,
                                         modifier = Modifier.nestedScroll(state.preUpPostDownNestedScrollConnection),
                                         isPlayerExpanded = isExpandedProvider,
-                                        isListenTogetherGuest = isListenTogetherGuest,
                                     )
                                 }
                             }
@@ -2067,7 +2023,6 @@ fun BottomSheetPlayer(
                         active = sleepTimerEnabled,
                         tint = TextBackgroundColor,
                         activeTint = BlazeThemeColor,
-                        enabled = !isListenTogetherGuest,
                         modifier = Modifier.weight(1f),
                         onClick = { showSleepTimerDialog = true },
                     )
@@ -2096,7 +2051,6 @@ fun BottomSheetPlayer(
                     lyricsOpen = showInlineLyrics,
                     sleepTimerEnabled = sleepTimerEnabled,
                     sleepTimerTimeLeft = sleepTimerTimeLeft,
-                    sleepEnabled = !isListenTogetherGuest,
                     accent = MaterialTheme.colorScheme.primary,
                     onLyrics = { showInlineLyrics = !showInlineLyrics },
                     onQueue = { queueSheetState.expandSoft() },
@@ -2325,7 +2279,6 @@ private fun BoxScope.LandscapePlayer(
     isFullScreen: Boolean,
     isLive: Boolean,
     isRtlLayout: Boolean,
-    isListenTogetherGuest: Boolean,
     isPlaying: Boolean,
     position: Long,
     sliderPosition: Long?,
@@ -2339,7 +2292,7 @@ private fun BoxScope.LandscapePlayer(
     radioProgress: () -> Float,
     onRadioScrub: ((Float) -> Unit)?,
     onRadioSeek: ((Float) -> Unit)?,
-    onRadioPlayPause: (() -> Unit)?,
+    onRadioPlayPause: () -> Unit,
     onShowLyrics: () -> Unit,
     onToggleLyrics: () -> Unit,
     onSleepTimer: () -> Unit,
@@ -2360,7 +2313,7 @@ private fun BoxScope.LandscapePlayer(
                     thumbnailUrl = mediaMetadata?.thumbnailUrl,
                     modifier = Modifier
                         .fillMaxSize()
-                        .doubleTapToSeek(playerSeeker, isRtlLayout, enabled = !isListenTogetherGuest),
+                        .doubleTapToSeek(playerSeeker, isRtlLayout),
                     horizontal = true,
                 )
             }
@@ -2427,12 +2380,7 @@ private fun BoxScope.LandscapePlayer(
                                             ringStrokeDp = 7f,
                                             artPaddingDp = 18f,
                                             thumbColor = MaterialTheme.colorScheme.primary,
-                                            onDoubleTapArt =
-                                                if (isListenTogetherGuest) {
-                                                    null
-                                                } else {
-                                                    { forward: Boolean -> playerSeeker.seek(forward) }
-                                                },
+                                            onDoubleTapArt = { forward -> playerSeeker.seek(forward) },
                                             rtl = isRtlLayout,
                                             topLabel = {
                                                 if (isLive) {
@@ -2475,12 +2423,7 @@ private fun BoxScope.LandscapePlayer(
                                         VinylTurntable(
                                             thumbnailUrl = mediaMetadata?.thumbnailUrl,
                                             isPlaying = isPlaying,
-                                            onTurn =
-                                                if (isListenTogetherGuest) {
-                                                    null
-                                                } else {
-                                                    { forward -> playerSeeker.seek(forward) }
-                                                },
+                                            onTurn = { forward -> playerSeeker.seek(forward) },
                                             modifier = Modifier.fillMaxHeight().aspectRatio(1f),
                                             fallbackBrush = Brush.linearGradient(
                                                 listOf(
@@ -2499,11 +2442,7 @@ private fun BoxScope.LandscapePlayer(
                                         modifier = Modifier
                                             .fillMaxSize()
                                             .padding(horizontal = 16.dp)
-                                            .doubleTapToSeek(
-                                                playerSeeker,
-                                                isRtlLayout,
-                                                enabled = !isListenTogetherGuest,
-                                            ),
+                                            .doubleTapToSeek(playerSeeker, isRtlLayout),
                                     ) {
                                         CassetteTape(
                                             isPlaying = isPlaying,
@@ -2522,11 +2461,7 @@ private fun BoxScope.LandscapePlayer(
                                         modifier = Modifier
                                             .fillMaxSize()
                                             .padding(16.dp)
-                                            .doubleTapToSeek(
-                                                playerSeeker,
-                                                isRtlLayout,
-                                                enabled = !isListenTogetherGuest,
-                                            ),
+                                            .doubleTapToSeek(playerSeeker, isRtlLayout),
                                     ) {
                                         RadioDial(
                                             isPlaying = isPlaying,
@@ -2550,7 +2485,6 @@ private fun BoxScope.LandscapePlayer(
                                         modifier = Modifier.animateContentSize(),
                                         isPlayerExpanded = isExpandedProvider,
                                         isLandscape = true,
-                                        isListenTogetherGuest = isListenTogetherGuest,
                                     )
                             }
                         }
@@ -2580,7 +2514,6 @@ private fun BoxScope.LandscapePlayer(
                                 lyricsOpen = showInlineLyrics,
                                 sleepTimerEnabled = sleepTimerEnabled,
                                 sleepTimerTimeLeft = sleepTimerTimeLeft,
-                                sleepEnabled = !isListenTogetherGuest,
                                 accent = MaterialTheme.colorScheme.primary,
                                 onLyrics = { onToggleLyrics() },
                                 onQueue = { queueSheetState.expandSoft() },
@@ -2613,7 +2546,6 @@ private fun BoxScope.LandscapePlayer(
                                     active = sleepTimerEnabled,
                                     tint = textBackgroundColor,
                                     activeTint = BlazeThemeColor,
-                                    enabled = !isListenTogetherGuest,
                                     modifier = Modifier.weight(1f),
                                     onClick = { onSleepTimer() },
                                 )
@@ -3077,7 +3009,6 @@ private fun FullArtPortrait(
     playerConnection: PlayerConnection,
     playerSeeker: PlayerSeeker,
     isRtlLayout: Boolean,
-    isListenTogetherGuest: Boolean,
     textColor: Color,
     bottomPadding: Dp,
     controlsContent: @Composable ColumnScope.(MediaMetadata) -> Unit,
@@ -3087,7 +3018,7 @@ private fun FullArtPortrait(
             Modifier
                 .fillMaxSize()
                 .animateContentSize()
-                .doubleTapToSeek(playerSeeker, isRtlLayout, enabled = !isListenTogetherGuest),
+                .doubleTapToSeek(playerSeeker, isRtlLayout),
     ) {
         FullArtBackground(thumbnailUrl = mediaMetadata?.thumbnailUrl, modifier = Modifier.fillMaxSize())
         SeekMessage(playerSeeker, Modifier.align(Alignment.Center))
@@ -3440,7 +3371,6 @@ private fun RetroBottomRow(
     lyricsOpen: Boolean,
     sleepTimerEnabled: Boolean,
     sleepTimerTimeLeft: Long,
-    sleepEnabled: Boolean,
     accent: Color,
     onLyrics: () -> Unit,
     onQueue: () -> Unit,
@@ -3474,7 +3404,6 @@ private fun RetroBottomRow(
             active = sleepTimerEnabled,
             tint = RetroCream,
             activeTint = accent,
-            enabled = sleepEnabled,
             modifier = key,
             onClick = onSleep,
         )

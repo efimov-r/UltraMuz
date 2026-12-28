@@ -12,7 +12,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.rememberTextMeasurer
 import com.blazify.music.R
 
-// Sample accounts, like the sample listeners in onboarding.
+// Sample accounts.
 private val NAMES = listOf("Alex", "Maya")
 private val HANDLES = listOf("@alexplays", "@mayamusic")
 

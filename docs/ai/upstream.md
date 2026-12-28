@@ -127,7 +127,7 @@ git merge upstream/main
 Сайт автора и ссылки на него удалены тогда же ([decisions.md](decisions.md)):
 
 - `docs/` (кроме `docs/ai/`), `website-i18n/`, `site_i18n.py` и `publish_backup.py` оставить удалёнными. Новые страницы сайта приходят без конфликта: после слияния проверить, что в `docs/` лежит только `ai/`.
-- Ссылки на плейлист, приглашения и QR-код в `MainActivity.kt`, `PlayerMenu.kt`, `PlaylistMenu.kt`, `PlaylistScreenMenus.kt`, `LocalPlaylistScreen.kt`, `ListenTogetherScreen.kt` и manifest не возвращать.
+- Ссылки на плейлист, приглашения и QR-код в `MainActivity.kt`, `PlayerMenu.kt`, `PlaylistMenu.kt`, `PlaylistScreenMenus.kt`, `LocalPlaylistScreen.kt` и manifest не возвращать.
 
 Google Cast и flavor `gms` удалены тогда же ([decisions.md](decisions.md)):
 
@@ -147,5 +147,13 @@ Google Cast и flavor `gms` удалены тогда же ([decisions.md](decis
 - `Spatializer.kt`, `SpatialAudioProcessor.kt`, `SpatialSoundDemo.kt`, `SpatializerTest.kt` и иконки `spatial_*.xml`, `headphones_small.xml` оставить удалёнными. Иконку вернуть, если автор начал использовать её в другом месте.
 - В `MusicService.kt`, `PlayerMenu.kt`, `PlayerSettings.kt`, `BugReport.kt` и файлах «Что нового» не возвращать всё со `spatial` в имени. `Virtualizer` и `eq_virtualizer` — это эквалайзер, их правки брать.
 - После слияния искать `spatial` по `app/src` без учёта регистра: остаться должен только `baseline-prof.txt`.
+
+Blaze Together удалён 2026-12-29 ([decisions.md](decisions.md)):
+
+- Пакет `listentogether/` с тестами, `ListenTogetherScreen.kt`, `ListenTogetherSettings.kt`, `ListenTogetherViewModel.kt`, `TogetherDemo.kt`, `proto/` и `app/generate_proto.sh` оставить удалёнными. Новый файл там приходит без конфликта: после слияния проверить, что этих папок нет.
+- В коде автора `if (!isListenTogetherGuest) { … }` и `if (!isGuest) { … }` раскрыть: оставить содержимое без проверки. Ветки для гостя, `toggleMute()` и параметр `isListenTogetherGuest` отбросить. Наш код сдвинут на отступ влево, поэтому помогает `git merge -Xignore-space-change upstream/main`.
+- В `app/build.gradle.kts` не возвращать `generateProto` и `protobuf-kotlin-lite`, а `protobuf-javalite` оставить ([gotchas.md](gotchas.md)).
+- Новые строки автора про комнаты (`listen_together_*`, `together_*`) не брать, кроме `together_paste`.
+- После слияния искать `listentogether`, `listen_together` и `isGuest` по `app/src` без учёта регистра: остаться должен только `baseline-prof.txt`.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

@@ -33,8 +33,8 @@ internal class SampleSong(
 )
 
 /**
- * Made-up songs for the demos. Like the sample listeners in onboarding, these are example
- * content, not app text, so they are not translated.
+ * Made-up songs for the demos. These are example content, not app text, so they are not
+ * translated.
  */
 internal val SAMPLE_SONGS =
     listOf(

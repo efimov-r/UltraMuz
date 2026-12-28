@@ -6,7 +6,7 @@
 
 - **Язык и сборка:** Kotlin 2.3.21, AGP 9.2.1, KSP 2.3.6, Gradle 9.4.1, JDK 21 (нужен локально).
 - **Android:** compileSdk 37, targetSdk 36, minSdk 29 (в остальных модулях 26); `applicationId` — `io.github.efimov_r.ultramuz` (debug: `.debug`), `namespace` и пакеты — `com.blazify.music`, их не переименовываем.
-- **Библиотеки:** Compose 1.11.2, Material 3, Media3 1.10.1, Room 2.8.4, Hilt 2.59.2, Ktor 3.5.0 на OkHttp, Coil 3, DataStore, protobuf-javalite, Timber.
+- **Библиотеки:** Compose 1.11.2, Material 3, Media3 1.10.1, Room 2.8.4, Hilt 2.59.2, Ktor 3.5.0 на OkHttp, Coil 3, DataStore, Timber.
 - **Тесты:** JUnit 4, Robolectric.
 
 Версии — в `gradle/libs.versions.toml`, источник правды там.
@@ -45,7 +45,6 @@ Flavors: `foss` (по умолчанию) и `izzy` (F-Droid и IzzyOnDroid, б�
 - `innertube/` — клиент внутреннего API YouTube Music
 - `betterlyrics/`, `kugou/`, `lrclib/`, `paxsenix/` — источники текстов песен
 - `lastfm/`, `shazamkit/` — скробблинг и распознавание
-- `proto/` — протокол совместного прослушивания Blaze Together
 - `docs/ai/` — память этого проекта; сайт upstream из `docs/` удалён
 - `scripts/` — служебные скрипты автора, в форке не запускаем
 - `fastlane/` — описания и changelog для магазинов

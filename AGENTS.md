@@ -14,6 +14,7 @@
 ## Сборка, запуск, тесты
 
 ```
+gradlew.bat :app:assembleFossRelease -x lintVitalFossRelease
 gradlew.bat :app:assembleFossDebug
 gradlew.bat :app:compileFossDebugKotlin
 gradlew.bat :app:testFossDebugUnitTest
@@ -22,15 +23,17 @@ gradlew.bat :innertube:testDebugUnitTest
 gradlew.bat :betterlyrics:testDebugUnitTest
 ```
 
-`:app:assembleFossDebug` и `:app:testFossDebugUnitTest` проверены 2026-12-25: первая сборка вместе с тестами — около 16 минут. Команды `:innertube` и `:betterlyrics` ещё не запускались. Путь к Android SDK — в `local.properties` (не в git), в каждой рабочей папке свой.
+`:app:assembleFossDebug` и `:app:testFossDebugUnitTest` проверены 2026-12-25: первая сборка вместе с тестами — около 16 минут. `:betterlyrics:testDebugUnitTest` проверена 2026-12-28, `:innertube` ещё не запускалась. Путь к Android SDK — в `local.properties` (не в git), в каждой рабочей папке свой.
 
 Из `main` собирается UltraMuz, он ставится рядом с Blazify. Ветки от `upstream/main` собираются как Blazify, с id автора.
 
 **Сборка ветки задачи для проверки на телефоне** — release с debug-подписью, своим именем и id, чтобы стояла рядом с основным приложением. Код не менять, всё задают переменные окружения (Git Bash):
 
 ```
-BLAZIFY_APPLICATION_ID=com.blazify.music.deb BLAZIFY_APP_NAME="Blazify deb" ./gradlew.bat :app:assembleFossRelease
+BLAZIFY_APPLICATION_ID=com.blazify.music.deb BLAZIFY_APP_NAME="Blazify deb" ./gradlew.bat :app:assembleFossRelease -x lintVitalFossRelease
 ```
+
+Первая команда списка собирает так же UltraMuz из `main`. `-x lintVitalFossRelease` пропускает lint, чтобы сборка для телефона шла быстрее; сборку для релиза делать без этого ключа. Что ещё замедляет сборку — [docs/ai/decisions.md](docs/ai/decisions.md), 2026-12-28.
 
 APK — `app/build/outputs/apk/foss/release/app-foss-release.apk`. Debug-ключом подписывается, пока нет `app/keystore/release.keystore`.
 

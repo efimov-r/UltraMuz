@@ -457,6 +457,12 @@ ksp {
     arg("room.schemaLocation", "$projectDir/schemas")
 }
 
+// The mapping only makes crashes inside Compose easier to read, and writing it takes up to a
+// minute of every release build.
+composeCompiler {
+    includeComposeMappingFile.set(false)
+}
+
 tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
     compilerOptions {
         freeCompilerArgs.addAll(

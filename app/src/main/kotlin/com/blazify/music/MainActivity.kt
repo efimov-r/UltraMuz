@@ -85,6 +85,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.MutableState
+import androidx.compose.runtime.State
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.collectAsState
@@ -114,6 +115,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.util.fastAny
 import androidx.compose.ui.window.Dialog
@@ -1055,14 +1058,27 @@ class MainActivity : ComponentActivity() {
                 val playerReady by playerReadyState
                 val activePlayerConnection = if (playerReady) playerConnection else null
 
+                // Leaves together with the mini player, on the same spring. Taken away only once the
+                // player was gone, it went in a single frame, and a page scrolled to its end jumped
+                // down by the height of the player.
+                val miniPlayerRoom =
+                    animateDpAsState(
+                        targetValue =
+                            if (playerBottomSheetState.isDismissedOrDismissing) {
+                                0.dp
+                            } else {
+                                MiniPlayerHeight + (if (useNewMiniPlayerDesign) MiniPlayerBottomSpacing else 0.dp)
+                            },
+                        label = "miniPlayerRoom",
+                    )
+
                 val playerAwareWindowInsets =
                     remember(
                         bottomInset,
                         shouldShowNavigationBar,
-                        playerBottomSheetState.isDismissed,
                         showRail,
                         navPadding,
-                        useNewMiniPlayerDesign,
+                        miniPlayerRoom,
                     ) {
                         // Has to match the player sheet's collapsedBound exactly,
                         // or the last row of every list ends up under the mini
@@ -1074,13 +1090,10 @@ class MainActivity : ComponentActivity() {
                         if (shouldShowNavigationBar && !showRail) {
                             bottom += navPadding
                         }
-                        if (!playerBottomSheetState.isDismissed) {
-                            bottom += MiniPlayerHeight
-                            if (useNewMiniPlayerDesign) bottom += MiniPlayerBottomSpacing
-                        }
                         windowsInsets
                             .only(WindowInsetsSides.Horizontal + WindowInsetsSides.Top)
                             .add(WindowInsets(top = AppBarHeight, bottom = bottom))
+                            .add(BottomRoomInsets(miniPlayerRoom))
                     }
                 appBarScrollBehavior(
                     canScroll = {
@@ -2071,3 +2084,26 @@ val LocalSyncUtils = staticCompositionLocalOf<SyncUtils> { error("No SyncUtils p
 val LocalListenTogetherManager = staticCompositionLocalOf<com.blazify.music.listentogether.ListenTogetherManager?> { null }
 val LocalChangelogState = staticCompositionLocalOf<MutableState<Boolean>> { error("No LocalChangelogState provided") }
 val LocalIsPlayerExpanded = compositionLocalOf { false }
+
+/**
+ * Room at the bottom that changes while an animation runs. It is read when a page is laid out, so
+ * each frame only moves the page; as a plain size it would be a new set of insets every frame, and
+ * every page reading them would be composed again.
+ */
+private class BottomRoomInsets(
+    private val room: State<Dp>,
+) : WindowInsets {
+    override fun getLeft(
+        density: Density,
+        layoutDirection: LayoutDirection,
+    ): Int = 0
+
+    override fun getTop(density: Density): Int = 0
+
+    override fun getRight(
+        density: Density,
+        layoutDirection: LayoutDirection,
+    ): Int = 0
+
+    override fun getBottom(density: Density): Int = with(density) { room.value.roundToPx() }
+}

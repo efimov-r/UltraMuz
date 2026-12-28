@@ -60,4 +60,3 @@ Blazify 採用 GNU General Public License v3.0 授權。其串流核心建立在
 Blazify 與 YouTube、Google LLC 或其任何關係企業均無關聯，亦未獲得其資助、授權或背書。
 
 原始碼、版本發布與問題回報：https://github.com/rajendra7169/blazify
-網站：https://rajendra7169.github.io/blazify/

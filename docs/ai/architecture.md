@@ -162,7 +162,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 ## Blaze Together (совместное прослушивание)
 
-WebSocket и protobuf (`proto/listentogether.proto`; Java-код создаёт задача `generateProto` в `app/src/main/java`, он в `.gitignore`). Серверы — в `ListenTogetherServers.kt`: свой сервер автора (по умолчанию) и общий сервер сообщества Metrolist, где создавать комнаты могут только разрешённые клиенты.
+WebSocket и protobuf (`proto/listentogether.proto`; Java-код создаёт задача `generateProto` в `app/src/main/java`, он в `.gitignore`). Серверы — в `ListenTogetherServers.kt`: свой сервер автора (по умолчанию) и общий сервер сообщества Metrolist, где создавать комнаты могут только разрешённые клиенты. В комнату зовут только по коду, ссылок и QR-кода в UltraMuz нет ([decisions.md](decisions.md)).
 
 ## Внешние сервисы
 
@@ -175,7 +175,7 @@ WebSocket и protobuf (`proto/listentogether.proto`; Java-код создаёт 
 | история и статус | Last.fm, ListenBrainz, Discord |
 | звук | AutoEQ (данные с GitHub) |
 | распознавание | Shazam |
-| обновления | GitHub Releases upstream, запасной адрес — сайт автора |
+| обновления | GitHub Releases форка |
 
 ## Сборка
 
@@ -209,15 +209,13 @@ Gradle: heap 4 ГБ, параллельная сборка, configuration cache;
 - Changelog в приложении — `app/src/main/assets/changelog.json` и релизы репозитория с GitHub. У автора файл собирает `scripts/bundle_changelog.py`, у нас он пуст ([decisions.md](decisions.md)).
 - Карточки «What's new» — новый `WhatsNewRelease` сверху списка в `WhatsNewCatalog.kt` и строки к нему; версия — это версия Blazify, в `main` её сравнивают с `BLAZIFY_VERSION`, а не с `versionName` ([decisions.md](decisions.md)).
 
-## Сайт и скрипты
+## Скрипты
 
-`docs/` — сайт на 16 языках. Руками правятся английские страницы, остальные создаёт `scripts/site_i18n.py` из `website-i18n/*.json`.
+Оба — автора, в форке их не запускаем. Сайт и его скрипты удалены ([decisions.md](decisions.md)).
 
 | Скрипт | Что делает |
 |---|---|
-| `site_i18n.py` | `extract`, `build`, `missing` — переводы сайта и sitemap |
 | `bundle_changelog.py` | обновляет `changelog.json` |
-| `publish_backup.py` | копирует релиз на GitLab и Codeberg; рассчитан на машину и токены автора |
 | `sync_player_configs.py` | сливает таблицу плееров из Metrolist; работает по расписанию на GitLab автора |
 
 ## Тесты

@@ -1099,13 +1099,6 @@
     <string name="artist_unblocked">%1$s 的歌曲可以再次出現了</string>
     <string name="blocked_artists">已封鎖的藝人</string>
     <string name="blocked_artists_desc">你選擇不想聽到的藝人</string>
-    <string name="share_playlist">分享播放清單</string>
-    <string name="share_playlist_ways">連結或可用相機掃描的條碼</string>
-    <string name="share_playlist_hint">任何有 Blazify 的人都能開啟並保存這個播放清單。歌曲資訊直接包含在連結中，不會經過任何網站。</string>
-    <string name="shared_playlist_title">要保存這個播放清單嗎？</string>
-    <string name="shared_playlist_kept">已保存 %2$d 首中的 %1$d 首歌曲</string>
-    <string name="shared_playlist_failed">無法保存這個播放清單</string>
-    <string name="share_playlist_trimmed">一個連結最多只能放 %1$d 首歌曲，所以最後 %2$d 首沒有包含在內。</string>
     <string name="blocked_artists_empty">沒有已封鎖的藝人。在藝人或歌曲的選單中選擇「封鎖」即可封鎖。</string>
     <string name="about_open_source">以 GPL-3.0 授權的免費開放原始碼軟體</string>
     <string name="player_design_video">影片封面</string>
@@ -1114,9 +1107,6 @@
     <string name="video_on_mobile_switch">使用行動數據時播放影片</string>
     <string name="video_on_mobile_switch_desc">適用於影片封面播放器。影片比封面圖片耗用多得多的數據</string>
     <string name="local_music_reason">原因：%1$s</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="other">有人與你分享了 %1$s，共 %2$d 首歌曲。</item>
-    </plurals>
     <string name="sync_lyrics_title">同步歌詞</string>
     <string name="sync_lyrics_menu_desc">隨著歌曲播放輕觸，為每一行設定時間</string>
     <string name="sync_lyrics_hint">在每一行開始時輕觸</string>
@@ -1292,14 +1282,10 @@
     <string name="together_name_hint">朋友會在房間中看到這個名稱</string>
     <string name="together_start_room">建立房間</string>
     <string name="together_code_hint">主持人提供的 8 字元代碼</string>
-    <string name="together_host_hint">由您選擇音樂。您會取得可分享的代碼、連結和 QR 碼。</string>
-    <string name="together_join_hint">向主持人索取代碼，或開啟對方傳來的邀請連結。</string>
     <string name="together_paste">貼上</string>
     <string name="together_how_title">房間如何運作</string>
     <string name="together_how_sync_title">永遠同步</string>
     <string name="together_how_sync_desc">所有人聽到的都是同一首歌的同一秒。播放、暫停和跳過都跟隨主持人。</string>
-    <string name="together_how_invite_title">隨心邀請</string>
-    <string name="together_how_invite_desc">分享代碼、連結或 QR 碼。主持人可逐一讓訪客加入，也可在設定中讓所有人自動加入。</string>
     <string name="together_how_suggest_title">人人都能加歌</string>
     <string name="together_how_suggest_desc">訪客可從任何歌曲的選單推薦歌曲，由主持人決定哪些加入播放佇列。</string>
     <string name="together_how_free_title">免費，不需帳號</string>
@@ -1315,11 +1301,6 @@
     <string name="together_nothing_playing_guest">主持人尚未選歌。</string>
     <string name="together_up_next">接下來 %d 首</string>
     <string name="together_suggested_by">%s 推薦</string>
-    <string name="together_share_invite">分享</string>
-    <string name="together_invite_text">來 Blazify 和我一起聽。房間 %1$s：%2$s</string>
-    <string name="together_qr">QR 碼</string>
-    <string name="together_scan_to_join">掃描加入</string>
-    <string name="together_scan_desc">將手機相機對準此代碼即可開啟邀請。</string>
     <string name="wrapped_msg_1_tease">真心希望你不會失望……</string>
     <string name="wrapped_msg_1_reveal">總共 **%d 分鐘**。還在暖身嗎？</string>
     <string name="wrapped_msg_2_tease">先試試水溫，對吧？</string>

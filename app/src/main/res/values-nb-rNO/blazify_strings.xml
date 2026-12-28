@@ -680,14 +680,10 @@
     <string name="together_name_hint">Vennene dine ser dette navnet i rommet</string>
     <string name="together_start_room">Start et rom</string>
     <string name="together_code_hint">Kode på 8 bokstaver fra verten</string>
-    <string name="together_host_hint">Du velger musikken. Du får en kode, en lenke og en QR-kode som du kan dele.</string>
-    <string name="together_join_hint">Be verten om koden, eller åpne invitasjonslenken du fikk.</string>
     <string name="together_paste">Lim inn</string>
     <string name="together_how_title">Slik fungerer rom</string>
     <string name="together_how_sync_title">Alltid i takt</string>
     <string name="together_how_sync_desc">Alle hører det samme sekundet av den samme sangen. Avspilling, pause og hopp følger verten.</string>
-    <string name="together_how_invite_title">Inviter som du vil</string>
-    <string name="together_how_invite_desc">Del koden, en lenke eller en QR-kode. Verten slipper inn hver gjest, eller slipper inn alle automatisk via innstillingene.</string>
     <string name="together_how_suggest_title">Alle legger til sanger</string>
     <string name="together_how_suggest_desc">Gjester foreslår sanger fra hvilken som helst sangmeny, og verten velger hva som havner i køen.</string>
     <string name="together_how_free_title">Gratis, uten konto</string>
@@ -703,11 +699,6 @@
     <string name="together_nothing_playing_guest">Verten har ikke valgt en sang ennå.</string>
     <string name="together_up_next">%d står for tur</string>
     <string name="together_suggested_by">Foreslått av %s</string>
-    <string name="together_share_invite">Del</string>
-    <string name="together_invite_text">Lytt sammen med meg på Blazify. Rom %1$s: %2$s</string>
-    <string name="together_qr">QR-kode</string>
-    <string name="together_scan_to_join">Skann for å bli med</string>
-    <string name="together_scan_desc">Rett et mobilkamera mot denne koden for å åpne invitasjonen.</string>
     <string name="unblock">Opphev blokkering</string>
     <string name="user_blocked_by_host">Blokkert av verten</string>
     <string name="ai_lyrics_translation">KI-oversettelse av sangtekster</string>
@@ -878,13 +869,6 @@
     <string name="artist_unblocked">%1$s kan dukke opp igjen</string>
     <string name="blocked_artists">Blokkerte artister</string>
     <string name="blocked_artists_desc">Artister du har bedt om ikke å høre</string>
-    <string name="share_playlist">Del spilleliste</string>
-    <string name="share_playlist_ways">En lenke eller en firkant du kan rette et kamera mot</string>
-    <string name="share_playlist_hint">Alle med Blazify kan åpne denne og beholde spillelisten. Sangene ligger i selve lenken, ikke på et nettsted.</string>
-    <string name="shared_playlist_title">Beholde denne spillelisten?</string>
-    <string name="shared_playlist_kept">Beholdt %1$d av %2$d sanger</string>
-    <string name="shared_playlist_failed">Kunne ikke beholde den spillelisten</string>
-    <string name="share_playlist_trimmed">En lenke har plass til %1$d sanger, så de siste %2$d er utelatt.</string>
     <string name="blocked_artists_empty">Ingen blokkerte artister. Velg Blokker i menyen til en artist eller sang for å blokkere en.</string>
     <string name="save_data_on_mobile">Spar data på mobilnett</string>
     <string name="save_data_on_mobile_desc">Når Lydkvalitet står på Automatisk, strømmes det med 128 kbps på mobildata. Slå av for full kvalitet overalt</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d mappe</item>
         <item quantity="other">%1$d mapper</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, én sang, delt med deg.</item>
-        <item quantity="other">%1$s, %2$d sanger, delt med deg.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">%1$d konto til</item>

@@ -676,14 +676,10 @@
     <string name="together_name_hint">Makikita ng mga kaibigan ang pangalang ito sa room</string>
     <string name="together_start_room">Magsimula ng room</string>
     <string name="together_code_hint">8-letrang code mula sa host</string>
-    <string name="together_host_hint">Ikaw ang pipili ng musika. Makakakuha ka ng code, link at QR code na maibabahagi.</string>
-    <string name="together_join_hint">Hingin sa host ang code niya, o buksan ang invite link na ipinadala niya.</string>
     <string name="together_paste">I-paste</string>
     <string name="together_how_title">Paano gumagana ang mga room</string>
     <string name="together_how_sync_title">Laging sabay</string>
     <string name="together_how_sync_desc">Naririnig ng lahat ang parehong segundo ng parehong kanta. Sumusunod sa host ang play, pause at skip.</string>
-    <string name="together_how_invite_title">Mag-imbita sa paraang gusto mo</string>
-    <string name="together_how_invite_desc">Ibahagi ang code, isang link o isang QR code. Isa-isang pinapapasok ng host ang mga bisita, o awtomatikong pinapapasok ang lahat mula sa mga setting.</string>
     <string name="together_how_suggest_title">Lahat ay nakakapagdagdag ng kanta</string>
     <string name="together_how_suggest_desc">Nagmumungkahi ang mga bisita ng kanta mula sa anumang menu ng kanta, at ang host ang pumipili kung ano ang papasok sa pila.</string>
     <string name="together_how_free_title">Libre, walang account</string>
@@ -699,11 +695,6 @@
     <string name="together_nothing_playing_guest">Hindi pa pumipili ng kanta ang host.</string>
     <string name="together_up_next">%d susunod</string>
     <string name="together_suggested_by">Mungkahi ni %s</string>
-    <string name="together_share_invite">Ibahagi</string>
-    <string name="together_invite_text">Makinig kasama ko sa Blazify. Room %1$s: %2$s</string>
-    <string name="together_qr">QR code</string>
-    <string name="together_scan_to_join">I-scan para sumali</string>
-    <string name="together_scan_desc">Itutok ang camera ng telepono sa code na ito para buksan ang imbitasyon.</string>
     <string name="unblock">I-unblock</string>
     <string name="user_blocked_by_host">Na-block ng host</string>
     <string name="ai_lyrics_translation">AI na pagsasalin ng liriko</string>
@@ -874,13 +865,6 @@
     <string name="artist_unblocked">Puwede nang lumabas ulit si %1$s</string>
     <string name="blocked_artists">Mga naka-block na artista</string>
     <string name="blocked_artists_desc">Mga artistang hiniling mong huwag marinig</string>
-    <string name="share_playlist">Ibahagi ang playlist</string>
-    <string name="share_playlist_ways">Isang link o parisukat na tututukan ng camera</string>
-    <string name="share_playlist_hint">Mabubuksan ito ng sinumang may Blazify at maitatabi ang playlist. Nasa link mismo ang mga kanta, hindi dumadaan sa anumang website.</string>
-    <string name="shared_playlist_title">Itabi ang playlist na ito?</string>
-    <string name="shared_playlist_kept">Naitabi ang %1$d ng %2$d kanta</string>
-    <string name="shared_playlist_failed">Hindi maitabi ang playlist na iyon</string>
-    <string name="share_playlist_trimmed">%1$d kanta lang ang kasya sa isang link, kaya hindi kasama ang huling %2$d.</string>
     <string name="blocked_artists_empty">Walang naka-block na artista. Piliin ang I-block sa menu ng artista o kanta para mag-block.</string>
     <string name="save_data_on_mobile">Magtipid ng data sa mobile network</string>
     <string name="save_data_on_mobile_desc">Kapag Awtomatiko ang Kalidad ng tunog, mag-stream sa 128 kbps sa mobile data. I-off para sa buong kalidad saanman</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d folder</item>
         <item quantity="other">%1$d folder</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, isang kanta, ibinahagi sa iyo.</item>
-        <item quantity="other">%1$s, %2$d kanta, ibinahagi sa iyo.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">%1$d pang account</item>

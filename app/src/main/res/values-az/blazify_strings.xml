@@ -680,14 +680,10 @@
     <string name="together_name_hint">Dostlarınız otaqda bu adı görür</string>
     <string name="together_start_room">Otaq başlat</string>
     <string name="together_code_hint">Aparıcıdan alınan 8 hərfli kod</string>
-    <string name="together_host_hint">Musiqini siz seçirsiniz. Paylaşmaq üçün kod, link və QR kod alırsınız.</string>
-    <string name="together_join_hint">Aparıcıdan kodu istəyin və ya göndərdiyi dəvət linkini açın.</string>
     <string name="together_paste">Yapışdır</string>
     <string name="together_how_title">Otaqlar necə işləyir</string>
     <string name="together_how_sync_title">Həmişə sinxron</string>
     <string name="together_how_sync_desc">Hamı eyni mahnının eyni saniyəsini eşidir. Oxutma, fasilə və keçidlər aparıcıya uyğun olur.</string>
-    <string name="together_how_invite_title">İstədiyiniz kimi dəvət edin</string>
-    <string name="together_how_invite_desc">Kodu, linki və ya QR kodu paylaşın. Aparıcı hər qonağı özü qəbul edir və ya ayarlardan hamını avtomatik qəbul edir.</string>
     <string name="together_how_suggest_title">Hamı mahnı əlavə edir</string>
     <string name="together_how_suggest_desc">Qonaqlar istənilən mahnı menyusundan mahnı təklif edir, aparıcı isə növbəyə nəyin düşəcəyini seçir.</string>
     <string name="together_how_free_title">Pulsuz, hesabsız</string>
@@ -703,11 +699,6 @@
     <string name="together_nothing_playing_guest">Aparıcı hələ mahnı seçməyib.</string>
     <string name="together_up_next">Növbədə %d</string>
     <string name="together_suggested_by">%s təklif edib</string>
-    <string name="together_share_invite">Paylaş</string>
-    <string name="together_invite_text">Mənimlə Blazify-da dinlə. Otaq %1$s: %2$s</string>
-    <string name="together_qr">QR kod</string>
-    <string name="together_scan_to_join">Qoşulmaq üçün skan edin</string>
-    <string name="together_scan_desc">Dəvəti açmaq üçün telefon kamerasını bu koda tutun.</string>
     <string name="unblock">Blokdan çıxar</string>
     <string name="user_blocked_by_host">Aparıcı tərəfindən bloklanıb</string>
     <string name="ai_lyrics_translation">Mahnı sözlərinin süni intellektlə tərcüməsi</string>
@@ -878,13 +869,6 @@
     <string name="artist_unblocked">%1$s yenidən çıxa bilər</string>
     <string name="blocked_artists">Bloklanmış sənətçilər</string>
     <string name="blocked_artists_desc">Eşitmək istəmədiyiniz sənətçilər</string>
-    <string name="share_playlist">Pleylisti paylaş</string>
-    <string name="share_playlist_ways">Link və ya kamera ilə skan ediləcək kvadrat</string>
-    <string name="share_playlist_hint">Blazify olan hər kəs bunu açıb pleylisti saxlaya bilər. Mahnılar heç bir veb saytdan deyil, linkin özündə ötürülür.</string>
-    <string name="shared_playlist_title">Bu pleylist saxlanılsın?</string>
-    <string name="shared_playlist_kept">%2$d mahnıdan %1$d saxlanıldı</string>
-    <string name="shared_playlist_failed">Bu pleylisti saxlamaq mümkün olmadı</string>
-    <string name="share_playlist_trimmed">Bir link %1$d mahnı tutur, ona görə son %2$d mahnı daxil edilmədi.</string>
     <string name="blocked_artists_empty">Bloklanmış sənətçi yoxdur. Bloklamaq üçün sənətçinin və ya mahnının menyusunda Blokla seçin.</string>
     <string name="save_data_on_mobile">Mobil şəbəkədə trafikə qənaət et</string>
     <string name="save_data_on_mobile_desc">Audio keyfiyyəti Avtomatik olanda mobil internetdə 128 kbps ilə yayımla. Hər yerdə tam keyfiyyət üçün söndürün</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d qovluq</item>
         <item quantity="other">%1$d qovluq</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, bir mahnı, sizinlə paylaşıldı.</item>
-        <item quantity="other">%1$s, %2$d mahnı, sizinlə paylaşıldı.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">Daha %1$d hesab</item>

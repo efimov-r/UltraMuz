@@ -939,13 +939,6 @@
     <string name="artist_unblocked">%1$s อาจปรากฏขึ้นอีกครั้ง</string>
     <string name="blocked_artists">ศิลปินที่บล็อก</string>
     <string name="blocked_artists_desc">ศิลปินที่คุณไม่ต้องการฟัง</string>
-    <string name="share_playlist">แชร์เพลย์ลิสต์</string>
-    <string name="share_playlist_ways">ลิงก์ หรือคิวอาร์โค้ดให้สแกนด้วยกล้อง</string>
-    <string name="share_playlist_hint">ใครก็ตามที่มี Blazify เปิดและเก็บเพลย์ลิสต์นี้ได้ รายชื่อเพลงอยู่ในลิงก์โดยตรง ไม่ผ่านเว็บไซต์ใด ๆ</string>
-    <string name="shared_playlist_title">เก็บเพลย์ลิสต์นี้ไหม?</string>
-    <string name="shared_playlist_kept">เก็บแล้ว %1$d จาก %2$d เพลง</string>
-    <string name="shared_playlist_failed">ไม่สามารถเก็บเพลย์ลิสต์นั้นได้</string>
-    <string name="share_playlist_trimmed">ลิงก์หนึ่งเก็บได้ %1$d เพลง จึงไม่ได้ใส่ %2$d เพลงสุดท้าย</string>
     <string name="blocked_artists_empty">ไม่มีศิลปินที่บล็อก เลือก \"บล็อก\" ในเมนูของศิลปินหรือเพลงเพื่อบล็อก</string>
     <string name="save_data_on_mobile">ประหยัดดาต้าบนเครือข่ายมือถือ</string>
     <string name="save_data_on_mobile_desc">เมื่อตั้งคุณภาพเสียงเป็นอัตโนมัติ จะสตรีมที่ 128 kbps เมื่อใช้ดาต้ามือถือ ปิดเพื่อใช้คุณภาพเต็มทุกที่</string>
@@ -1120,9 +1113,6 @@
     <string name="cast">แคสต์</string>
     <string name="beta_updates">รับอัปเดตเบต้า</string>
     <string name="beta_updates_desc">ลองเวอร์ชันใหม่ก่อนใคร เวอร์ชันเบต้าอาจมีข้อผิดพลาด ปิดตัวเลือกนี้เพื่อรออัปเดตเวอร์ชันเสถียรถัดไป</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="other">%1$s จำนวน %2$d เพลง ถูกแชร์ให้คุณ</item>
-    </plurals>
     <string name="sync_lyrics_title">ซิงค์เนื้อเพลง</string>
     <string name="sync_lyrics_menu_desc">แตะตามขณะเพลงเล่นเพื่อกำหนดเวลาให้แต่ละบรรทัด</string>
     <string name="sync_lyrics_hint">แตะเมื่อแต่ละบรรทัดเริ่มขึ้น</string>
@@ -1292,14 +1282,10 @@
     <string name="together_name_hint">เพื่อนจะเห็นชื่อนี้ในห้อง</string>
     <string name="together_start_room">สร้างห้อง</string>
     <string name="together_code_hint">รหัส 8 ตัวอักษรจากโฮสต์</string>
-    <string name="together_host_hint">คุณเป็นคนเลือกเพลง และจะได้รหัส ลิงก์ และโค้ด QR ไว้แชร์</string>
-    <string name="together_join_hint">ขอรหัสจากโฮสต์ หรือเปิดลิงก์เชิญที่โฮสต์ส่งมา</string>
     <string name="together_paste">วาง</string>
     <string name="together_how_title">ห้องทำงานอย่างไร</string>
     <string name="together_how_sync_title">ตรงกันเสมอ</string>
     <string name="together_how_sync_desc">ทุกคนได้ยินวินาทีเดียวกันของเพลงเดียวกัน การเล่น หยุดชั่วคราว และข้ามเพลงเป็นไปตามโฮสต์</string>
-    <string name="together_how_invite_title">เชิญแบบที่คุณชอบ</string>
-    <string name="together_how_invite_desc">แชร์รหัส ลิงก์ หรือโค้ด QR โฮสต์อนุญาตให้ผู้เข้าร่วมเข้าทีละคน หรือให้ทุกคนเข้าได้อัตโนมัติจากการตั้งค่า</string>
     <string name="together_how_suggest_title">ทุกคนเพิ่มเพลงได้</string>
     <string name="together_how_suggest_desc">ผู้เข้าร่วมแนะนำเพลงได้จากเมนูของทุกเพลง และโฮสต์เป็นคนเลือกว่าเพลงไหนจะเข้าคิว</string>
     <string name="together_how_free_title">ฟรี ไม่ต้องมีบัญชี</string>
@@ -1315,11 +1301,6 @@
     <string name="together_nothing_playing_guest">โฮสต์ยังไม่ได้เลือกเพลง</string>
     <string name="together_up_next">ถัดไปอีก %d เพลง</string>
     <string name="together_suggested_by">แนะนำโดย %s</string>
-    <string name="together_share_invite">แชร์</string>
-    <string name="together_invite_text">มาฟังเพลงกับฉันบน Blazify ห้อง %1$s: %2$s</string>
-    <string name="together_qr">โค้ด QR</string>
-    <string name="together_scan_to_join">สแกนเพื่อเข้าร่วม</string>
-    <string name="together_scan_desc">หันกล้องโทรศัพท์มาที่โค้ดนี้เพื่อเปิดคำเชิญ</string>
     <string name="wrapped_msg_1_tease">หวังว่าคุณจะไม่ผิดหวังนะ...</string>
     <string name="wrapped_msg_1_reveal">**%d นาที** เพิ่งวอร์มอัปอยู่เหรอ?</string>
     <string name="wrapped_msg_2_tease">ขอหยั่งเชิงดูก่อนสินะ?</string>

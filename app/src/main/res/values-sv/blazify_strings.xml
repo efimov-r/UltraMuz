@@ -684,14 +684,10 @@
     <string name="together_name_hint">Vännerna ser det här namnet i rummet</string>
     <string name="together_start_room">Starta ett rum</string>
     <string name="together_code_hint">Kod på 8 bokstäver från värden</string>
-    <string name="together_host_hint">Du väljer musiken. Du får en kod, en länk och en QR-kod att dela.</string>
-    <string name="together_join_hint">Be värden om koden, eller öppna inbjudningslänken som värden skickade.</string>
     <string name="together_paste">Klistra in</string>
     <string name="together_how_title">Så fungerar rum</string>
     <string name="together_how_sync_title">Alltid i takt</string>
     <string name="together_how_sync_desc">Alla hör samma sekund av samma låt. Spela, pausa och hopp följer värden.</string>
-    <string name="together_how_invite_title">Bjud in som du vill</string>
-    <string name="together_how_invite_desc">Dela koden, en länk eller en QR-kod. Värden släpper in varje gäst, eller släpper in alla automatiskt via inställningarna.</string>
     <string name="together_how_suggest_title">Alla lägger till låtar</string>
     <string name="together_how_suggest_desc">Gäster föreslår låtar från vilken låtmeny som helst, och värden väljer vad som hamnar i kön.</string>
     <string name="together_how_free_title">Gratis, inget konto</string>
@@ -707,11 +703,6 @@
     <string name="together_nothing_playing_guest">Värden har inte valt någon låt än.</string>
     <string name="together_up_next">%d på tur</string>
     <string name="together_suggested_by">Föreslagen av %s</string>
-    <string name="together_share_invite">Dela</string>
-    <string name="together_invite_text">Lyssna med mig på Blazify. Rum %1$s: %2$s</string>
-    <string name="together_qr">QR-kod</string>
-    <string name="together_scan_to_join">Skanna för att gå med</string>
-    <string name="together_scan_desc">Rikta en mobilkamera mot koden för att öppna inbjudan.</string>
     <string name="unblock">Avblockera</string>
     <string name="user_blocked_by_host">Blockerad av värden</string>
     <string name="ai_lyrics_translation">AI-översättning av låttext</string>
@@ -882,13 +873,6 @@
     <string name="artist_unblocked">%1$s kan dyka upp igen</string>
     <string name="blocked_artists">Blockerade artister</string>
     <string name="blocked_artists_desc">Artister som du bett att slippa höra</string>
-    <string name="share_playlist">Dela spellista</string>
-    <string name="share_playlist_ways">En länk eller en ruta att rikta en kamera mot</string>
-    <string name="share_playlist_hint">Alla som har Blazify kan öppna detta och behålla spellistan. Låtarna följer med i själva länken, inte via någon webbplats.</string>
-    <string name="shared_playlist_title">Behålla den här spellistan?</string>
-    <string name="shared_playlist_kept">Behöll %1$d av %2$d låtar</string>
-    <string name="shared_playlist_failed">Kunde inte behålla spellistan</string>
-    <string name="share_playlist_trimmed">En länk rymmer %1$d låtar, så de sista %2$d utelämnas.</string>
     <string name="blocked_artists_empty">Inga blockerade artister. Välj Blockera i en artists eller låts meny för att blockera en.</string>
     <string name="save_data_on_mobile">Spara data på mobilnät</string>
     <string name="save_data_on_mobile_desc">När ljudkvaliteten är Auto streamas 128 kbps på mobildata. Stäng av för full kvalitet överallt</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d mapp</item>
         <item quantity="other">%1$d mappar</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, en låt, delad med dig.</item>
-        <item quantity="other">%1$s, %2$d låtar, delad med dig.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">%1$d konto till</item>

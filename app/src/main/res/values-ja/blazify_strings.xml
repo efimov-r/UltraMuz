@@ -1099,13 +1099,6 @@
     <string name="artist_unblocked">%1$sの曲が再び表示されるようになりました</string>
     <string name="blocked_artists">ブロックしたアーティスト</string>
     <string name="blocked_artists_desc">聴きたくないと指定したアーティスト</string>
-    <string name="share_playlist">プレイリストを共有</string>
-    <string name="share_playlist_ways">リンク、またはカメラで読み取るコード</string>
-    <string name="share_playlist_hint">Blazifyがあれば誰でもこれを開いてプレイリストを保存できます。曲の情報はリンク自体に含まれ、どのウェブサイトも経由しません。</string>
-    <string name="shared_playlist_title">このプレイリストを保存しますか？</string>
-    <string name="shared_playlist_kept">%2$d曲中%1$d曲を保存しました</string>
-    <string name="shared_playlist_failed">プレイリストを保存できませんでした</string>
-    <string name="share_playlist_trimmed">1つのリンクには%1$d曲までしか入らないため、最後の%2$d曲は含まれません。</string>
     <string name="blocked_artists_empty">ブロックしたアーティストはいません。アーティストや曲のメニューで「ブロック」を選ぶとブロックできます。</string>
     <string name="about_open_source">GPL-3.0ライセンスの無料オープンソースソフトウェア</string>
     <string name="player_design_video">ビデオアート</string>
@@ -1114,9 +1107,6 @@
     <string name="video_on_mobile_switch">モバイルデータで動画を再生</string>
     <string name="video_on_mobile_switch_desc">ビデオアートのプレーヤーで使用します。動画はアートワークよりはるかに多くのデータを使います</string>
     <string name="local_music_reason">理由：%1$s</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="other">%1$s（%2$d曲）が共有されました。</item>
-    </plurals>
     <string name="sync_lyrics_title">歌詞を同期</string>
     <string name="sync_lyrics_menu_desc">曲に合わせてタップし、各行のタイミングを設定します</string>
     <string name="sync_lyrics_hint">各行が始まるときにタップしてください</string>
@@ -1292,14 +1282,10 @@
     <string name="together_name_hint">ルームで友達に表示される名前です</string>
     <string name="together_start_room">ルームを作成</string>
     <string name="together_code_hint">ホストから届いた8文字のコード</string>
-    <string name="together_host_hint">音楽を選ぶのはあなたです。共有用のコード、リンク、QRコードが発行されます。</string>
-    <string name="together_join_hint">ホストにコードを聞くか、送られてきた招待リンクを開いてください。</string>
     <string name="together_paste">貼り付け</string>
     <string name="together_how_title">ルームのしくみ</string>
     <string name="together_how_sync_title">いつもぴったり同期</string>
     <string name="together_how_sync_desc">全員が同じ曲の同じ秒を聴きます。再生・一時停止・スキップはホストに合わせて動きます。</string>
-    <string name="together_how_invite_title">好きな方法で招待</string>
-    <string name="together_how_invite_desc">コード、リンク、QRコードで共有できます。ホストはゲストを一人ずつ承認するか、設定で全員を自動的に参加させられます。</string>
     <string name="together_how_suggest_title">みんなで曲を追加</string>
     <string name="together_how_suggest_desc">ゲストはどの曲のメニューからでも曲を提案でき、再生キューに入れる曲はホストが決めます。</string>
     <string name="together_how_free_title">無料・アカウント不要</string>
@@ -1315,11 +1301,6 @@
     <string name="together_nothing_playing_guest">ホストはまだ曲を選んでいません。</string>
     <string name="together_up_next">次に%d曲</string>
     <string name="together_suggested_by">%sさんが提案</string>
-    <string name="together_share_invite">共有</string>
-    <string name="together_invite_text">Blazifyで一緒に聴こう。ルーム %1$s: %2$s</string>
-    <string name="together_qr">QRコード</string>
-    <string name="together_scan_to_join">スキャンして参加</string>
-    <string name="together_scan_desc">スマホのカメラをこのコードに向けると招待が開きます。</string>
     <string name="wrapped_msg_1_tease">がっかりしないでくださいね…</string>
     <string name="wrapped_msg_1_reveal">**%d分**です。まだウォームアップ中？</string>
     <string name="wrapped_msg_2_tease">まずは様子見、ってところかな？</string>

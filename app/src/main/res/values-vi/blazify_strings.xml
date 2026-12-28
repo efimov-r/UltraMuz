@@ -1099,13 +1099,6 @@
     <string name="artist_unblocked">%1$s có thể xuất hiện trở lại</string>
     <string name="blocked_artists">Nghệ sĩ bị chặn</string>
     <string name="blocked_artists_desc">Những nghệ sĩ bạn không muốn nghe</string>
-    <string name="share_playlist">Chia sẻ danh sách phát</string>
-    <string name="share_playlist_ways">Một liên kết hoặc một mã để quét bằng camera</string>
-    <string name="share_playlist_hint">Bất kỳ ai có Blazify đều có thể mở và giữ danh sách phát này. Các bài hát nằm ngay trong liên kết, không đi qua trang web nào.</string>
-    <string name="shared_playlist_title">Giữ danh sách phát này?</string>
-    <string name="shared_playlist_kept">Đã giữ %1$d / %2$d bài hát</string>
-    <string name="shared_playlist_failed">Không thể giữ danh sách phát đó</string>
-    <string name="share_playlist_trimmed">Một liên kết chứa tối đa %1$d bài hát, nên %2$d bài cuối bị bỏ ra.</string>
     <string name="blocked_artists_empty">Không có nghệ sĩ nào bị chặn. Chọn Chặn trong menu của nghệ sĩ hoặc bài hát để chặn.</string>
     <string name="about_open_source">Miễn phí và mã nguồn mở theo giấy phép GPL-3.0</string>
     <string name="player_design_video">Video Art</string>
@@ -1114,9 +1107,6 @@
     <string name="video_on_mobile_switch">Phát video khi dùng dữ liệu di động</string>
     <string name="video_on_mobile_switch_desc">Trong trình phát Video Art. Video tốn dữ liệu hơn ảnh bìa rất nhiều</string>
     <string name="local_music_reason">Lý do: %1$s</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="other">%1$s, %2$d bài hát, được chia sẻ với bạn.</item>
-    </plurals>
     <string name="sync_lyrics_title">Đồng bộ lời bài hát</string>
     <string name="sync_lyrics_menu_desc">Chạm theo nhịp khi bài hát phát để căn thời gian cho từng dòng</string>
     <string name="sync_lyrics_hint">Chạm khi mỗi dòng bắt đầu</string>
@@ -1292,14 +1282,10 @@
     <string name="together_name_hint">Bạn bè sẽ thấy tên này trong phòng</string>
     <string name="together_start_room">Tạo phòng</string>
     <string name="together_code_hint">Mã 8 ký tự từ chủ phòng</string>
-    <string name="together_host_hint">Bạn chọn nhạc. Bạn sẽ nhận được mã, liên kết và mã QR để chia sẻ.</string>
-    <string name="together_join_hint">Hãy xin mã từ chủ phòng, hoặc mở liên kết mời mà họ đã gửi.</string>
     <string name="together_paste">Dán</string>
     <string name="together_how_title">Cách phòng hoạt động</string>
     <string name="together_how_sync_title">Luôn đồng bộ</string>
     <string name="together_how_sync_desc">Mọi người nghe cùng một giây của cùng một bài hát. Phát, tạm dừng và chuyển bài đều theo chủ phòng.</string>
-    <string name="together_how_invite_title">Mời theo cách của bạn</string>
-    <string name="together_how_invite_desc">Chia sẻ mã, liên kết hoặc mã QR. Chủ phòng duyệt từng khách vào, hoặc cho tất cả vào tự động trong cài đặt.</string>
     <string name="together_how_suggest_title">Ai cũng thêm được bài hát</string>
     <string name="together_how_suggest_desc">Khách gợi ý bài hát từ menu của bất kỳ bài nào, và chủ phòng chọn bài nào vào hàng đợi.</string>
     <string name="together_how_free_title">Miễn phí, không cần tài khoản</string>
@@ -1315,11 +1301,6 @@
     <string name="together_nothing_playing_guest">Chủ phòng chưa chọn bài hát.</string>
     <string name="together_up_next">%d bài tiếp theo</string>
     <string name="together_suggested_by">Gợi ý bởi %s</string>
-    <string name="together_share_invite">Chia sẻ</string>
-    <string name="together_invite_text">Nghe nhạc cùng mình trên Blazify nhé. Phòng %1$s: %2$s</string>
-    <string name="together_qr">Mã QR</string>
-    <string name="together_scan_to_join">Quét để tham gia</string>
-    <string name="together_scan_desc">Hướng camera điện thoại vào mã này để mở lời mời.</string>
     <string name="wrapped_msg_1_tease">Hy vọng bạn sẽ không thất vọng...</string>
     <string name="wrapped_msg_1_reveal">Mới **%d phút** thôi. Đang khởi động à?</string>
     <string name="wrapped_msg_2_tease">Mới thử chân xuống nước thôi nhỉ?</string>

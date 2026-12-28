@@ -671,14 +671,10 @@
     <string name="together_name_hint">Пријатељи виде ово име у соби</string>
     <string name="together_start_room">Покрени собу</string>
     <string name="together_code_hint">Код од 8 слова од домаћина</string>
-    <string name="together_host_hint">Ти бираш музику. Добијаш код, линк и QR код за дељење.</string>
-    <string name="together_join_hint">Питај домаћина за код или отвори линк за позив који ти је послао.</string>
     <string name="together_paste">Налепи</string>
     <string name="together_how_title">Како собе функционишу</string>
     <string name="together_how_sync_title">Увек усклађено</string>
     <string name="together_how_sync_desc">Сви чују исту секунду исте песме. Пуштање, пауза и прескакање прате домаћина.</string>
-    <string name="together_how_invite_title">Позови како желиш</string>
-    <string name="together_how_invite_desc">Подели код, линк или QR код. Домаћин пушта сваког госта или у подешавањима укључи да сви улазе аутоматски.</string>
     <string name="together_how_suggest_title">Сви додају песме</string>
     <string name="together_how_suggest_desc">Гости предлажу песме из менија било које песме, а домаћин бира шта иде у ред.</string>
     <string name="together_how_free_title">Бесплатно, без налога</string>
@@ -694,11 +690,6 @@
     <string name="together_nothing_playing_guest">Домаћин још није изабрао песму.</string>
     <string name="together_up_next">Следеће у реду: %d</string>
     <string name="together_suggested_by">Предложио/ла %s</string>
-    <string name="together_share_invite">Подели</string>
-    <string name="together_invite_text">Слушај са мном на Blazify-у. Соба %1$s: %2$s</string>
-    <string name="together_qr">QR код</string>
-    <string name="together_scan_to_join">Скенирај за улазак</string>
-    <string name="together_scan_desc">Усмери камеру телефона ка овом коду да отвориш позив.</string>
     <string name="unblock">Одблокирај</string>
     <string name="user_blocked_by_host">Блокирао домаћин</string>
     <string name="ai_lyrics_translation">AI превод текста</string>
@@ -869,13 +860,6 @@
     <string name="artist_unblocked">%1$s може поново да се појави</string>
     <string name="blocked_artists">Блокирани извођачи</string>
     <string name="blocked_artists_desc">Извођачи које си тражио да не слушаш</string>
-    <string name="share_playlist">Подели плејлисту</string>
-    <string name="share_playlist_ways">Линк или квадрат за скенирање камером</string>
-    <string name="share_playlist_hint">Свако са Blazify-ом може ово да отвори и задржи плејлисту. Песме путују у самом линку, не преко неког веб-сајта.</string>
-    <string name="shared_playlist_title">Задржати ову плејлисту?</string>
-    <string name="shared_playlist_kept">Задржано %1$d од %2$d песама</string>
-    <string name="shared_playlist_failed">Није могуће задржати ту плејлисту</string>
-    <string name="share_playlist_trimmed">Линк може да садржи %1$d песама, па је последњих %2$d изостављено.</string>
     <string name="blocked_artists_empty">Нема блокираних извођача. Изабери „Блокирај“ у менију извођача или песме да га блокираш.</string>
     <string name="save_data_on_mobile">Штеди податке на мобилној мрежи</string>
     <string name="save_data_on_mobile_desc">Када је квалитет звука на Аутоматски, стримуј у 128 kbps на мобилним подацима. Искључи за пун квалитет свуда</string>
@@ -1371,11 +1355,6 @@
         <item quantity="one">%1$d фасцикла</item>
         <item quantity="few">%1$d фасцикле</item>
         <item quantity="other">%1$d фасцикли</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, %2$d песма, подељено са тобом.</item>
-        <item quantity="few">%1$s, %2$d песме, подељено са тобом.</item>
-        <item quantity="other">%1$s, %2$d песама, подељено са тобом.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">Још %1$d налог</item>

@@ -65,8 +65,6 @@ fun LocalPlaylistMenu(
     onDelete: () -> Unit,
     onDownload: () -> Unit,
     onQueue: () -> Unit,
-    /** Opens the link-and-QR sheet; a playlist of one's own has no link of its own to send. */
-    onShareAsLink: () -> Unit,
     onDismiss: () -> Unit,
 ) {
     val listenTogetherManager = LocalListenTogetherManager.current
@@ -192,26 +190,19 @@ fun LocalPlaylistMenu(
 
             add(downloadMenuItem)
 
-            add(
-                Material3MenuItemData(
-                    title = { Text(stringResource(R.string.share)) },
-                    description = {
-                        Text(
-                            stringResource(
-                                if (isYouTubePlaylist) R.string.share_playlist_desc else R.string.share_playlist_ways,
-                            ),
-                        )
-                    },
-                    icon = {
-                        Icon(
-                            painter = painterResource(R.drawable.share),
-                            contentDescription = null,
-                        )
-                    },
-                    onClick = {
-                        // A playlist of one's own used to go out as a list of song titles,
-                        // which nobody could do anything with; it is packed into a link now.
-                        if (isYouTubePlaylist) {
+            // A playlist of one's own has no link to send; Export below is the way to pass it on
+            if (isYouTubePlaylist) {
+                add(
+                    Material3MenuItemData(
+                        title = { Text(stringResource(R.string.share)) },
+                        description = { Text(stringResource(R.string.share_playlist_desc)) },
+                        icon = {
+                            Icon(
+                                painter = painterResource(R.drawable.share),
+                                contentDescription = null,
+                            )
+                        },
+                        onClick = {
                             val sendIntent =
                                 Intent().apply {
                                     action = Intent.ACTION_SEND
@@ -223,13 +214,10 @@ fun LocalPlaylistMenu(
                                 }
                             context.startActivity(Intent.createChooser(sendIntent, null))
                             onDismiss()
-                        } else {
-                            onDismiss()
-                            onShareAsLink()
-                        }
-                    },
-                ),
-            )
+                        },
+                    ),
+                )
+            }
 
             // Export menu group
             add(

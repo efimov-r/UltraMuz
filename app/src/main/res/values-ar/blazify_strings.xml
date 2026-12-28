@@ -1137,13 +1137,6 @@
     <string name="artist_unblocked">يمكن أن يظهر %1$s مجددًا</string>
     <string name="blocked_artists">الفنانون المحظورون</string>
     <string name="blocked_artists_desc">الفنانون الذين طلبت عدم سماعهم</string>
-    <string name="share_playlist">مشاركة قائمة التشغيل</string>
-    <string name="share_playlist_ways">رابط أو رمز يُمسح بالكاميرا</string>
-    <string name="share_playlist_hint">يمكن لأي شخص لديه Blazify فتحها والاحتفاظ بقائمة التشغيل. تنتقل الأغاني داخل الرابط نفسه، لا عبر أي موقع ويب.</string>
-    <string name="shared_playlist_title">الاحتفاظ بقائمة التشغيل هذه؟</string>
-    <string name="shared_playlist_kept">تم الاحتفاظ بـ %1$d من %2$d أغنية</string>
-    <string name="shared_playlist_failed">تعذر الاحتفاظ بقائمة التشغيل هذه</string>
-    <string name="share_playlist_trimmed">يتسع الرابط لـ %1$d أغنية، لذا استُبعدت آخر %2$d.</string>
     <string name="blocked_artists_empty">لا يوجد فنانون محظورون. اختر حظر من قائمة فنان أو أغنية لحظره.</string>
     <string name="about_open_source">مجاني ومفتوح المصدر بموجب GPL-3.0</string>
     <string name="player_design_video">غلاف فيديو</string>
@@ -1152,14 +1145,6 @@
     <string name="video_on_mobile_switch">تشغيل الفيديو على بيانات الجوّال</string>
     <string name="video_on_mobile_switch_desc">في مشغّل غلاف الفيديو. تستهلك مقاطع الفيديو بيانات أكثر بكثير من صورة الغلاف</string>
     <string name="local_music_reason">السبب: %1$s</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="zero">%1$s، %2$d أغنية، تمت مشاركتها معك.</item>
-        <item quantity="one">%1$s، أغنية واحدة، تمت مشاركتها معك.</item>
-        <item quantity="two">%1$s، أغنيتان، تمت مشاركتهما معك.</item>
-        <item quantity="few">%1$s، %2$d أغانٍ، تمت مشاركتها معك.</item>
-        <item quantity="many">%1$s، %2$d أغنية، تمت مشاركتها معك.</item>
-        <item quantity="other">%1$s، %2$d أغنية، تمت مشاركتها معك.</item>
-    </plurals>
     <string name="sync_lyrics_title">مزامنة الكلمات</string>
     <string name="sync_lyrics_menu_desc">انقر مع تشغيل الأغنية لضبط توقيت كل سطر</string>
     <string name="sync_lyrics_hint">انقر عند بداية كل سطر</string>
@@ -1340,14 +1325,10 @@
     <string name="together_name_hint">يرى أصدقاؤك هذا الاسم في الغرفة</string>
     <string name="together_start_room">إنشاء غرفة</string>
     <string name="together_code_hint">رمز من 8 أحرف من المضيف</string>
-    <string name="together_host_hint">أنت تختار الموسيقى. ستحصل على رمز ورابط ورمز QR لمشاركتها.</string>
-    <string name="together_join_hint">اطلب الرمز من المضيف، أو افتح رابط الدعوة الذي أرسله.</string>
     <string name="together_paste">لصق</string>
     <string name="together_how_title">كيف تعمل الغرف</string>
     <string name="together_how_sync_title">متزامنون دائمًا</string>
     <string name="together_how_sync_desc">يسمع الجميع الثانية نفسها من الأغنية نفسها. المضيف يتحكم في التشغيل والإيقاف المؤقت والتخطي.</string>
-    <string name="together_how_invite_title">ادعُ بطريقتك</string>
-    <string name="together_how_invite_desc">شارك الرمز أو رابطًا أو رمز QR. يسمح المضيف بدخول كل ضيف، أو يسمح للجميع بالدخول تلقائيًا من الإعدادات.</string>
     <string name="together_how_suggest_title">الجميع يضيفون أغاني</string>
     <string name="together_how_suggest_desc">يقترح الضيوف أغاني من قائمة أي أغنية، ويختار المضيف ما يدخل قائمة الانتظار.</string>
     <string name="together_how_free_title">مجاني، بلا حساب</string>
@@ -1363,11 +1344,6 @@
     <string name="together_nothing_playing_guest">لم يختر المضيف أغنية بعد.</string>
     <string name="together_up_next">التالي: %d</string>
     <string name="together_suggested_by">اقترحها %s</string>
-    <string name="together_share_invite">مشاركة</string>
-    <string name="together_invite_text">استمع معي على Blazify. الغرفة %1$s: %2$s</string>
-    <string name="together_qr">رمز QR</string>
-    <string name="together_scan_to_join">امسح للانضمام</string>
-    <string name="together_scan_desc">وجّه كاميرا الهاتف إلى هذا الرمز لفتح الدعوة.</string>
     <string name="wrapped_msg_1_tease">أتمنى حقًا ألّا تُصاب بخيبة أمل...</string>
     <string name="wrapped_msg_1_reveal">هذه **%d دقيقة**. ما زلت في الإحماء؟</string>
     <string name="wrapped_msg_2_tease">تجسّ النبض أولًا، أليس كذلك؟</string>

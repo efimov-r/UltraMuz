@@ -1115,13 +1115,6 @@
     <string name="artist_unblocked">%1$s pode aparecer de novo</string>
     <string name="blocked_artists">Artistas bloqueados</string>
     <string name="blocked_artists_desc">Artistas que você pediu para não ouvir</string>
-    <string name="share_playlist">Compartilhar playlist</string>
-    <string name="share_playlist_ways">Um link ou um código para apontar a câmera</string>
-    <string name="share_playlist_hint">Qualquer pessoa com o Blazify pode abrir isto e guardar a playlist. As músicas vão dentro do próprio link, sem passar por nenhum site.</string>
-    <string name="shared_playlist_title">Guardar esta playlist?</string>
-    <string name="shared_playlist_kept">%1$d de %2$d músicas guardadas</string>
-    <string name="shared_playlist_failed">Não foi possível guardar essa playlist</string>
-    <string name="share_playlist_trimmed">Um link comporta %1$d músicas, então as últimas %2$d ficaram de fora.</string>
     <string name="blocked_artists_empty">Nenhum artista bloqueado. Escolha Bloquear no menu de um artista ou de uma música para bloquear.</string>
     <string name="about_open_source">Livre e de código aberto sob a GPL-3.0</string>
     <string name="player_design_video">Video Art</string>
@@ -1130,11 +1123,6 @@
     <string name="video_on_mobile_switch">Reproduzir vídeos nos dados móveis</string>
     <string name="video_on_mobile_switch_desc">No player Video Art. Vídeos gastam muito mais dados que a capa</string>
     <string name="local_music_reason">Motivo: %1$s</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, %2$d música, compartilhada com você.</item>
-        <item quantity="many">%1$s, %2$d músicas, compartilhadas com você.</item>
-        <item quantity="other">%1$s, %2$d músicas, compartilhadas com você.</item>
-    </plurals>
     <string name="sync_lyrics_title">Sincronizar a letra</string>
     <string name="sync_lyrics_menu_desc">Toque no ritmo da música para marcar o tempo de cada linha</string>
     <string name="sync_lyrics_hint">Toque quando cada linha começar</string>
@@ -1311,14 +1299,10 @@
     <string name="together_name_hint">Seus amigos veem este nome na sala</string>
     <string name="together_start_room">Criar sala</string>
     <string name="together_code_hint">Código de 8 letras do anfitrião</string>
-    <string name="together_host_hint">Você escolhe a música e recebe um código, um link e um código QR para compartilhar.</string>
-    <string name="together_join_hint">Peça o código ao anfitrião ou abra o link de convite que ele enviou.</string>
     <string name="together_paste">Colar</string>
     <string name="together_how_title">Como as salas funcionam</string>
     <string name="together_how_sync_title">Sempre em sincronia</string>
     <string name="together_how_sync_desc">Todos ouvem o mesmo segundo da mesma música. Tocar, pausar e pular seguem o anfitrião.</string>
-    <string name="together_how_invite_title">Convide do seu jeito</string>
-    <string name="together_how_invite_desc">Compartilhe o código, um link ou um código QR. O anfitrião aprova cada participante ou deixa todos entrarem automaticamente pelas configurações.</string>
     <string name="together_how_suggest_title">Todos adicionam músicas</string>
     <string name="together_how_suggest_desc">Os participantes sugerem músicas pelo menu de qualquer música, e o anfitrião escolhe o que entra na fila.</string>
     <string name="together_how_free_title">Grátis, sem conta</string>
@@ -1334,11 +1318,6 @@
     <string name="together_nothing_playing_guest">O anfitrião ainda não escolheu uma música.</string>
     <string name="together_up_next">%d a seguir</string>
     <string name="together_suggested_by">Sugerida por %s</string>
-    <string name="together_share_invite">Compartilhar</string>
-    <string name="together_invite_text">Ouça comigo no Blazify. Sala %1$s: %2$s</string>
-    <string name="together_qr">Código QR</string>
-    <string name="together_scan_to_join">Escaneie para entrar</string>
-    <string name="together_scan_desc">Aponte a câmera de um celular para este código para abrir o convite.</string>
     <string name="wrapped_msg_1_tease">Tomara que você não fique decepcionado...</string>
     <string name="wrapped_msg_1_reveal">São **%d minutos**. Só aquecendo?</string>
     <string name="wrapped_msg_2_tease">Sentindo a temperatura da água, é?</string>

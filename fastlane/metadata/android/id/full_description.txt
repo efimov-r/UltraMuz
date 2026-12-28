@@ -60,4 +60,3 @@ Blazify dilisensikan di bawah GNU General Public License v3.0. Inti streaming-ny
 Blazify tidak berafiliasi dengan, didanai, diberi wewenang, atau didukung oleh YouTube, Google LLC, atau afiliasi mereka mana pun.
 
 Kode sumber, rilis, dan pelacak masalah: https://github.com/rajendra7169/blazify
-Situs web: https://rajendra7169.github.io/blazify/

@@ -9,7 +9,7 @@
 | Репозиторий | [rajendra7169/blazify](https://github.com/rajendra7169/blazify), создан 2026-07-15 |
 | Автор | Rajendra Pandey (`rajendra7169`), ведёт проект один |
 | Лицензия | GPL-3.0 |
-| Сайт | [rajendra7169.github.io/blazify](https://rajendra7169.github.io/blazify/), исходники в `docs/` |
+| Сайт | [rajendra7169.github.io/blazify](https://rajendra7169.github.io/blazify/), исходники у автора в `docs/`; в форке удалены |
 | Stars / forks | 296 / 23 |
 | Где распространяется | GitHub Releases, F-Droid, IzzyOnDroid, Obtainium |
 | Issues, discussions | открыты; wiki и `CONTRIBUTING` нет |
@@ -113,7 +113,7 @@ git merge upstream/main
 
 Конфликт «файл изменён у автора, удалён у нас» — это почти всегда код без обращений, убранный 2026-12-28 ([decisions.md](decisions.md)). Оставить удалённым, если автор не начал его использовать.
 
-В файлах строк (`strings.xml`, `blazify_strings.xml`, все языки) тогда же удалены 225 строк и 3 plurals без обращений, поэтому конфликты там будут часто:
+В файлах строк (`strings.xml`, `blazify_strings.xml`, все языки) тогда же удалены 241 строка и 4 plurals без обращений, поэтому конфликты там будут часто:
 
 - новые и исправленные строки автора взять, удалённые не возвращать;
 - автор начал использовать удалённую строку — вернуть её на всех языках из его версии. Если её нет в `values/`, сборка упадёт, а если только в переводе — молча покажет английский текст.
@@ -123,5 +123,10 @@ git merge upstream/main
 - **`MusicDatabase.kt`, `app/schemas`:** миграции 1→40 и схемы 1–39 не возвращать. Новые миграции автора, с 40 и дальше, брать вместе со схемами; `OLDEST_VERSION` остаётся 40. Слить без конфликта, но без нужной миграции — значит стереть библиотеку ([gotchas.md](gotchas.md)), поэтому после слияния сверить `version` и список `autoMigrations`.
 - **`Player.kt`, `Queue.kt`:** ветку `if (useNewPlayerDesign)` оставить удалённой, правки автора переносить только в оставшуюся раскладку. Её код сдвинут на один отступ влево, поэтому git видит конфликт и там, где его нет: помогает `git merge -Xignore-space-change upstream/main`.
 - Новая одноразовая чистка старых данных у автора нужна, только если исправляет то, что могло появиться и у нас.
+
+Сайт автора и ссылки на него удалены тогда же ([decisions.md](decisions.md)):
+
+- `docs/` (кроме `docs/ai/`), `website-i18n/`, `site_i18n.py` и `publish_backup.py` оставить удалёнными. Новые страницы сайта приходят без конфликта: после слияния проверить, что в `docs/` лежит только `ai/`.
+- Ссылки на плейлист, приглашения и QR-код в `MainActivity.kt`, `PlayerMenu.kt`, `PlaylistMenu.kt`, `PlaylistScreenMenus.kt`, `LocalPlaylistScreen.kt`, `ListenTogetherScreen.kt` и manifest не возвращать.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

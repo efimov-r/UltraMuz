@@ -1099,13 +1099,6 @@
     <string name="artist_unblocked">%1$s bisa muncul lagi</string>
     <string name="blocked_artists">Artis yang diblokir</string>
     <string name="blocked_artists_desc">Artis yang tidak ingin Anda dengar</string>
-    <string name="share_playlist">Bagikan playlist</string>
-    <string name="share_playlist_ways">Link atau kode untuk dipindai kamera</string>
-    <string name="share_playlist_hint">Siapa pun yang punya Blazify bisa membukanya dan menyimpan playlist ini. Lagu-lagunya dibawa di dalam link itu sendiri, tidak melalui situs web mana pun.</string>
-    <string name="shared_playlist_title">Simpan playlist ini?</string>
-    <string name="shared_playlist_kept">%1$d dari %2$d lagu disimpan</string>
-    <string name="shared_playlist_failed">Tidak dapat menyimpan playlist itu</string>
-    <string name="share_playlist_trimmed">Satu link memuat %1$d lagu, jadi %2$d lagu terakhir tidak disertakan.</string>
     <string name="blocked_artists_empty">Belum ada artis yang diblokir. Pilih Blokir di menu artis atau lagu untuk memblokirnya.</string>
     <string name="about_open_source">Gratis dan open source di bawah GPL-3.0</string>
     <string name="player_design_video">Sampul Video</string>
@@ -1114,9 +1107,6 @@
     <string name="video_on_mobile_switch">Putar video dengan data seluler</string>
     <string name="video_on_mobile_switch_desc">Di pemutar Sampul Video. Video memakai data jauh lebih banyak daripada sampul</string>
     <string name="local_music_reason">Alasan: %1$s</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="other">%1$s, %2$d lagu, dibagikan kepada Anda.</item>
-    </plurals>
     <string name="sync_lyrics_title">Sinkronkan lirik</string>
     <string name="sync_lyrics_menu_desc">Ketuk mengikuti lagu yang diputar untuk mengatur waktu tiap baris</string>
     <string name="sync_lyrics_hint">Ketuk saat tiap baris dimulai</string>
@@ -1292,14 +1282,10 @@
     <string name="together_name_hint">Teman akan melihat nama ini di ruangan</string>
     <string name="together_start_room">Buat ruangan</string>
     <string name="together_code_hint">Kode 8 karakter dari host</string>
-    <string name="together_host_hint">Anda yang memilih musik. Anda akan mendapat kode, tautan, dan kode QR untuk dibagikan.</string>
-    <string name="together_join_hint">Minta kode dari host, atau buka tautan undangan yang mereka kirim.</string>
     <string name="together_paste">Tempel</string>
     <string name="together_how_title">Cara kerja ruangan</string>
     <string name="together_how_sync_title">Selalu sinkron</string>
     <string name="together_how_sync_desc">Semua orang mendengar detik yang sama dari lagu yang sama. Putar, jeda, dan lewati mengikuti host.</string>
-    <string name="together_how_invite_title">Undang sesuka Anda</string>
-    <string name="together_how_invite_desc">Bagikan kode, tautan, atau kode QR. Host mengizinkan setiap tamu masuk satu per satu, atau mengizinkan semua orang masuk otomatis lewat pengaturan.</string>
     <string name="together_how_suggest_title">Semua bisa menambah lagu</string>
     <string name="together_how_suggest_desc">Tamu menyarankan lagu dari menu lagu mana pun, dan host memilih apa yang masuk ke antrean.</string>
     <string name="together_how_free_title">Gratis, tanpa akun</string>
@@ -1315,11 +1301,6 @@
     <string name="together_nothing_playing_guest">Host belum memilih lagu.</string>
     <string name="together_up_next">%d berikutnya</string>
     <string name="together_suggested_by">Disarankan oleh %s</string>
-    <string name="together_share_invite">Bagikan</string>
-    <string name="together_invite_text">Dengarkan bersamaku di Blazify. Ruangan %1$s: %2$s</string>
-    <string name="together_qr">Kode QR</string>
-    <string name="together_scan_to_join">Pindai untuk bergabung</string>
-    <string name="together_scan_desc">Arahkan kamera ponsel ke kode ini untuk membuka undangan.</string>
     <string name="wrapped_msg_1_tease">Semoga Anda tidak kecewa...</string>
     <string name="wrapped_msg_1_reveal">Itu **%d menit**. Baru pemanasan?</string>
     <string name="wrapped_msg_2_tease">Masih coba-coba, ya?</string>

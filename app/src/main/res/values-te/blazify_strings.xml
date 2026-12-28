@@ -680,14 +680,10 @@
     <string name="together_name_hint">రూమ్‌లో స్నేహితులు ఈ పేరును చూస్తారు</string>
     <string name="together_start_room">రూమ్ ప్రారంభించు</string>
     <string name="together_code_hint">హోస్ట్ నుండి 8 అక్షరాల కోడ్</string>
-    <string name="together_host_hint">సంగీతాన్ని మీరే ఎంచుకుంటారు. షేర్ చేయడానికి మీకు కోడ్, లింక్ మరియు QR కోడ్ వస్తాయి.</string>
-    <string name="together_join_hint">హోస్ట్‌ను వారి కోడ్ అడగండి, లేదా వారు పంపిన ఆహ్వాన లింక్ తెరవండి.</string>
     <string name="together_paste">పేస్ట్ చేయి</string>
     <string name="together_how_title">రూమ్‌లు ఎలా పనిచేస్తాయి</string>
     <string name="together_how_sync_title">ఎప్పుడూ ఒకే తాళంలో</string>
     <string name="together_how_sync_desc">అందరూ ఒకే పాటలోని ఒకే సెకనును వింటారు. ప్లే, పాజ్ మరియు స్కిప్‌లు హోస్ట్‌ను అనుసరిస్తాయి.</string>
-    <string name="together_how_invite_title">మీకు నచ్చినట్లు ఆహ్వానించండి</string>
-    <string name="together_how_invite_desc">కోడ్, లింక్ లేదా QR కోడ్‌ను షేర్ చేయండి. హోస్ట్ ప్రతి అతిథిని లోపలికి అనుమతిస్తారు, లేదా సెట్టింగ్‌ల నుండి అందరినీ ఆటోమేటిక్‌గా అనుమతించవచ్చు.</string>
     <string name="together_how_suggest_title">అందరూ పాటలు జోడిస్తారు</string>
     <string name="together_how_suggest_desc">అతిథులు ఏ పాట మెనూ నుండైనా పాటలను సూచిస్తారు, క్యూలో ఏమి చేరాలో హోస్ట్ ఎంచుకుంటారు.</string>
     <string name="together_how_free_title">ఉచితం, ఖాతా అవసరం లేదు</string>
@@ -703,11 +699,6 @@
     <string name="together_nothing_playing_guest">హోస్ట్ ఇంకా పాటను ఎంచుకోలేదు.</string>
     <string name="together_up_next">తర్వాత %d</string>
     <string name="together_suggested_by">%s సూచించారు</string>
-    <string name="together_share_invite">షేర్ చేయి</string>
-    <string name="together_invite_text">Blazifyలో నాతో కలిసి వినండి. రూమ్ %1$s: %2$s</string>
-    <string name="together_qr">QR కోడ్</string>
-    <string name="together_scan_to_join">చేరడానికి స్కాన్ చేయండి</string>
-    <string name="together_scan_desc">ఆహ్వానం తెరవడానికి ఫోన్ కెమెరాను ఈ కోడ్ వైపు చూపండి.</string>
     <string name="unblock">అన్‌బ్లాక్ చేయి</string>
     <string name="user_blocked_by_host">హోస్ట్ బ్లాక్ చేశారు</string>
     <string name="ai_lyrics_translation">AI సాహిత్య అనువాదం</string>
@@ -878,13 +869,6 @@
     <string name="artist_unblocked">%1$s మళ్లీ రావచ్చు</string>
     <string name="blocked_artists">బ్లాక్ చేసిన కళాకారులు</string>
     <string name="blocked_artists_desc">మీరు వినకూడదని అడిగిన కళాకారులు</string>
-    <string name="share_playlist">ప్లేలిస్ట్ షేర్ చేయి</string>
-    <string name="share_playlist_ways">లింక్ లేదా కెమెరాతో స్కాన్ చేసే చతురస్రం</string>
-    <string name="share_playlist_hint">Blazify ఉన్న ఎవరైనా దీన్ని తెరిచి ప్లేలిస్ట్‌ను ఉంచుకోవచ్చు. పాటలు ఏ వెబ్‌సైట్ ద్వారా కాకుండా లింక్‌లోనే ప్రయాణిస్తాయి.</string>
-    <string name="shared_playlist_title">ఈ ప్లేలిస్ట్‌ను ఉంచుకోవాలా?</string>
-    <string name="shared_playlist_kept">%2$dలో %1$d పాటలు ఉంచబడ్డాయి</string>
-    <string name="shared_playlist_failed">ఆ ప్లేలిస్ట్‌ను ఉంచలేకపోయాం</string>
-    <string name="share_playlist_trimmed">ఒక లింక్‌లో %1$d పాటలు మాత్రమే పడతాయి, కాబట్టి చివరి %2$d వదిలివేయబడ్డాయి.</string>
     <string name="blocked_artists_empty">బ్లాక్ చేసిన కళాకారులు లేరు. ఒకరిని బ్లాక్ చేయడానికి కళాకారుడు లేదా పాట మెనూలో బ్లాక్ ఎంచుకోండి.</string>
     <string name="save_data_on_mobile">మొబైల్ నెట్‌వర్క్‌లలో డేటా ఆదా చేయి</string>
     <string name="save_data_on_mobile_desc">ఆడియో నాణ్యత ఆటోలో ఉన్నప్పుడు, మొబైల్ డేటాలో 128 kbpsతో స్ట్రీమ్ చేయి. అన్ని చోట్లా పూర్తి నాణ్యత కోసం ఆఫ్ చేయండి</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d ఫోల్డర్</item>
         <item quantity="other">%1$d ఫోల్డర్‌లు</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, ఒక పాట, మీతో షేర్ చేయబడింది.</item>
-        <item quantity="other">%1$s, %2$d పాటలు, మీతో షేర్ చేయబడ్డాయి.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">మరో %1$d ఖాతా</item>

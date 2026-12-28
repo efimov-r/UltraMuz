@@ -60,4 +60,3 @@ Blazify, GNU General Public License v3.0 ile lisanslanmıştır. Akış çekirde
 Blazify; YouTube, Google LLC veya bunların herhangi bir iştiraki ile bağlantılı değildir ve bunlar tarafından finanse edilmemekte, yetkilendirilmemekte ya da onaylanmamaktadır.
 
 Kaynak kod, sürümler ve hata takibi: https://github.com/rajendra7169/blazify
-Web sitesi: https://rajendra7169.github.io/blazify/

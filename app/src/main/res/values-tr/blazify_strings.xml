@@ -1107,13 +1107,6 @@
     <string name="artist_unblocked">%1$s yeniden çıkabilir</string>
     <string name="blocked_artists">Engellenen sanatçılar</string>
     <string name="blocked_artists_desc">Dinlemek istemediğiniz sanatçılar</string>
-    <string name="share_playlist">Çalma listesini paylaş</string>
-    <string name="share_playlist_ways">Bir bağlantı ya da kamerayla okutulacak bir kare kod</string>
-    <string name="share_playlist_hint">Blazify yüklü olan herkes bunu açıp çalma listesini saklayabilir. Şarkılar bir web sitesi üzerinden değil, bağlantının kendisinde taşınır.</string>
-    <string name="shared_playlist_title">Bu çalma listesi saklansın mı?</string>
-    <string name="shared_playlist_kept">%2$d şarkıdan %1$d tanesi saklandı</string>
-    <string name="shared_playlist_failed">Bu çalma listesi saklanamadı</string>
-    <string name="share_playlist_trimmed">Bir bağlantıya %1$d şarkı sığar, bu yüzden son %2$d şarkı dışarıda kaldı.</string>
     <string name="blocked_artists_empty">Engellenen sanatçı yok. Birini engellemek için bir sanatçının ya da şarkının menüsünden Engelle\'yi seçin.</string>
     <string name="about_open_source">GPL-3.0 lisansıyla özgür ve açık kaynak</string>
     <string name="player_design_video">Video Art</string>
@@ -1122,10 +1115,6 @@
     <string name="video_on_mobile_switch">Mobil veride videoları oynat</string>
     <string name="video_on_mobile_switch_desc">Video Art oynatıcısında. Videolar kapak görselinden çok daha fazla veri harcar</string>
     <string name="local_music_reason">Neden: %1$s</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, bir şarkı, sizinle paylaşıldı.</item>
-        <item quantity="other">%1$s, %2$d şarkı, sizinle paylaşıldı.</item>
-    </plurals>
     <string name="sync_lyrics_title">Sözleri eşitle</string>
     <string name="sync_lyrics_menu_desc">Her satırın zamanını belirlemek için şarkı çalarken ona eşlik ederek dokunun</string>
     <string name="sync_lyrics_hint">Her satır başladığında dokunun</string>
@@ -1302,14 +1291,10 @@
     <string name="together_name_hint">Arkadaşların odada bu adı görür</string>
     <string name="together_start_room">Oda oluştur</string>
     <string name="together_code_hint">Oda sahibinden 8 karakterlik kod</string>
-    <string name="together_host_hint">Müziği sen seçersin. Paylaşmak için bir kod, bir bağlantı ve bir QR kod alırsın.</string>
-    <string name="together_join_hint">Oda sahibinden kodunu iste ya da gönderdiği davet bağlantısını aç.</string>
     <string name="together_paste">Yapıştır</string>
     <string name="together_how_title">Odalar nasıl çalışır</string>
     <string name="together_how_sync_title">Her zaman senkron</string>
     <string name="together_how_sync_desc">Herkes aynı şarkının aynı saniyesini duyar. Oynatma, duraklatma ve şarkı geçişlerini oda sahibi yönetir.</string>
-    <string name="together_how_invite_title">İstediğin gibi davet et</string>
-    <string name="together_how_invite_desc">Kodu, bir bağlantıyı ya da QR kodu paylaş. Oda sahibi her misafiri tek tek içeri alır ya da ayarlardan herkesi otomatik olarak kabul eder.</string>
     <string name="together_how_suggest_title">Herkes şarkı ekler</string>
     <string name="together_how_suggest_desc">Misafirler herhangi bir şarkının menüsünden şarkı önerir, sıraya neyin gireceğine oda sahibi karar verir.</string>
     <string name="together_how_free_title">Ücretsiz, hesap gerekmez</string>
@@ -1325,11 +1310,6 @@
     <string name="together_nothing_playing_guest">Oda sahibi henüz bir şarkı seçmedi.</string>
     <string name="together_up_next">Sırada %d şarkı</string>
     <string name="together_suggested_by">Öneren: %s</string>
-    <string name="together_share_invite">Paylaş</string>
-    <string name="together_invite_text">Blazify\'da benimle dinle. Oda %1$s: %2$s</string>
-    <string name="together_qr">QR kod</string>
-    <string name="together_scan_to_join">Katılmak için tara</string>
-    <string name="together_scan_desc">Daveti açmak için bir telefon kamerasını bu koda doğrult.</string>
     <string name="wrapped_msg_1_tease">Umarız hayal kırıklığına uğramazsın...</string>
     <string name="wrapped_msg_1_reveal">**%d dakika**. Daha ısınma turundasın, değil mi?</string>
     <string name="wrapped_msg_2_tease">Suyun sıcaklığını mı yokluyorsun?</string>

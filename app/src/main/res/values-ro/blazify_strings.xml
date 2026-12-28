@@ -951,13 +951,6 @@
     <string name="artist_unblocked">%1$s poate apărea din nou</string>
     <string name="blocked_artists">Artiști blocați</string>
     <string name="blocked_artists_desc">Artiștii pe care ai cerut să nu-i mai auzi</string>
-    <string name="share_playlist">Distribuie playlistul</string>
-    <string name="share_playlist_ways">Un link sau un cod pe care să-l scanezi cu camera</string>
-    <string name="share_playlist_hint">Oricine are Blazify îl poate deschide și păstra playlistul. Melodiile călătoresc chiar în link, nu prin vreun site web.</string>
-    <string name="shared_playlist_title">Păstrezi acest playlist?</string>
-    <string name="shared_playlist_kept">Au fost păstrate %1$d din %2$d melodii</string>
-    <string name="shared_playlist_failed">Playlistul nu a putut fi păstrat</string>
-    <string name="share_playlist_trimmed">Un link poate conține %1$d melodii, așa că ultimele %2$d sunt omise.</string>
     <string name="blocked_artists_empty">Niciun artist blocat. Alege Blochează din meniul unui artist sau al unei melodii pentru a bloca unul.</string>
     <string name="save_data_on_mobile">Economisește date pe rețelele mobile</string>
     <string name="save_data_on_mobile_desc">Cu calitatea audio pe Automată, redă la 128 kbps pe datele mobile. Dezactivează pentru calitate maximă peste tot</string>
@@ -1136,11 +1129,6 @@
     <string name="cast">Proiectează</string>
     <string name="beta_updates">Primește actualizări beta</string>
     <string name="beta_updates_desc">Încearcă versiunile noi înaintea tuturor. Versiunile beta pot avea erori; dezactivează opțiunea pentru a aștepta următoarea actualizare stabilă.</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, o melodie, distribuit cu tine.</item>
-        <item quantity="few">%1$s, %2$d melodii, distribuit cu tine.</item>
-        <item quantity="other">%1$s, %2$d de melodii, distribuit cu tine.</item>
-    </plurals>
     <string name="sync_lyrics_title">Sincronizează versurile</string>
     <string name="sync_lyrics_menu_desc">Atinge în ritmul melodiei pentru a potrivi timpul fiecărui vers</string>
     <string name="sync_lyrics_hint">Atinge când începe fiecare vers</string>
@@ -1312,14 +1300,10 @@
     <string name="together_name_hint">Prietenii văd acest nume în cameră</string>
     <string name="together_start_room">Creează cameră</string>
     <string name="together_code_hint">Codul de 8 litere de la gazdă</string>
-    <string name="together_host_hint">Tu alegi muzica. Primești un cod, un link și un cod QR pe care să le distribui.</string>
-    <string name="together_join_hint">Cere-i gazdei codul sau deschide linkul de invitație primit de la ea.</string>
     <string name="together_paste">Lipește</string>
     <string name="together_how_title">Cum funcționează camerele</string>
     <string name="together_how_sync_title">Mereu sincronizați</string>
     <string name="together_how_sync_desc">Toată lumea aude aceeași secundă din aceeași melodie. Redarea, pauza și salturile urmează gazda.</string>
-    <string name="together_how_invite_title">Invită cum vrei</string>
-    <string name="together_how_invite_desc">Distribuie codul, un link sau un cod QR. Gazda primește fiecare invitat sau îi lasă pe toți să intre automat, din setări.</string>
     <string name="together_how_suggest_title">Toată lumea adaugă melodii</string>
     <string name="together_how_suggest_desc">Invitații sugerează melodii din meniul oricărei melodii, iar gazda alege ce intră în coadă.</string>
     <string name="together_how_free_title">Gratuit, fără cont</string>
@@ -1335,11 +1319,6 @@
     <string name="together_nothing_playing_guest">Gazda nu a ales încă o melodie.</string>
     <string name="together_up_next">%d urmează</string>
     <string name="together_suggested_by">Sugerată de %s</string>
-    <string name="together_share_invite">Distribuie</string>
-    <string name="together_invite_text">Ascultă cu mine pe Blazify. Camera %1$s: %2$s</string>
-    <string name="together_qr">Cod QR</string>
-    <string name="together_scan_to_join">Scanează pentru a intra</string>
-    <string name="together_scan_desc">Îndreaptă camera unui telefon spre acest cod pentru a deschide invitația.</string>
     <string name="wrapped_msg_1_tease">Sperăm din suflet să nu fii dezamăgit...</string>
     <string name="wrapped_msg_1_reveal">Asta înseamnă **%d min**. Abia te încălzești?</string>
     <string name="wrapped_msg_2_tease">Tatonăm terenul, nu?</string>

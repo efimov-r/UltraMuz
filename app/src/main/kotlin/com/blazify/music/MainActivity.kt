@@ -19,7 +19,6 @@ import android.content.ServiceConnection
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
-import android.widget.Toast
 import android.os.IBinder
 import android.view.View
 import android.view.WindowManager
@@ -60,7 +59,6 @@ import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.AlertDialogDefaults
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.foundation.layout.PaddingValues
@@ -109,7 +107,6 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
@@ -163,7 +160,6 @@ import com.blazify.music.constants.UpdateNotifiedVersionKey
 import com.blazify.music.constants.UpdateRemindedVersionKey
 import com.blazify.music.utils.UpdatePrompt
 import com.blazify.music.constants.ListenTogetherInTopBarKey
-import com.blazify.music.constants.ListenTogetherUsernameKey
 import com.blazify.music.constants.MiniPlayerBottomSpacing
 import com.blazify.music.constants.MiniPlayerHeight
 import com.blazify.music.constants.NavigationBarAnimationSpec
@@ -239,8 +235,6 @@ import com.blazify.music.utils.settingsSnapshot
 import com.blazify.music.utils.get
 import com.blazify.music.utils.rememberEnumPreference
 import com.blazify.music.utils.rememberPreference
-import com.blazify.music.utils.PlaylistLink
-import com.blazify.music.utils.SharedPlaylistImport
 import com.blazify.music.utils.reportException
 import com.blazify.music.utils.setAppLocale
 import com.blazify.music.viewmodels.HomeViewModel
@@ -288,9 +282,6 @@ class MainActivity : ComponentActivity() {
 
     private lateinit var navController: NavHostController
     private var pendingIntent: Intent? = null
-
-    /** A playlist somebody shared, waiting to be kept or turned down. */
-    private var sharedPlaylist by mutableStateOf<PlaylistLink.Shared?>(null)
     private var latestVersionName by mutableStateOf(BuildConfig.VERSION_NAME)
 
     // Keep PlayerConnection as regular property - NOT mutableStateOf to prevent UI recomposition
@@ -1206,60 +1197,6 @@ class MainActivity : ComponentActivity() {
                         )
                     }
 
-                    sharedPlaylist?.let { shared ->
-                        val scope = rememberCoroutineScope()
-                        var saving by remember(shared) { mutableStateOf(false) }
-                        AlertDialog(
-                            onDismissRequest = { if (!saving) sharedPlaylist = null },
-                            title = { Text(stringResource(R.string.shared_playlist_title)) },
-                            text = {
-                                Text(
-                                    pluralStringResource(
-                                        R.plurals.shared_playlist_body,
-                                        shared.songIds.size,
-                                        shared.name,
-                                        shared.songIds.size,
-                                    ),
-                                )
-                            },
-                            confirmButton = {
-                                TextButton(
-                                    enabled = !saving,
-                                    onClick = {
-                                        saving = true
-                                        scope.launch {
-                                            val outcome = SharedPlaylistImport.save(shared, database)
-                                            saving = false
-                                            sharedPlaylist = null
-                                            outcome
-                                                .onSuccess {
-                                                    Toast.makeText(
-                                                        this@MainActivity,
-                                                        getString(R.string.shared_playlist_kept, it.saved, it.total),
-                                                        Toast.LENGTH_SHORT,
-                                                    ).show()
-                                                    navController.navigate("local_playlist/${it.playlistId}")
-                                                }.onFailure {
-                                                    Toast.makeText(
-                                                        this@MainActivity,
-                                                        R.string.shared_playlist_failed,
-                                                        Toast.LENGTH_SHORT,
-                                                    ).show()
-                                                }
-                                        }
-                                    },
-                                ) {
-                                    Text(stringResource(R.string.save))
-                                }
-                            },
-                            dismissButton = {
-                                TextButton(enabled = !saving, onClick = { sharedPlaylist = null }) {
-                                    Text(stringResource(R.string.cancel))
-                                }
-                            },
-                        )
-                    }
-
                     offeredRelease.value?.let { release ->
                         val scope = rememberCoroutineScope()
                         UpdateDialog(
@@ -1818,7 +1755,6 @@ class MainActivity : ComponentActivity() {
         val uri = intent?.data ?: intent?.extras?.getString(Intent.EXTRA_TEXT)?.toUri() ?: return false
         val path = uri.pathSegments.firstOrNull()
         return when {
-            uri.pathSegments.any { it.equals("listen", ignoreCase = true) } -> false
             path in setOf("playlist", "browse", "channel", "c", "search") -> false
             path == "watch" -> uri.getQueryParameter("v") != null || uri.getQueryParameter("list") != null
             uri.host == "youtu.be" -> path != null
@@ -1834,27 +1770,6 @@ class MainActivity : ComponentActivity() {
         intent.data = null
         intent.removeExtra(Intent.EXTRA_TEXT)
         val coroutineScope = lifecycle.coroutineScope
-
-        PlaylistLink.parse(uri)?.let { shared ->
-            sharedPlaylist = shared
-            return
-        }
-
-        val listenCode =
-            uri.getQueryParameter("code")
-                ?: uri.getQueryParameter("room")
-                ?: uri.pathSegments.getOrNull(1)
-        // "listen" anywhere in the path, not only at the front: the invite page
-        // is served from a project site, so the link reads /blazify/listen and
-        // the segment it used to look for is second.
-        val isListenLink =
-            uri.pathSegments.any { it.equals("listen", ignoreCase = true) } ||
-                uri.host?.equals("listen", ignoreCase = true) == true
-        if (!listenCode.isNullOrBlank() && isListenLink) {
-            val username = dataStore.get(ListenTogetherUsernameKey, "").ifBlank { "Guest" }
-            listenTogetherManager.joinRoom(listenCode, username)
-            return
-        }
 
         when (val path = uri.pathSegments.firstOrNull()) {
             "playlist" -> {

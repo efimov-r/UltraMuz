@@ -671,14 +671,10 @@
     <string name="together_name_hint">Ystävät näkevät tämän nimen huoneessa</string>
     <string name="together_start_room">Aloita huone</string>
     <string name="together_code_hint">Isännän 8-merkkinen koodi</string>
-    <string name="together_host_hint">Sinä valitset musiikin. Saat jaettavaksi koodin, linkin ja QR-koodin.</string>
-    <string name="together_join_hint">Pyydä isännältä koodi tai avaa hänen lähettämänsä kutsulinkki.</string>
     <string name="together_paste">Liitä</string>
     <string name="together_how_title">Miten huoneet toimivat</string>
     <string name="together_how_sync_title">Aina samassa tahdissa</string>
     <string name="together_how_sync_desc">Kaikki kuulevat saman kappaleen saman sekunnin. Toisto, tauko ja ohitukset seuraavat isäntää.</string>
-    <string name="together_how_invite_title">Kutsu haluamallasi tavalla</string>
-    <string name="together_how_invite_desc">Jaa koodi, linkki tai QR-koodi. Isäntä päästää jokaisen vieraan sisään tai päästää kaikki automaattisesti asetuksista.</string>
     <string name="together_how_suggest_title">Kaikki lisäävät kappaleita</string>
     <string name="together_how_suggest_desc">Vieraat ehdottavat kappaleita mistä tahansa kappalevalikosta, ja isäntä päättää, mitä jonoon menee.</string>
     <string name="together_how_free_title">Ilmainen, ei tiliä</string>
@@ -694,11 +690,6 @@
     <string name="together_nothing_playing_guest">Isäntä ei ole vielä valinnut kappaletta.</string>
     <string name="together_up_next">%d seuraavana</string>
     <string name="together_suggested_by">Ehdottanut %s</string>
-    <string name="together_share_invite">Jaa</string>
-    <string name="together_invite_text">Kuuntele kanssani Blazifyssä. Huone %1$s: %2$s</string>
-    <string name="together_qr">QR-koodi</string>
-    <string name="together_scan_to_join">Liity skannaamalla</string>
-    <string name="together_scan_desc">Avaa kutsu osoittamalla puhelimen kameralla tätä koodia.</string>
     <string name="unblock">Poista esto</string>
     <string name="user_blocked_by_host">Isäntä on estänyt</string>
     <string name="ai_lyrics_translation">Tekoälykäännös sanoituksille</string>
@@ -869,13 +860,6 @@
     <string name="artist_unblocked">%1$s voi taas tulla vastaan</string>
     <string name="blocked_artists">Estetyt artistit</string>
     <string name="blocked_artists_desc">Artistit, joita et halua kuulla</string>
-    <string name="share_playlist">Jaa soittolista</string>
-    <string name="share_playlist_ways">Linkki tai neliökoodi, johon voi osoittaa kameralla</string>
-    <string name="share_playlist_hint">Kuka tahansa, jolla on Blazify, voi avata tämän ja tallentaa soittolistan. Kappaleet kulkevat itse linkissä, eivät minkään verkkosivuston kautta.</string>
-    <string name="shared_playlist_title">Tallennetaanko tämä soittolista?</string>
-    <string name="shared_playlist_kept">Tallennettiin %1$d/%2$d kappaletta</string>
-    <string name="shared_playlist_failed">Soittolistaa ei voitu tallentaa</string>
-    <string name="share_playlist_trimmed">Linkkiin mahtuu %1$d kappaletta, joten viimeiset %2$d jätetään pois.</string>
     <string name="blocked_artists_empty">Ei estettyjä artisteja. Estä artisti valitsemalla Estä artistin tai kappaleen valikosta.</string>
     <string name="save_data_on_mobile">Säästä dataa mobiiliverkoissa</string>
     <string name="save_data_on_mobile_desc">Kun äänenlaatu on Automaattinen, suoratoista mobiilidatalla 128 kbps:n laadulla. Poista käytöstä saadaksesi täyden laadun kaikkialla</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d kansio</item>
         <item quantity="other">%1$d kansiota</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, yksi kappale, jaettu kanssasi.</item>
-        <item quantity="other">%1$s, %2$d kappaletta, jaettu kanssasi.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">%1$d muu tili</item>

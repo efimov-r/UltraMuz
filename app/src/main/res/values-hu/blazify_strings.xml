@@ -940,13 +940,6 @@
     <string name="artist_unblocked">Újra előkerülhet: %1$s</string>
     <string name="blocked_artists">Letiltott előadók</string>
     <string name="blocked_artists_desc">Előadók, akiket nem szeretnél hallani</string>
-    <string name="share_playlist">Lejátszási lista megosztása</string>
-    <string name="share_playlist_ways">Link vagy egy kamerával beolvasható kód</string>
-    <string name="share_playlist_hint">Bárki, akinek megvan a Blazify, megnyithatja és megtarthatja ezt a lejátszási listát. A dalok magában a linkben utaznak, nem egy weboldalon keresztül.</string>
-    <string name="shared_playlist_title">Megtartod ezt a lejátszási listát?</string>
-    <string name="shared_playlist_kept">%2$d dalból %1$d megtartva</string>
-    <string name="shared_playlist_failed">Nem sikerült megtartani a lejátszási listát</string>
-    <string name="share_playlist_trimmed">Egy link %1$d dalt tartalmazhat, így az utolsó %2$d kimarad.</string>
     <string name="blocked_artists_empty">Nincsenek letiltott előadók. Egy előadó letiltásához válaszd a Letiltás lehetőséget az előadó vagy egy dal menüjében.</string>
     <string name="save_data_on_mobile">Adatforgalom spórolása mobilhálózaton</string>
     <string name="save_data_on_mobile_desc">Ha a hangminőség Automatikus, mobiladaton 128 kbps-sel streamel. Kapcsold ki a mindenhol teljes minőséghez</string>
@@ -1128,10 +1121,6 @@
     <string name="cast">Átküldés</string>
     <string name="beta_updates">Béta frissítések fogadása</string>
     <string name="beta_updates_desc">Próbáld ki az új verziókat mindenki más előtt. A béták hibásak lehetnek; kapcsold ki, ha inkább a következő stabil frissítést várnád.</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, egy dal, megosztva veled.</item>
-        <item quantity="other">%1$s, %2$d dal, megosztva veled.</item>
-    </plurals>
     <string name="sync_lyrics_title">Dalszöveg szinkronizálása</string>
     <string name="sync_lyrics_menu_desc">Koppints a dal közben, hogy időzítsd az egyes sorokat</string>
     <string name="sync_lyrics_hint">Koppints, amikor egy sor elkezdődik</string>
@@ -1302,14 +1291,10 @@
     <string name="together_name_hint">A barátai ezt a nevet látják a szobában</string>
     <string name="together_start_room">Szoba létrehozása</string>
     <string name="together_code_hint">8 karakteres kód a házigazdától</string>
-    <string name="together_host_hint">Ön választja a zenét. Kap egy kódot, egy linket és egy QR-kódot a megosztáshoz.</string>
-    <string name="together_join_hint">Kérje el a kódot a házigazdától, vagy nyissa meg a tőle kapott meghívó linket.</string>
     <string name="together_paste">Beillesztés</string>
     <string name="together_how_title">Hogyan működnek a szobák</string>
     <string name="together_how_sync_title">Mindig összhangban</string>
     <string name="together_how_sync_desc">Mindenki ugyanannak a dalnak ugyanazt a másodpercét hallja. A lejátszást, a szünetet és a léptetést a házigazda irányítja.</string>
-    <string name="together_how_invite_title">Hívjon meg, ahogy szeretne</string>
-    <string name="together_how_invite_desc">Ossza meg a kódot, egy linket vagy egy QR-kódot. A házigazda egyenként engedi be a vendégeket, vagy a beállításokban mindenkit automatikusan beenged.</string>
     <string name="together_how_suggest_title">Mindenki adhat hozzá dalt</string>
     <string name="together_how_suggest_desc">A vendégek bármelyik dal menüjéből javasolhatnak dalokat, a házigazda pedig eldönti, mi kerül a listára.</string>
     <string name="together_how_free_title">Ingyenes, fiók nélkül</string>
@@ -1325,11 +1310,6 @@
     <string name="together_nothing_playing_guest">A házigazda még nem választott dalt.</string>
     <string name="together_up_next">Következik: %d</string>
     <string name="together_suggested_by">Javasolta: %s</string>
-    <string name="together_share_invite">Megosztás</string>
-    <string name="together_invite_text">Hallgass velem zenét a Blazifyon. Szoba %1$s: %2$s</string>
-    <string name="together_qr">QR-kód</string>
-    <string name="together_scan_to_join">Olvassa be a csatlakozáshoz</string>
-    <string name="together_scan_desc">Irányítson egy telefonkamerát erre a kódra a meghívó megnyitásához.</string>
     <string name="wrapped_msg_1_tease">Nagyon reméljük, hogy nem fog csalódni...</string>
     <string name="wrapped_msg_1_reveal">Ez **%d perc**. Még csak bemelegít?</string>
     <string name="wrapped_msg_2_tease">Még csak tapogatózik, igaz?</string>

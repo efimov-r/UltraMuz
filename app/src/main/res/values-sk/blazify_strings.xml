@@ -694,14 +694,10 @@
     <string name="together_name_hint">Priatelia uvidia toto meno v miestnosti</string>
     <string name="together_start_room">Založiť miestnosť</string>
     <string name="together_code_hint">8-písmenový kód od hostiteľa</string>
-    <string name="together_host_hint">Hudbu vyberáte vy. Dostanete kód, odkaz a QR kód na zdieľanie.</string>
-    <string name="together_join_hint">Požiadajte hostiteľa o kód alebo otvorte odkaz s pozvánkou, ktorý vám poslal.</string>
     <string name="together_paste">Vložiť</string>
     <string name="together_how_title">Ako fungujú miestnosti</string>
     <string name="together_how_sync_title">Vždy v súlade</string>
     <string name="together_how_sync_desc">Všetci počujú tú istú sekundu tej istej skladby. Prehrávanie, pozastavenie a preskočenie riadi hostiteľ.</string>
-    <string name="together_how_invite_title">Pozvite po svojom</string>
-    <string name="together_how_invite_desc">Zdieľajte kód, odkaz alebo QR kód. Hostiteľ púšťa každého hosťa zvlášť alebo v nastaveniach povolí vstup všetkým automaticky.</string>
     <string name="together_how_suggest_title">Skladby pridáva každý</string>
     <string name="together_how_suggest_desc">Hostia navrhujú skladby z ponuky ktorejkoľvek skladby a hostiteľ rozhoduje, čo pôjde do frontu.</string>
     <string name="together_how_free_title">Zadarmo, bez účtu</string>
@@ -717,11 +713,6 @@
     <string name="together_nothing_playing_guest">Hostiteľ zatiaľ nevybral skladbu.</string>
     <string name="together_up_next">Ďalej v poradí: %d</string>
     <string name="together_suggested_by">Navrhol(a) %s</string>
-    <string name="together_share_invite">Zdieľať</string>
-    <string name="together_invite_text">Počúvajte so mnou v Blazify. Miestnosť %1$s: %2$s</string>
-    <string name="together_qr">QR kód</string>
-    <string name="together_scan_to_join">Naskenujte a pripojte sa</string>
-    <string name="together_scan_desc">Namierte fotoaparát telefónu na tento kód a otvorte pozvánku.</string>
     <string name="unblock">Odblokovať</string>
     <string name="user_blocked_by_host">Zablokované hostiteľom</string>
     <string name="ai_lyrics_translation">Preklad textov pomocou AI</string>
@@ -892,13 +883,6 @@
     <string name="artist_unblocked">%1$s sa môže znova objavovať</string>
     <string name="blocked_artists">Blokovaní interpreti</string>
     <string name="blocked_artists_desc">Interpreti, ktorých ste nechceli počuť</string>
-    <string name="share_playlist">Zdieľať playlist</string>
-    <string name="share_playlist_ways">Odkaz alebo štvorec na naskenovanie fotoaparátom</string>
-    <string name="share_playlist_hint">Ktokoľvek s Blazify ho môže otvoriť a ponechať si playlist. Skladby sú priamo v odkaze, nejdú cez žiadnu webovú stránku.</string>
-    <string name="shared_playlist_title">Ponechať tento playlist?</string>
-    <string name="shared_playlist_kept">Ponechaných %1$d z %2$d skladieb</string>
-    <string name="shared_playlist_failed">Tento playlist sa nepodarilo ponechať</string>
-    <string name="share_playlist_trimmed">Odkaz pojme %1$d skladieb, takže posledných %2$d sa vynechá.</string>
     <string name="blocked_artists_empty">Žiadni blokovaní interpreti. Interpreta zablokujete výberom Blokovať v ponuke interpreta alebo skladby.</string>
     <string name="save_data_on_mobile">Šetriť dáta v mobilnej sieti</string>
     <string name="save_data_on_mobile_desc">Pri kvalite zvuku Automaticky streamovať v mobilných dátach rýchlosťou 128 kb/s. Vypnite pre plnú kvalitu všade</string>
@@ -1379,12 +1363,6 @@
         <item quantity="few">%1$d priečinky</item>
         <item quantity="many">%1$d priečinka</item>
         <item quantity="other">%1$d priečinkov</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, jedna skladba, zdieľané s vami.</item>
-        <item quantity="few">%1$s, %2$d skladby, zdieľané s vami.</item>
-        <item quantity="many">%1$s, %2$d skladby, zdieľané s vami.</item>
-        <item quantity="other">%1$s, %2$d skladieb, zdieľané s vami.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">Ešte %1$d účet</item>

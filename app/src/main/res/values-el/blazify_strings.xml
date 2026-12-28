@@ -856,13 +856,6 @@
     <string name="artist_unblocked">Ο/Η %1$s μπορεί να εμφανιστεί ξανά</string>
     <string name="blocked_artists">Αποκλεισμένοι καλλιτέχνες</string>
     <string name="blocked_artists_desc">Καλλιτέχνες που ζητήσατε να μην ακούτε</string>
-    <string name="share_playlist">Κοινοποίηση λίστας</string>
-    <string name="share_playlist_ways">Ένας σύνδεσμος ή ένα τετράγωνο για σάρωση με κάμερα</string>
-    <string name="share_playlist_hint">Όποιος έχει το Blazify μπορεί να το ανοίξει και να κρατήσει τη λίστα. Τα τραγούδια ταξιδεύουν μέσα στον ίδιο τον σύνδεσμο, όχι μέσω κάποιου ιστότοπου.</string>
-    <string name="shared_playlist_title">Να κρατηθεί αυτή η λίστα;</string>
-    <string name="shared_playlist_kept">Κρατήθηκαν %1$d από %2$d τραγούδια</string>
-    <string name="shared_playlist_failed">Δεν ήταν δυνατό να κρατηθεί η λίστα</string>
-    <string name="share_playlist_trimmed">Ένας σύνδεσμος χωράει %1$d τραγούδια, οπότε τα τελευταία %2$d παραλείπονται.</string>
     <string name="blocked_artists_empty">Δεν υπάρχουν αποκλεισμένοι καλλιτέχνες. Επιλέξτε «Αποκλεισμός» στο μενού ενός καλλιτέχνη ή τραγουδιού για να τον αποκλείσετε.</string>
     <string name="save_data_on_mobile">Εξοικονόμηση δεδομένων σε δίκτυα κινητής</string>
     <string name="save_data_on_mobile_desc">Με την ποιότητα ήχου στο Αυτόματο, ροή στα 128 kbps με δεδομένα κινητής. Απενεργοποιήστε το για πλήρη ποιότητα παντού</string>
@@ -1128,10 +1121,6 @@
     <string name="cast">Μετάδοση</string>
     <string name="beta_updates">Λήψη ενημερώσεων beta</string>
     <string name="beta_updates_desc">Δοκιμάστε νέες εκδόσεις πριν από όλους. Οι εκδόσεις beta μπορεί να έχουν σφάλματα· απενεργοποιήστε το για να περιμένετε την επόμενη σταθερή ενημέρωση.</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, ένα τραγούδι, κοινοποιήθηκε σε εσάς.</item>
-        <item quantity="other">%1$s, %2$d τραγούδια, κοινοποιήθηκε σε εσάς.</item>
-    </plurals>
     <string name="sync_lyrics_title">Συγχρονισμός στίχων</string>
     <string name="sync_lyrics_menu_desc">Πατάτε καθώς παίζει το τραγούδι για να χρονίσετε κάθε γραμμή</string>
     <string name="sync_lyrics_hint">Πατήστε όταν ξεκινά κάθε γραμμή</string>
@@ -1302,14 +1291,10 @@
     <string name="together_name_hint">Οι φίλοι σας βλέπουν αυτό το όνομα στο δωμάτιο</string>
     <string name="together_start_room">Δημιουργία δωματίου</string>
     <string name="together_code_hint">Κωδικός 8 χαρακτήρων από τον οικοδεσπότη</string>
-    <string name="together_host_hint">Εσείς επιλέγετε τη μουσική. Θα λάβετε κωδικό, σύνδεσμο και κωδικό QR για κοινή χρήση.</string>
-    <string name="together_join_hint">Ζητήστε τον κωδικό από τον οικοδεσπότη ή ανοίξτε τον σύνδεσμο πρόσκλησης που σας έστειλε.</string>
     <string name="together_paste">Επικόλληση</string>
     <string name="together_how_title">Πώς λειτουργούν τα δωμάτια</string>
     <string name="together_how_sync_title">Πάντα συγχρονισμένα</string>
     <string name="together_how_sync_desc">Όλοι ακούνε το ίδιο δευτερόλεπτο του ίδιου τραγουδιού. Αναπαραγωγή, παύση και παράλειψη ακολουθούν τον οικοδεσπότη.</string>
-    <string name="together_how_invite_title">Προσκαλέστε όπως θέλετε</string>
-    <string name="together_how_invite_desc">Μοιραστείτε τον κωδικό, έναν σύνδεσμο ή έναν κωδικό QR. Ο οικοδεσπότης εγκρίνει κάθε επισκέπτη ξεχωριστά ή αφήνει όλους να μπαίνουν αυτόματα από τις ρυθμίσεις.</string>
     <string name="together_how_suggest_title">Όλοι προσθέτουν τραγούδια</string>
     <string name="together_how_suggest_desc">Οι επισκέπτες προτείνουν τραγούδια από το μενού οποιουδήποτε τραγουδιού και ο οικοδεσπότης επιλέγει τι μπαίνει στην ουρά.</string>
     <string name="together_how_free_title">Δωρεάν, χωρίς λογαριασμό</string>
@@ -1325,11 +1310,6 @@
     <string name="together_nothing_playing_guest">Ο οικοδεσπότης δεν έχει επιλέξει ακόμα τραγούδι.</string>
     <string name="together_up_next">Επόμενα: %d</string>
     <string name="together_suggested_by">Πρόταση από %s</string>
-    <string name="together_share_invite">Κοινή χρήση</string>
-    <string name="together_invite_text">Άκου μαζί μου στο Blazify. Δωμάτιο %1$s: %2$s</string>
-    <string name="together_qr">Κωδικός QR</string>
-    <string name="together_scan_to_join">Σαρώστε για συμμετοχή</string>
-    <string name="together_scan_desc">Στρέψτε την κάμερα ενός τηλεφώνου σε αυτόν τον κωδικό για να ανοίξει η πρόσκληση.</string>
     <string name="wrapped_msg_1_tease">Ελπίζουμε πραγματικά να μην απογοητευτείτε...</string>
     <string name="wrapped_msg_1_reveal">Αυτά είναι **%d λεπτά**. Απλώς ζεσταίνεστε;</string>
     <string name="wrapped_msg_2_tease">Δοκιμάζετε τα νερά, ε;</string>

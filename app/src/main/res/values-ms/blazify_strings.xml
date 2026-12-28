@@ -679,14 +679,10 @@
     <string name="together_name_hint">Rakan melihat nama ini dalam bilik</string>
     <string name="together_start_room">Mulakan bilik</string>
     <string name="together_code_hint">Kod 8 huruf daripada hos</string>
-    <string name="together_host_hint">Anda memilih muzik. Anda akan mendapat kod, pautan dan kod QR untuk dikongsi.</string>
-    <string name="together_join_hint">Minta kod daripada hos, atau buka pautan jemputan yang dihantarnya.</string>
     <string name="together_paste">Tampal</string>
     <string name="together_how_title">Cara bilik berfungsi</string>
     <string name="together_how_sync_title">Sentiasa serentak</string>
     <string name="together_how_sync_desc">Semua orang mendengar saat yang sama dalam lagu yang sama. Main, jeda dan langkau mengikut hos.</string>
-    <string name="together_how_invite_title">Jemput mengikut cara anda</string>
-    <string name="together_how_invite_desc">Kongsi kod, pautan atau kod QR. Hos membenarkan setiap tetamu masuk, atau membenarkan semua orang masuk secara automatik melalui tetapan.</string>
     <string name="together_how_suggest_title">Semua orang boleh menambah lagu</string>
     <string name="together_how_suggest_desc">Tetamu mencadangkan lagu daripada mana-mana menu lagu, dan hos memilih apa yang masuk ke barisan.</string>
     <string name="together_how_free_title">Percuma, tanpa akaun</string>
@@ -702,11 +698,6 @@
     <string name="together_nothing_playing_guest">Hos belum memilih lagu.</string>
     <string name="together_up_next">%d seterusnya</string>
     <string name="together_suggested_by">Dicadangkan oleh %s</string>
-    <string name="together_share_invite">Kongsi</string>
-    <string name="together_invite_text">Dengar bersama saya di Blazify. Bilik %1$s: %2$s</string>
-    <string name="together_qr">Kod QR</string>
-    <string name="together_scan_to_join">Imbas untuk menyertai</string>
-    <string name="together_scan_desc">Halakan kamera telefon ke kod ini untuk membuka jemputan.</string>
     <string name="unblock">Nyahsekat</string>
     <string name="user_blocked_by_host">Disekat oleh hos</string>
     <string name="ai_lyrics_translation">Terjemahan lirik AI</string>
@@ -877,13 +868,6 @@
     <string name="artist_unblocked">%1$s boleh muncul semula</string>
     <string name="blocked_artists">Artis disekat</string>
     <string name="blocked_artists_desc">Artis yang anda minta supaya tidak didengar</string>
-    <string name="share_playlist">Kongsi senarai main</string>
-    <string name="share_playlist_ways">Pautan atau segi empat untuk diimbas dengan kamera</string>
-    <string name="share_playlist_hint">Sesiapa sahaja yang ada Blazify boleh membukanya dan menyimpan senarai main ini. Lagu-lagu dibawa dalam pautan itu sendiri, bukan melalui mana-mana laman web.</string>
-    <string name="shared_playlist_title">Simpan senarai main ini?</string>
-    <string name="shared_playlist_kept">Menyimpan %1$d daripada %2$d lagu</string>
-    <string name="shared_playlist_failed">Tidak dapat menyimpan senarai main itu</string>
-    <string name="share_playlist_trimmed">Pautan boleh memuatkan %1$d lagu, jadi %2$d lagu terakhir ditinggalkan.</string>
     <string name="blocked_artists_empty">Tiada artis disekat. Pilih Sekat dalam menu artis atau lagu untuk menyekatnya.</string>
     <string name="save_data_on_mobile">Jimatkan data pada rangkaian mudah alih</string>
     <string name="save_data_on_mobile_desc">Dengan Kualiti audio pada Auto, strim pada 128 kbps menggunakan data mudah alih. Matikan untuk kualiti penuh di mana-mana</string>
@@ -1355,9 +1339,6 @@
     </plurals>
     <plurals name="local_music_folders_some">
         <item quantity="other">%1$d folder</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="other">%1$s, %2$d lagu, dikongsi dengan anda.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="other">%1$d akaun lagi</item>

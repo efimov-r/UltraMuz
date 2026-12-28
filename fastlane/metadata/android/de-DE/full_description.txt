@@ -60,4 +60,3 @@ Blazify steht unter der GNU General Public License v3.0. Der Streaming-Kern baut
 Blazify steht in keiner Verbindung zu YouTube, Google LLC oder deren verbundenen Unternehmen und wird von diesen weder finanziert noch autorisiert oder befürwortet.
 
 Quellcode, Releases und Issue-Tracker: https://github.com/rajendra7169/blazify
-Website: https://rajendra7169.github.io/blazify/

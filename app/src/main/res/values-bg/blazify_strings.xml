@@ -688,14 +688,10 @@
     <string name="together_name_hint">Приятелите ви виждат това име в стаята</string>
     <string name="together_start_room">Създай стая</string>
     <string name="together_code_hint">8-буквен код от домакина</string>
-    <string name="together_host_hint">Вие избирате музиката. Получавате код, линк и QR код за споделяне.</string>
-    <string name="together_join_hint">Поискайте кода от домакина или отворете линка за покана, който ви е изпратил.</string>
     <string name="together_paste">Постави</string>
     <string name="together_how_title">Как работят стаите</string>
     <string name="together_how_sync_title">Винаги в синхрон</string>
     <string name="together_how_sync_desc">Всички чуват една и съща секунда от една и съща песен. Пускането, паузата и прескачането следват домакина.</string>
-    <string name="together_how_invite_title">Канете както искате</string>
-    <string name="together_how_invite_desc">Споделете кода, линк или QR код. Домакинът пуска всеки гост или пуска всички автоматично от настройките.</string>
     <string name="together_how_suggest_title">Всеки добавя песни</string>
     <string name="together_how_suggest_desc">Гостите предлагат песни от менюто на всяка песен, а домакинът избира какво влиза в опашката.</string>
     <string name="together_how_free_title">Безплатно, без акаунт</string>
@@ -711,11 +707,6 @@
     <string name="together_nothing_playing_guest">Домакинът още не е избрал песен.</string>
     <string name="together_up_next">Следващи: %d</string>
     <string name="together_suggested_by">Предложено от %s</string>
-    <string name="together_share_invite">Сподели</string>
-    <string name="together_invite_text">Слушай с мен в Blazify. Стая %1$s: %2$s</string>
-    <string name="together_qr">QR код</string>
-    <string name="together_scan_to_join">Сканирайте, за да влезете</string>
-    <string name="together_scan_desc">Насочете камерата на телефон към този код, за да отворите поканата.</string>
     <string name="unblock">Отблокирай</string>
     <string name="user_blocked_by_host">Блокиран от домакина</string>
     <string name="ai_lyrics_translation">AI превод на текстовете</string>
@@ -886,13 +877,6 @@
     <string name="artist_unblocked">%1$s може да се появява отново</string>
     <string name="blocked_artists">Блокирани изпълнители</string>
     <string name="blocked_artists_desc">Изпълнители, които сте поискали да не чувате</string>
-    <string name="share_playlist">Сподели плейлиста</string>
-    <string name="share_playlist_ways">Линк или квадратен код за сканиране с камера</string>
-    <string name="share_playlist_hint">Всеки с Blazify може да отвори това и да запази плейлиста. Песните се пренасят в самия линк, а не през уебсайт.</string>
-    <string name="shared_playlist_title">Да се запази ли този плейлист?</string>
-    <string name="shared_playlist_kept">Запазени %1$d от %2$d песни</string>
-    <string name="shared_playlist_failed">Плейлистът не можа да бъде запазен</string>
-    <string name="share_playlist_trimmed">Един линк побира %1$d песни, затова последните %2$d са пропуснати.</string>
     <string name="blocked_artists_empty">Няма блокирани изпълнители. Изберете „Блокирай“ в менюто на изпълнител или песен, за да блокирате.</string>
     <string name="save_data_on_mobile">Пести данни в мобилни мрежи</string>
     <string name="save_data_on_mobile_desc">При качество на звука „Автоматично“ стриймва с 128 kbps през мобилни данни. Изключете за пълно качество навсякъде</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d папка</item>
         <item quantity="other">%1$d папки</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, една песен, споделен с вас.</item>
-        <item quantity="other">%1$s, %2$d песни, споделен с вас.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">Още %1$d акаунт</item>

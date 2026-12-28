@@ -862,13 +862,6 @@
     <string name="artist_unblocked">%1$s יכול להופיע שוב</string>
     <string name="blocked_artists">אמנים חסומים</string>
     <string name="blocked_artists_desc">אמנים שביקשת לא לשמוע</string>
-    <string name="share_playlist">שתף פלייליסט</string>
-    <string name="share_playlist_ways">קישור או ריבוע לסריקה במצלמה</string>
-    <string name="share_playlist_hint">כל מי שיש לו Blazify יכול לפתוח את זה ולשמור את הפלייליסט. השירים עוברים בתוך הקישור עצמו, לא דרך אתר כלשהו.</string>
-    <string name="shared_playlist_title">לשמור את הפלייליסט הזה?</string>
-    <string name="shared_playlist_kept">נשמרו %1$d מתוך %2$d שירים</string>
-    <string name="shared_playlist_failed">לא ניתן לשמור את הפלייליסט</string>
-    <string name="share_playlist_trimmed">קישור מכיל %1$d שירים, ולכן %2$d האחרונים לא נכללו.</string>
     <string name="blocked_artists_empty">אין אמנים חסומים. בחר \"חסום\" בתפריט של אמן או של שיר כדי לחסום אותו.</string>
     <string name="save_data_on_mobile">חסוך בנתונים ברשת סלולרית</string>
     <string name="save_data_on_mobile_desc">כשאיכות השמע על אוטומטי, הזרם ב-128 kbps בנתונים סלולריים. כבה לאיכות מלאה בכל מקום</string>
@@ -1136,11 +1129,6 @@
     <string name="cast">העברה</string>
     <string name="beta_updates">קבל עדכוני בטא</string>
     <string name="beta_updates_desc">נסה גרסאות חדשות לפני כולם. בגרסאות בטא עלולים להיות באגים; כבה את זה כדי לחכות לעדכון היציב הבא.</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, שיר אחד, שותף איתך.</item>
-        <item quantity="two">%1$s, %2$d שירים, שותפו איתך.</item>
-        <item quantity="other">%1$s, %2$d שירים, שותפו איתך.</item>
-    </plurals>
     <string name="sync_lyrics_title">סנכרן את מילות השיר</string>
     <string name="sync_lyrics_menu_desc">הקש בזמן שהשיר מתנגן כדי לתזמן כל שורה</string>
     <string name="sync_lyrics_hint">הקש כשכל שורה מתחילה</string>
@@ -1312,14 +1300,10 @@
     <string name="together_name_hint">החברים יראו את השם הזה בחדר</string>
     <string name="together_start_room">יצירת חדר</string>
     <string name="together_code_hint">קוד בן 8 אותיות מהמארח</string>
-    <string name="together_host_hint">אתם בוחרים את המוזיקה. תקבלו קוד, קישור וקוד QR לשיתוף.</string>
-    <string name="together_join_hint">בקשו מהמארח את הקוד, או פתחו את קישור ההזמנה שנשלח אליכם.</string>
     <string name="together_paste">הדבקה</string>
     <string name="together_how_title">איך חדרים עובדים</string>
     <string name="together_how_sync_title">תמיד מסונכרנים</string>
     <string name="together_how_sync_desc">כולם שומעים את אותה שנייה של אותו שיר. ניגון, השהיה ודילוגים נקבעים על ידי המארח.</string>
-    <string name="together_how_invite_title">מזמינים איך שנוח</string>
-    <string name="together_how_invite_desc">שתפו את הקוד, קישור או קוד QR. המארח מאשר כל אורח, או מכניס את כולם אוטומטית דרך ההגדרות.</string>
     <string name="together_how_suggest_title">כולם מוסיפים שירים</string>
     <string name="together_how_suggest_desc">אורחים מציעים שירים מהתפריט של כל שיר, והמארח בוחר מה נכנס לתור.</string>
     <string name="together_how_free_title">חינם, בלי חשבון</string>
@@ -1335,11 +1319,6 @@
     <string name="together_nothing_playing_guest">המארח עדיין לא בחר שיר.</string>
     <string name="together_up_next">%d הבאים בתור</string>
     <string name="together_suggested_by">הוצע על ידי %s</string>
-    <string name="together_share_invite">שיתוף</string>
-    <string name="together_invite_text">האזינו איתי ב-Blazify. חדר %1$s: %2$s</string>
-    <string name="together_qr">קוד QR</string>
-    <string name="together_scan_to_join">סרקו כדי להצטרף</string>
-    <string name="together_scan_desc">כוונו מצלמת טלפון לקוד הזה כדי לפתוח את ההזמנה.</string>
     <string name="wrapped_msg_1_tease">ממש מקווים שלא תתאכזבו...</string>
     <string name="wrapped_msg_1_reveal">זה **%d דקות**. רק מתחממים?</string>
     <string name="wrapped_msg_2_tease">בודקים את המים, אה?</string>

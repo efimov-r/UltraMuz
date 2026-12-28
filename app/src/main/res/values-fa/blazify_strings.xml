@@ -684,14 +684,10 @@
     <string name="together_name_hint">دوستان این نام را در اتاق می‌بینند</string>
     <string name="together_start_room">شروع یک اتاق</string>
     <string name="together_code_hint">کد ۸ حرفی از میزبان</string>
-    <string name="together_host_hint">موسیقی را شما انتخاب می‌کنید. یک کد، یک پیوند و یک کد QR برای اشتراک‌گذاری می‌گیرید.</string>
-    <string name="together_join_hint">کد را از میزبان بخواهید یا پیوند دعوتی را که فرستاده باز کنید.</string>
     <string name="together_paste">چسباندن</string>
     <string name="together_how_title">اتاق‌ها چطور کار می‌کنند</string>
     <string name="together_how_sync_title">همیشه هماهنگ</string>
     <string name="together_how_sync_desc">همه همان ثانیه از همان آهنگ را می‌شنوند. پخش، مکث و رد کردن از میزبان پیروی می‌کند.</string>
-    <string name="together_how_invite_title">دعوت به روش خودتان</string>
-    <string name="together_how_invite_desc">کد، پیوند یا کد QR را به اشتراک بگذارید. میزبان هر مهمان را راه می‌دهد، یا از تنظیمات همه را خودکار راه می‌دهد.</string>
     <string name="together_how_suggest_title">همه آهنگ اضافه می‌کنند</string>
     <string name="together_how_suggest_desc">مهمانان از منوی هر آهنگ پیشنهاد می‌دهند و میزبان انتخاب می‌کند چه چیزی به صف برود.</string>
     <string name="together_how_free_title">رایگان، بدون حساب</string>
@@ -707,11 +703,6 @@
     <string name="together_nothing_playing_guest">میزبان هنوز آهنگی انتخاب نکرده است.</string>
     <string name="together_up_next">%d آهنگ بعدی</string>
     <string name="together_suggested_by">پیشنهاد %s</string>
-    <string name="together_share_invite">اشتراک‌گذاری</string>
-    <string name="together_invite_text">با من در Blazify گوش بده. اتاق %1$s: %2$s</string>
-    <string name="together_qr">کد QR</string>
-    <string name="together_scan_to_join">برای پیوستن اسکن کنید</string>
-    <string name="together_scan_desc">دوربین گوشی را به سمت این کد بگیرید تا دعوت باز شود.</string>
     <string name="unblock">رفع مسدودیت</string>
     <string name="user_blocked_by_host">توسط میزبان مسدود شده</string>
     <string name="ai_lyrics_translation">ترجمه متن آهنگ با هوش مصنوعی</string>
@@ -882,13 +873,6 @@
     <string name="artist_unblocked">%1$s می‌تواند دوباره بیاید</string>
     <string name="blocked_artists">هنرمندان مسدودشده</string>
     <string name="blocked_artists_desc">هنرمندانی که خواسته‌اید نشنوید</string>
-    <string name="share_playlist">اشتراک‌گذاری فهرست پخش</string>
-    <string name="share_playlist_ways">یک پیوند یا مربعی برای گرفتن دوربین به سمتش</string>
-    <string name="share_playlist_hint">هر کسی که Blazify دارد می‌تواند این را باز کند و فهرست پخش را نگه دارد. آهنگ‌ها درون خود پیوند هستند، نه از طریق هیچ وب‌سایتی.</string>
-    <string name="shared_playlist_title">این فهرست پخش نگه داشته شود؟</string>
-    <string name="shared_playlist_kept">%1$d آهنگ از %2$d نگه داشته شد</string>
-    <string name="shared_playlist_failed">نگه داشتن این فهرست پخش ممکن نشد</string>
-    <string name="share_playlist_trimmed">هر پیوند %1$d آهنگ جا دارد، پس %2$d آهنگ آخر کنار گذاشته شد.</string>
     <string name="blocked_artists_empty">هنرمند مسدودشده‌ای نیست. برای مسدود کردن، در منوی هنرمند یا آهنگ گزینه مسدود کردن را انتخاب کنید.</string>
     <string name="save_data_on_mobile">صرفه‌جویی در داده روی شبکه موبایل</string>
     <string name="save_data_on_mobile_desc">وقتی کیفیت صدا روی خودکار است، روی داده موبایل با 128 kbps پخش می‌شود. برای کیفیت کامل در همه‌جا خاموش کنید</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d پوشه</item>
         <item quantity="other">%1$d پوشه</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s، یک آهنگ، با شما به اشتراک گذاشته شد.</item>
-        <item quantity="other">%1$s، %2$d آهنگ، با شما به اشتراک گذاشته شد.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">%1$d حساب دیگر</item>

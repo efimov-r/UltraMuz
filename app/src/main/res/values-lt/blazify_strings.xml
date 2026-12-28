@@ -694,14 +694,10 @@
     <string name="together_name_hint">Draugai matys šį vardą kambaryje</string>
     <string name="together_start_room">Pradėti kambarį</string>
     <string name="together_code_hint">8 raidžių šeimininko kodas</string>
-    <string name="together_host_hint">Muziką renkatės jūs. Gausite kodą, nuorodą ir QR kodą, kuriais galėsite dalytis.</string>
-    <string name="together_join_hint">Paprašykite šeimininko kodo arba atidarykite jo atsiųstą kvietimo nuorodą.</string>
     <string name="together_paste">Įklijuoti</string>
     <string name="together_how_title">Kaip veikia kambariai</string>
     <string name="together_how_sync_title">Visada kartu</string>
     <string name="together_how_sync_desc">Visi girdi tą pačią tos pačios dainos sekundę. Grojimas, pauzė ir praleidimai seka šeimininką.</string>
-    <string name="together_how_invite_title">Kvieskite kaip patogu</string>
-    <string name="together_how_invite_desc">Dalykitės kodu, nuoroda ar QR kodu. Šeimininkas įleidžia kiekvieną svečią arba nustatymuose leidžia įeiti visiems automatiškai.</string>
     <string name="together_how_suggest_title">Dainas prideda visi</string>
     <string name="together_how_suggest_desc">Svečiai siūlo dainas iš bet kurio dainos meniu, o šeimininkas renkasi, kas pateks į eilę.</string>
     <string name="together_how_free_title">Nemokamai, be paskyros</string>
@@ -717,11 +713,6 @@
     <string name="together_nothing_playing_guest">Šeimininkas dar nepasirinko dainos.</string>
     <string name="together_up_next">Toliau eilėje: %d</string>
     <string name="together_suggested_by">Pasiūlė %s</string>
-    <string name="together_share_invite">Bendrinti</string>
-    <string name="together_invite_text">Klausykis kartu su manimi per Blazify. Kambarys %1$s: %2$s</string>
-    <string name="together_qr">QR kodas</string>
-    <string name="together_scan_to_join">Nuskenuokite, kad prisijungtumėte</string>
-    <string name="together_scan_desc">Nukreipkite telefono kamerą į šį kodą, kad atidarytumėte kvietimą.</string>
     <string name="unblock">Atblokuoti</string>
     <string name="user_blocked_by_host">Užblokuota šeimininko</string>
     <string name="ai_lyrics_translation">DI dainų žodžių vertimas</string>
@@ -892,13 +883,6 @@
     <string name="artist_unblocked">%1$s vėl gali pasirodyti</string>
     <string name="blocked_artists">Užblokuoti atlikėjai</string>
     <string name="blocked_artists_desc">Atlikėjai, kurių paprašėte negroti</string>
-    <string name="share_playlist">Bendrinti grojaraštį</string>
-    <string name="share_playlist_ways">Nuoroda arba kodas, į kurį galima nukreipti kamerą</string>
-    <string name="share_playlist_hint">Kiekvienas, turintis Blazify, gali tai atidaryti ir išsaugoti grojaraštį. Dainos keliauja pačioje nuorodoje, ne per kokią nors svetainę.</string>
-    <string name="shared_playlist_title">Išsaugoti šį grojaraštį?</string>
-    <string name="shared_playlist_kept">Išsaugota %1$d iš %2$d dainų</string>
-    <string name="shared_playlist_failed">Nepavyko išsaugoti šio grojaraščio</string>
-    <string name="share_playlist_trimmed">Nuorodoje telpa %1$d dainų, todėl paskutinės %2$d praleistos.</string>
     <string name="blocked_artists_empty">Užblokuotų atlikėjų nėra. Atlikėjo ar dainos meniu pasirinkite „Blokuoti“, kad jį užblokuotumėte.</string>
     <string name="save_data_on_mobile">Taupyti duomenis mobiliajame tinkle</string>
     <string name="save_data_on_mobile_desc">Kai garso kokybė nustatyta į „Automatinė“, mobiliuoju internetu transliuoti 128 kbps. Išjunkite, kad visur būtų visa kokybė</string>
@@ -1379,12 +1363,6 @@
         <item quantity="few">%1$d aplankai</item>
         <item quantity="many">%1$d aplanko</item>
         <item quantity="other">%1$d aplankų</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, %2$d daina, bendrinama su jumis.</item>
-        <item quantity="few">%1$s, %2$d dainos, bendrinama su jumis.</item>
-        <item quantity="many">%1$s, %2$d dainos, bendrinama su jumis.</item>
-        <item quantity="other">%1$s, %2$d dainų, bendrinama su jumis.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">Dar %1$d paskyra</item>

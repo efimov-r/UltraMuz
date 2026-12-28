@@ -460,10 +460,7 @@ private fun TogetherSampleInterior(accent: Color, pureBlack: Boolean) {
                 Spacer(Modifier.height(2.dp))
                 Text(stringResource(R.string.listen_together_you_are_host), color = cs.onSurfaceVariant, fontSize = 5.5.sp, lineHeight = 6.sp)
                 Spacer(Modifier.height(6.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    SamplePill(stringResource(R.string.copy_link), cs.secondaryContainer, cs.onSecondaryContainer, icon = R.drawable.link)
-                    SamplePill(stringResource(R.string.copy_code), cs.secondaryContainer, cs.onSecondaryContainer, icon = R.drawable.content_copy)
-                }
+                SamplePill(stringResource(R.string.copy_code), cs.secondaryContainer, cs.onSecondaryContainer, icon = R.drawable.content_copy)
             }
 
             // Who's in the room — the host gets the crown.

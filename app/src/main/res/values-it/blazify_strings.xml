@@ -948,13 +948,6 @@
     <string name="artist_unblocked">%1$s può ricomparire</string>
     <string name="blocked_artists">Artisti bloccati</string>
     <string name="blocked_artists_desc">Artisti che hai chiesto di non sentire</string>
-    <string name="share_playlist">Condividi playlist</string>
-    <string name="share_playlist_ways">Un link o un codice da inquadrare con la fotocamera</string>
-    <string name="share_playlist_hint">Chiunque abbia Blazify può aprirlo e tenere la playlist. I brani viaggiano nel link stesso, non attraverso un sito web.</string>
-    <string name="shared_playlist_title">Tenere questa playlist?</string>
-    <string name="shared_playlist_kept">Tenuti %1$d brani su %2$d</string>
-    <string name="shared_playlist_failed">Impossibile tenere la playlist</string>
-    <string name="share_playlist_trimmed">Un link contiene %1$d brani, quindi gli ultimi %2$d sono esclusi.</string>
     <string name="blocked_artists_empty">Nessun artista bloccato. Scegli Blocca nel menu di un artista o di un brano per bloccarlo.</string>
     <string name="save_data_on_mobile">Risparmia dati sulla rete mobile</string>
     <string name="save_data_on_mobile_desc">Con Qualità audio su Auto, riproduce a 128 kbps con i dati mobili. Disattiva per la qualità piena ovunque</string>
@@ -1136,10 +1129,6 @@
     <string name="cast">Trasmetti</string>
     <string name="beta_updates">Ricevi aggiornamenti beta</string>
     <string name="beta_updates_desc">Prova le nuove versioni prima di tutti. Le beta possono avere bug; disattiva per aspettare il prossimo aggiornamento stabile.</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, un brano, condiviso con te.</item>
-        <item quantity="other">%1$s, %2$d brani, condivisi con te.</item>
-    </plurals>
     <string name="sync_lyrics_title">Sincronizza il testo</string>
     <string name="sync_lyrics_menu_desc">Tocca a tempo mentre il brano suona per sincronizzare ogni riga</string>
     <string name="sync_lyrics_hint">Tocca all\'inizio di ogni riga</string>
@@ -1307,14 +1296,10 @@
     <string name="together_name_hint">Gli amici vedono questo nome nella stanza</string>
     <string name="together_start_room">Crea una stanza</string>
     <string name="together_code_hint">Codice di 8 lettere dell\'host</string>
-    <string name="together_host_hint">Scegli tu la musica. Ricevi un codice, un link e un codice QR da condividere.</string>
-    <string name="together_join_hint">Chiedi il codice all\'host o apri il link di invito che ti ha inviato.</string>
     <string name="together_paste">Incolla</string>
     <string name="together_how_title">Come funzionano le stanze</string>
     <string name="together_how_sync_title">Sempre a tempo</string>
     <string name="together_how_sync_desc">Tutti sentono lo stesso secondo dello stesso brano. Riproduzione, pausa e salti seguono l\'host.</string>
-    <string name="together_how_invite_title">Invita come vuoi</string>
-    <string name="together_how_invite_desc">Condividi il codice, un link o un codice QR. L\'host fa entrare ogni ospite, oppure tutti automaticamente dalle impostazioni.</string>
     <string name="together_how_suggest_title">Tutti aggiungono brani</string>
     <string name="together_how_suggest_desc">Gli ospiti suggeriscono brani dal menu di qualsiasi brano e l\'host sceglie cosa va in coda.</string>
     <string name="together_how_free_title">Gratis, senza account</string>
@@ -1330,11 +1315,6 @@
     <string name="together_nothing_playing_guest">L\'host non ha ancora scelto un brano.</string>
     <string name="together_up_next">%d in arrivo</string>
     <string name="together_suggested_by">Suggerito da %s</string>
-    <string name="together_share_invite">Condividi</string>
-    <string name="together_invite_text">Ascolta con me su Blazify. Stanza %1$s: %2$s</string>
-    <string name="together_qr">Codice QR</string>
-    <string name="together_scan_to_join">Scansiona per entrare</string>
-    <string name="together_scan_desc">Inquadra questo codice con la fotocamera di un telefono per aprire l\'invito.</string>
     <string name="wrapped_msg_1_tease">Spero proprio che tu non rimanga deluso...</string>
     <string name="wrapped_msg_1_reveal">Sono **%d minuti**. Ti stai ancora scaldando?</string>
     <string name="wrapped_msg_2_tease">Stiamo tastando il terreno, eh?</string>

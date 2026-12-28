@@ -9,7 +9,6 @@ package com.blazify.music.ui.screens
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
-import android.content.Intent
 import android.widget.Toast
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
@@ -86,7 +85,6 @@ import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
-import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
@@ -118,7 +116,6 @@ import com.blazify.music.listentogether.UserInfo
 import com.blazify.music.ui.component.BlazeLoader
 import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.ui.component.IconButton
-import com.blazify.music.ui.menu.qrCode
 import com.blazify.music.ui.utils.backToMain
 import com.blazify.music.utils.rememberPreference
 import kotlinx.coroutines.delay
@@ -128,10 +125,7 @@ import kotlin.math.cos
 import kotlin.math.sin
 import androidx.compose.material3.IconButton as MaterialIconButton
 
-/** The page a room invite opens; the app catches it and joins the room in the link. */
-private fun inviteLink(roomCode: String) = "https://rajendra7169.github.io/blazify/listen?code=$roomCode"
-
-/** A room code out of pasted text: from an invite link, or a bare 8-letter code. */
+/** A room code out of pasted text: a bare 8-letter code, or the one in the invite link a friend's Blazify sends. */
 private fun roomCodeIn(text: String): String? {
     Regex("""[?&](?:code|room)=([A-Za-z0-9]{8})""").find(text)?.let { return it.groupValues[1].uppercase() }
     return Regex("""\b[A-Za-z0-9]{8}\b""").find(text.trim())?.value?.uppercase()
@@ -141,15 +135,6 @@ private fun copyToClipboard(context: Context, label: String, text: String) {
     val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
     clipboard.setPrimaryClip(ClipData.newPlainText(label, text))
     Toast.makeText(context, R.string.copied_to_clipboard, Toast.LENGTH_SHORT).show()
-}
-
-private fun shareInvite(context: Context, roomCode: String) {
-    val text = context.getString(R.string.together_invite_text, roomCode, inviteLink(roomCode))
-    val send = Intent(Intent.ACTION_SEND).apply {
-        type = "text/plain"
-        putExtra(Intent.EXTRA_TEXT, text)
-    }
-    context.startActivity(Intent.createChooser(send, context.getString(R.string.blaze_together)))
 }
 
 @Composable
@@ -186,7 +171,6 @@ fun ListenTogetherScreen(
 
     var selectedUserForMenu by rememberSaveable { mutableStateOf<String?>(null) }
     var selectedUsername by rememberSaveable { mutableStateOf<String?>(null) }
-    var showQr by rememberSaveable { mutableStateOf(false) }
 
     val invalidRoomCodeText = stringResource(R.string.invalid_room_code)
     val joinRequestDeniedText = stringResource(R.string.join_request_denied)
@@ -284,9 +268,6 @@ fun ListenTogetherScreen(
     }
 
     val room = roomState
-    if (showQr && room != null) {
-        InviteQrDialog(roomCode = room.roomCode, onDismiss = { showQr = false })
-    }
 
     val lazyListState = rememberLazyListState()
     val coroutineScope = rememberCoroutineScope()
@@ -366,8 +347,6 @@ fun ListenTogetherScreen(
                     isHost = isHost,
                     listenerCount = room.users.count { it.isConnected },
                     onCopyCode = { copyToClipboard(context, "Room Code", room.roomCode) },
-                    onShare = { shareInvite(context, room.roomCode) },
-                    onQr = { showQr = true },
                 )
             }
 
@@ -767,7 +746,7 @@ private fun StartOrJoinCard(
             ModeSwitch(joinMode = joinMode, onModeChange = onModeChange)
 
             Text(
-                text = stringResource(if (joinMode) R.string.together_join_hint else R.string.together_host_hint),
+                text = stringResource(if (joinMode) R.string.together_join_by_code_hint else R.string.together_host_code_hint),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -927,7 +906,7 @@ private fun HowRoomsWork() {
                 fontWeight = FontWeight.Bold,
             )
             HowRow(R.drawable.sync, R.string.together_how_sync_title, R.string.together_how_sync_desc)
-            HowRow(R.drawable.qr_code, R.string.together_how_invite_title, R.string.together_how_invite_desc)
+            HowRow(R.drawable.share, R.string.together_how_code_title, R.string.together_how_code_desc)
             HowRow(R.drawable.queue_music, R.string.together_how_suggest_title, R.string.together_how_suggest_desc)
             HowRow(R.drawable.person, R.string.together_how_free_title, R.string.together_how_free_desc)
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.5f))
@@ -966,15 +945,13 @@ private fun HowRow(
     }
 }
 
-/** The room's code, big and letter by letter, with every way to pass it on. */
+/** The room's code, big and letter by letter, with a button to copy it. */
 @Composable
 private fun RoomCard(
     roomCode: String,
     isHost: Boolean,
     listenerCount: Int,
     onCopyCode: () -> Unit,
-    onShare: () -> Unit,
-    onQr: () -> Unit,
 ) {
     val accent = MaterialTheme.colorScheme.primary
     val softText = MaterialTheme.colorScheme.onSurfaceVariant
@@ -1037,11 +1014,7 @@ private fun RoomCard(
                 style = MaterialTheme.typography.bodyMedium,
                 color = softText,
             )
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-                GlassAction(R.drawable.content_copy, R.string.copy_code, onCopyCode, Modifier.weight(1f))
-                GlassAction(R.drawable.share, R.string.together_share_invite, onShare, Modifier.weight(1f))
-                GlassAction(R.drawable.qr_code, R.string.together_qr, onQr, Modifier.weight(1f))
-            }
+            GlassAction(R.drawable.content_copy, R.string.copy_code, onCopyCode, Modifier.fillMaxWidth())
         }
     }
 }
@@ -1064,56 +1037,6 @@ private fun GlassAction(
             Spacer(Modifier.height(4.dp))
             Text(stringResource(label), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurface, maxLines = 1)
         }
-    }
-}
-
-@Composable
-private fun InviteQrDialog(
-    roomCode: String,
-    onDismiss: () -> Unit,
-) {
-    val context = LocalContext.current
-    val link = inviteLink(roomCode)
-    val bitmap = remember(link) { qrCode(link)?.asImageBitmap() }
-    DefaultDialog(
-        onDismiss = onDismiss,
-        title = { Text(stringResource(R.string.together_scan_to_join), fontWeight = FontWeight.Bold) },
-        buttons = {
-            TextButton(onClick = { copyToClipboard(context, "Listen Together Link", link) }) {
-                Text(stringResource(R.string.copy_link))
-            }
-            TextButton(onClick = onDismiss) { Text(stringResource(android.R.string.ok)) }
-        },
-    ) {
-        if (bitmap != null) {
-            Image(
-                bitmap = bitmap,
-                contentDescription = link,
-                contentScale = ContentScale.Fit,
-                modifier =
-                    Modifier
-                        .size(232.dp)
-                        .clip(RoundedCornerShape(16.dp))
-                        .background(Color.White)
-                        .padding(10.dp),
-            )
-        }
-        Spacer(Modifier.height(12.dp))
-        Text(
-            text = roomCode,
-            fontFamily = FontFamily.Monospace,
-            fontWeight = FontWeight.Bold,
-            letterSpacing = 4.sp,
-            style = MaterialTheme.typography.titleLarge,
-            color = MaterialTheme.colorScheme.primary,
-        )
-        Spacer(Modifier.height(6.dp))
-        Text(
-            text = stringResource(R.string.together_scan_desc),
-            style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            textAlign = TextAlign.Center,
-        )
     }
 }
 

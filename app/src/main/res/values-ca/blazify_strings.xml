@@ -858,14 +858,10 @@
     <string name="together_name_hint">Els amics veuen aquest nom a la sala</string>
     <string name="together_start_room">Crea una sala</string>
     <string name="together_code_hint">Codi de 8 lletres de l\'amfitrió</string>
-    <string name="together_host_hint">Tu tries la música. Reps un codi, un enllaç i un codi QR per compartir.</string>
-    <string name="together_join_hint">Demana el codi a l\'amfitrió o obre l\'enllaç d\'invitació que t\'ha enviat.</string>
     <string name="together_paste">Enganxa</string>
     <string name="together_how_title">Com funcionen les sales</string>
     <string name="together_how_sync_title">Sempre sincronitzats</string>
     <string name="together_how_sync_desc">Tothom sent el mateix segon de la mateixa cançó. Reproduir, pausar i saltar segueixen l\'amfitrió.</string>
-    <string name="together_how_invite_title">Convida com vulguis</string>
-    <string name="together_how_invite_desc">Comparteix el codi, un enllaç o un codi QR. L\'amfitrió deixa entrar cada convidat, o tothom automàticament des de la configuració.</string>
     <string name="together_how_suggest_title">Tothom afegeix cançons</string>
     <string name="together_how_suggest_desc">Els convidats suggereixen cançons des del menú de qualsevol cançó, i l\'amfitrió tria què entra a la cua.</string>
     <string name="together_how_free_title">Gratuït i sense compte</string>
@@ -881,11 +877,6 @@
     <string name="together_nothing_playing_guest">L\'amfitrió encara no ha triat cap cançó.</string>
     <string name="together_up_next">%d a continuació</string>
     <string name="together_suggested_by">Suggerida per %s</string>
-    <string name="together_share_invite">Comparteix</string>
-    <string name="together_invite_text">Escolta amb mi a Blazify. Sala %1$s: %2$s</string>
-    <string name="together_qr">Codi QR</string>
-    <string name="together_scan_to_join">Escaneja per unir-te</string>
-    <string name="together_scan_desc">Apunta la càmera d\'un telèfon a aquest codi per obrir la invitació.</string>
     <string name="ai_provider_mistral_help">Visita https://console.mistral.ai/api-keys</string>
     <string name="ai_system_prompt">Indicació del sistema</string>
     <string name="ai_system_prompt_default">Per defecte</string>
@@ -942,13 +933,6 @@
     <string name="artist_unblocked">%1$s pot tornar a sortir</string>
     <string name="blocked_artists">Artistes blocats</string>
     <string name="blocked_artists_desc">Artistes que has demanat no sentir</string>
-    <string name="share_playlist">Comparteix la llista</string>
-    <string name="share_playlist_ways">Un enllaç o un quadrat per apuntar-hi la càmera</string>
-    <string name="share_playlist_hint">Qualsevol persona amb Blazify pot obrir-ho i quedar-se la llista. Les cançons viatgen dins el mateix enllaç, no per cap lloc web.</string>
-    <string name="shared_playlist_title">Vols quedar-te aquesta llista?</string>
-    <string name="shared_playlist_kept">S\'han desat %1$d de %2$d cançons</string>
-    <string name="shared_playlist_failed">No s\'ha pogut desar la llista</string>
-    <string name="share_playlist_trimmed">Un enllaç admet %1$d cançons, així que les últimes %2$d queden fora.</string>
     <string name="blocked_artists_empty">No hi ha artistes blocats. Tria Bloca al menú d\'un artista o d\'una cançó per blocar-ne un.</string>
     <string name="save_data_on_mobile">Estalvia dades a la xarxa mòbil</string>
     <string name="save_data_on_mobile_desc">Amb la qualitat d\'àudio en Automàtica, reprodueix a 128 kbps amb dades mòbils. Desactiva-ho per tenir qualitat completa a tot arreu</string>
@@ -1371,11 +1355,6 @@
         <item quantity="one">%1$d carpeta</item>
         <item quantity="many">%1$d carpetes</item>
         <item quantity="other">%1$d carpetes</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, una cançó, compartida amb tu.</item>
-        <item quantity="many">%1$s, %2$d cançons, compartides amb tu.</item>
-        <item quantity="other">%1$s, %2$d cançons, compartides amb tu.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">%1$d compte més</item>

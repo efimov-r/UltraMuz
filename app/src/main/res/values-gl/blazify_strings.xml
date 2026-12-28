@@ -917,14 +917,10 @@
     <string name="together_name_hint">Os amigos ven este nome na sala</string>
     <string name="together_start_room">Crear unha sala</string>
     <string name="together_code_hint">Código de 8 letras do anfitrión</string>
-    <string name="together_host_hint">Ti escolles a música. Recibes un código, unha ligazón e un código QR para compartir.</string>
-    <string name="together_join_hint">Pídelle o código ao anfitrión ou abre a ligazón de invitación que che enviou.</string>
     <string name="together_paste">Pegar</string>
     <string name="together_how_title">Como funcionan as salas</string>
     <string name="together_how_sync_title">Sempre sincronizados</string>
     <string name="together_how_sync_desc">Todos escoitan o mesmo segundo da mesma canción. Reproducir, pausar e saltar seguen ao anfitrión.</string>
-    <string name="together_how_invite_title">Invita como queiras</string>
-    <string name="together_how_invite_desc">Comparte o código, unha ligazón ou un código QR. O anfitrión deixa entrar a cada convidado, ou a todos automaticamente desde os axustes.</string>
     <string name="together_how_suggest_title">Todos engaden cancións</string>
     <string name="together_how_suggest_desc">Os convidados suxiren cancións desde o menú de calquera canción e o anfitrión escolle o que entra na cola.</string>
     <string name="together_how_free_title">Gratis e sen conta</string>
@@ -940,11 +936,6 @@
     <string name="together_nothing_playing_guest">O anfitrión aínda non escolleu ningunha canción.</string>
     <string name="together_up_next">%d a seguir</string>
     <string name="together_suggested_by">Suxerida por %s</string>
-    <string name="together_share_invite">Compartir</string>
-    <string name="together_invite_text">Escoita comigo en Blazify. Sala %1$s: %2$s</string>
-    <string name="together_qr">Código QR</string>
-    <string name="together_scan_to_join">Escanea para unirte</string>
-    <string name="together_scan_desc">Apunta a cámara dun teléfono a este código para abrir a invitación.</string>
     <string name="palette_blaze">Blaze</string>
     <string name="enable_landscape_scaling">Escalado en horizontal</string>
     <string name="enable_landscape_scaling_desc">Escalar a interface en modo horizontal para pantallas grandes</string>
@@ -971,13 +962,6 @@
     <string name="artist_unblocked">%1$s pode volver aparecer</string>
     <string name="blocked_artists">Artistas bloqueados</string>
     <string name="blocked_artists_desc">Artistas que pediches non escoitar</string>
-    <string name="share_playlist">Compartir lista de reprodución</string>
-    <string name="share_playlist_ways">Unha ligazón ou un cadrado para apuntar cunha cámara</string>
-    <string name="share_playlist_hint">Calquera persoa con Blazify pode abrir isto e gardar a lista. As cancións van na propia ligazón, non a través de ningún sitio web.</string>
-    <string name="shared_playlist_title">Gardar esta lista de reprodución?</string>
-    <string name="shared_playlist_kept">Gardáronse %1$d de %2$d cancións</string>
-    <string name="shared_playlist_failed">Non se puido gardar esa lista de reprodución</string>
-    <string name="share_playlist_trimmed">Unha ligazón admite %1$d cancións, así que as últimas %2$d quedan fóra.</string>
     <string name="blocked_artists_empty">Non hai artistas bloqueados. Escolle Bloquear no menú dun artista ou dunha canción para bloquear un.</string>
     <string name="save_data_on_mobile">Aforrar datos nas redes móbiles</string>
     <string name="save_data_on_mobile_desc">Coa calidade de audio en Automática, transmite a 128 kbps con datos móbiles. Desactívao para ter calidade completa en todas partes</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d cartafol</item>
         <item quantity="other">%1$d cartafoles</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, unha canción, compartida contigo.</item>
-        <item quantity="other">%1$s, %2$d cancións, compartida contigo.</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">%1$d conta máis</item>

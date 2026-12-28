@@ -856,13 +856,6 @@
     <string name="artist_unblocked">%1$s kan weer voorbijkomen</string>
     <string name="blocked_artists">Geblokkeerde artiesten</string>
     <string name="blocked_artists_desc">Artiesten die je niet wilt horen</string>
-    <string name="share_playlist">Afspeellijst delen</string>
-    <string name="share_playlist_ways">Een link of een code om met een camera te scannen</string>
-    <string name="share_playlist_hint">Iedereen met Blazify kan dit openen en de afspeellijst bewaren. De nummers zitten in de link zelf, niet op een website.</string>
-    <string name="shared_playlist_title">Deze afspeellijst bewaren?</string>
-    <string name="shared_playlist_kept">%1$d van %2$d nummers bewaard</string>
-    <string name="shared_playlist_failed">Kon die afspeellijst niet bewaren</string>
-    <string name="share_playlist_trimmed">Een link kan %1$d nummers bevatten, dus de laatste %2$d vallen weg.</string>
     <string name="blocked_artists_empty">Geen geblokkeerde artiesten. Kies Blokkeren in het menu van een artiest of nummer om er een te blokkeren.</string>
     <string name="save_data_on_mobile">Data besparen op mobiele netwerken</string>
     <string name="save_data_on_mobile_desc">Met audiokwaliteit op Automatisch wordt op mobiele data gestreamd op 128 kbps. Zet uit voor volle kwaliteit overal</string>
@@ -1128,10 +1121,6 @@
     <string name="cast">Casten</string>
     <string name="beta_updates">Bèta-updates ontvangen</string>
     <string name="beta_updates_desc">Probeer nieuwe versies eerder dan iedereen. Bèta\'s kunnen fouten bevatten; zet dit uit om op de volgende stabiele update te wachten.</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, één nummer, met je gedeeld.</item>
-        <item quantity="other">%1$s, %2$d nummers, met je gedeeld.</item>
-    </plurals>
     <string name="sync_lyrics_title">Songtekst synchroniseren</string>
     <string name="sync_lyrics_menu_desc">Tik mee terwijl het nummer speelt om elke regel te timen</string>
     <string name="sync_lyrics_hint">Tik als elke regel begint</string>
@@ -1302,14 +1291,10 @@
     <string name="together_name_hint">Vrienden zien deze naam in de kamer</string>
     <string name="together_start_room">Kamer maken</string>
     <string name="together_code_hint">Code van 8 letters van de host</string>
-    <string name="together_host_hint">Jij kiest de muziek. Je krijgt een code, een link en een QR-code om te delen.</string>
-    <string name="together_join_hint">Vraag de host om de code, of open de uitnodigingslink die je hebt gekregen.</string>
     <string name="together_paste">Plakken</string>
     <string name="together_how_title">Zo werken kamers</string>
     <string name="together_how_sync_title">Altijd gelijk</string>
     <string name="together_how_sync_desc">Iedereen hoort dezelfde seconde van hetzelfde nummer. Afspelen, pauzeren en overslaan volgen de host.</string>
-    <string name="together_how_invite_title">Nodig uit zoals je wilt</string>
-    <string name="together_how_invite_desc">Deel de code, een link of een QR-code. De host laat elke gast binnen, of iedereen automatisch via de instellingen.</string>
     <string name="together_how_suggest_title">Iedereen voegt nummers toe</string>
     <string name="together_how_suggest_desc">Gasten stellen nummers voor via het menu van elk nummer, en de host kiest wat in de wachtrij komt.</string>
     <string name="together_how_free_title">Gratis, geen account</string>
@@ -1325,11 +1310,6 @@
     <string name="together_nothing_playing_guest">De host heeft nog geen nummer gekozen.</string>
     <string name="together_up_next">%d hierna</string>
     <string name="together_suggested_by">Voorgesteld door %s</string>
-    <string name="together_share_invite">Delen</string>
-    <string name="together_invite_text">Luister met me mee op Blazify. Kamer %1$s: %2$s</string>
-    <string name="together_qr">QR-code</string>
-    <string name="together_scan_to_join">Scan om mee te doen</string>
-    <string name="together_scan_desc">Richt de camera van een telefoon op deze code om de uitnodiging te openen.</string>
     <string name="wrapped_msg_1_tease">Ik hoop echt dat je niet teleurgesteld bent...</string>
     <string name="wrapped_msg_1_reveal">Dat is **%d minuten**. Nog aan het opwarmen?</string>
     <string name="wrapped_msg_2_tease">Even voorzichtig het water testen, hè?</string>

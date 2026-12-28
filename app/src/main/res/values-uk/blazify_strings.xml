@@ -869,13 +869,6 @@
     <string name="artist_unblocked">%1$s знову може з’являтися</string>
     <string name="blocked_artists">Заблоковані виконавці</string>
     <string name="blocked_artists_desc">Виконавці, яких ви не хочете чути</string>
-    <string name="share_playlist">Поділитися плейлистом</string>
-    <string name="share_playlist_ways">Посилання або QR-код для камери</string>
-    <string name="share_playlist_hint">Будь-хто з Blazify може відкрити це й зберегти плейлист. Пісні передаються в самому посиланні, а не через будь-який сайт.</string>
-    <string name="shared_playlist_title">Зберегти цей плейлист?</string>
-    <string name="shared_playlist_kept">Збережено %1$d з %2$d пісень</string>
-    <string name="shared_playlist_failed">Не вдалося зберегти плейлист</string>
-    <string name="share_playlist_trimmed">Посилання вміщує %1$d пісень, тож останні %2$d не ввійшли.</string>
     <string name="blocked_artists_empty">Заблокованих виконавців немає. Щоб заблокувати, виберіть «Заблокувати» в меню виконавця або пісні.</string>
     <string name="save_data_on_mobile">Економити трафік у мобільній мережі</string>
     <string name="save_data_on_mobile_desc">Коли якість звуку «Авто», транслювати 128 кбіт/с через мобільні дані. Вимкніть для повної якості всюди</string>
@@ -1144,12 +1137,6 @@
     <string name="cast">Трансляція</string>
     <string name="beta_updates">Отримувати бета-оновлення</string>
     <string name="beta_updates_desc">Пробуйте нові версії раніше за всіх. Бета-версії можуть мати помилки; вимкніть, щоб чекати на наступне стабільне оновлення.</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, %2$d пісня, поділилися з вами.</item>
-        <item quantity="few">%1$s, %2$d пісні, поділилися з вами.</item>
-        <item quantity="many">%1$s, %2$d пісень, поділилися з вами.</item>
-        <item quantity="other">%1$s, %2$d пісні, поділилися з вами.</item>
-    </plurals>
     <string name="sync_lyrics_title">Синхронізувати текст</string>
     <string name="sync_lyrics_menu_desc">Натискайте під час пісні, щоб задати час кожного рядка</string>
     <string name="sync_lyrics_hint">Натискайте, коли починається кожен рядок</string>
@@ -1322,14 +1309,10 @@
     <string name="together_name_hint">Друзі бачитимуть це ім\'я в кімнаті</string>
     <string name="together_start_room">Створити кімнату</string>
     <string name="together_code_hint">Код із 8 символів від організатора</string>
-    <string name="together_host_hint">Музику обираєте ви. Ви отримаєте код, посилання та QR-код, щоб поділитися.</string>
-    <string name="together_join_hint">Попросіть в організатора код або відкрийте надіслане ним посилання-запрошення.</string>
     <string name="together_paste">Вставити</string>
     <string name="together_how_title">Як працюють кімнати</string>
     <string name="together_how_sync_title">Завжди синхронно</string>
     <string name="together_how_sync_desc">Усі чують ту саму секунду тієї самої пісні. Відтворення, пауза й перемикання — за командою організатора.</string>
-    <string name="together_how_invite_title">Запрошуйте як зручно</string>
-    <string name="together_how_invite_desc">Поділіться кодом, посиланням або QR-кодом. Організатор впускає кожного гостя вручну або вмикає в параметрах автоматичний вхід для всіх.</string>
     <string name="together_how_suggest_title">Пісні додають усі</string>
     <string name="together_how_suggest_desc">Гості пропонують пісні з меню будь-якої пісні, а організатор вирішує, що потрапить у чергу.</string>
     <string name="together_how_free_title">Безкоштовно, без акаунта</string>
@@ -1345,11 +1328,6 @@
     <string name="together_nothing_playing_guest">Організатор ще не обрав пісню.</string>
     <string name="together_up_next">Далі: %d</string>
     <string name="together_suggested_by">Пропозиція від %s</string>
-    <string name="together_share_invite">Поділитися</string>
-    <string name="together_invite_text">Слухай зі мною в Blazify. Кімната %1$s: %2$s</string>
-    <string name="together_qr">QR-код</string>
-    <string name="together_scan_to_join">Відскануйте, щоб приєднатися</string>
-    <string name="together_scan_desc">Наведіть камеру телефона на цей код, щоб відкрити запрошення.</string>
     <string name="wrapped_msg_1_tease">Дуже сподіваємося, що ви не розчаруєтеся...</string>
     <string name="wrapped_msg_1_reveal">Це **%d хв**. Лише розігріваєтеся?</string>
     <string name="wrapped_msg_2_tease">Поки що пробуєте воду?</string>

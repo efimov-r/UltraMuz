@@ -60,4 +60,3 @@ Blazify se distribuye bajo la GNU General Public License v3.0. Su núcleo de str
 Blazify no está afiliado a YouTube, Google LLC ni a ninguna de sus filiales, ni está financiado, autorizado o respaldado por ellos.
 
 Código fuente, versiones y seguimiento de incidencias: https://github.com/rajendra7169/blazify
-Sitio web: https://rajendra7169.github.io/blazify/

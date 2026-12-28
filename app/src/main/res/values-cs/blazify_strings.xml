@@ -957,13 +957,6 @@
     <string name="artist_unblocked">%1$s se může znovu objevit</string>
     <string name="blocked_artists">Blokovaní interpreti</string>
     <string name="blocked_artists_desc">Interpreti, které nechcete slyšet</string>
-    <string name="share_playlist">Sdílet playlist</string>
-    <string name="share_playlist_ways">Odkaz nebo čtverec, na který stačí namířit fotoaparát</string>
-    <string name="share_playlist_hint">Kdokoli s Blazify ho může otevřít a playlist si ponechat. Skladby jsou přímo v odkazu, nejdou přes žádný web.</string>
-    <string name="shared_playlist_title">Ponechat si tento playlist?</string>
-    <string name="shared_playlist_kept">Ponecháno %1$d z %2$d skladeb</string>
-    <string name="shared_playlist_failed">Playlist se nepodařilo ponechat</string>
-    <string name="share_playlist_trimmed">Odkaz pojme %1$d skladeb, takže posledních %2$d bylo vynecháno.</string>
     <string name="blocked_artists_empty">Žádní blokovaní interpreti. Interpreta zablokujete volbou Blokovat v nabídce interpreta nebo skladby.</string>
     <string name="save_data_on_mobile">Šetřit data v mobilní síti</string>
     <string name="save_data_on_mobile_desc">Při kvalitě zvuku Automaticky streamovat v mobilních datech v 128 kb/s. Vypněte pro plnou kvalitu všude</string>
@@ -1144,12 +1137,6 @@
     <string name="cast">Odeslat</string>
     <string name="beta_updates">Dostávat beta aktualizace</string>
     <string name="beta_updates_desc">Vyzkoušejte nové verze dřív než ostatní. Bety mohou mít chyby; vypnutím počkáte na další stabilní aktualizaci.</string>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, jedna skladba, sdíleno s vámi.</item>
-        <item quantity="few">%1$s, %2$d skladby, sdíleno s vámi.</item>
-        <item quantity="many">%1$s, %2$d skladby, sdíleno s vámi.</item>
-        <item quantity="other">%1$s, %2$d skladeb, sdíleno s vámi.</item>
-    </plurals>
     <string name="sync_lyrics_title">Synchronizovat text</string>
     <string name="sync_lyrics_menu_desc">Klepejte během přehrávání a načasujte každý řádek</string>
     <string name="sync_lyrics_hint">Klepněte, když začíná každý řádek</string>
@@ -1322,14 +1309,10 @@
     <string name="together_name_hint">Přátelé uvidí toto jméno v místnosti</string>
     <string name="together_start_room">Vytvořit místnost</string>
     <string name="together_code_hint">Osmiznakový kód od hostitele</string>
-    <string name="together_host_hint">Hudbu vybíráte vy. Dostanete kód, odkaz a QR kód ke sdílení.</string>
-    <string name="together_join_hint">Požádejte hostitele o kód nebo otevřete odkaz s pozvánkou, který vám poslal.</string>
     <string name="together_paste">Vložit</string>
     <string name="together_how_title">Jak místnosti fungují</string>
     <string name="together_how_sync_title">Vždy synchronně</string>
     <string name="together_how_sync_desc">Všichni slyší stejnou sekundu stejné skladby. Přehrávání, pozastavení a přeskakování řídí hostitel.</string>
-    <string name="together_how_invite_title">Pozvěte po svém</string>
-    <string name="together_how_invite_desc">Sdílejte kód, odkaz nebo QR kód. Hostitel pouští každého hosta zvlášť, nebo v nastavení zapne automatické připojení pro všechny.</string>
     <string name="together_how_suggest_title">Skladby přidává každý</string>
     <string name="together_how_suggest_desc">Hosté navrhují skladby z nabídky kterékoli skladby a hostitel rozhoduje, co se dostane do fronty.</string>
     <string name="together_how_free_title">Zdarma, bez účtu</string>
@@ -1345,11 +1328,6 @@
     <string name="together_nothing_playing_guest">Hostitel zatím nevybral skladbu.</string>
     <string name="together_up_next">Další: %d</string>
     <string name="together_suggested_by">Navrhl/a %s</string>
-    <string name="together_share_invite">Sdílet</string>
-    <string name="together_invite_text">Poslouchej se mnou v Blazify. Místnost %1$s: %2$s</string>
-    <string name="together_qr">QR kód</string>
-    <string name="together_scan_to_join">Naskenujte a připojte se</string>
-    <string name="together_scan_desc">Namiřte fotoaparát telefonu na tento kód a otevře se pozvánka.</string>
     <string name="wrapped_msg_1_tease">Snad vás to nezklame...</string>
     <string name="wrapped_msg_1_reveal">To je **%d min**. Teprve se rozehříváte?</string>
     <string name="wrapped_msg_2_tease">Zatím jen zkoušíte vodu, co?</string>

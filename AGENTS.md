@@ -46,8 +46,8 @@ Flavors: `foss` (по умолчанию), `gms` (с Google Cast), `izzy` (F-Dro
 - `betterlyrics/`, `kugou/`, `lrclib/`, `paxsenix/` — источники текстов песен
 - `lastfm/`, `shazamkit/` — скробблинг и распознавание
 - `proto/` — протокол совместного прослушивания Blaze Together
-- `docs/` — сайт upstream для GitHub Pages; `docs/ai/` — память этого проекта
-- `website-i18n/`, `scripts/` — переводы сайта и служебные скрипты
+- `docs/ai/` — память этого проекта; сайт upstream из `docs/` удалён
+- `scripts/` — служебные скрипты автора, в форке не запускаем
 - `fastlane/` — описания и changelog для магазинов
 
 ## Правила работы

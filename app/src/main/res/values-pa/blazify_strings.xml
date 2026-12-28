@@ -671,14 +671,10 @@
     <string name="together_name_hint">ਦੋਸਤਾਂ ਨੂੰ ਕਮਰੇ ਵਿੱਚ ਇਹ ਨਾਮ ਦਿਖੇਗਾ</string>
     <string name="together_start_room">ਕਮਰਾ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="together_code_hint">ਹੋਸਟ ਤੋਂ 8-ਅੱਖਰਾਂ ਦਾ ਕੋਡ</string>
-    <string name="together_host_hint">ਸੰਗੀਤ ਤੁਸੀਂ ਚੁਣਦੇ ਹੋ। ਸਾਂਝਾ ਕਰਨ ਲਈ ਤੁਹਾਨੂੰ ਇੱਕ ਕੋਡ, ਲਿੰਕ ਅਤੇ QR ਕੋਡ ਮਿਲਦਾ ਹੈ।</string>
-    <string name="together_join_hint">ਹੋਸਟ ਤੋਂ ਉਹਨਾਂ ਦਾ ਕੋਡ ਮੰਗੋ, ਜਾਂ ਉਹਨਾਂ ਦਾ ਭੇਜਿਆ ਸੱਦਾ ਲਿੰਕ ਖੋਲ੍ਹੋ।</string>
     <string name="together_paste">ਪੇਸਟ ਕਰੋ</string>
     <string name="together_how_title">ਕਮਰੇ ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ</string>
     <string name="together_how_sync_title">ਹਮੇਸ਼ਾ ਇੱਕਸਾਰ</string>
     <string name="together_how_sync_desc">ਹਰ ਕੋਈ ਇੱਕੋ ਗੀਤ ਦਾ ਇੱਕੋ ਸਕਿੰਟ ਸੁਣਦਾ ਹੈ। ਚਲਾਉਣਾ, ਰੋਕਣਾ ਅਤੇ ਅੱਗੇ ਜਾਣਾ ਹੋਸਟ ਮੁਤਾਬਕ ਹੁੰਦਾ ਹੈ।</string>
-    <string name="together_how_invite_title">ਆਪਣੇ ਤਰੀਕੇ ਨਾਲ ਸੱਦਾ ਦਿਓ</string>
-    <string name="together_how_invite_desc">ਕੋਡ, ਲਿੰਕ ਜਾਂ QR ਕੋਡ ਸਾਂਝਾ ਕਰੋ। ਹੋਸਟ ਹਰ ਮਹਿਮਾਨ ਨੂੰ ਅੰਦਰ ਆਉਣ ਦਿੰਦਾ ਹੈ, ਜਾਂ ਸੈਟਿੰਗਾਂ ਤੋਂ ਸਭ ਨੂੰ ਆਪਣੇ-ਆਪ ਆਉਣ ਦਿੰਦਾ ਹੈ।</string>
     <string name="together_how_suggest_title">ਹਰ ਕੋਈ ਗੀਤ ਜੋੜਦਾ ਹੈ</string>
     <string name="together_how_suggest_desc">ਮਹਿਮਾਨ ਕਿਸੇ ਵੀ ਗੀਤ ਮੀਨੂ ਤੋਂ ਗੀਤ ਸੁਝਾਉਂਦੇ ਹਨ, ਅਤੇ ਹੋਸਟ ਚੁਣਦਾ ਹੈ ਕਿ ਕਤਾਰ ਵਿੱਚ ਕੀ ਜਾਵੇ।</string>
     <string name="together_how_free_title">ਮੁਫ਼ਤ, ਖਾਤੇ ਦੀ ਲੋੜ ਨਹੀਂ</string>
@@ -694,11 +690,6 @@
     <string name="together_nothing_playing_guest">ਹੋਸਟ ਨੇ ਹਾਲੇ ਕੋਈ ਗੀਤ ਨਹੀਂ ਚੁਣਿਆ।</string>
     <string name="together_up_next">%d ਅੱਗੇ ਆਉਣ ਵਾਲੇ</string>
     <string name="together_suggested_by">%s ਵੱਲੋਂ ਸੁਝਾਇਆ</string>
-    <string name="together_share_invite">ਸਾਂਝਾ ਕਰੋ</string>
-    <string name="together_invite_text">ਮੇਰੇ ਨਾਲ Blazify ’ਤੇ ਸੁਣੋ। ਕਮਰਾ %1$s: %2$s</string>
-    <string name="together_qr">QR ਕੋਡ</string>
-    <string name="together_scan_to_join">ਸ਼ਾਮਲ ਹੋਣ ਲਈ ਸਕੈਨ ਕਰੋ</string>
-    <string name="together_scan_desc">ਸੱਦਾ ਖੋਲ੍ਹਣ ਲਈ ਫ਼ੋਨ ਦਾ ਕੈਮਰਾ ਇਸ ਕੋਡ ਵੱਲ ਕਰੋ।</string>
     <string name="unblock">ਅਨਬਲੌਕ ਕਰੋ</string>
     <string name="user_blocked_by_host">ਹੋਸਟ ਨੇ ਬਲੌਕ ਕੀਤਾ</string>
     <string name="ai_lyrics_translation">AI ਬੋਲ ਅਨੁਵਾਦ</string>
@@ -869,13 +860,6 @@
     <string name="artist_unblocked">%1$s ਦੁਬਾਰਾ ਆ ਸਕਦਾ ਹੈ</string>
     <string name="blocked_artists">ਬਲੌਕ ਕੀਤੇ ਕਲਾਕਾਰ</string>
     <string name="blocked_artists_desc">ਉਹ ਕਲਾਕਾਰ ਜਿਹਨਾਂ ਨੂੰ ਤੁਸੀਂ ਨਾ ਸੁਣਨ ਲਈ ਕਿਹਾ</string>
-    <string name="share_playlist">ਪਲੇਲਿਸਟ ਸਾਂਝੀ ਕਰੋ</string>
-    <string name="share_playlist_ways">ਇੱਕ ਲਿੰਕ ਜਾਂ ਕੈਮਰੇ ਨਾਲ ਸਕੈਨ ਕਰਨ ਵਾਲਾ ਚੌਰਸ ਕੋਡ</string>
-    <string name="share_playlist_hint">Blazify ਵਾਲਾ ਕੋਈ ਵੀ ਇਸ ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਪਲੇਲਿਸਟ ਰੱਖ ਸਕਦਾ ਹੈ। ਗੀਤ ਲਿੰਕ ਵਿੱਚ ਹੀ ਜਾਂਦੇ ਹਨ, ਕਿਸੇ ਵੈੱਬਸਾਈਟ ਰਾਹੀਂ ਨਹੀਂ।</string>
-    <string name="shared_playlist_title">ਇਹ ਪਲੇਲਿਸਟ ਰੱਖੀਏ?</string>
-    <string name="shared_playlist_kept">%2$d ਵਿੱਚੋਂ %1$d ਗੀਤ ਰੱਖੇ</string>
-    <string name="shared_playlist_failed">ਉਹ ਪਲੇਲਿਸਟ ਰੱਖੀ ਨਹੀਂ ਜਾ ਸਕੀ</string>
-    <string name="share_playlist_trimmed">ਇੱਕ ਲਿੰਕ ਵਿੱਚ %1$d ਗੀਤ ਆਉਂਦੇ ਹਨ, ਇਸ ਲਈ ਆਖ਼ਰੀ %2$d ਛੱਡ ਦਿੱਤੇ ਗਏ।</string>
     <string name="blocked_artists_empty">ਕੋਈ ਬਲੌਕ ਕੀਤਾ ਕਲਾਕਾਰ ਨਹੀਂ। ਕਿਸੇ ਨੂੰ ਬਲੌਕ ਕਰਨ ਲਈ ਕਲਾਕਾਰ ਜਾਂ ਗੀਤ ਦੇ ਮੀਨੂ ਵਿੱਚ ਬਲੌਕ ਚੁਣੋ।</string>
     <string name="save_data_on_mobile">ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ’ਤੇ ਡਾਟਾ ਬਚਾਓ</string>
     <string name="save_data_on_mobile_desc">ਆਡੀਓ ਕੁਆਲਿਟੀ ਆਟੋ ’ਤੇ ਹੋਣ ’ਤੇ, ਮੋਬਾਈਲ ਡਾਟਾ ’ਤੇ 128 kbps ’ਤੇ ਸਟ੍ਰੀਮ ਕਰੋ। ਹਰ ਥਾਂ ਪੂਰੀ ਕੁਆਲਿਟੀ ਲਈ ਬੰਦ ਕਰੋ</string>
@@ -1363,10 +1347,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d ਫੋਲਡਰ</item>
         <item quantity="other">%1$d ਫੋਲਡਰ</item>
-    </plurals>
-    <plurals name="shared_playlist_body">
-        <item quantity="one">%1$s, %2$d ਗੀਤ, ਤੁਹਾਡੇ ਨਾਲ ਸਾਂਝਾ ਕੀਤਾ ਗਿਆ।</item>
-        <item quantity="other">%1$s, %2$d ਗੀਤ, ਤੁਹਾਡੇ ਨਾਲ ਸਾਂਝੇ ਕੀਤੇ ਗਏ।</item>
     </plurals>
     <plurals name="accounts_more_saved">
         <item quantity="one">%1$d ਹੋਰ ਖਾਤਾ</item>

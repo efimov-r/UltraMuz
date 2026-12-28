@@ -158,16 +158,6 @@ android {
             isDefault = true
             buildConfigField("Boolean", "UPDATER_AVAILABLE", "true")
         }
-
-        // IzzyOnDroid - no updater - the ONLY F-droid compliant build
-        create("izzy") {
-            dimension = "variant"
-            buildConfigField("Boolean", "UPDATER_AVAILABLE", "false")
-            // F-Droid builds this from the public source and must get the same APK as ours,
-            // so it never carries the private Last.fm key; users can add their own instead.
-            buildConfigField("String", "LASTFM_API_KEY", "\"\"")
-            buildConfigField("String", "LASTFM_SECRET", "\"\"")
-        }
     }
 
     signingConfigs {

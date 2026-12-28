@@ -69,13 +69,6 @@ freeline.py
 freeline/
 freeline_project_description.json
 
-# fastlane
-fastlane/report.xml
-fastlane/Preview.html
-fastlane/screenshots
-fastlane/test_output
-fastlane/readme.md
-
 # Version control
 vcs.xml
 
@@ -115,6 +108,4 @@ CLAUDE.local.md
 # Local technical docs (do not publish)
 docs/*.pdf
 
-# Python caches from the scripts/ tools
-__pycache__/
 **/.claude-flow/

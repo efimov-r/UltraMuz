@@ -344,8 +344,8 @@ fun AccountSettings(
                 .background(MaterialTheme.colorScheme.surfaceContainerHigh)
         ) {
             // Integrations lives in settings and is set up once; checking for a
-            // new version is the thing people come back to. The izzy build has
-            // no updater at all, so there it simply is not offered.
+            // new version is the thing people come back to. A build without the
+            // updater simply does not offer it.
             if (BuildConfig.UPDATER_AVAILABLE) {
                 // Asked and answered in place. Sending someone to a screen whose
                 // only content is the same question, to press it again, is two

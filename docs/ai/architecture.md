@@ -173,12 +173,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 ### Flavors
 
-| Flavor | Апдейтер | Для чего |
-|---|---|---|
-| `foss` (по умолчанию) | есть | основная сборка |
-| `izzy` | нет | F-Droid, IzzyOnDroid; воспроизводимая, без ключей Last.fm |
-
-Код у обоих один, отличия — в `app/build.gradle.kts`. В `app/src/izzy` только manifest: он снимает разрешение на установку APK. Третий flavor автора, `gms`, удалён вместе с Google Cast ([decisions.md](decisions.md)).
+Остался один — `foss`, с апдейтером (`UPDATER_AVAILABLE`). Его имя входит в задачи Gradle и путь к APK. Ещё два flavor автора удалены: `gms` вместе с Google Cast, `izzy` (F-Droid и IzzyOnDroid, без апдейтера) вместе с `fastlane/` ([decisions.md](decisions.md)).
 
 ### Параметры
 
@@ -197,17 +192,8 @@ Gradle: heap 4 ГБ, параллельная сборка, configuration cache;
 
 - `res/values/strings.xml` — унаследованные строки, `res/values/blazify_strings.xml` — новые. Новую строку добавлять в `blazify_strings.xml`.
 - Переводы — `res/values-*` с теми же двумя файлами, часть языков только с `blazify_strings.xml`. Ведутся через Weblate; отсутствие перевода lint не считает ошибкой (`app/lint.xml`).
-- Changelog в приложении — `app/src/main/assets/changelog.json` и релизы репозитория с GitHub. У автора файл собирает `scripts/bundle_changelog.py`, у нас он пуст ([decisions.md](decisions.md)).
+- Changelog в приложении — `app/src/main/assets/changelog.json` и релизы репозитория с GitHub. У автора файл собирает скрипт, у нас он пуст, а скрипт удалён ([decisions.md](decisions.md)).
 - Карточки «What's new» — новый `WhatsNewRelease` сверху списка в `WhatsNewCatalog.kt` и строки к нему; версия — это версия Blazify, в `main` её сравнивают с `BLAZIFY_VERSION`, а не с `versionName` ([decisions.md](decisions.md)).
-
-## Скрипты
-
-Оба — автора, в форке их не запускаем. Сайт и его скрипты удалены ([decisions.md](decisions.md)).
-
-| Скрипт | Что делает |
-|---|---|
-| `bundle_changelog.py` | обновляет `changelog.json` |
-| `sync_player_configs.py` | сливает таблицу плееров из Metrolist; работает по расписанию на GitLab автора |
 
 ## Тесты
 

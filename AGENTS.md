@@ -37,7 +37,7 @@ BLAZIFY_APPLICATION_ID=com.blazify.music.deb BLAZIFY_APP_NAME="Blazify deb" ./gr
 
 APK — `app/build/outputs/apk/foss/release/app-foss-release.apk`. Debug-ключом подписывается, пока нет `app/keystore/release.keystore`.
 
-Flavors: `foss` (по умолчанию) и `izzy` (F-Droid и IzzyOnDroid, без апдейтера). Авторский `gms` удалён вместе с Google Cast. Подробности — [docs/ai/architecture.md](docs/ai/architecture.md), «Сборка».
+Flavor один — `foss`. Авторские `gms` (Google Cast) и `izzy` (F-Droid) удалены. Подробности — [docs/ai/architecture.md](docs/ai/architecture.md), «Сборка».
 
 ## Структура кода
 
@@ -46,8 +46,6 @@ Flavors: `foss` (по умолчанию) и `izzy` (F-Droid и IzzyOnDroid, б�
 - `betterlyrics/`, `kugou/`, `lrclib/`, `paxsenix/` — источники текстов песен
 - `lastfm/`, `shazamkit/` — скробблинг и распознавание
 - `docs/ai/` — память этого проекта; сайт upstream из `docs/` удалён
-- `scripts/` — служебные скрипты автора, в форке не запускаем
-- `fastlane/` — описания и changelog для магазинов
 
 ## Правила работы
 

@@ -131,7 +131,7 @@ git merge upstream/main
 
 Google Cast и flavor `gms` удалены тогда же ([decisions.md](decisions.md)):
 
-- `app/src/gms`, `app/src/foss` и Kotlin-файлы в `app/src/izzy` оставить удалёнными. Новый файл там приходит без конфликта: после слияния проверить, что в `app/src/izzy` только manifest, а остальных двух папок нет.
+- `app/src/gms`, `app/src/foss` и `app/src/izzy` (удалён 2026-12-29) оставить удалёнными. Новый файл там приходит без конфликта: после слияния проверить, что этих папок нет.
 - В коде автора ветку `if (isCasting)` отбросить, оставить ту, что после `else`. `isEffectivelyPlaying` заменить на `isPlaying`, `effectivePosition` в `Player.kt` — на `position`.
 - Новый экран автора с `isEffectivelyPlaying` вольётся без конфликта, но не соберётся. Исправление то же.
 
@@ -186,5 +186,10 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 - В `ScrobbleManager.kt` не возвращать вызовы `ListenBrainz`, правки автора для Last.fm брать. Не возвращать ключи `ListenBrainz*` и `EnableListenBrainzKey` в `PreferenceKeys.kt`, чтение токена в `App.kt`, маршрут и пункт в «Интеграциях».
 - Новые строки автора `listenbrainz_*` не брать.
 - После слияния искать `listenbrainz` по `app/src` без учёта регистра: остаться ничего не должно.
+
+`fastlane/`, `scripts/` и flavor `izzy` удалены 2026-12-29 ([decisions.md](decisions.md)):
+
+- Обе папки оставить удалёнными. Автор меняет `fastlane/` почти в каждом релизе: правки прежних файлов дают конфликт, а новые (`changelogs/<versionCode>.txt`, картинки) приходят без него. После слияния проверить, что папок нет.
+- В `app/build.gradle.kts` не возвращать `create("izzy")`, в `Updater.kt` — пропуск файлов `-izzy`.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

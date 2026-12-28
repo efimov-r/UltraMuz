@@ -6,7 +6,6 @@
 
 package com.blazify.music.ui.player
 
-import com.blazify.music.ui.utils.titleMarquee
 import android.annotation.SuppressLint
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
@@ -20,7 +19,6 @@ import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -46,8 +44,6 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -83,7 +79,6 @@ import androidx.compose.runtime.toMutableStateList
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
@@ -92,10 +87,8 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import androidx.datastore.preferences.core.edit
 import androidx.media3.common.Player
 import androidx.media3.common.Timeline
@@ -105,8 +98,6 @@ import com.blazify.music.LocalListenTogetherManager
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
 import com.blazify.music.constants.ListItemHeight
-import com.blazify.music.constants.PlayerBackgroundStyle
-import com.blazify.music.constants.UseNewPlayerDesignKey
 import com.blazify.music.extensions.metadata
 import com.blazify.music.extensions.move
 import com.blazify.music.extensions.toggleRepeatMode
@@ -121,7 +112,6 @@ import com.blazify.music.ui.component.LocalBottomSheetPageState
 import com.blazify.music.ui.component.LocalMenuState
 import com.blazify.music.ui.component.PlayerBottomButton
 import com.blazify.music.ui.component.MediaMetadataListItem
-import com.blazify.music.ui.menu.PlayerMenu
 import com.blazify.music.ui.menu.QueueMenu
 import com.blazify.music.ui.menu.SelectionMediaMetadataMenu
 import com.blazify.music.ui.theme.BlazeThemeColor
@@ -159,11 +149,8 @@ fun Queue(
     background: Color,
     onBackgroundColor: Color,
     TextBackgroundColor: Color,
-    textButtonColor: Color,
-    iconButtonColor: Color,
     pureBlack: Boolean,
     showInlineLyrics: Boolean,
-    playerBackground: PlayerBackgroundStyle = PlayerBackgroundStyle.DEFAULT,
     onToggleLyrics: () -> Unit = {},
     // When false, the collapsed peek bar (queue/sleep/lyrics quick buttons) is hidden.
     // The queue is still reachable by expanding it (e.g. the RING design's queue icon).
@@ -183,7 +170,6 @@ fun Queue(
     val repeatMode by playerConnection.repeatMode.collectAsStateWithLifecycle()
 
     val currentWindowIndex by playerConnection.currentWindowIndex.collectAsStateWithLifecycle()
-    val mediaMetadata by playerConnection.mediaMetadata.collectAsStateWithLifecycle()
 
     // Cast state - safely access castConnectionHandler to prevent crashes during service lifecycle changes
     val castHandler =
@@ -214,12 +200,6 @@ fun Queue(
         BackHandler(onBack = onExitSelectionMode)
     }
 
-
-    val (useNewPlayerDesign) =
-        rememberPreference(
-            UseNewPlayerDesignKey,
-            defaultValue = false,
-        )
 
     val snackbarHostState = remember { SnackbarHostState() }
     var dismissJob: Job? by remember { mutableStateOf(null) }
@@ -258,218 +238,67 @@ fun Queue(
         },
         collapsedContent = collapsed@{
             if (!showCollapsedContent) return@collapsed
-            if (useNewPlayerDesign) {
-                // New design
-                Row(
-                    horizontalArrangement = Arrangement.spacedBy(6.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    modifier =
-                        Modifier
-                            .fillMaxWidth()
-                            .padding(horizontal = 30.dp, vertical = 12.dp)
-                            .windowInsetsPadding(
-                                WindowInsets.systemBars.only(
-                                    WindowInsetsSides.Bottom + WindowInsetsSides.Horizontal,
-                                ),
-                            ),
-                ) {
-                    val buttonSize = 42.dp
-                    val iconSize = 24.dp
-                    val queueShape =
-                        RoundedCornerShape(
-                            topStart = 50.dp,
-                            bottomStart = 50.dp,
-                            topEnd = 3.dp,
-                            bottomEnd = 3.dp,
-                        )
-                    val middleShape = RoundedCornerShape(3.dp)
-                    val repeatShape =
-                        RoundedCornerShape(
-                            topStart = 3.dp,
-                            bottomStart = 3.dp,
-                            topEnd = 50.dp,
-                            bottomEnd = 50.dp,
-                        )
+            // Four equal columns, the icon above its name, each one lit amber
+            // while what it controls is on. Without that a tap on Lyrics gave no
+            // sign of anything having happened.
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(4.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 20.dp, vertical = 4.dp)
+                        .windowInsetsPadding(
+                            WindowInsets.systemBars
+                                .only(WindowInsetsSides.Bottom + WindowInsetsSides.Horizontal),
+                        ),
+            ) {
+                PlayerBottomButton(
+                    icon = R.drawable.queue_music,
+                    label = stringResource(R.string.queue),
+                    active = false,
+                    tint = TextBackgroundColor,
+                    activeTint = BlazeThemeColor,
+                    modifier = Modifier.weight(1f),
+                    onClick = { state.expandSoft() },
+                )
 
-                    PlayerQueueButton(
-                        icon = R.drawable.queue_music,
-                        onClick = { state.expandSoft() },
-                        isActive = false,
-                        shape = queueShape,
-                        modifier = Modifier.size(buttonSize),
-                        textButtonColor = textButtonColor,
-                        iconButtonColor = iconButtonColor,
-                        iconSize = iconSize,
-                        textBackgroundColor = TextBackgroundColor,
-                        playerBackground = playerBackground,
-                    )
+                // Nothing is drawn where Cast is unavailable, so the row is
+                // three columns on builds without Play Services rather than
+                // four with a dead one.
+                CastButton(
+                    modifier = Modifier.weight(1f),
+                    tintColor = TextBackgroundColor,
+                    label = stringResource(R.string.cast),
+                    activeTint = BlazeThemeColor,
+                )
 
-                    PlayerQueueButton(
-                        icon = R.drawable.bedtime,
-                        onClick = {
-                            // Always open the dialog; a running timer shows countdown + END/RESET
-                            showSleepTimerDialog = true
+                PlayerBottomButton(
+                    icon = R.drawable.bedtime,
+                    label =
+                        if (sleepTimerEnabled) {
+                            makeTimeString(sleepTimerTimeLeft)
+                        } else {
+                            stringResource(R.string.sleep_timer)
                         },
-                        isActive = sleepTimerEnabled,
-                        enabled = !isListenTogetherGuest,
-                        shape = middleShape,
-                        modifier = Modifier.size(buttonSize),
-                        textButtonColor = textButtonColor,
-                        iconButtonColor = iconButtonColor,
-                        text = if (sleepTimerEnabled) makeTimeString(sleepTimerTimeLeft) else null,
-                        iconSize = iconSize,
-                        textBackgroundColor = TextBackgroundColor,
-                        playerBackground = playerBackground,
-                    )
+                    active = sleepTimerEnabled,
+                    tint = TextBackgroundColor,
+                    activeTint = BlazeThemeColor,
+                    enabled = !isListenTogetherGuest,
+                    modifier = Modifier.weight(1f),
+                    // Always open the dialog; a running timer shows countdown + END/RESET
+                    onClick = { showSleepTimerDialog = true },
+                )
 
-                    val shuffleModeEnabled by playerConnection.shuffleModeEnabled.collectAsStateWithLifecycle()
-                    PlayerQueueButton(
-                        icon = R.drawable.shuffle,
-                        onClick = {
-                            playerConnection.player.shuffleModeEnabled = !shuffleModeEnabled
-                        },
-                        isActive = shuffleModeEnabled,
-                        enabled = !isListenTogetherGuest,
-                        shape = middleShape,
-                        modifier = Modifier.size(buttonSize),
-                        textButtonColor = textButtonColor,
-                        iconButtonColor = iconButtonColor,
-                        iconSize = iconSize,
-                        textBackgroundColor = TextBackgroundColor,
-                        playerBackground = playerBackground,
-                    )
-
-                    PlayerQueueButton(
-                        icon = R.drawable.lyrics,
-                        onClick = { onToggleLyrics() },
-                        isActive = showInlineLyrics,
-                        shape = middleShape,
-                        modifier = Modifier.size(buttonSize),
-                        textButtonColor = textButtonColor,
-                        iconButtonColor = iconButtonColor,
-                        iconSize = iconSize,
-                        textBackgroundColor = TextBackgroundColor,
-                        playerBackground = playerBackground,
-                    )
-
-                    PlayerQueueButton(
-                        icon =
-                            when (repeatMode) {
-                                Player.REPEAT_MODE_ALL -> R.drawable.repeat
-                                Player.REPEAT_MODE_ONE -> R.drawable.repeat_one
-                                else -> R.drawable.repeat
-                            },
-                        onClick = {
-                            playerConnection.player.toggleRepeatMode()
-                        },
-                        isActive = repeatMode != Player.REPEAT_MODE_OFF,
-                        enabled = !isListenTogetherGuest,
-                        shape = repeatShape,
-                        modifier = Modifier.size(buttonSize),
-                        textButtonColor = textButtonColor,
-                        iconButtonColor = iconButtonColor,
-                        iconSize = iconSize,
-                        textBackgroundColor = TextBackgroundColor,
-                        playerBackground = playerBackground,
-                    )
-
-                    Spacer(modifier = Modifier.weight(1f))
-
-                    Box(
-                        modifier =
-                            Modifier
-                                .size(buttonSize)
-                                .clip(CircleShape)
-                                .background(textButtonColor)
-                                .clickable {
-                                    menuState.show {
-                                        PlayerMenu(
-                                            mediaMetadata = mediaMetadata,
-                                            playerBottomSheetState = playerBottomSheetState,
-                                            onShowDetailsDialog = {
-                                                mediaMetadata?.id?.let {
-                                                    bottomSheetPageState.show {
-                                                        ShowMediaInfo(it)
-                                                    }
-                                                }
-                                            },
-                                            onDismiss = menuState::dismiss,
-                                        )
-                                    }
-                                },
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Icon(
-                            painter = painterResource(id = R.drawable.more_vert),
-                            contentDescription = null,
-                            modifier = Modifier.size(iconSize),
-                            tint = iconButtonColor,
-                        )
-                    }
-                }
-            } else {
-                // Old design: four equal columns, the icon above its name, each
-                // one lit amber while what it controls is on. Without that a
-                // tap on Lyrics gave no sign of anything having happened.
-                Row(
-                    horizontalArrangement = Arrangement.spacedBy(4.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    modifier =
-                        Modifier
-                            .fillMaxWidth()
-                            .padding(horizontal = 20.dp, vertical = 4.dp)
-                            .windowInsetsPadding(
-                                WindowInsets.systemBars
-                                    .only(WindowInsetsSides.Bottom + WindowInsetsSides.Horizontal),
-                            ),
-                ) {
-                    PlayerBottomButton(
-                        icon = R.drawable.queue_music,
-                        label = stringResource(R.string.queue),
-                        active = false,
-                        tint = TextBackgroundColor,
-                        activeTint = BlazeThemeColor,
-                        modifier = Modifier.weight(1f),
-                        onClick = { state.expandSoft() },
-                    )
-
-                    // Nothing is drawn where Cast is unavailable, so the row is
-                    // three columns on builds without Play Services rather than
-                    // four with a dead one.
-                    CastButton(
-                        modifier = Modifier.weight(1f),
-                        tintColor = TextBackgroundColor,
-                        label = stringResource(R.string.cast),
-                        activeTint = BlazeThemeColor,
-                    )
-
-                    PlayerBottomButton(
-                        icon = R.drawable.bedtime,
-                        label =
-                            if (sleepTimerEnabled) {
-                                makeTimeString(sleepTimerTimeLeft)
-                            } else {
-                                stringResource(R.string.sleep_timer)
-                            },
-                        active = sleepTimerEnabled,
-                        tint = TextBackgroundColor,
-                        activeTint = BlazeThemeColor,
-                        enabled = !isListenTogetherGuest,
-                        modifier = Modifier.weight(1f),
-                        // Always open the dialog; a running timer shows countdown + END/RESET
-                        onClick = { showSleepTimerDialog = true },
-                    )
-
-                    PlayerBottomButton(
-                        icon = R.drawable.lyrics,
-                        label = stringResource(R.string.lyrics),
-                        active = showInlineLyrics,
-                        tint = TextBackgroundColor,
-                        activeTint = BlazeThemeColor,
-                        modifier = Modifier.weight(1f),
-                        onClick = { onToggleLyrics() },
-                    )
-                }
+                PlayerBottomButton(
+                    icon = R.drawable.lyrics,
+                    label = stringResource(R.string.lyrics),
+                    active = showInlineLyrics,
+                    tint = TextBackgroundColor,
+                    activeTint = BlazeThemeColor,
+                    modifier = Modifier.weight(1f),
+                    onClick = { onToggleLyrics() },
+                )
             }
 
             if (showSleepTimerDialog) {
@@ -1253,84 +1082,5 @@ private fun QueueSwipeBackground(direction: SwipeToDismissBoxValue) {
             style = MaterialTheme.typography.labelLarge,
             color = if (playNext) BlazeThemeColor else MaterialTheme.colorScheme.error,
         )
-    }
-}
-
-@Composable
-private fun PlayerQueueButton(
-    icon: Int,
-    onClick: () -> Unit,
-    isActive: Boolean,
-    enabled: Boolean = true,
-    shape: RoundedCornerShape,
-    modifier: Modifier = Modifier,
-    text: String? = null,
-    textButtonColor: Color,
-    iconButtonColor: Color,
-    iconSize: androidx.compose.ui.unit.Dp,
-    textBackgroundColor: Color,
-    playerBackground: PlayerBackgroundStyle,
-) {
-    val buttonModifier =
-        Modifier
-            .clip(shape)
-            .clickable(enabled = enabled, onClick = onClick)
-
-    val alphaFactor = if (enabled) 1f else 0.35f
-
-    val appliedModifier =
-        if (isActive) {
-            modifier.then(buttonModifier.background(textButtonColor)).alpha(alphaFactor)
-        } else {
-            modifier
-                .then(
-                    buttonModifier.border(
-                        width = 1.dp,
-                        color = textButtonColor.copy(alpha = 0.3f),
-                        shape = shape,
-                    ),
-                ).alpha(alphaFactor)
-        }
-
-    Box(
-        modifier = appliedModifier,
-        contentAlignment = Alignment.Center,
-    ) {
-        if (text != null) {
-            Text(
-                text = text,
-                color = iconButtonColor.copy(alpha = if (enabled) 1f else 0.6f),
-                fontSize = 10.sp,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-                textAlign = TextAlign.Center,
-                modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .titleMarquee(),
-            )
-        } else {
-            val baseTint =
-                if (isActive) {
-                    iconButtonColor
-                } else {
-                    when (playerBackground) {
-                        PlayerBackgroundStyle.BLUR, PlayerBackgroundStyle.GRADIENT -> {
-                            Color.White
-                        }
-
-                        PlayerBackgroundStyle.DEFAULT -> {
-                            MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f)
-                        }
-                    }
-                }
-            val finalTint = if (enabled) baseTint else baseTint.copy(alpha = 0.5f)
-            Icon(
-                painter = painterResource(id = icon),
-                contentDescription = null,
-                modifier = Modifier.size(iconSize),
-                tint = finalTint,
-            )
-        }
     }
 }

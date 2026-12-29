@@ -89,7 +89,6 @@
     <string name="file_size">Sukat ng file</string>
     <string name="unknown">Hindi kilala</string>
     <string name="copied">Kinopya sa clipboard</string>
-    <string name="search_lyrics">Maghanap ng liriko</string>
     <string name="edit_song">Baguhin ang kanta</string>
     <string name="song_title">Pamagat ng kanta</string>
     <string name="song_artists">Mga artista ng kanta</string>
@@ -154,10 +153,6 @@
     <string name="enable_dynamic_theme">Paganahin ang dinamiko na tema</string>
     <string name="pure_black">Purong itim</string>
     <string name="player">Manlalaro</string>
-    <string name="lyrics_text_position">Posisyon ng teksto ng liriko</string>
-    <string name="left">Kaliwa</string>
-    <string name="center">Gitna</string>
-    <string name="right">Kanan</string>
     <string name="player_slider_style">Estilo ng slider ng manlalaro</string>
     <string name="squiggly">Guhit-guhit</string>
     <string name="misc">Misc</string>

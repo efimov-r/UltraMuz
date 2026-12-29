@@ -18,18 +18,7 @@
     <string name="sync_playlist">జాబితాను సమకాలీకరించు</string>
     <string name="sync_disabled">సమకాలీకరణ నిలిపివేయబడింది</string>
     <string name="allows_for_sync_witch_youtube">గమనిక: ఈ ఎంపిక యూట్యూబ్ మ్యూజిక్‌తో సమకాలీకరించడానికి అనుమతిస్తుంది. దీనిని తర్వాత మార్చడం సాధ్యం కాదు</string>
-    <string name="generating_image">చిత్రాన్ని సృష్టిస్తోంది…</string>
-    <string name="please_wait">దయచేసి వేచి ఉండండి</string>
     <string name="cancel">రద్దు చేయి</string>
-    <string name="share_lyrics">పద్యాలను పంచుకోండి</string>
-    <string name="share_as_text">పాఠ్యంలా పంచుకోండి</string>
-    <string name="share_as_image">చిత్రంలా పంచుకోండి</string>
-    <string name="max_selection_limit">గరిష్ట ఎంపిక పరిమితి</string>
-    <string name="share_selected">ఎంచుకున్నవి పంచుకోండి</string>
-    <string name="customize_colors">రంగులను అనుకూలించండి</string>
-    <string name="text_color">వచన రంగు</string>
-    <string name="secondary_text_color">ద్వితీయ వచన రంగు</string>
-    <string name="background_color">నేపథ్య రంగు</string>
     <string name="remove_from_cache">తాత్కాలిక నిల్వ నుండి తొలగించు</string>
     <string name="copy_link">లింక్‌ను కాపీ చేయి</string>
     <string name="select">అన్నింటిని ఎంచుకోండి</string>
@@ -87,7 +76,6 @@
     <string name="seek_amount">సీక్ పరిమాణం</string>
     <string name="seek_amount_description">ఆర్ట్‌వర్క్‌పై డబుల్-ట్యాప్ లేదా రికార్డ్‌ను తిప్పినప్పుడు ఎంత దూరం జరుగుతుంది: %1$d సెకన్లు</string>
     <string name="seek_amount_seconds">%1$d సెకన్లు</string>
-    <string name="player_background_solid">సాలిడ్</string>
     <string name="primary_color_style">ప్రాథమిక రంగు</string>
     <string name="tertiary_color_style">తృతీయ రంగు</string>
     <string name="display_density">డిస్‌ప్లే సాంద్రత</string>
@@ -98,32 +86,16 @@
     <string name="enable_swipe_thumbnail">స్వైప్ చేసి పాట మార్చడం ఆన్ చేయి</string>
     <string name="swipe_song_to_add">పాటను క్యూలో చేర్చడానికి ఎడమకు, తర్వాత ప్లే చేయడానికి కుడికి స్వైప్ చేయండి</string>
     <string name="swipe_song_to_remove">ప్లేలిస్ట్ నుండి పాటను తీసివేయడానికి స్వైప్ చేయండి</string>
-    <string name="lyrics_click_change">ట్యాప్ చేస్తే సాహిత్యం మార్చు</string>
-    <string name="lyrics_from_provider">%s నుండి సాహిత్యం</string>
-    <string name="hide_status_bar_fullscreen">ఫుల్‌స్క్రీన్‌లో స్టేటస్ బార్ దాచు</string>
-    <string name="hide_status_bar_fullscreen_desc">సాహిత్యం ఫుల్‌స్క్రీన్ మోడ్‌లో ఉన్నప్పుడు స్టేటస్ బార్‌ను దాచు</string>
-    <string name="show_interval_indicator">విరామ సూచికను చూపు</string>
-    <string name="show_interval_indicator_desc">పొడవైన వాయిద్య విరామాలలో ప్రోగ్రెస్ బార్ చూపిస్తుంది</string>
-    <string name="respect_agent_positioning">గాయకుల స్థానాన్ని పాటించు</string>
-    <string name="respect_agent_positioning_desc">గాయకుల పాత్ర ఆధారంగా సాహిత్యాన్ని అమర్చు (ఉదా. బ్యాక్‌గ్రౌండ్ గాత్రం)</string>
-    <string name="lyrics_glow_effect">మెరిసే సాహిత్యం ఎఫెక్ట్ ఆన్ చేయి</string>
-    <string name="lyrics_animation_style">సాహిత్యం యానిమేషన్ శైలి</string>
-    <string name="lyrics_animation_fade">ఫేడ్</string>
-    <string name="lyrics_animation_karaoke">కరోకే</string>
-    <string name="lyrics_text_size">సాహిత్యం అక్షర పరిమాణం</string>
-    <string name="lyrics_line_spacing">సాహిత్యం పంక్తుల మధ్య దూరం</string>
     <string name="enable_lrclib_desc">కమ్యూనిటీ నిర్వహించే సింక్ అయిన సాహిత్య డేటాబేస్</string>
     <string name="enable_kugou_desc">ప్రముఖ చైనీస్ సంగీత వేదిక KuGou నుండి సాహిత్యం తెస్తుంది</string>
     <string name="youtube_music_lyrics_note">గమనిక: వేరే మూలం అందుబాటులో లేనప్పుడు YouTube Music సాహిత్యం ఆటోమేటిక్‌గా చూపబడుతుంది. అవి సాధారణంగా సింక్ అయి ఉండవు</string>
     <string name="enable_better_lyrics">Better Lyrics ఆన్ చేయి</string>
-    <string name="enable_better_lyrics_desc">ఏ పాటకైనా అక్షరాల వారీగా సింక్ అయిన సాహిత్యం, కరోకేకు సరైనది</string>
     <string name="enable_paxsenix">Paxsenix ఆన్ చేయి</string>
     <string name="enable_paxsenix_desc">Paxsenix API నుండి అధిక నాణ్యత సింక్ అయిన సాహిత్యం</string>
     <string name="enable_lyricsplus">LyricsPlus ఆన్ చేయి</string>
     <string name="enable_lyricsplus_desc">అనేక మూలాల నుండి సింక్ అయిన సాహిత్యం</string>
     <string name="lyrics_provider_selection">ప్రొవైడర్ ఎంపిక</string>
     <string name="lyrics_provider_selection_desc">ఏ సాహిత్య ప్రొవైడర్లు ఆన్‌లో ఉండాలో ఎంచుకోండి</string>
-    <string name="auto_scroll">మళ్లీ సింక్ చేయి</string>
     <string name="slim">సన్నని</string>
     <string name="slider_style_capsule">క్యాప్సూల్</string>
     <string name="audio_output">ఆడియో అవుట్‌పుట్</string>
@@ -361,15 +333,7 @@
     <string name="crossfade_duration">క్రాస్‌ఫేడ్ వ్యవధి</string>
     <string name="crossfade_gapless">గ్యాప్‌లెస్ ఆల్బమ్‌లకు ఆఫ్ చేయి</string>
     <string name="crossfade_gapless_desc">విరామం లేకుండా ప్లే అయ్యేలా రూపొందించిన ఆల్బమ్‌లకు క్రాస్‌ఫేడ్ దాటవేయి</string>
-    <string name="lyrics_romanize_title">రోమనైజేషన్</string>
-    <string name="line_by_line_option_title">పంక్తి వారీగా భాషను గుర్తించు</string>
-    <string name="romanize_current_track">ప్రస్తుత పాటను రోమనైజ్ చేయి</string>
-    <string name="lyrics_offset">సాహిత్యం ఆఫ్‌సెట్</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">అన్ని మూలాల్లో వెతుకు</string>
     <string name="lyrics_sources">మూలాలు</string>
-    <string name="lyrics_choose_source">సాహిత్యం ఎంచుకోండి</string>
-    <string name="lyrics_choose_source_desc">ఈ పాటకు ఒక మూలం లేదా భాషను ఎంచుకోండి</string>
     <string name="home_greeting_morning">శుభోదయం\n🌅</string>
     <string name="home_greeting_afternoon">శుభ\nమధ్యాహ్నం ☀️</string>
     <string name="home_greeting_evening">శుభ\nసాయంత్రం 🌆</string>
@@ -407,7 +371,6 @@
     <string name="varispeed_description">పిచ్‌ను ప్లేబ్యాక్ వేగానికి లింక్ చేస్తుంది, దీనివల్ల టేప్ లాంటి వేగం పెరగడం, తగ్గడం ఎఫెక్ట్‌లు వస్తాయి</string>
     <string name="audio_track_playback_params">హార్డ్‌వేర్ ఆడియో ప్రాసెసింగ్ ఉపయోగించు</string>
     <string name="audio_track_playback_params_description">వేగం/పిచ్ మార్పులకు సాఫ్ట్‌వేర్ ప్రాసెసింగ్‌కు బదులుగా Android AudioTrack ఉపయోగించు. చాలా ఎక్కువ పిచ్ విలువలకు మరింత విశ్వసనీయం</string>
-    <string name="lyrics_romanize_as_main">రోమనైజ్ చేసిన సాహిత్యాన్ని ప్రధానంగా చూపు</string>
     <string name="integrations">ఇంటిగ్రేషన్‌లు</string>
     <string name="username">యూజర్‌నేమ్</string>
     <string name="password">పాస్‌వర్డ్</string>
@@ -417,14 +380,6 @@
     <string name="last_fm_send_likes">Loved మరియు Unloved సింక్ చేయి</string>
     <string name="last_fm_send_likes_description">Blazifyలో పాటలను లైక్ లేదా అన్‌లైక్ చేసినప్పుడు Last.fmలో వాటిని love లేదా unlove చేయి</string>
     <string name="logging_in">లాగిన్ అవుతోంది…</string>
-    <string name="japanese_dict_title">జపనీస్ ఉచ్చారణ నిఘంటువు</string>
-    <string name="japanese_dict_needed">జపనీస్ సాహిత్యాన్ని ఇంగ్లీష్ అక్షరాల్లో చూపడానికి దీన్ని డౌన్‌లోడ్ చేయండి (%1$d MB, ఒక్కసారి)</string>
-    <string name="japanese_dict_installed">డౌన్‌లోడ్ అయింది. జపనీస్ సాహిత్యం ఇంగ్లీష్ అక్షరాల్లో కనిపించగలదు</string>
-    <string name="japanese_dict_downloading">డౌన్‌లోడ్ అవుతోంది… %1$d%%</string>
-    <string name="japanese_dict_failed">డౌన్‌లోడ్ పూర్తి కాలేదు. మీ కనెక్షన్ తనిఖీ చేసి మళ్లీ ప్రయత్నించండి</string>
-    <string name="japanese_dict_prompt">జపనీస్ సాహిత్యాన్ని ఇంగ్లీష్ అక్షరాల్లో చూపాలా? ఇది ఒక్కసారి %1$d MB డౌన్‌లోడ్ చేస్తుంది.</string>
-    <string name="japanese_dict_download">డౌన్‌లోడ్</string>
-    <string name="japanese_dict_not_now">ఇప్పుడు కాదు</string>
     <string name="lastfm_own_key">మీ Last.fm API కీ</string>
     <string name="lastfm_own_key_set">జోడించబడింది</string>
     <string name="lastfm_own_key_missing">లాగిన్ చేయడానికి ముందు అవసరం</string>
@@ -554,25 +509,16 @@
     <string name="together_paste">పేస్ట్ చేయి</string>
     <string name="unblock">అన్‌బ్లాక్ చేయి</string>
     <string name="ai_lyrics_translation">AI సాహిత్య అనువాదం</string>
-    <string name="ai_translating_lyrics">సాహిత్యాన్ని అనువదిస్తోంది…</string>
-    <string name="ai_lyrics_translated">సాహిత్యం అనువదించబడింది</string>
     <string name="ai_provider">ప్రొవైడర్</string>
     <string name="ai_base_url">బేస్ URL</string>
     <string name="ai_api_key">API కీ</string>
     <string name="ai_model">మోడల్</string>
     <string name="ai_translation_mode">అనువాద మోడ్</string>
-    <string name="ai_target_language">లక్ష్య భాష</string>
     <string name="ai_setup_guide">API ఆధారాలు</string>
     <string name="ai_translation_literal">అనువాదం</string>
     <string name="ai_translation_literal_desc">అర్థాన్ని లక్ష్య భాషలోకి అనువదిస్తుంది</string>
     <string name="ai_translation_transcribed">లిప్యంతరీకరణ</string>
     <string name="ai_translation_transcribed_desc">ఉచ్చారణను లక్ష్య లిపిలోకి మారుస్తుంది</string>
-    <string name="ai_api_key_required">API కీ అవసరం</string>
-    <string name="ai_error_api_key_required">API కీ అవసరం</string>
-    <string name="ai_error_no_lyrics">అనువదించడానికి సాహిత్యం లేదు</string>
-    <string name="ai_error_lyrics_empty">సాహిత్యం ఖాళీగా ఉంది</string>
-    <string name="ai_error_language_required">లక్ష్య భాష అవసరం</string>
-    <string name="ai_error_unknown">తెలియని లోపం సంభవించింది</string>
     <string name="ai_error_translation_failed">అనువాదం విఫలమైంది</string>
     <string name="ai_provider_help">API కీలు పొందండి</string>
     <string name="ai_provider_openrouter_help">ఉచిత మరియు చెల్లింపు మోడల్‌ల కోసం https://openrouter.ai సందర్శించండి</string>
@@ -818,8 +764,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">భాష</string>
     <string name="app_language_desc">సిస్టమ్ సెట్టింగ్‌లలో యాప్ ప్రదర్శన భాషను ఎంచుకోండి</string>
-    <string name="romanize_select_all">అన్నీ ఎంచుకోండి</string>
-    <string name="romanize_languages_title">రోమనైజ్ చేయాల్సిన భాషలు</string>
     <string name="report_problem">సమస్యను నివేదించండి</string>
     <string name="hint_report_problem">ఏదైనా పనిచేయడం లేదా? నాకు చెప్పండి</string>
     <string name="report_problem_body">మీరు ఏమీ రాయాల్సిన అవసరం లేదు. నివేదికలో మీ వెర్షన్, ఫోన్, ప్రస్తుతం సౌండ్ ఎలా సెట్ చేయబడి ఉందో, యాప్ ఇటీవలి లాగ్ ఉంటాయి, కాబట్టి దీని ద్వారానే సమస్యను కనుగొనవచ్చు. లింక్‌లు, ఖాతాలు చేర్చబడవు, మీరు పంపితే తప్ప ఏదీ పంపబడదు.</string>
@@ -868,10 +812,7 @@
     <string name="onboard_start">వినడం ప్రారంభించండి</string>
     <string name="onboard_1_title">అంతా సంగీతం, గందరగోళం లేదు</string>
     <string name="onboard_1_body">లక్షలాది పాటలు, ఆల్బమ్‌లు మరియు కళాకారులను వెతికి స్ట్రీమ్ చేయండి, ఆఫ్‌లైన్‌లో వినడానికి ఉంచుకోండి. దీని స్వంత ప్రకటనలు లేవు.</string>
-    <string name="onboard_2_title">వెంట నడిచే సాహిత్యం</string>
-    <string name="onboard_2_body">అనేక మూలాల నుండి పదం వారీగా సింక్ అయిన సాహిత్యం, ఏ భాషలోనైనా కలిసి పాడాలనుకున్నప్పుడు అనువాదం మరియు రోమనైజేషన్‌తో.</string>
     <string name="onboard_4_title">మీకు నచ్చినట్లు మార్చుకోండి</string>
-    <string name="onboard_4_body">రంగులు మీ ఆల్బమ్ ఆర్ట్‌ను అనుసరిస్తాయి, మరియు మీరు ప్లేయర్, మినీ-ప్లేయర్, సాహిత్యం మరియు నావిగేషన్‌ను లైవ్ ప్రివ్యూతో మళ్లీ డిజైన్ చేయవచ్చు.</string>
     <string name="nav_bar_style">నావిగేషన్ బార్ శైలి</string>
     <string name="nav_style_pill">పిల్ (Material)</string>
     <string name="nav_style_gradient">గ్రేడియంట్ క్యాప్సూల్</string>
@@ -882,8 +823,6 @@
     <string name="show_home_search_bar">హోమ్‌లో సెర్చ్ బార్ చూపు</string>
     <string name="show_home_search_bar_desc">సెర్చ్ ట్యాబ్ నుండి మీరు ఇప్పటికీ వెతకవచ్చు</string>
     <string name="lyrics_sources_group">మూలాలు &amp; అనువాదం</string>
-    <string name="lyrics_display_group">ప్రదర్శన</string>
-    <string name="hint_lyrics_home">మూలాలు, సింక్, అనువాదం, ప్రదర్శన</string>
     <string name="hint_player">నాణ్యత, క్రాస్‌ఫేడ్, స్లీప్ టైమర్, క్యూ</string>
     <string name="hint_content">ప్రాంతం, ఎక్స్‌ప్లిసిట్, వీడియో పాటలు</string>
     <string name="hint_lyrics">సాహిత్య మూలాలు మరియు ఆటో-అనువాదం</string>
@@ -911,7 +850,6 @@
     <string name="mini_player_design_floating">ఫ్లోటింగ్</string>
     <string name="enable_dynamic_theme_desc">ప్లే అవుతున్న పాట ఆల్బమ్ ఆర్ట్ నుండి యాప్‌కు రంగులు వేయి</string>
     <string name="enable_swipe_thumbnail_desc">పాటలు మార్చడానికి మినీ-ప్లేయర్ ఆర్ట్‌వర్క్‌ను స్వైప్ చేయండి</string>
-    <string name="lyrics_click_change_desc">ఆ క్షణానికి వెళ్లడానికి సాహిత్య పంక్తిపై ట్యాప్ చేయండి</string>
     <string name="swipe_song_to_add_desc">పాటను క్యూలో జోడించడానికి దాన్ని స్వైప్ చేయండి</string>
     <string name="swipe_song_to_remove_desc">పాటను క్యూ నుండి తీసివేయడానికి దాన్ని స్వైప్ చేయండి</string>
     <string name="show_liked_playlist_desc">మీ లైబ్రరీలో నచ్చిన పాటల ఆటో-ప్లేలిస్ట్ చూపు</string>
@@ -925,18 +863,6 @@
     <string name="clear_all">క్లియర్ చేయి</string>
     <string name="beta_updates">బీటా అప్‌డేట్‌లు పొందండి</string>
     <string name="beta_updates_desc">అందరికంటే ముందే కొత్త వెర్షన్‌లను ప్రయత్నించండి. బీటాల్లో లోపాలు ఉండవచ్చు; తదుపరి స్థిరమైన అప్‌డేట్ కోసం వేచి ఉండాలంటే దీన్ని ఆఫ్ చేయండి.</string>
-    <string name="sync_lyrics_title">సాహిత్యాన్ని సింక్ చేయండి</string>
-    <string name="sync_lyrics_menu_desc">ప్రతి పంక్తికి సమయం ఇవ్వడానికి పాట ప్లే అవుతుండగా ట్యాప్ చేయండి</string>
-    <string name="sync_lyrics_hint">ప్రతి పంక్తి మొదలైనప్పుడు ట్యాప్ చేయండి</string>
-    <string name="sync_lyrics_tap">ట్యాప్</string>
-    <string name="sync_lyrics_restart">మళ్లీ మొదలుపెట్టు</string>
-    <string name="sync_lyrics_progress">%2$dలో %1$d పంక్తులు</string>
-    <string name="sync_lyrics_done">ప్రతి పంక్తికి సమయం ఉంది. వాటిని ఉంచడానికి సేవ్ చేయండి.</string>
-    <string name="sync_lyrics_saved">సాహిత్యం సింక్ అయింది</string>
-    <string name="sync_lyrics_other_song">సాహిత్యాన్ని సింక్ చేయడానికి ఈ పాటను ప్లే చేయండి</string>
-    <string name="sync_lyrics_leave">సేవ్ చేయకుండా వెళ్లాలా?</string>
-    <string name="sync_lyrics_leave_desc">మీరు ట్యాప్ చేసిన సమయాలు పోతాయి.</string>
-    <string name="sync_lyrics_leave_confirm">వెళ్లు</string>
     <string name="queue_selection">ఎంచుకున్న పాటలు</string>
     <string name="offline_mix">ఈ ఫోన్‌లో సేవ్ చేసినవి</string>
     <string name="offline_mix_empty">కనెక్షన్ లేదు, ఈ ఫోన్‌లో ఇంకా పాటలు సేవ్ కాలేదు. ఆఫ్‌లైన్‌లో వినడానికి పాటలను డౌన్‌లోడ్ చేయండి.</string>
@@ -1044,8 +970,6 @@
     <string name="whats_new_recognition_wave_desc">ఇది వింటున్నప్పుడు, వెతుకుతున్నప్పుడు చూపిస్తుంది, పాట దొరకనప్పుడు చిట్కాలు ఇస్తుంది.</string>
     <string name="whats_new_core_downloads_title">ఆఫ్‌లైన్‌లో ప్లే చేయడానికి పాటలను <annotation type="accent">డౌన్‌లోడ్ చేయండి</annotation></string>
     <string name="whats_new_core_downloads_desc">పాట, ఆల్బమ్ లేదా ప్లేలిస్ట్‌పై బాణాన్ని ట్యాప్ చేయండి, అది కనెక్షన్ లేకుండా ప్లే అవుతుంది.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">సింక్ అయిన సాహిత్యం</annotation> పదం పదంగా వెలుగుతుంది</string>
-    <string name="whats_new_core_lyrics_desc">మీరు ఎంచుకున్న మూలాల నుండి, అనువాదం మరియు రోమనైజేషన్‌తో.</string>
     <string name="whats_new_core_equalizer_title">ప్రీసెట్‌లతో <annotation type="accent">10-బ్యాండ్ ఈక్వలైజర్</annotation></string>
     <string name="whats_new_core_equalizer_desc">ప్రతి బ్యాండ్‌ను లాగండి, ప్రీసెట్ ఎంచుకోండి, లేదా మీ హెడ్‌ఫోన్‌ల కోసం AutoEQ ప్రొఫైల్ దిగుమతి చేయండి.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">స్లీప్ టైమర్</annotation> మీ కోసం సంగీతాన్ని ఆపుతుంది</string>
@@ -1055,7 +979,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">మీ స్వంత సంగీతం</annotation> స్ట్రీమింగ్‌తో పాటు ప్లే అవుతుంది</string>
     <string name="whats_new_core_local_music_desc">మీ ఫోన్‌లోని సంగీత ఫైల్‌లు అదే లైబ్రరీ, క్యూ మరియు ప్లేయర్‌ను పంచుకుంటాయి.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">రూపం &amp; అనుభూతి</annotation> యాప్ రూపాన్ని మారుస్తుంది</string>
-    <string name="whats_new_core_look_and_feel_desc">థీమ్, ప్లేయర్, మినీ-ప్లేయర్, సాహిత్యం మరియు హోమ్, మార్చేటప్పుడే లైవ్ ప్రివ్యూతో.</string>
     <string name="whats_new_import_title"><annotation type="accent">ఏ యాప్ నుండైనా</annotation> ప్లేలిస్ట్‌లు తెచ్చుకోండి</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer లేదా Gaana లింక్‌ను పేస్ట్ చేయండి. Blazify యాప్‌ను గుర్తించి ప్రతి పాటను కనుగొంటుంది.</string>
     <string name="wrapped_msg_1_tease">మీరు నిరాశ చెందరని నిజంగా ఆశిస్తున్నాను...</string>

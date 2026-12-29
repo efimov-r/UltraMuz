@@ -293,9 +293,6 @@ android {
             excludes += "META-INF/LICENSE.md"
             excludes += "META-INF/INDEX.LIST"
             excludes += "META-INF/io.netty.versions.properties"
-            // The 13 MB Japanese reading dictionary is downloaded when someone first needs it
-            // (lyrics/JapaneseDictionary.kt); keeping it out halves the APK
-            excludes += "com/atilika/kuromoji/ipadic/*.bin"
         }
     }
 }
@@ -383,8 +380,6 @@ dependencies {
     implementation(libs.media3.okhttp)
 
     implementation(libs.room.runtime)
-    implementation(libs.kuromoji.ipadic)
-    implementation(libs.tinypinyin)
     ksp(libs.room.compiler)
     implementation(libs.room.ktx)
 

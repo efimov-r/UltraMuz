@@ -94,7 +94,6 @@
     <string name="file_size">Filstorleik</string>
     <string name="unknown">Ukjent</string>
     <string name="copied">Kopiert til utklippstavla</string>
-    <string name="search_lyrics">Leit etter songtekster</string>
     <string name="edit_song">Brigd song</string>
     <string name="song_title">Songtittel</string>
     <string name="song_artists">Songartistar</string>
@@ -159,10 +158,6 @@
     <string name="enable_dynamic_theme">Slå på dynamisk drakt</string>
     <string name="pure_black">Reinsvart</string>
     <string name="player">Spelar</string>
-    <string name="lyrics_text_position">Tekstjustering for songtekster</string>
-    <string name="left">Venstre</string>
-    <string name="center">Sentrert</string>
-    <string name="right">Høgre</string>
     <string name="player_slider_style">Glidebrytarstil i spelaren</string>
     <string name="squiggly">Snirklete</string>
     <string name="misc">Ymist</string>

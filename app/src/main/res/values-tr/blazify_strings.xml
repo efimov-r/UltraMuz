@@ -40,7 +40,6 @@
     <string name="default_style">Varsayılan</string>
     <string name="enable_swipe_thumbnail">Şarkıyı değiştirmek için kaydırmayı etkinleştir</string>
     <string name="swipe_song_to_add">Şarkıyı sıraya eklemek için sola kaydırın, hemen sonraki şarkı olarak çalmak için sağa kaydırın</string>
-    <string name="lyrics_click_change">Dokunarak şarkı sözlerini değiştir</string>
     <string name="slim">İnce</string>
     <string name="slim_navbar">İnce alt gezinti çubuğu</string>
     <string name="auto_playlists">Otomatik oynatma listeleri</string>
@@ -82,17 +81,7 @@
         <item quantity="one">1 saniye</item>
         <item quantity="other">%d saniye</item>
     </plurals>
-    <string name="please_wait">Lütfen bekleyin</string>
     <string name="cancel">İptal</string>
-    <string name="share_lyrics">Şarkı sözlerini paylaş</string>
-    <string name="share_as_text">Metin olarak paylaş</string>
-    <string name="share_as_image">Görsel olarak paylaş</string>
-    <string name="max_selection_limit">Maksimum seçim sınırına ulaşıldı</string>
-    <string name="share_selected">Seçilenleri paylaş</string>
-    <string name="customize_colors">Renkleri özelleştir</string>
-    <string name="text_color">Metin rengi</string>
-    <string name="secondary_text_color">İkincil metin rengi</string>
-    <string name="background_color">Arka plan rengi</string>
     <string name="yt_sync">Hesapla otomatik eşitle</string>
     <string name="more_content">Daha fazla içerik</string>
     <string name="import_online">Bir M3U listesi içe aktar</string>
@@ -106,7 +95,6 @@
     <string name="disable">Devre dışı bırak</string>
     <string name="subscribe">Abone ol</string>
     <string name="subscribed">Abone olundu</string>
-    <string name="generating_image">Görsel oluşturuluyor…</string>
     <string name="now_playing">Şimdi Oynatılıyor</string>
     <string name="close">Kapat</string>
     <string name="seek_seconds_addup">Kademeli sarma</string>
@@ -123,9 +111,6 @@
     <string name="remove_custom_image">Özel görseli kaldır</string>
     <string name="proxy_username">Proxy kullanıcı adı</string>
     <string name="proxy_password">Proxy şifresi</string>
-    <string name="lyrics_romanize_title">Latinleştirme</string>
-    <string name="line_by_line_option_title">Dili satır satır algıla</string>
-    <string name="romanize_current_track">Mevcut parçayı Latinleştir</string>
     <string name="audio_offload">Ses offload özelliğini etkinleştir</string>
     <string name="audio_offload_description">Oynatma için donanım ses offload yolunu kullanır. Bunu devre dışı bırakmak pil kullanımını artırabilir ancak oynatma veya ses işleme sorunları yaşıyorsanız yardımcı olabilir</string>
     <string name="uploaded_playlist">Yüklenenler</string>
@@ -151,7 +136,6 @@
     <string name="last_fm_send_likes">Beğenilenleri ve beğenilmeyenleri eşitle</string>
     <string name="last_fm_send_likes_description">Blazify\'te bir şarkıyı beğendiğinizde veya beğenmediğinizde bu Last.fm\'de güncellenir</string>
     <string name="primary_color_style">Ana renk</string>
-    <string name="auto_scroll">Yeniden eşitle</string>
     <string name="hide_video_songs">Video şarkılarını gizle</string>
     <string name="details_desc">Şarkı ayrıntılarını görüntüle</string>
     <string name="edit_desc">Başlığı veya sanatçıyı düzenle</string>
@@ -179,11 +163,7 @@
     <string name="delete_playlist_desc">Bu oynatma listesini kalıcı olarak sil</string>
     <string name="sync_playlist_desc">Bu oynatma listesini YouTube Music ile eşitle</string>
     <string name="enable_better_lyrics">Better Lyrics\'i Etkinleştir</string>
-    <string name="enable_better_lyrics_desc">Herhangi bir şarkı için hece senkronizasyonlu sözler, karaoke için ideal</string>
-    <string name="lyrics_animation_style">Şarkı sözü animasyon stili</string>
     <string name="none">Hiçbiri</string>
-    <string name="lyrics_text_size">Şarkı sözü metin boyutu</string>
-    <string name="lyrics_line_spacing">Şarkı sözü satır aralığı</string>
     <string name="shuffle_playlist_first">Önce listeyi veya albümü karıştır</string>
     <string name="shuffle_playlist_first_desc">Karıştırırken, benzer içeriğe geçmeden önce listedeki tüm şarkıları çalın</string>
     <string name="show_wrapped_card">Özet kartını göster</string>
@@ -226,7 +206,6 @@
     <string name="copied_artist">Sanatçı kopyalandı</string>
     <string name="error_playing">Oynatma hatası</string>
     <string name="failed_to_parse_proxy">Proxy URL\'si ayrıştırılamadı</string>
-    <string name="lyrics_glow_effect">Parlayan şarkı sözü efektini etkinleştir</string>
     <string name="wavy">Dalgalı</string>
     <string name="equalizer_header">Ekolayzer</string>
     <string name="no_profiles">Ekolayzer profili yok</string>
@@ -249,7 +228,6 @@
     <string name="play_pause">Oynat/Duraklat</string>
     <string name="next">Sonraki</string>
     <string name="like">Beğen</string>
-    <string name="lyrics_offset">Şarkı sözü kayması</string>
     <string name="skip_silence_desc">Şarkıların sessiz kısımlarını hızlıca atla</string>
     <string name="skip_silence_instant">Sessizliği anında atla</string>
     <string name="skip_silence_instant_desc">Sessiz anlarda oynatmayı hızlandırmak yerine doğrudan ileri atlar</string>
@@ -309,23 +287,14 @@
     <string name="cd_palette_item">%1$s paleti</string>
     <string name="unblock">Engeli kaldır</string>
     <string name="ai_lyrics_translation">Yapay zeka ile şarkı sözü çevirisi</string>
-    <string name="ai_translating_lyrics">Sözler çevriliyor…</string>
-    <string name="ai_lyrics_translated">Sözler çevrildi</string>
     <string name="ai_provider">Sağlayıcı</string>
     <string name="ai_base_url">Temel URL</string>
     <string name="ai_api_key">API anahtarı</string>
     <string name="ai_model">Model</string>
     <string name="ai_translation_mode">Çeviri modu</string>
-    <string name="ai_target_language">Hedef dil</string>
     <string name="ai_setup_guide">API kimlik bilgileri</string>
     <string name="ai_translation_literal">Çeviri</string>
     <string name="ai_translation_transcribed">Transkripsiyon</string>
-    <string name="ai_api_key_required">API anahtarı gerekli</string>
-    <string name="ai_error_api_key_required">Bir API anahtarı gereklidir</string>
-    <string name="ai_error_no_lyrics">Çevrilecek söz yok</string>
-    <string name="ai_error_lyrics_empty">Şarkı sözleri boş</string>
-    <string name="ai_error_language_required">Bir hedef dil gereklidir</string>
-    <string name="ai_error_unknown">Bilinmeyen bir hata oluştu</string>
     <string name="ai_error_translation_failed">Çeviri başarısız</string>
     <string name="play_all">Tümünü oynat</string>
     <string name="recognize_music">Müziği tanımla</string>
@@ -373,9 +342,7 @@
     <string name="ai_deepl_formality_default">Varsayılan</string>
     <string name="ai_deepl_formality_more">Daha resmi</string>
     <string name="ai_deepl_formality_less">Daha az resmi</string>
-    <string name="player_background_solid">Düz</string>
     <string name="resume_on_bluetooth_connect">Bluetooth bağlandığında oynatmayı sürdür</string>
-    <string name="lyrics_romanize_as_main">Latinleştirilmiş sözleri ana metin olarak göster</string>
     <string name="display_density">Ekran yoğunluğu</string>
     <string name="restart">Yeniden başlat</string>
     <string name="restart_required">Yeniden başlatma gerekli!</string>
@@ -568,15 +535,6 @@
     <string name="speed">Oynatma Hızı</string>
     <string name="enable_paxsenix_desc">Paxsenix API\'den yüksek kaliteli senkronize şarkı sözleri</string>
     <string name="enable_paxsenix">Paxsenix\'i Etkinleştir</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
-    <string name="lyrics_animation_fade">Solma</string>
-    <string name="respect_agent_positioning_desc">Şarkı sözlerini sanatçı rolüne göre hizala (ör. arka vokaller)</string>
-    <string name="respect_agent_positioning">Rol konumlandırmasına uy</string>
-    <string name="show_interval_indicator_desc">Uzun enstrümantal bölümlerde bir ilerleme çubuğu gösterir</string>
-    <string name="show_interval_indicator">Aralık göstergesini göster</string>
-    <string name="hide_status_bar_fullscreen_desc">Şarkı sözleri tam ekran modundayken durum çubuğunu gizle</string>
-    <string name="hide_status_bar_fullscreen">Tam ekranda durum çubuğunu gizle</string>
-    <string name="lyrics_from_provider">Şarkı sözleri sağlayıcısı: %s</string>
     <string name="parsed_from_link">Bağlantıdan ayrıştırıldı</string>
     <string name="autoplay">Oto oynatma</string>
     <string name="autoplay_desc">Mevcut şarkı bittiğinde sonraki şarkıyı otomatik olarak çal</string>
@@ -672,10 +630,6 @@
     <string name="sleep_timer_start">BAŞLAT</string>
     <string name="sleep_timer_reset">SIFIRLA</string>
     <string name="sleep_timer_end">BİTİR</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Tüm kaynaklarda ara</string>
-    <string name="lyrics_choose_source">Şarkı sözü seç</string>
-    <string name="lyrics_choose_source_desc">Bu şarkı için bir kaynak veya dil seçin</string>
     <string name="live">CANLI</string>
     <string name="update_download">İndir</string>
     <string name="update_downloading">İndiriliyor… %1$d%%</string>
@@ -761,8 +715,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Dil</string>
     <string name="app_language_desc">Uygulamanın görüntüleme dilini sistem ayarlarından seçin</string>
-    <string name="romanize_select_all">Tümünü seç</string>
-    <string name="romanize_languages_title">Latin harflerine çevrilecek diller</string>
     <string name="report_problem">Sorun bildir</string>
     <string name="hint_report_problem">Bir şey çalışmıyor mu? Bana anlatın</string>
     <string name="report_problem_body">Hiçbir şey yazmanıza gerek yok. Rapor, sürümünüzü ve telefonunuzu, sesin şu anki ayarlarını ve uygulamanın son kayıtlarını içerir; böylece sorun yalnızca bundan bulunabilir. Bağlantılar ve hesaplar dahil edilmez ve siz göndermedikçe hiçbir şey gönderilmez.</string>
@@ -809,10 +761,7 @@
     <string name="onboard_start">Dinlemeye başla</string>
     <string name="onboard_1_title">Tüm müzik, hiç karmaşa yok</string>
     <string name="onboard_1_body">Milyonlarca şarkı, albüm ve sanatçı — arayın, dinleyin ve çevrimdışı dinlemek için indirin, araya reklam girmeden.</string>
-    <string name="onboard_2_title">Tempoya ayak uyduran sözler</string>
-    <string name="onboard_2_body">Birden çok kaynaktan kelime kelime senkronize şarkı sözleri; her dilde eşlik etmek için çeviri ve Latin harfleriyle yazım.</string>
     <string name="onboard_4_title">Kendinize göre ayarlayın</string>
-    <string name="onboard_4_body">Renkler albüm kapağını takip eder; oynatıcıyı, mini oynatıcıyı, şarkı sözlerini ve gezinmeyi canlı önizlemeyle yeniden tasarlayabilirsiniz.</string>
     <string name="nav_bar_style">Gezinme çubuğu stili</string>
     <string name="nav_style_pill">Hap (Material)</string>
     <string name="nav_style_gradient">Degrade kapsül</string>
@@ -823,8 +772,6 @@
     <string name="show_home_search_bar">Ana Sayfa\'da arama çubuğunu göster</string>
     <string name="show_home_search_bar_desc">Arama sekmesinden aramaya devam edebilirsiniz</string>
     <string name="lyrics_sources_group">Kaynaklar ve çeviri</string>
-    <string name="lyrics_display_group">Görünüm</string>
-    <string name="hint_lyrics_home">Kaynaklar, senkronizasyon, çeviri, görünüm</string>
     <string name="hint_player">Kalite, çapraz geçiş, uyku zamanlayıcısı, sıra</string>
     <string name="hint_content">Bölge, açık içerik, müzik videoları</string>
     <string name="hint_lyrics">Şarkı sözü kaynakları ve otomatik çeviri</string>
@@ -852,7 +799,6 @@
     <string name="mini_player_design_floating">Yüzen</string>
     <string name="enable_dynamic_theme_desc">Uygulamayı çalan şarkının albüm kapağına göre renklendir</string>
     <string name="enable_swipe_thumbnail_desc">Şarkı değiştirmek için mini oynatıcı kapağını kaydırın</string>
-    <string name="lyrics_click_change_desc">O ana atlamak için bir söz satırına dokunun</string>
     <string name="swipe_song_to_add_desc">Sıraya eklemek için bir şarkıyı kaydırın</string>
     <string name="swipe_song_to_remove_desc">Sıradan çıkarmak için bir şarkıyı kaydırın</string>
     <string name="show_liked_playlist_desc">Kitaplığınızda Beğenilen şarkılar otomatik listesini göster</string>
@@ -906,14 +852,6 @@
     <string name="fewer_genres">Daha az tür</string>
     <string name="lyrics_sources">Kaynaklar</string>
     <string name="home_for_you">Sizin için</string>
-    <string name="japanese_dict_title">Japonca okunuş sözlüğü</string>
-    <string name="japanese_dict_needed">Japonca sözleri Latin harfleriyle göstermek için indirin (%1$d MB, bir kez)</string>
-    <string name="japanese_dict_installed">İndirildi. Japonca sözler Latin harfleriyle gösterilebilir</string>
-    <string name="japanese_dict_downloading">İndiriliyor… %%%1$d</string>
-    <string name="japanese_dict_failed">İndirme tamamlanmadı. Bağlantınızı kontrol edip tekrar deneyin</string>
-    <string name="japanese_dict_prompt">Japonca sözler Latin harfleriyle gösterilsin mi? Bu işlem bir kereliğine %1$d MB indirir.</string>
-    <string name="japanese_dict_download">İndir</string>
-    <string name="japanese_dict_not_now">Şimdi değil</string>
     <string name="lastfm_own_key">Last.fm API anahtarınız</string>
     <string name="lastfm_own_key_set">Eklendi</string>
     <string name="lastfm_own_key_missing">Giriş yapabilmek için gerekli</string>
@@ -941,18 +879,6 @@
     <string name="blocked_artists_empty">Engellenen sanatçı yok. Birini engellemek için bir sanatçının ya da şarkının menüsünden Engelle\'yi seçin.</string>
     <string name="about_open_source">GPL-3.0 lisansıyla özgür ve açık kaynak</string>
     <string name="local_music_reason">Neden: %1$s</string>
-    <string name="sync_lyrics_title">Sözleri eşitle</string>
-    <string name="sync_lyrics_menu_desc">Her satırın zamanını belirlemek için şarkı çalarken ona eşlik ederek dokunun</string>
-    <string name="sync_lyrics_hint">Her satır başladığında dokunun</string>
-    <string name="sync_lyrics_tap">Dokun</string>
-    <string name="sync_lyrics_restart">Baştan başla</string>
-    <string name="sync_lyrics_progress">%1$d / %2$d satır</string>
-    <string name="sync_lyrics_done">Her satırın zamanı belirlendi. Saklamak için kaydedin.</string>
-    <string name="sync_lyrics_saved">Sözler eşitlendi</string>
-    <string name="sync_lyrics_other_song">Sözlerini eşitlemek için bu şarkıyı çalın</string>
-    <string name="sync_lyrics_leave">Kaydetmeden çıkılsın mı?</string>
-    <string name="sync_lyrics_leave_desc">Dokunarak belirlediğiniz zamanlar kaybolacak.</string>
-    <string name="sync_lyrics_leave_confirm">Çık</string>
     <string name="queue_selection">Seçilen şarkılar</string>
     <string name="offline_mix">Bu telefonda kayıtlı</string>
     <string name="offline_mix_empty">Bağlantı yok ve bu telefonda henüz kayıtlı şarkı yok. Çevrimdışı dinlemek için şarkı indirin.</string>
@@ -1070,8 +996,6 @@
     <string name="whats_new_recognition_wave_desc">Ne zaman dinlediğini ve aradığını gösterir, şarkı bulunamazsa ipuçları verir.</string>
     <string name="whats_new_core_downloads_title">Şarkıları çevrimdışı çalmak için <annotation type="accent">indir</annotation></string>
     <string name="whats_new_core_downloads_desc">Bir şarkı, albüm veya çalma listesindeki oka dokun, bağlantı olmadan da çalsın.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Senkronize sözler</annotation> kelime kelime parlar</string>
-    <string name="whats_new_core_lyrics_desc">Çeviri ve Latinleştirme ile, seçtiğin kaynaklardan.</string>
     <string name="whats_new_core_player_designs_title">Seçebileceğin <annotation type="accent">altı oynatıcı tasarımı</annotation></string>
     <string name="whats_new_core_player_designs_desc">Klasik, Halka, Tam Kapak, Plak, Kaset ve Radyo, şarkının renkleriyle.</string>
     <string name="whats_new_core_equalizer_title">Hazır ayarlı <annotation type="accent">10 bantlı ekolayzer</annotation></string>
@@ -1083,7 +1007,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Kendi müziğin</annotation> akışla yan yana çalar</string>
     <string name="whats_new_core_local_music_desc">Telefonundaki müzik dosyaları aynı kitaplığı, sırayı ve oynatıcıyı paylaşır.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Görünüm</annotation> uygulamanın tarzını değiştirir</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, oynatıcı, mini oynatıcı, şarkı sözleri ve Ana Sayfa, ayar yaparken canlı önizlemeyle.</string>
     <string name="player_design_radio">Radyo</string>
     <string name="whats_new_radio_player_title">Şarkılarını <annotation type="accent">eski bir radyo</annotation> çalıyor</string>
     <string name="whats_new_radio_player_desc">Yeni bir oynatıcı tasarımı: kapak kendi penceresinde, şarkıyı takip eden bir kadran ibresi, çalıp duraklatan bir düğme ve sesi ayarlayan bir düğme daha.</string>

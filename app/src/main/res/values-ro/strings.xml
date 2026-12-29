@@ -88,7 +88,6 @@
     <string name="file_size">Dimensiune fișier</string>
     <string name="unknown">Necunoscut</string>
     <string name="copied">Copiat în clipboard</string>
-    <string name="search_lyrics">Caută versuri</string>
     <string name="edit_song">Editează melodia</string>
     <string name="song_title">Titlul melodiei</string>
     <string name="song_artists">Artiștii melodiei</string>
@@ -165,10 +164,6 @@
     <string name="enable_dynamic_theme">Activează tema dinamică</string>
     <string name="pure_black">Negru pur</string>
     <string name="player">Player</string>
-    <string name="lyrics_text_position">Poziția textului versurilor</string>
-    <string name="left">Stânga</string>
-    <string name="center">Centru</string>
-    <string name="right">Dreapta</string>
     <string name="player_slider_style">Stilul slider-ului player-ului</string>
     <string name="misc">Diverse</string>
     <string name="default_open_tab">Fila prestabilită deschisă</string>

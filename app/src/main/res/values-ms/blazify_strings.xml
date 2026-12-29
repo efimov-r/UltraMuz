@@ -20,18 +20,7 @@
     <string name="sync_playlist">Segerak senarai main</string>
     <string name="sync_disabled">Senarai main ditutup</string>
     <string name="allows_for_sync_witch_youtube">Nota: Ia membolehkan penyegerakkan dengan YouTube Music. Ia TIDAK boleh ditukar kelak.</string>
-    <string name="generating_image">Menjana imej</string>
-    <string name="please_wait">Sila tunggu</string>
     <string name="cancel">Batal</string>
-    <string name="share_lyrics">Kongsi lirik</string>
-    <string name="share_as_text">Kongsi sebagai teks</string>
-    <string name="share_as_image">Kongsi sebagai imej</string>
-    <string name="max_selection_limit">Had pilihan maksimum</string>
-    <string name="share_selected">Kongsi yang dipilih</string>
-    <string name="customize_colors">Sesuaikan warna</string>
-    <string name="text_color">Warna teks</string>
-    <string name="secondary_text_color">Warna kedua teks</string>
-    <string name="background_color">Warna latar</string>
     <string name="remove_from_cache">Dibuang dari simpanan sementara</string>
     <string name="download_playlist_desc">Muat turun semua lagu untuk dimainkan di luar talian</string>
     <string name="remove_download_playlist_desc">Buang semua lagu yang dimuat turun dari senarai main</string>
@@ -88,7 +77,6 @@
     <string name="seek_amount">Jarak langkau</string>
     <string name="seek_amount_description">Sejauh mana ketik dua kali pada seni album, atau pusingan piring hitam, melompat: %1$d saat</string>
     <string name="seek_amount_seconds">%1$d saat</string>
-    <string name="player_background_solid">Padu</string>
     <string name="display_density">Ketumpatan paparan</string>
     <string name="restart">Mulakan semula</string>
     <string name="restart_required">Perlu dimulakan semula!</string>
@@ -97,32 +85,16 @@
     <string name="enable_swipe_thumbnail">Leret untuk menukar lagu</string>
     <string name="swipe_song_to_add">Leret ke kiri untuk menambah lagu ke barisan, atau ke kanan untuk memainkannya seterusnya</string>
     <string name="swipe_song_to_remove">Leret untuk membuang lagu daripada senarai main</string>
-    <string name="lyrics_click_change">Tukar lirik apabila diketik</string>
-    <string name="lyrics_from_provider">Lirik daripada %s</string>
-    <string name="hide_status_bar_fullscreen">Sembunyikan bar status dalam skrin penuh</string>
-    <string name="hide_status_bar_fullscreen_desc">Sembunyikan bar status semasa mod lirik skrin penuh aktif</string>
-    <string name="show_interval_indicator">Tunjukkan penunjuk selang</string>
-    <string name="show_interval_indicator_desc">Menunjukkan bar kemajuan semasa jeda instrumental yang panjang</string>
-    <string name="respect_agent_positioning">Ikut kedudukan penyanyi</string>
-    <string name="respect_agent_positioning_desc">Jajarkan lirik mengikut peranan penyanyi (cth. vokal latar)</string>
-    <string name="lyrics_glow_effect">Dayakan kesan lirik bercahaya</string>
-    <string name="lyrics_animation_style">Gaya animasi lirik</string>
-    <string name="lyrics_animation_fade">Pudar</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
-    <string name="lyrics_text_size">Saiz teks lirik</string>
-    <string name="lyrics_line_spacing">Jarak baris lirik</string>
     <string name="enable_lrclib_desc">Pangkalan data lirik segerak yang dikendalikan komuniti</string>
     <string name="enable_kugou_desc">Mengambil lirik daripada KuGou, platform muzik popular di China</string>
     <string name="youtube_music_lyrics_note">NOTA: Lirik YouTube Music akan ditunjukkan secara automatik apabila tiada sumber lain. Biasanya ia tidak segerak</string>
     <string name="enable_better_lyrics">Dayakan Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Lirik segerak mengikut suku kata untuk mana-mana lagu, sesuai untuk karaoke</string>
     <string name="enable_paxsenix">Dayakan Paxsenix</string>
     <string name="enable_paxsenix_desc">Lirik segerak berkualiti tinggi daripada API Paxsenix</string>
     <string name="enable_lyricsplus">Dayakan LyricsPlus</string>
     <string name="enable_lyricsplus_desc">Lirik segerak daripada pelbagai sumber</string>
     <string name="lyrics_provider_selection">Pilihan penyedia</string>
     <string name="lyrics_provider_selection_desc">Pilih penyedia lirik yang didayakan</string>
-    <string name="auto_scroll">Segerak semula</string>
     <string name="slim">Nipis</string>
     <string name="slider_style_capsule">Kapsul</string>
     <string name="audio_output">Output audio</string>
@@ -360,15 +332,7 @@
     <string name="crossfade_duration">Tempoh resap silang</string>
     <string name="crossfade_gapless">Nyahdayakan untuk album tanpa jeda</string>
     <string name="crossfade_gapless_desc">Langkau resap silang untuk album yang direka untuk dimainkan tanpa jeda</string>
-    <string name="lyrics_romanize_title">Perumian</string>
-    <string name="line_by_line_option_title">Kesan bahasa baris demi baris</string>
-    <string name="romanize_current_track">Rumikan lagu semasa</string>
-    <string name="lyrics_offset">Ofset lirik</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Cari dalam semua sumber</string>
     <string name="lyrics_sources">Sumber</string>
-    <string name="lyrics_choose_source">Pilih lirik</string>
-    <string name="lyrics_choose_source_desc">Pilih sumber atau bahasa untuk lagu ini</string>
     <string name="home_greeting_morning">Selamat\nPagi 🌅</string>
     <string name="home_greeting_afternoon">Selamat\nTengah Hari ☀️</string>
     <string name="home_greeting_evening">Selamat\nPetang 🌆</string>
@@ -406,7 +370,6 @@
     <string name="varispeed_description">Kaitkan nada dengan kelajuan main balik, menghasilkan kesan laju dan perlahan seperti pita</string>
     <string name="audio_track_playback_params">Gunakan pemprosesan audio perkakasan</string>
     <string name="audio_track_playback_params_description">Gunakan AudioTrack Android untuk perubahan kelajuan/nada dan bukan pemprosesan perisian. Lebih boleh dipercayai untuk nilai nada yang ekstrem</string>
-    <string name="lyrics_romanize_as_main">Tunjukkan lirik rumi sebagai utama</string>
     <string name="integrations">Integrasi</string>
     <string name="username">Nama pengguna</string>
     <string name="password">Kata laluan</string>
@@ -416,14 +379,6 @@
     <string name="last_fm_send_likes">Segerakkan Loved dan Unloved</string>
     <string name="last_fm_send_likes_description">Tandakan atau nyahtanda lagu sebagai Loved di Last.fm apabila anda menyukai atau tidak menyukainya dalam Blazify</string>
     <string name="logging_in">Sedang log masuk…</string>
-    <string name="japanese_dict_title">Kamus bacaan bahasa Jepun</string>
-    <string name="japanese_dict_needed">Muat turun untuk menunjukkan lirik bahasa Jepun dalam huruf rumi (%1$d MB, sekali sahaja)</string>
-    <string name="japanese_dict_installed">Dimuat turun. Lirik bahasa Jepun boleh ditunjukkan dalam huruf rumi</string>
-    <string name="japanese_dict_downloading">Memuat turun… %1$d%%</string>
-    <string name="japanese_dict_failed">Muat turun tidak selesai. Semak sambungan anda dan cuba lagi</string>
-    <string name="japanese_dict_prompt">Tunjukkan lirik bahasa Jepun dalam huruf rumi? Ini memuat turun %1$d MB sekali sahaja.</string>
-    <string name="japanese_dict_download">Muat turun</string>
-    <string name="japanese_dict_not_now">Bukan sekarang</string>
     <string name="lastfm_own_key">Kunci API Last.fm anda</string>
     <string name="lastfm_own_key_set">Ditambah</string>
     <string name="lastfm_own_key_missing">Diperlukan sebelum anda boleh log masuk</string>
@@ -553,25 +508,16 @@
     <string name="together_paste">Tampal</string>
     <string name="unblock">Nyahsekat</string>
     <string name="ai_lyrics_translation">Terjemahan lirik AI</string>
-    <string name="ai_translating_lyrics">Menterjemah lirik…</string>
-    <string name="ai_lyrics_translated">Lirik diterjemah</string>
     <string name="ai_provider">Penyedia</string>
     <string name="ai_base_url">URL asas</string>
     <string name="ai_api_key">Kunci API</string>
     <string name="ai_model">Model</string>
     <string name="ai_translation_mode">Mod terjemahan</string>
-    <string name="ai_target_language">Bahasa sasaran</string>
     <string name="ai_setup_guide">Kelayakan API</string>
     <string name="ai_translation_literal">Terjemahan</string>
     <string name="ai_translation_literal_desc">Menterjemah maksud ke dalam bahasa sasaran</string>
     <string name="ai_translation_transcribed">Transkripsi</string>
     <string name="ai_translation_transcribed_desc">Menukar sebutan ke dalam tulisan sasaran</string>
-    <string name="ai_api_key_required">Kunci API diperlukan</string>
-    <string name="ai_error_api_key_required">Kunci API diperlukan</string>
-    <string name="ai_error_no_lyrics">Tiada lirik untuk diterjemah</string>
-    <string name="ai_error_lyrics_empty">Lirik kosong</string>
-    <string name="ai_error_language_required">Bahasa sasaran diperlukan</string>
-    <string name="ai_error_unknown">Ralat yang tidak diketahui berlaku</string>
     <string name="ai_error_translation_failed">Terjemahan gagal</string>
     <string name="ai_provider_help">Dapatkan kunci API</string>
     <string name="ai_provider_openrouter_help">Lawati https://openrouter.ai untuk model percuma dan berbayar</string>
@@ -817,8 +763,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Bahasa</string>
     <string name="app_language_desc">Pilih bahasa paparan aplikasi dalam tetapan sistem</string>
-    <string name="romanize_select_all">Pilih semua</string>
-    <string name="romanize_languages_title">Bahasa untuk dirumikan</string>
     <string name="report_problem">Laporkan masalah</string>
     <string name="hint_report_problem">Ada yang tidak berfungsi? Beritahu saya</string>
     <string name="report_problem_body">Anda tidak perlu menulis apa-apa. Laporan ini mengandungi versi dan telefon anda, tetapan bunyi semasa serta log terkini aplikasi, jadi masalahnya boleh ditemui daripada laporan ini sahaja. Pautan dan akaun tidak disertakan, dan tiada apa-apa dihantar melainkan anda sendiri yang menghantarnya.</string>
@@ -867,10 +811,7 @@
     <string name="onboard_start">Mula mendengar</string>
     <string name="onboard_1_title">Semua muzik, tanpa kekusutan</string>
     <string name="onboard_1_body">Cari dan strim berjuta-juta lagu, album dan artis, dan simpan untuk didengar di luar talian. Tiada iklan sendiri.</string>
-    <string name="onboard_2_title">Lirik yang sentiasa seiring</string>
-    <string name="onboard_2_body">Lirik segerak perkataan demi perkataan daripada beberapa sumber, dengan terjemahan dan perumian apabila anda mahu menyanyi bersama dalam apa jua bahasa.</string>
     <string name="onboard_4_title">Jadikan milik anda</string>
-    <string name="onboard_4_body">Warna mengikut seni album anda, dan anda boleh menggayakan semula pemain, pemain mini, lirik dan navigasi, dengan pratonton langsung semasa anda mengubahnya.</string>
     <string name="nav_bar_style">Gaya bar navigasi</string>
     <string name="nav_style_pill">Pil (Material)</string>
     <string name="nav_style_gradient">Kapsul kecerunan</string>
@@ -881,8 +822,6 @@
     <string name="show_home_search_bar">Tunjukkan bar carian di Utama</string>
     <string name="show_home_search_bar_desc">Anda masih boleh mencari dari tab Carian</string>
     <string name="lyrics_sources_group">Sumber &amp; terjemahan</string>
-    <string name="lyrics_display_group">Paparan</string>
-    <string name="hint_lyrics_home">Sumber, segerak, terjemahan, paparan</string>
     <string name="hint_player">Kualiti, resap silang, pemasa tidur, barisan</string>
     <string name="hint_content">Rantau, eksplisit, lagu video</string>
     <string name="hint_lyrics">Sumber lirik dan terjemahan automatik</string>
@@ -910,7 +849,6 @@
     <string name="mini_player_design_floating">Terapung</string>
     <string name="enable_dynamic_theme_desc">Warnakan aplikasi mengikut seni album lagu yang sedang dimainkan</string>
     <string name="enable_swipe_thumbnail_desc">Leret seni album pemain mini untuk menukar lagu</string>
-    <string name="lyrics_click_change_desc">Ketik baris lirik untuk melompat ke saat itu</string>
     <string name="swipe_song_to_add_desc">Leret lagu untuk menambahnya ke barisan</string>
     <string name="swipe_song_to_remove_desc">Leret lagu untuk membuangnya daripada barisan</string>
     <string name="show_liked_playlist_desc">Tunjukkan senarai main automatik Lagu Disukai dalam pustaka anda</string>
@@ -924,18 +862,6 @@
     <string name="clear_all">Kosongkan</string>
     <string name="beta_updates">Dapatkan kemas kini beta</string>
     <string name="beta_updates_desc">Cuba versi baharu sebelum orang lain. Versi beta mungkin ada pepijat; matikan ini untuk menunggu kemas kini stabil seterusnya.</string>
-    <string name="sync_lyrics_title">Segerakkan lirik</string>
-    <string name="sync_lyrics_menu_desc">Ketik mengikut lagu yang dimainkan untuk menetapkan masa setiap baris</string>
-    <string name="sync_lyrics_hint">Ketik apabila setiap baris bermula</string>
-    <string name="sync_lyrics_tap">Ketik</string>
-    <string name="sync_lyrics_restart">Mula semula</string>
-    <string name="sync_lyrics_progress">%1$d daripada %2$d baris</string>
-    <string name="sync_lyrics_done">Setiap baris sudah ada masanya. Simpan untuk mengekalkannya.</string>
-    <string name="sync_lyrics_saved">Lirik disegerakkan</string>
-    <string name="sync_lyrics_other_song">Mainkan lagu ini untuk menyegerakkan liriknya</string>
-    <string name="sync_lyrics_leave">Keluar tanpa menyimpan?</string>
-    <string name="sync_lyrics_leave_desc">Masa yang anda ketik akan hilang.</string>
-    <string name="sync_lyrics_leave_confirm">Keluar</string>
     <string name="queue_selection">Lagu dipilih</string>
     <string name="offline_mix">Disimpan pada telefon ini</string>
     <string name="offline_mix_empty">Tiada sambungan, dan belum ada lagu disimpan pada telefon ini. Muat turun lagu untuk mendengar di luar talian.</string>
@@ -1043,8 +969,6 @@
     <string name="whats_new_recognition_wave_desc">Ia menunjukkan bila ia sedang mendengar dan mencari, dengan petua apabila lagu tidak ditemui.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Muat turun</annotation> lagu untuk dimainkan di luar talian</string>
     <string name="whats_new_core_downloads_desc">Ketik anak panah pada lagu, album atau senarai main, dan ia boleh dimainkan tanpa sambungan.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Lirik segerak</annotation> menyala perkataan demi perkataan</string>
-    <string name="whats_new_core_lyrics_desc">Dengan terjemahan dan perumian, daripada sumber yang anda pilih.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">Penyama 10 jalur</annotation> dengan pratetap</string>
     <string name="whats_new_core_equalizer_desc">Seret setiap jalur, pilih pratetap, atau import profil AutoEQ untuk fon kepala anda.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Pemasa tidur</annotation> menghentikan muzik untuk anda</string>
@@ -1054,7 +978,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Muzik anda sendiri</annotation> dimainkan bersama penstriman</string>
     <string name="whats_new_core_local_music_desc">Fail muzik pada telefon anda berkongsi pustaka, barisan dan pemain yang sama.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Rupa &amp; Gaya</annotation> menggayakan semula aplikasi</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, pemain, pemain mini, lirik dan Utama, dengan pratonton langsung semasa anda mengubahnya.</string>
     <string name="whats_new_import_title">Bawa senarai main dari <annotation type="accent">mana-mana apl</annotation></string>
     <string name="whats_new_import_desc">Tampal pautan daripada Spotify, Apple Music, YouTube Music, JioSaavn, Deezer atau Gaana. Blazify kenal apl itu dan mencari setiap lagu.</string>
     <string name="wrapped_msg_1_tease">Saya sangat berharap anda tidak kecewa...</string>

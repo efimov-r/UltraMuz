@@ -60,7 +60,6 @@
     <string name="player_buttons_style">Couleurs des boutons du lecteur</string>
     <string name="default_style">Défaut</string>
     <string name="enable_swipe_thumbnail">Activer le glissement pour changer de titre</string>
-    <string name="lyrics_click_change">Modifier les paroles d\'un simple geste</string>
     <string name="slim">Subtil</string>
     <string name="auto_playlists">Playlists Automatiques</string>
     <string name="show_liked_playlist">Afficher la playlist « Favoris »</string>
@@ -85,19 +84,8 @@
     <string name="likes">J\'aime</string>
     <string name="dislikes">Je n\'aime pas</string>
     <string name="cancel">Annuler</string>
-    <string name="share_lyrics">Partager les paroles</string>
-    <string name="share_as_text">Partager comme texte</string>
-    <string name="max_selection_limit">Limite maximale de sélection atteinte</string>
-    <string name="share_selected">Partager la sélection</string>
-    <string name="customize_colors">Personnaliser les couleurs</string>
-    <string name="text_color">Couleur du texte</string>
-    <string name="secondary_text_color">Couleur secondaire du texte</string>
-    <string name="background_color">Couleur d\'arrière-plan</string>
     <string name="auto_download_on_like">Téléchargement automatique dès qu\'on clique sur « J\'aime »</string>
     <string name="auto_download_on_like_desc">Téléchargez automatiquement les titres quand vous les aimez</string>
-    <string name="generating_image">Génération de l\'image…</string>
-    <string name="share_as_image">Partager comme image</string>
-    <string name="please_wait">Veuillez patienter</string>
     <string name="playlist_add_local_to_synced_note">REMARQUE : L’ajout de titres locaux à des playlists synchronisées ou distantes n’est pas pris en charge. Toute autre combinaison est valide</string>
     <string name="import_online">Importer une playlist M3U</string>
     <string name="import_csv">Importer une playlist CSV</string>
@@ -120,9 +108,6 @@
     <string name="starting_radio">Démarrage de la radio…</string>
     <string name="proxy_username">Nom d\'utilisateur du proxy</string>
     <string name="proxy_password">Mot de passe proxy</string>
-    <string name="lyrics_romanize_title">Romanisation</string>
-    <string name="line_by_line_option_title">Détecter la langue ligne par ligne</string>
-    <string name="romanize_current_track">Romaniser la piste actuelle</string>
     <string name="edit_playlist_cover">Modifier la couverture de la playlist</string>
     <string name="edit_playlist_cover_note">REMARQUE : pour modifier la pochette d\'une playlist, votre compte doit être associé à un numéro de téléphone et avoir été vérifié sur YouTube Music</string>
     <string name="edit_playlist_cover_note_wait">Après avoir sélectionné une image, veuillez patienter quelques instants le temps que la nouvelle couverture apparaisse dans votre playlist</string>
@@ -154,7 +139,6 @@
     <string name="last_fm_send_likes_description">Ajoutez ou retirez des titres de vos favoris sur Last.fm lorsque vous les ajoutez ou les retirez de vos favoris dans Blazify</string>
     <string name="hide_video_songs">Masquer les chansons vidéo</string>
     <string name="primary_color_style">Couleur primaire</string>
-    <string name="auto_scroll">Resynchroniser</string>
     <string name="details_desc">Afficher les détails du titre</string>
     <string name="edit_desc">Modifier le titre ou l\'interprète</string>
     <string name="start_radio_desc">Créer une station de radio à partir de cet élément</string>
@@ -181,11 +165,7 @@
     <string name="delete_playlist_desc">Supprimer définitivement cette playlist</string>
     <string name="sync_playlist_desc">Synchroniser cette playlist avec YouTube Music</string>
     <string name="enable_better_lyrics">Activer Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Des paroles synchronisées syllabe par syllabe pour n\'importe quel titre, idéales pour le karaoké</string>
-    <string name="lyrics_animation_style">Style d\'animation des paroles</string>
     <string name="none">Aucun</string>
-    <string name="lyrics_text_size">Taille du texte des paroles</string>
-    <string name="lyrics_line_spacing">Espacement des lignes des paroles</string>
     <string name="shuffle_playlist_first">Commencez par mettre la playlist ou l\'album en lecture aléatoire</string>
     <string name="shuffle_playlist_first_desc">Lors de la lecture aléatoire, écoutez tous les titres de la playlist ou de l\'album en cours avant de passer à un contenu similaire</string>
     <string name="show_wrapped_card">Montrer le résumé</string>
@@ -228,7 +208,6 @@
     <string name="copied_artist">Artiste copié</string>
     <string name="error_playing">Erreur de lecture</string>
     <string name="failed_to_parse_proxy">Échec de l\'analyse de l\'URL du proxy</string>
-    <string name="lyrics_glow_effect">Activer l\'effet de paroles lumineuses</string>
     <string name="wavy">Ondulé</string>
     <string name="equalizer_header">Égaliseur</string>
     <string name="no_profiles">Aucun profil d\'égaliseur</string>
@@ -252,7 +231,6 @@
     <string name="like">J\'aime</string>
     <string name="remember_shuffle_and_repeat">Se souvenir de la lecture aléatoire et de la répétition</string>
     <string name="remember_shuffle_and_repeat_desc">Mémorisez les paramètres de lecture aléatoire et de répétition lors du redémarrage de l\'application</string>
-    <string name="lyrics_offset">Décalage des paroles</string>
     <string name="about_artist">À propos</string>
     <string name="show_more">Afficher plus</string>
     <string name="show_less">Afficher moins</string>
@@ -312,23 +290,14 @@
     <string name="cd_palette_item">Palette %1$s</string>
     <string name="unblock">Débloquer</string>
     <string name="ai_lyrics_translation">Traduction des paroles par IA</string>
-    <string name="ai_translating_lyrics">Traduction des paroles…</string>
-    <string name="ai_lyrics_translated">Paroles traduites</string>
     <string name="ai_provider">Fournisseur</string>
     <string name="ai_base_url">URL de base</string>
     <string name="ai_api_key">Clé API</string>
     <string name="ai_model">Modèle</string>
     <string name="ai_translation_mode">Mode de traduction</string>
-    <string name="ai_target_language">Langue cible</string>
     <string name="ai_setup_guide">Identifiants API</string>
     <string name="ai_translation_literal">Traduction</string>
     <string name="ai_translation_transcribed">Transcription</string>
-    <string name="ai_api_key_required">Clé API requise</string>
-    <string name="ai_error_api_key_required">Une clé API est requise</string>
-    <string name="ai_error_no_lyrics">Aucune parole à traduire</string>
-    <string name="ai_error_lyrics_empty">Les paroles sont vides</string>
-    <string name="ai_error_language_required">Une langue cible est requise</string>
-    <string name="ai_error_unknown">Une erreur inconnue s\'est produite</string>
     <string name="ai_error_translation_failed">Échec de la traduction</string>
     <string name="play_all">Tout lire</string>
     <string name="recognize_music">Reconnaître la musique</string>
@@ -376,9 +345,7 @@
     <string name="ai_deepl_formality_default">Par défaut</string>
     <string name="ai_deepl_formality_more">Plus formel</string>
     <string name="ai_deepl_formality_less">Moins formel</string>
-    <string name="player_background_solid">Solide</string>
     <string name="resume_on_bluetooth_connect">Reprendre la connexion Bluetooth</string>
-    <string name="lyrics_romanize_as_main">Afficher les paroles romanisées comme paroles principales</string>
     <string name="no_account_found">Aucun compte trouvé</string>
     <string name="checking_previous_account">Vérification du compte précédent…</string>
     <string name="restore">Restaurer</string>
@@ -563,15 +530,6 @@
     <string name="android_auto_target_playlist_auto">Non défini</string>
     <string name="android_auto_target_playlist_not_set">Aucune playlist n\'est sélectionnée. Choisissez-en une dans les paramètres d\'Android Auto</string>
     <string name="your_daily_discover">Votre découverte du jour</string>
-    <string name="lyrics_from_provider">Paroles de %s</string>
-    <string name="hide_status_bar_fullscreen">Masquer la barre d\'état en mode plein écran</string>
-    <string name="hide_status_bar_fullscreen_desc">Masquez la barre d\'état lorsque le mode plein écran des paroles est activé</string>
-    <string name="show_interval_indicator">Afficher l\'indicateur d\'intervalle</string>
-    <string name="show_interval_indicator_desc">Affiche une barre de progression pendant les longues pauses instrumentales</string>
-    <string name="respect_agent_positioning">Respecter le positionnement des agents</string>
-    <string name="respect_agent_positioning_desc">Alignez les paroles en fonction du rôle de l\'interprète (par exemple, les chœurs)</string>
-    <string name="lyrics_animation_fade">Fondu</string>
-    <string name="lyrics_animation_karaoke">Karaoké</string>
     <string name="enable_paxsenix">Activer Paxsenix</string>
     <string name="enable_paxsenix_desc">Paroles synchronisées de haute qualité provenant de l\'API Paxsenix</string>
     <string name="parsed_from_link">Extrait du lien</string>
@@ -677,10 +635,6 @@
     <string name="sleep_timer_start">DÉMARRER</string>
     <string name="sleep_timer_reset">RÉINITIALISER</string>
     <string name="sleep_timer_end">FIN</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Chercher dans toutes les sources</string>
-    <string name="lyrics_choose_source">Choisir les paroles</string>
-    <string name="lyrics_choose_source_desc">Choisir une source ou une langue pour ce titre</string>
     <string name="live">EN DIRECT</string>
     <string name="update_download">Télécharger</string>
     <string name="update_downloading">Téléchargement… %1$d%%</string>
@@ -766,8 +720,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Langue</string>
     <string name="app_language_desc">Choisir la langue de l\'application dans les paramètres du système</string>
-    <string name="romanize_select_all">Tout sélectionner</string>
-    <string name="romanize_languages_title">Langues à romaniser</string>
     <string name="report_problem">Signaler un problème</string>
     <string name="hint_report_problem">Quelque chose ne marche pas ? Dites-le-moi</string>
     <string name="report_problem_body">Vous n\'avez rien à écrire. Le rapport contient votre version et votre numéro de téléphone, la configuration actuelle du son ainsi que l\'historique récent de l\'application ; il suffit donc de consulter ce rapport pour identifier le problème. Les liens et les identifiants ne sont pas inclus, et aucune information n\'est transmise à moins que vous ne la communiquiez vous-même.</string>
@@ -815,10 +767,7 @@
     <string name="onboard_start">Commencer l\'écoute</string>
     <string name="onboard_1_title">Toute la musique, sans encombrement</string>
     <string name="onboard_1_body">Des millions de titres, d\'albums et d\'artistes — à chercher, écouter et télécharger pour une écoute hors connexion, sans publicité.</string>
-    <string name="onboard_2_title">Des paroles qui suivent le rythme</string>
-    <string name="onboard_2_body">Paroles synchronisées mot à mot depuis plusieurs sources, avec traduction et romanisation pour chanter dans n\'importe quelle langue.</string>
     <string name="onboard_4_title">À votre image</string>
-    <string name="onboard_4_body">Les couleurs suivent la pochette, et vous pouvez restyler le lecteur, le mini-lecteur, les paroles et la navigation — avec un aperçu en direct.</string>
     <string name="nav_bar_style">Style de la barre de navigation</string>
     <string name="nav_style_pill">Pilule (Material)</string>
     <string name="nav_style_gradient">Capsule en dégradé</string>
@@ -829,8 +778,6 @@
     <string name="show_home_search_bar">Afficher la barre de recherche sur la page d\'accueil</string>
     <string name="show_home_search_bar_desc">Vous pouvez toujours effectuer une recherche à partir de l\'onglet « Recherche »</string>
     <string name="lyrics_sources_group">Sources et traduction</string>
-    <string name="lyrics_display_group">Affichage</string>
-    <string name="hint_lyrics_home">Sources, synchronisation, traduction, affichage</string>
     <string name="hint_player">Qualité, fondu enchaîné, minuterie, file d\'attente</string>
     <string name="hint_content">Région, contenu explicite, clips</string>
     <string name="hint_lyrics">Sources de paroles et traduction automatique</string>
@@ -858,7 +805,6 @@
     <string name="mini_player_design_floating">Flottant</string>
     <string name="enable_dynamic_theme_desc">Colorer l\'application d\'après la pochette du titre en cours</string>
     <string name="enable_swipe_thumbnail_desc">Balayer la pochette du mini-lecteur pour changer de titre</string>
-    <string name="lyrics_click_change_desc">Appuyer sur une ligne de paroles pour aller à ce moment</string>
     <string name="swipe_song_to_add_desc">Balayer un titre pour l\'ajouter à la file d\'attente</string>
     <string name="swipe_song_to_remove_desc">Balayer un titre pour le retirer de la file d\'attente</string>
     <string name="show_liked_playlist_desc">Afficher la playlist automatique Titres favoris dans votre bibliothèque</string>
@@ -914,14 +860,6 @@
     <string name="fewer_genres">Moins de genres</string>
     <string name="lyrics_sources">Sources</string>
     <string name="home_for_you">Pour vous</string>
-    <string name="japanese_dict_title">Dictionnaire de lecture japonaise</string>
-    <string name="japanese_dict_needed">Téléchargez-le pour afficher les paroles japonaises en lettres latines (%1$d Mo, une seule fois)</string>
-    <string name="japanese_dict_installed">Téléchargé. Les paroles japonaises peuvent s\'afficher en lettres latines</string>
-    <string name="japanese_dict_downloading">Téléchargement… %1$d%%</string>
-    <string name="japanese_dict_failed">Le téléchargement n\'a pas abouti. Vérifiez votre connexion et réessayez</string>
-    <string name="japanese_dict_prompt">Afficher les paroles japonaises en lettres latines ? Cela télécharge %1$d Mo une seule fois.</string>
-    <string name="japanese_dict_download">Télécharger</string>
-    <string name="japanese_dict_not_now">Pas maintenant</string>
     <string name="lastfm_own_key">Votre clé API Last.fm</string>
     <string name="lastfm_own_key_set">Ajoutée</string>
     <string name="lastfm_own_key_missing">Nécessaire avant de vous connecter</string>
@@ -949,18 +887,6 @@
     <string name="blocked_artists_empty">Aucun artiste bloqué. Choisissez Bloquer dans le menu d\'un artiste ou d\'un titre pour en bloquer un.</string>
     <string name="about_open_source">Libre et open source sous GPL-3.0</string>
     <string name="local_music_reason">Raison : %1$s</string>
-    <string name="sync_lyrics_title">Synchroniser les paroles</string>
-    <string name="sync_lyrics_menu_desc">Appuyez en rythme pendant la lecture pour caler chaque ligne</string>
-    <string name="sync_lyrics_hint">Appuyez au début de chaque ligne</string>
-    <string name="sync_lyrics_tap">Appuyer</string>
-    <string name="sync_lyrics_restart">Recommencer</string>
-    <string name="sync_lyrics_progress">%1$d lignes sur %2$d</string>
-    <string name="sync_lyrics_done">Chaque ligne a son temps. Enregistrez pour les conserver.</string>
-    <string name="sync_lyrics_saved">Paroles synchronisées</string>
-    <string name="sync_lyrics_other_song">Lancez ce titre pour synchroniser ses paroles</string>
-    <string name="sync_lyrics_leave">Quitter sans enregistrer ?</string>
-    <string name="sync_lyrics_leave_desc">Les temps que vous avez marqués seront perdus.</string>
-    <string name="sync_lyrics_leave_confirm">Quitter</string>
     <string name="queue_selection">Titres sélectionnés</string>
     <string name="offline_mix">Enregistrés sur ce téléphone</string>
     <string name="offline_mix_empty">Pas de connexion, et aucun titre enregistré sur ce téléphone pour l\'instant. Téléchargez des titres pour écouter hors ligne.</string>
@@ -1069,8 +995,6 @@
     <string name="whats_new_recognition_wave_desc">Elle indique quand elle écoute et cherche, avec des conseils quand un titre n\'est pas trouvé.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Téléchargez</annotation> des titres pour les écouter hors ligne</string>
     <string name="whats_new_core_downloads_desc">Touchez la flèche d\'un titre, d\'un album ou d\'une playlist, et il se lit sans connexion.</string>
-    <string name="whats_new_core_lyrics_title">Les <annotation type="accent">paroles synchronisées</annotation> s\'illuminent mot par mot</string>
-    <string name="whats_new_core_lyrics_desc">Avec traduction et romanisation, depuis les sources de votre choix.</string>
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Six designs de lecteur</annotation> au choix</string>
     <string name="whats_new_core_player_designs_desc">Classique, Anneau, Pochette pleine, Vinyle, Cassette et Radio, aux couleurs du titre.</string>
     <string name="whats_new_core_equalizer_title">Un <annotation type="accent">égaliseur à 10 bandes</annotation> avec des préréglages</string>
@@ -1082,7 +1006,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Votre propre musique</annotation> à côté du streaming</string>
     <string name="whats_new_core_local_music_desc">Les fichiers musicaux de votre téléphone partagent la même bibliothèque, file d\'attente et lecteur.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Apparence</annotation> relooke l\'application</string>
-    <string name="whats_new_core_look_and_feel_desc">Thème, lecteur, mini-lecteur, paroles et Accueil, avec un aperçu en temps réel au fur et à mesure.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Une <annotation type="accent">radio vintage</annotation> joue vos titres</string>
     <string name="whats_new_radio_player_desc">Un nouveau design de lecteur : la pochette dans sa fenêtre, une aiguille de cadran qui suit le titre, un bouton pour lire et mettre en pause et un autre pour le volume.</string>

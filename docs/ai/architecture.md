@@ -55,7 +55,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | `eq` | эквалайзер, AutoEQ |
 | `extensions` | функции-расширения |
 | `festival` | праздничные оформления |
-| `lyrics` | источники текстов и их порядок, разбор, романизация |
+| `lyrics` | источники текстов и их порядок, разбор, перевод |
 | `models` | модели уровня приложения (`MediaMetadata` и другие) |
 | `playback` | сервис плеера, очереди, загрузки, Android Auto, таймер сна, будильник |
 | `quicksettings` | плитка распознавания |
@@ -156,6 +156,13 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 `LyricsProviderRegistry` хранит источники и порядок. По умолчанию: Paxsenix → LrcLib → BetterLyrics → YouTubeSubtitle → YouTube → KuGou → LyricsPlus. Порядок обоснован комментарием в файле; пользователь может его менять.
 
+- Окно — `LyricsDialog.kt`, открывает его `lyricsSong` в `Player.kt`. Метки времени убирает `plainLyrics()` в `LyricsFormat.kt`, список источников — `LyricsSourceDialog` в `LyricsComponents.kt`.
+- Ищет и сохраняет текст `LyricsHelper.saveLyrics()`. Вызывают его `MusicService` — когда песня заиграла (заодно для следующей в очереди) и когда появилась новая сеть (`reconnections`), и `DownloadUtil` — когда песня скачалась. «Не найдено» не сохраняется.
+- Кнопка «Текст» и карточка темы Ring работают, только если у песни есть сохранённые слова: `hasLyrics` в `Player.kt`, `LyricsEntity.words()`.
+- Найденный текст лежит в таблице `lyrics` вместе с переводом, поэтому открывается без сети. У песен, которые человек хранит, текст остаётся всегда, у остальных — 500 последних: лишние удаляет `saveLyrics()`, сохраняя новый ([decisions.md](decisions.md)).
+- Список источников опрашивает `LyricsMenuViewModel`. Перевод — `LyricsTranslationHelper`: сервис и ключ из настроек, язык приложения; хранится в `LyricsEntity.translatedLyrics`, по строке на каждую непустую строку текста.
+- Время строк по-прежнему нужно карточке темы Ring и поиску припева для итогов года (`ChorusFinder.kt`).
+
 ## Внешние сервисы
 
 | Для чего | Что |
@@ -197,4 +204,4 @@ Gradle: heap 4 ГБ, параллельная сборка, configuration cache;
 
 ## Тесты
 
-Unit-тесты — `app/src/test` (43 файла), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.
+Unit-тесты — `app/src/test` (38 файлов), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.

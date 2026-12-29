@@ -166,7 +166,6 @@ fun AppearanceSettings(
             PlayerButtonsStyleKey,
             defaultValue = PlayerButtonsStyle.DEFAULT,
         )
-    // Lyrics settings moved to the dedicated Lyrics screen (settings/lyrics).
 
     val (swipeThumbnail, onSwipeThumbnailChange) =
         rememberPreference(
@@ -249,8 +248,6 @@ fun AppearanceSettings(
     var showPlayerButtonsStyleDialog by rememberSaveable {
         mutableStateOf(false)
     }
-
-    // Lyrics dialogs moved to the dedicated Lyrics screen (settings/lyrics).
 
     if (showPlayerButtonsStyleDialog) {
         EnumDialog(
@@ -860,12 +857,6 @@ enum class NavigationTab {
     HOME,
     SEARCH,
     LIBRARY,
-}
-
-enum class LyricsPosition {
-    LEFT,
-    CENTER,
-    RIGHT,
 }
 
 /* ------------------------------------------------------------------------- */

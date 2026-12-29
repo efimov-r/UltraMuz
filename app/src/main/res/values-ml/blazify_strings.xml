@@ -25,18 +25,7 @@
     <string name="sync_disabled">സിങ്ക് ഓഫാണ്</string>
     <string name="allows_for_sync_witch_youtube">ശ്രദ്ധിക്കുക: ഈ ഓപ്ഷൻ YouTube Music-മായി സിങ്ക് ചെയ്യൽ ഓണാക്കുന്നു, ഇത് പിന്നീട് മാറ്റാൻ കഴിയില്ല</string>
     <string name="and">ഒപ്പം</string>
-    <string name="generating_image">ചിത്രം തയ്യാറാക്കുന്നു…</string>
-    <string name="please_wait">ദയവായി കാത്തിരിക്കുക</string>
     <string name="cancel">റദ്ദാക്കുക</string>
-    <string name="share_lyrics">വരികൾ പങ്കിടുക</string>
-    <string name="share_as_text">ടെക്സ്റ്റായി പങ്കിടുക</string>
-    <string name="share_as_image">ചിത്രമായി പങ്കിടുക</string>
-    <string name="max_selection_limit">പരമാവധി തിരഞ്ഞെടുക്കൽ പരിധി എത്തി</string>
-    <string name="share_selected">തിരഞ്ഞെടുത്തവ പങ്കിടുക</string>
-    <string name="customize_colors">നിറങ്ങൾ ഇഷ്ടാനുസൃതമാക്കുക</string>
-    <string name="text_color">ടെക്സ്റ്റ് നിറം</string>
-    <string name="secondary_text_color">രണ്ടാം ടെക്സ്റ്റ് നിറം</string>
-    <string name="background_color">പശ്ചാത്തല നിറം</string>
     <string name="remove_from_cache">കാഷിൽ നിന്ന് നീക്കം ചെയ്യുക</string>
     <string name="about_artist">വിവരം</string>
     <string name="show_more">കൂടുതൽ കാണിക്കുക</string>
@@ -73,7 +62,6 @@
     <string name="seek_seconds_addup_description">ഓരോ തവണയും കൂടുതൽ ചാടാൻ വേഗത്തിൽ വീണ്ടും ഡബിൾ-ടാപ്പ് ചെയ്യുക</string>
     <string name="similar_content">സമാന ഉള്ളടക്കം</string>
     <string name="player_background_style">പ്ലെയർ പശ്ചാത്തല ശൈലി</string>
-    <string name="player_background_solid">സോളിഡ്</string>
     <string name="follow_theme">തീം പിന്തുടരുക</string>
     <string name="gradient">ഗ്രേഡിയന്റ്</string>
     <string name="player_background_blur">ബ്ലർ</string>
@@ -89,32 +77,16 @@
     <string name="enable_swipe_thumbnail">പാട്ട് മാറ്റാൻ സ്വൈപ്പ് ഓണാക്കുക</string>
     <string name="swipe_song_to_add">പാട്ട് ക്യൂവിൽ ചേർക്കാൻ ഇടത്തോട്ടും അടുത്തതായി പ്ലേ ചെയ്യാൻ വലത്തോട്ടും സ്വൈപ്പ് ചെയ്യുക</string>
     <string name="swipe_song_to_remove">പ്ലേലിസ്റ്റിൽ നിന്ന് പാട്ട് നീക്കം ചെയ്യാൻ സ്വൈപ്പ് ചെയ്യുക</string>
-    <string name="lyrics_click_change">ടാപ്പ് ചെയ്താൽ വരികൾ മാറ്റുക</string>
-    <string name="lyrics_from_provider">%s-ൽ നിന്നുള്ള വരികൾ</string>
-    <string name="hide_status_bar_fullscreen">ഫുൾസ്ക്രീനിൽ സ്റ്റാറ്റസ് ബാർ മറയ്ക്കുക</string>
-    <string name="hide_status_bar_fullscreen_desc">വരികളുടെ ഫുൾസ്ക്രീൻ മോഡ് ഓണായിരിക്കുമ്പോൾ സ്റ്റാറ്റസ് ബാർ മറയ്ക്കുക</string>
-    <string name="show_interval_indicator">ഇടവേള സൂചകം കാണിക്കുക</string>
-    <string name="show_interval_indicator_desc">നീണ്ട ഇൻസ്ട്രുമെന്റൽ ഇടവേളകളിൽ ഒരു പ്രോഗ്രസ് ബാർ കാണിക്കുന്നു</string>
-    <string name="respect_agent_positioning">ഗായകരുടെ സ്ഥാനം പാലിക്കുക</string>
-    <string name="respect_agent_positioning_desc">ഗായകരുടെ റോൾ അനുസരിച്ച് വരികൾ വിന്യസിക്കുക (ഉദാ. പശ്ചാത്തല ശബ്ദം)</string>
-    <string name="lyrics_glow_effect">തിളങ്ങുന്ന വരികൾ ഇഫക്റ്റ് ഓണാക്കുക</string>
-    <string name="lyrics_animation_style">വരികളുടെ ആനിമേഷൻ ശൈലി</string>
-    <string name="lyrics_animation_fade">ഫേഡ്</string>
-    <string name="lyrics_animation_karaoke">കരോക്കെ</string>
-    <string name="lyrics_text_size">വരികളുടെ അക്ഷര വലുപ്പം</string>
-    <string name="lyrics_line_spacing">വരികൾക്കിടയിലെ അകലം</string>
     <string name="enable_lrclib_desc">കമ്മ്യൂണിറ്റി നടത്തുന്ന സിങ്ക് ചെയ്ത വരികളുടെ ഡാറ്റാബേസ്</string>
     <string name="enable_kugou_desc">പ്രശസ്ത ചൈനീസ് മ്യൂസിക് പ്ലാറ്റ്‌ഫോമായ KuGou-ൽ നിന്ന് വരികൾ എടുക്കുന്നു</string>
     <string name="youtube_music_lyrics_note">ശ്രദ്ധിക്കുക: മറ്റൊരു ഉറവിടവും ലഭ്യമല്ലാത്തപ്പോൾ YouTube Music വരികൾ സ്വയം കാണിക്കും. അവ സാധാരണയായി സിങ്ക് ചെയ്തവയല്ല</string>
     <string name="enable_better_lyrics">Better Lyrics ഓണാക്കുക</string>
-    <string name="enable_better_lyrics_desc">ഏത് പാട്ടിനും അക്ഷരം തോറും സിങ്ക് ചെയ്ത വരികൾ, കരോക്കെയ്ക്ക് മികച്ചത്</string>
     <string name="enable_paxsenix">Paxsenix ഓണാക്കുക</string>
     <string name="enable_paxsenix_desc">Paxsenix API-ൽ നിന്നുള്ള ഉയർന്ന നിലവാരമുള്ള സിങ്ക് ചെയ്ത വരികൾ</string>
     <string name="enable_lyricsplus">LyricsPlus ഓണാക്കുക</string>
     <string name="enable_lyricsplus_desc">പല ഉറവിടങ്ങളിൽ നിന്നുള്ള സിങ്ക് ചെയ്ത വരികൾ</string>
     <string name="lyrics_provider_selection">ദാതാവിനെ തിരഞ്ഞെടുക്കൽ</string>
     <string name="lyrics_provider_selection_desc">ഏതൊക്കെ വരി ദാതാക്കൾ ഓണായിരിക്കണമെന്ന് തിരഞ്ഞെടുക്കുക</string>
-    <string name="auto_scroll">വീണ്ടും സിങ്ക് ചെയ്യുക</string>
     <string name="slim">സ്ലിം</string>
     <string name="slider_style_capsule">ക്യാപ്‌സ്യൂൾ</string>
     <string name="audio_output">ഓഡിയോ ഔട്ട്‌പുട്ട്</string>
@@ -352,15 +324,7 @@
     <string name="crossfade_duration">ക്രോസ്ഫേഡ് ദൈർഘ്യം</string>
     <string name="crossfade_gapless">ഗ്യാപ്‌ലെസ് ആൽബങ്ങൾക്ക് ഓഫാക്കുക</string>
     <string name="crossfade_gapless_desc">ഇടവേളയില്ലാതെ പ്ലേ ചെയ്യാൻ രൂപകൽപ്പന ചെയ്ത ആൽബങ്ങൾക്ക് ക്രോസ്ഫേഡ് ഒഴിവാക്കുക</string>
-    <string name="lyrics_romanize_title">റോമനൈസേഷൻ</string>
-    <string name="line_by_line_option_title">ഓരോ വരിയിലും ഭാഷ കണ്ടെത്തുക</string>
-    <string name="romanize_current_track">നിലവിലെ പാട്ട് റോമനൈസ് ചെയ്യുക</string>
-    <string name="lyrics_offset">വരികളുടെ ഓഫ്‌സെറ്റ്</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">എല്ലാ ഉറവിടങ്ങളിലും തിരയുക</string>
     <string name="lyrics_sources">ഉറവിടങ്ങൾ</string>
-    <string name="lyrics_choose_source">വരികൾ തിരഞ്ഞെടുക്കുക</string>
-    <string name="lyrics_choose_source_desc">ഈ പാട്ടിനായി ഒരു ഉറവിടമോ ഭാഷയോ തിരഞ്ഞെടുക്കുക</string>
     <string name="home_greeting_morning">സുപ്രഭാതം\n🌅</string>
     <string name="home_greeting_afternoon">ശുഭ\nഉച്ച ☀️</string>
     <string name="home_greeting_evening">ശുഭ\nസായാഹ്നം 🌆</string>
@@ -398,7 +362,6 @@
     <string name="varispeed_description">പിച്ച് പ്ലേബാക്ക് വേഗതയുമായി ബന്ധിപ്പിക്കുക, ടേപ്പ് പോലെ വേഗം കൂട്ടുകയും കുറയ്ക്കുകയും ചെയ്യുന്ന ഇഫക്റ്റ് ലഭിക്കും</string>
     <string name="audio_track_playback_params">ഹാർഡ്‌വെയർ ഓഡിയോ പ്രോസസ്സിംഗ് ഉപയോഗിക്കുക</string>
     <string name="audio_track_playback_params_description">വേഗത/പിച്ച് മാറ്റങ്ങൾക്ക് സോഫ്റ്റ്‌വെയർ പ്രോസസ്സിംഗിന് പകരം Android-ന്റെ AudioTrack ഉപയോഗിക്കുക. വളരെ ഉയർന്നതോ താഴ്ന്നതോ ആയ പിച്ചിന് കൂടുതൽ വിശ്വസനീയം</string>
-    <string name="lyrics_romanize_as_main">റോമനൈസ് ചെയ്ത വരികൾ പ്രധാനമായി കാണിക്കുക</string>
     <string name="integrations">ഇന്റഗ്രേഷനുകൾ</string>
     <string name="username">ഉപയോക്തൃനാമം</string>
     <string name="password">പാസ്‌വേഡ്</string>
@@ -408,14 +371,6 @@
     <string name="last_fm_send_likes">Loved, Unloved സിങ്ക് ചെയ്യുക</string>
     <string name="last_fm_send_likes_description">Blazify-ൽ പാട്ടുകൾ ലൈക്ക് ചെയ്യുമ്പോഴോ ലൈക്ക് മാറ്റുമ്പോഴോ Last.fm-ൽ അവ Love അല്ലെങ്കിൽ Unlove ചെയ്യുക</string>
     <string name="logging_in">ലോഗിൻ ചെയ്യുന്നു…</string>
-    <string name="japanese_dict_title">ജാപ്പനീസ് ഉച്ചാരണ നിഘണ്ടു</string>
-    <string name="japanese_dict_needed">ജാപ്പനീസ് വരികൾ ഇംഗ്ലീഷ് അക്ഷരങ്ങളിൽ കാണിക്കാൻ ഇത് ഡൗൺലോഡ് ചെയ്യുക (%1$d MB, ഒരു തവണ)</string>
-    <string name="japanese_dict_installed">ഡൗൺലോഡ് ചെയ്തു. ജാപ്പനീസ് വരികൾ ഇംഗ്ലീഷ് അക്ഷരങ്ങളിൽ കാണിക്കാം</string>
-    <string name="japanese_dict_downloading">ഡൗൺലോഡ് ചെയ്യുന്നു… %1$d%%</string>
-    <string name="japanese_dict_failed">ഡൗൺലോഡ് പൂർത്തിയായില്ല. കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക</string>
-    <string name="japanese_dict_prompt">ജാപ്പനീസ് വരികൾ ഇംഗ്ലീഷ് അക്ഷരങ്ങളിൽ കാണിക്കണോ? ഇത് ഒരു തവണ %1$d MB ഡൗൺലോഡ് ചെയ്യും.</string>
-    <string name="japanese_dict_download">ഡൗൺലോഡ്</string>
-    <string name="japanese_dict_not_now">ഇപ്പോൾ വേണ്ട</string>
     <string name="lastfm_own_key">നിങ്ങളുടെ Last.fm API കീ</string>
     <string name="lastfm_own_key_set">ചേർത്തു</string>
     <string name="lastfm_own_key_missing">ലോഗിൻ ചെയ്യുന്നതിന് മുമ്പ് ആവശ്യമാണ്</string>
@@ -545,25 +500,16 @@
     <string name="together_paste">പേസ്റ്റ് ചെയ്യുക</string>
     <string name="unblock">അൺബ്ലോക്ക് ചെയ്യുക</string>
     <string name="ai_lyrics_translation">AI വരി വിവർത്തനം</string>
-    <string name="ai_translating_lyrics">വരികൾ വിവർത്തനം ചെയ്യുന്നു…</string>
-    <string name="ai_lyrics_translated">വരികൾ വിവർത്തനം ചെയ്തു</string>
     <string name="ai_provider">ദാതാവ്</string>
     <string name="ai_base_url">ബേസ് URL</string>
     <string name="ai_api_key">API കീ</string>
     <string name="ai_model">മോഡൽ</string>
     <string name="ai_translation_mode">വിവർത്തന മോഡ്</string>
-    <string name="ai_target_language">ലക്ഷ്യ ഭാഷ</string>
     <string name="ai_setup_guide">API ക്രെഡൻഷ്യലുകൾ</string>
     <string name="ai_translation_literal">വിവർത്തനം</string>
     <string name="ai_translation_literal_desc">അർത്ഥം ലക്ഷ്യ ഭാഷയിലേക്ക് വിവർത്തനം ചെയ്യുന്നു</string>
     <string name="ai_translation_transcribed">ലിപ്യന്തരണം</string>
     <string name="ai_translation_transcribed_desc">ഉച്ചാരണം ലക്ഷ്യ ലിപിയിലേക്ക് മാറ്റുന്നു</string>
-    <string name="ai_api_key_required">API കീ ആവശ്യമാണ്</string>
-    <string name="ai_error_api_key_required">ഒരു API കീ ആവശ്യമാണ്</string>
-    <string name="ai_error_no_lyrics">വിവർത്തനം ചെയ്യാൻ വരികളില്ല</string>
-    <string name="ai_error_lyrics_empty">വരികൾ ശൂന്യമാണ്</string>
-    <string name="ai_error_language_required">ഒരു ലക്ഷ്യ ഭാഷ ആവശ്യമാണ്</string>
-    <string name="ai_error_unknown">അജ്ഞാതമായ ഒരു പിശക് സംഭവിച്ചു</string>
     <string name="ai_error_translation_failed">വിവർത്തനം പരാജയപ്പെട്ടു</string>
     <string name="ai_provider_help">API കീകൾ നേടുക</string>
     <string name="ai_provider_openrouter_help">സൗജന്യവും പണമടച്ചുള്ളതുമായ മോഡലുകൾക്ക് https://openrouter.ai സന്ദർശിക്കുക</string>
@@ -809,8 +755,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">ഭാഷ</string>
     <string name="app_language_desc">സിസ്റ്റം ക്രമീകരണങ്ങളിൽ ആപ്പിന്റെ ഡിസ്‌പ്ലേ ഭാഷ തിരഞ്ഞെടുക്കുക</string>
-    <string name="romanize_select_all">എല്ലാം തിരഞ്ഞെടുക്കുക</string>
-    <string name="romanize_languages_title">റോമനൈസ് ചെയ്യേണ്ട ഭാഷകൾ</string>
     <string name="report_problem">ഒരു പ്രശ്നം റിപ്പോർട്ട് ചെയ്യുക</string>
     <string name="hint_report_problem">എന്തെങ്കിലും പ്രവർത്തിക്കുന്നില്ലേ? എന്നോട് പറയൂ</string>
     <string name="report_problem_body">നിങ്ങൾ ഒന്നും എഴുതേണ്ടതില്ല. റിപ്പോർട്ടിൽ നിങ്ങളുടെ പതിപ്പും ഫോണും, ഇപ്പോൾ ശബ്ദം എങ്ങനെ സജ്ജീകരിച്ചിരിക്കുന്നു എന്നതും, ആപ്പിന്റെ സമീപകാല ലോഗും ഉണ്ടാകും, അതിനാൽ ഇതിൽ നിന്ന് മാത്രം പ്രശ്നം കണ്ടെത്താനാകും. ലിങ്കുകളും അക്കൗണ്ടുകളും ഉൾപ്പെടുത്തില്ല, നിങ്ങൾ അയയ്ക്കാതെ ഒന്നും അയയ്ക്കില്ല.</string>
@@ -859,10 +803,7 @@
     <string name="onboard_start">കേട്ടുതുടങ്ങാം</string>
     <string name="onboard_1_title">എല്ലാ സംഗീതവും, ഒരു അലങ്കോലവുമില്ലാതെ</string>
     <string name="onboard_1_body">ദശലക്ഷക്കണക്കിന് പാട്ടുകളും ആൽബങ്ങളും ആർട്ടിസ്റ്റുകളും തിരഞ്ഞ് സ്ട്രീം ചെയ്യുക, ഓഫ്‌ലൈനായി കേൾക്കാൻ സൂക്ഷിക്കുക. സ്വന്തമായി പരസ്യങ്ങളൊന്നുമില്ല.</string>
-    <string name="onboard_2_title">ഒപ്പം നീങ്ങുന്ന വരികൾ</string>
-    <string name="onboard_2_body">പല ഉറവിടങ്ങളിൽ നിന്നുള്ള വാക്ക് തോറും സിങ്ക് ചെയ്ത വരികൾ, ഏത് ഭാഷയിലും ഒപ്പം പാടാൻ വിവർത്തനവും റോമനൈസേഷനും.</string>
     <string name="onboard_4_title">നിങ്ങളുടേതാക്കൂ</string>
-    <string name="onboard_4_body">നിറങ്ങൾ നിങ്ങളുടെ ആൽബം ആർട്ടിനെ പിന്തുടരുന്നു, പ്ലെയർ, മിനി-പ്ലെയർ, വരികൾ, നാവിഗേഷൻ എന്നിവ ലൈവ് പ്രിവ്യൂ കണ്ടുകൊണ്ട് പുതിയ രൂപത്തിലാക്കാം.</string>
     <string name="nav_bar_style">നാവിഗേഷൻ ബാർ ശൈലി</string>
     <string name="nav_style_pill">പിൽ (Material)</string>
     <string name="nav_style_gradient">ഗ്രേഡിയന്റ് ക്യാപ്‌സ്യൂൾ</string>
@@ -873,8 +814,6 @@
     <string name="show_home_search_bar">ഹോമിൽ സെർച്ച് ബാർ കാണിക്കുക</string>
     <string name="show_home_search_bar_desc">തിരയൽ ടാബിൽ നിന്ന് നിങ്ങൾക്ക് ഇപ്പോഴും തിരയാം</string>
     <string name="lyrics_sources_group">ഉറവിടങ്ങളും വിവർത്തനവും</string>
-    <string name="lyrics_display_group">ഡിസ്‌പ്ലേ</string>
-    <string name="hint_lyrics_home">ഉറവിടങ്ങൾ, സിങ്ക്, വിവർത്തനം, ഡിസ്‌പ്ലേ</string>
     <string name="hint_player">നിലവാരം, ക്രോസ്ഫേഡ്, സ്ലീപ്പ് ടൈമർ, ക്യൂ</string>
     <string name="hint_content">പ്രദേശം, എക്സ്പ്ലിസിറ്റ്, വീഡിയോ പാട്ടുകൾ</string>
     <string name="hint_lyrics">വരി ഉറവിടങ്ങളും സ്വയം വിവർത്തനവും</string>
@@ -903,7 +842,6 @@
     <string name="mini_player_design_floating">ഫ്ലോട്ടിംഗ്</string>
     <string name="enable_dynamic_theme_desc">പ്ലേ ചെയ്യുന്ന പാട്ടിന്റെ ആൽബം ആർട്ടിൽ നിന്ന് ആപ്പിന് നിറം നൽകുക</string>
     <string name="enable_swipe_thumbnail_desc">പാട്ട് മാറ്റാൻ മിനി-പ്ലെയർ ആർട്ട്‌വർക്ക് സ്വൈപ്പ് ചെയ്യുക</string>
-    <string name="lyrics_click_change_desc">ആ നിമിഷത്തിലേക്ക് പോകാൻ ഒരു വരിയിൽ ടാപ്പ് ചെയ്യുക</string>
     <string name="swipe_song_to_add_desc">ക്യൂവിൽ ചേർക്കാൻ ഒരു പാട്ട് സ്വൈപ്പ് ചെയ്യുക</string>
     <string name="swipe_song_to_remove_desc">ക്യൂവിൽ നിന്ന് നീക്കം ചെയ്യാൻ ഒരു പാട്ട് സ്വൈപ്പ് ചെയ്യുക</string>
     <string name="show_liked_playlist_desc">നിങ്ങളുടെ ലൈബ്രറിയിൽ ഇഷ്ടപ്പെട്ട പാട്ടുകൾ ഓട്ടോ-പ്ലേലിസ്റ്റ് കാണിക്കുക</string>
@@ -917,18 +855,6 @@
     <string name="clear_all">മായ്ക്കുക</string>
     <string name="beta_updates">ബീറ്റ അപ്‌ഡേറ്റുകൾ നേടുക</string>
     <string name="beta_updates_desc">മറ്റെല്ലാവർക്കും മുമ്പ് പുതിയ പതിപ്പുകൾ പരീക്ഷിക്കുക. ബീറ്റകളിൽ ബഗുകൾ ഉണ്ടാകാം; അടുത്ത സ്റ്റേബിൾ അപ്‌ഡേറ്റിനായി കാത്തിരിക്കാൻ ഇത് ഓഫാക്കുക.</string>
-    <string name="sync_lyrics_title">വരികൾ സിങ്ക് ചെയ്യുക</string>
-    <string name="sync_lyrics_menu_desc">ഓരോ വരിയുടെയും സമയം നിശ്ചയിക്കാൻ പാട്ട് പ്ലേ ചെയ്യുമ്പോൾ ഒപ്പം ടാപ്പ് ചെയ്യുക</string>
-    <string name="sync_lyrics_hint">ഓരോ വരിയും തുടങ്ങുമ്പോൾ ടാപ്പ് ചെയ്യുക</string>
-    <string name="sync_lyrics_tap">ടാപ്പ്</string>
-    <string name="sync_lyrics_restart">വീണ്ടും തുടങ്ങുക</string>
-    <string name="sync_lyrics_progress">%2$d-ൽ %1$d വരികൾ</string>
-    <string name="sync_lyrics_done">എല്ലാ വരികൾക്കും സമയം നൽകി. സൂക്ഷിക്കാൻ സേവ് ചെയ്യുക.</string>
-    <string name="sync_lyrics_saved">വരികൾ സിങ്ക് ചെയ്തു</string>
-    <string name="sync_lyrics_other_song">വരികൾ സിങ്ക് ചെയ്യാൻ ഈ പാട്ട് പ്ലേ ചെയ്യുക</string>
-    <string name="sync_lyrics_leave">സേവ് ചെയ്യാതെ പോകണോ?</string>
-    <string name="sync_lyrics_leave_desc">നിങ്ങൾ ടാപ്പ് ചെയ്ത സമയങ്ങൾ നഷ്ടപ്പെടും.</string>
-    <string name="sync_lyrics_leave_confirm">പോകുക</string>
     <string name="queue_selection">തിരഞ്ഞെടുത്ത പാട്ടുകൾ</string>
     <string name="offline_mix">ഈ ഫോണിൽ സേവ് ചെയ്തവ</string>
     <string name="offline_mix_empty">കണക്ഷനില്ല, ഈ ഫോണിൽ ഇതുവരെ പാട്ടുകളൊന്നും സേവ് ചെയ്തിട്ടുമില്ല. ഓഫ്‌ലൈനായി കേൾക്കാൻ പാട്ടുകൾ ഡൗൺലോഡ് ചെയ്യുക.</string>
@@ -1038,8 +964,6 @@
     <string name="whats_new_recognition_wave_desc">അത് കേൾക്കുമ്പോഴും തിരയുമ്പോഴും കാണിക്കുന്നു, പാട്ട് കണ്ടെത്താത്തപ്പോൾ നുറുങ്ങുകളും നൽകുന്നു.</string>
     <string name="whats_new_core_downloads_title">ഓഫ്‌ലൈനായി പ്ലേ ചെയ്യാൻ പാട്ടുകൾ <annotation type="accent">ഡൗൺലോഡ് ചെയ്യുക</annotation></string>
     <string name="whats_new_core_downloads_desc">ഒരു പാട്ടിലോ ആൽബത്തിലോ പ്ലേലിസ്റ്റിലോ ഉള്ള അമ്പടയാളം ടാപ്പ് ചെയ്യുക, അത് കണക്ഷനില്ലാതെ പ്ലേ ചെയ്യും.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">സിങ്ക് ചെയ്ത വരികൾ</annotation> വാക്ക് തോറും തെളിയുന്നു</string>
-    <string name="whats_new_core_lyrics_desc">നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ഉറവിടങ്ങളിൽ നിന്ന്, വിവർത്തനവും റോമനൈസേഷനും സഹിതം.</string>
     <string name="whats_new_core_player_designs_title">തിരഞ്ഞെടുക്കാൻ <annotation type="accent">ആറ് പ്ലെയർ ഡിസൈനുകൾ</annotation></string>
     <string name="whats_new_core_player_designs_desc">ക്ലാസിക്, റിംഗ്, ഫുൾ ആർട്ട്, റെക്കോർഡ്, കാസറ്റ്, റേഡിയോ, പാട്ടിനനുസരിച്ച് നിറം മാറുന്നവ.</string>
     <string name="whats_new_core_equalizer_title">പ്രീസെറ്റുകളോടുകൂടിയ <annotation type="accent">10-ബാൻഡ് ഇക്വലൈസർ</annotation></string>
@@ -1051,7 +975,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">നിങ്ങളുടെ സ്വന്തം സംഗീതം</annotation> സ്ട്രീമിംഗിനൊപ്പം പ്ലേ ചെയ്യുന്നു</string>
     <string name="whats_new_core_local_music_desc">നിങ്ങളുടെ ഫോണിലെ മ്യൂസിക് ഫയലുകൾ അതേ ലൈബ്രറിയും ക്യൂവും പ്ലെയറും പങ്കിടുന്നു.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">രൂപവും ഭാവവും</annotation> ആപ്പിനെ പുതിയ ശൈലിയിലാക്കുന്നു</string>
-    <string name="whats_new_core_look_and_feel_desc">തീം, പ്ലെയർ, മിനി-പ്ലെയർ, വരികൾ, ഹോം എന്നിവ, ലൈവ് പ്രിവ്യൂവോടെ.</string>
     <string name="whats_new_import_title"><annotation type="accent">ഏത് ആപ്പിൽ</annotation> നിന്നും പ്ലേലിസ്റ്റുകൾ കൊണ്ടുവരാം</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer അല്ലെങ്കിൽ Gaana എന്നിവയിൽ നിന്നുള്ള ഒരു ലിങ്ക് പേസ്റ്റ് ചെയ്യുക. Blazify ആപ്പ് തിരിച്ചറിഞ്ഞ് എല്ലാ പാട്ടും കണ്ടെത്തും.</string>
     <string name="wrapped_msg_1_tease">നിങ്ങൾ നിരാശരാകില്ലെന്ന് ഞാൻ ശരിക്കും പ്രതീക്ഷിക്കുന്നു...</string>

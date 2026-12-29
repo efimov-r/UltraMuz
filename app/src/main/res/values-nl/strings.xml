@@ -82,7 +82,6 @@
     <string name="file_size">Bestandsgrootte</string>
     <string name="unknown">Onbekend</string>
     <string name="copied">Gekopieerd naar klembord</string>
-    <string name="search_lyrics">Zoek naar songtekst</string>
     <string name="edit_song">Bewerk nummer</string>
     <string name="song_title">Titel nummer</string>
     <string name="song_artists">Artiesten nummer</string>
@@ -141,10 +140,6 @@
     <string name="enable_dynamic_theme">Dynamisch thema inschakelen</string>
     <string name="pure_black">Zuiver zwart</string>
     <string name="default_open_tab">Standaard tabblad</string>
-    <string name="lyrics_text_position">Songtekst positie</string>
-    <string name="left">Links</string>
-    <string name="center">Midden</string>
-    <string name="right">Rechts</string>
     <string name="content">Inhoud</string>
     <string name="login">Inloggen</string>
     <string name="content_language">Standaard inhoudstaal</string>

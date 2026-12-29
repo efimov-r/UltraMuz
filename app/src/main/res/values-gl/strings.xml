@@ -91,7 +91,6 @@
     <string name="file_size">Tamaño do ficheiro</string>
     <string name="unknown">Descoñecido</string>
     <string name="copied">Copiado no portapapeis</string>
-    <string name="search_lyrics">Buscar letra</string>
     <string name="edit_song">Editar canción</string>
     <string name="song_title">Título da canción</string>
     <string name="song_artists">Artistas da canción</string>
@@ -130,10 +129,6 @@
     <string name="enable_dynamic_theme">Activar tema dinámico</string>
     <string name="pure_black">Negro puro</string>
     <string name="player">Reprodutor</string>
-    <string name="lyrics_text_position">Posición do texto da letra</string>
-    <string name="left">Esquerda</string>
-    <string name="center">Centro</string>
-    <string name="right">Dereita</string>
     <string name="player_slider_style">Estilo da barra do reprodutor</string>
     <string name="squiggly">Ondulado</string>
     <string name="misc">Varios</string>

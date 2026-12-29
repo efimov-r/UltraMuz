@@ -20,18 +20,7 @@
     <string name="sync_playlist">Senkroniz playlist</string>
     <string name="sync_disabled">Senkronizasyon dezaktivé</string>
     <string name="allows_for_sync_witch_youtube">Note: Sa paramet la permet senkronizasyon ek YouTube Music. Ou PA pu resi resanze li apre.</string>
-    <string name="generating_image">Generate zimage</string>
-    <string name="please_wait">Patienté silvouple</string>
     <string name="cancel">Cancel</string>
-    <string name="share_lyrics">Partaz bann parole</string>
-    <string name="share_as_text">Partaz antan ki text</string>
-    <string name="share_as_image">Partaz antan ki zimaz</string>
-    <string name="max_selection_limit">Limit maximal pu seleksyon</string>
-    <string name="share_selected">Partaz seleksyon</string>
-    <string name="customize_colors">Personaliz kouler</string>
-    <string name="text_color">Kouler text</string>
-    <string name="secondary_text_color">Kouler secondaire pu text</string>
-    <string name="background_color">Kouler background</string>
     <string name="remove_from_cache">Tir dan cache</string>
     <string name="copy_link">Kopié link</string>
     <string name="select">Selekté tou</string>
@@ -62,7 +51,6 @@
     <string name="enable_swipe_thumbnail">Aktiv swipe pu sanz lamizik</string>
     <string name="swipe_song_to_add">Swipe dan gos pou azout dan queue ou drwat pu zwé li apre</string>
     <string name="swipe_song_to_remove">Swipe lamizk pu tir li dan playlist</string>
-    <string name="lyrics_click_change">Sanz bann parole kan click</string>
     <string name="slim">Mins</string>
     <string name="slim_navbar">Bar navigasyon anba mins</string>
     <string name="auto_playlists">Playlist automatik</string>
@@ -92,10 +80,7 @@
     <string name="sync_playlist_desc">Senkroniz playlist ek Youtube Music</string>
     <string name="primary_color_style">Kouler primaire</string>
     <string name="tertiary_color_style">Kouler tertiaire</string>
-    <string name="lyrics_glow_effect">Aktiv glowing effect pu bann paroles</string>
     <string name="enable_better_lyrics">Aktiv Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Servi Better Lyrics pu paroles senkronize mot par mot</string>
-    <string name="auto_scroll">Re-senkronize</string>
     <string name="shuffle_playlist_first">Zwe playlist/album en aleatoire en premie</string>
     <string name="shuffle_playlist_first_desc">Kan en aleatoire, zwe tou sante depi playlist/album orizinal en premie, apre zwe bann cki similaire</string>
     <string name="show_wrapped_card">Montre Résumé</string>

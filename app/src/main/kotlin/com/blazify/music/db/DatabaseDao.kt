@@ -730,6 +730,38 @@ interface DatabaseDao {
     @Query("SELECT * FROM lyrics WHERE id = :id")
     fun lyrics(id: String?): Flow<LyricsEntity?>
 
+    /**
+     * Makes the song's lyrics the last ones [deleteOldLyrics] would take. The table has no date, so
+     * its row numbers tell which lyrics were needed last.
+     */
+    @Query(
+        """
+        UPDATE lyrics SET rowid = (SELECT MAX(rowid) + 1 FROM lyrics)
+        WHERE id = :id AND rowid < (SELECT MAX(rowid) FROM lyrics)
+        """,
+    )
+    fun markLyricsUsed(id: String)
+
+    /**
+     * Deletes the lyrics of songs that were only listened to, all but the [keep] needed last. Songs
+     * someone keeps (liked, in the library or a playlist, downloaded, cached, uploaded or from the
+     * phone) always keep theirs.
+     */
+    @Query(
+        """
+        DELETE FROM lyrics WHERE id IN (
+            SELECT id FROM lyrics
+            WHERE id NOT IN (SELECT id FROM song
+                             WHERE liked OR inLibrary IS NOT NULL OR dateDownload IS NOT NULL
+                                OR isDownloaded OR isUploaded OR isLocal)
+              AND id NOT IN (SELECT songId FROM playlist_song_map)
+            ORDER BY rowid DESC
+            LIMIT -1 OFFSET :keep
+        )
+        """,
+    )
+    fun deleteOldLyrics(keep: Int)
+
     // ---- Music that lives on the phone ----------------------------------
     // A scan has to know what it already knows about, refresh rows for files
     // that were retagged, and drop rows for files that are gone.
@@ -2005,9 +2037,6 @@ interface DatabaseDao {
 
     @Delete
     fun delete(playlistSongMap: PlaylistSongMap)
-
-    @Delete
-    fun delete(lyrics: LyricsEntity)
 
     @Delete
     fun delete(searchHistory: SearchHistory)

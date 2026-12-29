@@ -16,18 +16,7 @@
     <string name="uploaded_playlist">Naka upload</string>
     <string name="filter_uploaded">Naka upload</string>
     <string name="allows_for_sync_witch_youtube">Paunawa; ito\'y nagpapagana ng pagsasabay sa YouTube Music at BAWAL na itong palitan</string>
-    <string name="generating_image">Gumagawa ng imahe</string>
-    <string name="please_wait">Pakiantay</string>
     <string name="cancel">Kanselahin</string>
-    <string name="share_lyrics">Ishare ang lyrics</string>
-    <string name="share_as_text">Ishare bilang teksto</string>
-    <string name="share_as_image">Ishare bilang imahe</string>
-    <string name="max_selection_limit">Maysado nang madami</string>
-    <string name="share_selected">Ishare ang napili</string>
-    <string name="customize_colors">Icustomize ang kulay</string>
-    <string name="text_color">Kulay ng teksto</string>
-    <string name="secondary_text_color">Kulay ng pangalawang teksto</string>
-    <string name="background_color">Kulay ng paligid</string>
     <string name="remove_from_cache">Tinanggal mula sa cache</string>
     <string name="copy_link">Kopyahin ang link</string>
     <string name="select">Piliin lahat</string>
@@ -78,7 +67,6 @@
     <string name="seek_seconds_addup_description">Mag-double-tap ulit nang mabilis para tumalon nang mas malayo bawat beses</string>
     <string name="similar_content">Katulad na nilalaman</string>
     <string name="player_background_style">Estilo ng background ng player</string>
-    <string name="player_background_solid">Solido</string>
     <string name="follow_theme">Sundin ang tema</string>
     <string name="gradient">Gradient</string>
     <string name="player_background_blur">Blur</string>
@@ -94,32 +82,16 @@
     <string name="enable_swipe_thumbnail">Mag-swipe para palitan ang kanta</string>
     <string name="swipe_song_to_add">Mag-swipe pakaliwa para idagdag ang kanta sa pila, o pakanan para ito ang susunod na tumugtog</string>
     <string name="swipe_song_to_remove">Mag-swipe para alisin ang kanta sa playlist</string>
-    <string name="lyrics_click_change">Palitan ang liriko sa pag-tap</string>
-    <string name="lyrics_from_provider">Liriko mula sa %s</string>
-    <string name="hide_status_bar_fullscreen">Itago ang status bar sa fullscreen</string>
-    <string name="hide_status_bar_fullscreen_desc">Itago ang status bar kapag naka-fullscreen ang liriko</string>
-    <string name="show_interval_indicator">Ipakita ang indicator ng pagitan</string>
-    <string name="show_interval_indicator_desc">Nagpapakita ng progress bar sa mahahabang instrumental na bahagi</string>
-    <string name="respect_agent_positioning">Sundin ang posisyon ng boses</string>
-    <string name="respect_agent_positioning_desc">Ihanay ang liriko ayon sa papel ng boses (hal. background vocals)</string>
-    <string name="lyrics_glow_effect">Paganahin ang kumikinang na liriko</string>
-    <string name="lyrics_animation_style">Estilo ng animation ng liriko</string>
-    <string name="lyrics_animation_fade">Fade</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
-    <string name="lyrics_text_size">Laki ng teksto ng liriko</string>
-    <string name="lyrics_line_spacing">Pagitan ng mga linya ng liriko</string>
     <string name="enable_lrclib_desc">Database ng naka-sync na liriko na binuo ng komunidad</string>
     <string name="enable_kugou_desc">Kumukuha ng liriko mula sa KuGou, isang sikat na Chinese music platform</string>
     <string name="youtube_music_lyrics_note">PAALALA: Awtomatikong ipapakita ang liriko ng YouTube Music kapag walang ibang mapagkukunan. Kadalasan hindi ito naka-sync</string>
     <string name="enable_better_lyrics">Paganahin ang Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Liriko na naka-sync bawat pantig para sa anumang kanta, swak sa karaoke</string>
     <string name="enable_paxsenix">Paganahin ang Paxsenix</string>
     <string name="enable_paxsenix_desc">Mataas na kalidad na naka-sync na liriko mula sa Paxsenix API</string>
     <string name="enable_lyricsplus">Paganahin ang LyricsPlus</string>
     <string name="enable_lyricsplus_desc">Naka-sync na liriko mula sa maraming mapagkukunan</string>
     <string name="lyrics_provider_selection">Pagpili ng provider</string>
     <string name="lyrics_provider_selection_desc">Piliin kung aling mga lyrics provider ang naka-on</string>
-    <string name="auto_scroll">I-sync muli</string>
     <string name="slim">Manipis</string>
     <string name="slider_style_capsule">Kapsula</string>
     <string name="audio_output">Output ng tunog</string>
@@ -357,15 +329,7 @@
     <string name="crossfade_duration">Tagal ng crossfade</string>
     <string name="crossfade_gapless">I-disable para sa gapless na album</string>
     <string name="crossfade_gapless_desc">Laktawan ang crossfade sa mga album na ginawang tumugtog nang walang patlang</string>
-    <string name="lyrics_romanize_title">Romanisasyon</string>
-    <string name="line_by_line_option_title">Tukuyin ang wika bawat linya</string>
-    <string name="romanize_current_track">I-romanize ang kasalukuyang kanta</string>
-    <string name="lyrics_offset">Offset ng liriko</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Hanapin sa lahat ng mapagkukunan</string>
     <string name="lyrics_sources">Mga mapagkukunan</string>
-    <string name="lyrics_choose_source">Pumili ng liriko</string>
-    <string name="lyrics_choose_source_desc">Pumili ng mapagkukunan o wika para sa kantang ito</string>
     <string name="home_greeting_morning">Magandang\nUmaga 🌅</string>
     <string name="home_greeting_afternoon">Magandang\nHapon ☀️</string>
     <string name="home_greeting_evening">Magandang\nGabi 🌆</string>
@@ -403,7 +367,6 @@
     <string name="varispeed_description">Iugnay ang tono sa bilis ng pagtugtog, para sa epektong parang bumibilis at bumabagal na tape</string>
     <string name="audio_track_playback_params">Gumamit ng hardware audio processing</string>
     <string name="audio_track_playback_params_description">Gamitin ang AudioTrack ng Android para sa pagbabago ng bilis/tono sa halip na software processing. Mas maaasahan sa matinding tono</string>
-    <string name="lyrics_romanize_as_main">Ipakita ang naka-romanize na liriko bilang pangunahin</string>
     <string name="integrations">Mga integration</string>
     <string name="username">Username</string>
     <string name="password">Password</string>
@@ -413,14 +376,6 @@
     <string name="last_fm_send_likes">I-sync ang Loved at Unloved</string>
     <string name="last_fm_send_likes_description">I-love o i-unlove ang mga kanta sa Last.fm kapag ni-like o in-unlike mo ang mga ito sa Blazify</string>
     <string name="logging_in">Nagla-log in…</string>
-    <string name="japanese_dict_title">Diksiyonaryo ng pagbasa ng Japanese</string>
-    <string name="japanese_dict_needed">I-download ito para maipakita ang liriko sa Japanese gamit ang mga letrang Ingles (%1$d MB, isang beses)</string>
-    <string name="japanese_dict_installed">Na-download na. Maipapakita na ang liriko sa Japanese gamit ang mga letrang Ingles</string>
-    <string name="japanese_dict_downloading">Nagda-download… %1$d%%</string>
-    <string name="japanese_dict_failed">Hindi natapos ang pag-download. Suriin ang koneksyon mo at subukan ulit</string>
-    <string name="japanese_dict_prompt">Ipakita ang liriko sa Japanese gamit ang mga letrang Ingles? Magda-download ito ng %1$d MB nang isang beses.</string>
-    <string name="japanese_dict_download">I-download</string>
-    <string name="japanese_dict_not_now">Hindi ngayon</string>
     <string name="lastfm_own_key">Ang iyong Last.fm API key</string>
     <string name="lastfm_own_key_set">Naidagdag</string>
     <string name="lastfm_own_key_missing">Kailangan bago ka makapag-log in</string>
@@ -550,25 +505,16 @@
     <string name="together_paste">I-paste</string>
     <string name="unblock">I-unblock</string>
     <string name="ai_lyrics_translation">AI na pagsasalin ng liriko</string>
-    <string name="ai_translating_lyrics">Isinasalin ang liriko…</string>
-    <string name="ai_lyrics_translated">Naisalin ang liriko</string>
     <string name="ai_provider">Provider</string>
     <string name="ai_base_url">Base URL</string>
     <string name="ai_api_key">API key</string>
     <string name="ai_model">Modelo</string>
     <string name="ai_translation_mode">Mode ng pagsasalin</string>
-    <string name="ai_target_language">Target na wika</string>
     <string name="ai_setup_guide">Mga API credential</string>
     <string name="ai_translation_literal">Pagsasalin</string>
     <string name="ai_translation_literal_desc">Isinasalin ang kahulugan sa target na wika</string>
     <string name="ai_translation_transcribed">Transkripsyon</string>
     <string name="ai_translation_transcribed_desc">Ginagawang target na script ang bigkas</string>
-    <string name="ai_api_key_required">Kailangan ng API key</string>
-    <string name="ai_error_api_key_required">Kailangan ng API key</string>
-    <string name="ai_error_no_lyrics">Walang liriko na isasalin</string>
-    <string name="ai_error_lyrics_empty">Walang laman ang liriko</string>
-    <string name="ai_error_language_required">Kailangan ng target na wika</string>
-    <string name="ai_error_unknown">May hindi kilalang error na nangyari</string>
     <string name="ai_error_translation_failed">Nabigo ang pagsasalin</string>
     <string name="ai_provider_help">Kumuha ng mga API key</string>
     <string name="ai_provider_openrouter_help">Bisitahin ang https://openrouter.ai para sa libre at bayad na mga modelo</string>
@@ -814,8 +760,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Wika</string>
     <string name="app_language_desc">Piliin ang wika ng app sa mga setting ng sistema</string>
-    <string name="romanize_select_all">Piliin lahat</string>
-    <string name="romanize_languages_title">Mga wikang ira-romanize</string>
     <string name="report_problem">Mag-report ng problema</string>
     <string name="hint_report_problem">May hindi gumagana? Sabihin mo sa akin</string>
     <string name="report_problem_body">Hindi mo kailangang magsulat ng kahit ano. Kasama sa report ang bersyon at phone mo, kung paano naka-set up ang tunog ngayon at ang mga bagong log ng app, kaya mahahanap ang problema mula rito lang. Hindi kasama ang mga link at account, at walang maipapadala hangga\'t hindi mo ito ipinapadala.</string>
@@ -864,10 +808,7 @@
     <string name="onboard_start">Magsimulang makinig</string>
     <string name="onboard_1_title">Lahat ng musika, walang kalat</string>
     <string name="onboard_1_body">Maghanap at mag-stream ng milyun-milyong kanta, album at artista, at itabi ang mga ito para sa offline na pakikinig. Walang sariling ads.</string>
-    <string name="onboard_2_title">Liriko na nakakasabay</string>
-    <string name="onboard_2_body">Liriko na naka-sync bawat salita mula sa iba\'t ibang mapagkukunan, may pagsasalin at romanisasyon kapag gusto mong sumabay sa pagkanta sa anumang wika.</string>
     <string name="onboard_4_title">Gawin itong iyo</string>
-    <string name="onboard_4_body">Sumusunod ang mga kulay sa album art mo, at puwede mong baguhin ang istilo ng player, mini-player, liriko at nabigasyon, may live na preview habang ginagawa mo.</string>
     <string name="nav_bar_style">Estilo ng navigation bar</string>
     <string name="nav_style_pill">Pill (Material)</string>
     <string name="nav_style_gradient">Gradient na kapsula</string>
@@ -878,8 +819,6 @@
     <string name="show_home_search_bar">Ipakita ang search bar sa Home</string>
     <string name="show_home_search_bar_desc">Makakapaghanap ka pa rin mula sa tab na Maghanap</string>
     <string name="lyrics_sources_group">Mga mapagkukunan at pagsasalin</string>
-    <string name="lyrics_display_group">Display</string>
-    <string name="hint_lyrics_home">Mga mapagkukunan, sync, pagsasalin, display</string>
     <string name="hint_player">Kalidad, crossfade, sleep timer, pila</string>
     <string name="hint_content">Rehiyon, explicit, mga video na kanta</string>
     <string name="hint_lyrics">Mga mapagkukunan ng liriko at awtomatikong pagsasalin</string>
@@ -907,7 +846,6 @@
     <string name="mini_player_design_floating">Lumulutang</string>
     <string name="enable_dynamic_theme_desc">Kulayan ang app ayon sa album art ng tumutugtog na kanta</string>
     <string name="enable_swipe_thumbnail_desc">I-swipe ang artwork ng mini-player para palitan ang kanta</string>
-    <string name="lyrics_click_change_desc">I-tap ang isang linya ng liriko para tumalon sa sandaling iyon</string>
     <string name="swipe_song_to_add_desc">I-swipe ang kanta para idagdag ito sa pila</string>
     <string name="swipe_song_to_remove_desc">I-swipe ang kanta para alisin ito sa pila</string>
     <string name="show_liked_playlist_desc">Ipakita ang awtomatikong playlist ng Mga Na-like na kanta sa iyong aklatan</string>
@@ -921,18 +859,6 @@
     <string name="clear_all">Burahin</string>
     <string name="beta_updates">Kumuha ng mga beta update</string>
     <string name="beta_updates_desc">Subukan ang mga bagong bersyon bago ang lahat. Maaaring may bug ang mga beta; i-off ito para hintayin ang susunod na stable na update.</string>
-    <string name="sync_lyrics_title">I-sync ang liriko</string>
-    <string name="sync_lyrics_menu_desc">Mag-tap habang tumutugtog ang kanta para itakda ang oras ng bawat linya</string>
-    <string name="sync_lyrics_hint">Mag-tap sa simula ng bawat linya</string>
-    <string name="sync_lyrics_tap">Tap</string>
-    <string name="sync_lyrics_restart">Magsimula ulit</string>
-    <string name="sync_lyrics_progress">%1$d ng %2$d linya</string>
-    <string name="sync_lyrics_done">May oras na ang bawat linya. I-save para maitabi ang mga ito.</string>
-    <string name="sync_lyrics_saved">Na-sync ang liriko</string>
-    <string name="sync_lyrics_other_song">Patugtugin ang kantang ito para i-sync ang liriko nito</string>
-    <string name="sync_lyrics_leave">Umalis nang hindi nagse-save?</string>
-    <string name="sync_lyrics_leave_desc">Mawawala ang mga oras na na-tap mo.</string>
-    <string name="sync_lyrics_leave_confirm">Umalis</string>
     <string name="queue_selection">Mga napiling kanta</string>
     <string name="offline_mix">Naka-save sa teleponong ito</string>
     <string name="offline_mix_empty">Walang koneksyon, at wala pang kantang naka-save sa teleponong ito. Mag-download ng mga kanta para makinig offline.</string>
@@ -1040,8 +966,6 @@
     <string name="whats_new_recognition_wave_desc">Ipinapakita nito kapag nakikinig at naghahanap, may mga tip kapag hindi nahanap ang kanta.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">I-download</annotation> ang mga kanta para tumugtog offline</string>
     <string name="whats_new_core_downloads_desc">I-tap ang arrow sa isang kanta, album o playlist, at tutugtog ito kahit walang koneksyon.</string>
-    <string name="whats_new_core_lyrics_title">Umiilaw bawat salita ang <annotation type="accent">naka-sync na liriko</annotation></string>
-    <string name="whats_new_core_lyrics_desc">May pagsasalin at romanisasyon, mula sa mga mapagkukunang pipiliin mo.</string>
     <string name="whats_new_core_equalizer_title">Isang <annotation type="accent">10-band na equalizer</annotation> na may mga preset</string>
     <string name="whats_new_core_equalizer_desc">I-drag ang bawat band, pumili ng preset, o mag-import ng AutoEQ profile para sa headphones mo.</string>
     <string name="whats_new_core_sleep_timer_title">Ihihinto ng <annotation type="accent">sleep timer</annotation> ang musika para sa iyo</string>
@@ -1051,7 +975,6 @@
     <string name="whats_new_core_local_music_title">Tumutugtog ang <annotation type="accent">sarili mong musika</annotation> kasabay ng streaming</string>
     <string name="whats_new_core_local_music_desc">Iisang aklatan, pila at player ang gamit ng mga music file sa telepono mo.</string>
     <string name="whats_new_core_look_and_feel_title">Binabago ng <annotation type="accent">Hitsura at Pakiramdam</annotation> ang istilo ng app</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, player, mini-player, liriko at Home, may live na preview habang ginagawa mo.</string>
     <string name="whats_new_import_title">Ilipat ang mga playlist mula sa <annotation type="accent">kahit anong app</annotation></string>
     <string name="whats_new_import_desc">I-paste ang link mula sa Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Kilala ng Blazify ang app at hahanapin nito ang bawat kanta.</string>
     <string name="wrapped_msg_1_tease">Sana talaga hindi ka madismaya...</string>

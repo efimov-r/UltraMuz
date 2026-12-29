@@ -49,7 +49,8 @@ object DeepLService {
             "en-gb" -> "EN-GB"
             "pt", "pt-pt" -> "PT-PT"
             "pt-br" -> "PT-BR"
-            else -> targetLanguage.uppercase().take(2)
+            // Not the first two letters: that turned "fil", Filipino, into Finnish.
+            else -> targetLanguage.substringBefore('-').uppercase()
         }
         
         // Determine if using free or pro API

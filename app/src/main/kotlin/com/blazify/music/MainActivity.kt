@@ -1355,16 +1355,21 @@ class MainActivity : ComponentActivity() {
                             // Pre-calculate values for graphicsLayer to avoid reading state during composition
                             val navBarTotalHeight = bottomInset + NavigationBarHeight
 
-                            if (!showRail && currentRoute?.startsWith("wrapped") != true) {
-                                Box {
-                                    if (activePlayerConnection != null) {
-                                        BottomSheetPlayer(
-                                            state = playerBottomSheetState,
-                                            navController = navController,
-                                            pureBlack = pureBlack,
-                                        )
-                                    }
+                            Box {
+                                val inWrapped = currentRoute?.startsWith("wrapped") == true
 
+                                // Called from this one place whatever the layout. With a call of its own
+                                // for each, turning the phone made a new player, and the lyrics or the
+                                // queue open in it closed.
+                                if (activePlayerConnection != null && !inWrapped) {
+                                    BottomSheetPlayer(
+                                        state = playerBottomSheetState,
+                                        navController = navController,
+                                        pureBlack = pureBlack,
+                                    )
+                                }
+
+                                if (!showRail && !inWrapped) {
                                     AppNavigationBar(
                                         navigationItems = navigationItems,
                                         currentRoute = currentRoute,
@@ -1395,30 +1400,6 @@ class MainActivity : ComponentActivity() {
                                                         }
                                                 },
                                     )
-
-                                    Box(
-                                        modifier =
-                                            Modifier
-                                                .fillMaxWidth()
-                                                .align(Alignment.BottomCenter)
-                                                .height(bottomInsetDp)
-                                                // Use graphicsLayer for background color changes
-                                                .graphicsLayer {
-                                                    val progress = playerBottomSheetState.progress
-                                                    alpha =
-                                                        if (progress > 0f || !shouldShowNavigationBar) 0f else 1f
-                                                }.background(baseBg),
-                                    )
-                                }
-                            } else {
-                                if (currentRoute?.startsWith("wrapped") != true) {
-                                    if (activePlayerConnection != null) {
-                                        BottomSheetPlayer(
-                                            state = playerBottomSheetState,
-                                            navController = navController,
-                                            pureBlack = pureBlack,
-                                        )
-                                    }
                                 }
 
                                 Box(

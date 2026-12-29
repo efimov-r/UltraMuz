@@ -6,53 +6,41 @@
 
 package com.blazify.music.viewmodels
 
+import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.blazify.music.constants.TranslateModeKey
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.LyricsEntity
 import com.blazify.music.lyrics.LyricsHelper
 import com.blazify.music.lyrics.LyricsResult
-import com.blazify.music.models.MediaMetadata
-import com.blazify.music.utils.NetworkConnectivityObserver
+import com.blazify.music.lyrics.LyricsTranslationHelper
+import com.blazify.music.lyrics.plainLyrics
+import com.blazify.music.utils.dataStore
 import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
+import java.util.Locale
 import javax.inject.Inject
 
+/** What the lyrics window does behind its buttons: asking every source and translating a song's lyrics. */
 @HiltViewModel
 class LyricsMenuViewModel
 @Inject
 constructor(
+    @ApplicationContext private val context: Context,
     private val lyricsHelper: LyricsHelper,
     val database: MusicDatabase,
-    private val networkConnectivity: NetworkConnectivityObserver,
 ) : ViewModel() {
     private var job: Job? = null
     val results = MutableStateFlow(emptyList<LyricsResult>())
     val isLoading = MutableStateFlow(false)
-
-    private val _isNetworkAvailable = MutableStateFlow(false)
-    val isNetworkAvailable: StateFlow<Boolean> = _isNetworkAvailable.asStateFlow()
-
-    init {
-        viewModelScope.launch {
-            networkConnectivity.networkStatus.collect { isConnected ->
-                _isNetworkAvailable.value = isConnected
-            }
-        }
-
-        _isNetworkAvailable.value = try {
-            networkConnectivity.isCurrentlyConnected()
-        } catch (e: Exception) {
-            true // Assume connected as fallback
-        }
-    }
 
     fun search(
         mediaId: String,
@@ -80,17 +68,32 @@ constructor(
         job = null
     }
 
-    fun refetchLyrics(
-        mediaMetadata: MediaMetadata,
-        lyricsEntity: LyricsEntity?,
-    ) {
-        database.query {
-            lyricsEntity?.let(::delete)
-            val lyricsWithProvider =
-                runBlocking {
-                    lyricsHelper.getLyrics(mediaMetadata)
+    /**
+     * Translates the lyrics in [entity] into [language] and saves the translation beside them.
+     * Closing the window does not stop it: the listener's own key has paid for it by then.
+     */
+    suspend fun translate(
+        entity: LyricsEntity,
+        language: Locale,
+    ): Result<Unit> =
+        viewModelScope
+            .async(Dispatchers.IO) {
+                val mode = context.dataStore.data.first()[TranslateModeKey] ?: LyricsTranslationHelper.DEFAULT_MODE
+                val lines = plainLyrics(entity.lyrics).lines().filter { it.isNotBlank() }
+                LyricsTranslationHelper.translate(context, lines, language).map { translated ->
+                    // Another source may have been chosen in the meantime; these are not its words.
+                    val current = database.lyrics(entity.id).first()
+                    if (current?.lyrics == entity.lyrics) {
+                        database.query {
+                            upsert(
+                                current.copy(
+                                    translatedLyrics = translated.joinToString("\n") { it.replace('\n', ' ') },
+                                    translationLanguage = language.toLanguageTag(),
+                                    translationMode = mode,
+                                ),
+                            )
+                        }
+                    }
                 }
-            upsert(LyricsEntity(mediaMetadata.id, lyricsWithProvider.lyrics, lyricsWithProvider.provider))
-        }
-    }
+            }.await()
 }

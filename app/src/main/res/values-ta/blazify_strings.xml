@@ -20,15 +20,7 @@
     <string name="uploaded_playlist">பதிவேற்றப்பட்டது</string>
     <string name="filter_uploaded">பதிவேற்றப்பட்டது</string>
     <string name="allows_for_sync_witch_youtube">குறிப்பு: இது YouTube Music உடன் ஒத்திசைக்க அனுமதிக்கிறது. இதை பின்னர் மாற்ற முடியாது.</string>
-    <string name="generating_image">படத்தை உருவாக்குகிறது</string>
-    <string name="please_wait">தயவுசெய்து காத்திருக்கவும்</string>
     <string name="cancel">ரத்துசெய்</string>
-    <string name="share_lyrics">பாடல் வரிகளைப் பகிரவும்</string>
-    <string name="share_as_text">உரையாகப் பகிரவும்</string>
-    <string name="share_as_image">படமாகப் பகிரவும்</string>
-    <string name="max_selection_limit">அதிகபட்ச தேர்வு வரம்பு</string>
-    <string name="share_selected">தேர்ந்தெடுத்தவற்றைப் பகிர்</string>
-    <string name="customize_colors">வண்ணங்களைத் தனிப்பயனாக்குங்கள்</string>
     <string name="player_design_radio">வானொலி</string>
     <string name="whats_new_radio_player_title">ஒரு <annotation type="accent">பழைய வானொலி</annotation> உங்கள் பாடல்களை இசைக்கிறது</string>
     <string name="whats_new_radio_player_desc">புதிய பிளேயர் வடிவமைப்பு: அதன் சாளரத்தில் கவர், பாடலுடன் நகரும் டயல் முள், இயக்கவும் இடைநிறுத்தவும் ஒரு குமிழ், ஒலியளவுக்கு இன்னொன்று.</string>
@@ -39,9 +31,6 @@
     <string name="weekly_most_playlist_name">வாரத்தின் டாப்</string>
     <string name="monthly_most_playlist_name">மாதத்தின் டாப்</string>
     <string name="and">மற்றும்</string>
-    <string name="text_color">உரை நிறம்</string>
-    <string name="secondary_text_color">இரண்டாம் நிலை உரை நிறம்</string>
-    <string name="background_color">பின்னணி நிறம்</string>
     <string name="remove_from_cache">கேச்சிலிருந்து அகற்று</string>
     <string name="about_artist">பற்றி</string>
     <string name="show_more">மேலும் காட்டு</string>
@@ -78,7 +67,6 @@
     <string name="seek_seconds_addup_description">ஒவ்வொரு முறையும் மேலும் தாவ வேகமாக மீண்டும் இருமுறை தட்டவும்</string>
     <string name="similar_content">ஒத்த உள்ளடக்கம்</string>
     <string name="player_background_style">பிளேயர் பின்னணி பாணி</string>
-    <string name="player_background_solid">திட நிறம்</string>
     <string name="follow_theme">தீமைப் பின்பற்று</string>
     <string name="gradient">கிரேடியன்ட்</string>
     <string name="player_background_blur">மங்கல்</string>
@@ -94,32 +82,16 @@
     <string name="enable_swipe_thumbnail">பாடலை மாற்ற ஸ்வைப் செய்வதை இயக்கு</string>
     <string name="swipe_song_to_add">வரிசையில் சேர்க்க இடப்பக்கம் ஸ்வைப் செய்யவும், அடுத்து இயக்க வலப்பக்கம் ஸ்வைப் செய்யவும்</string>
     <string name="swipe_song_to_remove">பிளேலிஸ்ட்டிலிருந்து பாடலை அகற்ற ஸ்வைப் செய்யவும்</string>
-    <string name="lyrics_click_change">தட்டினால் பாடல் வரிகளை மாற்று</string>
-    <string name="lyrics_from_provider">%s இலிருந்து பாடல் வரிகள்</string>
-    <string name="hide_status_bar_fullscreen">முழுத்திரையில் நிலைப் பட்டியை மறை</string>
-    <string name="hide_status_bar_fullscreen_desc">பாடல் வரிகள் முழுத்திரை பயன்முறையில் இருக்கும்போது நிலைப் பட்டியை மறை</string>
-    <string name="show_interval_indicator">இடைவெளிக் குறிகாட்டியைக் காட்டு</string>
-    <string name="show_interval_indicator_desc">நீண்ட இசை இடைவெளிகளில் முன்னேற்றப் பட்டியைக் காட்டும்</string>
-    <string name="respect_agent_positioning">பாடகர் நிலையைப் பின்பற்று</string>
-    <string name="respect_agent_positioning_desc">பாடகர் பங்கைப் பொறுத்து வரிகளை சீரமை (எ.கா. பின்னணிக் குரல்கள்)</string>
-    <string name="lyrics_glow_effect">ஒளிரும் வரிகள் விளைவை இயக்கு</string>
-    <string name="lyrics_animation_style">பாடல் வரி அனிமேஷன் பாணி</string>
-    <string name="lyrics_animation_fade">மங்குதல்</string>
-    <string name="lyrics_animation_karaoke">கரோக்கே</string>
-    <string name="lyrics_text_size">பாடல் வரி உரை அளவு</string>
-    <string name="lyrics_line_spacing">பாடல் வரி இடைவெளி</string>
     <string name="enable_lrclib_desc">சமூகம் உருவாக்கிய ஒத்திசைந்த பாடல் வரி தரவுத்தளம்</string>
     <string name="enable_kugou_desc">பிரபல சீன இசைத் தளமான KuGou இலிருந்து பாடல் வரிகளைப் பெறும்</string>
     <string name="youtube_music_lyrics_note">குறிப்பு: வேறு மூலம் இல்லாதபோது YouTube Music பாடல் வரிகள் தானாகக் காட்டப்படும். அவை பொதுவாக ஒத்திசைக்கப்படுவதில்லை</string>
     <string name="enable_better_lyrics">Better Lyrics ஐ இயக்கு</string>
-    <string name="enable_better_lyrics_desc">எந்தப் பாடலுக்கும் அசை-ஒத்திசைந்த வரிகள், கரோக்கேக்கு ஏற்றது</string>
     <string name="enable_paxsenix">Paxsenix ஐ இயக்கு</string>
     <string name="enable_paxsenix_desc">Paxsenix API இலிருந்து உயர்தர ஒத்திசைந்த பாடல் வரிகள்</string>
     <string name="enable_lyricsplus">LyricsPlus ஐ இயக்கு</string>
     <string name="enable_lyricsplus_desc">பல மூலங்களிலிருந்து ஒத்திசைந்த பாடல் வரிகள்</string>
     <string name="lyrics_provider_selection">வழங்குநர் தேர்வு</string>
     <string name="lyrics_provider_selection_desc">எந்த பாடல் வரி வழங்குநர்கள் இயக்கப்பட வேண்டும் என்பதைத் தேர்வுசெய்க</string>
-    <string name="auto_scroll">மீண்டும் ஒத்திசை</string>
     <string name="slim">மெலிதான</string>
     <string name="slider_style_capsule">கேப்ஸ்யூல்</string>
     <string name="audio_output">ஆடியோ வெளியீடு</string>
@@ -357,15 +329,7 @@
     <string name="crossfade_duration">கிராஸ்ஃபேட் கால அளவு</string>
     <string name="crossfade_gapless">இடைவெளியற்ற ஆல்பங்களுக்கு முடக்கு</string>
     <string name="crossfade_gapless_desc">இடைவெளி இல்லாமல் இயங்க வடிவமைக்கப்பட்ட ஆல்பங்களுக்குக் கிராஸ்ஃபேட்டைத் தவிர்</string>
-    <string name="lyrics_romanize_title">ரோமனாக்கம்</string>
-    <string name="line_by_line_option_title">வரிக்கு வரி மொழியைக் கண்டறி</string>
-    <string name="romanize_current_track">தற்போதைய பாடலை ரோமனாக்கு</string>
-    <string name="lyrics_offset">பாடல் வரி ஆஃப்செட்</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">எல்லா மூலங்களிலும் தேடு</string>
     <string name="lyrics_sources">மூலங்கள்</string>
-    <string name="lyrics_choose_source">பாடல் வரிகளைத் தேர்வுசெய்</string>
-    <string name="lyrics_choose_source_desc">இந்தப் பாடலுக்கு ஒரு மூலத்தையோ மொழியையோ தேர்வுசெய்க</string>
     <string name="home_greeting_morning">காலை\nவணக்கம் 🌅</string>
     <string name="home_greeting_afternoon">மதிய\nவணக்கம் ☀️</string>
     <string name="home_greeting_evening">மாலை\nவணக்கம் 🌆</string>
@@ -403,7 +367,6 @@
     <string name="varispeed_description">சுருதியை இயக்க வேகத்துடன் இணைக்கும், இதனால் டேப் போன்ற வேகக்கூட்டல் மற்றும் குறைப்பு விளைவுகள் கிடைக்கும்</string>
     <string name="audio_track_playback_params">ஹார்டுவேர் ஆடியோ செயலாக்கத்தைப் பயன்படுத்து</string>
     <string name="audio_track_playback_params_description">வேகம்/சுருதி மாற்றங்களுக்கு மென்பொருள் செயலாக்கத்திற்குப் பதிலாக Android இன் AudioTrack ஐப் பயன்படுத்தும். அதீத சுருதி மதிப்புகளுக்கு அதிக நம்பகமானது</string>
-    <string name="lyrics_romanize_as_main">ரோமனாக்கிய வரிகளை முதன்மையாகக் காட்டு</string>
     <string name="integrations">ஒருங்கிணைப்புகள்</string>
     <string name="username">பயனர்பெயர்</string>
     <string name="password">கடவுச்சொல்</string>
@@ -413,14 +376,6 @@
     <string name="last_fm_send_likes">விரும்பியவை மற்றும் நீக்கியவற்றை ஒத்திசை</string>
     <string name="last_fm_send_likes_description">Blazify இல் பாடல்களை விரும்பும்போது அல்லது விருப்பத்தை நீக்கும்போது Last.fm இலும் அவ்வாறே செய்</string>
     <string name="logging_in">உள்நுழைகிறது…</string>
-    <string name="japanese_dict_title">ஜப்பானிய வாசிப்பு அகராதி</string>
-    <string name="japanese_dict_needed">ஜப்பானிய வரிகளை ஆங்கில எழுத்துகளில் காட்ட இதைப் பதிவிறக்கவும் (%1$d MB, ஒருமுறை)</string>
-    <string name="japanese_dict_installed">பதிவிறக்கப்பட்டது. ஜப்பானிய வரிகள் ஆங்கில எழுத்துகளில் காட்டப்படலாம்</string>
-    <string name="japanese_dict_downloading">பதிவிறக்குகிறது… %1$d%%</string>
-    <string name="japanese_dict_failed">பதிவிறக்கம் முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்</string>
-    <string name="japanese_dict_prompt">ஜப்பானிய வரிகளை ஆங்கில எழுத்துகளில் காட்டவா? இது ஒருமுறை %1$d MB பதிவிறக்கும்.</string>
-    <string name="japanese_dict_download">பதிவிறக்கு</string>
-    <string name="japanese_dict_not_now">இப்போது வேண்டாம்</string>
     <string name="lastfm_own_key">உங்கள் Last.fm API கீ</string>
     <string name="lastfm_own_key_set">சேர்க்கப்பட்டது</string>
     <string name="lastfm_own_key_missing">உள்நுழைவதற்கு முன் தேவை</string>
@@ -550,25 +505,16 @@
     <string name="together_paste">ஒட்டு</string>
     <string name="unblock">தடையை நீக்கு</string>
     <string name="ai_lyrics_translation">AI பாடல் வரி மொழிபெயர்ப்பு</string>
-    <string name="ai_translating_lyrics">பாடல் வரிகளை மொழிபெயர்க்கிறது…</string>
-    <string name="ai_lyrics_translated">பாடல் வரிகள் மொழிபெயர்க்கப்பட்டன</string>
     <string name="ai_provider">வழங்குநர்</string>
     <string name="ai_base_url">அடிப்படை URL</string>
     <string name="ai_api_key">API கீ</string>
     <string name="ai_model">மாடல்</string>
     <string name="ai_translation_mode">மொழிபெயர்ப்புப் பயன்முறை</string>
-    <string name="ai_target_language">இலக்கு மொழி</string>
     <string name="ai_setup_guide">API சான்றுகள்</string>
     <string name="ai_translation_literal">மொழிபெயர்ப்பு</string>
     <string name="ai_translation_literal_desc">பொருளை இலக்கு மொழியில் மொழிபெயர்க்கும்</string>
     <string name="ai_translation_transcribed">ஒலிபெயர்ப்பு</string>
     <string name="ai_translation_transcribed_desc">உச்சரிப்பை இலக்கு எழுத்துமுறைக்கு மாற்றும்</string>
-    <string name="ai_api_key_required">API கீ தேவை</string>
-    <string name="ai_error_api_key_required">ஒரு API கீ தேவை</string>
-    <string name="ai_error_no_lyrics">மொழிபெயர்க்க வரிகள் இல்லை</string>
-    <string name="ai_error_lyrics_empty">பாடல் வரிகள் காலியாக உள்ளன</string>
-    <string name="ai_error_language_required">இலக்கு மொழி தேவை</string>
-    <string name="ai_error_unknown">தெரியாத பிழை ஏற்பட்டது</string>
     <string name="ai_error_translation_failed">மொழிபெயர்ப்பு தோல்வியடைந்தது</string>
     <string name="ai_provider_help">API கீகளைப் பெறு</string>
     <string name="ai_provider_openrouter_help">இலவச மற்றும் கட்டண மாடல்களுக்கு https://openrouter.ai ஐப் பார்வையிடவும்</string>
@@ -814,8 +760,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">மொழி</string>
     <string name="app_language_desc">சிஸ்டம் அமைப்புகளில் ஆப்பின் காட்சி மொழியைத் தேர்வுசெய்க</string>
-    <string name="romanize_select_all">அனைத்தையும் தேர்ந்தெடு</string>
-    <string name="romanize_languages_title">ரோமனாக்க வேண்டிய மொழிகள்</string>
     <string name="report_problem">சிக்கலைப் புகாரளி</string>
     <string name="hint_report_problem">ஏதாவது வேலை செய்யவில்லையா? என்னிடம் சொல்லுங்கள்</string>
     <string name="report_problem_body">நீங்கள் எதுவும் எழுத வேண்டியதில்லை. அறிக்கையில் உங்கள் பதிப்பு, ஃபோன், இப்போது ஒலி எப்படி அமைக்கப்பட்டுள்ளது, ஆப்பின் சமீபத்திய பதிவு ஆகியவை இருக்கும், எனவே இதை வைத்தே சிக்கலைக் கண்டறிய முடியும். இணைப்புகளும் கணக்குகளும் சேர்க்கப்படாது, நீங்கள் அனுப்பாத வரை எதுவும் அனுப்பப்படாது.</string>
@@ -864,10 +808,7 @@
     <string name="onboard_start">கேட்கத் தொடங்கு</string>
     <string name="onboard_1_title">எல்லா இசையும், எந்தக் குழப்பமும் இல்லாமல்</string>
     <string name="onboard_1_body">லட்சக்கணக்கான பாடல்கள், ஆல்பங்கள், கலைஞர்களைத் தேடி ஸ்ட்ரீம் செய்யுங்கள், ஆஃப்லைனில் கேட்க அவற்றை வைத்துக்கொள்ளுங்கள். சொந்த விளம்பரங்கள் இல்லை.</string>
-    <string name="onboard_2_title">இசையுடன் இணைந்து ஓடும் வரிகள்</string>
-    <string name="onboard_2_body">பல மூலங்களிலிருந்து சொல்லுக்குச் சொல் ஒத்திசைந்த பாடல் வரிகள், எந்த மொழியிலும் கூடவே பாட மொழிபெயர்ப்பும் ரோமனாக்கமும் உண்டு.</string>
     <string name="onboard_4_title">உங்கள் விருப்பப்படி மாற்றுங்கள்</string>
-    <string name="onboard_4_body">நிறங்கள் உங்கள் ஆல்பம் படத்தைப் பின்பற்றும், பிளேயர், மினி-பிளேயர், பாடல் வரிகள் மற்றும் வழிசெலுத்தலின் பாணியை நேரடி முன்னோட்டத்துடன் மாற்றலாம்.</string>
     <string name="nav_bar_style">வழிசெலுத்தல் பட்டி பாணி</string>
     <string name="nav_style_pill">மாத்திரை (Material)</string>
     <string name="nav_style_gradient">கிரேடியன்ட் கேப்ஸ்யூல்</string>
@@ -878,8 +819,6 @@
     <string name="show_home_search_bar">முகப்பில் தேடல் பட்டியைக் காட்டு</string>
     <string name="show_home_search_bar_desc">தேடல் தாவலிலிருந்தும் நீங்கள் தேடலாம்</string>
     <string name="lyrics_sources_group">மூலங்கள் &amp; மொழிபெயர்ப்பு</string>
-    <string name="lyrics_display_group">காட்சி</string>
-    <string name="hint_lyrics_home">மூலங்கள், ஒத்திசைவு, மொழிபெயர்ப்பு, காட்சி</string>
     <string name="hint_player">தரம், கிராஸ்ஃபேட், உறக்க டைமர், வரிசை</string>
     <string name="hint_content">பகுதி, வெளிப்படையானவை, வீடியோ பாடல்கள்</string>
     <string name="hint_lyrics">பாடல் வரி மூலங்கள் மற்றும் தானியங்கு மொழிபெயர்ப்பு</string>
@@ -907,7 +846,6 @@
     <string name="mini_player_design_floating">மிதக்கும்</string>
     <string name="enable_dynamic_theme_desc">ஒலிக்கும் பாடலின் ஆல்பம் படத்திலிருந்து ஆப்புக்கு நிறம் கொடு</string>
     <string name="enable_swipe_thumbnail_desc">பாடல்களை மாற்ற மினி-பிளேயர் படத்தை ஸ்வைப் செய்யவும்</string>
-    <string name="lyrics_click_change_desc">அந்தத் தருணத்துக்குச் செல்ல ஒரு வரியைத் தட்டவும்</string>
     <string name="swipe_song_to_add_desc">வரிசையில் சேர்க்க ஒரு பாடலை ஸ்வைப் செய்யவும்</string>
     <string name="swipe_song_to_remove_desc">வரிசையிலிருந்து அகற்ற ஒரு பாடலை ஸ்வைப் செய்யவும்</string>
     <string name="show_liked_playlist_desc">உங்கள் நூலகத்தில் விரும்பிய பாடல்கள் தானியங்கு பிளேலிஸ்ட்டைக் காட்டு</string>
@@ -921,18 +859,6 @@
     <string name="clear_all">அழி</string>
     <string name="beta_updates">பீட்டா புதுப்பிப்புகளைப் பெறு</string>
     <string name="beta_updates_desc">மற்றவர்களுக்கு முன் புதிய பதிப்புகளை முயற்சிக்கவும். பீட்டாக்களில் பிழைகள் இருக்கலாம்; அடுத்த நிலையான புதுப்பிப்புக்குக் காத்திருக்க இதை அணைக்கவும்.</string>
-    <string name="sync_lyrics_title">பாடல் வரிகளை ஒத்திசை</string>
-    <string name="sync_lyrics_menu_desc">ஒவ்வொரு வரிக்கும் நேரம் குறிக்க பாடல் ஒலிக்கும்போது கூடவே தட்டவும்</string>
-    <string name="sync_lyrics_hint">ஒவ்வொரு வரியும் தொடங்கும்போது தட்டவும்</string>
-    <string name="sync_lyrics_tap">தட்டு</string>
-    <string name="sync_lyrics_restart">மீண்டும் தொடங்கு</string>
-    <string name="sync_lyrics_progress">%2$d இல் %1$d வரிகள்</string>
-    <string name="sync_lyrics_done">எல்லா வரிகளுக்கும் நேரம் குறிக்கப்பட்டது. அவற்றை வைத்திருக்கச் சேமிக்கவும்.</string>
-    <string name="sync_lyrics_saved">பாடல் வரிகள் ஒத்திசைக்கப்பட்டன</string>
-    <string name="sync_lyrics_other_song">வரிகளை ஒத்திசைக்க இந்தப் பாடலை இயக்கவும்</string>
-    <string name="sync_lyrics_leave">சேமிக்காமல் வெளியேறவா?</string>
-    <string name="sync_lyrics_leave_desc">நீங்கள் தட்டிய நேரங்கள் இழக்கப்படும்.</string>
-    <string name="sync_lyrics_leave_confirm">வெளியேறு</string>
     <string name="queue_selection">தேர்ந்தெடுத்த பாடல்கள்</string>
     <string name="offline_mix">இந்த ஃபோனில் சேமித்தவை</string>
     <string name="offline_mix_empty">இணைப்பு இல்லை, இந்த ஃபோனில் இன்னும் பாடல்கள் சேமிக்கப்படவில்லை. ஆஃப்லைனில் கேட்கப் பாடல்களைப் பதிவிறக்கவும்.</string>
@@ -1040,8 +966,6 @@
     <string name="whats_new_recognition_wave_desc">அது கேட்கும்போதும் தேடும்போதும் காட்டும், பாடல் கிடைக்காதபோது குறிப்புகளும் தரும்.</string>
     <string name="whats_new_core_downloads_title">ஆஃப்லைனில் இயக்கப் பாடல்களைப் <annotation type="accent">பதிவிறக்குங்கள்</annotation></string>
     <string name="whats_new_core_downloads_desc">பாடல், ஆல்பம் அல்லது பிளேலிஸ்ட்டில் உள்ள அம்புக்குறியைத் தட்டினால், இணைப்பு இல்லாமலும் ஒலிக்கும்.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">ஒத்திசைந்த வரிகள்</annotation> சொல்லுக்குச் சொல் ஒளிரும்</string>
-    <string name="whats_new_core_lyrics_desc">நீங்கள் தேர்வுசெய்யும் மூலங்களிலிருந்து, மொழிபெயர்ப்பு மற்றும் ரோமனாக்கத்துடன்.</string>
     <string name="whats_new_core_equalizer_title">ப்ரீசெட்களுடன் <annotation type="accent">10-பேண்ட் ஈக்வலைசர்</annotation></string>
     <string name="whats_new_core_equalizer_desc">ஒவ்வொரு பேண்டையும் இழுக்கவும், ஒரு ப்ரீசெட்டைத் தேர்வுசெய்யவும், அல்லது உங்கள் ஹெட்ஃபோன்களுக்கான AutoEQ சுயவிவரத்தை இறக்குமதி செய்யவும்.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">உறக்க டைமர்</annotation> உங்களுக்காக இசையை நிறுத்தும்</string>
@@ -1051,7 +975,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">உங்கள் சொந்த இசை</annotation> ஸ்ட்ரீமிங்குடன் சேர்ந்து ஒலிக்கும்</string>
     <string name="whats_new_core_local_music_desc">உங்கள் ஃபோனில் உள்ள இசைக் கோப்புகள் அதே நூலகம், வரிசை மற்றும் பிளேயரைப் பகிர்கின்றன.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">தோற்றமும் உணர்வும்</annotation> ஆப்பின் பாணியை மாற்றும்</string>
-    <string name="whats_new_core_look_and_feel_desc">தீம், பிளேயர், மினி-பிளேயர், பாடல் வரிகள் மற்றும் முகப்பு, நேரடி முன்னோட்டத்துடன்.</string>
     <string name="whats_new_import_title"><annotation type="accent">எந்த ஆப்பிலிருந்தும்</annotation> பிளேலிஸ்ட்களைக் கொண்டு வாருங்கள்</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer அல்லது Gaana இணைப்பை ஒட்டவும். Blazify ஆப்பைக் கண்டறிந்து ஒவ்வொரு பாடலையும் தேடி எடுக்கும்.</string>
     <string name="wrapped_msg_1_tease">நீங்கள் ஏமாற்றமடையவில்லை என்று உண்மையாக நம்புகிறேன்...</string>

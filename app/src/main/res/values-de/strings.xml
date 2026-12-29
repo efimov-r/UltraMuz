@@ -82,7 +82,6 @@
     <string name="file_size">Dateigröße</string>
     <string name="unknown">Unbekannt</string>
     <string name="copied">In die Zwischenablage kopiert</string>
-    <string name="search_lyrics">Songtext suchen</string>
     <string name="edit_song">Song bearbeiten</string>
     <string name="song_title">Songtitel</string>
     <string name="song_artists">Song-Künstler</string>
@@ -141,10 +140,6 @@
     <string name="enable_dynamic_theme">Dynamisches Thema aktivieren</string>
     <string name="pure_black">Reines Schwarz</string>
     <string name="default_open_tab">Standardmäßig geöffnete Registerkarte</string>
-    <string name="lyrics_text_position">Position des Songtextes</string>
-    <string name="left">Links</string>
-    <string name="center">Mitte</string>
-    <string name="right">Rechts</string>
     <string name="content">Inhalt</string>
     <string name="login">Anmeldung</string>
     <string name="content_language">Standard-Inhaltssprache</string>

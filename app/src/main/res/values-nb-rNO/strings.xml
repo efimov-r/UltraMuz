@@ -103,8 +103,6 @@
     <string name="appearance">Utseende</string>
     <string name="pure_black">Ren svart</string>
     <string name="player">Spiller</string>
-    <string name="center">Senter</string>
-    <string name="right">Høyre</string>
     <string name="misc">Ymse</string>
     <string name="default_open_tab">Forvalgsfane</string>
     <string name="grid_cell_size">Rutenettscellestørrelse</string>
@@ -172,7 +170,6 @@
     <string name="unknown">Ukjent</string>
     <string name="file_size">Filstørrelse</string>
     <string name="copied">Kopiert til utklippstavlen</string>
-    <string name="search_lyrics">Let etter sangtekster</string>
     <string name="edit_song">Rediger sang</string>
     <string name="song_artists">Sangartister</string>
     <string name="song_title">Sangtittel</string>
@@ -194,8 +191,6 @@
     <string name="action_shuffle_off">Omstokking av</string>
     <string name="repeat_mode_off">Gjentagelse av</string>
     <string name="theme">Drakt</string>
-    <string name="lyrics_text_position">Sangtekstjustering</string>
-    <string name="left">Venstre</string>
     <string name="player_slider_style">Spiller-glidebryterstil</string>
     <string name="squiggly">Snirklete</string>
     <string name="big">Stor</string>

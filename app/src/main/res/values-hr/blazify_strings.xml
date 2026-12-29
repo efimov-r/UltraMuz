@@ -16,20 +16,9 @@
     <string name="sync_playlist">Sinkroniziraj popis za reprodukciju</string>
     <string name="sync_disabled">Sync onemogućen</string>
     <string name="allows_for_sync_witch_youtube">Napomena: Ovo omogućuje sinkronizaciju s YouTube Music. Ovo NIJE moguće kasnije promijeniti.</string>
-    <string name="generating_image">Generiram sliku</string>
-    <string name="please_wait">Molim pričekajte</string>
     <string name="cancel">Odustani</string>
-    <string name="share_lyrics">Podijeli tekst pjesme</string>
-    <string name="share_as_text">Podijeli kao tekst</string>
-    <string name="share_as_image">Podijeli kao sliku</string>
     <string name="local_history">Lokalno</string>
     <string name="remote_history">Udaljeno</string>
-    <string name="max_selection_limit">Maksimalno ograničenje odabira</string>
-    <string name="share_selected">Podijeli odabrano</string>
-    <string name="customize_colors">Prilagodi boje</string>
-    <string name="text_color">Tekstualna boja</string>
-    <string name="secondary_text_color">Sekundarna boja teksta</string>
-    <string name="background_color">Boja pozadine</string>
     <string name="remove_from_cache">Uklonite iz predmemorije</string>
     <string name="copy_link">Kopiraj vezu</string>
     <string name="select">Odaberite sve</string>
@@ -53,7 +42,6 @@
     <string name="default_style">Zadana vrijednost</string>
     <string name="enable_swipe_thumbnail">Omogući prebacivanje prstom za promjenu pjesme</string>
     <string name="swipe_song_to_add">Proslijedi pjesmu desnom prstom da je dodaješ u red čekanja ili lijevim prstom da je odmah riješiš</string>
-    <string name="lyrics_click_change">Promijeni stihove po kliku</string>
     <string name="slim">Tanak/a</string>
     <string name="slim_navbar">Tanka traka navigacije</string>
     <string name="auto_playlists">Automatski odabrane liste</string>
@@ -151,7 +139,6 @@
     <string name="seek_amount">Korak premotavanja</string>
     <string name="seek_amount_description">Koliko daleko skače dvostruki dodir naslovnice ili okretanje ploče: %1$d sekundi</string>
     <string name="seek_amount_seconds">%1$d sekundi</string>
-    <string name="player_background_solid">Jednobojno</string>
     <string name="primary_color_style">Primarna boja</string>
     <string name="tertiary_color_style">Tercijarna boja</string>
     <string name="display_density">Gustoća prikaza</string>
@@ -160,31 +147,16 @@
     <string name="density_restart_message">Promjena gustoće prikaza primijenit će se nakon ponovnog pokretanja aplikacije. Ponovo pokrenuti sada?</string>
     <string name="wavy">Valovito</string>
     <string name="swipe_song_to_remove">Povucite za uklanjanje pjesme iz playliste</string>
-    <string name="lyrics_from_provider">Tekst s izvora %s</string>
-    <string name="hide_status_bar_fullscreen">Sakrij statusnu traku na cijelom zaslonu</string>
-    <string name="hide_status_bar_fullscreen_desc">Sakrij statusnu traku kada je tekst pjesme prikazan preko cijelog zaslona</string>
-    <string name="show_interval_indicator">Prikaži pokazatelj pauze</string>
-    <string name="show_interval_indicator_desc">Prikazuje traku napretka tijekom dugih instrumentalnih dijelova</string>
-    <string name="respect_agent_positioning">Poštuj položaj izvođača</string>
-    <string name="respect_agent_positioning_desc">Poravnaj tekst prema ulozi izvođača (npr. prateći vokali)</string>
-    <string name="lyrics_glow_effect">Uključi efekt sjaja teksta</string>
-    <string name="lyrics_animation_style">Stil animacije teksta</string>
-    <string name="lyrics_animation_fade">Blijeđenje</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
-    <string name="lyrics_text_size">Veličina teksta pjesme</string>
-    <string name="lyrics_line_spacing">Razmak između redaka teksta</string>
     <string name="enable_lrclib_desc">Baza sinkroniziranih tekstova koju gradi zajednica</string>
     <string name="enable_kugou_desc">Preuzima tekstove s KuGou, popularne kineske glazbene platforme</string>
     <string name="youtube_music_lyrics_note">NAPOMENA: Tekstovi s YouTube Music prikazat će se automatski kada nijedan drugi izvor nije dostupan. Obično nisu sinkronizirani</string>
     <string name="enable_better_lyrics">Uključi Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Tekst usklađen po slogovima za bilo koju pjesmu, savršen za karaoke</string>
     <string name="enable_paxsenix">Uključi Paxsenix</string>
     <string name="enable_paxsenix_desc">Visokokvalitetni sinkronizirani tekstovi s Paxsenix API-ja</string>
     <string name="enable_lyricsplus">Uključi LyricsPlus</string>
     <string name="enable_lyricsplus_desc">Sinkronizirani tekstovi iz više izvora</string>
     <string name="lyrics_provider_selection">Odabir izvora</string>
     <string name="lyrics_provider_selection_desc">Odaberite koji su izvori tekstova uključeni</string>
-    <string name="auto_scroll">Ponovo uskladi</string>
     <string name="slider_style_capsule">Kapsula</string>
     <string name="audio_output">Izlaz zvuka</string>
     <string name="audio_output_desc">Odaberite zvučnik, slušalice ili Bluetooth uređaj</string>
@@ -370,15 +342,7 @@
     <string name="crossfade_duration">Trajanje pretapanja</string>
     <string name="crossfade_gapless">Isključi za albume bez pauza</string>
     <string name="crossfade_gapless_desc">Preskoči pretapanje za albume namijenjene reprodukciji bez pauza</string>
-    <string name="lyrics_romanize_title">Romanizacija</string>
-    <string name="line_by_line_option_title">Prepoznaj jezik redak po redak</string>
-    <string name="romanize_current_track">Romaniziraj trenutnu pjesmu</string>
-    <string name="lyrics_offset">Pomak teksta</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Traži u svim izvorima</string>
     <string name="lyrics_sources">Izvori</string>
-    <string name="lyrics_choose_source">Odaberi tekst</string>
-    <string name="lyrics_choose_source_desc">Odaberite izvor ili jezik za ovu pjesmu</string>
     <string name="home_greeting_morning">Dobro\njutro 🌅</string>
     <string name="home_greeting_afternoon">Dobar\ndan ☀️</string>
     <string name="home_greeting_evening">Dobra\nvečer 🌆</string>
@@ -414,7 +378,6 @@
     <string name="varispeed_description">Povezuje visinu tona s brzinom reprodukcije, kao ubrzavanje i usporavanje na kazeti</string>
     <string name="audio_track_playback_params">Koristi hardversku obradu zvuka</string>
     <string name="audio_track_playback_params_description">Koristi Androidov AudioTrack za promjenu brzine i visine tona umjesto softverske obrade. Pouzdanije za ekstremne vrijednosti visine tona</string>
-    <string name="lyrics_romanize_as_main">Prikaži romanizirani tekst kao glavni</string>
     <string name="username">Korisničko ime</string>
     <string name="password">Lozinka</string>
     <string name="lastfm_integration">Last.fm integracija</string>
@@ -423,14 +386,6 @@
     <string name="last_fm_send_likes">Sinkroniziraj Loved i Unloved</string>
     <string name="last_fm_send_likes_description">Označi pjesme kao Loved ili Unloved na Last.fm kada vam se svide ili ih poništite u Blazifyju</string>
     <string name="logging_in">Prijava…</string>
-    <string name="japanese_dict_title">Rječnik za čitanje japanskog</string>
-    <string name="japanese_dict_needed">Preuzmite ga za prikaz japanskih tekstova latinicom (%1$d MB, jednom)</string>
-    <string name="japanese_dict_installed">Preuzeto. Japanski tekstovi mogu se prikazati latinicom</string>
-    <string name="japanese_dict_downloading">Preuzimanje… %1$d%%</string>
-    <string name="japanese_dict_failed">Preuzimanje nije dovršeno. Provjerite vezu i pokušajte ponovo</string>
-    <string name="japanese_dict_prompt">Prikazati japanske tekstove latinicom? Ovo jednom preuzima %1$d MB.</string>
-    <string name="japanese_dict_download">Preuzmi</string>
-    <string name="japanese_dict_not_now">Ne sada</string>
     <string name="lastfm_own_key">Vaš Last.fm API ključ</string>
     <string name="lastfm_own_key_set">Dodano</string>
     <string name="lastfm_own_key_missing">Potreban prije prijave</string>
@@ -560,25 +515,16 @@
     <string name="together_paste">Zalijepi</string>
     <string name="unblock">Deblokiraj</string>
     <string name="ai_lyrics_translation">AI prijevod teksta</string>
-    <string name="ai_translating_lyrics">Prevođenje teksta…</string>
-    <string name="ai_lyrics_translated">Tekst je preveden</string>
     <string name="ai_provider">Pružatelj</string>
     <string name="ai_base_url">Osnovni URL</string>
     <string name="ai_api_key">API ključ</string>
     <string name="ai_model">Model</string>
     <string name="ai_translation_mode">Način prijevoda</string>
-    <string name="ai_target_language">Ciljni jezik</string>
     <string name="ai_setup_guide">API podaci za pristup</string>
     <string name="ai_translation_literal">Prijevod</string>
     <string name="ai_translation_literal_desc">Prevodi značenje na ciljni jezik</string>
     <string name="ai_translation_transcribed">Transkripcija</string>
     <string name="ai_translation_transcribed_desc">Pretvara izgovor u ciljno pismo</string>
-    <string name="ai_api_key_required">Potreban je API ključ</string>
-    <string name="ai_error_api_key_required">Potreban je API ključ</string>
-    <string name="ai_error_no_lyrics">Nema teksta za prijevod</string>
-    <string name="ai_error_lyrics_empty">Tekst je prazan</string>
-    <string name="ai_error_language_required">Potreban je ciljni jezik</string>
-    <string name="ai_error_unknown">Došlo je do nepoznate greške</string>
     <string name="ai_error_translation_failed">Prijevod nije uspio</string>
     <string name="ai_provider_help">Nabavite API ključeve</string>
     <string name="ai_provider_openrouter_help">Posjetite https://openrouter.ai za besplatne i plaćene modele</string>
@@ -824,8 +770,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Jezik</string>
     <string name="app_language_desc">Odaberite jezik prikaza aplikacije u postavkama sustava</string>
-    <string name="romanize_select_all">Odaberi sve</string>
-    <string name="romanize_languages_title">Jezici za romanizaciju</string>
     <string name="report_problem">Prijavi problem</string>
     <string name="hint_report_problem">Nešto ne radi? Javite mi</string>
     <string name="report_problem_body">Ne morate ništa pisati. Izvješće sadrži vašu verziju i telefon, trenutne postavke zvuka i nedavni zapisnik aplikacije, pa se problem može pronaći samo iz njega. Poveznice i računi su izostavljeni i ništa se ne šalje dok to sami ne pošaljete.</string>
@@ -874,10 +818,7 @@
     <string name="onboard_start">Počni slušati</string>
     <string name="onboard_1_title">Sva glazba, bez nereda</string>
     <string name="onboard_1_body">Pretražujte i slušajte milijune pjesama, albuma i izvođača te ih spremite za slušanje bez interneta. Bez vlastitih oglasa.</string>
-    <string name="onboard_2_title">Tekstovi koji prate pjesmu</string>
-    <string name="onboard_2_body">Tekstovi usklađeni riječ po riječ iz više izvora, s prijevodom i romanizacijom kada želite pjevati na bilo kojem jeziku.</string>
     <string name="onboard_4_title">Prilagodite je sebi</string>
-    <string name="onboard_4_body">Boje prate naslovnicu albuma, a možete preurediti reproduktor, mini reproduktor, tekst i navigaciju uz pregled uživo.</string>
     <string name="nav_bar_style">Stil navigacijske trake</string>
     <string name="nav_style_pill">Pilula (Material)</string>
     <string name="nav_style_gradient">Kapsula s gradijentom</string>
@@ -888,8 +829,6 @@
     <string name="show_home_search_bar">Prikaži traku pretraživanja na Početnoj</string>
     <string name="show_home_search_bar_desc">I dalje možete pretraživati na kartici Pretraži</string>
     <string name="lyrics_sources_group">Izvori i prijevod</string>
-    <string name="lyrics_display_group">Prikaz</string>
-    <string name="hint_lyrics_home">Izvori, sinkronizacija, prijevod, prikaz</string>
     <string name="hint_player">Kvaliteta, pretapanje, mjerač spavanja, red</string>
     <string name="hint_content">Regija, eksplicitno, video pjesme</string>
     <string name="hint_lyrics">Izvori tekstova i automatski prijevod</string>
@@ -917,7 +856,6 @@
     <string name="mini_player_design_floating">Plutajući</string>
     <string name="enable_dynamic_theme_desc">Boji aplikaciju prema naslovnici pjesme koja svira</string>
     <string name="enable_swipe_thumbnail_desc">Povucite naslovnicu u mini reproduktoru za promjenu pjesme</string>
-    <string name="lyrics_click_change_desc">Dodirnite redak teksta za skok na taj trenutak</string>
     <string name="swipe_song_to_add_desc">Povucite pjesmu da biste je dodali u red</string>
     <string name="swipe_song_to_remove_desc">Povucite pjesmu da biste je uklonili iz reda</string>
     <string name="show_liked_playlist_desc">Prikaži automatsku playlistu Pjesme koje mi se sviđaju u zbirci</string>
@@ -931,18 +869,6 @@
     <string name="clear_all">Očisti</string>
     <string name="beta_updates">Primaj beta ažuriranja</string>
     <string name="beta_updates_desc">Isprobajte nove verzije prije svih ostalih. Beta verzije mogu imati greške; isključite ovo da biste čekali sljedeće stabilno ažuriranje.</string>
-    <string name="sync_lyrics_title">Uskladi tekst</string>
-    <string name="sync_lyrics_menu_desc">Dodirujte dok pjesma svira da biste odredili vrijeme svakog retka</string>
-    <string name="sync_lyrics_hint">Dodirnite kada svaki redak počne</string>
-    <string name="sync_lyrics_tap">Dodir</string>
-    <string name="sync_lyrics_restart">Počni ispočetka</string>
-    <string name="sync_lyrics_progress">%1$d od %2$d redaka</string>
-    <string name="sync_lyrics_done">Svaki redak ima svoje vrijeme. Spremite da biste ih zadržali.</string>
-    <string name="sync_lyrics_saved">Tekst je usklađen</string>
-    <string name="sync_lyrics_other_song">Pustite ovu pjesmu da biste uskladili njezin tekst</string>
-    <string name="sync_lyrics_leave">Izaći bez spremanja?</string>
-    <string name="sync_lyrics_leave_desc">Vremena koja ste dodirnuli bit će izgubljena.</string>
-    <string name="sync_lyrics_leave_confirm">Izađi</string>
     <string name="queue_selection">Odabrane pjesme</string>
     <string name="offline_mix">Spremljeno na ovom telefonu</string>
     <string name="offline_mix_empty">Nema veze, a na ovom telefonu još nema spremljenih pjesama. Preuzmite pjesme za slušanje bez interneta.</string>
@@ -1050,8 +976,6 @@
     <string name="whats_new_recognition_wave_desc">Pokazuje kada sluša i traži, uz savjete kada pjesma nije pronađena.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Preuzmite</annotation> pjesme za slušanje bez interneta</string>
     <string name="whats_new_core_downloads_desc">Dodirnite strelicu na pjesmi, albumu ili playlisti i svirat će bez veze.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Sinkronizirani tekstovi</annotation> svijetle riječ po riječ</string>
-    <string name="whats_new_core_lyrics_desc">S prijevodom i romanizacijom, iz izvora koje odaberete.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">Ekvilajzer s 10 pojaseva</annotation> i predlošcima</string>
     <string name="whats_new_core_equalizer_desc">Povucite svaki pojas, odaberite predložak ili uvezite AutoEQ profil za svoje slušalice.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Mjerač spavanja</annotation> zaustavlja glazbu umjesto vas</string>
@@ -1061,7 +985,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Vaša vlastita glazba</annotation> svira uz streaming</string>
     <string name="whats_new_core_local_music_desc">Glazbene datoteke na telefonu dijele istu zbirku, red i reproduktor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Izgled i dojam</annotation> preuređuje aplikaciju</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, reproduktor, mini reproduktor, tekst i Početna, uz pregled uživo.</string>
     <string name="whats_new_import_title">Prenesite playliste iz <annotation type="accent">bilo koje aplikacije</annotation></string>
     <string name="whats_new_import_desc">Zalijepite vezu iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ili Gaana. Blazify prepoznaje aplikaciju i pronalazi svaku pjesmu.</string>
     <string name="wrapped_msg_1_tease">Stvarno se nadam da nećete biti razočarani...</string>

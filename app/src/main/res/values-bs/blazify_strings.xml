@@ -9,7 +9,6 @@
     <string name="continuous">Kontinuirano</string>
     <string name="offline">Skinuto</string>
     <string name="sync_playlist">Sinhronizovana plejlista</string>
-    <string name="please_wait">Molimo vas sačekajte</string>
     <string name="select">Izaberi sve</string>
     <string name="similar_content">#Sličan #sadržaj</string>
     <plurals name="n_time">
@@ -25,7 +24,6 @@
     <string name="default_style">Podrazumevani stil</string>
     <string name="enable_swipe_thumbnail">Omogući promjenu pjesme prevlačenjem</string>
     <string name="swipe_song_to_add">Prevucite pjesmu ulijevo da biste je dodali u red čekanja ili udesno da biste je pustili sljedeću</string>
-    <string name="lyrics_click_change">Promijenite stihove klikom</string>
     <string name="slim_navbar">Sakrij oznake donje navigacijske trake</string>
     <string name="auto_playlists">Automatske plejliste</string>
     <string name="slim">Usko</string>
@@ -70,17 +68,7 @@
     <string name="cached_playlist">Keširano</string>
     <string name="sync_disabled">Sinhronizacoja onemogućena</string>
     <string name="allows_for_sync_witch_youtube">Napomena: Ovo omogućava sinhronizaciju s YouTube Music. Ovo se NE može kasnije promijeniti.</string>
-    <string name="generating_image">Generisanje slike</string>
     <string name="cancel">Otkaži</string>
-    <string name="share_lyrics">Podjeli stihove</string>
-    <string name="share_as_text">Podjeli kao tekst</string>
-    <string name="share_as_image">Podjeli kao sliku</string>
-    <string name="max_selection_limit">Maksimalna granica izbora</string>
-    <string name="share_selected">Dijeljenje odabrano</string>
-    <string name="customize_colors">Prilagodite boje</string>
-    <string name="text_color">Boja teksta</string>
-    <string name="secondary_text_color">Sekundarna boja teksta</string>
-    <string name="background_color">Boja pozadine</string>
     <string name="remove_from_cache">Ukloni iz keša</string>
     <string name="copy_link">Kopiraj vezu</string>
     <string name="like_all">Lajkuj sve</string>

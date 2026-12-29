@@ -12,7 +12,6 @@ import com.blazify.music.ui.utils.titleMarquee
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import com.blazify.music.ui.component.PlayerBottomButton
-import com.blazify.music.ui.component.BlazeLoader
 import androidx.activity.compose.BackHandler
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -29,13 +28,10 @@ import androidx.compose.animation.core.snap
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.expandVertically
-import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkVertically
-import androidx.compose.animation.slideInVertically
-import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -74,11 +70,9 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedIconButton
-import androidx.compose.material3.ProvideTextStyle
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderColors
 import androidx.compose.material3.Text
@@ -92,7 +86,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -133,12 +126,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.DialogProperties
 import androidx.core.view.WindowCompat
-import androidx.core.view.WindowInsetsCompat
-import androidx.core.view.WindowInsetsControllerCompat
 import androidx.datastore.preferences.core.edit
-import androidx.lifecycle.Lifecycle
-import androidx.lifecycle.LifecycleEventObserver
-import androidx.lifecycle.ProcessLifecycleOwner
 import androidx.media3.common.C
 import androidx.media3.common.Player
 import androidx.media3.common.Player.STATE_ENDED
@@ -152,11 +140,8 @@ import coil3.imageLoader
 import coil3.request.ImageRequest
 import coil3.request.allowHardware
 import coil3.toBitmap
-import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
-import com.blazify.music.constants.CropAlbumArtDefault
-import com.blazify.music.constants.CropAlbumArtKey
 import com.blazify.music.constants.DarkModeKey
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.border
@@ -169,13 +154,8 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Size
-import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.ui.unit.Dp
-import com.blazify.music.constants.HidePlayerThumbnailKey
 import com.blazify.music.constants.PlayerDesignKey
-import com.blazify.music.constants.HideStatusBarOnFullscreenKey
 import com.blazify.music.constants.KeepScreenOn
 import com.blazify.music.constants.PlayerBackgroundStyle
 import com.blazify.music.constants.PlayerBackgroundStyleKey
@@ -189,11 +169,8 @@ import com.blazify.music.constants.SleepTimerStopAfterCurrentSongKey
 import com.blazify.music.constants.SliderStyle
 import com.blazify.music.constants.SliderStyleKey
 import com.blazify.music.constants.SquigglySliderKey
-import com.blazify.music.constants.ThumbnailCornerRadius
-import com.blazify.music.db.entities.LyricsEntity
 import com.blazify.music.lyrics.LyricsUtils
-import com.blazify.music.lyrics.lyricsTextLooksSynced
-import com.blazify.music.extensions.metadata
+import com.blazify.music.lyrics.words
 import com.blazify.music.extensions.togglePlayPause
 import com.blazify.music.extensions.toggleRepeatMode
 import com.blazify.music.models.MediaMetadata
@@ -203,7 +180,6 @@ import com.blazify.music.ui.component.BottomSheetState
 import com.blazify.music.ui.component.CapsuleSeekBar
 import com.blazify.music.ui.component.LocalBottomSheetPageState
 import com.blazify.music.ui.component.LocalMenuState
-import com.blazify.music.ui.component.Lyrics
 import com.blazify.music.ui.component.LiveBadge
 import com.blazify.music.ui.component.PlayerSliderTrack
 import com.blazify.music.ui.component.ResizableIconButton
@@ -216,18 +192,14 @@ import com.blazify.music.ui.theme.BlazeThemeColor
 import com.blazify.music.ui.theme.PlayerColorExtractor
 import com.blazify.music.ui.theme.PlayerSliderColors
 import com.blazify.music.ui.utils.ShowMediaInfo
-import com.blazify.music.ui.utils.ShowOffsetDialog
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.makeTimeString
 import com.blazify.music.utils.rememberEnumPreference
 import com.blazify.music.utils.rememberPreference
 import com.blazify.music.utils.safeDataStoreEdit
-import dagger.hilt.android.EntryPointAccessors
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.isActive
-import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlin.math.max
 import com.blazify.music.ui.component.Icon as MIcon
@@ -246,14 +218,19 @@ fun BottomSheetPlayer(
 ) {
     val context = LocalContext.current
     val clipboardManager = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-    val menuState = LocalMenuState.current
     val copiedTitleStr = stringResource(R.string.copied_title)
     val copiedArtistStr = stringResource(R.string.copied_artist)
-    val bottomSheetPageState = LocalBottomSheetPageState.current
     val playerConnection = LocalPlayerConnection.current ?: return
 
+    // The song whose lyrics are open. The song itself and not a flag, so they stay that song's when
+    // the player moves on to the next one.
+    var lyricsSong by rememberSaveable {
+        mutableStateOf<MediaMetadata?>(null)
+    }
+
     // Back from the design gallery lands on the page it was opened from; bring the player back up.
-    // Opening it, the gallery appears at once under the player (no page slide), and once it has
+    // From the translation settings the lyrics they were opened from come back too.
+    // Opening the gallery, the gallery appears at once under the player (no page slide), and once it has
     // been drawn the player fades away over it and is put down without the slide: sliding the
     // player over the gallery redrew both on every frame and stuttered, and sliding it before the
     // gallery was there showed the page underneath.
@@ -263,6 +240,7 @@ fun BottomSheetPlayer(
     val latestState by rememberUpdatedState(state)
     LaunchedEffect(navController) {
         navController.currentBackStackEntryFlow.collectLatest { entry ->
+            entry.savedStateHandle.remove<MediaMetadata>(ReopenLyricsKey)?.let { lyricsSong = it }
             if (entry.savedStateHandle.remove<Boolean>(ReopenPlayerKey) == true) {
                 playerFade.snapTo(1f)
                 latestState.expandSoft()
@@ -282,36 +260,23 @@ fun BottomSheetPlayer(
         }
     }
 
-    val (hidePlayerThumbnail) = rememberPreference(HidePlayerThumbnailKey, false)
-    val (hideStatusBarOnFullscreen) = rememberPreference(HideStatusBarOnFullscreenKey, false)
-    val cropAlbumArt by rememberPreference(CropAlbumArtKey, CropAlbumArtDefault)
     val (playerDesignId) = rememberPreference(PlayerDesignKey, PlayerDesign.CLASSIC.id)
     val playerDesign = remember(playerDesignId) { PlayerDesign.fromId(playerDesignId) }
     // Sideways the screen is split in two, so the bottom buttons move into the right half
     // instead of running across the artwork.
     val isLandscape = LocalConfiguration.current.orientation == Configuration.ORIENTATION_LANDSCAPE
+    // The service looks the lyrics up as the song starts. Until there are words, or when there are
+    // none, the Lyrics button is pale in every design.
+    val currentLyrics by playerConnection.currentLyrics.collectAsStateWithLifecycle(initialValue = null)
+    val hasLyrics = remember(currentLyrics) { currentLyrics?.words() != null }
     // Height reserved at the bottom of the RING layout for its overlay: the button row, plus the
     // synced lines when the song has any. A song without lyrics gets only the row, and the rest of
     // the layout settles into the room instead of leaving a blank or a "no lyrics" note.
     val ringNavBottomInset = WindowInsets.systemBars.asPaddingValues().calculateBottomPadding()
-    val ringLyrics by playerConnection.currentLyrics.collectAsStateWithLifecycle(initialValue = null)
-    val ringHasLyrics =
-        remember(ringLyrics) {
-            val text = ringLyrics?.lyrics?.trim()
-            !text.isNullOrEmpty() && text != LyricsEntity.LYRICS_NOT_FOUND
-        }
     val ringBottomOverlayHeight by animateDpAsState(
-        targetValue = (if (ringHasLyrics) 208.dp else 96.dp) + ringNavBottomInset,
+        targetValue = (if (hasLyrics) 208.dp else 96.dp) + ringNavBottomInset,
         label = "ringBottomOverlayHeight",
     )
-
-    var showInlineLyrics by rememberSaveable {
-        mutableStateOf(false)
-    }
-
-    var isFullScreen by rememberSaveable {
-        mutableStateOf(false)
-    }
 
     val playerBackground by rememberEnumPreference(
         key = PlayerBackgroundStyleKey,
@@ -333,7 +298,7 @@ fun BottomSheetPlayer(
     val isKeepScreenOn by rememberPreference(KeepScreenOn, false)
     val keepScreenOn = isPlaying && isKeepScreenOn
 
-    DisposableEffect(playerBackground, state.isExpanded, useDarkTheme, keepScreenOn, isFullScreen, hideStatusBarOnFullscreen) {
+    DisposableEffect(playerBackground, state.isExpanded, useDarkTheme, keepScreenOn) {
         val window = (context as? android.app.Activity)?.window
         if (window != null && state.isExpanded) {
             val insetsController = WindowCompat.getInsetsController(window, window.decorView)
@@ -348,13 +313,6 @@ fun BottomSheetPlayer(
                 }
             }
 
-            if (isFullScreen && hideStatusBarOnFullscreen) {
-                insetsController.hide(WindowInsetsCompat.Type.statusBars())
-                insetsController.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
-            } else {
-                insetsController.show(WindowInsetsCompat.Type.statusBars())
-            }
-
             if (keepScreenOn && state.isExpanded) {
                 window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
             } else {
@@ -366,30 +324,15 @@ fun BottomSheetPlayer(
             if (window != null) {
                 val insetsController = WindowCompat.getInsetsController(window, window.decorView)
                 insetsController.isAppearanceLightStatusBars = !useDarkTheme
-                insetsController.show(WindowInsetsCompat.Type.statusBars())
                 window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
             }
         }
     }
 
-    // Back steps out one layer at a time: full screen first, then lyrics, and only then does the
-    // player collapse. While lyrics or full screen are open, the sheet's own collapse handler and
-    // the one below are switched off, so this doesn't depend on which handler registered last
-    // (that order differed between phones). The queue sheet adds its handler when the queue
-    // opens, so Back with the queue open keeps closing just the queue.
-    val playerHasInnerLayer = isFullScreen || showInlineLyrics
-    BackHandler(enabled = state.isExpanded && !playerHasInnerLayer) {
+    // The queue sheet adds its own handler when the queue opens, so Back with the queue open closes
+    // just the queue.
+    BackHandler(enabled = state.isExpanded) {
         state.collapseSoft()
-    }
-
-    if (state.isExpanded && playerHasInnerLayer) {
-        BackHandler {
-            if (isFullScreen) {
-                isFullScreen = false
-            } else {
-                showInlineLyrics = false
-            }
-        }
     }
 
     val onBackgroundColor =
@@ -644,6 +587,23 @@ fun BottomSheetPlayer(
         )
     }
 
+    lyricsSong?.let { song ->
+        LyricsDialog(
+            song = song,
+            onOpenTranslationSettings = {
+                // Marks the page under the player, where Back from the settings lands.
+                navController.currentBackStackEntry?.savedStateHandle?.let { page ->
+                    page[ReopenPlayerKey] = true
+                    page[ReopenLyricsKey] = song
+                }
+                lyricsSong = null
+                navController.navigate("settings/ai")
+                state.collapseSoft()
+            },
+            onDismiss = { lyricsSong = null },
+        )
+    }
+
     // Position update
     // Use isPlaying instead of playbackState to ensure continuous updates during playback
     val collapsed = state.isCollapsed
@@ -653,7 +613,7 @@ fun BottomSheetPlayer(
             // rather than after the rest of a half-second wait.
             if (sliderPosition == null) position = playerConnection.player.currentPosition
             while (isActive) {
-                // A tenth of a second while the player is open, for the seek bar and the lyrics.
+                // A tenth of a second while the player is open, for the seek bar and Ring's lyrics.
                 // Folded into the mini player, half a second: its ring moves less than a pixel a
                 // step either way, and each step repaints the whole screen behind it — at ten a
                 // second that was most of what keeping Blazify open while it played cost.
@@ -697,7 +657,11 @@ fun BottomSheetPlayer(
         previousMediaId = currentId
     }
 
-    val dismissedBound = QueuePeekHeight + WindowInsets.systemBars.asPaddingValues().calculateBottomPadding()
+    // Sideways the bottom buttons are not in the queue's strip, so it keeps to the free room under
+    // them. As tall as it is upright, it lay over their lower half and took the taps meant for them.
+    val dismissedBound =
+        (if (isLandscape) LandscapeBottomRoom else QueuePeekHeight) +
+            WindowInsets.systemBars.asPaddingValues().calculateBottomPadding()
 
     val queueSheetState =
         rememberBottomSheetState(
@@ -732,7 +696,6 @@ fun BottomSheetPlayer(
     BottomSheet(
         state = state,
         modifier = modifier.graphicsLayer { alpha = playerFade.value },
-        collapseOnBack = !playerHasInnerLayer,
         background = {
             Box(
                 modifier =
@@ -964,46 +927,6 @@ fun BottomSheetPlayer(
                         .fillMaxWidth()
                         .padding(horizontal = PlayerHorizontalPadding),
             ) {
-                AnimatedContent(
-                    targetState = showInlineLyrics,
-                    label = "ThumbnailAnimation",
-                ) { showLyrics ->
-                    if (showLyrics) {
-                        Row {
-                            if (hidePlayerThumbnail) {
-                                Box(
-                                    modifier =
-                                        Modifier
-                                            .size(56.dp)
-                                            .clip(RoundedCornerShape(ThumbnailCornerRadius))
-                                            .background(MaterialTheme.colorScheme.surfaceVariant),
-                                    contentAlignment = Alignment.Center,
-                                ) {
-                                    Icon(
-                                        painter = painterResource(R.drawable.small_icon),
-                                        contentDescription = null,
-                                        modifier =
-                                            Modifier
-                                                .size(32.dp)
-                                    )
-                                }
-                            } else {
-                                AsyncImage(
-                                    model = mediaMetadata.thumbnailUrl,
-                                    contentDescription = null,
-                                    contentScale = if (cropAlbumArt) ContentScale.Crop else ContentScale.Fit,
-                                    modifier =
-                                        Modifier
-                                            .size(56.dp)
-                                            .clip(RoundedCornerShape(ThumbnailCornerRadius)),
-                                )
-                            }
-                            Spacer(modifier = Modifier.width(12.dp))
-                        }
-                    } else {
-                        Spacer(modifier = Modifier.width(0.dp))
-                    }
-                }
                 Column(
                     modifier = Modifier.weight(1f),
                 ) {
@@ -1139,59 +1062,36 @@ fun BottomSheetPlayer(
 
                 Spacer(modifier = Modifier.width(12.dp))
 
-                AnimatedContent(targetState = showInlineLyrics, label = "ShareButton") { showLyrics ->
-                    if (showLyrics) {
-                        Box(
-                            modifier =
-                                Modifier
-                                    .size(40.dp)
-                                    .clip(RoundedCornerShape(24.dp))
-                                    .background(textButtonColor)
-                                    .clickable { isFullScreen = !isFullScreen },
-                        ) {
-                            Icon(
-                                painter = painterResource(R.drawable.fullscreen),
-                                contentDescription = null,
-                                tint = iconButtonColor,
-                                modifier =
-                                    Modifier
-                                        .align(Alignment.Center)
-                                        .size(24.dp),
-                            )
-                        }
-                    } else {
-                        // Blazify layout: favorite heart next to the title
-                        // For episodes, show saved state (inLibrary); for songs, show liked state
-                        val isEpisode = currentSong?.song?.isEpisode == true
-                        val isFavorite = if (isEpisode) currentSong?.song?.inLibrary != null else currentSong?.song?.liked == true
-                        Box(
-                            modifier =
-                                Modifier
-                                    .size(40.dp)
-                                    .clip(RoundedCornerShape(24.dp))
-                                    // A broadcast is not a song to keep: there is nothing of it
-                                    // to come back to later.
-                                    .clickable(enabled = !isLive) { playerConnection.toggleLike() },
-                        ) {
-                            Icon(
-                                painter =
-                                    painterResource(
-                                        if (isFavorite) R.drawable.favorite else R.drawable.favorite_border,
-                                    ),
-                                contentDescription = null,
-                                tint =
-                                    when {
-                                        isLive -> TextBackgroundColor.copy(alpha = 0.3f)
-                                        isFavorite -> MaterialTheme.colorScheme.error
-                                        else -> TextBackgroundColor
-                                    },
-                                modifier =
-                                    Modifier
-                                        .align(Alignment.Center)
-                                        .size(26.dp),
-                            )
-                        }
-                    }
+                // Blazify layout: favorite heart next to the title
+                // For episodes, show saved state (inLibrary); for songs, show liked state
+                val isEpisode = currentSong?.song?.isEpisode == true
+                val isFavorite = if (isEpisode) currentSong?.song?.inLibrary != null else currentSong?.song?.liked == true
+                Box(
+                    modifier =
+                        Modifier
+                            .size(40.dp)
+                            .clip(RoundedCornerShape(24.dp))
+                            // A broadcast is not a song to keep: there is nothing of it
+                            // to come back to later.
+                            .clickable(enabled = !isLive) { playerConnection.toggleLike() },
+                ) {
+                    Icon(
+                        painter =
+                            painterResource(
+                                if (isFavorite) R.drawable.favorite else R.drawable.favorite_border,
+                            ),
+                        contentDescription = null,
+                        tint =
+                            when {
+                                isLive -> TextBackgroundColor.copy(alpha = 0.3f)
+                                isFavorite -> MaterialTheme.colorScheme.error
+                                else -> TextBackgroundColor
+                            },
+                        modifier =
+                            Modifier
+                                .align(Alignment.Center)
+                                .size(26.dp),
+                    )
                 }
 
                 Spacer(modifier = Modifier.size(12.dp))
@@ -1203,66 +1103,25 @@ fun BottomSheetPlayer(
 
                 Spacer(modifier = Modifier.size(12.dp))
 
-                AnimatedContent(targetState = showInlineLyrics, label = "LikeButton") { showLyrics ->
-                    if (showLyrics) {
-                        val currentLyrics by playerConnection.currentLyrics.collectAsStateWithLifecycle(initialValue = null)
-                        Box(
-                            modifier =
-                                Modifier
-                                    .size(40.dp)
-                                    .clip(RoundedCornerShape(24.dp))
-                                    .background(textButtonColor)
-                                    .clickable {
-                                        menuState.show {
-                                            com.blazify.music.ui.menu.LyricsMenu(
-                                                lyricsProvider = { currentLyrics },
-                                                songProvider = { currentSong?.song },
-                                                mediaMetadataProvider = { mediaMetadata },
-                                                onDismiss = menuState::dismiss,
-                                                onShowOffsetDialog = {
-                                                    bottomSheetPageState.show {
-                                                        ShowOffsetDialog(
-                                                            songProvider = { currentSong?.song },
-                                                        )
-                                                    }
-                                                },
-                                            )
-                                        }
-                                    },
-                        ) {
-                            Icon(
-                                painter = painterResource(R.drawable.more_horiz),
-                                contentDescription = null,
-                                tint = iconButtonColor,
-                                modifier =
-                                    Modifier
-                                        .align(Alignment.Center)
-                                        .size(24.dp),
-                            )
-                        }
-                    } else {
-                        PlayerMoreMenuButton(
-                            mediaMetadata = mediaMetadata,
-                            state = state,
-                            textButtonColor = textButtonColor,
-                            iconButtonColor = iconButtonColor,
-                        )
-                    }
-                }
+                PlayerMoreMenuButton(
+                    mediaMetadata = mediaMetadata,
+                    state = state,
+                    textButtonColor = textButtonColor,
+                    iconButtonColor = iconButtonColor,
+                )
             }
 
             Spacer(Modifier.height(24.dp))
 
             // Sideways, the ring, the turntable and the tape sit in the other half of the
             // screen and carry the progress themselves (the ring with the times as well), so
-            // the bar and the times here would say it twice. Drawn only when that half is
-            // showing lyrics instead.
+            // the bar and the times here would say it twice.
             val artCarriesProgress =
-                isLandscape && !showInlineLyrics &&
+                isLandscape &&
                     playerDesign in setOf(PlayerDesign.RING, PlayerDesign.RECORD, PlayerDesign.CASSETTE)
 
             // The radio's dial is its seek bar, so the bar goes; the times stay, under the title.
-            val dialCarriesBar = playerDesign == PlayerDesign.RADIO && !showInlineLyrics
+            val dialCarriesBar = playerDesign == PlayerDesign.RADIO
 
             if (!artCarriesProgress && !dialCarriesBar) {
                 playerSeekBar(
@@ -1314,123 +1173,115 @@ fun BottomSheetPlayer(
 
             Spacer(Modifier.height(24.dp))
 
-            AnimatedVisibility(
-                visible = !isFullScreen,
-                enter = slideInVertically(initialOffsetY = { it }) + fadeIn(),
-                exit = shrinkVertically(shrinkTowards = Alignment.Top) + slideOutVertically(targetOffsetY = { it }) + fadeOut(),
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = PlayerHorizontalPadding),
             ) {
-                Column {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
+                Box(modifier = Modifier.weight(1f)) {
+                    // Blazify layout: shuffle on the far left, accent-tinted when on
+                    val shuffleModeEnabled by playerConnection.shuffleModeEnabled.collectAsStateWithLifecycle()
+                    ResizableIconButton(
+                        icon = R.drawable.shuffle,
+                        color = if (shuffleModeEnabled) BlazeThemeColor else TextBackgroundColor,
                         modifier =
                             Modifier
-                                .fillMaxWidth()
-                                .padding(horizontal = PlayerHorizontalPadding),
-                    ) {
-                        Box(modifier = Modifier.weight(1f)) {
-                            // Blazify layout: shuffle on the far left, accent-tinted when on
-                            val shuffleModeEnabled by playerConnection.shuffleModeEnabled.collectAsStateWithLifecycle()
-                            ResizableIconButton(
-                                icon = R.drawable.shuffle,
-                                color = if (shuffleModeEnabled) BlazeThemeColor else TextBackgroundColor,
-                                modifier =
-                                    Modifier
-                                        .size(32.dp)
-                                        .padding(4.dp)
-                                        .align(Alignment.Center),
-                                onClick = {
-                                    playerConnection.player.shuffleModeEnabled = !shuffleModeEnabled
+                                .size(32.dp)
+                                .padding(4.dp)
+                                .align(Alignment.Center),
+                        onClick = {
+                            playerConnection.player.shuffleModeEnabled = !shuffleModeEnabled
+                        },
+                    )
+                }
+
+                Box(modifier = Modifier.weight(1f)) {
+                    ResizableIconButton(
+                        icon = R.drawable.skip_previous,
+                        enabled = canSkipPrevious,
+                        color = TextBackgroundColor,
+                        modifier =
+                            Modifier
+                                .size(32.dp)
+                                .align(Alignment.Center),
+                        onClick = playerConnection::seekToPrevious,
+                    )
+                }
+
+                Spacer(Modifier.width(8.dp))
+
+                Box(
+                    modifier =
+                        Modifier
+                            .size(72.dp)
+                            .clip(RoundedCornerShape(playPauseRoundness))
+                            .background(playButtonColor)
+                            .clickable {
+                                if (playbackState == STATE_ENDED) {
+                                    playerConnection.player.seekTo(0, 0)
+                                    playerConnection.player.playWhenReady = true
+                                } else {
+                                    playerConnection.player.togglePlayPause()
+                                }
+                            }
+                            .focusRequester(focusRequester),
+                ) {
+                    Image(
+                        painter =
+                            painterResource(
+                                if (playbackState == STATE_ENDED) {
+                                    R.drawable.replay
+                                } else if (isPlaying) {
+                                    R.drawable.pause
+                                } else {
+                                    R.drawable.play
                                 },
-                            )
-                        }
+                            ),
+                        contentDescription = null,
+                        colorFilter = ColorFilter.tint(playIconColor),
+                        modifier =
+                            Modifier
+                                .align(Alignment.Center)
+                                .size(36.dp),
+                    )
+                }
 
-                        Box(modifier = Modifier.weight(1f)) {
-                            ResizableIconButton(
-                                icon = R.drawable.skip_previous,
-                                enabled = canSkipPrevious,
-                                color = TextBackgroundColor,
-                                modifier =
-                                    Modifier
-                                        .size(32.dp)
-                                        .align(Alignment.Center),
-                                onClick = playerConnection::seekToPrevious,
-                            )
-                        }
+                Spacer(Modifier.width(8.dp))
 
-                        Spacer(Modifier.width(8.dp))
+                Box(modifier = Modifier.weight(1f)) {
+                    ResizableIconButton(
+                        icon = R.drawable.skip_next,
+                        enabled = canSkipNext,
+                        color = TextBackgroundColor,
+                        modifier =
+                            Modifier
+                                .size(32.dp)
+                                .align(Alignment.Center),
+                        onClick = playerConnection::seekToNext,
+                    )
+                }
 
-                        Box(
-                            modifier =
-                                Modifier
-                                    .size(72.dp)
-                                    .clip(RoundedCornerShape(playPauseRoundness))
-                                    .background(playButtonColor)
-                                    .clickable {
-                                        if (playbackState == STATE_ENDED) {
-                                            playerConnection.player.seekTo(0, 0)
-                                            playerConnection.player.playWhenReady = true
-                                        } else {
-                                            playerConnection.player.togglePlayPause()
-                                        }
-                                    }
-                                    .focusRequester(focusRequester),
-                        ) {
-                            Image(
-                                painter =
-                                    painterResource(
-                                        if (playbackState == STATE_ENDED) {
-                                            R.drawable.replay
-                                        } else if (isPlaying) {
-                                            R.drawable.pause
-                                        } else {
-                                            R.drawable.play
-                                        },
-                                    ),
-                                contentDescription = null,
-                                colorFilter = ColorFilter.tint(playIconColor),
-                                modifier =
-                                    Modifier
-                                        .align(Alignment.Center)
-                                        .size(36.dp),
-                            )
-                        }
-
-                        Spacer(Modifier.width(8.dp))
-
-                        Box(modifier = Modifier.weight(1f)) {
-                            ResizableIconButton(
-                                icon = R.drawable.skip_next,
-                                enabled = canSkipNext,
-                                color = TextBackgroundColor,
-                                modifier =
-                                    Modifier
-                                        .size(32.dp)
-                                        .align(Alignment.Center),
-                                onClick = playerConnection::seekToNext,
-                            )
-                        }
-
-                        Box(modifier = Modifier.weight(1f)) {
-                            // Blazify layout: repeat on the far right, accent-tinted when active
-                            ResizableIconButton(
-                                icon =
-                                    when (repeatMode) {
-                                        Player.REPEAT_MODE_OFF, Player.REPEAT_MODE_ALL -> R.drawable.repeat
-                                        Player.REPEAT_MODE_ONE -> R.drawable.repeat_one
-                                        else -> throw IllegalStateException()
-                                    },
-                                color = if (repeatMode != Player.REPEAT_MODE_OFF) BlazeThemeColor else TextBackgroundColor,
-                                modifier =
-                                    Modifier
-                                        .size(32.dp)
-                                        .padding(4.dp)
-                                        .align(Alignment.Center),
-                                onClick = {
-                                    playerConnection.player.toggleRepeatMode()
-                                },
-                            )
-                        }
-                    }
+                Box(modifier = Modifier.weight(1f)) {
+                    // Blazify layout: repeat on the far right, accent-tinted when active
+                    ResizableIconButton(
+                        icon =
+                            when (repeatMode) {
+                                Player.REPEAT_MODE_OFF, Player.REPEAT_MODE_ALL -> R.drawable.repeat
+                                Player.REPEAT_MODE_ONE -> R.drawable.repeat_one
+                                else -> throw IllegalStateException()
+                            },
+                        color = if (repeatMode != Player.REPEAT_MODE_OFF) BlazeThemeColor else TextBackgroundColor,
+                        modifier =
+                            Modifier
+                                .size(32.dp)
+                                .padding(4.dp)
+                                .align(Alignment.Center),
+                        onClick = {
+                            playerConnection.player.toggleRepeatMode()
+                        },
+                    )
                 }
             }
         }
@@ -1442,8 +1293,6 @@ fun BottomSheetPlayer(
                     queueSheetState = queueSheetState,
                     playerDesign = playerDesign,
                     mediaMetadata = mediaMetadata,
-                    showInlineLyrics = showInlineLyrics,
-                    isFullScreen = isFullScreen,
                     isLive = isLive,
                     isRtlLayout = isRtlLayout,
                     isPlaying = isPlaying,
@@ -1460,20 +1309,15 @@ fun BottomSheetPlayer(
                     onRadioScrub = if (radioCanSeek) radioScrub else null,
                     onRadioSeek = if (radioCanSeek) radioSeek else null,
                     onRadioPlayPause = radioPlayPause,
-                    onShowLyrics = { showInlineLyrics = true },
-                    onToggleLyrics = { showInlineLyrics = !showInlineLyrics },
+                    hasLyrics = hasLyrics,
+                    onShowLyrics = { lyricsSong = mediaMetadata },
                     onSleepTimer = { showSleepTimerDialog = true },
                     controlsContent = controlsContent,
                 )
             }
             else -> {
-                val bottomPadding by animateDpAsState(
-                    targetValue = if (isFullScreen) 0.dp else queueSheetState.collapsedBound,
-                    label = "bottomPadding",
-                )
-                // Cassette's title, progress and transport. Used on its front page and, so that the
-                // controls do not turn into another design's, on its lyrics page too.
-                val cassetteLyrics by playerConnection.currentLyrics.collectAsStateWithLifecycle(initialValue = null)
+                val bottomPadding = queueSheetState.collapsedBound
+                // Cassette's title, progress and transport.
                 val cassetteControls: @Composable () -> Unit = {
                     // Title / artist on the left, with the like, theme and menu keys beside
                     // them — the same arrangement as the other designs, in this one's style.
@@ -1488,21 +1332,6 @@ fun BottomSheetPlayer(
                         verticalAlignment = Alignment.CenterVertically,
                         modifier = Modifier.fillMaxWidth().padding(horizontal = PlayerHorizontalPadding),
                     ) {
-                        if (showInlineLyrics) {
-                            // The tape is out of sight on the lyrics page, so the artwork sits in
-                            // front of the title, small, as on the other designs' lyrics pages.
-                            AsyncImage(
-                                model = mediaMetadata?.thumbnailUrl,
-                                contentDescription = null,
-                                contentScale = ContentScale.Crop,
-                                modifier = Modifier
-                                    .size(56.dp)
-                                    .shadow(6.dp, RoundedCornerShape(12.dp))
-                                    .clip(RoundedCornerShape(12.dp))
-                                    .background(RetroCream),
-                            )
-                            Spacer(Modifier.width(12.dp))
-                        }
                         Column(modifier = Modifier.weight(1f).padding(end = 8.dp)) {
                             ScrollsFor(mediaMetadata?.title.orEmpty()) {
                                                             Text(
@@ -1529,23 +1358,6 @@ fun BottomSheetPlayer(
                                 isFavorite = cassetteIsFavorite,
                                 isLive = isLive,
                                 onToggleLike = { playerConnection.toggleLike() },
-                                lyricsPage = showInlineLyrics,
-                                onToggleFullScreen = { isFullScreen = !isFullScreen },
-                                onLyricsMenu = {
-                                    menuState.show {
-                                        com.blazify.music.ui.menu.LyricsMenu(
-                                            lyricsProvider = { cassetteLyrics },
-                                            songProvider = { currentSong?.song },
-                                            mediaMetadataProvider = { it },
-                                            onDismiss = menuState::dismiss,
-                                            onShowOffsetDialog = {
-                                                bottomSheetPageState.show {
-                                                    ShowOffsetDialog(songProvider = { currentSong?.song })
-                                                }
-                                            },
-                                        )
-                                    }
-                                },
                             )
                         }
                     }
@@ -1565,17 +1377,10 @@ fun BottomSheetPlayer(
                         modifier = Modifier.fillMaxWidth().padding(horizontal = PlayerHorizontalPadding),
                     )
 
-                    // Chunky 3D retro transport. Full-screen lyrics keep only the lines and what
-                    // is above them, down to the progress card, as on the other designs.
+                    // Chunky 3D retro transport.
                     val cassetteShuffle by playerConnection.shuffleModeEnabled.collectAsStateWithLifecycle()
-                    AnimatedVisibility(
-                        visible = !(showInlineLyrics && isFullScreen),
-                        enter = slideInVertically(initialOffsetY = { it }) + fadeIn(),
-                        exit = shrinkVertically(shrinkTowards = Alignment.Top) + slideOutVertically(targetOffsetY = { it }) + fadeOut(),
-                    ) {
-                        Column {
-                            Spacer(Modifier.height(CassetteSectionGap))
-                            RetroTransportRow(
+                    Spacer(Modifier.height(CassetteSectionGap))
+                    RetroTransportRow(
                         isPlaying = isPlaying,
                         shuffleOn = cassetteShuffle,
                         repeatMode = repeatMode,
@@ -1590,10 +1395,8 @@ fun BottomSheetPlayer(
                         onToggleRepeat = { playerConnection.player.toggleRepeatMode() },
                         modifier = Modifier.fillMaxWidth().padding(horizontal = PlayerHorizontalPadding),
                     )
-                        }
-                    }
                 }
-                if (playerDesign == PlayerDesign.FULL_ART && !showInlineLyrics) {
+                if (playerDesign == PlayerDesign.FULL_ART) {
                     FullArtPortrait(
                         mediaMetadata = mediaMetadata,
                         playerConnection = playerConnection,
@@ -1603,7 +1406,7 @@ fun BottomSheetPlayer(
                         bottomPadding = bottomPadding,
                         controlsContent = controlsContent,
                     )
-                } else if (playerDesign == PlayerDesign.RING && !showInlineLyrics) {
+                } else if (playerDesign == PlayerDesign.RING) {
                     val ringShuffle by playerConnection.shuffleModeEnabled.collectAsStateWithLifecycle()
                     val ringQueueTitle by playerConnection.queueTitle.collectAsStateWithLifecycle()
                     val ringIsEpisode = currentSong?.song?.isEpisode == true
@@ -1636,7 +1439,6 @@ fun BottomSheetPlayer(
                         onPrevious = { playerConnection.seekToPrevious() },
                         onToggleRepeat = { playerConnection.player.toggleRepeatMode() },
                         onToggleLike = { playerConnection.toggleLike() },
-                        onShowLyrics = { showInlineLyrics = true },
                         titleActions = {
                             // Theme and the song menu sit beside the title, as on the other designs.
                             Spacer(Modifier.size(12.dp))
@@ -1664,7 +1466,7 @@ fun BottomSheetPlayer(
                             Modifier
                                 .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Horizontal)),
                     )
-                } else if (playerDesign == PlayerDesign.RECORD && !showInlineLyrics) {
+                } else if (playerDesign == PlayerDesign.RECORD) {
                     // RECORD: spinning vinyl + tonearm as the artwork; classic controls below.
                     val recordQueueTitle by playerConnection.queueTitle.collectAsStateWithLifecycle()
                     Column(
@@ -1733,7 +1535,7 @@ fun BottomSheetPlayer(
 
                         Spacer(Modifier.height(30.dp))
                     }
-                } else if (playerDesign == PlayerDesign.CASSETTE && !showInlineLyrics) {
+                } else if (playerDesign == PlayerDesign.CASSETTE) {
                     // CASSETTE: retro 3D tape as the artwork; classic controls below.
                     val cassetteQueueTitle by playerConnection.queueTitle.collectAsStateWithLifecycle()
                     Column(
@@ -1801,7 +1603,7 @@ fun BottomSheetPlayer(
                         // as above it.
                         Spacer(Modifier.height(CassetteSpacerUnderTransport))
                     }
-                } else if (playerDesign == PlayerDesign.RADIO && !showInlineLyrics) {
+                } else if (playerDesign == PlayerDesign.RADIO) {
                     // RADIO: a tabletop radio as the artwork, its dial the seek bar; classic controls below.
                     val radioQueueTitle by playerConnection.queueTitle.collectAsStateWithLifecycle()
                     Column(
@@ -1884,85 +1686,48 @@ fun BottomSheetPlayer(
                             val currentSliderPosition by rememberUpdatedState(sliderPosition)
                             val sliderPositionProvider = remember { { currentSliderPosition } }
                             val isExpandedProvider = remember(state) { { state.isExpanded } }
-                            AnimatedContent(
-                                targetState = showInlineLyrics,
-                                label = "Lyrics",
-                                transitionSpec = { fadeIn() togetherWith fadeOut() },
-                            ) { showLyrics ->
-                                if (showLyrics) {
-                                    InlineLyricsView(
-                                        mediaMetadata = mediaMetadata,
-                                        showLyrics = showLyrics,
-                                        positionProvider = { position },
-                                        isFullScreen = isFullScreen,
-                                    )
-                                } else {
-                                    Thumbnail(
-                                        sliderPositionProvider = sliderPositionProvider,
-                                        modifier = Modifier.nestedScroll(state.preUpPostDownNestedScrollConnection),
-                                        isPlayerExpanded = isExpandedProvider,
-                                    )
-                                }
-                            }
+                            Thumbnail(
+                                sliderPositionProvider = sliderPositionProvider,
+                                modifier = Modifier.nestedScroll(state.preUpPostDownNestedScrollConnection),
+                                isPlayerExpanded = isExpandedProvider,
+                            )
                         }
 
-                        if (playerDesign == PlayerDesign.CASSETTE) {
-                            cassetteControls()
-                            // Leaves room for the retro bottom row, as on the front page; full screen
-                            // has no row below.
-                            Spacer(Modifier.height(if (isFullScreen) 24.dp else CassetteSpacerUnderTransport))
-                        } else {
-                            mediaMetadata?.let {
-                                controlsContent(it)
-                            }
-
-                            Spacer(Modifier.height(30.dp))
+                        mediaMetadata?.let {
+                            controlsContent(it)
                         }
+
+                        Spacer(Modifier.height(30.dp))
                     }
                 }
             }
         }
 
-        AnimatedVisibility(
-            visible = !isFullScreen,
-            enter = slideInVertically(initialOffsetY = { it }) + fadeIn(),
-            exit = shrinkVertically(shrinkTowards = Alignment.Top) + slideOutVertically(targetOffsetY = { it }) + fadeOut(),
-        ) {
-            Queue(
-                state = queueSheetState,
-                playerBottomSheetState = state,
-                background =
-                    if (useBlackBackground) {
-                        Color.Black
-                    } else {
-                        MaterialTheme.colorScheme.surfaceContainer
-                    },
-                onBackgroundColor = onBackgroundColor,
-                TextBackgroundColor = TextBackgroundColor,
-                pureBlack = pureBlack,
-                showInlineLyrics = showInlineLyrics,
-                onToggleLyrics = {
-                    showInlineLyrics = !showInlineLyrics
+        Queue(
+            state = queueSheetState,
+            playerBottomSheetState = state,
+            background =
+                if (useBlackBackground) {
+                    Color.Black
+                } else {
+                    MaterialTheme.colorScheme.surfaceContainer
                 },
-                // Hide the collapsed queue peek on the RING front player (its lyrics card
-                // owns the bottom) and on CASSETTE (its retro bottom row replaces it).
-                // The full lyrics page keeps the peek as usual.
-                showCollapsedContent = !isLandscape && !(
-                    (playerDesign == PlayerDesign.RING && !showInlineLyrics) ||
-                        playerDesign == PlayerDesign.CASSETTE
-                ),
-            )
-        }
-
+            onBackgroundColor = onBackgroundColor,
+            TextBackgroundColor = TextBackgroundColor,
+            pureBlack = pureBlack,
+            hasLyrics = hasLyrics,
+            onShowLyrics = { lyricsSong = mediaMetadata },
+            // Hide the collapsed queue peek on RING (its lyrics card owns the bottom) and on
+            // CASSETTE (its retro bottom row replaces it).
+            showCollapsedContent = !isLandscape && playerDesign != PlayerDesign.RING && playerDesign != PlayerDesign.CASSETTE,
+        )
 
         // RING design: bottom overlay, drawn over the queue peek: the synced lines, fading in from
         // above and out below, then the standard button row at the very bottom, where the other
         // designs keep it. Fades out as the queue is dragged open so it doesn't cover the queue.
-        if (playerDesign == PlayerDesign.RING && !isFullScreen && !showInlineLyrics && !isLandscape &&
+        if (playerDesign == PlayerDesign.RING && !isLandscape &&
             queueSheetState.progress < 0.999f
         ) {
-            val overlayLyrics by playerConnection.currentLyrics.collectAsStateWithLifecycle(initialValue = null)
-            FetchMissingLyrics(mediaMetadata, overlayLyrics)
             Column(
                 modifier =
                     Modifier
@@ -1981,16 +1746,15 @@ fun BottomSheetPlayer(
                 horizontalAlignment = Alignment.Start,
             ) {
                 AnimatedVisibility(
-                    visible = ringHasLyrics,
+                    visible = hasLyrics,
                     enter = fadeIn() + expandVertically(expandFrom = Alignment.Bottom),
                     exit = fadeOut() + shrinkVertically(shrinkTowards = Alignment.Bottom),
                 ) {
                     RingLyricsCard(
-                        lyricsText = overlayLyrics?.lyrics,
-                        isLoading = overlayLyrics == null,
+                        lyricsText = currentLyrics?.lyrics?.takeIf { hasLyrics },
                         position = sliderPosition ?: position,
                         textColor = TextBackgroundColor,
-                        onClick = { showInlineLyrics = true },
+                        onClick = { lyricsSong = mediaMetadata },
                     )
                 }
                 // The same three controls as every other design, in the same place at the very bottom.
@@ -2033,7 +1797,8 @@ fun BottomSheetPlayer(
                         tint = TextBackgroundColor,
                         activeTint = BlazeThemeColor,
                         modifier = Modifier.weight(1f),
-                        onClick = { showInlineLyrics = true },
+                        enabled = hasLyrics,
+                        onClick = { lyricsSong = mediaMetadata },
                     )
                 }
             }
@@ -2043,16 +1808,16 @@ fun BottomSheetPlayer(
         // hidden queue peek still takes up (78dp above the navigation bar). The queue sheet
         // keeps handling taps and drags there, so the row is drawn over it, the same way as
         // RING's overlay, and fades out as the queue is dragged open.
-        if (playerDesign == PlayerDesign.CASSETTE && !isFullScreen && !isLandscape &&
+        if (playerDesign == PlayerDesign.CASSETTE && !isLandscape &&
             queueSheetState.progress < 0.999f
         ) {
             mediaMetadata?.let { meta ->
                 RetroBottomRow(
-                    lyricsOpen = showInlineLyrics,
                     sleepTimerEnabled = sleepTimerEnabled,
                     sleepTimerTimeLeft = sleepTimerTimeLeft,
                     accent = MaterialTheme.colorScheme.primary,
-                    onLyrics = { showInlineLyrics = !showInlineLyrics },
+                    hasLyrics = hasLyrics,
+                    onLyrics = { lyricsSong = meta },
                     onQueue = { queueSheetState.expandSoft() },
                     onSleep = { showSleepTimerDialog = true },
                     modifier =
@@ -2073,193 +1838,12 @@ fun BottomSheetPlayer(
     }
 }
 
-@OptIn(ExperimentalMaterial3ExpressiveApi::class)
-/**
- * Looks up the playing song's lyrics when there are none stored yet.
- *
- * Only the lyrics page used to do this, so anything else that shows lyrics — the Ring card —
- * waited on a row that nobody was fetching and showed its loading bars for as long as the song
- * played, whenever the song had not been through a track change first (after a restart, say).
- */
-@Composable
-private fun FetchMissingLyrics(
-    mediaMetadata: MediaMetadata?,
-    currentLyrics: LyricsEntity?,
-) {
-    val playerConnection = LocalPlayerConnection.current ?: return
-    val context = LocalContext.current
-    val database = LocalDatabase.current
-    val coroutineScope = rememberCoroutineScope()
-
-    LaunchedEffect(mediaMetadata?.id, currentLyrics) {
-        if (mediaMetadata != null && currentLyrics == null) {
-            // Tiny debounce only (rapid skips); the old 500ms delay made lyrics feel slow.
-            delay(100)
-            // Resolve a usable duration first — fetching with an unknown duration lets
-            // the fuzzy providers cache WRONG lyrics. Fall back to the player's duration;
-            // if neither is known yet, skip (the service preload will fetch once known).
-            val resolvedDuration =
-                if (mediaMetadata.duration > 0) {
-                    mediaMetadata.duration
-                } else {
-                    val playerMs = playerConnection.player.duration
-                    if (playerMs != C.TIME_UNSET && playerMs > 0) (playerMs / 1000).toInt() else -1
-                }
-            if (resolvedDuration <= 0) return@LaunchedEffect
-            val resolvedMetadata = mediaMetadata.copy(duration = resolvedDuration)
-            coroutineScope.launch(Dispatchers.IO) {
-                try {
-                    val entryPoint =
-                        EntryPointAccessors.fromApplication(
-                            context.applicationContext,
-                            com.blazify.music.di.LyricsHelperEntryPoint::class.java,
-                        )
-                    val lyricsHelper = entryPoint.lyricsHelper()
-                    val fetchedLyricsWithProvider = lyricsHelper.getLyrics(resolvedMetadata)
-                    database.query {
-                        upsert(LyricsEntity(resolvedMetadata.id, fetchedLyricsWithProvider.lyrics, fetchedLyricsWithProvider.provider))
-                    }
-                } catch (e: Exception) {
-                    // Handle error
-                }
-            }
-        }
-    }
-
-}
-
-@Composable
-fun InlineLyricsView(
-    mediaMetadata: MediaMetadata?,
-    showLyrics: Boolean,
-    positionProvider: () -> Long,
-    isFullScreen: Boolean = false,
-) {
-    val playerConnection = LocalPlayerConnection.current ?: return
-    val currentLyrics by playerConnection.currentLyrics.collectAsStateWithLifecycle(initialValue = null)
-    val queueWindows by playerConnection.queueWindows.collectAsStateWithLifecycle(initialValue = emptyList())
-    val currentWindowIndex by playerConnection.currentWindowIndex.collectAsStateWithLifecycle(initialValue = -1)
-    val lyrics = remember(currentLyrics) { currentLyrics?.lyrics?.trim() }
-    val context = LocalContext.current
-    val database = LocalDatabase.current
-
-    var appInForeground by remember {
-        mutableStateOf(
-            ProcessLifecycleOwner.get().lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED),
-        )
-    }
-    DisposableEffect(Unit) {
-        val lifecycle = ProcessLifecycleOwner.get().lifecycle
-        val observer =
-            LifecycleEventObserver { _, _ ->
-                appInForeground = lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)
-            }
-        lifecycle.addObserver(observer)
-        onDispose { lifecycle.removeObserver(observer) }
-    }
-
-    val nextMetadata =
-        remember(queueWindows, currentWindowIndex) {
-            if (currentWindowIndex >= 0 && currentWindowIndex + 1 < queueWindows.size) {
-                queueWindows[currentWindowIndex + 1].mediaItem.metadata
-            } else {
-                null
-            }
-        }
-
-    FetchMissingLyrics(mediaMetadata, currentLyrics)
-
-    // Prefetch lyrics for the next queue item only while the lyrics pane is visible, the app is in the
-    // foreground, and the current track's lyrics row has finished loading (avoids competing with the
-    // active fetch).
-    LaunchedEffect(
-        nextMetadata?.id,
-        showLyrics,
-        appInForeground,
-        mediaMetadata?.id,
-        currentLyrics,
-    ) {
-        if (!showLyrics || !appInForeground || nextMetadata == null) return@LaunchedEffect
-        val loadedForCurrent =
-            currentLyrics?.let { lyrics ->
-                mediaMetadata == null || lyrics.id == mediaMetadata.id
-            } == true
-        if (mediaMetadata != null && !loadedForCurrent) return@LaunchedEffect
-        val nextId = nextMetadata.id
-        delay(400)
-        if (!showLyrics || !appInForeground || !isActive) return@LaunchedEffect
-        withContext(Dispatchers.IO) {
-            try {
-                val existing = database.lyrics(nextId).first()
-                if (existing != null) return@withContext
-                // Never prefetch without a known duration — fuzzy providers would
-                // cache wrong lyrics permanently.
-                if (nextMetadata.duration <= 0) return@withContext
-                val entryPoint =
-                    EntryPointAccessors.fromApplication(
-                        context.applicationContext,
-                        com.blazify.music.di.LyricsHelperEntryPoint::class.java,
-                    )
-                val lyricsHelper = entryPoint.lyricsHelper()
-                val fetched = lyricsHelper.getLyrics(nextMetadata)
-                database.query {
-                    upsert(LyricsEntity(nextId, fetched.lyrics, fetched.provider))
-                }
-            } catch (_: Exception) {
-            }
-        }
-    }
-
-    Box(
-        modifier =
-            Modifier
-                .fillMaxSize()
-                .clip(RoundedCornerShape(12.dp)),
-        contentAlignment = Alignment.Center,
-    ) {
-        when {
-            lyrics == null -> {
-                BlazeLoader()
-            }
-
-            lyrics == LyricsEntity.LYRICS_NOT_FOUND -> {
-                Text(
-                    text = stringResource(R.string.lyrics_not_found),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f),
-                    textAlign = TextAlign.Center,
-                )
-            }
-
-            else -> {
-                val lyricsContent: @Composable () -> Unit = {
-                    Lyrics(
-                        sliderPositionProvider = positionProvider,
-                        modifier = Modifier.padding(horizontal = 24.dp),
-                        showLyrics = showLyrics,
-                        isFullScreen = isFullScreen,
-                    )
-                }
-                ProvideTextStyle(
-                    value =
-                        MaterialTheme.typography.bodyMedium.copy(
-                            fontSize = 14.sp,
-                            textAlign = TextAlign.Center,
-                        ),
-                ) {
-                    lyricsContent()
-                }
-            }
-        }
-    }
-}
-
 /**
  * RING design — a distinct full-player layout (see the "Remedy Vibe" reference):
  * top bar (minimize · "Now Playing" · theme), circular art wrapped by a seekable
  * progress ring, a queue+favourite row, an image-style progress bar with times,
  * transport, a left-aligned sleep-timer icon, and a partial synced-lyrics card
- * that expands to full lyrics on tap. Colours stay album-art dynamic.
+ * that opens the whole lyrics on tap. Colours stay album-art dynamic.
  */
 /**
  * The player laid out for a screen held sideways: the artwork of whichever design is in use on
@@ -2275,8 +1859,6 @@ private fun BoxScope.LandscapePlayer(
     queueSheetState: BottomSheetState,
     playerDesign: PlayerDesign,
     mediaMetadata: MediaMetadata?,
-    showInlineLyrics: Boolean,
-    isFullScreen: Boolean,
     isLive: Boolean,
     isRtlLayout: Boolean,
     isPlaying: Boolean,
@@ -2293,8 +1875,8 @@ private fun BoxScope.LandscapePlayer(
     onRadioScrub: ((Float) -> Unit)?,
     onRadioSeek: ((Float) -> Unit)?,
     onRadioPlayPause: () -> Unit,
+    hasLyrics: Boolean,
     onShowLyrics: () -> Unit,
-    onToggleLyrics: () -> Unit,
     onSleepTimer: () -> Unit,
     controlsContent: @Composable ColumnScope.(MediaMetadata) -> Unit,
 ) {
@@ -2308,7 +1890,7 @@ private fun BoxScope.LandscapePlayer(
             val verticalPaddingDp = with(density) { verticalPadding.toDp() }
             val verticalWindowInsets = WindowInsets(left = 0.dp, top = verticalPaddingDp, right = 0.dp, bottom = verticalPaddingDp)
 
-            if (playerDesign == PlayerDesign.FULL_ART && !showInlineLyrics) {
+            if (playerDesign == PlayerDesign.FULL_ART) {
                 FullArtBackground(
                     thumbnailUrl = mediaMetadata?.thumbnailUrl,
                     modifier = Modifier
@@ -2323,7 +1905,7 @@ private fun BoxScope.LandscapePlayer(
                     Modifier
                         .windowInsetsPadding(
                             WindowInsets.systemBars.only(WindowInsetsSides.Horizontal).add(verticalWindowInsets),
-                        ).padding(bottom = 24.dp)
+                        ).padding(bottom = LandscapeBottomRoom)
                         .fillMaxSize(),
             ) {
                 Box(
@@ -2337,157 +1919,142 @@ private fun BoxScope.LandscapePlayer(
                     val currentSliderPosition by rememberUpdatedState(sliderPosition)
                     val sliderPositionProvider = remember { { currentSliderPosition } }
                     val isExpandedProvider = remember(state) { { state.isExpanded } }
-                    AnimatedContent(
-                        targetState = showInlineLyrics,
-                        label = "Lyrics",
-                        transitionSpec = { fadeIn() togetherWith fadeOut() },
-                    ) { showLyrics ->
-                        if (showLyrics) {
-                            InlineLyricsView(
-                                mediaMetadata = mediaMetadata,
-                                showLyrics = showLyrics,
-                                positionProvider = { position },
-                                isFullScreen = isFullScreen,
-                            )
+                    // Each design keeps its own artwork sideways: the ring, the
+                    // turntable, the tape — not everything falling back to a square.
+                    val landscapeProgress =
+                        if (duration > 0) {
+                            ((sliderPosition ?: position).toFloat() / duration).coerceIn(0f, 1f)
                         } else {
-                            // Each design keeps its own artwork sideways: the ring, the
-                            // turntable, the tape — not everything falling back to a square.
-                            val landscapeProgress =
-                                if (duration > 0) {
-                                    ((sliderPosition ?: position).toFloat() / duration).coerceIn(0f, 1f)
-                                } else {
-                                    0f
-                                }
-                            when (playerDesign) {
-                                PlayerDesign.RING ->
-                                    Box(
-                                        contentAlignment = Alignment.Center,
-                                        modifier = Modifier.fillMaxSize().padding(16.dp),
-                                    ) {
-                                        SeekableAlbumRing(
-                                            thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                            progress = landscapeProgress,
-                                            ringColor = MaterialTheme.colorScheme.primary,
-                                            trackColor = textBackgroundColor.copy(alpha = 0.16f),
-                                            onSeek = { f ->
-                                                if (duration > 0 && !isLive) {
-                                                    val to = (f * duration).toLong()
-                                                    playerConnection.player.seekTo(to)
-                                                    onPosition(to)
-                                                }
-                                            },
-                                            modifier = Modifier.fillMaxHeight().aspectRatio(1f),
-                                            ringStrokeDp = 7f,
-                                            artPaddingDp = 18f,
-                                            thumbColor = MaterialTheme.colorScheme.primary,
-                                            onDoubleTapArt = { forward -> playerSeeker.seek(forward) },
-                                            rtl = isRtlLayout,
-                                            topLabel = {
-                                                if (isLive) {
-                                                    LiveBadge()
-                                                } else {
-                                                    Row(verticalAlignment = Alignment.CenterVertically) {
-                                                        Text(
-                                                            text = makeTimeString(sliderPosition ?: position),
-                                                            style = MaterialTheme.typography.labelLarge,
-                                                            fontWeight = FontWeight.SemiBold,
-                                                            color = MaterialTheme.colorScheme.primary,
-                                                        )
-                                                        Text(
-                                                            text = "  —  ",
-                                                            style = MaterialTheme.typography.labelLarge,
-                                                            color = textBackgroundColor.copy(alpha = 0.5f),
-                                                        )
-                                                        Text(
-                                                            text =
-                                                                if (duration != C.TIME_UNSET && duration > 0) {
-                                                                    makeTimeString(duration)
-                                                                } else {
-                                                                    "--:--"
-                                                                },
-                                                            style = MaterialTheme.typography.labelLarge,
-                                                            color = textBackgroundColor.copy(alpha = 0.7f),
-                                                        )
-                                                    }
-                                                }
-                                            },
-                                        )
-                                        SeekMessage(playerSeeker)
-                                    }
-
-                                PlayerDesign.RECORD ->
-                                    Box(
-                                        contentAlignment = Alignment.Center,
-                                        modifier = Modifier.fillMaxSize().padding(12.dp),
-                                    ) {
-                                        VinylTurntable(
-                                            thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                            isPlaying = isPlaying,
-                                            onTurn = { forward -> playerSeeker.seek(forward) },
-                                            modifier = Modifier.fillMaxHeight().aspectRatio(1f),
-                                            fallbackBrush = Brush.linearGradient(
-                                                listOf(
-                                                    MaterialTheme.colorScheme.primary,
-                                                    MaterialTheme.colorScheme.tertiary,
-                                                ),
-                                            ),
-                                            progress = landscapeProgress,
-                                        )
-                                        SeekMessage(playerSeeker)
-                                    }
-
-                                PlayerDesign.CASSETTE ->
-                                    Box(
-                                        contentAlignment = Alignment.Center,
-                                        modifier = Modifier
-                                            .fillMaxSize()
-                                            .padding(horizontal = 16.dp)
-                                            .doubleTapToSeek(playerSeeker, isRtlLayout),
-                                    ) {
-                                        CassetteTape(
-                                            isPlaying = isPlaying,
-                                            progress = landscapeProgress,
-                                            modifier = Modifier.fillMaxWidth(),
-                                            accent = MaterialTheme.colorScheme.primary,
-                                            thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                            label = mediaMetadata?.title,
-                                        )
-                                        SeekMessage(playerSeeker)
-                                    }
-
-                                PlayerDesign.RADIO ->
-                                    Box(
-                                        contentAlignment = Alignment.Center,
-                                        modifier = Modifier
-                                            .fillMaxSize()
-                                            .padding(16.dp)
-                                            .doubleTapToSeek(playerSeeker, isRtlLayout),
-                                    ) {
-                                        RadioDial(
-                                            isPlaying = isPlaying,
-                                            progress = radioProgress,
-                                            seed = MaterialTheme.colorScheme.primary,
-                                            thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                            onScrub = onRadioScrub,
-                                            onSeek = onRadioSeek,
-                                            onPlayPause = onRadioPlayPause,
-                                        )
-                                        SeekMessage(playerSeeker)
-                                    }
-
-                                // Full art covers the whole screen behind this Row, so its
-                                // half is left to the artwork itself.
-                                PlayerDesign.FULL_ART -> Box(Modifier.fillMaxSize())
-
-                                PlayerDesign.CLASSIC ->
-                                    Thumbnail(
-                                        sliderPositionProvider = sliderPositionProvider,
-                                        modifier = Modifier.animateContentSize(),
-                                        isPlayerExpanded = isExpandedProvider,
-                                        isLandscape = true,
-                                    )
-                            }
+                            0f
                         }
+                    when (playerDesign) {
+                        PlayerDesign.RING ->
+                            Box(
+                                contentAlignment = Alignment.Center,
+                                modifier = Modifier.fillMaxSize().padding(16.dp),
+                            ) {
+                                SeekableAlbumRing(
+                                    thumbnailUrl = mediaMetadata?.thumbnailUrl,
+                                    progress = landscapeProgress,
+                                    ringColor = MaterialTheme.colorScheme.primary,
+                                    trackColor = textBackgroundColor.copy(alpha = 0.16f),
+                                    onSeek = { f ->
+                                        if (duration > 0 && !isLive) {
+                                            val to = (f * duration).toLong()
+                                            playerConnection.player.seekTo(to)
+                                            onPosition(to)
+                                        }
+                                    },
+                                    modifier = Modifier.fillMaxHeight().aspectRatio(1f),
+                                    ringStrokeDp = 7f,
+                                    artPaddingDp = 18f,
+                                    thumbColor = MaterialTheme.colorScheme.primary,
+                                    onDoubleTapArt = { forward -> playerSeeker.seek(forward) },
+                                    rtl = isRtlLayout,
+                                    topLabel = {
+                                        if (isLive) {
+                                            LiveBadge()
+                                        } else {
+                                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                                Text(
+                                                    text = makeTimeString(sliderPosition ?: position),
+                                                    style = MaterialTheme.typography.labelLarge,
+                                                    fontWeight = FontWeight.SemiBold,
+                                                    color = MaterialTheme.colorScheme.primary,
+                                                )
+                                                Text(
+                                                    text = "  —  ",
+                                                    style = MaterialTheme.typography.labelLarge,
+                                                    color = textBackgroundColor.copy(alpha = 0.5f),
+                                                )
+                                                Text(
+                                                    text =
+                                                        if (duration != C.TIME_UNSET && duration > 0) {
+                                                            makeTimeString(duration)
+                                                        } else {
+                                                            "--:--"
+                                                        },
+                                                    style = MaterialTheme.typography.labelLarge,
+                                                    color = textBackgroundColor.copy(alpha = 0.7f),
+                                                )
+                                            }
+                                        }
+                                    },
+                                )
+                                SeekMessage(playerSeeker)
+                            }
+
+                        PlayerDesign.RECORD ->
+                            Box(
+                                contentAlignment = Alignment.Center,
+                                modifier = Modifier.fillMaxSize().padding(12.dp),
+                            ) {
+                                VinylTurntable(
+                                    thumbnailUrl = mediaMetadata?.thumbnailUrl,
+                                    isPlaying = isPlaying,
+                                    onTurn = { forward -> playerSeeker.seek(forward) },
+                                    modifier = Modifier.fillMaxHeight().aspectRatio(1f),
+                                    fallbackBrush = Brush.linearGradient(
+                                        listOf(
+                                            MaterialTheme.colorScheme.primary,
+                                            MaterialTheme.colorScheme.tertiary,
+                                        ),
+                                    ),
+                                    progress = landscapeProgress,
+                                )
+                                SeekMessage(playerSeeker)
+                            }
+
+                        PlayerDesign.CASSETTE ->
+                            Box(
+                                contentAlignment = Alignment.Center,
+                                modifier = Modifier
+                                    .fillMaxSize()
+                                    .padding(horizontal = 16.dp)
+                                    .doubleTapToSeek(playerSeeker, isRtlLayout),
+                            ) {
+                                CassetteTape(
+                                    isPlaying = isPlaying,
+                                    progress = landscapeProgress,
+                                    modifier = Modifier.fillMaxWidth(),
+                                    accent = MaterialTheme.colorScheme.primary,
+                                    thumbnailUrl = mediaMetadata?.thumbnailUrl,
+                                    label = mediaMetadata?.title,
+                                )
+                                SeekMessage(playerSeeker)
+                            }
+
+                        PlayerDesign.RADIO ->
+                            Box(
+                                contentAlignment = Alignment.Center,
+                                modifier = Modifier
+                                    .fillMaxSize()
+                                    .padding(16.dp)
+                                    .doubleTapToSeek(playerSeeker, isRtlLayout),
+                            ) {
+                                RadioDial(
+                                    isPlaying = isPlaying,
+                                    progress = radioProgress,
+                                    seed = MaterialTheme.colorScheme.primary,
+                                    thumbnailUrl = mediaMetadata?.thumbnailUrl,
+                                    onScrub = onRadioScrub,
+                                    onSeek = onRadioSeek,
+                                    onPlayPause = onRadioPlayPause,
+                                )
+                                SeekMessage(playerSeeker)
+                            }
+
+                        // Full art covers the whole screen behind this Row, so its
+                        // half is left to the artwork itself.
+                        PlayerDesign.FULL_ART -> Box(Modifier.fillMaxSize())
+
+                        PlayerDesign.CLASSIC ->
+                            Thumbnail(
+                                sliderPositionProvider = sliderPositionProvider,
+                                modifier = Modifier.animateContentSize(),
+                                isPlayerExpanded = isExpandedProvider,
+                                isLandscape = true,
+                            )
                     }
                 }
 
@@ -2495,7 +2062,7 @@ private fun BoxScope.LandscapePlayer(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     modifier =
                         Modifier
-                            .weight(if (showInlineLyrics) 0.65f else 1f, false)
+                            .weight(1f, false)
                             .animateContentSize()
                             .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Top)),
                 ) {
@@ -2507,58 +2074,57 @@ private fun BoxScope.LandscapePlayer(
 
                     // Queue · Sleep timer · Lyrics, under this half's controls rather
                     // than across the whole screen, where they covered the artwork.
-                    if (!isFullScreen && !showInlineLyrics) {
-                        Spacer(Modifier.height(10.dp))
-                        if (playerDesign == PlayerDesign.CASSETTE) {
-                            RetroBottomRow(
-                                lyricsOpen = showInlineLyrics,
-                                sleepTimerEnabled = sleepTimerEnabled,
-                                sleepTimerTimeLeft = sleepTimerTimeLeft,
-                                accent = MaterialTheme.colorScheme.primary,
-                                onLyrics = { onToggleLyrics() },
-                                onQueue = { queueSheetState.expandSoft() },
-                                onSleep = { onSleepTimer() },
-                                modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp),
+                    Spacer(Modifier.height(10.dp))
+                    if (playerDesign == PlayerDesign.CASSETTE) {
+                        RetroBottomRow(
+                            sleepTimerEnabled = sleepTimerEnabled,
+                            sleepTimerTimeLeft = sleepTimerTimeLeft,
+                            accent = MaterialTheme.colorScheme.primary,
+                            hasLyrics = hasLyrics,
+                            onLyrics = { onShowLyrics() },
+                            onQueue = { queueSheetState.expandSoft() },
+                            onSleep = { onSleepTimer() },
+                            modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp),
+                        )
+                    } else {
+                        Row(
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp),
+                        ) {
+                            PlayerBottomButton(
+                                icon = R.drawable.queue_music,
+                                label = stringResource(R.string.queue),
+                                active = false,
+                                tint = textBackgroundColor,
+                                activeTint = BlazeThemeColor,
+                                modifier = Modifier.weight(1f),
+                                onClick = { queueSheetState.expandSoft() },
                             )
-                        } else {
-                            Row(
-                                horizontalArrangement = Arrangement.spacedBy(4.dp),
-                                verticalAlignment = Alignment.CenterVertically,
-                                modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp),
-                            ) {
-                                PlayerBottomButton(
-                                    icon = R.drawable.queue_music,
-                                    label = stringResource(R.string.queue),
-                                    active = false,
-                                    tint = textBackgroundColor,
-                                    activeTint = BlazeThemeColor,
-                                    modifier = Modifier.weight(1f),
-                                    onClick = { queueSheetState.expandSoft() },
-                                )
-                                PlayerBottomButton(
-                                    icon = R.drawable.bedtime,
-                                    label =
-                                        if (sleepTimerEnabled) {
-                                            makeTimeString(sleepTimerTimeLeft)
-                                        } else {
-                                            stringResource(R.string.sleep_timer)
-                                        },
-                                    active = sleepTimerEnabled,
-                                    tint = textBackgroundColor,
-                                    activeTint = BlazeThemeColor,
-                                    modifier = Modifier.weight(1f),
-                                    onClick = { onSleepTimer() },
-                                )
-                                PlayerBottomButton(
-                                    icon = R.drawable.lyrics,
-                                    label = stringResource(R.string.lyrics),
-                                    active = showInlineLyrics,
-                                    tint = textBackgroundColor,
-                                    activeTint = BlazeThemeColor,
-                                    modifier = Modifier.weight(1f),
-                                    onClick = { onToggleLyrics() },
-                                )
-                            }
+                            PlayerBottomButton(
+                                icon = R.drawable.bedtime,
+                                label =
+                                    if (sleepTimerEnabled) {
+                                        makeTimeString(sleepTimerTimeLeft)
+                                    } else {
+                                        stringResource(R.string.sleep_timer)
+                                    },
+                                active = sleepTimerEnabled,
+                                tint = textBackgroundColor,
+                                activeTint = BlazeThemeColor,
+                                modifier = Modifier.weight(1f),
+                                onClick = { onSleepTimer() },
+                            )
+                            PlayerBottomButton(
+                                icon = R.drawable.lyrics,
+                                label = stringResource(R.string.lyrics),
+                                active = false,
+                                tint = textBackgroundColor,
+                                activeTint = BlazeThemeColor,
+                                modifier = Modifier.weight(1f),
+                                enabled = hasLyrics,
+                                onClick = { onShowLyrics() },
+                            )
                         }
                     }
 
@@ -2588,7 +2154,6 @@ private fun RingPlayerLayout(
     onPrevious: () -> Unit,
     onToggleRepeat: () -> Unit,
     onToggleLike: () -> Unit,
-    onShowLyrics: () -> Unit,
     onToggleShuffle: () -> Unit,
     titleActions: @Composable RowScope.() -> Unit = {},
     seeker: PlayerSeeker? = null,
@@ -2742,8 +2307,7 @@ private fun RingPlayerLayout(
             horizontalArrangement = Arrangement.SpaceEvenly,
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            // Shuffle first and repeat last, at the standard size, as on every other design and
-            // on this design's own lyrics page, so nothing moves when the lyrics open (issue #19).
+            // Shuffle first and repeat last, at the standard size, as on every other design.
             RingIconButton(
                 res = R.drawable.shuffle,
                 tint = if (shuffleOn) BlazeThemeColor else textColor,
@@ -2789,25 +2353,25 @@ private fun RingPlayerLayout(
 
 /**
  * Bottom lyrics panel: a full-width, top-rounded card anchored to the screen
- * bottom (covers the shared queue peek). Shows a skeleton while lyrics load,
- * then up to three synced partial lines (current highlighted). Tap to expand.
+ * bottom (covers the shared queue peek). Shows up to three synced partial lines
+ * (current highlighted). Tap to open the whole lyrics. It is there only for a song
+ * that has lyrics: [lyricsText] is null while the card folds away for one without.
  */
 @Composable
 private fun RingLyricsCard(
     lyricsText: String?,
-    isLoading: Boolean,
     position: Long,
     textColor: Color,
     onClick: () -> Unit,
 ) {
     val entries = remember(lyricsText) {
-        if (lyricsText.isNullOrBlank()) emptyList() else LyricsUtils.parseLyrics(lyricsText)
+        if (lyricsText == null) emptyList() else LyricsUtils.parseLyrics(lyricsText)
     }
     val currentIndex = remember(entries, position) {
         if (entries.isEmpty()) -1 else LyricsUtils.findCurrentLineIndex(entries, position)
     }
     val currentOnClick by rememberUpdatedState(onClick)
-    // A swipe up opens the lyrics page, as a tap does: the lines read as the top of that page.
+    // A swipe up opens the lyrics window, as a tap does: the lines read as the top of it.
     val swipeThreshold = with(LocalDensity.current) { 40.dp.toPx() }
     // No box: the lines sit on the player itself, which keeps the album colours running to the
     // bottom edge.
@@ -2831,7 +2395,7 @@ private fun RingLyricsCard(
                 )
             }
             .padding(horizontal = 18.dp, vertical = 12.dp)
-            // One height whatever it holds — loading bars, one line or a line that wraps — so the
+            // One height whatever it holds — one line or a line that wraps — so the
             // buttons above it stay where they are instead of being pushed into the transport.
             .height(RingLyricsAreaHeight),
     ) {
@@ -2855,47 +2419,36 @@ private fun RingLyricsCard(
                     )
                 },
         ) {
-            if (isLoading) {
-                LyricsSkeleton(textColor)
-            } else {
-                // The card used to show only its heading until the first line was sung, and stayed
-                // that way for songs with no timed lyrics at all: an empty strip across the bottom of
-                // the player. It always shows three lines now — what is coming up during the intro,
-                // the opening of lyrics that have no timing, or a plain note when there are none.
-                val plainLines = remember(lyricsText, entries) {
-                    if (entries.isNotEmpty() || lyricsText.isNullOrBlank() || lyricsText == LyricsEntity.LYRICS_NOT_FOUND) {
-                        emptyList()
-                    } else {
-                        lyricsText.lines().map { it.trim() }.filter { it.isNotEmpty() }
-                    }
+            // The card used to show only its heading until the first line was sung, and stayed
+            // that way for songs with no timed lyrics at all: an empty strip across the bottom of
+            // the player. It always shows three lines now — what is coming up during the intro,
+            // or the opening of lyrics that have no timing.
+            val plainLines = remember(lyricsText, entries) {
+                if (entries.isNotEmpty() || lyricsText == null) {
+                    emptyList()
+                } else {
+                    lyricsText.lines().map { it.trim() }.filter { it.isNotEmpty() }
                 }
-                when {
-                    entries.isNotEmpty() && currentIndex >= 0 -> RingLyricsLines(
-                        previous = entries.getOrNull(currentIndex - 1)?.text?.takeIf { it.isNotBlank() },
-                        current = entries.getOrNull(currentIndex)?.text?.takeIf { it.isNotBlank() } ?: "♪",
-                        next = entries.getOrNull(currentIndex + 1)?.text?.takeIf { it.isNotBlank() },
-                        textColor = textColor,
-                    )
-                    entries.isNotEmpty() -> RingLyricsLines(
-                        previous = null,
-                        current = "♪",
-                        next = entries.firstOrNull { it.text.isNotBlank() }?.text,
-                        textColor = textColor,
-                    )
-                    plainLines.isNotEmpty() -> RingLyricsLines(
-                        previous = null,
-                        current = plainLines[0],
-                        next = plainLines.getOrNull(1),
-                        textColor = textColor,
-                    )
-                    else -> RingLyricsLines(
-                        previous = null,
-                        current = stringResource(R.string.lyrics_not_found),
-                        next = null,
-                        textColor = textColor,
-                        highlight = false,
-                    )
-                }
+            }
+            when {
+                entries.isNotEmpty() && currentIndex >= 0 -> RingLyricsLines(
+                    previous = entries.getOrNull(currentIndex - 1)?.text?.takeIf { it.isNotBlank() },
+                    current = entries.getOrNull(currentIndex)?.text?.takeIf { it.isNotBlank() } ?: "♪",
+                    next = entries.getOrNull(currentIndex + 1)?.text?.takeIf { it.isNotBlank() },
+                    textColor = textColor,
+                )
+                entries.isNotEmpty() -> RingLyricsLines(
+                    previous = null,
+                    current = "♪",
+                    next = entries.firstOrNull { it.text.isNotBlank() }?.text,
+                    textColor = textColor,
+                )
+                plainLines.isNotEmpty() -> RingLyricsLines(
+                    previous = null,
+                    current = plainLines[0],
+                    next = plainLines.getOrNull(1),
+                    textColor = textColor,
+                )
             }
         }
     }
@@ -2911,7 +2464,6 @@ private fun RingLyricsLines(
     current: String,
     next: String?,
     textColor: Color,
-    highlight: Boolean = true,
 ) {
     Column(
         modifier = Modifier.fillMaxWidth(),
@@ -2929,8 +2481,8 @@ private fun RingLyricsLines(
         Text(
             text = current,
             style = MaterialTheme.typography.titleSmall,
-            fontWeight = if (highlight) FontWeight.Bold else FontWeight.Normal,
-            color = if (highlight) MaterialTheme.colorScheme.primary else textColor.copy(alpha = 0.6f),
+            fontWeight = FontWeight.Bold,
+            color = MaterialTheme.colorScheme.primary,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
             textAlign = TextAlign.Center,
@@ -2944,36 +2496,6 @@ private fun RingLyricsLines(
             overflow = TextOverflow.Ellipsis,
             textAlign = TextAlign.Center,
         )
-    }
-}
-
-/** Shimmering placeholder bars shown while lyrics are still loading. */
-@Composable
-private fun LyricsSkeleton(textColor: Color) {
-    val transition = rememberInfiniteTransition(label = "lyricsSkeleton")
-    val alpha by transition.animateFloat(
-        initialValue = 0.25f,
-        targetValue = 0.6f,
-        animationSpec = infiniteRepeatable(
-            animation = tween(700, easing = LinearEasing),
-            repeatMode = RepeatMode.Reverse,
-        ),
-        label = "skeletonAlpha",
-    )
-    Column(
-        modifier = Modifier.fillMaxWidth(),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        listOf(0.55f, 0.8f, 0.5f).forEachIndexed { i, frac ->
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth(frac)
-                    .height(11.dp)
-                    .clip(RoundedCornerShape(6.dp))
-                    .background(textColor.copy(alpha = if (i == 1) alpha else alpha * 0.7f)),
-            )
-            if (i < 2) Spacer(Modifier.height(8.dp))
-        }
     }
 }
 
@@ -3236,39 +2758,27 @@ private fun CassetteTitleKeys(
     isFavorite: Boolean,
     isLive: Boolean,
     onToggleLike: () -> Unit,
-    lyricsPage: Boolean = false,
-    onToggleFullScreen: () -> Unit = {},
-    onLyricsMenu: () -> Unit = {},
 ) {
     val navController = LocalNavController.current
     val menuState = LocalMenuState.current
     val bottomSheetPageState = LocalBottomSheetPageState.current
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-        if (lyricsPage) {
-            // On the lyrics page this key goes full screen, as the heart's place does elsewhere.
-            RetroIconKey(iconRes = R.drawable.fullscreen, onClick = onToggleFullScreen)
-        } else {
-            RetroIconKey(
-                iconRes = if (isFavorite) R.drawable.favorite else R.drawable.favorite_border,
-                // A broadcast is not a song to keep, so the heart is there but out of reach.
-                tint =
-                    when {
-                        isLive -> RetroInk.copy(alpha = 0.3f)
-                        isFavorite -> MaterialTheme.colorScheme.error
-                        else -> RetroInk
-                    },
-                enabled = !isLive,
-                onClick = onToggleLike,
-            )
-        }
+        RetroIconKey(
+            iconRes = if (isFavorite) R.drawable.favorite else R.drawable.favorite_border,
+            // A broadcast is not a song to keep, so the heart is there but out of reach.
+            tint =
+                when {
+                    isLive -> RetroInk.copy(alpha = 0.3f)
+                    isFavorite -> MaterialTheme.colorScheme.error
+                    else -> RetroInk
+                },
+            enabled = !isLive,
+            onClick = onToggleLike,
+        )
         RetroIconKey(iconRes = R.drawable.palette) {
             openPlayerDesignGallery(navController, state)
         }
         RetroIconKey(iconRes = R.drawable.more_horiz) {
-            if (lyricsPage) {
-                onLyricsMenu()
-                return@RetroIconKey
-            }
             menuState.show {
                 PlayerMenu(
                     mediaMetadata = mediaMetadata,
@@ -3364,14 +2874,14 @@ private fun RetroTransportRow(
  * Retro segmented bottom row: queue · sleep timer · lyrics.
  *
  * The same three controls, in the same order, as the bottom row of every other design, drawn
- * as a cream strip matching this design's other keys. Lyrics lights up while the lyrics page is open.
+ * as a cream strip matching this design's other keys.
  */
 @Composable
 private fun RetroBottomRow(
-    lyricsOpen: Boolean,
     sleepTimerEnabled: Boolean,
     sleepTimerTimeLeft: Long,
     accent: Color,
+    hasLyrics: Boolean,
     onLyrics: () -> Unit,
     onQueue: () -> Unit,
     onSleep: () -> Unit,
@@ -3410,16 +2920,21 @@ private fun RetroBottomRow(
         PlayerBottomButton(
             icon = R.drawable.lyrics,
             label = stringResource(R.string.lyrics),
-            active = lyricsOpen,
+            active = false,
             tint = RetroCream,
             activeTint = accent,
             modifier = key,
+            enabled = hasLyrics,
             onClick = onLyrics,
         )
     }
 }
 
+/** The free room under the player held sideways, where a swipe up opens the queue. */
+private val LandscapeBottomRoom = 24.dp
+
 private const val ReopenPlayerKey = "reopen_player"
+private const val ReopenLyricsKey = "reopen_lyrics"
 private const val CollapsePlayerKey = "collapse_player"
 const val PLAYER_DESIGN_GALLERY_ROUTE = "settings/appearance/player_design"
 

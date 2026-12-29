@@ -82,7 +82,6 @@
     <string name="file_size">اندازه‌ی پرونده</string>
     <string name="unknown">ناشناخته</string>
     <string name="copied">در بُریده‌دان رونوشت‌شد</string>
-    <string name="search_lyrics">جستجوی متن‌ترانه</string>
     <string name="edit_song">ویرایش ترانه</string>
     <string name="song_title">عنوان ترانه</string>
     <string name="song_artists">هنرمند ترانه</string>
@@ -141,10 +140,6 @@
     <string name="enable_dynamic_theme">فعال‌کردن طرح پویا</string>
     <string name="pure_black">مشکی خالص</string>
     <string name="default_open_tab">زبانه باز پیش‌فرض</string>
-    <string name="lyrics_text_position">موقعیت متن ترانه</string>
-    <string name="left">چپ</string>
-    <string name="center">وسط</string>
-    <string name="right">راست</string>
     <string name="content">محتوا</string>
     <string name="login">ورود</string>
     <string name="content_language">زبان پیش‌فرض محتوا</string>

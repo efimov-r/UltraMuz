@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="cancel">Avbryt</string>
-    <string name="share_as_text">Del som tekst</string>
-    <string name="share_as_image">Del som bilde</string>
     <string name="link_copied">Lenke kopiert til utklippstavlen</string>
     <string name="token_hidden">Klikk for å vise tokenen</string>
     <string name="enable_swipe_thumbnail">Sveip for å bytte sanger</string>
     <string name="token_adv_login_description">Dette er en AVANSERT innloggingsmetode. Som alternativ til nettportalen, kan du direkte legge inn eller oppdatere innloggingstokenen din her. Dette kan f.eks. gjøre innlogging på flere enheter raskere. NB: Ugyldige tokenformater som appen ikke lykkes til i å tolke, vil ikke godtas</string>
     <string name="lyrics">Sangtekster</string>
     <string name="allows_for_sync_witch_youtube">NB: Dette tillater synkronisering med YouTube Music. Dette kan ikke endres senere.</string>
-    <string name="share_lyrics">Del sangtekster</string>
     <string name="similar_content">Lignende innhold</string>
     <string name="local_history">Lokal</string>
     <string name="sync_disabled">Synkronisering deaktivert</string>
@@ -28,14 +25,6 @@
     <string name="my_top">Mine topp</string>
     <string name="cached_playlist">Hurtiglagret</string>
     <string name="sync_playlist">Synkroniser spilleliste</string>
-    <string name="generating_image">Skaper bilde</string>
-    <string name="please_wait">Vennligst vent</string>
-    <string name="max_selection_limit">Øvre grense for utvalg</string>
-    <string name="share_selected">Del valgte</string>
-    <string name="customize_colors">Tilpass farger</string>
-    <string name="text_color">Tekstfarge</string>
-    <string name="secondary_text_color">Sekundær tekstfarge</string>
-    <string name="background_color">Bakgrunnsfarge</string>
     <string name="remove_from_cache">Fjern fra hurtiglagring</string>
     <string name="copy_link">Kopier lenke</string>
     <string name="select">Velg alt</string>
@@ -54,7 +43,6 @@
     <string name="player_buttons_style">Farger på avspillerknapper</string>
     <string name="default_style">Standard</string>
     <string name="swipe_song_to_add">Sveip sangen til venstre for å legge den til i køen, eller til venstre for å legge til neste</string>
-    <string name="lyrics_click_change">Endre sangtekster ved klikk</string>
     <string name="slim">Smal</string>
     <string name="slim_navbar">Skjul etiketter på bunnfeltsnavigasjonen</string>
     <string name="auto_playlists">Automatiske spillelister</string>
@@ -97,10 +85,7 @@
     <string name="tertiary_color_style">Tertiær farge</string>
     <string name="wavy">Bølgete</string>
     <string name="swipe_song_to_remove">Sveip sangen for å fjerne den fra spillelisten</string>
-    <string name="lyrics_glow_effect">Aktiver glødende tekst-effekt</string>
     <string name="enable_better_lyrics">Aktiver Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Bruk Better Lyrics-tjeneren til ord-for-ord sangtekster</string>
-    <string name="auto_scroll">Re-synk</string>
     <string name="show_uploaded_playlist">Vis \"Opplastet\" spilleliste</string>
     <string name="shuffle_playlist_first">Shuffle spilleliste/album først</string>
     <string name="shuffle_playlist_first_desc">Når du shuffler, spill alle sanger fra den originale spillelisten/albumet først, så lignende innhold</string>
@@ -121,22 +106,9 @@
     <string name="seek_amount">Spolelengde</string>
     <string name="seek_amount_description">Hvor langt et dobbelttrykk på omslaget, eller en vridning av platen, hopper: %1$d sekunder</string>
     <string name="seek_amount_seconds">%1$d sekunder</string>
-    <string name="player_background_solid">Ensfarget</string>
     <string name="display_density">Skjermtetthet</string>
     <string name="restart_required">Omstart kreves!</string>
     <string name="density_restart_message">Endringen av skjermtetthet trer i kraft etter at appen startes på nytt. Starte på nytt nå?</string>
-    <string name="lyrics_from_provider">Sangtekster fra %s</string>
-    <string name="hide_status_bar_fullscreen">Skjul statuslinjen i fullskjerm</string>
-    <string name="hide_status_bar_fullscreen_desc">Skjul statuslinjen når sangtekster vises i fullskjerm</string>
-    <string name="show_interval_indicator">Vis pauseindikator</string>
-    <string name="show_interval_indicator_desc">Viser en fremdriftslinje under lange instrumentale partier</string>
-    <string name="respect_agent_positioning">Følg stemmeplassering</string>
-    <string name="respect_agent_positioning_desc">Juster sangtekstene etter hvem som synger (f.eks. korstemmer)</string>
-    <string name="lyrics_animation_style">Animasjonsstil for sangtekster</string>
-    <string name="lyrics_animation_fade">Ton inn</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
-    <string name="lyrics_text_size">Tekststørrelse for sangtekster</string>
-    <string name="lyrics_line_spacing">Linjeavstand for sangtekster</string>
     <string name="enable_lrclib_desc">Fellesskapsdrevet database med synkroniserte sangtekster</string>
     <string name="enable_kugou_desc">Henter sangtekster fra KuGou, en populær kinesisk musikkplattform</string>
     <string name="youtube_music_lyrics_note">MERK: Sangtekster fra YouTube Music vises automatisk når ingen annen kilde er tilgjengelig. De er vanligvis ikke synkroniserte</string>
@@ -361,15 +333,7 @@
     <string name="crossfade_duration">Varighet for krysstoning</string>
     <string name="crossfade_gapless">Slå av for sømløse album</string>
     <string name="crossfade_gapless_desc">Hopp over krysstoning for album som er laget for å spilles uten pauser</string>
-    <string name="lyrics_romanize_title">Latinisering</string>
-    <string name="line_by_line_option_title">Gjenkjenn språk linje for linje</string>
-    <string name="romanize_current_track">Latiniser gjeldende spor</string>
-    <string name="lyrics_offset">Forskyvning av sangtekster</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Søk i alle kilder</string>
     <string name="lyrics_sources">Kilder</string>
-    <string name="lyrics_choose_source">Velg sangtekster</string>
-    <string name="lyrics_choose_source_desc">Velg en kilde eller et språk for denne sangen</string>
     <string name="home_greeting_morning">God\nmorgen 🌅</string>
     <string name="home_greeting_afternoon">God\nettermiddag ☀️</string>
     <string name="home_greeting_evening">God\nkveld 🌆</string>
@@ -407,7 +371,6 @@
     <string name="varispeed_description">Knytt tonehøyden til avspillingshastigheten, slik at du får kassettlignende effekter når farten økes eller senkes</string>
     <string name="audio_track_playback_params">Bruk maskinvarebasert lydbehandling</string>
     <string name="audio_track_playback_params_description">Bruk AudioTrack i Android til endringer i hastighet og tonehøyde i stedet for programvarebehandling. Mer pålitelig ved ekstreme tonehøyder</string>
-    <string name="lyrics_romanize_as_main">Vis latiniserte sangtekster som hovedtekst</string>
     <string name="integrations">Integrasjoner</string>
     <string name="username">Brukernavn</string>
     <string name="password">Passord</string>
@@ -417,14 +380,6 @@
     <string name="last_fm_send_likes">Synkroniser Elsket og Ikke elsket</string>
     <string name="last_fm_send_likes_description">Elsk eller fjern elsk på sanger i Last.fm når du liker eller fjerner liker i Blazify</string>
     <string name="logging_in">Logger inn…</string>
-    <string name="japanese_dict_title">Japansk leseordbok</string>
-    <string name="japanese_dict_needed">Last den ned for å vise japanske sangtekster med latinske bokstaver (%1$d MB, én gang)</string>
-    <string name="japanese_dict_installed">Lastet ned. Japanske sangtekster kan vises med latinske bokstaver</string>
-    <string name="japanese_dict_downloading">Laster ned… %1$d%%</string>
-    <string name="japanese_dict_failed">Nedlastingen ble ikke fullført. Sjekk tilkoblingen og prøv igjen</string>
-    <string name="japanese_dict_prompt">Vise japanske sangtekster med latinske bokstaver? Dette laster ned %1$d MB én gang.</string>
-    <string name="japanese_dict_download">Last ned</string>
-    <string name="japanese_dict_not_now">Ikke nå</string>
     <string name="lastfm_own_key">Din Last.fm API-nøkkel</string>
     <string name="lastfm_own_key_set">Lagt til</string>
     <string name="lastfm_own_key_missing">Trengs før du kan logge inn</string>
@@ -554,25 +509,16 @@
     <string name="together_paste">Lim inn</string>
     <string name="unblock">Opphev blokkering</string>
     <string name="ai_lyrics_translation">KI-oversettelse av sangtekster</string>
-    <string name="ai_translating_lyrics">Oversetter sangtekster…</string>
-    <string name="ai_lyrics_translated">Sangtekster oversatt</string>
     <string name="ai_provider">Leverandør</string>
     <string name="ai_base_url">Basis-URL</string>
     <string name="ai_api_key">API-nøkkel</string>
     <string name="ai_model">Modell</string>
     <string name="ai_translation_mode">Oversettelsesmodus</string>
-    <string name="ai_target_language">Målspråk</string>
     <string name="ai_setup_guide">API-legitimasjon</string>
     <string name="ai_translation_literal">Oversettelse</string>
     <string name="ai_translation_literal_desc">Oversetter betydningen til målspråket</string>
     <string name="ai_translation_transcribed">Transkripsjon</string>
     <string name="ai_translation_transcribed_desc">Gjør om uttalen til målspråkets skrift</string>
-    <string name="ai_api_key_required">API-nøkkel kreves</string>
-    <string name="ai_error_api_key_required">En API-nøkkel er påkrevd</string>
-    <string name="ai_error_no_lyrics">Ingen sangtekster å oversette</string>
-    <string name="ai_error_lyrics_empty">Sangteksten er tom</string>
-    <string name="ai_error_language_required">Et målspråk er påkrevd</string>
-    <string name="ai_error_unknown">Det oppstod en ukjent feil</string>
     <string name="ai_error_translation_failed">Oversettelsen mislyktes</string>
     <string name="ai_provider_help">Hent API-nøkler</string>
     <string name="ai_provider_openrouter_help">Gå til https://openrouter.ai for gratis og betalte modeller</string>
@@ -818,8 +764,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Språk</string>
     <string name="app_language_desc">Velg appens visningsspråk i systeminnstillingene</string>
-    <string name="romanize_select_all">Velg alle</string>
-    <string name="romanize_languages_title">Språk som skal latiniseres</string>
     <string name="report_problem">Rapporter et problem</string>
     <string name="hint_report_problem">Noe som ikke virker? Fortell meg om det</string>
     <string name="report_problem_body">Du trenger ikke å skrive noe. Rapporten inneholder versjonen og telefonmodellen din, hvordan lyden er satt opp akkurat nå og appens nyeste logg, slik at problemet kan finnes ut fra den alene. Lenker og kontoer utelates, og ingenting sendes med mindre du sender det selv.</string>
@@ -868,10 +812,7 @@
     <string name="onboard_start">Begynn å lytte</string>
     <string name="onboard_1_title">All musikken, uten rotet</string>
     <string name="onboard_1_body">Søk og strøm millioner av sanger, album og artister, og behold dem for lytting uten nett. Ingen egen reklame.</string>
-    <string name="onboard_2_title">Sangtekster som holder følge</string>
-    <string name="onboard_2_body">Synkroniserte sangtekster ord for ord fra flere kilder, med oversettelse og latinisering når du vil synge med på et hvilket som helst språk.</string>
     <string name="onboard_4_title">Gjør den til din egen</string>
-    <string name="onboard_4_body">Fargene følger albumomslaget, og du kan endre stilen på spilleren, minispilleren, sangtekstene og navigasjonen, med forhåndsvisning underveis.</string>
     <string name="nav_bar_style">Stil på navigasjonslinjen</string>
     <string name="nav_style_pill">Pille (Material)</string>
     <string name="nav_style_gradient">Gradientkapsel</string>
@@ -882,8 +823,6 @@
     <string name="show_home_search_bar">Vis søkefelt på Hjem</string>
     <string name="show_home_search_bar_desc">Du kan fortsatt søke fra Søk-fanen</string>
     <string name="lyrics_sources_group">Kilder og oversettelse</string>
-    <string name="lyrics_display_group">Visning</string>
-    <string name="hint_lyrics_home">Kilder, synkronisering, oversettelse, visning</string>
     <string name="hint_player">Kvalitet, krysstoning, søvntidsur, kø</string>
     <string name="hint_content">Region, eksplisitt innhold, videosanger</string>
     <string name="hint_lyrics">Sangtekstkilder og automatisk oversettelse</string>
@@ -911,7 +850,6 @@
     <string name="mini_player_design_floating">Svevende</string>
     <string name="enable_dynamic_theme_desc">Farg appen etter albumomslaget til sangen som spilles</string>
     <string name="enable_swipe_thumbnail_desc">Sveip omslaget i minispilleren for å bytte sang</string>
-    <string name="lyrics_click_change_desc">Trykk på en tekstlinje for å hoppe til det stedet</string>
     <string name="swipe_song_to_add_desc">Sveip en sang for å legge den til i køen</string>
     <string name="swipe_song_to_remove_desc">Sveip en sang for å fjerne den fra køen</string>
     <string name="show_liked_playlist_desc">Vis den automatiske spillelisten Likte sanger i biblioteket</string>
@@ -925,18 +863,6 @@
     <string name="clear_all">Tøm</string>
     <string name="beta_updates">Få betaoppdateringer</string>
     <string name="beta_updates_desc">Prøv nye versjoner før alle andre. Betaversjoner kan ha feil; slå av dette for å vente på neste stabile oppdatering.</string>
-    <string name="sync_lyrics_title">Synkroniser sangteksten</string>
-    <string name="sync_lyrics_menu_desc">Trykk i takt mens sangen spilles for å tidfeste hver linje</string>
-    <string name="sync_lyrics_hint">Trykk idet hver linje begynner</string>
-    <string name="sync_lyrics_tap">Trykk</string>
-    <string name="sync_lyrics_restart">Start på nytt</string>
-    <string name="sync_lyrics_progress">%1$d av %2$d linjer</string>
-    <string name="sync_lyrics_done">Alle linjer har fått tid. Lagre for å beholde dem.</string>
-    <string name="sync_lyrics_saved">Sangteksten er synkronisert</string>
-    <string name="sync_lyrics_other_song">Spill denne sangen for å synkronisere sangteksten</string>
-    <string name="sync_lyrics_leave">Gå ut uten å lagre?</string>
-    <string name="sync_lyrics_leave_desc">Tidene du har trykket inn, går tapt.</string>
-    <string name="sync_lyrics_leave_confirm">Gå ut</string>
     <string name="queue_selection">Valgte sanger</string>
     <string name="offline_mix">Lagret på denne telefonen</string>
     <string name="offline_mix_empty">Ingen tilkobling, og ingen sanger lagret på denne telefonen ennå. Last ned sanger for å lytte uten nett.</string>
@@ -1044,8 +970,6 @@
     <string name="whats_new_recognition_wave_desc">Den viser når den lytter og søker, med tips når en sang ikke blir funnet.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Last ned</annotation> sanger og spill dem uten nett</string>
     <string name="whats_new_core_downloads_desc">Trykk på pilen på en sang, et album eller en spilleliste, så spilles den uten tilkobling.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Synkroniserte sangtekster</annotation> lyser opp ord for ord</string>
-    <string name="whats_new_core_lyrics_desc">Med oversettelse og latinisering, fra kildene du velger.</string>
     <string name="whats_new_core_equalizer_title">En <annotation type="accent">tonekontroll med 10 bånd</annotation> og forhåndsvalg</string>
     <string name="whats_new_core_equalizer_desc">Dra hvert bånd, velg et forhåndsvalg, eller importer en AutoEQ-profil for hodetelefonene dine.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Søvntidsuret</annotation> stopper musikken for deg</string>
@@ -1055,7 +979,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Din egen musikk</annotation> spilles side om side med strømming</string>
     <string name="whats_new_core_local_music_desc">Musikkfiler på telefonen deler samme bibliotek, kø og spiller.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Utseende og følelse</annotation> gir appen ny stil</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, spiller, minispiller, sangtekster og Hjem, med forhåndsvisning underveis.</string>
     <string name="whats_new_import_title">Hent spillelister fra <annotation type="accent">hvilken som helst app</annotation></string>
     <string name="whats_new_import_desc">Lim inn en lenke fra Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana. Blazify kjenner igjen appen og finner hver sang.</string>
     <string name="wrapped_msg_1_tease">Jeg håper virkelig at du ikke blir skuffet...</string>

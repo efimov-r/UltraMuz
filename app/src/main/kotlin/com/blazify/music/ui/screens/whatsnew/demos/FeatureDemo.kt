@@ -27,7 +27,6 @@ fun FeatureDemo(
         DemoId.RECOGNITION -> RecognitionDemo(playing, quiet)
         DemoId.SEARCH_OFFLINE -> SearchOfflineDemo(playing, quiet)
         DemoId.QUEUE_SWIPE -> QueueSwipeDemo(playing, quiet)
-        DemoId.LYRICS -> LyricsDemo(playing, quiet)
         DemoId.EQUALIZER -> EqualizerDemo(playing, quiet)
         DemoId.TRENDING -> TrendingDemo(playing, quiet)
         DemoId.KEEPS_PLAYING -> KeepsPlayingDemo(playing, quiet)

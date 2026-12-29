@@ -50,11 +50,9 @@ import com.blazify.music.constants.AiSystemPromptKey
 import com.blazify.music.constants.DEFAULT_AI_SYSTEM_PROMPT
 import com.blazify.music.constants.DeeplApiKey
 import com.blazify.music.constants.DeeplFormalityKey
-import com.blazify.music.constants.LanguageCodeToName
 import com.blazify.music.constants.OpenRouterApiKey
 import com.blazify.music.constants.OpenRouterBaseUrlKey
 import com.blazify.music.constants.OpenRouterModelKey
-import com.blazify.music.constants.TranslateLanguageKey
 import com.blazify.music.constants.TranslateModeKey
 import com.blazify.music.ui.component.EnumDialog
 import com.blazify.music.ui.component.Material3SettingsGroup
@@ -69,7 +67,6 @@ fun AiSettings(navController: NavController) {
     var openRouterApiKey by rememberPreference(OpenRouterApiKey, "")
     var openRouterBaseUrl by rememberPreference(OpenRouterBaseUrlKey, "https://openrouter.ai/api/v1/chat/completions")
     var openRouterModel by rememberPreference(OpenRouterModelKey, "google/gemini-2.5-flash-lite")
-    var translateLanguage by rememberPreference(TranslateLanguageKey, "en")
     var translateMode by rememberPreference(TranslateModeKey, "Literal")
     var deeplApiKey by rememberPreference(DeeplApiKey, "")
     var deeplFormality by rememberPreference(DeeplFormalityKey, "default")
@@ -163,7 +160,6 @@ fun AiSettings(navController: NavController) {
     var showProviderHelpDialog by rememberSaveable { mutableStateOf(false) }
     var showTranslateModeDialog by rememberSaveable { mutableStateOf(false) }
     var showTranslateModeHelpDialog by rememberSaveable { mutableStateOf(false) }
-    var showLanguageDialog by rememberSaveable { mutableStateOf(false) }
     var showApiKeyDialog by rememberSaveable { mutableStateOf(false) }
     var showDeeplApiKeyDialog by rememberSaveable { mutableStateOf(false) }
     var showDeeplFormalityDialog by rememberSaveable { mutableStateOf(false) }
@@ -319,20 +315,6 @@ fun AiSettings(navController: NavController) {
                     else -> it
                 }
             },
-        )
-    }
-
-    if (showLanguageDialog) {
-        EnumDialog(
-            onDismiss = { showLanguageDialog = false },
-            onSelect = {
-                translateLanguage = it
-                showLanguageDialog = false
-            },
-            title = stringResource(R.string.ai_target_language),
-            current = translateLanguage,
-            values = LanguageCodeToName.keys.sortedBy { LanguageCodeToName[it] },
-            valueText = { LanguageCodeToName[it] ?: it },
         )
     }
 
@@ -585,67 +567,56 @@ fun AiSettings(navController: NavController) {
                 },
         )
 
-        Spacer(modifier = Modifier.height(27.dp))
+        // DeepL only translates: it takes neither a mode nor a prompt.
+        if (aiProvider != "DeepL") {
+            Spacer(modifier = Modifier.height(27.dp))
 
-        Material3SettingsGroup(
-            title = stringResource(R.string.ai_translation_mode),
-            items =
-                buildList {
-                    if (aiProvider != "DeepL") {
-                        add(
-                            Material3SettingsItem(
-                                icon = painterResource(R.drawable.translate),
-                                title = { Text(stringResource(R.string.ai_translation_mode)) },
-                                description = {
-                                    Text(
-                                        when (translateMode) {
-                                            "Literal" -> stringResource(R.string.ai_translation_literal)
-                                            "Transcribed" -> stringResource(R.string.ai_translation_transcribed)
-                                            else -> translateMode
-                                        },
-                                    )
-                                },
-                                onClick = { showTranslateModeDialog = true },
-                                trailingContent = {
-                                    IconButton(onClick = { showTranslateModeHelpDialog = true }) {
-                                        Icon(
-                                            painterResource(R.drawable.info),
-                                            contentDescription = null,
-                                            modifier = Modifier.size(20.dp),
-                                        )
-                                    }
-                                },
-                            ),
-                        )
-                        add(
-                            Material3SettingsItem(
-                                icon = painterResource(R.drawable.edit),
-                                title = { Text(stringResource(R.string.ai_system_prompt)) },
-                                description = {
-                                    Text(
-                                        if (aiSystemPrompt.isNotBlank()) {
-                                            aiSystemPrompt.take(60).let {
-                                                if (aiSystemPrompt.length > 60) "$it…" else it
-                                            }
-                                        } else {
-                                            stringResource(R.string.ai_system_prompt_default)
-                                        },
-                                    )
-                                },
-                                onClick = { showSystemPromptDialog = true },
-                            ),
-                        )
-                    }
-                    add(
+            Material3SettingsGroup(
+                title = stringResource(R.string.ai_translation_mode),
+                items =
+                    listOf(
                         Material3SettingsItem(
-                            icon = painterResource(R.drawable.language),
-                            title = { Text(stringResource(R.string.ai_target_language)) },
-                            description = { Text(LanguageCodeToName[translateLanguage] ?: translateLanguage) },
-                            onClick = { showLanguageDialog = true },
+                            icon = painterResource(R.drawable.translate),
+                            title = { Text(stringResource(R.string.ai_translation_mode)) },
+                            description = {
+                                Text(
+                                    when (translateMode) {
+                                        "Literal" -> stringResource(R.string.ai_translation_literal)
+                                        "Transcribed" -> stringResource(R.string.ai_translation_transcribed)
+                                        else -> translateMode
+                                    },
+                                )
+                            },
+                            onClick = { showTranslateModeDialog = true },
+                            trailingContent = {
+                                IconButton(onClick = { showTranslateModeHelpDialog = true }) {
+                                    Icon(
+                                        painterResource(R.drawable.info),
+                                        contentDescription = null,
+                                        modifier = Modifier.size(20.dp),
+                                    )
+                                }
+                            },
                         ),
-                    )
-                },
-        )
+                        Material3SettingsItem(
+                            icon = painterResource(R.drawable.edit),
+                            title = { Text(stringResource(R.string.ai_system_prompt)) },
+                            description = {
+                                Text(
+                                    if (aiSystemPrompt.isNotBlank()) {
+                                        aiSystemPrompt.take(60).let {
+                                            if (aiSystemPrompt.length > 60) "$it…" else it
+                                        }
+                                    } else {
+                                        stringResource(R.string.ai_system_prompt_default)
+                                    },
+                                )
+                            },
+                            onClick = { showSystemPromptDialog = true },
+                        ),
+                    ),
+            )
+        }
 
         Spacer(modifier = Modifier.height(16.dp))
     }

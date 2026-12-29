@@ -18,18 +18,7 @@
     <string name="sync_playlist">Synchronizácia playlistu</string>
     <string name="sync_disabled">Synchronizácia zakázaná</string>
     <string name="allows_for_sync_witch_youtube">Poznámka: Toto umožňuje synchronizáciu s YouTube Music. Toto sa neskôr NEDÁ zmeniť.</string>
-    <string name="generating_image">Generovanie obrázka</string>
-    <string name="please_wait">Prosím, počkajte</string>
     <string name="cancel">Zrušiť</string>
-    <string name="share_lyrics">Zdieľať texty piesní</string>
-    <string name="share_as_text">Zdieľať ako text</string>
-    <string name="share_as_image">Zdieľať ako obrázok</string>
-    <string name="max_selection_limit">Maximálny limit výberu</string>
-    <string name="share_selected">Zdieľať vybrané</string>
-    <string name="customize_colors">Prispôsobiť farby</string>
-    <string name="text_color">Farba textu</string>
-    <string name="secondary_text_color">Farba sekundárneho textu</string>
-    <string name="background_color">Farba pozadia</string>
     <string name="remove_from_cache">Odstrániť z vyrovnávacej pamäte</string>
     <string name="copy_link">Kopírovať odkaz</string>
     <string name="select">Vybrať všetko</string>
@@ -61,7 +50,6 @@
     <string name="default_style">Predvolené</string>
     <string name="enable_swipe_thumbnail">Povoliť zmenu skladby potiahnutím prstom</string>
     <string name="swipe_song_to_add">Potiahnutím skladby doľava ju pridáte do frontu alebo doprava ju prehráte ako ďalšiu</string>
-    <string name="lyrics_click_change">Zmena textu po kliknutí</string>
     <string name="slim">Tenký</string>
     <string name="slim_navbar">Tenký spodný navigačný panel</string>
     <string name="auto_playlists">Automatické zoznamy skladieb</string>
@@ -122,9 +110,6 @@
     <string name="disable_load_more_when_repeat_all_desc">Nenačítavať automaticky ďalšie skladby a podobný obsah, keď je zapnutý režim opakovania všetkých skladieb</string>
     <string name="proxy_username">Používateľské meno proxy servera</string>
     <string name="proxy_password">Heslo proxy servera</string>
-    <string name="lyrics_romanize_title">romanizácia</string>
-    <string name="line_by_line_option_title">EXPERIMENTÁLNE: Zistenie jazyka riadok po riadku</string>
-    <string name="romanize_current_track">Romanizovať aktuálnu skladbu</string>
     <string name="show_uploaded_playlist">Zobraziť zoznam skladieb \"Nahrané\"</string>
     <string name="uploaded_playlist">Nahrané</string>
     <string name="filter_uploaded">Nahrané</string>
@@ -162,10 +147,7 @@
     <string name="sync_playlist_desc">Synchronizácia playlistu s YouTube Music</string>
     <string name="primary_color_style">Primárna farba</string>
     <string name="tertiary_color_style">Terciárna farba</string>
-    <string name="lyrics_glow_effect">Povoliť efekt žiariaceho textu lyriky</string>
     <string name="enable_better_lyrics">Povoliť Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Použiť poskytovateľa Better Lyrics pre texty synchronizované slovíčko po slovíčku</string>
-    <string name="auto_scroll">Znovu synchronizovať</string>
     <string name="shuffle_playlist_first">Najprv prehrávať playlist/album náhodne</string>
     <string name="shuffle_playlist_first_desc">Pri náhodnom prehrávaní najprv prehrávaj všetky skladby z pôvodného playlistu/alba, potom podobný obsah</string>
     <string name="show_wrapped_card">Zobraziť Wrapped kartu</string>
@@ -188,10 +170,7 @@
     <string name="cache_size_warning_title">Počkajte!</string>
     <string name="cache_size_warning_message">Zvolili ste limit veľ\'kosti vyrovnávacej pamäte, ktorý je menší než ten ktorý aplikácia momentálne používa (%1$s). Ak budete pokračovať, aplikácia môže odstrániť niektoré uložené %2$s, aby sa prispôsobila novému limitu. Chcete napriek tomu pokračovať?</string>
     <string name="cache_size_warning_confirm">Pokračovať</string>
-    <string name="lyrics_animation_style">Štýl animácie slovo po slove</string>
     <string name="none">Žiadne</string>
-    <string name="lyrics_text_size">Veľkosť textu lyriky</string>
-    <string name="lyrics_line_spacing">Rozostupy lyriky</string>
     <string name="album_art_for">Obal albumu pre %s</string>
     <string name="wrapped_total_albums_title">Vypočuli ste si</string>
     <string name="wrapped_total_albums_subtitle">jedinečné albumy</string>
@@ -228,7 +207,6 @@
     <string name="show_artist_subscriber_count">Zobraziť počet odberateľov</string>
     <string name="show_less">Ukázať menej</string>
     <string name="about_artist">O umelcovi</string>
-    <string name="player_background_solid">Solídny</string>
     <string name="prevent_duplicate_tracks_in_queue">Zabráňte duplicitným skladbám vo fronte</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Pri pridávaní skladby do frontu ju odstrániť z jej predchádzajúcej pozície, ak už existuje</string>
     <string name="skip_silence_desc">Rýchly posun vpred cez tiché časti skladieb</string>
@@ -246,9 +224,7 @@
     <string name="crossfade_duration">Trvanie prelínania</string>
     <string name="crossfade_gapless">Zakázať pre albumy bez medzier</string>
     <string name="crossfade_gapless_desc">Nepoužívajte prelínanie, ak je album bez medzier</string>
-    <string name="lyrics_offset">Text skladby Offset</string>
     <string name="audio_offload_disabled_by_crossfade">Zakázané, pretože je aktívne prelínanie</string>
-    <string name="lyrics_romanize_as_main">Zobraziť romanizované lyriky ako hlavné</string>
     <string name="hide_youtube_shorts">Skryť YouTube Shorts</string>
     <string name="wrapped_thank_you">Ďakujeme za vypočutie</string>
     <string name="wrapped_special_thanks">Vytvorené s ❤️ pre milovníkov hudby</string>
@@ -285,15 +261,6 @@
     <string name="restart">Reštartovať</string>
     <string name="restart_required">Vyžaduje sa reštart!</string>
     <string name="density_restart_message">Zmena hustoty zobrazenia sa prejaví po reštarte aplikácie. Reštartovať teraz?</string>
-    <string name="lyrics_from_provider">Text od %s</string>
-    <string name="hide_status_bar_fullscreen">Skryť stavový riadok na celej obrazovke</string>
-    <string name="hide_status_bar_fullscreen_desc">Skryť stavový riadok, keď je text zobrazený na celej obrazovke</string>
-    <string name="show_interval_indicator">Zobraziť indikátor prestávky</string>
-    <string name="show_interval_indicator_desc">Počas dlhých inštrumentálnych pasáží zobrazí ukazovateľ priebehu</string>
-    <string name="respect_agent_positioning">Rešpektovať umiestnenie spevákov</string>
-    <string name="respect_agent_positioning_desc">Zarovnať text podľa role speváka (napr. vokály v pozadí)</string>
-    <string name="lyrics_animation_fade">Vyblednutie</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
     <string name="enable_lrclib_desc">Komunitná databáza synchronizovaných textov</string>
     <string name="enable_kugou_desc">Načíta texty z KuGou, populárnej čínskej hudobnej platformy</string>
     <string name="youtube_music_lyrics_note">POZNÁMKA: Texty z YouTube Music sa zobrazia automaticky, keď nie je dostupný iný zdroj. Zvyčajne nie sú synchronizované</string>
@@ -460,11 +427,7 @@
     <string name="alarm_exact_permission_desc">Udelí povolenie na presné načasovanie budíka, čo zlepší spoľahlivosť, keď je aplikácia na pozadí</string>
     <string name="alarm_battery_optimization_title">Optimalizácia batérie</string>
     <string name="alarm_battery_optimization_desc">Vypnite optimalizáciu batérie pre spoľahlivejšie budíky na pozadí</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Hľadať vo všetkých zdrojoch</string>
     <string name="lyrics_sources">Zdroje</string>
-    <string name="lyrics_choose_source">Vybrať text</string>
-    <string name="lyrics_choose_source_desc">Vyberte zdroj alebo jazyk pre túto skladbu</string>
     <string name="home_greeting_morning">Dobré\nráno 🌅</string>
     <string name="home_greeting_afternoon">Dobré\npopoludnie ☀️</string>
     <string name="home_greeting_evening">Dobrý\nvečer 🌆</string>
@@ -493,14 +456,6 @@
     <string name="varispeed_description">Prepojiť výšku tónu s rýchlosťou prehrávania, čím vznikne efekt zrýchlenia a spomalenia ako na páske</string>
     <string name="audio_track_playback_params">Použiť hardvérové spracovanie zvuku</string>
     <string name="audio_track_playback_params_description">Na zmeny rýchlosti a výšky tónu použiť AudioTrack systému Android namiesto softvérového spracovania. Spoľahlivejšie pri extrémnych hodnotách výšky tónu</string>
-    <string name="japanese_dict_title">Japonský slovník čítania</string>
-    <string name="japanese_dict_needed">Stiahnite ho, aby sa japonské texty zobrazovali latinkou (%1$d MB, jednorazovo)</string>
-    <string name="japanese_dict_installed">Stiahnuté. Japonské texty sa môžu zobrazovať latinkou</string>
-    <string name="japanese_dict_downloading">Sťahuje sa… %1$d%%</string>
-    <string name="japanese_dict_failed">Sťahovanie sa nedokončilo. Skontrolujte pripojenie a skúste to znova</string>
-    <string name="japanese_dict_prompt">Zobrazovať japonské texty latinkou? Jednorazovo sa stiahne %1$d MB.</string>
-    <string name="japanese_dict_download">Stiahnuť</string>
-    <string name="japanese_dict_not_now">Teraz nie</string>
     <string name="lastfm_own_key">Váš kľúč Last.fm API</string>
     <string name="lastfm_own_key_set">Pridaný</string>
     <string name="lastfm_own_key_missing">Potrebný pred prihlásením</string>
@@ -568,25 +523,16 @@
     <string name="together_paste">Vložiť</string>
     <string name="unblock">Odblokovať</string>
     <string name="ai_lyrics_translation">Preklad textov pomocou AI</string>
-    <string name="ai_translating_lyrics">Prekladá sa text…</string>
-    <string name="ai_lyrics_translated">Text preložený</string>
     <string name="ai_provider">Poskytovateľ</string>
     <string name="ai_base_url">Základná URL</string>
     <string name="ai_api_key">API kľúč</string>
     <string name="ai_model">Model</string>
     <string name="ai_translation_mode">Režim prekladu</string>
-    <string name="ai_target_language">Cieľový jazyk</string>
     <string name="ai_setup_guide">Prístupové údaje API</string>
     <string name="ai_translation_literal">Preklad</string>
     <string name="ai_translation_literal_desc">Preloží význam do cieľového jazyka</string>
     <string name="ai_translation_transcribed">Prepis</string>
     <string name="ai_translation_transcribed_desc">Prevedie výslovnosť do cieľového písma</string>
-    <string name="ai_api_key_required">Vyžaduje sa API kľúč</string>
-    <string name="ai_error_api_key_required">Je potrebný API kľúč</string>
-    <string name="ai_error_no_lyrics">Žiadny text na preklad</string>
-    <string name="ai_error_lyrics_empty">Text je prázdny</string>
-    <string name="ai_error_language_required">Je potrebný cieľový jazyk</string>
-    <string name="ai_error_unknown">Vyskytla sa neznáma chyba</string>
     <string name="ai_error_translation_failed">Preklad zlyhal</string>
     <string name="ai_provider_help">Získať API kľúče</string>
     <string name="ai_provider_openrouter_help">Navštívte https://openrouter.ai pre bezplatné aj platené modely</string>
@@ -832,8 +778,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Jazyk</string>
     <string name="app_language_desc">Vyberte jazyk zobrazenia aplikácie v systémových nastaveniach</string>
-    <string name="romanize_select_all">Vybrať všetko</string>
-    <string name="romanize_languages_title">Jazyky na romanizáciu</string>
     <string name="report_problem">Nahlásiť problém</string>
     <string name="hint_report_problem">Niečo nefunguje? Napíšte mi o tom</string>
     <string name="report_problem_body">Nemusíte nič písať. Hlásenie obsahuje vašu verziu a telefón, aktuálne nastavenie zvuku a nedávny záznam aplikácie, takže sa z neho samotného dá problém nájsť. Odkazy a účty sú vynechané a nič sa neodošle, kým to sami neodošlete.</string>
@@ -882,10 +826,7 @@
     <string name="onboard_start">Začať počúvať</string>
     <string name="onboard_1_title">Všetka hudba, žiadny neporiadok</string>
     <string name="onboard_1_body">Vyhľadávajte a streamujte milióny skladieb, albumov a interpretov a uložte si ich na počúvanie offline. Žiadne vlastné reklamy.</string>
-    <string name="onboard_2_title">Texty, ktoré držia krok</string>
-    <string name="onboard_2_body">Texty synchronizované slovo po slove z viacerých zdrojov, s prekladom a romanizáciou, keď si chcete zaspievať v akomkoľvek jazyku.</string>
     <string name="onboard_4_title">Prispôsobte si ho</string>
-    <string name="onboard_4_body">Farby sa riadia obalom albumu a môžete zmeniť štýl prehrávača, mini prehrávača, textov aj navigácie so živou ukážkou.</string>
     <string name="nav_bar_style">Štýl navigačného panela</string>
     <string name="nav_style_pill">Pilulka (Material)</string>
     <string name="nav_style_gradient">Prechodová kapsula</string>
@@ -896,8 +837,6 @@
     <string name="show_home_search_bar">Zobraziť vyhľadávací panel na domovskej stránke</string>
     <string name="show_home_search_bar_desc">Stále môžete vyhľadávať na karte Hľadať</string>
     <string name="lyrics_sources_group">Zdroje a preklad</string>
-    <string name="lyrics_display_group">Zobrazenie</string>
-    <string name="hint_lyrics_home">Zdroje, synchronizácia, preklad, zobrazenie</string>
     <string name="hint_player">Kvalita, prelínanie, časovač spánku, front</string>
     <string name="hint_content">Región, explicitný obsah, skladby z videí</string>
     <string name="hint_lyrics">Zdroje textov a automatický preklad</string>
@@ -925,7 +864,6 @@
     <string name="mini_player_design_floating">Plávajúci</string>
     <string name="enable_dynamic_theme_desc">Farbiť aplikáciu podľa obalu albumu prehrávanej skladby</string>
     <string name="enable_swipe_thumbnail_desc">Potiahnutím obalu v mini prehrávači zmeníte skladbu</string>
-    <string name="lyrics_click_change_desc">Klepnutím na riadok textu preskočíte na daný okamih</string>
     <string name="swipe_song_to_add_desc">Potiahnutím skladby ju pridáte do frontu</string>
     <string name="swipe_song_to_remove_desc">Potiahnutím skladby ju odstránite z frontu</string>
     <string name="show_liked_playlist_desc">Zobraziť v knižnici automatický playlist Obľúbené skladby</string>
@@ -939,18 +877,6 @@
     <string name="clear_all">Vymazať</string>
     <string name="beta_updates">Dostávať beta aktualizácie</string>
     <string name="beta_updates_desc">Vyskúšajte nové verzie skôr ako ostatní. Beta verzie môžu mať chyby; vypnite to a počkajte na ďalšiu stabilnú aktualizáciu.</string>
-    <string name="sync_lyrics_title">Synchronizovať text</string>
-    <string name="sync_lyrics_menu_desc">Klepaním počas prehrávania skladby načasujte každý riadok</string>
-    <string name="sync_lyrics_hint">Klepnite, keď začína každý riadok</string>
-    <string name="sync_lyrics_tap">Klepnúť</string>
-    <string name="sync_lyrics_restart">Začať odznova</string>
-    <string name="sync_lyrics_progress">%1$d z %2$d riadkov</string>
-    <string name="sync_lyrics_done">Každý riadok má svoj čas. Uložením ich ponecháte.</string>
-    <string name="sync_lyrics_saved">Text synchronizovaný</string>
-    <string name="sync_lyrics_other_song">Prehrajte túto skladbu, aby ste mohli synchronizovať jej text</string>
-    <string name="sync_lyrics_leave">Odísť bez uloženia?</string>
-    <string name="sync_lyrics_leave_desc">Načasovania, ktoré ste naklepali, sa stratia.</string>
-    <string name="sync_lyrics_leave_confirm">Odísť</string>
     <string name="queue_selection">Vybrané skladby</string>
     <string name="offline_mix">Uložené v tomto telefóne</string>
     <string name="offline_mix_empty">Žiadne pripojenie a v tomto telefóne zatiaľ nie sú uložené žiadne skladby. Stiahnite si skladby na počúvanie offline.</string>
@@ -1058,8 +984,6 @@
     <string name="whats_new_recognition_wave_desc">Ukazuje, kedy počúva a hľadá, a ak sa skladba nenájde, poradí.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Sťahujte</annotation> skladby na počúvanie offline</string>
     <string name="whats_new_core_downloads_desc">Klepnite na šípku pri skladbe, albume alebo playliste a bude hrať aj bez pripojenia.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Synchronizované texty</annotation> sa rozsvecujú slovo po slove</string>
-    <string name="whats_new_core_lyrics_desc">S prekladom a romanizáciou, zo zdrojov, ktoré si vyberiete.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">10-pásmový ekvalizér</annotation> s predvoľbami</string>
     <string name="whats_new_core_equalizer_desc">Potiahnite každé pásmo, vyberte predvoľbu alebo importujte profil AutoEQ pre svoje slúchadlá.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Časovač spánku</annotation> zastaví hudbu za vás</string>
@@ -1069,7 +993,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Vaša vlastná hudba</annotation> hrá popri streamovaní</string>
     <string name="whats_new_core_local_music_desc">Hudobné súbory v telefóne zdieľajú tú istú knižnicu, front aj prehrávač.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Vzhľad a dojem</annotation> zmení štýl aplikácie</string>
-    <string name="whats_new_core_look_and_feel_desc">Téma, prehrávač, mini prehrávač, texty a domovská stránka so živou ukážkou.</string>
     <string name="whats_new_import_title">Preneste playlisty z <annotation type="accent">akejkoľvek aplikácie</annotation></string>
     <string name="whats_new_import_desc">Vložte odkaz zo Spotify, Apple Music, YouTube Music, JioSaavn, Deezer alebo Gaana. Blazify spozná aplikáciu a nájde každú skladbu.</string>
     <string name="wrapped_msg_1_tease">Naozaj dúfam, že nebudete sklamaní...</string>

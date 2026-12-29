@@ -29,18 +29,7 @@
     <string name="allows_for_sync_witch_youtube">NOTE: This option enables syncing with YouTube Music and CANNOT be changed later</string>
 
     <string name="and">and</string>
-    <string name="generating_image">Generating image…</string>
-    <string name="please_wait">Please wait</string>
     <string name="cancel">Cancel</string>
-    <string name="share_lyrics">Share lyrics</string>
-    <string name="share_as_text">Share as text</string>
-    <string name="share_as_image">Share as image</string>
-    <string name="max_selection_limit">Maximum selection limit reached</string>
-    <string name="share_selected">Share selected</string>
-    <string name="customize_colors">Customize colors</string>
-    <string name="text_color">Text color</string>
-    <string name="secondary_text_color">Secondary text color</string>
-    <string name="background_color">Background color</string>
 
     <string name="remove_from_cache">Remove from cache</string>
 
@@ -92,7 +81,6 @@
     <string name="similar_content">Similar content</string>
 
     <string name="player_background_style">Player background style</string>
-    <string name="player_background_solid">Solid</string>
     <string name="follow_theme">Follow theme</string>
     <string name="gradient">Gradient</string>
     <string name="player_background_blur">Blur</string>
@@ -108,32 +96,16 @@
     <string name="enable_swipe_thumbnail">Enable swipe to change song</string>
     <string name="swipe_song_to_add">Swipe left to add the song to the queue, or right to play it next</string>
     <string name="swipe_song_to_remove">Swipe to remove the song from the playlist</string>
-    <string name="lyrics_click_change">Change lyrics on tap</string>
-    <string name="lyrics_from_provider">Lyrics from %s</string>
-    <string name="hide_status_bar_fullscreen">Hide status bar on fullscreen</string>
-    <string name="hide_status_bar_fullscreen_desc">Hide the status bar when lyrics fullscreen mode is active</string>
-    <string name="show_interval_indicator">Show interval indicator</string>
-    <string name="show_interval_indicator_desc">Shows a progress bar during long instrumental gaps</string>
-    <string name="respect_agent_positioning">Respect agent positioning</string>
-    <string name="respect_agent_positioning_desc">Align lyrics based on the agent role (e.g. background vocals)</string>
-    <string name="lyrics_glow_effect">Enable glowing lyrics effect</string>
-    <string name="lyrics_animation_style">Lyrics animation style</string>
-    <string name="lyrics_animation_fade">Fade</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
-    <string name="lyrics_text_size">Lyrics text size</string>
-    <string name="lyrics_line_spacing">Lyrics line spacing</string>
     <string name="enable_lrclib_desc">Community-driven synchronized lyrics database</string>
     <string name="enable_kugou_desc">Pulls lyrics from KuGou, a popular Chinese music platform</string>
     <string name="youtube_music_lyrics_note">NOTE: YouTube Music lyrics will be shown automatically when no other source is available. They are usually not synchronized</string>
     <string name="enable_better_lyrics">Enable Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Syllable-synced lyrics for any song, perfect for karaoke</string>
     <string name="enable_paxsenix">Enable Paxsenix</string>
     <string name="enable_paxsenix_desc">High-quality synchronized lyrics from Paxsenix API</string>
     <string name="enable_lyricsplus">Enable LyricsPlus</string>
     <string name="enable_lyricsplus_desc">Synchronized lyrics from multiple sources</string>
     <string name="lyrics_provider_selection">Provider selection</string>
     <string name="lyrics_provider_selection_desc">Choose which lyrics providers are enabled</string>
-    <string name="auto_scroll">Re-sync</string>
     <string name="slim">Slim</string>
     <string name="slider_style_capsule">Capsule</string>
     <string name="audio_output">Audio output</string>
@@ -411,20 +383,8 @@
     <string name="crossfade_gapless">Disable for gapless albums</string>
     <string name="crossfade_gapless_desc">Skip crossfade for albums designed to play without gaps</string>
 
-    <!-- Romanization Settings -->
-    <string name="lyrics_romanize_title">Romanization</string>
-    <string name="line_by_line_option_title">Detect language line-by-line</string>
-    <string name="romanize_current_track">Romanize current track</string>
-
-    <!-- Lyrics Offset Settings -->
-    <string name="lyrics_offset">Lyrics offset</string>
-
     <!-- Lyrics search dialog -->
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Find in all sources</string>
     <string name="lyrics_sources">Sources</string>
-    <string name="lyrics_choose_source">Choose lyrics</string>
-    <string name="lyrics_choose_source_desc">Pick a source or language for this song</string>
 
     <!-- Home header -->
     <string name="home_greeting_morning">Good\nMorning 🌅</string>
@@ -478,8 +438,6 @@
     <string name="audio_track_playback_params">Use hardware audio processing</string>
     <string name="audio_track_playback_params_description">Use Android\'s AudioTrack for speed/pitch changes instead of software processing. More reliable for extreme pitch values</string>
 
-    <string name="lyrics_romanize_as_main">Show romanized lyrics as main</string>
-
     <string name="integrations">Integrations</string>
     <string name="username">Username</string>
     <string name="password">Password</string>
@@ -491,14 +449,6 @@
     <string name="last_fm_send_likes">Sync Loved and Unloved</string>
     <string name="last_fm_send_likes_description">Love or unlove songs in Last.fm when you like or unlike them in Blazify</string>
     <string name="logging_in">Logging in…</string>
-    <string name="japanese_dict_title">Japanese reading dictionary</string>
-    <string name="japanese_dict_needed">Download it to show Japanese lyrics in English letters (%1$d MB, once)</string>
-    <string name="japanese_dict_installed">Downloaded. Japanese lyrics can show in English letters</string>
-    <string name="japanese_dict_downloading">Downloading… %1$d%%</string>
-    <string name="japanese_dict_failed">The download didn\'t finish. Check your connection and try again</string>
-    <string name="japanese_dict_prompt">Show Japanese lyrics in English letters? This downloads %1$d MB once.</string>
-    <string name="japanese_dict_download">Download</string>
-    <string name="japanese_dict_not_now">Not now</string>
     <string name="lastfm_own_key">Your Last.fm API key</string>
     <string name="lastfm_own_key_set">Added</string>
     <string name="lastfm_own_key_missing">Needed before you can log in</string>
@@ -658,25 +608,16 @@
 
     <!-- AI Lyrics Translation -->
     <string name="ai_lyrics_translation">AI lyrics translation</string>
-    <string name="ai_translating_lyrics">Translating lyrics…</string>
-    <string name="ai_lyrics_translated">Lyrics translated</string>
     <string name="ai_provider">Provider</string>
     <string name="ai_base_url">Base URL</string>
     <string name="ai_api_key">API key</string>
     <string name="ai_model">Model</string>
     <string name="ai_translation_mode">Translation mode</string>
-    <string name="ai_target_language">Target language</string>
     <string name="ai_setup_guide">API credentials</string>
     <string name="ai_translation_literal">Translation</string>
     <string name="ai_translation_literal_desc">Translates the meaning into the target language</string>
     <string name="ai_translation_transcribed">Transcription</string>
     <string name="ai_translation_transcribed_desc">Converts pronunciation into the target script</string>
-    <string name="ai_api_key_required">API key required</string>
-    <string name="ai_error_api_key_required">An API key is required</string>
-    <string name="ai_error_no_lyrics">No lyrics to translate</string>
-    <string name="ai_error_lyrics_empty">Lyrics are empty</string>
-    <string name="ai_error_language_required">A target language is required</string>
-    <string name="ai_error_unknown">An unknown error occurred</string>
     <string name="ai_error_translation_failed">Translation failed</string>
     <string name="ai_provider_help">Get API keys</string>
     <string name="ai_provider_openrouter_help">Visit https://openrouter.ai for free and paid models</string>
@@ -966,8 +907,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Language</string>
     <string name="app_language_desc">Choose the app\'s display language in system settings</string>
-    <string name="romanize_select_all">Select all</string>
-    <string name="romanize_languages_title">Languages to romanize</string>
     <string name="report_problem">Report a problem</string>
     <string name="hint_report_problem">Something not working? Tell me about it</string>
     <string name="report_problem_body">You don\'t need to write anything. The report carries your version and phone, how the sound is set up right now and the app\'s recent log, so the problem can be found from it alone. Links and accounts are left out, and nothing is sent unless you send it.</string>
@@ -1030,10 +969,7 @@
     <string name="onboard_start">Start listening</string>
     <string name="onboard_1_title">All the music, none of the clutter</string>
     <string name="onboard_1_body">Search and stream millions of songs, albums and artists, and keep them for offline listening. No ads of its own.</string>
-    <string name="onboard_2_title">Lyrics that keep up</string>
-    <string name="onboard_2_body">Word-by-word synced lyrics from several sources, with translation and romanization when you want to sing along in any language.</string>
     <string name="onboard_4_title">Make it yours</string>
-    <string name="onboard_4_body">Colours follow your album art, and you can restyle the player, mini-player, lyrics and navigation, with a live preview as you go.</string>
     <string name="nav_bar_style">Navigation bar style</string>
     <string name="nav_style_pill">Pill (Material)</string>
     <string name="nav_style_gradient">Gradient capsule</string>
@@ -1044,8 +980,6 @@
     <string name="show_home_search_bar">Show search bar on Home</string>
     <string name="show_home_search_bar_desc">You can still search from the Search tab</string>
     <string name="lyrics_sources_group">Sources &amp; translation</string>
-    <string name="lyrics_display_group">Display</string>
-    <string name="hint_lyrics_home">Sources, sync, translation, display</string>
     <string name="hint_player">Quality, crossfade, sleep timer, queue</string>
     <string name="hint_content">Region, explicit, video songs</string>
     <string name="hint_lyrics">Lyric sources and auto-translate</string>
@@ -1079,7 +1013,6 @@
     <!-- Toggle descriptions (what each does) -->
     <string name="enable_dynamic_theme_desc">Colour the app from the album art of the song that\'s playing</string>
     <string name="enable_swipe_thumbnail_desc">Swipe the mini-player artwork to change songs</string>
-    <string name="lyrics_click_change_desc">Tap a lyric line to jump to that moment</string>
     <string name="swipe_song_to_add_desc">Swipe a song to add it to the queue</string>
     <string name="swipe_song_to_remove_desc">Swipe a song to remove it from the queue</string>
     <string name="show_liked_playlist_desc">Show the Liked Songs auto-playlist in your library</string>
@@ -1105,19 +1038,6 @@
     <string name="beta_updates">Get beta updates</string>
     <string name="beta_updates_desc">Try new versions before everyone else. Betas can have bugs; turn this off to wait for the next stable update.</string>
 
-    <!-- Sync your own lyrics -->
-    <string name="sync_lyrics_title">Sync the lyrics</string>
-    <string name="sync_lyrics_menu_desc">Tap along as the song plays to time each line</string>
-    <string name="sync_lyrics_hint">Tap as each line begins</string>
-    <string name="sync_lyrics_tap">Tap</string>
-    <string name="sync_lyrics_restart">Start over</string>
-    <string name="sync_lyrics_progress">%1$d of %2$d lines</string>
-    <string name="sync_lyrics_done">Every line has its time. Save to keep them.</string>
-    <string name="sync_lyrics_saved">Lyrics synced</string>
-    <string name="sync_lyrics_other_song">Play this song to sync its lyrics</string>
-    <string name="sync_lyrics_leave">Leave without saving?</string>
-    <string name="sync_lyrics_leave_desc">The times you tapped will be lost.</string>
-    <string name="sync_lyrics_leave_confirm">Leave</string>
     <!-- The queue's name when playing songs picked by hand from a list -->
     <string name="queue_selection">Selected songs</string>
     <!-- The queue's name when Home's shuffle or the greeting card's buttons play saved songs with no connection -->
@@ -1251,8 +1171,6 @@
 
     <string name="whats_new_core_downloads_title"><annotation type="accent">Download</annotation> songs to play offline</string>
     <string name="whats_new_core_downloads_desc">Tap the arrow on a song, album or playlist, and it plays with no connection.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Synced lyrics</annotation> light up word by word</string>
-    <string name="whats_new_core_lyrics_desc">With translation and romanization, from the sources you choose.</string>
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Six player designs</annotation> to choose from</string>
     <string name="whats_new_core_player_designs_desc">Classic, Ring, Full Art, Record, Cassette and Radio, coloured by the song.</string>
     <string name="whats_new_core_equalizer_title">A <annotation type="accent">10-band equalizer</annotation> with presets</string>
@@ -1264,7 +1182,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Your own music</annotation> plays beside streaming</string>
     <string name="whats_new_core_local_music_desc">Music files on your phone share the same library, queue and player.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Look &amp; Feel</annotation> restyles the app</string>
-    <string name="whats_new_core_look_and_feel_desc">Theme, player, mini-player, lyrics and Home, with a live preview as you go.</string>
     <!-- Wrapped: the line before the minutes count, and the one after it. **…** is shown bold in amber; %d is the minutes. -->
     <string name="wrapped_msg_1_tease">I really hope you are not disappointed...</string>
     <string name="wrapped_msg_1_reveal">That\'s **%d minutes**. Just warming up?</string>

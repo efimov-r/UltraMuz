@@ -83,7 +83,6 @@
     <string name="file_size">Taille du fichier</string>
     <string name="unknown">Inconnu</string>
     <string name="copied">Copié dans le presse-papiers</string>
-    <string name="search_lyrics">Rechercher les paroles</string>
     <string name="edit_song">Éditer le titre</string>
     <string name="song_title">Titre</string>
     <string name="song_artists">Artistes du titre</string>
@@ -149,10 +148,6 @@
     <string name="enable_dynamic_theme">Activer le thème dynamique</string>
     <string name="pure_black">Noir profond</string>
     <string name="default_open_tab">Menu ouvert par défaut</string>
-    <string name="lyrics_text_position">Position du texte des paroles</string>
-    <string name="left">Gauche</string>
-    <string name="center">Centre</string>
-    <string name="right">Droite</string>
     <string name="content">Contenu</string>
     <string name="login">Connexion</string>
     <string name="content_language">Langue du contenu par défaut</string>

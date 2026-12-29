@@ -29,10 +29,9 @@ import androidx.compose.ui.unit.sp
  * One button of the player's bottom row: queue, sleep timer, lyrics.
  *
  * The icon sits above its name so the row reads as three equal columns rather
- * than three labels of different widths, and so the state of each is legible at
- * a glance. That state is the point of the thing. A lyrics button that looks
- * identical whether lyrics are showing or not leaves you tapping it to find
- * out, which is how you end up turning off what you meant to turn on.
+ * than three labels of different widths, and so a running sleep timer is legible
+ * at a glance. Queue and lyrics open something over the player and are never
+ * active; lyrics is pale and does nothing while the song has none.
  */
 @Composable
 fun PlayerBottomButton(
@@ -42,10 +41,11 @@ fun PlayerBottomButton(
     tint: Color,
     activeTint: Color,
     modifier: Modifier = Modifier,
+    enabled: Boolean = true,
     contentDescription: String? = null,
     onClick: () -> Unit,
 ) {
-    val color = if (active) activeTint else tint.copy(alpha = 0.85f)
+    val color = if (active) activeTint else tint.copy(alpha = if (enabled) 0.85f else 0.4f)
 
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -59,6 +59,7 @@ fun PlayerBottomButton(
                 .clickable(
                     indication = null,
                     interactionSource = remember { MutableInteractionSource() },
+                    enabled = enabled,
                     onClick = onClick,
                 )
                 .padding(vertical = 6.dp, horizontal = 4.dp),

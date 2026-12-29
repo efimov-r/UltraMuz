@@ -17,18 +17,7 @@
     <string name="sync_playlist">Sincronizează playlistul</string>
     <string name="sync_disabled">Sincronizare dezactivată</string>
     <string name="allows_for_sync_witch_youtube">Notă: Această setare activează sincronizarea cu YouTube Music și NU poate fi modificată mai târziu</string>
-    <string name="generating_image">Se generează imaginea…</string>
-    <string name="please_wait">Așteaptă</string>
     <string name="cancel">Anulează</string>
-    <string name="share_lyrics">Distribuie versurile</string>
-    <string name="share_as_text">Distribuie ca text</string>
-    <string name="share_as_image">Distribuie ca imagine</string>
-    <string name="max_selection_limit">Limita maximă a selecției atinsă</string>
-    <string name="share_selected">Distribuie selectatele</string>
-    <string name="customize_colors">Personalizează culorile</string>
-    <string name="text_color">Culoarea textului</string>
-    <string name="secondary_text_color">Culoarea secundară a textului</string>
-    <string name="background_color">Culoarea fundalului</string>
     <string name="remove_from_cache">Elimină din cache</string>
     <string name="copy_link">Copiază linkul</string>
     <string name="select">Selectează tot</string>
@@ -51,7 +40,6 @@
     <string name="default_style">Prestabilită</string>
     <string name="enable_swipe_thumbnail">Activează glisarea pentru schimbarea melodiei</string>
     <string name="swipe_song_to_add">Glisează la stânga pentru a adăuga melodia la coadă sau la dreapta pentru a o reda următoarea</string>
-    <string name="lyrics_click_change">Schimbă versurile la apăsare</string>
     <string name="slim">Subțire</string>
     <string name="slim_navbar">Bară de navigare compactă</string>
     <string name="auto_playlists">Playlisturi automate</string>
@@ -120,9 +108,6 @@
     <string name="starting_radio">Se pornește radioul…</string>
     <string name="proxy_username">Nume de utilizator proxy</string>
     <string name="proxy_password">Parolă proxy</string>
-    <string name="lyrics_romanize_title">Romanizare</string>
-    <string name="line_by_line_option_title">Detectează limba linie cu linie</string>
-    <string name="romanize_current_track">Romanizează pista curentă</string>
     <string name="edit_playlist_cover">Editează coperta playlistului</string>
     <string name="edit_playlist_cover_note">NOTĂ: Contul tău trebuie să fie asociat cu un număr de telefon verificat pe YouTube Music pentru a putea schimba coperta playlistului</string>
     <string name="edit_playlist_cover_note_wait">După selectarea unei imagini, așteaptă un moment pentru ca noua coperta să apară la playlistul tău</string>
@@ -154,7 +139,6 @@
     <string name="last_fm_send_likes_description">Apreciază sau dezapreciază melodiile în Last.fm atunci când le apreciezi sau dezapreciezi în Blazify</string>
     <string name="primary_color_style">Culoare principală</string>
     <string name="tertiary_color_style">Culoare terțiară</string>
-    <string name="auto_scroll">Resincronizare</string>
     <string name="logging_in">Se conectează…</string>
     <string name="hide_video_songs">Ascunde melodiile video</string>
     <string name="details_desc">Vezi detaliile melodiei</string>
@@ -180,16 +164,11 @@
     <string name="share_playlist_desc">Distribuie acest playlist cu alții</string>
     <string name="delete_playlist_desc">Elimină acest playlist permanent</string>
     <string name="sync_playlist_desc">Sincronizează acest playlist cu YouTube Music</string>
-    <string name="lyrics_glow_effect">Activează efectul de strălucire al versurilor</string>
     <string name="enable_better_lyrics">Activează Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Versuri sincronizate pe silabe pentru orice melodie, perfecte pentru karaoke</string>
     <string name="shuffle_playlist_first">Amestecă playlistul sau albumul mai întâi</string>
     <string name="shuffle_playlist_first_desc">Când amestecarea este pornită, redă toate melodiile din playlistul sau albumul curent mai întâi, apoi redă conținut similar</string>
     <string name="show_wrapped_card">Afișează cardul Wrapped</string>
-    <string name="lyrics_animation_style">Stil de animație al versurilor</string>
     <string name="none">Fără</string>
-    <string name="lyrics_text_size">Mărimea textului versurilor</string>
-    <string name="lyrics_line_spacing">Spațierea între versuri</string>
     <string name="album_art_for">Coperta albumului pentru %s</string>
     <string name="wrapped_total_albums_title">Ai ascultat</string>
     <string name="wrapped_total_albums_subtitle">albume unice!</string>
@@ -257,7 +236,6 @@
     <string name="skip_silence_instant_desc">Sari direct peste momentele silențioase în loc să mărești viteza de redare</string>
     <string name="remember_shuffle_and_repeat">Memorează modurile de amestecare și de repetare</string>
     <string name="remember_shuffle_and_repeat_desc">Memorează setările modurilor de amestecare și de repetare atunci când aplicația este repornită</string>
-    <string name="lyrics_offset">Decalaj versuri</string>
     <string name="system_equalizer">Egalizator de sistem</string>
     <string name="previous">Anterioara</string>
     <string name="play_pause">Redă/Pauză</string>
@@ -302,23 +280,14 @@
     <string name="unmute">Scoate de pe mut</string>
     <string name="unblock">Deblochează</string>
     <string name="ai_lyrics_translation">Traducerea versurilor cu AI</string>
-    <string name="ai_translating_lyrics">Se traduc versurile…</string>
-    <string name="ai_lyrics_translated">Versuri traduse</string>
     <string name="ai_provider">Furnizor</string>
     <string name="ai_base_url">URL de bază</string>
     <string name="ai_api_key">Cheie API</string>
     <string name="ai_model">Model</string>
     <string name="ai_translation_mode">Mod de traducere</string>
-    <string name="ai_target_language">Limba țintă</string>
     <string name="ai_setup_guide">Acreditări API</string>
     <string name="ai_translation_literal">Traducere</string>
     <string name="ai_translation_transcribed">Transcriere</string>
-    <string name="ai_api_key_required">Cheie API necesară</string>
-    <string name="ai_error_api_key_required">O cheie pentru API este necesară</string>
-    <string name="ai_error_no_lyrics">Niciun vers de tradus</string>
-    <string name="ai_error_lyrics_empty">Versurile sunt goale</string>
-    <string name="ai_error_language_required">O limbă țintă este necesară</string>
-    <string name="ai_error_unknown">A apărut o eroare necunoscută</string>
     <string name="ai_error_translation_failed">Traducere eșuată</string>
     <string name="palette_rose">Trandafir</string>
     <string name="palette_sky_blue">Cer albastru</string>
@@ -377,8 +346,6 @@
     <string name="ai_deepl_formality_more">Mai formal</string>
     <string name="ai_deepl_formality_less">Mai puțin formal</string>
     <string name="resume_on_bluetooth_connect">Reia redarea la conectarea unui dispozitiv Bluetooth</string>
-    <string name="lyrics_romanize_as_main">Afișează versurile romanizate ca principale</string>
-    <string name="player_background_solid">Solid</string>
     <string name="display_density">Densitatea afișajului</string>
     <string name="restart">Repornire</string>
     <string name="restart_required">Repornire necesară!</string>
@@ -564,15 +531,6 @@
     <string name="android_auto_target_playlist_not_set">Niciun playlist selectat. Alege unul în setările Android Auto</string>
     <string name="your_daily_discover">Descoperirile tale zilnice</string>
     <string name="parsed_from_link">S-a analizat din link</string>
-    <string name="lyrics_from_provider">Versuri de la %s</string>
-    <string name="hide_status_bar_fullscreen">Ascunde bara de status în modul ecran complet</string>
-    <string name="hide_status_bar_fullscreen_desc">Ascunde bara de status atunci când versurile sunt afișate în modul ecran complet</string>
-    <string name="show_interval_indicator">Afișează indicatorul de intervale</string>
-    <string name="show_interval_indicator_desc">Afișează o bară de progres în timpul pauzelor instrumentale lungi</string>
-    <string name="respect_agent_positioning">Respectă poziționarea agentului</string>
-    <string name="respect_agent_positioning_desc">Aliniază versurile pe baza rolului de agent (de ex. vocea de fundal)</string>
-    <string name="lyrics_animation_fade">Estompare</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
     <string name="enable_paxsenix">Activează Paxsenix</string>
     <string name="enable_paxsenix_desc">Versuri sincronizate de înaltă calitate de la API-ul Paxsenix</string>
     <string name="speed">Viteza de redare</string>
@@ -706,11 +664,7 @@
     <string name="sleep_timer_start">PORNEȘTE</string>
     <string name="sleep_timer_reset">RESETEAZĂ</string>
     <string name="sleep_timer_end">ÎNCHEIE</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Caută în toate sursele</string>
     <string name="lyrics_sources">Surse</string>
-    <string name="lyrics_choose_source">Alege versurile</string>
-    <string name="lyrics_choose_source_desc">Alege o sursă sau o limbă pentru această melodie</string>
     <string name="home_greeting_morning">Bună\ndimineața 🌅</string>
     <string name="home_greeting_afternoon">Bună\nziua ☀️</string>
     <string name="home_greeting_evening">Bună\nseara 🌆</string>
@@ -734,14 +688,6 @@
     <string name="update_open_downloads">Deschide Descărcări</string>
     <string name="update_no_download">Această versiune nu are atașat niciun fișier de descărcat.</string>
     <string name="update_up_to_date">Ai cea mai recentă versiune</string>
-    <string name="japanese_dict_title">Dicționar de citire japoneză</string>
-    <string name="japanese_dict_needed">Descarcă-l pentru a afișa versurile japoneze cu litere latine (%1$d MB, o singură dată)</string>
-    <string name="japanese_dict_installed">Descărcat. Versurile japoneze pot fi afișate cu litere latine</string>
-    <string name="japanese_dict_downloading">Se descarcă… %1$d%%</string>
-    <string name="japanese_dict_failed">Descărcarea nu s-a terminat. Verifică-ți conexiunea și încearcă din nou</string>
-    <string name="japanese_dict_prompt">Afișezi versurile japoneze cu litere latine? Se vor descărca %1$d MB o singură dată.</string>
-    <string name="japanese_dict_download">Descarcă</string>
-    <string name="japanese_dict_not_now">Nu acum</string>
     <string name="lastfm_own_key">Cheia ta API Last.fm</string>
     <string name="lastfm_own_key_set">Adăugată</string>
     <string name="lastfm_own_key_missing">Necesară înainte de a te putea conecta</string>
@@ -838,8 +784,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Limbă</string>
     <string name="app_language_desc">Alege limba de afișare a aplicației din setările sistemului</string>
-    <string name="romanize_select_all">Selectează tot</string>
-    <string name="romanize_languages_title">Limbi de romanizat</string>
     <string name="report_problem">Raportează o problemă</string>
     <string name="hint_report_problem">Ceva nu funcționează? Spune-mi despre asta</string>
     <string name="report_problem_body">Nu trebuie să scrii nimic. Raportul conține versiunea și telefonul tău, cum e setat sunetul acum și jurnalul recent al aplicației, așa că problema poate fi găsită doar din el. Linkurile și conturile sunt lăsate deoparte și nu se trimite nimic decât dacă îl trimiți tu.</string>
@@ -893,10 +837,7 @@
     <string name="onboard_start">Începe să asculți</string>
     <string name="onboard_1_title">Toată muzica, fără aglomerație</string>
     <string name="onboard_1_body">Caută și ascultă în streaming milioane de melodii, albume și artiști și păstrează-le pentru ascultare offline. Fără reclame proprii.</string>
-    <string name="onboard_2_title">Versuri care țin pasul</string>
-    <string name="onboard_2_body">Versuri sincronizate cuvânt cu cuvânt din mai multe surse, cu traducere și romanizare când vrei să cânți în orice limbă.</string>
     <string name="onboard_4_title">Fă-o a ta</string>
-    <string name="onboard_4_body">Culorile urmează coperta albumului și poți restiliza playerul, mini-playerul, versurile și navigarea, cu previzualizare live pe parcurs.</string>
     <string name="nav_bar_style">Stilul barei de navigare</string>
     <string name="nav_style_pill">Pastilă (Material)</string>
     <string name="nav_style_gradient">Capsulă cu gradient</string>
@@ -907,8 +848,6 @@
     <string name="show_home_search_bar">Afișează bara de căutare pe ecranul Acasă</string>
     <string name="show_home_search_bar_desc">Poți căuta în continuare din fila Căutare</string>
     <string name="lyrics_sources_group">Surse și traducere</string>
-    <string name="lyrics_display_group">Afișare</string>
-    <string name="hint_lyrics_home">Surse, sincronizare, traducere, afișare</string>
     <string name="hint_player">Calitate, tranziție lină, temporizator de somn, coadă</string>
     <string name="hint_content">Regiune, conținut explicit, videoclipuri</string>
     <string name="hint_lyrics">Surse de versuri și traducere automată</string>
@@ -936,7 +875,6 @@
     <string name="mini_player_design_floating">Plutitor</string>
     <string name="enable_dynamic_theme_desc">Colorează aplicația după coperta melodiei care se redă</string>
     <string name="enable_swipe_thumbnail_desc">Glisează coperta din mini-player pentru a schimba melodia</string>
-    <string name="lyrics_click_change_desc">Atinge un vers pentru a sări la acel moment</string>
     <string name="swipe_song_to_add_desc">Glisează o melodie pentru a o adăuga la coadă</string>
     <string name="swipe_song_to_remove_desc">Glisează o melodie pentru a o elimina din coadă</string>
     <string name="show_liked_playlist_desc">Afișează playlistul automat Melodii apreciate în biblioteca ta</string>
@@ -955,18 +893,6 @@
     <string name="clear_all">Șterge</string>
     <string name="beta_updates">Primește actualizări beta</string>
     <string name="beta_updates_desc">Încearcă versiunile noi înaintea tuturor. Versiunile beta pot avea erori; dezactivează opțiunea pentru a aștepta următoarea actualizare stabilă.</string>
-    <string name="sync_lyrics_title">Sincronizează versurile</string>
-    <string name="sync_lyrics_menu_desc">Atinge în ritmul melodiei pentru a potrivi timpul fiecărui vers</string>
-    <string name="sync_lyrics_hint">Atinge când începe fiecare vers</string>
-    <string name="sync_lyrics_tap">Atinge</string>
-    <string name="sync_lyrics_restart">Ia-o de la capăt</string>
-    <string name="sync_lyrics_progress">%1$d din %2$d versuri</string>
-    <string name="sync_lyrics_done">Fiecare vers are timpul său. Salvează pentru a le păstra.</string>
-    <string name="sync_lyrics_saved">Versuri sincronizate</string>
-    <string name="sync_lyrics_other_song">Redă această melodie pentru a-i sincroniza versurile</string>
-    <string name="sync_lyrics_leave">Ieși fără a salva?</string>
-    <string name="sync_lyrics_leave_desc">Timpii pe care i-ai marcat se vor pierde.</string>
-    <string name="sync_lyrics_leave_confirm">Ieși</string>
     <string name="queue_selection">Melodii selectate</string>
     <string name="offline_mix">Salvate pe acest telefon</string>
     <string name="offline_mix_empty">Nu există conexiune și încă nu ai melodii salvate pe acest telefon. Descarcă melodii pentru a asculta offline.</string>
@@ -1079,8 +1005,6 @@
     <string name="whats_new_recognition_wave_desc">Arată când ascultă și când caută, cu sfaturi când o melodie nu este găsită.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Descarcă</annotation> melodii pentru a le asculta offline</string>
     <string name="whats_new_core_downloads_desc">Atinge săgeata de pe o melodie, un album sau un playlist și va fi redat fără conexiune.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Versurile sincronizate</annotation> se aprind cuvânt cu cuvânt</string>
-    <string name="whats_new_core_lyrics_desc">Cu traducere și romanizare, din sursele pe care le alegi.</string>
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Șase designuri de player</annotation> din care să alegi</string>
     <string name="whats_new_core_player_designs_desc">Clasic, Inel, Copertă completă, Vinil, Casetă și Radio, colorate după melodie.</string>
     <string name="whats_new_core_equalizer_title">Un <annotation type="accent">egalizator cu 10 benzi</annotation> cu presetări</string>
@@ -1092,7 +1016,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Muzica ta</annotation> se redă alături de streaming</string>
     <string name="whats_new_core_local_music_desc">Fișierele de muzică de pe telefon folosesc aceeași bibliotecă, coadă și player.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspect și stil</annotation> restilizează aplicația</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, playerul, mini-playerul, versurile și ecranul Acasă, cu previzualizare live pe parcurs.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">Un <annotation type="accent">radio de epocă</annotation> îți cântă melodiile</string>
     <string name="whats_new_radio_player_desc">Un nou design de player: coperta în fereastra ei, un ac de scală care urmează melodia, un buton pentru redare și pauză și unul pentru volum.</string>

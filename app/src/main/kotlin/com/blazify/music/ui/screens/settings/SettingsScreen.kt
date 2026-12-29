@@ -164,7 +164,7 @@ fun SettingsScreen(
             add(SettingRow(R.drawable.language, stringResource(R.string.content), stringResource(R.string.hint_content)) {
                 navController.navigate("settings/content")
             })
-            add(SettingRow(R.drawable.lyrics, stringResource(R.string.lyrics), stringResource(R.string.hint_lyrics_home)) {
+            add(SettingRow(R.drawable.lyrics, stringResource(R.string.lyrics), stringResource(R.string.lyrics_sources_group)) {
                 navController.navigate("settings/lyrics")
             })
             if (hasAndroidAuto) {

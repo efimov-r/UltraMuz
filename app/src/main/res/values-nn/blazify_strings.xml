@@ -20,18 +20,7 @@
     <string name="sync_playlist">Synkroniser speleliste</string>
     <string name="sync_disabled">Synkronisering deaktivert</string>
     <string name="allows_for_sync_witch_youtube">Obs! Dette tillèt synkronisering med YouTube Music og kan IKKJE brigdast seinare.</string>
-    <string name="generating_image">Skapar bilete</string>
-    <string name="please_wait">Venlegast vent</string>
     <string name="cancel">Bryt av</string>
-    <string name="share_lyrics">Del songtekster</string>
-    <string name="share_as_text">Del som tekst</string>
-    <string name="share_as_image">Del som bilete</string>
-    <string name="max_selection_limit">Øvre grense for utval</string>
-    <string name="share_selected">Del valde</string>
-    <string name="customize_colors">Tilpass leter</string>
-    <string name="text_color">Tekstlet</string>
-    <string name="secondary_text_color">Sekundær tekstlet</string>
-    <string name="background_color">Bakgrunnslet</string>
     <string name="remove_from_cache">Tak bort frå snarlagring</string>
     <string name="copy_link">Kopier lenkje</string>
     <string name="select">Vel alle</string>
@@ -62,7 +51,6 @@
     <string name="enable_swipe_thumbnail">Sveip for å byta songar</string>
     <string name="swipe_song_to_add">Sveip songen åt venstre for å leggja han til i køen eller til høgre for å spela han nest</string>
     <string name="swipe_song_to_remove">Sveip songen for å taka han bort frå spelelista</string>
-    <string name="lyrics_click_change">Brigd songtekster ved klikk</string>
     <string name="slim">Smal</string>
     <string name="slim_navbar">Smalt botnnavigeringsfelt</string>
     <string name="auto_playlists">Automatiske spelelister</string>
@@ -102,10 +90,7 @@
     <string name="sync_playlist_desc">Synkroniser spelelista med YouTube Music</string>
     <string name="primary_color_style">Hovudlet</string>
     <string name="tertiary_color_style">Tredjelet</string>
-    <string name="lyrics_glow_effect">Glødande songtekster</string>
     <string name="enable_better_lyrics">Slå på Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Nøyt Better Lyrics-tilbydaren for ord-etter-ord synkroniserte songtekster</string>
-    <string name="auto_scroll">Attsynkroniser</string>
     <string name="shuffle_playlist_first">Blanda speleliste/album fyrst</string>
     <string name="shuffle_playlist_first_desc">Når du blandar, skal alle songar frå den opphavlege spelelista/album verta spela av fyrst, og så liknande innhald</string>
     <string name="show_wrapped_card">Syn Wrapped-kort</string>
@@ -142,8 +127,6 @@
     </plurals>
     <string name="disable_load_more_when_repeat_all">Ikkje lad inn fleire når alt tvitekst</string>
     <string name="disable_load_more_when_repeat_all_desc">Ikkje lad sjølvverkande inn fleire songar og liknande innhald når tvitek alt-modus er påslege</string>
-    <string name="lyrics_romanize_title">Romanisering</string>
-    <string name="line_by_line_option_title">EKSPERIMENTELT: Kjenn att mål line etter line</string>
     <string name="about_artist">Om</string>
     <string name="show_more">Syn meir</string>
     <string name="show_less">Syn mindre</string>
@@ -158,8 +141,6 @@
     <string name="remember_shuffle_and_repeat">Hugs blanding og tvitaking</string>
     <string name="remember_shuffle_and_repeat_desc">Hugs blandings- og tvitakingsmodus når appen vert omstarta</string>
     <string name="pause_music_when_media_is_muted">Pausa musikk når medium er dempa</string>
-    <string name="romanize_current_track">Romaniser noverande song</string>
-    <string name="lyrics_offset">Songtekstsforskuving</string>
     <string name="updater">Oppdaterar</string>
     <string name="check_for_updates">Sjekka etter oppdateringar sjølvverkande</string>
     <string name="update_notifications">Slå på oppdateringsvarsel</string>
@@ -199,10 +180,7 @@
     <string name="cache_size_warning_title">Vent no då!</string>
     <string name="cache_size_warning_message">Du har valt ei snarlagringsstorleiksgrense mindre en storleiken på snarlagringa nett no (%1$s). Dersom du held fram, kan appen taka bort somme snarlagra %2$s for å høva til den nye grensa. Hald fram likevel?</string>
     <string name="cache_size_warning_confirm">Hald fram</string>
-    <string name="lyrics_animation_style">Ord-etter-ord-animeringsstil</string>
     <string name="none">Ingen</string>
-    <string name="lyrics_text_size">Tekststorleik på songtekster</string>
-    <string name="lyrics_line_spacing">Lineavstand på songtekster</string>
     <string name="album_art_for">Albumkunst for %s</string>
     <string name="wrapped_total_albums_title">Du har høyrt på</string>
     <string name="wrapped_total_albums_subtitle">ulike album</string>

@@ -93,7 +93,6 @@
     <string name="file_size">Μέγεθος αρχείου</string>
     <string name="unknown">Άγνωστο</string>
     <string name="copied">Αντιγράφηκε στο πρόχειρο</string>
-    <string name="search_lyrics">Αναζήτηση στίχων</string>
     <string name="edit_song">Επεξεργασία τραγουδιού</string>
     <string name="song_title">Τίτλος τραγουδιού</string>
     <string name="song_artists">Καλλιτέχνες τραγουδιών</string>
@@ -158,10 +157,6 @@
     <string name="enable_dynamic_theme">Ενεργοποίηση δυναμικού θέματος</string>
     <string name="pure_black">Καθαρό μαύρο</string>
     <string name="player">Aναπαραγωγέας</string>
-    <string name="lyrics_text_position">Θέση κειμένου στίχων</string>
-    <string name="left">Αριστερά</string>
-    <string name="center">Κέντρο</string>
-    <string name="right">Δεξιά</string>
     <string name="player_slider_style">Στυλ ρυθμιστικού αναπαραγωγέα</string>
     <string name="squiggly">Στριφογυριστό</string>
     <string name="misc">Διάφορα</string>

@@ -96,7 +96,6 @@
     <string name="file_size">Размер файла</string>
     <string name="unknown">Неизвестно</string>
     <string name="copied">Скопировано в буфер обмена</string>
-    <string name="search_lyrics">Поиск текста песни</string>
     <string name="edit_song">Редактировать композицию</string>
     <string name="song_title">Название композиции</string>
     <string name="song_artists">Исполнители композиции</string>
@@ -175,10 +174,6 @@
     <string name="enable_dynamic_theme">Включить динамическую тему</string>
     <string name="pure_black">Чисто чёрный</string>
     <string name="player">Плеер</string>
-    <string name="lyrics_text_position">Расположение текста песни</string>
-    <string name="left">Слева</string>
-    <string name="center">По центру</string>
-    <string name="right">Справа</string>
     <string name="player_slider_style">Стиль ползунка плеера</string>
     <string name="squiggly">Волнистый</string>
     <string name="misc">Разное</string>

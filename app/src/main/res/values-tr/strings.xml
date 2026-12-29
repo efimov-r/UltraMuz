@@ -82,7 +82,6 @@
     <string name="file_size">Dosya boyutu</string>
     <string name="unknown">Bilinmiyor</string>
     <string name="copied">Panoya kopyalandı</string>
-    <string name="search_lyrics">Sözleri ara</string>
     <string name="edit_song">Şarkıyı düzenle</string>
     <string name="song_title">Şarkı adı</string>
     <string name="song_artists">Şarkı sanatçıları</string>
@@ -141,10 +140,6 @@
     <string name="enable_dynamic_theme">Dinamik temayı etkinleştir</string>
     <string name="pure_black">Simsiyah</string>
     <string name="default_open_tab">Varsayılan giriş sekmesi</string>
-    <string name="lyrics_text_position">Şarkı sözleri konumu</string>
-    <string name="left">Sol</string>
-    <string name="center">Orta</string>
-    <string name="right">Sağ</string>
     <string name="content">İçerik</string>
     <string name="login">Oturum aç</string>
     <string name="content_language">Varsayılan içerik dili</string>

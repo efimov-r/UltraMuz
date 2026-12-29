@@ -81,7 +81,6 @@
     <string name="file_size">Tiedoston koko</string>
     <string name="unknown">Tuntematon</string>
     <string name="copied">Kopioitu leikepöydälle</string>
-    <string name="search_lyrics">Hae sanoituksia</string>
     <string name="edit_song">Muokkaa kappaletta</string>
     <string name="song_title">Kappaleen nimi</string>
     <string name="song_artists">Artisti</string>
@@ -187,10 +186,6 @@
     <string name="queue_searched_songs">Haetut laulut</string>
     <string name="enable_dynamic_theme">Ota dynaaminen teema käyttöön</string>
     <string name="pure_black">Puhtaan musta</string>
-    <string name="lyrics_text_position">Sanoitustekstin sijainti</string>
-    <string name="left">Vasen</string>
-    <string name="center">Keskellä</string>
-    <string name="right">Oikea</string>
     <string name="misc">Sekalaiset</string>
     <string name="default_open_tab">Oletusarvoinen avausvälilehti</string>
     <string name="action_login">Kirjaudu sisään</string>

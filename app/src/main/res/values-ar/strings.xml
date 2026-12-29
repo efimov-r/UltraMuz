@@ -162,10 +162,6 @@
     <string name="enable_dynamic_theme">فعل المظهر الديناميكي</string>
     <string name="pure_black">أسود نقي</string>
     <string name="player">مشغل</string>
-    <string name="lyrics_text_position">موضع الكلمات</string>
-    <string name="left">يسار</string>
-    <string name="center">المنتصف</string>
-    <string name="right">يمين</string>
     <string name="player_slider_style">طراز شريط تمرير المشغل</string>
     <string name="misc">متنوعات</string>
     <string name="default_open_tab">النافذة الافتراضية عند الفتح</string>
@@ -202,7 +198,6 @@
     <string name="sort_by_play_time">مدة التشغيل</string>
     <string name="loudness">شدة الصوت</string>
     <string name="file_size">حجم الملف</string>
-    <string name="search_lyrics">ابحث عن الكلمات</string>
     <string name="song_artists">فنانون الأغنية</string>
     <string name="artist_name">اسم الفنان</string>
     <string name="duplicates">نسخ مكررة</string>

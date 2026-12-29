@@ -166,7 +166,6 @@ import com.blazify.music.constants.StopMusicOnTaskClearKey
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.Event
 import com.blazify.music.db.entities.FormatEntity
-import com.blazify.music.db.entities.LyricsEntity
 import com.blazify.music.db.entities.PlaylistEntity
 import com.blazify.music.db.entities.RelatedSongMap
 import com.blazify.music.db.entities.Song
@@ -378,6 +377,9 @@ class MusicService :
     lateinit var connectivityObserver: NetworkConnectivityObserver
     val waitingForNetworkConnection = MutableStateFlow(false)
     private val isNetworkConnected = MutableStateFlow(false)
+
+    /** Goes up by one with each new connection: back from none, or a different network. */
+    private val reconnections = MutableStateFlow(0)
     val currentStreamClient = MutableStateFlow<String?>(null)
 
     private lateinit var audioQuality: com.blazify.music.constants.AudioQuality
@@ -534,14 +536,6 @@ class MusicService :
     val repeatTimesLeft = MutableStateFlow(0)
 
     private var repeatModeBeforeCount = Player.REPEAT_MODE_OFF
-
-    /**
-     * How much of this song has been jumped past.
-     *
-     * Lyrics are timed to the released track, which has none of the talking a video puts in front
-     * of it, so the words have to be moved back by however much was skipped or they run ahead.
-     */
-    val sponsorSkippedMs = MutableStateFlow(0L)
 
     // Cached preferences to avoid runBlocking DataStore reads in hot paths
     @Volatile
@@ -934,6 +928,7 @@ class MusicService :
                 val reconnected = isConnected && (!wasConnected || network != lastNetwork)
                 wasConnected = isConnected
                 lastNetwork = network
+                if (reconnected) reconnections.update { it + 1 }
                 if (reconnected && waitingForNetworkConnection.value) {
                     triggerRetry()
                 }
@@ -1038,47 +1033,25 @@ class MusicService :
         }
 
         // Lyrics preloading: fetch the CURRENT song's lyrics as soon as it starts
-        // (regardless of whether the lyrics view is open) and then prefetch the
-        // NEXT queue item's lyrics, so opening lyrics is instant.
+        // and then prefetch the NEXT queue item's. The player's Lyrics button only
+        // works for a song whose words are saved, and nothing else looks for them,
+        // so a new connection starts this again for a song that began without one.
         // IMPORTANT: never fetch with an unknown duration — without it the
         // search-based providers (KuGou/LrcLib/…) match fuzzily and return
         // wrong lyrics that would be cached permanently.
-        currentMediaMetadata
-            .distinctUntilChangedBy { it?.id }
+        combine(currentMediaMetadata.distinctUntilChangedBy { it?.id }, reconnections) { mediaMetadata, _ -> mediaMetadata }
             .collectLatest(scope) { mediaMetadata ->
-                if (mediaMetadata != null && database.lyrics(mediaMetadata.id).first() == null) {
-                    // Wait (up to 15s) for a usable duration: metadata first, then the player.
-                    val durationSec = withTimeoutOrNull(15_000) {
-                        while (true) {
-                            if (mediaMetadata.duration > 0) return@withTimeoutOrNull mediaMetadata.duration
-                            val playerDurationMs = withContext(Dispatchers.Main) {
-                                if (player.currentMetadata?.id == mediaMetadata.id) player.duration else C.TIME_UNSET
-                            }
-                            if (playerDurationMs != C.TIME_UNSET && playerDurationMs > 0) {
-                                return@withTimeoutOrNull (playerDurationMs / 1000).toInt()
-                            }
-                            delay(500)
-                        }
-                        @Suppress("UNREACHABLE_CODE")
-                        -1
+                if (mediaMetadata != null && !lyricsHelper.hasSavedLyrics(mediaMetadata.id)) {
+                    // Metadata first, then the player. It is waited for as long as the song is the
+                    // current one: a song brought back paused has no length until it is played.
+                    var durationSec = mediaMetadata.duration
+                    while (durationSec <= 0) {
+                        delay(500)
+                        durationSec = withContext(Dispatchers.Main) {
+                            player.duration.takeIf { player.currentMetadata?.id == mediaMetadata.id && it > 0 }
+                        }?.let { (it / 1000).toInt() } ?: -1
                     }
-                    if (durationSec != null && durationSec > 0) {
-                        val resolved = mediaMetadata.copy(duration = durationSec)
-                        val lyricsWithProvider = lyricsHelper.getLyrics(resolved)
-                        // Don't cache NOT_FOUND from the background preload — a source
-                        // hiccup would otherwise pin the song to "no lyrics" forever.
-                        if (lyricsWithProvider.lyrics != LyricsEntity.LYRICS_NOT_FOUND) {
-                            database.query {
-                                upsert(
-                                    LyricsEntity(
-                                        id = mediaMetadata.id,
-                                        lyrics = lyricsWithProvider.lyrics,
-                                        provider = lyricsWithProvider.provider,
-                                    ),
-                                )
-                            }
-                        }
-                    }
+                    lyricsHelper.saveLyrics(mediaMetadata.copy(duration = durationSec))
                 }
                 // Prefetch the next song's lyrics in the background — only when its
                 // duration is already known (skip otherwise; never poison the cache).
@@ -1086,21 +1059,8 @@ class MusicService :
                     val nextIndex = player.nextMediaItemIndex
                     if (nextIndex != C.INDEX_UNSET) player.getMediaItemAt(nextIndex).metadata else null
                 }
-                if (nextMetadata != null && nextMetadata.duration > 0 &&
-                    database.lyrics(nextMetadata.id).first() == null
-                ) {
-                    val prefetched = lyricsHelper.getLyrics(nextMetadata)
-                    if (prefetched.lyrics != LyricsEntity.LYRICS_NOT_FOUND) {
-                        database.query {
-                            upsert(
-                                LyricsEntity(
-                                    id = nextMetadata.id,
-                                    lyrics = prefetched.lyrics,
-                                    provider = prefetched.provider,
-                                ),
-                            )
-                        }
-                    }
+                if (nextMetadata != null && nextMetadata.duration > 0) {
+                    lyricsHelper.saveLyrics(nextMetadata)
                 }
             }
 
@@ -3315,7 +3275,6 @@ class MusicService :
     private fun refreshSponsorSegments(mediaItem: MediaItem?) {
         sponsorFetchJob?.cancel()
         sponsorSegments = emptyList()
-        sponsorSkippedMs.value = 0L
         val mediaId = mediaItem?.mediaId ?: return
         if (LocalMusic.isLocal(mediaId) || mediaId in liveBroadcasts.value) return
 
@@ -3344,7 +3303,6 @@ class MusicService :
         if (sponsorSegments.isEmpty()) return
         val segment = SponsorBlock.segmentAt(sponsorSegments, player.currentPosition) ?: return
         Timber.tag(TAG).i("SponsorBlock: skipping ${segment.category.id} to ${segment.endMs}ms")
-        sponsorSkippedMs.value += segment.endMs - player.currentPosition
         player.seekTo(segment.endMs)
     }
 

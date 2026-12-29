@@ -127,7 +127,6 @@
     <string name="downloading">Preuzima se</string>
     <string name="action_download">Preuzmi</string>
     <string name="remove_download">Ukloni preuzimanje</string>
-    <string name="search_lyrics">Pretraži tekstove</string>
     <string name="import_playlist">Uvezi spisku</string>
     <string name="view_album">Pokaži album</string>
     <string name="refetch">Dodaj ponovo</string>
@@ -176,18 +175,14 @@
     <string name="queue_all_songs">Sve pjesme</string>
     <string name="theme">Tema</string>
     <string name="enable_dynamic_theme">Uključi dinamičnu temu</string>
-    <string name="left">Lijevo</string>
-    <string name="center">Centar</string>
     <string name="squiggly">Valovito</string>
     <string name="small">Malo</string>
     <string name="login">Prijavi se</string>
     <string name="settings">Podešavanja</string>
     <string name="appearance">Izgled</string>
     <string name="big">Veliko</string>
-    <string name="lyrics_text_position">Pozicija liričnog teksta</string>
     <string name="pure_black">Čisto crna</string>
     <string name="player">Plejer</string>
-    <string name="right">Desno</string>
     <string name="default_open_tab">Zadana otvorena kartica</string>
     <string name="player_slider_style">Izgled klizača plejera</string>
     <string name="misc">Ostalo</string>

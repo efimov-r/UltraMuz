@@ -108,7 +108,6 @@
     <string name="sort_by_year">वर्ष</string>
     <string name="sort_by_song_count">गीत संख्या</string>
     <string name="media_id">मीडिया आइडी</string>
-    <string name="search_lyrics">गीतिकाव्य ढूंढें</string>
     <string name="song_artists">गाने के कलाकार</string>
     <string name="create_playlist">चाल सूची बनाएं</string>
     <string name="save">सहेजें</string>
@@ -159,10 +158,6 @@
     <string name="repeat_mode_one">वर्तमान गीत दोहराएं</string>
     <string name="enable_dynamic_theme">डायनामिक थीम सक्षम करें</string>
     <string name="player">संगीत प्लेयर</string>
-    <string name="lyrics_text_position">गीतिकाव्य पाठ की स्थिति</string>
-    <string name="left">बाए</string>
-    <string name="center">मध्य</string>
-    <string name="right">दाए</string>
     <string name="player_slider_style">प्लेयर स्लाइडर का प्रकार</string>
     <string name="small">छोटा</string>
     <string name="big">बड़ा</string>

@@ -54,9 +54,6 @@
     <string name="action_remove_like">ఇష్ట పడిన వాటిని తోలగించు</string>
     <string name="queue_all_songs">అన్ని పాటలు</string>
     <string name="queue_searched_songs">వెతికిన పాటలు</string>
-    <string name="left">ఎడమ</string>
-    <string name="center">మద్యలో</string>
-    <string name="right">కుడి వైపు</string>
     <string name="misc">మిగిలినవి</string>
     <string name="small">చిన్నది</string>
     <string name="big">పెద్దది</string>
@@ -112,7 +109,6 @@
     <string name="sample_rate">మాదిరి రేటు</string>
     <string name="loudness">శబ్ద తీవ్రత</string>
     <string name="copied">క్లిప్బోర్డ్కు కాపీ చేయబడింది</string>
-    <string name="search_lyrics">సాహిత్యాన్ని వెతకండి</string>
     <string name="save">భద్రపరుచుకోండి</string>
     <string name="edit_playlist">ప్లేలిస్ట్ను సవరించండి</string>
     <string name="create_playlist">ప్లేలిస్ట్ను సృష్టించుకోండి</string>
@@ -174,7 +170,6 @@
     <string name="enable_dynamic_theme">డైనమిక్ థీమ్‌ని ఎనేబుల్ చేయండి</string>
     <string name="pure_black">స్వచ్ఛమైన నలుపు</string>
     <string name="player">ప్లేయర్</string>
-    <string name="lyrics_text_position">సాహిత్యం వచన స్థానం</string>
     <string name="player_slider_style">ప్లేయర్ స్లయిడర్ శైలి</string>
     <string name="squiggly">స్క్విగ్లీ</string>
     <string name="default_open_tab">డిఫాల్ట్ తెరిచిన ట్యాబ్</string>

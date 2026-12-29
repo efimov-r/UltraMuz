@@ -82,7 +82,6 @@
     <string name="file_size">Fájlméret</string>
     <string name="unknown">Ismeretlen</string>
     <string name="copied">Vágólapra másolva</string>
-    <string name="search_lyrics">Dalszöveg keresése</string>
     <string name="edit_song">Dal szerkesztése</string>
     <string name="song_title">Dal címe</string>
     <string name="song_artists">Dal előadói</string>
@@ -141,10 +140,6 @@
     <string name="enable_dynamic_theme">Dinamikus téma bekapcsolása</string>
     <string name="pure_black">OLED fekete</string>
     <string name="default_open_tab">Alapértelmezett megjelenő lap</string>
-    <string name="lyrics_text_position">Dalszöveg pozíciója</string>
-    <string name="left">Balra</string>
-    <string name="center">Középre</string>
-    <string name="right">Jobbra</string>
     <string name="content">Tartalom</string>
     <string name="login">Belépés</string>
     <string name="content_language">Tartalom alapértelmezett nyelve</string>

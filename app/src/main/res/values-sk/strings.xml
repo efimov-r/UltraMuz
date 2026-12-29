@@ -97,7 +97,6 @@
     <string name="file_size">Veľkosť súboru</string>
     <string name="unknown">Neznámy</string>
     <string name="copied">Kopírované do schránky</string>
-    <string name="search_lyrics">Hľadať text piesne</string>
     <string name="edit_song">Upraviť skladbu</string>
     <string name="song_artists">Interpreti skladby</string>
     <string name="save">Uložiť</string>
@@ -175,10 +174,6 @@
     <string name="enable_dynamic_theme">Povoliť dynamickú tému</string>
     <string name="pure_black">Úplná čierna</string>
     <string name="player">Prehrávač</string>
-    <string name="lyrics_text_position">Pozícia textu piesne</string>
-    <string name="left">Vľavo</string>
-    <string name="center">Na stred</string>
-    <string name="right">Vpravo</string>
     <string name="player_slider_style">Štýl posuvníka prehrávača</string>
     <string name="squiggly">Vlnovkové</string>
     <string name="misc">Rôzne</string>

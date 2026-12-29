@@ -2,4 +2,11 @@
 <!-- The texts UltraMuz adds. They are kept out of blazify_strings.xml, so upstream's changes there keep merging cleanly. -->
 <resources>
     <string name="about_built_on">This app is built on it. By Rajendra Pandey</string>
+    <string name="better_lyrics_desc">Syllable-synced lyrics for any song</string>
+    <string name="onboard_lyrics_title">Lyrics you can copy</string>
+    <string name="onboard_lyrics_body">Open the whole text of a song, copy any part of it, choose the source it comes from and translate it into your language.</string>
+    <string name="onboard_look_body">Colours follow your album art, and you can restyle the player, mini-player and navigation, with a live preview as you go.</string>
+    <string name="whats_new_lyrics_window_title"><annotation type="accent">The whole lyrics</annotation> to read and copy</string>
+    <string name="whats_new_lyrics_window_desc">With translation, from the sources you choose.</string>
+    <string name="whats_new_look_desc">Theme, player, mini-player and Home, with a live preview as you go.</string>
 </resources>

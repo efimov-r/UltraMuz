@@ -77,7 +77,6 @@
     <string name="file_size">Tamanho do ficheiro</string>
     <string name="unknown">Desconhecido</string>
     <string name="copied">Copiado para a área de transferência</string>
-    <string name="search_lyrics">Pesquisar letras</string>
     <string name="edit_song">Editar música</string>
     <string name="song_title">Título</string>
     <string name="save">Guardar</string>
@@ -148,9 +147,6 @@
     <string name="repeat_mode_all">Repetir fila</string>
     <string name="pure_black">Preto puro</string>
     <string name="player">Reprodutor</string>
-    <string name="left">Esquerda</string>
-    <string name="center">Centro</string>
-    <string name="right">Direita</string>
     <string name="player_slider_style">Estilo do cursor do reprodutor</string>
     <string name="squiggly">Difuso</string>
     <string name="default_open_tab">Separador inicial</string>
@@ -213,7 +209,6 @@
     <string name="loudness">Sonoridade</string>
     <string name="library_album_empty">Os álbuns da biblioteca aparecerão aqui</string>
     <string name="song_artists">Artistas da música</string>
-    <string name="lyrics_text_position">Posição do texto da letra</string>
     <string name="misc">Outras</string>
     <string name="content_country">País predefinido do conteúdo</string>
     <string name="action_restore">Restaurar</string>

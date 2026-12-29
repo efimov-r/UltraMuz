@@ -93,7 +93,6 @@
     <string name="file_size">檔案大小</string>
     <string name="unknown">未知</string>
     <string name="copied">已複製至剪貼簿</string>
-    <string name="search_lyrics">搜尋歌詞</string>
     <string name="edit_song">編輯歌曲</string>
     <string name="song_title">歌名</string>
     <string name="song_artists">藝人</string>
@@ -151,10 +150,6 @@
     <string name="enable_dynamic_theme">使用動態主題</string>
     <string name="pure_black">純黑</string>
     <string name="player">播放器</string>
-    <string name="lyrics_text_position">歌詞文字位置</string>
-    <string name="left">靠左</string>
-    <string name="center">置中</string>
-    <string name="right">靠右</string>
     <string name="player_slider_style">播放器滑桿樣式</string>
     <string name="squiggly">波浪</string>
     <string name="misc">其他</string>

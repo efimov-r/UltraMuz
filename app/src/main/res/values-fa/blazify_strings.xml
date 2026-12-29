@@ -1,24 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="text_color">رنگ متن</string>
     <string name="clear_downloads_dialog">آیا مطمئن هستید که می خواهید همه موسیقی‌های دریافت شده را پاک کنید؟</string>
     <string name="cancel">لغو</string>
-    <string name="share_as_image">اشتراک گذاری به عنوان تصویر</string>
     <string name="auto_download_on_like_desc">دریافت خودکار موسیقی‌ها زمانی که آنها را پسندیدید</string>
     <string name="follow_theme">پیروی از پوسته</string>
     <string name="player_background_style">سبک پس‌زمینه پخش‌کننده</string>
     <string name="past_24_hours">۲۴ ساعت گذشته</string>
     <string name="enable_swipe_thumbnail">تغییر آهنگ با کشیدن را فعال کنید</string>
     <string name="show_top_playlist">نمایش برترین لیست پخش‌ها</string>
-    <string name="generating_image">درحال ساخت تصویر</string>
-    <string name="please_wait">لطفا منتظر بمانید</string>
-    <string name="share_lyrics">اشتراک گذاری متن آهنگ</string>
-    <string name="share_as_text">اشتراک به عنوان متن</string>
-    <string name="max_selection_limit">حداکثر محدودیت انتخاب</string>
-    <string name="share_selected">به اشتراک گذاری انتخاب شده‌ها</string>
-    <string name="customize_colors">شخصی سازی رنگ‌ها</string>
-    <string name="secondary_text_color">رنگ متن دوم</string>
-    <string name="background_color">رنگ پس‌زمینه</string>
     <string name="lyrics">متن آهنگ</string>
     <string name="already_in_playlist">همین الان در لیست پخش است:</string>
     <string name="similar_content">محتوای مشابه</string>
@@ -31,7 +20,6 @@
     <string name="default_style">پیش فرض</string>
     <string name="player_background_blur">تار</string>
     <string name="swipe_song_to_add">آهنگ را برای پخش بعدی به راست یا برای افزودن به صف‌پخش به چپ بکشید</string>
-    <string name="lyrics_click_change">تغییر متن ترانه با کلیک</string>
     <string name="slim">لاغر</string>
     <string name="slim_navbar">برچسب‌های نوار پیمایش پایین را پنهان کنید</string>
     <string name="auto_playlists">لیست پخش خودکار</string>
@@ -101,7 +89,6 @@
     <string name="crop_album_art">برش تصویر البوم</string>
     <string name="hide_player_thumbnail_desc">جایگزین کردن کاور آلبوم با لوگوی برنامه در پخش‌کننده</string>
     <string name="show_artist_monthly_listeners">نمایش شنوندگان ماهانه</string>
-    <string name="lyrics_glow_effect">فعال‌سازی حالت نورانی متن ترانه</string>
     <string name="show_more">نمایش بیشتر</string>
     <string name="crop_album_art_desc">برش مربعی تصویر ویدیو</string>
     <string name="sync_playlist_desc">همگام سازی این لیست پخش با یوتیوب موزیک</string>
@@ -109,7 +96,6 @@
     <string name="primary_color_style">رنگ اصلی</string>
     <string name="starting_radio">درحال شروع رادیو</string>
     <string name="download_in_progress_desc">دانلود در جریان است</string>
-    <string name="auto_scroll">باز‌همگام سازی</string>
     <string name="download_playlist_desc">دانلود تمام آهنگ‌ها برای پخش آفلاین</string>
     <string name="share_playlist_desc">اشتراک این لیست پخش با دیگران</string>
     <string name="show_artist_subscriber_count">نمایش تعداد دنبال کنندگان</string>
@@ -117,7 +103,6 @@
     <string name="wavy">موجی</string>
     <string name="enable_better_lyrics">فعال‌سازی ترانه بهتر</string>
     <string name="tertiary_color_style">رنگ ثالث</string>
-    <string name="enable_better_lyrics_desc">«استفاده از ارائه‌دهنده \"ترانه بهتر\" برای متن ترانه همگام‌شده کلمه‌-به‌-کلمه</string>
     <string name="show_less">نمایش کمتر</string>
     <string name="seek_seconds_addup">افزایش تدریجی زمان پرش</string>
     <string name="about_artist">درباره</string>
@@ -137,23 +122,10 @@
     <string name="seek_amount">میزان پرش</string>
     <string name="seek_amount_description">میزان پرش با دو ضربه روی کاور یا چرخاندن صفحه: %1$d ثانیه</string>
     <string name="seek_amount_seconds">%1$d ثانیه</string>
-    <string name="player_background_solid">یکدست</string>
     <string name="display_density">تراکم نمایش</string>
     <string name="restart">راه‌اندازی مجدد</string>
     <string name="restart_required">راه‌اندازی مجدد لازم است!</string>
     <string name="density_restart_message">تغییر تراکم نمایش پس از راه‌اندازی مجدد برنامه اعمال می‌شود. اکنون راه‌اندازی مجدد شود؟</string>
-    <string name="lyrics_from_provider">متن آهنگ از %s</string>
-    <string name="hide_status_bar_fullscreen">پنهان کردن نوار وضعیت در تمام‌صفحه</string>
-    <string name="hide_status_bar_fullscreen_desc">وقتی متن آهنگ تمام‌صفحه است، نوار وضعیت پنهان شود</string>
-    <string name="show_interval_indicator">نمایش نشانگر فاصله</string>
-    <string name="show_interval_indicator_desc">در فاصله‌های طولانی بی‌کلام، نوار پیشرفت نشان می‌دهد</string>
-    <string name="respect_agent_positioning">رعایت جایگاه خواننده</string>
-    <string name="respect_agent_positioning_desc">تراز کردن متن بر اساس نقش خواننده (مثلاً صدای پس‌زمینه)</string>
-    <string name="lyrics_animation_style">سبک انیمیشن متن آهنگ</string>
-    <string name="lyrics_animation_fade">محو شدن</string>
-    <string name="lyrics_animation_karaoke">کارائوکه</string>
-    <string name="lyrics_text_size">اندازه متن آهنگ</string>
-    <string name="lyrics_line_spacing">فاصله خطوط متن آهنگ</string>
     <string name="enable_lrclib_desc">پایگاه داده متن آهنگ همگام‌شده با مشارکت کاربران</string>
     <string name="enable_kugou_desc">دریافت متن آهنگ از KuGou، یک پلتفرم محبوب موسیقی چینی</string>
     <string name="youtube_music_lyrics_note">توجه: وقتی منبع دیگری در دسترس نباشد، متن آهنگ YouTube Music خودکار نمایش داده می‌شود. این متن‌ها معمولاً همگام نیستند</string>
@@ -365,15 +337,7 @@
     <string name="crossfade_duration">مدت انتقال محو</string>
     <string name="crossfade_gapless">غیرفعال برای آلبوم‌های بی‌فاصله</string>
     <string name="crossfade_gapless_desc">برای آلبوم‌هایی که برای پخش بی‌فاصله ساخته شده‌اند، انتقال محو انجام نشود</string>
-    <string name="lyrics_romanize_title">لاتین‌نویسی</string>
-    <string name="line_by_line_option_title">تشخیص زبان خط به خط</string>
-    <string name="romanize_current_track">لاتین‌نویسی آهنگ فعلی</string>
-    <string name="lyrics_offset">جابه‌جایی زمانی متن آهنگ</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">جستجو در همه منابع</string>
     <string name="lyrics_sources">منابع</string>
-    <string name="lyrics_choose_source">انتخاب متن آهنگ</string>
-    <string name="lyrics_choose_source_desc">یک منبع یا زبان برای این آهنگ انتخاب کنید</string>
     <string name="home_greeting_morning">صبح\nبخیر 🌅</string>
     <string name="home_greeting_afternoon">ظهر\nبخیر ☀️</string>
     <string name="home_greeting_evening">عصر\nبخیر 🌆</string>
@@ -411,7 +375,6 @@
     <string name="varispeed_description">گام صدا به سرعت پخش وابسته می‌شود و جلوه تند و کند شدن مثل نوار کاست ایجاد می‌کند</string>
     <string name="audio_track_playback_params">استفاده از پردازش سخت‌افزاری صدا</string>
     <string name="audio_track_playback_params_description">به‌جای پردازش نرم‌افزاری، از AudioTrack اندروید برای تغییر سرعت و گام استفاده می‌کند. برای مقادیر گام خیلی زیاد یا کم مطمئن‌تر است</string>
-    <string name="lyrics_romanize_as_main">نمایش متن لاتین‌نویسی‌شده به‌عنوان متن اصلی</string>
     <string name="integrations">یکپارچه‌سازی‌ها</string>
     <string name="username">نام کاربری</string>
     <string name="password">رمز عبور</string>
@@ -421,14 +384,6 @@
     <string name="last_fm_send_likes">همگام‌سازی پسندها</string>
     <string name="last_fm_send_likes_description">وقتی آهنگی را در Blazify می‌پسندید یا پسند را برمی‌دارید، در Last.fm هم همین کار انجام شود</string>
     <string name="logging_in">در حال ورود…</string>
-    <string name="japanese_dict_title">واژه‌نامه خوانش ژاپنی</string>
-    <string name="japanese_dict_needed">برای نمایش متن ژاپنی با حروف انگلیسی آن را دانلود کنید (%1$d مگابایت، یک‌بار)</string>
-    <string name="japanese_dict_installed">دانلود شد. متن ژاپنی می‌تواند با حروف انگلیسی نمایش داده شود</string>
-    <string name="japanese_dict_downloading">در حال دانلود… %1$d%%</string>
-    <string name="japanese_dict_failed">دانلود کامل نشد. اتصال خود را بررسی کنید و دوباره تلاش کنید</string>
-    <string name="japanese_dict_prompt">متن ژاپنی با حروف انگلیسی نمایش داده شود؟ این کار یک‌بار %1$d مگابایت دانلود می‌کند.</string>
-    <string name="japanese_dict_download">دانلود</string>
-    <string name="japanese_dict_not_now">حالا نه</string>
     <string name="lastfm_own_key">کلید API Last.fm شما</string>
     <string name="lastfm_own_key_set">افزوده شد</string>
     <string name="lastfm_own_key_missing">پیش از ورود لازم است</string>
@@ -558,25 +513,16 @@
     <string name="together_paste">چسباندن</string>
     <string name="unblock">رفع مسدودیت</string>
     <string name="ai_lyrics_translation">ترجمه متن آهنگ با هوش مصنوعی</string>
-    <string name="ai_translating_lyrics">در حال ترجمه متن آهنگ…</string>
-    <string name="ai_lyrics_translated">متن آهنگ ترجمه شد</string>
     <string name="ai_provider">ارائه‌دهنده</string>
     <string name="ai_base_url">نشانی پایه</string>
     <string name="ai_api_key">کلید API</string>
     <string name="ai_model">مدل</string>
     <string name="ai_translation_mode">حالت ترجمه</string>
-    <string name="ai_target_language">زبان مقصد</string>
     <string name="ai_setup_guide">اطلاعات API</string>
     <string name="ai_translation_literal">ترجمه</string>
     <string name="ai_translation_literal_desc">معنی را به زبان مقصد ترجمه می‌کند</string>
     <string name="ai_translation_transcribed">آوانویسی</string>
     <string name="ai_translation_transcribed_desc">تلفظ را به خط زبان مقصد برمی‌گرداند</string>
-    <string name="ai_api_key_required">کلید API لازم است</string>
-    <string name="ai_error_api_key_required">کلید API لازم است</string>
-    <string name="ai_error_no_lyrics">متنی برای ترجمه نیست</string>
-    <string name="ai_error_lyrics_empty">متن آهنگ خالی است</string>
-    <string name="ai_error_language_required">زبان مقصد لازم است</string>
-    <string name="ai_error_unknown">خطای ناشناخته‌ای رخ داد</string>
     <string name="ai_error_translation_failed">ترجمه ناموفق بود</string>
     <string name="ai_provider_help">دریافت کلید API</string>
     <string name="ai_provider_openrouter_help">برای مدل‌های رایگان و پولی به https://openrouter.ai بروید</string>
@@ -822,8 +768,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">زبان</string>
     <string name="app_language_desc">زبان نمایش برنامه را در تنظیمات سیستم انتخاب کنید</string>
-    <string name="romanize_select_all">انتخاب همه</string>
-    <string name="romanize_languages_title">زبان‌های قابل لاتین‌نویسی</string>
     <string name="report_problem">گزارش مشکل</string>
     <string name="hint_report_problem">چیزی کار نمی‌کند؟ به من بگویید</string>
     <string name="report_problem_body">لازم نیست چیزی بنویسید. گزارش شامل نسخه و گوشی شما، تنظیمات فعلی صدا و لاگ اخیر برنامه است، پس مشکل را می‌توان فقط از روی همین پیدا کرد. پیوندها و حساب‌ها حذف می‌شوند و تا خودتان نفرستید، چیزی فرستاده نمی‌شود.</string>
@@ -872,10 +816,7 @@
     <string name="onboard_start">شروع گوش دادن</string>
     <string name="onboard_1_title">همه موسیقی، بدون شلوغی</string>
     <string name="onboard_1_body">میلیون‌ها آهنگ، آلبوم و هنرمند را جستجو و پخش کنید و برای گوش دادن آفلاین نگه دارید. بدون تبلیغات از سوی خود برنامه.</string>
-    <string name="onboard_2_title">متن آهنگی که همراهی می‌کند</string>
-    <string name="onboard_2_body">متن آهنگ همگام کلمه به کلمه از چند منبع، همراه با ترجمه و لاتین‌نویسی برای وقتی که می‌خواهید به هر زبانی همخوانی کنید.</string>
     <string name="onboard_4_title">مال خودتان کنید</string>
-    <string name="onboard_4_body">رنگ‌ها از کاور آلبوم پیروی می‌کنند و می‌توانید پخش‌کننده، مینی‌پخش‌کننده، متن آهنگ و پیمایش را با پیش‌نمایش زنده تغییر دهید.</string>
     <string name="nav_bar_style">سبک نوار پیمایش</string>
     <string name="nav_style_pill">قرصی (Material)</string>
     <string name="nav_style_gradient">کپسول گرادیانی</string>
@@ -886,8 +827,6 @@
     <string name="show_home_search_bar">نمایش نوار جستجو در خانه</string>
     <string name="show_home_search_bar_desc">همچنان می‌توانید از زبانه جستجو استفاده کنید</string>
     <string name="lyrics_sources_group">منابع و ترجمه</string>
-    <string name="lyrics_display_group">نمایش</string>
-    <string name="hint_lyrics_home">منابع، همگام‌سازی، ترجمه، نمایش</string>
     <string name="hint_player">کیفیت، انتقال محو، تایمر خواب، صف</string>
     <string name="hint_content">منطقه، محتوای نامناسب، آهنگ‌های ویدیویی</string>
     <string name="hint_lyrics">منابع متن آهنگ و ترجمه خودکار</string>
@@ -915,7 +854,6 @@
     <string name="mini_player_design_floating">شناور</string>
     <string name="enable_dynamic_theme_desc">رنگ برنامه از کاور آهنگ در حال پخش گرفته شود</string>
     <string name="enable_swipe_thumbnail_desc">برای تغییر آهنگ، کاور مینی‌پخش‌کننده را بکشید</string>
-    <string name="lyrics_click_change_desc">با ضربه روی هر خط متن به همان لحظه بروید</string>
     <string name="swipe_song_to_add_desc">برای افزودن آهنگ به صف آن را بکشید</string>
     <string name="swipe_song_to_remove_desc">برای حذف آهنگ از صف آن را بکشید</string>
     <string name="show_liked_playlist_desc">نمایش فهرست پخش خودکار آهنگ‌های پسندیده در کتابخانه</string>
@@ -929,18 +867,6 @@
     <string name="clear_all">پاک کردن</string>
     <string name="beta_updates">دریافت به‌روزرسانی‌های بتا</string>
     <string name="beta_updates_desc">نسخه‌های جدید را زودتر از همه امتحان کنید. نسخه‌های بتا ممکن است اشکال داشته باشند؛ برای انتظار تا به‌روزرسانی پایدار بعدی این را خاموش کنید.</string>
-    <string name="sync_lyrics_title">همگام‌سازی متن آهنگ</string>
-    <string name="sync_lyrics_menu_desc">همراه با پخش آهنگ ضربه بزنید تا زمان هر خط ثبت شود</string>
-    <string name="sync_lyrics_hint">با شروع هر خط ضربه بزنید</string>
-    <string name="sync_lyrics_tap">ضربه</string>
-    <string name="sync_lyrics_restart">شروع دوباره</string>
-    <string name="sync_lyrics_progress">%1$d از %2$d خط</string>
-    <string name="sync_lyrics_done">همه خطوط زمان دارند. برای نگه داشتن ذخیره کنید.</string>
-    <string name="sync_lyrics_saved">متن آهنگ همگام شد</string>
-    <string name="sync_lyrics_other_song">برای همگام‌سازی متن، این آهنگ را پخش کنید</string>
-    <string name="sync_lyrics_leave">بدون ذخیره خارج می‌شوید؟</string>
-    <string name="sync_lyrics_leave_desc">زمان‌هایی که ثبت کرده‌اید از بین می‌روند.</string>
-    <string name="sync_lyrics_leave_confirm">خروج</string>
     <string name="queue_selection">آهنگ‌های انتخاب‌شده</string>
     <string name="offline_mix">ذخیره‌شده روی این گوشی</string>
     <string name="offline_mix_empty">اتصال ندارید و هنوز آهنگی روی این گوشی ذخیره نشده است. برای گوش دادن آفلاین آهنگ دانلود کنید.</string>
@@ -1048,8 +974,6 @@
     <string name="whats_new_recognition_wave_desc">نشان می‌دهد کی در حال گوش دادن و جستجوست و وقتی آهنگ پیدا نشد نکته‌هایی می‌دهد.</string>
     <string name="whats_new_core_downloads_title">آهنگ‌ها را برای پخش آفلاین <annotation type="accent">دانلود</annotation> کنید</string>
     <string name="whats_new_core_downloads_desc">روی پیکان آهنگ، آلبوم یا فهرست پخش ضربه بزنید تا بدون اتصال هم پخش شود.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">متن همگام آهنگ</annotation> کلمه به کلمه روشن می‌شود</string>
-    <string name="whats_new_core_lyrics_desc">همراه با ترجمه و لاتین‌نویسی، از منابعی که انتخاب می‌کنید.</string>
     <string name="whats_new_core_equalizer_title">یک <annotation type="accent">اکولایزر ۱۰ باندی</annotation> با پیش‌تنظیم‌ها</string>
     <string name="whats_new_core_equalizer_desc">هر باند را بکشید، یک پیش‌تنظیم انتخاب کنید یا نمایه AutoEQ هدفونتان را وارد کنید.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">تایمر خواب</annotation> موسیقی را برایتان متوقف می‌کند</string>
@@ -1059,7 +983,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">موسیقی خودتان</annotation> کنار پخش آنلاین</string>
     <string name="whats_new_core_local_music_desc">فایل‌های موسیقی گوشی شما از همان کتابخانه، صف و پخش‌کننده استفاده می‌کنند.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">ظاهر و حس</annotation> سبک برنامه را تغییر می‌دهد</string>
-    <string name="whats_new_core_look_and_feel_desc">پوسته، پخش‌کننده، مینی‌پخش‌کننده، متن آهنگ و خانه، با پیش‌نمایش زنده.</string>
     <string name="whats_new_import_title">فهرست‌های پخش را از <annotation type="accent">هر برنامه‌ای</annotation> بیاورید</string>
     <string name="whats_new_import_desc">پیوندی از Spotify، Apple Music، YouTube Music، JioSaavn، Deezer یا Gaana جای‌گذاری کنید. Blazify برنامه را می‌شناسد و تک‌تک آهنگ‌ها را پیدا می‌کند.</string>
     <string name="wrapped_msg_1_tease">واقعاً امیدوارم ناامید نشوید...</string>

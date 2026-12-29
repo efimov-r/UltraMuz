@@ -18,18 +18,7 @@
     <string name="sync_playlist">Sincronitza la llista</string>
     <string name="sync_disabled">Sincronització deshabitada</string>
     <string name="allows_for_sync_witch_youtube">NOTA: Aquesta opció activa la sincronització amb YouTube Music i NO es podrà canviar més endavant</string>
-    <string name="generating_image">Generant imatge…</string>
-    <string name="please_wait">Sisplau espera</string>
     <string name="cancel">Cancel·la</string>
-    <string name="share_lyrics">Compartir lletres</string>
-    <string name="share_as_text">Compartir com a text</string>
-    <string name="share_as_image">Compartir com a imatge</string>
-    <string name="max_selection_limit">Límit màxim de selecció</string>
-    <string name="share_selected">Compartir seleccionat</string>
-    <string name="customize_colors">Personalitzar colors</string>
-    <string name="text_color">Color del text</string>
-    <string name="secondary_text_color">Color secundari del text</string>
-    <string name="background_color">Color de fons</string>
     <string name="remove_from_cache">Elimina de la memòria cau</string>
     <string name="copy_link">Còpia l\'enllaç</string>
     <string name="select">Selecciona tot</string>
@@ -71,11 +60,7 @@
     <string name="tertiary_color_style">Color terciari</string>
     <string name="swipe_song_to_add">Llisca la cançó cap a la esquerra per a afegir-la a la cua o a la dreta per a reproduir-la a continuació</string>
     <string name="swipe_song_to_remove">Llisca la cançó per a eliminar-la de la llista</string>
-    <string name="lyrics_click_change">Canvia la lletra polsant</string>
-    <string name="lyrics_glow_effect">Habilita lletra amb efecte lluent</string>
     <string name="enable_better_lyrics">Habilita Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Lletra sincronitzada per síl·labes per a qualsevol cançó, per a karaoke</string>
-    <string name="auto_scroll">Torna a sincronitzar</string>
     <string name="slim">Prim</string>
     <string name="slim_navbar">Barra de navegació inferior prima</string>
     <string name="auto_playlists">Llista de reproducció automàtica</string>
@@ -142,9 +127,6 @@
         <item quantity="other">%d segons</item>
     </plurals>
     <string name="disable_load_more_when_repeat_all">Deshabilitar carregar més en estar repetint tot</string>
-    <string name="lyrics_romanize_title">Romanització</string>
-    <string name="line_by_line_option_title">EXPERIMENTAL: Detectar llengua línia per línia</string>
-    <string name="romanize_current_track">Romanitzar la pista actual</string>
     <string name="updater">Actualitzador</string>
     <string name="check_for_updates">Buscar actualitzacions automàticament</string>
     <string name="update_notifications">Habilitar notificacions d\'actualització</string>
@@ -182,10 +164,7 @@
     <string name="mini_player">Mini Reproductor</string>
     <string name="cache_size_warning_title">Espera!</string>
     <string name="cache_size_warning_confirm">Continuar</string>
-    <string name="lyrics_animation_style">Animació d\'estil paraula per paraula</string>
     <string name="none">Cap</string>
-    <string name="lyrics_text_size">Mida del text de la lletra</string>
-    <string name="lyrics_line_spacing">Espai entre línies de la lletra</string>
     <string name="album_art_for">Portada d\'àlbum de %s</string>
     <string name="wrapped_total_albums_title">Has escoltat</string>
     <string name="wrapped_total_albums_subtitle">àlbums únics</string>
@@ -251,7 +230,6 @@
     <string name="about_artist">Quant a</string>
     <string name="error_title">Error</string>
     <string name="system_equalizer">Equalitzador del sistema</string>
-    <string name="lyrics_offset">Desplaçament de la lletra</string>
     <string name="show_more">Mostra\'n més</string>
     <string name="show_less">Mostra\'n menys</string>
     <string name="artist_page_settings">Pàgina de l\'artista</string>
@@ -286,21 +264,14 @@
     <string name="crash_no_log">No hi ha registres de fallida disponibles</string>
     <string name="unblock">Desblocar</string>
     <string name="ai_lyrics_translation">Lletra traduïda per IA</string>
-    <string name="ai_translating_lyrics">Traduint lletra...</string>
-    <string name="ai_lyrics_translated">Lletra traduïda</string>
     <string name="ai_provider">Proveïdor</string>
     <string name="ai_base_url">URL Base</string>
     <string name="ai_api_key">Clau de API</string>
     <string name="ai_model">Model</string>
     <string name="ai_translation_mode">Mode Traducció</string>
-    <string name="ai_target_language">Llengua Destí</string>
     <string name="ai_setup_guide">Credencials de l\'API</string>
     <string name="ai_translation_literal">Traducció</string>
     <string name="ai_translation_transcribed">Transcripció</string>
-    <string name="ai_error_no_lyrics">No hi ha lletra que traduir</string>
-    <string name="ai_error_lyrics_empty">No hi ha lletra</string>
-    <string name="ai_error_language_required">És requereix una llengua objectiu</string>
-    <string name="ai_error_unknown">S\'ha produït un error desconegut</string>
     <string name="ai_error_translation_failed">La traducció ha fallat</string>
     <string name="palette_dynamic">Dinàmica</string>
     <string name="palette_crimson">Carmesí</string>
@@ -329,8 +300,6 @@
     <string name="cd_system_mode">Mode del sistema</string>
     <string name="cd_palette_item">Paleta %1$s</string>
     <string name="play_all">Reproduir tot</string>
-    <string name="ai_api_key_required">Cal una Clau de API</string>
-    <string name="ai_error_api_key_required">Cal una clau de API</string>
     <string name="prevent_duplicate_tracks_in_queue">Evita cançons repetides a la cua</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Quan s\'afig una cançó a la cua, elimina-la de la seua posició anterior si ja hi estava</string>
     <string name="crossfade">Transició suau</string>
@@ -376,9 +345,7 @@
     <string name="importing_csv">Important CSV</string>
     <string name="recently_converted">Convertit recentment</string>
     <string name="column_label">Col %d</string>
-    <string name="player_background_solid">Sòlid</string>
     <string name="resume_on_bluetooth_connect">Reprèn la connexió Bluetooth</string>
-    <string name="lyrics_romanize_as_main">Mostra lletres romanitzades principalment</string>
     <string name="display_density">Densitat de pantalla</string>
     <string name="restart">Reinicia</string>
     <string name="restart_required">Cal reiniciar!</string>
@@ -493,7 +460,6 @@
     <string name="weekly_most_playlist_name">Els més escoltats de la setmana</string>
     <string name="monthly_most_playlist_name">Els més escoltats del mes</string>
     <string name="and">i</string>
-    <string name="lyrics_from_provider">Lletra de %s</string>
     <string name="player_design_radio">Ràdio</string>
     <string name="whats_new_radio_player_title">Una <annotation type="accent">ràdio antiga</annotation> reprodueix les teves cançons</string>
     <string name="whats_new_radio_player_desc">Un nou disseny del reproductor: la portada a la seva finestra, una agulla del dial que segueix la cançó, un botó giratori per reproduir i posar en pausa i un altre per al volum.</string>
@@ -502,14 +468,6 @@
     <string name="seek_amount">Salt de cerca</string>
     <string name="seek_amount_description">Quant salta un doble toc a la portada o un gir del disc: %1$d segons</string>
     <string name="seek_amount_seconds">%1$d segons</string>
-    <string name="hide_status_bar_fullscreen">Amaga la barra d\'estat a pantalla completa</string>
-    <string name="hide_status_bar_fullscreen_desc">Amaga la barra d\'estat quan la lletra és a pantalla completa</string>
-    <string name="show_interval_indicator">Mostra l\'indicador d\'interval</string>
-    <string name="show_interval_indicator_desc">Mostra una barra de progrés durant les pauses instrumentals llargues</string>
-    <string name="respect_agent_positioning">Respecta la posició de les veus</string>
-    <string name="respect_agent_positioning_desc">Alinea la lletra segons el paper de cada veu (p. ex. veus de fons)</string>
-    <string name="lyrics_animation_fade">Esvaïment</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
     <string name="enable_paxsenix">Activa Paxsenix</string>
     <string name="enable_paxsenix_desc">Lletres sincronitzades d\'alta qualitat de l\'API de Paxsenix</string>
     <string name="slider_style_capsule">Càpsula</string>
@@ -635,11 +593,7 @@
     <string name="alarm_exact_permission_desc">Concedeix permís per a alarmes precises, cosa que les fa més fiables quan l\'aplicació és en segon pla</string>
     <string name="alarm_battery_optimization_title">Optimització de la bateria</string>
     <string name="alarm_battery_optimization_desc">Desactiva l\'optimització de la bateria perquè l\'alarma funcioni millor en segon pla</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Cerca a totes les fonts</string>
     <string name="lyrics_sources">Fonts</string>
-    <string name="lyrics_choose_source">Tria la lletra</string>
-    <string name="lyrics_choose_source_desc">Tria una font o un idioma per a aquesta cançó</string>
     <string name="home_greeting_morning">Bon\ndia 🌅</string>
     <string name="home_greeting_afternoon">Bona\ntarda ☀️</string>
     <string name="home_greeting_evening">Bon\nvespre 🌆</string>
@@ -668,14 +622,6 @@
     <string name="varispeed_description">Lliga el to a la velocitat de reproducció, amb efectes d\'acceleració i alentiment com en una cinta</string>
     <string name="audio_track_playback_params">Fes servir el processament d\'àudio per maquinari</string>
     <string name="audio_track_playback_params_description">Fa servir l\'AudioTrack d\'Android per canviar la velocitat i el to en lloc del processament per programari. Més fiable amb valors de to extrems</string>
-    <string name="japanese_dict_title">Diccionari de lectura japonesa</string>
-    <string name="japanese_dict_needed">Baixa\'l per mostrar les lletres japoneses en lletres llatines (%1$d MB, un sol cop)</string>
-    <string name="japanese_dict_installed">Baixat. Les lletres japoneses es poden mostrar en lletres llatines</string>
-    <string name="japanese_dict_downloading">S\'està baixant… %1$d%%</string>
-    <string name="japanese_dict_failed">La baixada no s\'ha completat. Comprova la connexió i torna-ho a provar</string>
-    <string name="japanese_dict_prompt">Vols mostrar les lletres japoneses en lletres llatines? Es baixaran %1$d MB un sol cop.</string>
-    <string name="japanese_dict_download">Baixa</string>
-    <string name="japanese_dict_not_now">Ara no</string>
     <string name="lastfm_own_key">La teva clau d\'API de Last.fm</string>
     <string name="lastfm_own_key_set">Afegida</string>
     <string name="lastfm_own_key_missing">Cal abans de poder iniciar la sessió</string>
@@ -834,8 +780,6 @@
     <string name="wrapped_group_title">Recopilació</string>
     <string name="language_group_title">Idioma</string>
     <string name="app_language_desc">Tria l\'idioma de l\'aplicació a la configuració del sistema</string>
-    <string name="romanize_select_all">Selecciona-ho tot</string>
-    <string name="romanize_languages_title">Idiomes per romanitzar</string>
     <string name="report_problem">Informa d\'un problema</string>
     <string name="hint_report_problem">Alguna cosa no funciona? Explica-m\'ho</string>
     <string name="report_problem_body">No cal que escriguis res. L\'informe inclou la teva versió i el model de telèfon, com està configurat el so ara mateix i el registre recent de l\'app, de manera que el problema es pot trobar només amb això. Els enllaços i els comptes queden fora, i no s\'envia res si no ho envies tu.</string>
@@ -884,10 +828,7 @@
     <string name="onboard_start">Comença a escoltar</string>
     <string name="onboard_1_title">Tota la música, sense embolics</string>
     <string name="onboard_1_body">Cerca i escolta milions de cançons, àlbums i artistes, i desa\'ls per escoltar-los sense connexió. Sense anuncis propis.</string>
-    <string name="onboard_2_title">Lletres que segueixen el ritme</string>
-    <string name="onboard_2_body">Lletres sincronitzades paraula per paraula de diverses fonts, amb traducció i romanització per cantar en qualsevol idioma.</string>
     <string name="onboard_4_title">Fes-la teva</string>
-    <string name="onboard_4_body">Els colors segueixen la portada de l\'àlbum, i pots canviar l\'estil del reproductor, el minireproductor, les lletres i la navegació, amb previsualització en directe.</string>
     <string name="nav_bar_style">Estil de la barra de navegació</string>
     <string name="nav_style_pill">Píndola (Material)</string>
     <string name="nav_style_gradient">Càpsula amb degradat</string>
@@ -898,8 +839,6 @@
     <string name="show_home_search_bar">Mostra la barra de cerca a l\'Inici</string>
     <string name="show_home_search_bar_desc">Encara pots cercar des de la pestanya Cerca</string>
     <string name="lyrics_sources_group">Fonts i traducció</string>
-    <string name="lyrics_display_group">Visualització</string>
-    <string name="hint_lyrics_home">Fonts, sincronització, traducció, visualització</string>
     <string name="hint_player">Qualitat, transició suau, temporitzador, cua</string>
     <string name="hint_content">Regió, contingut explícit, vídeos musicals</string>
     <string name="hint_lyrics">Fonts de lletres i traducció automàtica</string>
@@ -927,7 +866,6 @@
     <string name="mini_player_design_floating">Flotant</string>
     <string name="enable_dynamic_theme_desc">Pinta l\'aplicació amb els colors de la portada de la cançó que sona</string>
     <string name="enable_swipe_thumbnail_desc">Llisca la portada del minireproductor per canviar de cançó</string>
-    <string name="lyrics_click_change_desc">Toca una línia de la lletra per anar a aquell moment</string>
     <string name="swipe_song_to_add_desc">Llisca una cançó per afegir-la a la cua</string>
     <string name="swipe_song_to_remove_desc">Llisca una cançó per treure-la de la cua</string>
     <string name="show_liked_playlist_desc">Mostra la llista automàtica de cançons que m\'agraden a la col·lecció</string>
@@ -941,18 +879,6 @@
     <string name="clear_all">Esborra</string>
     <string name="beta_updates">Rep actualitzacions beta</string>
     <string name="beta_updates_desc">Prova les versions noves abans que ningú. Les beta poden tenir errors; desactiva-ho per esperar la propera actualització estable.</string>
-    <string name="sync_lyrics_title">Sincronitza la lletra</string>
-    <string name="sync_lyrics_menu_desc">Toca al ritme de la cançó per marcar el temps de cada línia</string>
-    <string name="sync_lyrics_hint">Toca quan comenci cada línia</string>
-    <string name="sync_lyrics_tap">Toca</string>
-    <string name="sync_lyrics_restart">Torna a començar</string>
-    <string name="sync_lyrics_progress">%1$d de %2$d línies</string>
-    <string name="sync_lyrics_done">Totes les línies tenen el seu temps. Desa-les per conservar-les.</string>
-    <string name="sync_lyrics_saved">Lletra sincronitzada</string>
-    <string name="sync_lyrics_other_song">Reprodueix aquesta cançó per sincronitzar-ne la lletra</string>
-    <string name="sync_lyrics_leave">Vols sortir sense desar?</string>
-    <string name="sync_lyrics_leave_desc">Es perdran els temps que has marcat.</string>
-    <string name="sync_lyrics_leave_confirm">Surt</string>
     <string name="queue_selection">Cançons seleccionades</string>
     <string name="offline_mix">Desades en aquest telèfon</string>
     <string name="offline_mix_empty">No hi ha connexió ni cap cançó desada en aquest telèfon. Baixa cançons per escoltar-les sense connexió.</string>
@@ -1060,8 +986,6 @@
     <string name="whats_new_recognition_wave_desc">Mostra quan escolta i quan cerca, amb consells quan no troba la cançó.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Baixa</annotation> cançons per escoltar-les sense connexió</string>
     <string name="whats_new_core_downloads_desc">Toca la fletxa d\'una cançó, àlbum o llista i sonarà sense connexió.</string>
-    <string name="whats_new_core_lyrics_title">La <annotation type="accent">lletra sincronitzada</annotation> s\'il·lumina paraula per paraula</string>
-    <string name="whats_new_core_lyrics_desc">Amb traducció i romanització, de les fonts que triïs.</string>
     <string name="whats_new_core_equalizer_title">Un <annotation type="accent">equalitzador de 10 bandes</annotation> amb predefinits</string>
     <string name="whats_new_core_equalizer_desc">Arrossega cada banda, tria un predefinit o importa un perfil d\'AutoEQ per als teus auriculars.</string>
     <string name="whats_new_core_sleep_timer_title">El <annotation type="accent">temporitzador</annotation> atura la música per tu</string>
@@ -1071,7 +995,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">La teva pròpia música</annotation> sona al costat de l\'streaming</string>
     <string name="whats_new_core_local_music_desc">Els fitxers de música del telèfon comparteixen la mateixa col·lecció, cua i reproductor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspecte i estil</annotation> renova l\'aplicació</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, reproductor, minireproductor, lletres i Inici, amb previsualització en directe.</string>
     <string name="whats_new_import_title">Porta llistes de <annotation type="accent">qualsevol app</annotation></string>
     <string name="whats_new_import_desc">Enganxa un enllaç de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Blazify reconeix l\'app i troba cada cançó.</string>
     <string name="wrapped_msg_1_tease">Espero de veritat que no et decebi...</string>

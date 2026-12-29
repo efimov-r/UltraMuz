@@ -9,6 +9,8 @@ package com.blazify.music.lyrics
 import android.content.Context
 import android.util.LruCache
 import com.blazify.music.constants.LyricsProviderOrderKey
+import com.blazify.music.db.MusicDatabase
+import com.blazify.music.db.entities.LyricsEntity
 import com.blazify.music.db.entities.LyricsEntity.Companion.LYRICS_NOT_FOUND
 import com.blazify.music.models.MediaMetadata
 import com.blazify.music.utils.NetworkConnectivityObserver
@@ -37,8 +39,8 @@ private const val MAX_LYRICS_FETCH_MS = 16000L
 private const val PER_PROVIDER_TIMEOUT_MS = 12000L
 private const val PROVIDER_NONE = ""
 
-// MUST be a singleton: the service preload, the player view and the download
-// hook all fetch lyrics — without a shared instance each gets its own in-flight
+// MUST be a singleton: the service preload, the download hook and Wrapped
+// all fetch lyrics — without a shared instance each gets its own in-flight
 // map and the same song is raced against every provider several times over
 // (seen in logcat as duplicate "Racing N providers" lines seconds apart).
 @Singleton
@@ -47,6 +49,7 @@ class LyricsHelper
 constructor(
     @ApplicationContext private val context: Context,
     private val networkConnectivity: NetworkConnectivityObserver,
+    private val database: MusicDatabase,
 ) {
     val preferred =
         context.dataStore.data
@@ -57,10 +60,41 @@ constructor(
     private val cache = LruCache<String, List<LyricsResult>>(MAX_CACHE_SIZE)
     private var currentLyricsJob: Job? = null
 
-    // The service preload and the player view often request the same song at the
+    // The service preload and the download hook can request the same song at the
     // same moment — share one in-flight fetch instead of hitting every provider twice.
     private val fetchScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val inFlight = ConcurrentHashMap<String, Deferred<LyricsWithProvider>>()
+
+    /**
+     * Whether the song's words are saved. Asked when a song starts or is about to, so the lyrics
+     * found also count as just used, and the clean-up in [saveLyrics] takes them last.
+     */
+    suspend fun hasSavedLyrics(songId: String): Boolean {
+        if (database.lyrics(songId).first()?.words() == null) return false
+        database.query { markLyricsUsed(songId) }
+        return true
+    }
+
+    /**
+     * Looks the song's lyrics up and saves them, unless its words are saved already. Finding none
+     * is not saved, so the next play looks again: without a connection the answer is the same. The
+     * player used to save it, and a row left from then counts as nothing saved.
+     *
+     * Each song played adds its lyrics, so the oldest that no one keeps go at the same time. A song
+     * played again after that gets them again.
+     */
+    suspend fun saveLyrics(mediaMetadata: MediaMetadata) {
+        if (hasSavedLyrics(mediaMetadata.id)) return
+        val found = getLyrics(mediaMetadata)
+        val entity = LyricsEntity(mediaMetadata.id, found.lyrics, found.provider)
+        if (entity.words() == null) return
+        database.query {
+            upsert(entity)
+            // A row left from a search that found nothing keeps its old place, so it moves up too.
+            markLyricsUsed(entity.id)
+            deleteOldLyrics(keep = MAX_LISTENED_LYRICS)
+        }
+    }
 
     suspend fun getLyrics(mediaMetadata: MediaMetadata): LyricsWithProvider {
         val deferred = inFlight.computeIfAbsent(mediaMetadata.id) {
@@ -352,6 +386,9 @@ constructor(
 
     companion object {
         private const val MAX_CACHE_SIZE = 3
+
+        /** How many songs that were only listened to, and not kept, have their lyrics saved. */
+        private const val MAX_LISTENED_LYRICS = 500
 
         // Sources that identify the song exactly (video id) or verify candidates
         // by duration AND title before accepting (Paxsenix scores Apple Music

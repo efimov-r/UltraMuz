@@ -18,7 +18,6 @@ enum class DemoId {
     RECOGNITION,
     SEARCH_OFFLINE,
     QUEUE_SWIPE,
-    LYRICS,
     EQUALIZER,
     TRENDING,
     KEEPS_PLAYING,
@@ -250,9 +249,9 @@ object WhatsNewCatalog {
             ),
             FeatureEntry(
                 id = "lyrics",
-                heading = R.string.whats_new_core_lyrics_title,
-                description = R.string.whats_new_core_lyrics_desc,
-                demo = DemoId.LYRICS,
+                heading = R.string.whats_new_lyrics_window_title,
+                description = R.string.whats_new_lyrics_window_desc,
+                demo = DemoId.TAP_ICON,
                 icon = R.drawable.lyrics,
             ),
             FeatureEntry(
@@ -293,7 +292,7 @@ object WhatsNewCatalog {
             FeatureEntry(
                 id = "look_and_feel",
                 heading = R.string.whats_new_core_look_and_feel_title,
-                description = R.string.whats_new_core_look_and_feel_desc,
+                description = R.string.whats_new_look_desc,
                 demo = DemoId.LOOK_AND_FEEL,
                 icon = R.drawable.gradient,
             ),

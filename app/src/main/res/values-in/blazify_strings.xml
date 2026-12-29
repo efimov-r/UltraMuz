@@ -7,8 +7,6 @@
     <string name="remote_history">Online</string>
     <string name="years">Tahun</string>
     <string name="months">Bulan</string>
-    <string name="please_wait">Mohon tunggu</string>
-    <string name="generating_image">Membuat gambar…</string>
     <string name="charts">Tangga Lagu</string>
     <string name="back_button_desc">Kembali</string>
     <string name="album_cover_desc">Sampul album</string>
@@ -20,15 +18,6 @@
     <string name="offline">Diunduh</string>
     <string name="sync_playlist">Sinkronkan playlist</string>
     <string name="allows_for_sync_witch_youtube">CATATAN: Ini memungkinkan sinkronisasi dengan YouTube Music. Pengaturan ini TIDAK dapat diubah di kemudian hari.</string>
-    <string name="share_lyrics">Bagikan lirik</string>
-    <string name="share_as_text">Bagikan sebagai teks</string>
-    <string name="share_as_image">Bagikan sebagai gambar</string>
-    <string name="max_selection_limit">Batas maksimum pilihan tercapai</string>
-    <string name="share_selected">Bagikan yang dipilih</string>
-    <string name="customize_colors">Sesuaikan warna</string>
-    <string name="text_color">Warna teks</string>
-    <string name="secondary_text_color">Warna teks sekunder</string>
-    <string name="background_color">Warna latar belakang</string>
     <string name="remove_from_cache">Hapus dari cache</string>
     <string name="select">Pilih semua</string>
     <string name="cancel">Batal</string>
@@ -73,7 +62,6 @@
     <string name="default_style">Default</string>
     <string name="enable_swipe_thumbnail">Aktifkan gestur geser untuk mengganti lagu</string>
     <string name="swipe_song_to_add">Geser ke kiri untuk menambahkan lagu ke antrean, atau ke kanan untuk memutarnya berikutnya</string>
-    <string name="lyrics_click_change">Ganti lirik saat diketuk</string>
     <string name="slim">Ramping</string>
     <string name="slim_navbar">Sembunyikan label bilah navigasi bawah</string>
     <string name="auto_playlists">Playlist otomatis</string>
@@ -119,13 +107,10 @@
     <string name="edit_playlist_cover_note_wait">Setelah memilih gambar, harap tunggu sebentar agar sampul baru muncul di playlist Anda</string>
     <string name="proxy_username">Username proksi</string>
     <string name="proxy_password">Password proksi</string>
-    <string name="line_by_line_option_title">Deteksi bahasa baris per baris</string>
-    <string name="romanize_current_track">Romanisasi lirik lagu saat ini</string>
     <string name="choose_from_library">Pilih dari galeri</string>
     <string name="audio_offload">Aktifkan audio offload</string>
     <string name="audio_offload_description">Menggunakan jalur audio offload perangkat keras untuk pemutaran. Menonaktifkan ini dapat meningkatkan penggunaan baterai, tetapi dapat membantu jika Anda mengalami masalah dengan pemutaran atau pemrosesan audio</string>
     <string name="remove_custom_image">Hapus gambar kustom</string>
-    <string name="lyrics_romanize_title">Romanisasi</string>
     <string name="uploaded_playlist">Diunggah</string>
     <string name="filter_uploaded">Diunggah</string>
     <string name="show_uploaded_playlist">Tampilkan playlist Diunggah</string>
@@ -155,8 +140,6 @@
     <string name="primary_color_style">Warna primer</string>
     <string name="tertiary_color_style">Warna tersier</string>
     <string name="enable_better_lyrics">Aktifkan penyedia lirik Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Lirik sinkron per suku kata untuk semua lagu, cocok untuk karaoke</string>
-    <string name="auto_scroll">Sinkron Ulang</string>
     <string name="share_desc">Bagikan link ke item ini</string>
     <string name="delete_desc">Hapus item ini secara permanen</string>
     <string name="advanced_desc">Sesuaikan tempo dan nada lagu</string>
@@ -165,10 +148,7 @@
     <string name="cache_size_warning_title">Tunggu dulu!</string>
     <string name="cache_size_warning_message">Batas yang Anda pilih (%1$s) lebih kecil dari yang sedang digunakan aplikasi. Melanjutkan dapat menyebabkan beberapa %2$s yang tersimpan dihapus. Lanjutkan saja?</string>
     <string name="cache_size_warning_confirm">Lanjutkan</string>
-    <string name="lyrics_animation_style">Gaya animasi lirik</string>
     <string name="none">Tidak ada</string>
-    <string name="lyrics_text_size">Ukuran teks lirik</string>
-    <string name="lyrics_line_spacing">Spasi baris lirik</string>
     <string name="album_art_for">Sampul album untuk %s</string>
     <string name="wrapped_total_albums_title">Anda telah mendengarkan</string>
     <string name="wrapped_total_albums_subtitle">album unik!</string>
@@ -222,7 +202,6 @@
     <string name="download_desc">Unduh untuk pemutaran offline</string>
     <string name="add_to_playlist_desc">Tambahkan ke playlist</string>
     <string name="refetch_desc">Segarkan metadata dari YouTube Music</string>
-    <string name="lyrics_glow_effect">Aktifkan efek cahaya lirik</string>
     <string name="shuffle_playlist_first">Acak playlist atau album terlebih dahulu</string>
     <string name="shuffle_playlist_first_desc">Saat mengacak, putar semua lagu dari playlist atau album saat ini sebelum beralih ke konten serupa</string>
     <string name="wavy">Bergelombang</string>
@@ -246,7 +225,6 @@
     <string name="system_equalizer">Ekualiser sistem</string>
     <string name="remember_shuffle_and_repeat">Ingat status acak dan ulang</string>
     <string name="remember_shuffle_and_repeat_desc">Ingat pengaturan acak dan pengulangan saat aplikasi dimulai ulang</string>
-    <string name="lyrics_offset">Offset lirik</string>
     <string name="show_more">Tampilkan lebih banyak</string>
     <string name="show_less">Tampilkan lebih sedikit</string>
     <string name="skip_silence_desc">Lewati bagian hening pada lagu secara cepat</string>
@@ -306,23 +284,14 @@
     <string name="cd_palette_item">palet %1$s</string>
     <string name="unblock">Buka blokir</string>
     <string name="ai_lyrics_translation">Terjemahan lirik AI</string>
-    <string name="ai_translating_lyrics">Menerjemahkan lirik…</string>
-    <string name="ai_lyrics_translated">Lirik diterjemahkan</string>
     <string name="ai_provider">Penyedia</string>
     <string name="ai_base_url">URL dasar</string>
     <string name="ai_api_key">Kunci API</string>
     <string name="ai_model">Model</string>
     <string name="ai_translation_mode">Mode terjemahan</string>
-    <string name="ai_target_language">Bahasa target</string>
     <string name="ai_setup_guide">Kredensial API</string>
     <string name="ai_translation_literal">Terjemahan</string>
     <string name="ai_translation_transcribed">Transkripsi</string>
-    <string name="ai_api_key_required">Kunci API diperlukan</string>
-    <string name="ai_error_api_key_required">Kunci API wajib diisi</string>
-    <string name="ai_error_no_lyrics">Tidak ada lirik untuk diterjemahkan</string>
-    <string name="ai_error_lyrics_empty">Lirik kosong</string>
-    <string name="ai_error_language_required">Bahasa target wajib diisi</string>
-    <string name="ai_error_unknown">Terjadi kesalahan yang tidak diketahui</string>
     <string name="ai_error_translation_failed">Terjemahan gagal</string>
     <string name="play_all">Putar semua</string>
     <string name="crossfade">Transisi silang</string>
@@ -371,8 +340,6 @@
     <string name="prevent_duplicate_tracks_in_queue">Cegah lagu yang sama di antrean</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Saat menambahkan lagu yang sudah ada di antrean, lagu tersebut akan dipindahkan dari posisi sebelumnya daripada ditambahkan lagi</string>
     <string name="resume_on_bluetooth_connect">Lanjutkan saat koneksi Bluetooth tersambung</string>
-    <string name="player_background_solid">Pekat</string>
-    <string name="lyrics_romanize_as_main">Tampilkan lirik yang diromanisasi sebagai utama</string>
     <string name="display_density">Skala tampilan</string>
     <string name="restart">Mulai ulang</string>
     <string name="restart_required">Perlu dinyalakan ulang!</string>
@@ -496,11 +463,6 @@
     <string name="sort_ascending">Urutkan naik</string>
     <string name="sort_descending">Urutkan menurun</string>
     <string name="sleep_timer_stop_after_current_song_description">Menunggu lagu yang sedang diputar selesai sebelum berhenti</string>
-    <string name="hide_status_bar_fullscreen">Menyembunyikan garis status pada layar penuh</string>
-    <string name="show_interval_indicator">Tampilkan indikator interval</string>
-    <string name="show_interval_indicator_desc">Menampilkan garis progres selama jeda instrumental yang panjang</string>
-    <string name="lyrics_animation_fade">Memudar</string>
-    <string name="lyrics_animation_karaoke">Karoke</string>
     <string name="enable_paxsenix">Menggunakan Paxsenix</string>
     <string name="enable_paxsenix_desc">Lirik tersingkron kualitas tinggi dari Paxsenix API</string>
     <string name="ai_provider_mistral_help">Kunjungi https://console.mistral.ai/api-keys</string>
@@ -545,10 +507,6 @@
     <string name="ai_system_prompt_default">Bawaan</string>
     <string name="ai_system_prompt_reset">Mengatur ulang</string>
     <string name="recognition_notification_channel_name">Pengenalan musik</string>
-    <string name="lyrics_from_provider">Lirik dari %s</string>
-    <string name="hide_status_bar_fullscreen_desc">Sembunyikan bilah status saat mode layar penuh lirik aktif</string>
-    <string name="respect_agent_positioning">Perhatikan posisi agen</string>
-    <string name="respect_agent_positioning_desc">Sejajarkan lirik berdasarkan peran agen (mis. vokal latar)</string>
     <string name="your_daily_discover">Temuan harian Anda</string>
     <string name="recognition_notification_channel_desc">Menampilkan notifikasi saat mengidentifikasi lagu dari pengaturan cepat</string>
     <string name="recognition_notification_listening">Mendengarkan musik…</string>
@@ -667,10 +625,6 @@
     <string name="sleep_timer_start">MULAI</string>
     <string name="sleep_timer_reset">ULANGI</string>
     <string name="sleep_timer_end">SELESAI</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Cari di semua sumber</string>
-    <string name="lyrics_choose_source">Pilih lirik</string>
-    <string name="lyrics_choose_source_desc">Pilih sumber atau bahasa untuk lagu ini</string>
     <string name="live">LIVE</string>
     <string name="update_download">Unduh</string>
     <string name="update_downloading">Mengunduh… %1$d%%</string>
@@ -756,8 +710,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Bahasa</string>
     <string name="app_language_desc">Pilih bahasa tampilan aplikasi di pengaturan sistem</string>
-    <string name="romanize_select_all">Pilih semua</string>
-    <string name="romanize_languages_title">Bahasa yang diromanisasi</string>
     <string name="report_problem">Laporkan masalah</string>
     <string name="hint_report_problem">Ada yang tidak berfungsi? Ceritakan kepada saya</string>
     <string name="report_problem_body">Anda tidak perlu menulis apa pun. Laporan ini berisi versi dan ponsel Anda, pengaturan suara saat ini, serta log terbaru aplikasi, jadi masalahnya bisa ditemukan dari laporan ini saja. Tautan dan akun tidak disertakan, dan tidak ada yang dikirim kecuali Anda sendiri yang mengirimnya.</string>
@@ -803,10 +755,7 @@
     <string name="onboard_start">Mulai mendengarkan</string>
     <string name="onboard_1_title">Semua musik, tanpa kerumitan</string>
     <string name="onboard_1_body">Jutaan lagu, album, dan artis — dicari, di-streaming, dan diunduh untuk didengar offline, tanpa iklan yang mengganggu.</string>
-    <string name="onboard_2_title">Lirik yang selalu mengikuti</string>
-    <string name="onboard_2_body">Lirik tersinkron kata demi kata dari berbagai sumber, dengan terjemahan dan romanisasi saat Anda ingin ikut bernyanyi dalam bahasa apa pun.</string>
     <string name="onboard_4_title">Jadikan milik Anda</string>
-    <string name="onboard_4_body">Warna mengikuti sampul album, dan Anda bisa mengubah gaya pemutar, pemutar mini, lirik, dan navigasi — dengan pratinjau langsung.</string>
     <string name="nav_bar_style">Gaya bilah navigasi</string>
     <string name="nav_style_pill">Pil (Material)</string>
     <string name="nav_style_gradient">Kapsul gradien</string>
@@ -817,8 +766,6 @@
     <string name="show_home_search_bar">Tampilkan bilah pencarian di Beranda</string>
     <string name="show_home_search_bar_desc">Anda tetap bisa mencari dari tab Cari</string>
     <string name="lyrics_sources_group">Sumber &amp; terjemahan</string>
-    <string name="lyrics_display_group">Tampilan</string>
-    <string name="hint_lyrics_home">Sumber, sinkronisasi, terjemahan, tampilan</string>
     <string name="hint_player">Kualitas, transisi silang, waktu tidur, antrean</string>
     <string name="hint_content">Wilayah, eksplisit, video musik</string>
     <string name="hint_lyrics">Sumber lirik dan terjemahan otomatis</string>
@@ -846,7 +793,6 @@
     <string name="mini_player_design_floating">Melayang</string>
     <string name="enable_dynamic_theme_desc">Warnai aplikasi dari sampul album lagu yang sedang diputar</string>
     <string name="enable_swipe_thumbnail_desc">Geser sampul pemutar mini untuk mengganti lagu</string>
-    <string name="lyrics_click_change_desc">Ketuk baris lirik untuk melompat ke saat itu</string>
     <string name="swipe_song_to_add_desc">Geser lagu untuk menambahkannya ke antrean</string>
     <string name="swipe_song_to_remove_desc">Geser lagu untuk menghapusnya dari antrean</string>
     <string name="show_liked_playlist_desc">Tampilkan playlist otomatis Lagu yang disukai di pustaka Anda</string>
@@ -898,14 +844,6 @@
     <string name="fewer_genres">Lebih sedikit genre</string>
     <string name="lyrics_sources">Sumber</string>
     <string name="home_for_you">Untuk Anda</string>
-    <string name="japanese_dict_title">Kamus cara baca Jepang</string>
-    <string name="japanese_dict_needed">Unduh untuk menampilkan lirik Jepang dalam huruf Latin (%1$d MB, sekali saja)</string>
-    <string name="japanese_dict_installed">Sudah diunduh. Lirik Jepang bisa ditampilkan dalam huruf Latin</string>
-    <string name="japanese_dict_downloading">Mengunduh… %1$d%%</string>
-    <string name="japanese_dict_failed">Unduhan tidak selesai. Periksa koneksi Anda dan coba lagi</string>
-    <string name="japanese_dict_prompt">Tampilkan lirik Jepang dalam huruf Latin? Ini mengunduh %1$d MB sekali saja.</string>
-    <string name="japanese_dict_download">Unduh</string>
-    <string name="japanese_dict_not_now">Nanti saja</string>
     <string name="lastfm_own_key">Kunci API Last.fm Anda</string>
     <string name="lastfm_own_key_set">Ditambahkan</string>
     <string name="lastfm_own_key_missing">Diperlukan sebelum Anda bisa login</string>
@@ -933,18 +871,6 @@
     <string name="blocked_artists_empty">Belum ada artis yang diblokir. Pilih Blokir di menu artis atau lagu untuk memblokirnya.</string>
     <string name="about_open_source">Gratis dan open source di bawah GPL-3.0</string>
     <string name="local_music_reason">Alasan: %1$s</string>
-    <string name="sync_lyrics_title">Sinkronkan lirik</string>
-    <string name="sync_lyrics_menu_desc">Ketuk mengikuti lagu yang diputar untuk mengatur waktu tiap baris</string>
-    <string name="sync_lyrics_hint">Ketuk saat tiap baris dimulai</string>
-    <string name="sync_lyrics_tap">Ketuk</string>
-    <string name="sync_lyrics_restart">Mulai ulang</string>
-    <string name="sync_lyrics_progress">%1$d dari %2$d baris</string>
-    <string name="sync_lyrics_done">Semua baris sudah punya waktu. Ketuk Simpan agar tidak hilang.</string>
-    <string name="sync_lyrics_saved">Lirik disinkronkan</string>
-    <string name="sync_lyrics_other_song">Putar lagu ini untuk menyinkronkan liriknya</string>
-    <string name="sync_lyrics_leave">Keluar tanpa menyimpan?</string>
-    <string name="sync_lyrics_leave_desc">Waktu yang sudah Anda ketuk akan hilang.</string>
-    <string name="sync_lyrics_leave_confirm">Keluar</string>
     <string name="queue_selection">Lagu yang dipilih</string>
     <string name="offline_mix">Tersimpan di ponsel ini</string>
     <string name="offline_mix_empty">Tidak ada koneksi, dan belum ada lagu yang tersimpan di ponsel ini. Unduh lagu untuk mendengarkan secara offline.</string>
@@ -1061,8 +987,6 @@
     <string name="whats_new_recognition_wave_desc">Menunjukkan kapan sedang mendengarkan dan mencari, dengan tips jika lagu tidak ditemukan.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Unduh</annotation> lagu untuk diputar offline</string>
     <string name="whats_new_core_downloads_desc">Ketuk panah pada lagu, album, atau playlist, dan lagu bisa diputar tanpa koneksi.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Lirik tersinkron</annotation> menyala kata demi kata</string>
-    <string name="whats_new_core_lyrics_desc">Dengan terjemahan dan romanisasi, dari sumber pilihan Anda.</string>
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Enam desain pemutar</annotation> untuk dipilih</string>
     <string name="whats_new_core_player_designs_desc">Klasik, Cincin, Sampul Penuh, Piringan Hitam, Kaset, dan Radio, diwarnai sesuai lagu.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">Equalizer 10 band</annotation> dengan preset</string>
@@ -1074,7 +998,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Musik Anda sendiri</annotation> diputar bersama streaming</string>
     <string name="whats_new_core_local_music_desc">File musik di ponsel Anda berbagi pustaka, antrean, dan pemutar yang sama.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Tampilan &amp; Nuansa</annotation> mengubah gaya aplikasi</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, pemutar, pemutar mini, lirik, dan Beranda, dengan pratinjau langsung saat Anda mengatur.</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Radio antik</annotation> memutar lagu Anda</string>
     <string name="whats_new_radio_player_desc">Desain pemutar baru: sampul di jendelanya, jarum penunjuk yang mengikuti lagu, satu kenop untuk memutar dan menjeda, satu lagi untuk volume.</string>

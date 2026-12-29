@@ -10,7 +10,6 @@
     <string name="weeks">주</string>
     <string name="months">달</string>
     <string name="years">년</string>
-    <string name="generating_image">이미지 생성 중…</string>
     <string name="cancel">취소</string>
     <string name="show_more">더보기</string>
     <string name="show_less">간략히</string>
@@ -45,11 +44,8 @@
     <string name="next">다음</string>
     <string name="like">좋아요</string>
     <string name="liked">좋아요 표시됨</string>
-    <string name="share_lyrics">가사 공유</string>
     <string name="cached_playlist">캐시됨</string>
     <string name="open">열기</string>
-    <string name="lyrics_text_size">가사 글씨 크기</string>
-    <string name="lyrics_line_spacing">가사 줄간격</string>
     <string name="token_adv_login_description">고급 로그인 방식입니다. 토큰을 직접 입력해 여러 기기에 빠르게 로그인할 수 있습니다. 올바르지 않은 형식의 토큰은 거부됩니다</string>
     <string name="youtube_music_lyrics_note">참고: 다른 출처가 없으면 YouTube Music 가사가 자동으로 표시되며, 보통 싱크가 지원되지 않습니다</string>
     <string name="swipe_song_to_add">왼쪽으로 스와이프해 재생목록에 추가, 혹은 오른쪽으로 스와이프해 다음에 재생</string>
@@ -77,15 +73,7 @@
     <string name="uploaded_playlist">업로드됨</string>
     <string name="filter_uploaded">업로드됨</string>
     <string name="sync_playlist">재생목록 동기화</string>
-    <string name="please_wait">잠시만 기다려 주십시오</string>
     <string name="sync_disabled">동기화 비활성화됨</string>
-    <string name="share_as_text">텍스트로 공유</string>
-    <string name="share_as_image">이미지로 공유</string>
-    <string name="share_selected">선택 항목 공유</string>
-    <string name="customize_colors">색상 사용자 설정</string>
-    <string name="text_color">텍스트 색상</string>
-    <string name="secondary_text_color">보조 텍스트 색상</string>
-    <string name="background_color">배경 색상</string>
     <string name="remove_from_cache">캐시에서 제거</string>
     <string name="artist_page_settings">아티스트 페이지 설정</string>
     <string name="show_artist_description">아티스트 설명 표시</string>
@@ -107,7 +95,6 @@
     <string name="seek_seconds_addup">탐색 시간 단계적 향상</string>
     <string name="similar_content">추천 곡</string>
     <string name="player_background_style">플레이어 배경 스타일</string>
-    <string name="player_background_solid">단색</string>
     <string name="follow_theme">테마 따라가기</string>
     <string name="gradient">그라데이션</string>
     <string name="player_background_blur">흐리게</string>
@@ -118,21 +105,17 @@
     <string name="restart_required">재시작이 필요합니다!</string>
     <string name="wavy">물결</string>
     <string name="enable_swipe_thumbnail">스와이프로 곡 넘기기 활성화</string>
-    <string name="lyrics_click_change">탭하여 가사 위치로 이동</string>
     <string name="primary_color_style">주요 색상</string>
     <string name="tertiary_color_style">3차 색상</string>
-    <string name="lyrics_animation_style">가사 애니메이션 스타일</string>
     <string name="enable_lrclib_desc">커뮤니티 기반 동기화 가사 데이터베이스</string>
     <string name="enable_kugou_desc">인기있는 중국 플랫폼 KuGou 가사 불러오기</string>
     <string name="enable_better_lyrics">Better Lyrics 활성화</string>
-    <string name="enable_better_lyrics_desc">음절 단위 가사 동기화 지원 (노래방 최적화)</string>
     <string name="enable_paxsenix">Paxsenix 활성화</string>
     <string name="enable_paxsenix_desc">Paxsenix API 기반 고품질 동기화 가사</string>
     <string name="enable_lyricsplus">LyricsPlus 활성화</string>
     <string name="enable_lyricsplus_desc">여러 출처의 동기화 가사 불러오기</string>
     <string name="lyrics_provider_selection">가사 제공자 선택</string>
     <string name="lyrics_provider_selection_desc">사용할 가사 제공자를 선택하여 활성화</string>
-    <string name="auto_scroll">재동기화</string>
     <string name="show_liked_playlist">\'좋아요\' 표시된 재생목록 표시</string>
     <string name="show_downloaded_playlist">다운로드된 재생목록 표시</string>
     <string name="show_cached_playlist">캐시된 재생목록 표시</string>
@@ -159,7 +142,6 @@
     <string name="dislikes">싫어요</string>
     <string name="resume_on_bluetooth_connect">블루투스 연결 시 재생 재개</string>
     <string name="keep_screen_on_when_player_is_expanded">플레이어 확장 시 화면 켜짐 유지</string>
-    <string name="lyrics_offset">가사 싱크 조절</string>
     <string name="previous">이전</string>
     <string name="weekly_most_playlist_name">주간 순위</string>
     <string name="monthly_most_playlist_name">월간 순위</string>
@@ -263,9 +245,6 @@
     <string name="error_podcast_unsubscribe">팟캐스트 구독을 해제하지 못했습니다</string>
     <string name="view_channel">채널 보기</string>
     <string name="start_radio_desc">이 항목을 기반으로 라디오 시작</string>
-    <string name="lyrics_romanize_title">로마자 표기</string>
-    <string name="line_by_line_option_title">줄단위 언어 감지</string>
-    <string name="romanize_current_track">현재 곡 로마자 표기</string>
     <string name="updater">업데이터</string>
     <string name="check_for_updates">자동 업데이트 확인</string>
     <string name="update_notifications">업데이트 알림 활성화</string>
@@ -276,7 +255,6 @@
     <string name="audio_offload_description">재생 시 하드웨어 오디오 오프로드 경로를 사용합니다. 이 기능을 끄면 배터리 소모가 늘어날 수 있지만, 재생이나 오디오 후처리 문제가 발생할 때 도움이 될 수 있습니다</string>
     <string name="audio_offload_disabled_by_crossfade">크로스페이드 기능이 활성화되어 사용할 수 없습니다</string>
     <string name="speed">재생 속도</string>
-    <string name="lyrics_romanize_as_main">로마자 표기를 기본 가사 위치에 표시</string>
     <string name="integrations">서비스 연동</string>
     <string name="varispeed">배리스피드 활성화</string>
     <string name="varispeed_description">속도에 맞춰 피치를 조절하여, 테이프를 빨리 감거나 늦게 감는 듯한 효과를 줍니다</string>
@@ -305,8 +283,6 @@
     <string name="cache_size_warning_message">선택하신 제한 용량(%1$s)이 현재 앱에서 사용 중인 용량보다 작습니다. 계속하면 캐싱된 일부 %2$s 항목이 삭제될 수 있습니다. 그래도 진행하시겠습니까?</string>
     <string name="wrapped_no_data">표시할 데이터가 없습니다</string>
     <string name="ai_lyrics_translation">AI 가사 번역</string>
-    <string name="ai_translating_lyrics">가사를 번역하는 중…</string>
-    <string name="ai_lyrics_translated">가사 번역 완료</string>
     <string name="ai_provider">AI 제공자</string>
     <string name="ai_base_url">Base URL</string>
     <string name="ai_api_key">API 키</string>
@@ -315,15 +291,8 @@
     <string name="ai_setup_guide">API 설정</string>
     <string name="ai_translation_literal">번역</string>
     <string name="ai_translation_literal_desc">의미를 대상 언어로 번역합니다</string>
-    <string name="ai_target_language">대상 언어</string>
     <string name="ai_translation_transcribed">발음 표기</string>
     <string name="ai_translation_transcribed_desc">발음을 대상 언어의 문자로 표기합니다</string>
-    <string name="ai_api_key_required">API 키를 입력해 주십시오</string>
-    <string name="ai_error_api_key_required">API 키를 입력해 주십시오</string>
-    <string name="ai_error_no_lyrics">번역할 가사가 없습니다</string>
-    <string name="ai_error_lyrics_empty">가사 내용이 비어 있습니다</string>
-    <string name="ai_error_language_required">대상 언어를 선택해 주십시오</string>
-    <string name="ai_error_unknown">알 수 없는 오류가 발생했습니다</string>
     <string name="ai_error_translation_failed">번역에 실패했습니다</string>
     <string name="ai_provider_help">API 키 가져오기</string>
     <string name="ai_provider_openrouter_help">https://openrouter.ai 에서 API 키를 발급받으세요</string>
@@ -420,16 +389,7 @@
     <string name="android_auto_target_playlist_auto">설정되지 않음</string>
     <string name="android_auto_target_playlist_not_set">선택된 재생목록이 없습니다. Android Auto 설정에서 하나를 선택해 주세요</string>
     <string name="parsed_from_link">링크에서 가져왔습니다</string>
-    <string name="max_selection_limit">최대 선택 개수에 도달했습니다</string>
     <string name="about_artist">아티스트 정보</string>
-    <string name="lyrics_from_provider">가사 제공: %s</string>
-    <string name="hide_status_bar_fullscreen">전체 화면에서 상태 표시줄 숨기기</string>
-    <string name="hide_status_bar_fullscreen_desc">가사를 전체 화면으로 볼 때 화면 상단의 상태 표시줄을 숨깁니다</string>
-    <string name="show_interval_indicator">간주 진행 바 표시</string>
-    <string name="show_interval_indicator_desc">가사가 없는 긴 간주 구간에 진행률 바를 표시합니다</string>
-    <string name="respect_agent_positioning">가창자에 따른 정렬</string>
-    <string name="respect_agent_positioning_desc">코러스 등 가창자의 역할에 맞춰 가사 위치를 정렬합니다</string>
-    <string name="lyrics_glow_effect">가사 강조 효과 활성화</string>
     <string name="my_top">나의 Top</string>
     <string name="enable_automatic_sleeptimer">수면 타이머 자동 시작</string>
     <string name="sleeptimer_description">설정된 시간에 수면 타이머를 자동으로 시작합니다</string>
@@ -547,8 +507,6 @@
     <string name="slim_navbar">슬림한 하단 내비게이션 바</string>
     <string name="auto_playlists">자동 재생목록</string>
     <string name="show_top_playlist">\'나의 Top\' 재생목록 표시</string>
-    <string name="lyrics_animation_fade">페이드</string>
-    <string name="lyrics_animation_karaoke">노래방</string>
     <string name="more_content">추가 콘텐츠</string>
     <string name="general">일반</string>
     <string name="set_quick_picks">빠른 선곡 설정</string>
@@ -637,10 +595,6 @@
     <string name="sleep_timer_start">시작</string>
     <string name="sleep_timer_reset">초기화</string>
     <string name="sleep_timer_end">종료</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">모든 소스에서 찾기</string>
-    <string name="lyrics_choose_source">가사 선택</string>
-    <string name="lyrics_choose_source_desc">이 노래의 소스나 언어를 선택하세요</string>
     <string name="live">LIVE</string>
     <string name="update_download">다운로드</string>
     <string name="update_downloading">다운로드 중… %1$d%%</string>
@@ -756,8 +710,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">언어</string>
     <string name="app_language_desc">시스템 설정에서 앱 표시 언어 선택</string>
-    <string name="romanize_select_all">모두 선택</string>
-    <string name="romanize_languages_title">로마자로 표기할 언어</string>
     <string name="report_problem">문제 신고</string>
     <string name="hint_report_problem">잘 안 되는 게 있나요? 알려 주세요</string>
     <string name="report_problem_body">아무것도 적지 않아도 됩니다. 보고서에는 버전과 휴대폰 정보, 현재 소리 설정, 앱의 최근 로그가 담겨 있어 이것만으로도 문제를 찾을 수 있습니다. 링크와 계정은 포함되지 않으며, 직접 보내지 않는 한 아무것도 전송되지 않습니다.</string>
@@ -803,10 +755,7 @@
     <string name="onboard_start">듣기 시작</string>
     <string name="onboard_1_title">모든 음악, 군더더기 없이</string>
     <string name="onboard_1_body">수백만 곡의 노래, 앨범, 아티스트를 검색하고 스트리밍하고 오프라인으로 들을 수 있게 다운로드하세요. 광고 방해 없이.</string>
-    <string name="onboard_2_title">노래를 따라가는 가사</string>
-    <string name="onboard_2_body">여러 소스에서 가져온 단어 단위 동기화 가사. 번역과 로마자 표기로 어떤 언어든 따라 부를 수 있습니다.</string>
     <string name="onboard_4_title">나만의 스타일로</string>
-    <string name="onboard_4_body">색상은 앨범 아트를 따라가고, 플레이어, 미니 플레이어, 가사, 내비게이션 스타일을 실시간 미리보기로 바꿀 수 있습니다.</string>
     <string name="nav_bar_style">내비게이션 바 스타일</string>
     <string name="nav_style_pill">알약형(Material)</string>
     <string name="nav_style_gradient">그라데이션 캡슐</string>
@@ -817,8 +766,6 @@
     <string name="show_home_search_bar">홈에 검색창 표시</string>
     <string name="show_home_search_bar_desc">검색 탭에서는 언제든 검색할 수 있습니다</string>
     <string name="lyrics_sources_group">소스 및 번역</string>
-    <string name="lyrics_display_group">표시</string>
-    <string name="hint_lyrics_home">소스, 동기화, 번역, 표시</string>
     <string name="hint_player">음질, 크로스페이드, 수면 타이머, 대기열</string>
     <string name="hint_content">지역, 청소년 유해, 뮤직비디오</string>
     <string name="hint_lyrics">가사 소스 및 자동 번역</string>
@@ -846,7 +793,6 @@
     <string name="mini_player_design_floating">플로팅</string>
     <string name="enable_dynamic_theme_desc">재생 중인 곡의 앨범 아트로 앱 색상 지정</string>
     <string name="enable_swipe_thumbnail_desc">미니 플레이어 앨범 아트를 스와이프해 곡 변경</string>
-    <string name="lyrics_click_change_desc">가사 줄을 탭하면 해당 위치로 이동</string>
     <string name="swipe_song_to_add_desc">노래를 스와이프해 대기열에 추가</string>
     <string name="swipe_song_to_remove_desc">노래를 스와이프해 대기열에서 삭제</string>
     <string name="show_liked_playlist_desc">보관함에 \'좋아요 표시한 곡\' 자동 재생목록 표시</string>
@@ -898,14 +844,6 @@
     <string name="fewer_genres">장르 접기</string>
     <string name="lyrics_sources">출처</string>
     <string name="home_for_you">맞춤 추천</string>
-    <string name="japanese_dict_title">일본어 읽기 사전</string>
-    <string name="japanese_dict_needed">다운로드하면 일본어 가사를 로마자로 표시할 수 있습니다 (%1$d MB, 한 번만)</string>
-    <string name="japanese_dict_installed">다운로드됨. 일본어 가사를 로마자로 표시할 수 있습니다</string>
-    <string name="japanese_dict_downloading">다운로드 중… %1$d%%</string>
-    <string name="japanese_dict_failed">다운로드를 완료하지 못했습니다. 연결을 확인하고 다시 시도하세요</string>
-    <string name="japanese_dict_prompt">일본어 가사를 로마자로 표시할까요? %1$d MB를 한 번만 다운로드합니다.</string>
-    <string name="japanese_dict_download">다운로드</string>
-    <string name="japanese_dict_not_now">나중에</string>
     <string name="lastfm_own_key">내 Last.fm API 키</string>
     <string name="lastfm_own_key_set">추가됨</string>
     <string name="lastfm_own_key_missing">로그인하려면 필요합니다</string>
@@ -933,18 +871,6 @@
     <string name="blocked_artists_empty">차단한 아티스트가 없습니다. 아티스트나 노래 메뉴에서 차단을 선택하면 차단할 수 있습니다.</string>
     <string name="about_open_source">GPL-3.0 라이선스의 무료 오픈 소스 소프트웨어</string>
     <string name="local_music_reason">이유: %1$s</string>
-    <string name="sync_lyrics_title">가사 싱크 맞추기</string>
-    <string name="sync_lyrics_menu_desc">노래에 맞춰 탭하여 각 줄의 타이밍을 맞춥니다</string>
-    <string name="sync_lyrics_hint">각 줄이 시작될 때 탭하세요</string>
-    <string name="sync_lyrics_tap">탭</string>
-    <string name="sync_lyrics_restart">처음부터 다시</string>
-    <string name="sync_lyrics_progress">%2$d줄 중 %1$d줄</string>
-    <string name="sync_lyrics_done">모든 줄에 타이밍이 지정되었습니다. 저장하면 유지됩니다.</string>
-    <string name="sync_lyrics_saved">가사 싱크를 맞췄습니다</string>
-    <string name="sync_lyrics_other_song">가사 싱크를 맞추려면 이 노래를 재생하세요</string>
-    <string name="sync_lyrics_leave">저장하지 않고 나갈까요?</string>
-    <string name="sync_lyrics_leave_desc">탭한 타이밍이 사라집니다.</string>
-    <string name="sync_lyrics_leave_confirm">나가기</string>
     <string name="queue_selection">선택한 노래</string>
     <string name="offline_mix">이 휴대폰에 저장됨</string>
     <string name="offline_mix_empty">인터넷에 연결되어 있지 않고, 이 휴대폰에 저장된 노래도 아직 없습니다. 오프라인으로 들으려면 노래를 다운로드하세요.</string>
@@ -1061,8 +987,6 @@
     <string name="whats_new_recognition_wave_desc">듣는 중인지 찾는 중인지 보여 주고, 노래를 찾지 못하면 도움말을 알려 줘요.</string>
     <string name="whats_new_core_downloads_title">노래를 <annotation type="accent">다운로드</annotation>해서 오프라인으로 재생</string>
     <string name="whats_new_core_downloads_desc">노래, 앨범, 재생목록의 화살표를 탭하면 연결 없이도 재생돼요.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">싱크 가사</annotation>가 단어마다 빛나요</string>
-    <string name="whats_new_core_lyrics_desc">번역과 로마자 표기를 지원하고, 가사 출처도 직접 고를 수 있어요.</string>
     <string name="whats_new_core_player_designs_title">고를 수 있는 <annotation type="accent">6가지 플레이어 디자인</annotation></string>
     <string name="whats_new_core_player_designs_desc">클래식, 링, 풀 아트, 레코드, 카세트, 라디오. 노래에 맞춰 색이 바뀌어요.</string>
     <string name="whats_new_core_equalizer_title">프리셋이 있는 <annotation type="accent">10밴드 이퀄라이저</annotation></string>
@@ -1074,7 +998,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">내 음악 파일</annotation>도 스트리밍과 함께 재생</string>
     <string name="whats_new_core_local_music_desc">휴대폰 속 음악 파일도 같은 보관함, 대기열, 플레이어를 함께 써요.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">디자인</annotation>에서 앱 스타일을 바꿔요</string>
-    <string name="whats_new_core_look_and_feel_desc">테마, 플레이어, 미니 플레이어, 가사, 홈을 실시간 미리보기로 바꿔 보세요.</string>
     <string name="player_design_radio">라디오</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">빈티지 라디오</annotation>로 노래를 들어요</string>
     <string name="whats_new_radio_player_desc">새 플레이어 디자인: 창 안에 커버가 보이고, 다이얼 바늘이 노래를 따라 움직여요. 노브 하나로 재생과 일시정지를, 다른 하나로 음량을 조절해요.</string>

@@ -91,7 +91,6 @@
     <string name="file_size">Filstorlek</string>
     <string name="unknown">Okänd</string>
     <string name="copied">Kopierat till urklipp</string>
-    <string name="search_lyrics">Sök låttext</string>
     <string name="edit_song">Redigera låt</string>
     <string name="song_title">Låttitel</string>
     <string name="song_artists">Låtens artister</string>
@@ -130,10 +129,6 @@
     <string name="enable_dynamic_theme">Aktivera dynamiskt tema</string>
     <string name="pure_black">Helsvart</string>
     <string name="player">Spelare</string>
-    <string name="lyrics_text_position">Låttextens position</string>
-    <string name="left">Vänster</string>
-    <string name="center">Mitten</string>
-    <string name="right">Höger</string>
     <string name="player_slider_style">Spelarens reglagestil</string>
     <string name="squiggly">Krusig</string>
     <string name="misc">Övrigt</string>

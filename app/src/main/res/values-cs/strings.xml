@@ -83,7 +83,6 @@
     <string name="file_size">Velikost souboru</string>
     <string name="unknown">Neznámé</string>
     <string name="copied">Zkopírováno do schránky</string>
-    <string name="search_lyrics">Hledat texty</string>
     <string name="edit_song">Upravit skladbu</string>
     <string name="song_title">Název skladby</string>
     <string name="song_artists">Umělci skladby</string>
@@ -149,10 +148,6 @@
     <string name="enable_dynamic_theme">Povolit dynamický motiv</string>
     <string name="pure_black">Čistě černá</string>
     <string name="default_open_tab">Výchozí karta</string>
-    <string name="lyrics_text_position">Pozice textů</string>
-    <string name="left">Vlevo</string>
-    <string name="center">Uprostřed</string>
-    <string name="right">Vpravo</string>
     <string name="content">Obsah</string>
     <string name="login">Přihlásit se</string>
     <string name="content_language">Výchozí jazyk obsahu</string>

@@ -129,8 +129,6 @@
     <string name="unknown">Unknown</string>
     <string name="copied">Copied to clipboard</string>
 
-    <string name="search_lyrics">Search lyrics</string>
-
     <string name="edit_song">Edit song</string>
     <string name="song_title">Song title</string>
     <string name="song_artists">Song artists</string>
@@ -214,10 +212,6 @@
     <string name="enable_dynamic_theme">Enable dynamic theme</string>
     <string name="pure_black">Pure black</string>
     <string name="player">Player</string>
-    <string name="lyrics_text_position">Lyrics text position</string>
-    <string name="left">Left</string>
-    <string name="center">Center</string>
-    <string name="right">Right</string>
     <string name="player_slider_style">Player slider style</string>
     <string name="squiggly">Squiggly</string>
     <string name="misc">Misc</string>

@@ -13,17 +13,7 @@
     <string name="cached_playlist">Кеширани</string>
     <string name="sync_playlist">Синхронизирай плейлист</string>
     <string name="allows_for_sync_witch_youtube">БЕЛЕЖКА: Тази опция позволява сихронизацията с YouTube Music и НЕ МОЖЕ да се промени по-късно</string>
-    <string name="generating_image">Генериране на изображение…</string>
-    <string name="please_wait">Моля изчакайте</string>
     <string name="cancel">Отказ</string>
-    <string name="share_lyrics">Сподели текст</string>
-    <string name="share_as_text">Сподели като текст</string>
-    <string name="share_as_image">Сподели като изображение</string>
-    <string name="share_selected">Сподели избраното</string>
-    <string name="customize_colors">Персонализирай цветовете</string>
-    <string name="text_color">Цвят на текста</string>
-    <string name="secondary_text_color">Вторичен цвят на текста</string>
-    <string name="background_color">Цвят на фона</string>
     <string name="remove_from_cache">Изтрий от кеша</string>
     <string name="copy_link">Копирай линка</string>
     <string name="select">Избери всички</string>
@@ -44,7 +34,6 @@
     <string name="player_background_blur">Замъглено</string>
     <string name="player_buttons_style">Цветове на бутоните на плеъра</string>
     <string name="default_style">По подразбиране</string>
-    <string name="lyrics_click_change">Смени текста на песента с клик</string>
     <string name="slim_navbar">Тънка долна навигационна лента</string>
     <string name="auto_playlists">Автоматични плейлисти</string>
     <string name="show_liked_playlist">Покажи плейлист \"Харесани\"</string>
@@ -80,7 +69,6 @@
     <string name="continuous">Продължаващо</string>
     <string name="my_top">Мойте Топ</string>
     <string name="sync_disabled">Синхронизирането е изключено</string>
-    <string name="max_selection_limit">Максимален лимит за избиране стигнат</string>
     <string name="enable_swipe_thumbnail">Разреши плъзгането за смяна на песента</string>
     <string name="swipe_song_to_add">Плъзнете песента наляво, за да я добавите към опашката, или надясно, за да я пуснете следваща</string>
     <string name="slim">Тесен</string>
@@ -125,9 +113,6 @@
     <string name="proxy_password">Парола на прокси</string>
     <string name="disable_load_more_when_repeat_all">Деактивиране на автоматичното зареждане при повтаряне на всички песни</string>
     <string name="disable_load_more_when_repeat_all_desc">Не изтегляйте автоматично още песни или подобно съдържание, когато е активирано „Повтаряне на всички“</string>
-    <string name="lyrics_romanize_title">Романизация</string>
-    <string name="line_by_line_option_title">Откриване на език ред по ред</string>
-    <string name="romanize_current_track">Романизиране на текущата песен</string>
     <string name="updater">Актуализатор</string>
     <string name="check_for_updates">Автоматична проверка за актуализации</string>
     <string name="update_notifications">Активиране на известия за актуализации</string>
@@ -150,7 +135,6 @@
     <string name="scrobble_min_track_duration">Песни от Scrobble, по-дълги от</string>
     <string name="primary_color_style">Основен цвят</string>
     <string name="tertiary_color_style">Третичен цвят</string>
-    <string name="auto_scroll">Повторно синхронизиране</string>
     <string name="last_fm_send_likes">Изпращане на харесвания/нехаресвания</string>
     <string name="last_fm_send_likes_description">Добавяне/премахване на любими в Last.fm, когато харесате/премахнете песен в Blazify</string>
     <string name="logging_in">Влизане…</string>
@@ -183,11 +167,9 @@
     <string name="restart_required">Необходимо е рестартиране!</string>
     <string name="density_restart_message">Промяната в плътността на интерфейса ще влезе в сила след рестартиране на приложението. Да се рестартира ли сега?</string>
     <string name="wavy">Вълнообразен</string>
-    <string name="lyrics_glow_effect">Активиране на ефекта на светещ текст на песента</string>
     <string name="enable_lrclib_desc">База данни със синхронизирани текстове на песни, управлявана от общността</string>
     <string name="enable_kugou_desc">Изтегля текстове на песни от KuGou, популярна китайска музикална платформа</string>
     <string name="youtube_music_lyrics_note">ЗАБЕЛЕЖКА: Текстовете на песни от YouTube Music ще се показват автоматично, ако няма други източници. Обикновено не са синхронизирани</string>
-    <string name="enable_better_lyrics_desc">Синхронизирайте текста по срички за всяка песен, идеално за караоке</string>
     <string name="enable_lyricsplus">Активиране на LyricsPlus</string>
     <string name="enable_lyricsplus_desc">Синхронизирани текстове на песни от множество източници</string>
     <string name="lyrics_provider_selection">Избор на доставчик</string>
@@ -207,7 +189,6 @@
     <string name="lyrics_provider_priority">Приоритет на доставчика на текстове на песни</string>
     <string name="lyrics_provider_priority_desc">Плъзнете, за да пренаредите доставчиците по предпочитание. По-високата позиция означава по-висок приоритет</string>
     <string name="persistent_shuffle_title">Постоянно разбъркване</string>
-    <string name="player_background_solid">Плътен</string>
     <string name="persistent_shuffle_desc">Оставете режима на разбъркване включен, когато възпроизвеждате нови песни или плейлисти</string>
     <string name="remember_shuffle_and_repeat">Не забравяйте да разбъркате и повторите</string>
     <string name="remember_shuffle_and_repeat_desc">Не забравяйте да разбъркате и повторите, когато рестартирате приложението</string>
@@ -279,17 +260,8 @@
     <string name="alarm_duplicate_time_warning">За този час вече е настроен друг будилник. Ако двете аларми са включени едновременно, може и да се възпроизведе само едната</string>
     <string name="alarm_random_song">Пусни произволна песен от плейлиста</string>
     <string name="parsed_from_link">Извлечено от линка</string>
-    <string name="lyrics_from_provider">Текст песни от %s</string>
-    <string name="hide_status_bar_fullscreen">Скриване на лентата на състоянието на цял екран</string>
-    <string name="hide_status_bar_fullscreen_desc">Скриване на лентата на състоянието, в пълноекранен режим за текст</string>
-    <string name="show_interval_indicator">Показване на индикатора за интервал</string>
     <string name="mixes">Миксове</string>
     <string name="and">и</string>
-    <string name="show_interval_indicator_desc">Покажи лента за напредък при големи инструментални паузи</string>
-    <string name="lyrics_animation_fade">Изтеняване</string>
-    <string name="lyrics_animation_karaoke">Караоке</string>
-    <string name="lyrics_text_size">Размер на фонта на текста на песента</string>
-    <string name="lyrics_line_spacing">Празно разстояние между редовете ня текста на песента</string>
     <string name="alarm_exact_permission_desc">Дава разрешение за прецизно отчитане на аларми, което подобрява надеждността, когато приложението работи във фонов режим</string>
     <string name="alarm_battery_optimization_title">Оптимизация на батерията</string>
     <string name="alarm_battery_optimization_desc">Изключва оптимизацията на батерията за по стабилно поведение на алармата във фона</string>
@@ -298,7 +270,6 @@
     <string name="crossfade_desc">Намалява звука на текущата песен, докато следващата плавно се усилва</string>
     <string name="crossfade_duration">Продължителност на застъпването</string>
     <string name="crossfade_gapless">Изключи за албуми без паузи</string>
-    <string name="lyrics_offset">Отместване на текста</string>
     <string name="audio_offload_disabled_by_crossfade">Изключено заради плавното отстъпване</string>
     <string name="speed">Скорост на произвеждане</string>
     <string name="varispeed">Свързване на височината на тона със скоростта</string>
@@ -372,10 +343,7 @@
     <string name="copy">Копирай</string>
     <string name="copied_to_clipboard">Копирано в буферната памет</string>
     <string name="not_set">Не е настроено</string>
-    <string name="respect_agent_positioning">Уважавай агентовото позициониране</string>
     <string name="show_most_stats_playlists">Покажи седмичния и месечния плейлист</string>
-    <string name="respect_agent_positioning_desc">Подреждаме на текста според ролята (напр. вокали)</string>
-    <string name="lyrics_animation_style">Стил анимация на текста на песента</string>
     <string name="enable_paxsenix">Включи Paxsenix</string>
     <string name="enable_paxsenix_desc">Високо качество синхронизирани текстове от Paxsenix API</string>
     <string name="show_most_stats_playlists_desc">Създай и покажи базирани на статистики Най-много плейлисти в Статистики и Библиотека</string>
@@ -474,11 +442,7 @@
     <string name="sleep_timer_end">КРАЙ</string>
     <string name="alarm_not_scheduled">Не е насрочено</string>
     <string name="crossfade_gapless_desc">Без плавен преход за албуми, създадени да се слушат без паузи</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Търси във всички източници</string>
     <string name="lyrics_sources">Източници</string>
-    <string name="lyrics_choose_source">Избор на текст</string>
-    <string name="lyrics_choose_source_desc">Изберете източник или език за тази песен</string>
     <string name="home_greeting_morning">Добро\nутро 🌅</string>
     <string name="home_greeting_afternoon">Добър\nден ☀️</string>
     <string name="home_greeting_evening">Добър\nвечер 🌆</string>
@@ -502,15 +466,6 @@
     <string name="update_open_downloads">Отвори „Изтегляния“</string>
     <string name="update_no_download">Към тази версия няма прикачен файл за изтегляне.</string>
     <string name="update_up_to_date">Използвате най-новата версия</string>
-    <string name="lyrics_romanize_as_main">Показвай романизирания текст като основен</string>
-    <string name="japanese_dict_title">Японски речник за четене</string>
-    <string name="japanese_dict_needed">Изтеглете го, за да виждате японските текстове с латински букви (%1$d MB, еднократно)</string>
-    <string name="japanese_dict_installed">Изтеглен. Японските текстове могат да се показват с латински букви</string>
-    <string name="japanese_dict_downloading">Изтегляне… %1$d%%</string>
-    <string name="japanese_dict_failed">Изтеглянето не завърши. Проверете връзката си и опитайте отново</string>
-    <string name="japanese_dict_prompt">Да се показват ли японските текстове с латински букви? Това изтегля еднократно %1$d MB.</string>
-    <string name="japanese_dict_download">Изтегли</string>
-    <string name="japanese_dict_not_now">Не сега</string>
     <string name="lastfm_own_key">Вашият API ключ за Last.fm</string>
     <string name="lastfm_own_key_set">Добавен</string>
     <string name="lastfm_own_key_missing">Нужен е, преди да можете да влезете</string>
@@ -562,25 +517,16 @@
     <string name="together_paste">Постави</string>
     <string name="unblock">Отблокирай</string>
     <string name="ai_lyrics_translation">AI превод на текстовете</string>
-    <string name="ai_translating_lyrics">Превеждане на текста…</string>
-    <string name="ai_lyrics_translated">Текстът е преведен</string>
     <string name="ai_provider">Доставчик</string>
     <string name="ai_base_url">Основен URL адрес</string>
     <string name="ai_api_key">API ключ</string>
     <string name="ai_model">Модел</string>
     <string name="ai_translation_mode">Режим на превод</string>
-    <string name="ai_target_language">Целеви език</string>
     <string name="ai_setup_guide">API данни за достъп</string>
     <string name="ai_translation_literal">Превод</string>
     <string name="ai_translation_literal_desc">Превежда смисъла на целевия език</string>
     <string name="ai_translation_transcribed">Транскрипция</string>
     <string name="ai_translation_transcribed_desc">Преобразува произношението в целевата писменост</string>
-    <string name="ai_api_key_required">Нужен е API ключ</string>
-    <string name="ai_error_api_key_required">Необходим е API ключ</string>
-    <string name="ai_error_no_lyrics">Няма текст за превод</string>
-    <string name="ai_error_lyrics_empty">Текстът е празен</string>
-    <string name="ai_error_language_required">Необходим е целеви език</string>
-    <string name="ai_error_unknown">Възникна неизвестна грешка</string>
     <string name="ai_error_translation_failed">Преводът не успя</string>
     <string name="ai_provider_help">Вземете API ключове</string>
     <string name="ai_provider_openrouter_help">Посетете https://openrouter.ai за безплатни и платени модели</string>
@@ -826,8 +772,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Език</string>
     <string name="app_language_desc">Изберете езика на приложението в системните настройки</string>
-    <string name="romanize_select_all">Избери всички</string>
-    <string name="romanize_languages_title">Езици за романизиране</string>
     <string name="report_problem">Съобщи за проблем</string>
     <string name="hint_report_problem">Нещо не работи? Разкажете ми</string>
     <string name="report_problem_body">Не е нужно да пишете нищо. Докладът съдържа вашата версия и телефон, текущите настройки на звука и последния журнал на приложението, така че проблемът може да бъде открит само от него. Връзките и профилите не се включват и нищо не се изпраща, докато сами не го изпратите.</string>
@@ -876,10 +820,7 @@
     <string name="onboard_start">Започни да слушаш</string>
     <string name="onboard_1_title">Цялата музика, без излишното</string>
     <string name="onboard_1_body">Търсете и слушайте милиони песни, албуми и изпълнители и ги запазвайте за слушане офлайн. Без собствени реклами.</string>
-    <string name="onboard_2_title">Текстове в крак с музиката</string>
-    <string name="onboard_2_body">Синхронизирани дума по дума текстове от няколко източника, с превод и романизация, когато искате да пеете на всеки език.</string>
     <string name="onboard_4_title">Направете го свое</string>
-    <string name="onboard_4_body">Цветовете следват обложката на албума, а можете да промените стила на плейъра, мини-плейъра, текстовете и навигацията с преглед на живо.</string>
     <string name="nav_bar_style">Стил на навигационната лента</string>
     <string name="nav_style_pill">Хапче (Material)</string>
     <string name="nav_style_gradient">Капсула с градиент</string>
@@ -890,8 +831,6 @@
     <string name="show_home_search_bar">Показвай лентата за търсене в Начало</string>
     <string name="show_home_search_bar_desc">Все още можете да търсите от раздела „Търсене“</string>
     <string name="lyrics_sources_group">Източници и превод</string>
-    <string name="lyrics_display_group">Показване</string>
-    <string name="hint_lyrics_home">Източници, синхронизация, превод, показване</string>
     <string name="hint_player">Качество, плавен преход, таймер за заспиване, опашка</string>
     <string name="hint_content">Регион, нецензурно съдържание, видео песни</string>
     <string name="hint_lyrics">Източници на текстове и автоматичен превод</string>
@@ -919,7 +858,6 @@
     <string name="mini_player_design_floating">Плаващ</string>
     <string name="enable_dynamic_theme_desc">Оцветява приложението според обложката на песента, която звучи</string>
     <string name="enable_swipe_thumbnail_desc">Плъзнете обложката в мини-плейъра, за да смените песента</string>
-    <string name="lyrics_click_change_desc">Докоснете ред от текста, за да прескочите до този момент</string>
     <string name="swipe_song_to_add_desc">Плъзнете песен, за да я добавите в опашката</string>
     <string name="swipe_song_to_remove_desc">Плъзнете песен, за да я премахнете от опашката</string>
     <string name="show_liked_playlist_desc">Показва автоматичния плейлист „Харесани песни“ в библиотеката</string>
@@ -933,18 +871,6 @@
     <string name="clear_all">Изчисти</string>
     <string name="beta_updates">Получавай бета актуализации</string>
     <string name="beta_updates_desc">Изпробвайте новите версии преди всички останали. Бета версиите може да имат грешки; изключете това, за да изчакате следващата стабилна актуализация.</string>
-    <string name="sync_lyrics_title">Синхронизиране на текста</string>
-    <string name="sync_lyrics_menu_desc">Докосвайте в такт с песента, за да зададете времето на всеки ред</string>
-    <string name="sync_lyrics_hint">Докоснете, когато започва всеки ред</string>
-    <string name="sync_lyrics_tap">Докосни</string>
-    <string name="sync_lyrics_restart">Започни отначало</string>
-    <string name="sync_lyrics_progress">%1$d от %2$d реда</string>
-    <string name="sync_lyrics_done">Всеки ред има своето време. Запазете, за да ги съхраните.</string>
-    <string name="sync_lyrics_saved">Текстът е синхронизиран</string>
-    <string name="sync_lyrics_other_song">Пуснете тази песен, за да синхронизирате текста ѝ</string>
-    <string name="sync_lyrics_leave">Изход без запазване?</string>
-    <string name="sync_lyrics_leave_desc">Отбелязаните времена ще бъдат изгубени.</string>
-    <string name="sync_lyrics_leave_confirm">Изход</string>
     <string name="queue_selection">Избрани песни</string>
     <string name="offline_mix">Запазени в този телефон</string>
     <string name="offline_mix_empty">Няма връзка и все още няма запазени песни в този телефон. Изтеглете песни, за да слушате офлайн.</string>
@@ -1052,8 +978,6 @@
     <string name="whats_new_recognition_wave_desc">Показва кога слуша и търси, със съвети, когато песента не бъде намерена.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Изтегляйте</annotation> песни, за да ги слушате офлайн</string>
     <string name="whats_new_core_downloads_desc">Докоснете стрелката на песен, албум или плейлист и той ще се пуска без връзка.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Синхронизираните текстове</annotation> светват дума по дума</string>
-    <string name="whats_new_core_lyrics_desc">С превод и романизация, от източниците, които изберете.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">10-лентов еквалайзер</annotation> с предварителни настройки</string>
     <string name="whats_new_core_equalizer_desc">Плъзгайте всяка лента, изберете готова настройка или импортирайте AutoEQ профил за слушалките си.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Таймерът за заспиване</annotation> спира музиката вместо вас</string>
@@ -1063,7 +987,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Вашата собствена музика</annotation> звучи редом със стрийминга</string>
     <string name="whats_new_core_local_music_desc">Музикалните файлове в телефона ви споделят същата библиотека, опашка и плейър.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Външен вид и усещане</annotation> променя стила на приложението</string>
-    <string name="whats_new_core_look_and_feel_desc">Тема, плейър, мини-плейър, текстове и Начало с преглед на живо, докато променяте.</string>
     <string name="whats_new_import_title">Пренесете плейлисти от <annotation type="accent">всяко приложение</annotation></string>
     <string name="whats_new_import_desc">Поставете линк от Spotify, Apple Music, YouTube Music, JioSaavn, Deezer или Gaana. Blazify разпознава приложението и намира всяка песен.</string>
     <string name="wrapped_msg_1_tease">Наистина се надявам да не сте разочаровани...</string>

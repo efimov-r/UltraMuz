@@ -68,30 +68,6 @@ CRITICAL RULES:
 
                     val userPrompt =
                         when (mode) {
-                            "Romanized" -> {
-                                """Romanize/transliterate the following $lineCount lines into simple Latin script using ONLY basic English letters (a-z, A-Z).
-
-CRITICAL REQUIREMENTS:
-- Use ONLY simple ASCII characters (a-z, A-Z, 0-9, basic punctuation)
-- NO special characters like ā, ī, ū, ñ, ç, etc.
-- NO diacritics or accent marks
-- If text is already in Latin script, return it UNCHANGED
-- For non-Latin scripts (Hindi, Chinese, Japanese, Korean, Cyrillic, etc.), provide simple romanization
-- DO NOT translate meaning, only convert script to simple English letters
-- Keep all punctuation and formatting
-- Preserve line-by-line structure exactly
-
-Examples of correct simple romanization:
-- Sanskrit/Hindi "आ" → "aa" (not "ā")
-- Japanese "東京" → "toukyou" or "tokyo" (not "tōkyō")
-- Korean "서울" → "seoul" (not "sŏul")
-
-Input ($lineCount lines):
-$text
-
-Output MUST be a JSON array with EXACTLY $lineCount strings using ONLY simple ASCII characters."""
-                            }
-
                             "Transcribed" -> {
                                 """Transcribe/transliterate the following $lineCount lines phonetically into $targetLanguage script.
 

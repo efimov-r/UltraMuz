@@ -96,7 +96,6 @@
     <string name="file_size">Розмір файлу</string>
     <string name="unknown">Невідомо</string>
     <string name="copied">Скопійовано</string>
-    <string name="search_lyrics">Пошук тексту пісні</string>
     <string name="edit_song">Редагувати композицію</string>
     <string name="song_title">Назва композиції</string>
     <string name="song_artists">Виконавці композиції</string>
@@ -175,10 +174,6 @@
     <string name="enable_dynamic_theme">Увімкнути динамічну тему</string>
     <string name="pure_black">Режим чистого чорного кольору</string>
     <string name="player">Плеєр</string>
-    <string name="lyrics_text_position">Розташування тексту пісні</string>
-    <string name="left">Ліворуч</string>
-    <string name="center">По центру</string>
-    <string name="right">Праворуч</string>
     <string name="player_slider_style">Стиль повзунка плеєра</string>
     <string name="squiggly">Хвилястий</string>
     <string name="misc">Різне</string>

@@ -75,10 +75,6 @@
     <string name="settings">ക്രമീകരണങ്ങൾ</string>
     <string name="appearance">രൂപഭംഗി</string>
     <string name="default_open_tab">സ്ഥിര ഓപ്പൺ ടാബ്</string>
-    <string name="lyrics_text_position">വരികളുടെ സ്ഥാനം</string>
-    <string name="left">ഇടത്</string>
-    <string name="center">നടുക്ക്</string>
-    <string name="right">വലത്</string>
     <string name="content">കന്റെന്റ്</string>
     <string name="content_language">സ്ഥിര കന്റെന്റ് ഭാഷ</string>
     <string name="content_country">സ്ഥിര കന്റെന്റ് രാജ്യം</string>
@@ -178,7 +174,6 @@
     <string name="volume">ശബ്ദം</string>
     <string name="file_size">ഫയലിന്റെ വലിപ്പം</string>
     <string name="unknown">അറിയാത്തവ</string>
-    <string name="search_lyrics">വരികൾ തിരയുക</string>
     <plurals name="n_week">
         <item quantity="one">%d ആഴ്ച</item>
         <item quantity="other">%d ആഴ്ചകൾ</item>

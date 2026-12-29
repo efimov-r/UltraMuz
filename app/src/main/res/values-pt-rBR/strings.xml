@@ -83,7 +83,6 @@
     <string name="file_size">Tamanho do arquivo</string>
     <string name="unknown">Desconhecido</string>
     <string name="copied">Copiado para a área de transferência</string>
-    <string name="search_lyrics">Pesquisar letra</string>
     <string name="edit_song">Editar música</string>
     <string name="song_title">Nome da música</string>
     <string name="song_artists">Artistas da música</string>
@@ -149,10 +148,6 @@
     <string name="enable_dynamic_theme">Ativar tema dinâmico</string>
     <string name="pure_black">Preto profundo</string>
     <string name="default_open_tab">Aba padrão ao abrir o app</string>
-    <string name="lyrics_text_position">Posição do texto da letra</string>
-    <string name="left">Esquerda</string>
-    <string name="center">Centro</string>
-    <string name="right">Direita</string>
     <string name="content">Conteúdo</string>
     <string name="login">Conectar-se</string>
     <string name="content_language">Idioma padrão do conteúdo</string>

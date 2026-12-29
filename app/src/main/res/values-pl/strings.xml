@@ -84,7 +84,6 @@
     <string name="file_size">Rozmiar pliku</string>
     <string name="unknown">Nieznane</string>
     <string name="copied">Skopiowano do schowka</string>
-    <string name="search_lyrics">Szukaj tekstu</string>
     <string name="edit_song">Edytuj utwór</string>
     <string name="song_title">Tytuł utworu</string>
     <string name="song_artists">Wykonawcy utworu</string>
@@ -157,10 +156,6 @@
     <string name="enable_dynamic_theme">Włącz motyw dynamiczny</string>
     <string name="pure_black">Czysta czerń</string>
     <string name="default_open_tab">Domyślnie otwarta zakładka</string>
-    <string name="lyrics_text_position">Położenie tekstu utworu</string>
-    <string name="left">Z lewej</string>
-    <string name="center">Na środku</string>
-    <string name="right">Z prawej</string>
     <string name="content">Zawartość</string>
     <string name="login">Login</string>
     <string name="content_language">Domyślny język zawartości</string>

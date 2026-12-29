@@ -31,6 +31,7 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.add
 import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -147,8 +148,8 @@ fun Queue(
     onBackgroundColor: Color,
     TextBackgroundColor: Color,
     pureBlack: Boolean,
-    showInlineLyrics: Boolean,
-    onToggleLyrics: () -> Unit = {},
+    hasLyrics: Boolean,
+    onShowLyrics: () -> Unit,
     // When false, the collapsed peek bar (queue/sleep/lyrics quick buttons) is hidden.
     // The queue is still reachable by expanding it (e.g. the RING design's queue icon).
     showCollapsedContent: Boolean = true,
@@ -216,17 +217,19 @@ fun Queue(
         background = {
             Box(Modifier.fillMaxSize().background(Color.Unspecified))
         },
+        // A tap that missed the sleep timer or the lyrics opened the queue instead.
+        expandOnTap = false,
         collapsedContent = collapsed@{
             if (!showCollapsedContent) return@collapsed
-            // Three equal columns, the icon above its name, each one lit amber
-            // while what it controls is on. Without that a tap on Lyrics gave no
-            // sign of anything having happened.
+            // Three equal columns, the icon above its name, the sleep timer lit amber
+            // while it runs. Each takes the whole height of the strip, so a tap a little
+            // below a name still reaches its button.
             Row(
                 horizontalArrangement = Arrangement.spacedBy(4.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 modifier =
                     Modifier
-                        .fillMaxWidth()
+                        .fillMaxSize()
                         .padding(horizontal = 20.dp, vertical = 4.dp)
                         .windowInsetsPadding(
                             WindowInsets.systemBars
@@ -239,7 +242,7 @@ fun Queue(
                     active = false,
                     tint = TextBackgroundColor,
                     activeTint = BlazeThemeColor,
-                    modifier = Modifier.weight(1f),
+                    modifier = Modifier.weight(1f).fillMaxHeight(),
                     onClick = { state.expandSoft() },
                 )
 
@@ -254,7 +257,7 @@ fun Queue(
                     active = sleepTimerEnabled,
                     tint = TextBackgroundColor,
                     activeTint = BlazeThemeColor,
-                    modifier = Modifier.weight(1f),
+                    modifier = Modifier.weight(1f).fillMaxHeight(),
                     // Always open the dialog; a running timer shows countdown + END/RESET
                     onClick = { showSleepTimerDialog = true },
                 )
@@ -262,11 +265,12 @@ fun Queue(
                 PlayerBottomButton(
                     icon = R.drawable.lyrics,
                     label = stringResource(R.string.lyrics),
-                    active = showInlineLyrics,
+                    active = false,
                     tint = TextBackgroundColor,
                     activeTint = BlazeThemeColor,
-                    modifier = Modifier.weight(1f),
-                    onClick = { onToggleLyrics() },
+                    modifier = Modifier.weight(1f).fillMaxHeight(),
+                    enabled = hasLyrics,
+                    onClick = onShowLyrics,
                 )
             }
 

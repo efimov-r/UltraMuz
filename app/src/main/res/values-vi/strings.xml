@@ -81,7 +81,6 @@
     <string name="file_size">Kích thước tệp tin</string>
     <string name="unknown">Không rõ</string>
     <string name="copied">Đã sao chép vào clipboard</string>
-    <string name="search_lyrics">Tìm kiếm lời bài hát</string>
     <string name="edit_song">Sửa bài hát</string>
     <string name="song_title">Tên bài hát</string>
     <string name="song_artists">Nghệ sĩ bài hát</string>
@@ -133,10 +132,6 @@
     <string name="enable_dynamic_theme">Bật chủ đề theo màu sắc</string>
     <string name="pure_black">Tối hoàn toàn</string>
     <string name="default_open_tab">Tab mặc định</string>
-    <string name="lyrics_text_position">Vị trí lời bài hát</string>
-    <string name="left">Trái</string>
-    <string name="center">Giữa</string>
-    <string name="right">Phải</string>
     <string name="content">Nội dung</string>
     <string name="login">Sự đăng nhập</string>
     <string name="content_language">Nội dung ngôn ngữ mặc định</string>

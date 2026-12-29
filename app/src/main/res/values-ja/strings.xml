@@ -93,7 +93,6 @@
     <string name="file_size">ファイルサイズ</string>
     <string name="unknown">不明</string>
     <string name="copied">クリップボードにコピー</string>
-    <string name="search_lyrics">歌詞を検索</string>
     <string name="edit_song">曲を編集</string>
     <string name="song_title">曲名</string>
     <string name="song_artists">曲のアーティスト</string>
@@ -151,10 +150,6 @@
     <string name="enable_dynamic_theme">動的テーマ</string>
     <string name="pure_black">ピュアブラック</string>
     <string name="player">プレーヤー</string>
-    <string name="lyrics_text_position">歌詞テキストの位置</string>
-    <string name="left">左</string>
-    <string name="center">中央</string>
-    <string name="right">右</string>
     <string name="player_slider_style">プレーヤーのシークバーの形</string>
     <string name="squiggly">くねくね</string>
     <string name="misc">その他</string>

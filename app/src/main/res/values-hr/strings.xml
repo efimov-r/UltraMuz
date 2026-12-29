@@ -5,9 +5,6 @@
     <string name="lyrics_not_found">Tekst pjesama nije pronađen</string>
     <string name="action_like">Sviđa mi se</string>
     <string name="action_remove_like">Ukloni sviđanje</string>
-    <string name="center">Centar</string>
-    <string name="left">Lijevo</string>
-    <string name="right">Desno</string>
     <string name="grid_cell_size">Veličina ćelija mreže</string>
     <string name="small">Malo</string>
     <string name="content">Sadržaj</string>
@@ -130,7 +127,6 @@
     <string name="enable_dynamic_theme">Uključi dinamičnu temu</string>
     <string name="pure_black">Potpuno crna</string>
     <string name="player">Plejer</string>
-    <string name="lyrics_text_position">Položaj teksta pjesama</string>
     <string name="player_slider_style">Stil klizača plejera</string>
     <string name="squiggly">Valovito</string>
     <string name="misc">Razno</string>
@@ -210,7 +206,6 @@
     <string name="unknown">Nepoznato</string>
     <string name="duplicates_description_single">Pjesma se već nalazi u vašoj playlisti</string>
     <string name="skip_duplicates">Preskoči duplikate</string>
-    <string name="search_lyrics">Pretraži tekstove pjesama</string>
     <string name="song_title">Naslov pjesme</string>
     <string name="save">Spremi</string>
     <string name="song_artists">Izvođač pjesme</string>

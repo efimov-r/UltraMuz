@@ -7,9 +7,6 @@
     <string name="my_top">Mano top</string>
     <string name="cached_playlist">Talpykloje</string>
     <string name="uploaded_playlist">Įkėlimai</string>
-    <string name="text_color">Teksto spalva</string>
-    <string name="secondary_text_color">Antrinė teksto spalva</string>
-    <string name="background_color">Fono spalva</string>
     <string name="remove_from_cache">Pašalinti iš talpyklos</string>
     <string name="copy_link">Kopijuoti nuorodą</string>
     <string name="select">Pasirinkti viską</string>
@@ -28,14 +25,6 @@
     <string name="sync_playlist">Sinchronizuoti grojaraštį</string>
     <string name="sync_disabled">Sinchronizavimas išjungtas</string>
     <string name="allows_for_sync_witch_youtube">Pastaba: Tai leidžia sinchronizuoti su YouTube Muzika. To NEGALIMA pakeisti vėliau.</string>
-    <string name="generating_image">Generuojamas paveikslėlis</string>
-    <string name="please_wait">Prašome palaukti</string>
-    <string name="share_lyrics">Dalintis dainos žodžiais</string>
-    <string name="share_as_text">Dalintis tekstu</string>
-    <string name="share_as_image">Dalintis paveikslėliu</string>
-    <string name="max_selection_limit">Maksimalus pasirinkimų skaičius</string>
-    <string name="share_selected">Dalintis pasirinktais</string>
-    <string name="customize_colors">Spalvų nustatymai</string>
     <string name="dislike_all">Pridėti viską prie nemėgiamų</string>
     <string name="sort_by_last_updated">Atnaujinimo data</string>
     <string name="link_copied">Nuoroda nukopijuota į iškarpinę</string>
@@ -63,7 +52,6 @@
     <string name="default_style">Numatytoji</string>
     <string name="enable_swipe_thumbnail">Įjungti dainos keitimą braukiant</string>
     <string name="swipe_song_to_add">Braukti į kairę, kad pridėti dainą į eilę, arba į dešinę, kad ji būtų sekanti eilėje</string>
-    <string name="lyrics_click_change">Paspaudus pakeisti dainos žodžius</string>
     <string name="slim">Siauras</string>
     <string name="slim_navbar">Siauras apatinis navigacijos meniu</string>
     <string name="auto_playlists">Automatiniai grojaraščiai</string>
@@ -75,7 +63,6 @@
     <string name="advanced_login">Prisijungti naudojant žetoną</string>
     <string name="token_hidden">Prilieskite kad matytumėte žetoną</string>
     <string name="token_shown">Prilieskite dar kartą, kad kopijuoti ar redaguoti</string>
-    <string name="auto_scroll">Sinchronizuoti</string>
     <string name="show_less">Rodyti mažiau</string>
     <string name="artist_page_settings">Kūrėjo puslapis</string>
     <string name="show_artist_description">Rodyti atlikėjo aprašymą</string>
@@ -107,8 +94,6 @@
     <string name="password">Slaptažodis</string>
     <string name="lastfm_integration">Last.fm integracija</string>
     <string name="enable_scrobbling">Įjungti skroblavimą</string>
-    <string name="romanize_current_track">Romanizuoti dabartinę dainą</string>
-    <string name="lyrics_offset">Teksto poslinkis</string>
     <string name="update_notifications">Įjungti pranešimus apie atnaujinimus</string>
     <string name="update_channel_desc">Pranešimai apie naujas versijas</string>
     <string name="audio_offload">Įjungti perkėlimą</string>
@@ -128,7 +113,6 @@
     <string name="disable_load_more_when_repeat_all">Išjungti papildomų dainų įkėlimą, kai įjungtas visko kartojimas</string>
     <string name="disable_load_more_when_repeat_all_desc">Neįkelti automatiškai daugiau dainų ir panašaus turinio, kai visko kartojimo režimas yra įjungtas</string>
     <string name="pause_music_when_media_is_muted">Sustabdyti muziką, kai medijos garsas yra nutildytas</string>
-    <string name="lyrics_romanize_title">Romanizacija</string>
     <string name="hide_video_songs">Paslėpti muzikos klipus</string>
     <string name="details_desc">Žiūrėti dainos informaciją</string>
     <string name="edit_desc">Pakeisti pavadinimą arba kūrėją</string>
@@ -147,10 +131,7 @@
     <string name="cache_size_warning_title">Palaukite!</string>
     <string name="cache_size_warning_message">Jūs pasirinkote talpyklos dydžio limitą mažesnį nei programėlė dabar naudoja (%1$s). Jei tęsite, programėlė panaikins talpykloje saugojamų %2$s, kad susilygintų su nauju limitu. Tęsti vis tiek?</string>
     <string name="cache_size_warning_confirm">Tęsti</string>
-    <string name="lyrics_animation_style">Žodis po žodžio animacijos stilius</string>
     <string name="none">Joks</string>
-    <string name="lyrics_text_size">Dainų teksto dydis</string>
-    <string name="lyrics_line_spacing">Dainų teksto eilutės tarpas</string>
     <string name="album_art_for">%s Albumo viršelis</string>
     <string name="wrapped_total_albums_title">Jūs klausėte</string>
     <string name="wrapped_total_albums_subtitle">unikalių albumų</string>
@@ -216,9 +197,7 @@
     <string name="crop_album_art">Apkarpyti albumo viršelį</string>
     <string name="crop_album_art_desc">Priverstinai nustatykite kvadratinį kraštinių santykį apkirpdami vaizdo įrašų miniatiūras</string>
     <string name="swipe_song_to_remove">Braukite dainą, kad ją pašalintumėte iš grojaraščio</string>
-    <string name="lyrics_glow_effect">Įjungti švytinčių dainų tekstų efektą</string>
     <string name="enable_better_lyrics">Įjungti Better Lyrics</string>
-    <string name="enable_better_lyrics_desc">Pagal skiemenis sinchronizuoti dainų žodžiai karaokei</string>
     <string name="shuffle_playlist_first">Pirma maišyti grojaraštį/albumą</string>
     <string name="shuffle_playlist_first_desc">Maišant, pirma groti visas dainas iš grojaraščio/albumo, ir tik tada panašų turinį</string>
     <string name="show_wrapped_card">Rodyti Wrapped kortelę</string>
@@ -240,7 +219,6 @@
     <string name="remember_shuffle_and_repeat">Atsiminti maišymą ir kartojimą</string>
     <string name="remember_shuffle_and_repeat_desc">Perkraunant programėlę, atsiminti maišymą ir kartojimo režimą</string>
     <string name="percentage_format">%d%%</string>
-    <string name="player_background_solid">Vienspalvis</string>
     <string name="restart">Paleisti iš naujo</string>
     <string name="restart_required">Reikalingas paleidimas iš naujo</string>
     <string name="enable_lrclib_desc">Bendruomenės kuriama sinchronizuota dainų tekstų duomenų bazė</string>
@@ -324,11 +302,9 @@
     <string name="crossfade_duration">Perėjimo trukmė</string>
     <string name="crossfade_gapless">Išjungti albumams be pertraukimų</string>
     <string name="crossfade_gapless_desc">Nedaryti perėjimų tarp dainų, jei albumas neturi pertraukimų tarp dainų</string>
-    <string name="line_by_line_option_title">EKSPERIMENTINĖ FUNKCIJA: Aptikti kalbą kiekvienoje eilutėje</string>
     <string name="display_density">Ekrano elementų tankis</string>
     <string name="density_restart_message">Ekrano elementų tankio nustatymo pakeitimas bus pritaikytas tik paleidus programėlę iš naujo. Ar norėtumėte tai padaryti dabar?</string>
     <string name="audio_offload_disabled_by_crossfade">Išjungta, kadangi Perėjimai yra įjungti</string>
-    <string name="lyrics_romanize_as_main">Rodyti romanizuotus dainų žodžius kaip pagrindinius</string>
     <string name="lastfm_now_playing">Siųsti dabar grojančią dainą</string>
     <string name="last_fm_send_likes">Siųsti Mėgiamus/Nemėgiamus</string>
     <string name="last_fm_send_likes_description">Mylėti/Nemylėti dainas Last.fm kai jos yra susietos su Mėgiamomis/Nemėgiamomis Blazify</string>
@@ -351,15 +327,6 @@
     <string name="seek_amount">Peršokimo dydis</string>
     <string name="seek_amount_description">Kiek peršoka dvigubas viršelio palietimas ar plokštelės pasukimas: %1$d s</string>
     <string name="seek_amount_seconds">%1$d s</string>
-    <string name="lyrics_from_provider">Dainos žodžiai iš %s</string>
-    <string name="hide_status_bar_fullscreen">Slėpti būsenos juostą per visą ekraną</string>
-    <string name="hide_status_bar_fullscreen_desc">Slėpti būsenos juostą, kai dainos žodžiai rodomi per visą ekraną</string>
-    <string name="show_interval_indicator">Rodyti pertraukos indikatorių</string>
-    <string name="show_interval_indicator_desc">Rodo eigos juostą per ilgas instrumentines pertraukas</string>
-    <string name="respect_agent_positioning">Atsižvelgti į atlikėjo vietą</string>
-    <string name="respect_agent_positioning_desc">Lygiuoti dainos žodžius pagal atlikėjo vaidmenį (pvz., pritariantys vokalai)</string>
-    <string name="lyrics_animation_fade">Išblukimas</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
     <string name="enable_paxsenix">Įjungti Paxsenix</string>
     <string name="enable_paxsenix_desc">Aukštos kokybės sinchronizuoti dainų žodžiai iš Paxsenix API</string>
     <string name="slider_style_capsule">Kapsulė</string>
@@ -478,11 +445,7 @@
     <string name="alarm_exact_permission_desc">Suteikia leidimą tiksliam žadintuvo laikui, kad jis patikimiau veiktų, kai programėlė fone</string>
     <string name="alarm_battery_optimization_title">Akumuliatoriaus optimizavimas</string>
     <string name="alarm_battery_optimization_desc">Išjunkite akumuliatoriaus optimizavimą, kad žadintuvas fone veiktų patikimiau</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Ieškoti visuose šaltiniuose</string>
     <string name="lyrics_sources">Šaltiniai</string>
-    <string name="lyrics_choose_source">Pasirinkti dainos žodžius</string>
-    <string name="lyrics_choose_source_desc">Pasirinkite šios dainos šaltinį ar kalbą</string>
     <string name="home_greeting_morning">Labas\nrytas 🌅</string>
     <string name="home_greeting_afternoon">Laba\ndiena ☀️</string>
     <string name="home_greeting_evening">Labas\nvakaras 🌆</string>
@@ -511,14 +474,6 @@
     <string name="varispeed_description">Susieti tonų aukštį su atkūrimo greičiu, kad greitėjimas ir lėtėjimas skambėtų kaip juostoje</string>
     <string name="audio_track_playback_params">Naudoti aparatinį garso apdorojimą</string>
     <string name="audio_track_playback_params_description">Greičio ir tono keitimui naudoti Android AudioTrack vietoj programinio apdorojimo. Patikimiau esant kraštutinėms tono reikšmėms</string>
-    <string name="japanese_dict_title">Japonų skaitymo žodynas</string>
-    <string name="japanese_dict_needed">Atsisiųskite, kad japoniški dainų žodžiai būtų rodomi lotyniškomis raidėmis (%1$d MB, vieną kartą)</string>
-    <string name="japanese_dict_installed">Atsisiųsta. Japoniški dainų žodžiai gali būti rodomi lotyniškomis raidėmis</string>
-    <string name="japanese_dict_downloading">Atsisiunčiama… %1$d%%</string>
-    <string name="japanese_dict_failed">Atsisiuntimas nebaigtas. Patikrinkite ryšį ir bandykite dar kartą</string>
-    <string name="japanese_dict_prompt">Rodyti japoniškus dainų žodžius lotyniškomis raidėmis? Vieną kartą bus atsisiųsta %1$d MB.</string>
-    <string name="japanese_dict_download">Atsisiųsti</string>
-    <string name="japanese_dict_not_now">Ne dabar</string>
     <string name="lastfm_own_key">Jūsų Last.fm API raktas</string>
     <string name="lastfm_own_key_set">Pridėtas</string>
     <string name="lastfm_own_key_missing">Reikalingas prieš prisijungiant</string>
@@ -568,25 +523,16 @@
     <string name="together_paste">Įklijuoti</string>
     <string name="unblock">Atblokuoti</string>
     <string name="ai_lyrics_translation">DI dainų žodžių vertimas</string>
-    <string name="ai_translating_lyrics">Verčiami dainos žodžiai…</string>
-    <string name="ai_lyrics_translated">Dainos žodžiai išversti</string>
     <string name="ai_provider">Tiekėjas</string>
     <string name="ai_base_url">Bazinis URL</string>
     <string name="ai_api_key">API raktas</string>
     <string name="ai_model">Modelis</string>
     <string name="ai_translation_mode">Vertimo režimas</string>
-    <string name="ai_target_language">Tikslinė kalba</string>
     <string name="ai_setup_guide">API prisijungimo duomenys</string>
     <string name="ai_translation_literal">Vertimas</string>
     <string name="ai_translation_literal_desc">Išverčia prasmę į tikslinę kalbą</string>
     <string name="ai_translation_transcribed">Transkripcija</string>
     <string name="ai_translation_transcribed_desc">Perteikia tarimą tikslinės kalbos rašmenimis</string>
-    <string name="ai_api_key_required">Reikalingas API raktas</string>
-    <string name="ai_error_api_key_required">Būtinas API raktas</string>
-    <string name="ai_error_no_lyrics">Nėra dainos žodžių vertimui</string>
-    <string name="ai_error_lyrics_empty">Dainos žodžiai tušti</string>
-    <string name="ai_error_language_required">Būtina tikslinė kalba</string>
-    <string name="ai_error_unknown">Įvyko nežinoma klaida</string>
     <string name="ai_error_translation_failed">Išversti nepavyko</string>
     <string name="ai_provider_help">Gauti API raktus</string>
     <string name="ai_provider_openrouter_help">Apsilankykite https://openrouter.ai – nemokami ir mokami modeliai</string>
@@ -832,8 +778,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Kalba</string>
     <string name="app_language_desc">Pasirinkite programėlės kalbą sistemos nustatymuose</string>
-    <string name="romanize_select_all">Pasirinkti viską</string>
-    <string name="romanize_languages_title">Romanizuojamos kalbos</string>
     <string name="report_problem">Pranešti apie problemą</string>
     <string name="hint_report_problem">Kažkas neveikia? Papasakokite man</string>
     <string name="report_problem_body">Jums nieko nereikia rašyti. Ataskaitoje yra jūsų versija ir telefonas, dabartiniai garso nustatymai ir naujausias programėlės žurnalas, todėl problemą galima rasti vien iš jos. Nuorodos ir paskyros neįtraukiamos, ir niekas nesiunčiama, kol patys to neišsiųsite.</string>
@@ -882,10 +826,7 @@
     <string name="onboard_start">Pradėti klausytis</string>
     <string name="onboard_1_title">Visa muzika, jokios netvarkos</string>
     <string name="onboard_1_body">Ieškokite ir klausykitės milijonų dainų, albumų ir atlikėjų, išsaugokite juos klausymui neprisijungus. Jokių savų reklamų.</string>
-    <string name="onboard_2_title">Dainos žodžiai, kurie neatsilieka</string>
-    <string name="onboard_2_body">Žodis po žodžio sinchronizuoti dainų žodžiai iš kelių šaltinių, su vertimu ir romanizacija, kai norite dainuoti kartu bet kuria kalba.</string>
     <string name="onboard_4_title">Pritaikykite sau</string>
-    <string name="onboard_4_body">Spalvos seka albumo viršelį, o grotuvą, mini grotuvą, dainos žodžius ir navigaciją galite pertvarkyti matydami tiesioginę peržiūrą.</string>
     <string name="nav_bar_style">Navigacijos juostos stilius</string>
     <string name="nav_style_pill">Piliulė (Material)</string>
     <string name="nav_style_gradient">Gradiento kapsulė</string>
@@ -896,8 +837,6 @@
     <string name="show_home_search_bar">Rodyti paieškos juostą pradžios ekrane</string>
     <string name="show_home_search_bar_desc">Ieškoti vis tiek galėsite skirtuke „Paieška“</string>
     <string name="lyrics_sources_group">Šaltiniai ir vertimas</string>
-    <string name="lyrics_display_group">Rodymas</string>
-    <string name="hint_lyrics_home">Šaltiniai, sinchronizavimas, vertimas, rodymas</string>
     <string name="hint_player">Kokybė, perėjimas, miego laikmatis, eilė</string>
     <string name="hint_content">Regionas, atviras turinys, vaizdo dainos</string>
     <string name="hint_lyrics">Dainų žodžių šaltiniai ir automatinis vertimas</string>
@@ -925,7 +864,6 @@
     <string name="mini_player_design_floating">Plaukiojantis</string>
     <string name="enable_dynamic_theme_desc">Spalvinti programėlę pagal grojančios dainos albumo viršelį</string>
     <string name="enable_swipe_thumbnail_desc">Braukite mini grotuvo viršelį, kad pakeistumėte dainą</string>
-    <string name="lyrics_click_change_desc">Palieskite dainos eilutę, kad peršoktumėte į tą akimirką</string>
     <string name="swipe_song_to_add_desc">Braukite dainą, kad pridėtumėte ją į eilę</string>
     <string name="swipe_song_to_remove_desc">Braukite dainą, kad pašalintumėte ją iš eilės</string>
     <string name="show_liked_playlist_desc">Rodyti automatinį grojaraštį „Pamėgtos dainos“ bibliotekoje</string>
@@ -939,18 +877,6 @@
     <string name="clear_all">Išvalyti</string>
     <string name="beta_updates">Gauti beta atnaujinimus</string>
     <string name="beta_updates_desc">Išbandykite naujas versijas anksčiau už kitus. Beta versijose gali būti klaidų; išjunkite, kad lauktumėte kito stabilaus atnaujinimo.</string>
-    <string name="sync_lyrics_title">Sinchronizuoti dainos žodžius</string>
-    <string name="sync_lyrics_menu_desc">Lieskite grojant dainai, kad nustatytumėte kiekvienos eilutės laiką</string>
-    <string name="sync_lyrics_hint">Palieskite, kai prasideda kiekviena eilutė</string>
-    <string name="sync_lyrics_tap">Paliesti</string>
-    <string name="sync_lyrics_restart">Pradėti iš naujo</string>
-    <string name="sync_lyrics_progress">%1$d iš %2$d eilučių</string>
-    <string name="sync_lyrics_done">Kiekviena eilutė turi savo laiką. Išsaugokite, kad jie liktų.</string>
-    <string name="sync_lyrics_saved">Dainos žodžiai sinchronizuoti</string>
-    <string name="sync_lyrics_other_song">Paleiskite šią dainą, kad sinchronizuotumėte jos žodžius</string>
-    <string name="sync_lyrics_leave">Išeiti neišsaugojus?</string>
-    <string name="sync_lyrics_leave_desc">Jūsų pažymėti laikai bus prarasti.</string>
-    <string name="sync_lyrics_leave_confirm">Išeiti</string>
     <string name="queue_selection">Pasirinktos dainos</string>
     <string name="offline_mix">Išsaugota šiame telefone</string>
     <string name="offline_mix_empty">Nėra ryšio, o šiame telefone dar nėra išsaugotų dainų. Atsisiųskite dainas, kad galėtumėte klausytis neprisijungę.</string>
@@ -1058,8 +984,6 @@
     <string name="whats_new_recognition_wave_desc">Rodo, kada klausosi ir ieško, ir pateikia patarimų, kai daina nerandama.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Atsisiųskite</annotation> dainas klausymui neprisijungus</string>
     <string name="whats_new_core_downloads_desc">Palieskite rodyklę prie dainos, albumo ar grojaraščio, ir jis gros be ryšio.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Sinchronizuoti dainų žodžiai</annotation> šviečia žodis po žodžio</string>
-    <string name="whats_new_core_lyrics_desc">Su vertimu ir romanizacija, iš jūsų pasirinktų šaltinių.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">10 juostų ekvalaizeris</annotation> su šablonais</string>
     <string name="whats_new_core_equalizer_desc">Vilkite kiekvieną juostą, pasirinkite šabloną arba importuokite AutoEQ profilį savo ausinėms.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Miego laikmatis</annotation> sustabdo muziką už jus</string>
@@ -1069,7 +993,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Jūsų muzika</annotation> groja šalia transliacijų</string>
     <string name="whats_new_core_local_music_desc">Muzikos failai telefone naudoja tą pačią biblioteką, eilę ir grotuvą.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Išvaizda ir pojūtis</annotation> pertvarko programėlę</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, grotuvas, mini grotuvas, dainos žodžiai ir pradžios ekranas su tiesiogine peržiūra.</string>
     <string name="whats_new_import_title">Perkelkite grojaraščius iš <annotation type="accent">bet kurios programėlės</annotation></string>
     <string name="whats_new_import_desc">Įklijuokite nuorodą iš Spotify, Apple Music, YouTube Music, JioSaavn, Deezer arba Gaana. Blazify atpažįsta programėlę ir suranda kiekvieną dainą.</string>
     <string name="wrapped_msg_1_tease">Labai tikiuosi, kad nenusivylėte...</string>

@@ -80,7 +80,6 @@
     <string name="bitrate">Velocitat de bits</string>
     <string name="sample_rate">Velocitat de mostratge</string>
     <string name="loudness">Sonoritat</string>
-    <string name="search_lyrics">Cerca la lletra</string>
     <string name="edit_song">Edita la cançó</string>
     <string name="song_title">Títol de la cançó</string>
     <string name="song_artists">Artistes de la cançó</string>
@@ -141,7 +140,6 @@
     <string name="appearance">Aspecte</string>
     <string name="theme">Tema</string>
     <string name="enable_dynamic_theme">Activa el tema dinàmic</string>
-    <string name="lyrics_text_position">Posició del text de la lletra</string>
     <string name="pure_black">Negre pur</string>
     <string name="player">Reproductor</string>
     <string name="squiggly">Ondulat</string>
@@ -211,9 +209,6 @@
     <string name="error_unknown">Error desconegut</string>
     <string name="action_shuffle_on">Reproducció aleatoria activada</string>
     <string name="action_shuffle_off">Reproducció aleatòria desactivada</string>
-    <string name="left">Esquerra</string>
-    <string name="center">Centre</string>
-    <string name="right">Dreta</string>
     <string name="player_slider_style">Estil del lliscador del reproductor</string>
     <string name="misc">Miscel·lània</string>
     <string name="grid_cell_size">Mida de les caselles</string>

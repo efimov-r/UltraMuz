@@ -25,18 +25,7 @@
     <string name="sync_disabled">ਸਿੰਕ ਬੰਦ ਹੈ</string>
     <string name="allows_for_sync_witch_youtube">ਨੋਟ: ਇਹ ਵਿਕਲਪ YouTube Music ਨਾਲ ਸਿੰਕ ਚਾਲੂ ਕਰਦਾ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ</string>
     <string name="and">ਅਤੇ</string>
-    <string name="generating_image">ਚਿੱਤਰ ਬਣਾਇਆ ਜਾ ਰਿਹਾ ਹੈ…</string>
-    <string name="please_wait">ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ</string>
     <string name="cancel">ਰੱਦ ਕਰੋ</string>
-    <string name="share_lyrics">ਬੋਲ ਸਾਂਝੇ ਕਰੋ</string>
-    <string name="share_as_text">ਲਿਖਤ ਵਜੋਂ ਸਾਂਝਾ ਕਰੋ</string>
-    <string name="share_as_image">ਚਿੱਤਰ ਵਜੋਂ ਸਾਂਝਾ ਕਰੋ</string>
-    <string name="max_selection_limit">ਚੋਣ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਸੀਮਾ ਪੂਰੀ ਹੋ ਗਈ</string>
-    <string name="share_selected">ਚੁਣੇ ਹੋਏ ਸਾਂਝੇ ਕਰੋ</string>
-    <string name="customize_colors">ਰੰਗ ਬਦਲੋ</string>
-    <string name="text_color">ਲਿਖਤ ਦਾ ਰੰਗ</string>
-    <string name="secondary_text_color">ਦੂਜੀ ਲਿਖਤ ਦਾ ਰੰਗ</string>
-    <string name="background_color">ਪਿਛੋਕੜ ਦਾ ਰੰਗ</string>
     <string name="remove_from_cache">ਕੈਸ਼ੇ ਤੋਂ ਹਟਾਓ</string>
     <string name="about_artist">ਬਾਰੇ</string>
     <string name="show_more">ਹੋਰ ਦਿਖਾਓ</string>
@@ -73,7 +62,6 @@
     <string name="seek_seconds_addup_description">ਹਰ ਵਾਰ ਹੋਰ ਅੱਗੇ ਜਾਣ ਲਈ ਛੇਤੀ ਦੁਬਾਰਾ ਡਬਲ-ਟੈਪ ਕਰੋ</string>
     <string name="similar_content">ਮਿਲਦੀ-ਜੁਲਦੀ ਸਮੱਗਰੀ</string>
     <string name="player_background_style">ਪਲੇਅਰ ਪਿਛੋਕੜ ਦੀ ਸ਼ੈਲੀ</string>
-    <string name="player_background_solid">ਠੋਸ</string>
     <string name="follow_theme">ਥੀਮ ਮੁਤਾਬਕ</string>
     <string name="gradient">ਗ੍ਰੇਡੀਐਂਟ</string>
     <string name="player_background_blur">ਧੁੰਦਲਾ</string>
@@ -89,32 +77,16 @@
     <string name="enable_swipe_thumbnail">ਗੀਤ ਬਦਲਣ ਲਈ ਸਵਾਈਪ ਚਾਲੂ ਕਰੋ</string>
     <string name="swipe_song_to_add">ਗੀਤ ਨੂੰ ਕਤਾਰ ਵਿੱਚ ਜੋੜਨ ਲਈ ਖੱਬੇ ਸਵਾਈਪ ਕਰੋ, ਜਾਂ ਅਗਲਾ ਚਲਾਉਣ ਲਈ ਸੱਜੇ</string>
     <string name="swipe_song_to_remove">ਗੀਤ ਨੂੰ ਪਲੇਲਿਸਟ ਤੋਂ ਹਟਾਉਣ ਲਈ ਸਵਾਈਪ ਕਰੋ</string>
-    <string name="lyrics_click_change">ਟੈਪ ਕਰਨ ’ਤੇ ਬੋਲ ਬਦਲੋ</string>
-    <string name="lyrics_from_provider">%s ਤੋਂ ਬੋਲ</string>
-    <string name="hide_status_bar_fullscreen">ਪੂਰੀ ਸਕ੍ਰੀਨ ’ਤੇ ਸਟੇਟਸ ਬਾਰ ਲੁਕਾਓ</string>
-    <string name="hide_status_bar_fullscreen_desc">ਬੋਲਾਂ ਦਾ ਪੂਰੀ-ਸਕ੍ਰੀਨ ਮੋਡ ਚਾਲੂ ਹੋਣ ’ਤੇ ਸਟੇਟਸ ਬਾਰ ਲੁਕਾਓ</string>
-    <string name="show_interval_indicator">ਵਕਫ਼ੇ ਦਾ ਸੂਚਕ ਦਿਖਾਓ</string>
-    <string name="show_interval_indicator_desc">ਲੰਬੇ ਸਾਜ਼ਾਂ ਵਾਲੇ ਵਕਫ਼ਿਆਂ ਦੌਰਾਨ ਪ੍ਰਗਤੀ ਪੱਟੀ ਦਿਖਾਉਂਦਾ ਹੈ</string>
-    <string name="respect_agent_positioning">ਗਾਇਕ ਦੀ ਭੂਮਿਕਾ ਮੁਤਾਬਕ ਸਥਿਤੀ</string>
-    <string name="respect_agent_positioning_desc">ਗਾਇਕ ਦੀ ਭੂਮਿਕਾ (ਜਿਵੇਂ ਪਿਛੋਕੜ ਆਵਾਜ਼ਾਂ) ਮੁਤਾਬਕ ਬੋਲ ਇਕਸਾਰ ਕਰੋ</string>
-    <string name="lyrics_glow_effect">ਚਮਕਦੇ ਬੋਲਾਂ ਦਾ ਪ੍ਰਭਾਵ ਚਾਲੂ ਕਰੋ</string>
-    <string name="lyrics_animation_style">ਬੋਲਾਂ ਦੇ ਐਨੀਮੇਸ਼ਨ ਦੀ ਸ਼ੈਲੀ</string>
-    <string name="lyrics_animation_fade">ਫਿੱਕਾ ਹੋਣਾ</string>
-    <string name="lyrics_animation_karaoke">ਕਰਾਓਕੇ</string>
-    <string name="lyrics_text_size">ਬੋਲਾਂ ਦੀ ਲਿਖਤ ਦਾ ਆਕਾਰ</string>
-    <string name="lyrics_line_spacing">ਬੋਲਾਂ ਦੀਆਂ ਲਾਈਨਾਂ ਵਿੱਚ ਵਿੱਥ</string>
     <string name="enable_lrclib_desc">ਭਾਈਚਾਰੇ ਵੱਲੋਂ ਬਣਾਇਆ ਸਿੰਕ ਕੀਤੇ ਬੋਲਾਂ ਦਾ ਡਾਟਾਬੇਸ</string>
     <string name="enable_kugou_desc">ਪ੍ਰਸਿੱਧ ਚੀਨੀ ਸੰਗੀਤ ਪਲੇਟਫਾਰਮ KuGou ਤੋਂ ਬੋਲ ਲਿਆਉਂਦਾ ਹੈ</string>
     <string name="youtube_music_lyrics_note">ਨੋਟ: ਜਦੋਂ ਹੋਰ ਕੋਈ ਸਰੋਤ ਉਪਲਬਧ ਨਾ ਹੋਵੇ ਤਾਂ YouTube Music ਦੇ ਬੋਲ ਆਪਣੇ-ਆਪ ਦਿਖਾਏ ਜਾਣਗੇ। ਇਹ ਆਮ ਤੌਰ ’ਤੇ ਸਿੰਕ ਨਹੀਂ ਹੁੰਦੇ</string>
     <string name="enable_better_lyrics">Better Lyrics ਚਾਲੂ ਕਰੋ</string>
-    <string name="enable_better_lyrics_desc">ਕਿਸੇ ਵੀ ਗੀਤ ਲਈ ਅੱਖਰ-ਅੱਖਰ ਸਿੰਕ ਹੋਏ ਬੋਲ, ਕਰਾਓਕੇ ਲਈ ਬਿਲਕੁਲ ਸਹੀ</string>
     <string name="enable_paxsenix">Paxsenix ਚਾਲੂ ਕਰੋ</string>
     <string name="enable_paxsenix_desc">Paxsenix API ਤੋਂ ਉੱਚ-ਗੁਣਵੱਤਾ ਵਾਲੇ ਸਿੰਕ ਕੀਤੇ ਬੋਲ</string>
     <string name="enable_lyricsplus">LyricsPlus ਚਾਲੂ ਕਰੋ</string>
     <string name="enable_lyricsplus_desc">ਕਈ ਸਰੋਤਾਂ ਤੋਂ ਸਿੰਕ ਕੀਤੇ ਬੋਲ</string>
     <string name="lyrics_provider_selection">ਪ੍ਰਦਾਤਾ ਦੀ ਚੋਣ</string>
     <string name="lyrics_provider_selection_desc">ਚੁਣੋ ਕਿ ਕਿਹੜੇ ਬੋਲ ਪ੍ਰਦਾਤਾ ਚਾਲੂ ਹਨ</string>
-    <string name="auto_scroll">ਮੁੜ-ਸਿੰਕ</string>
     <string name="slim">ਪਤਲਾ</string>
     <string name="slider_style_capsule">ਕੈਪਸੂਲ</string>
     <string name="audio_output">ਆਡੀਓ ਆਊਟਪੁੱਟ</string>
@@ -352,15 +324,7 @@
     <string name="crossfade_duration">ਕ੍ਰੌਸਫੇਡ ਦੀ ਮਿਆਦ</string>
     <string name="crossfade_gapless">ਬਿਨਾਂ-ਵਕਫ਼ੇ ਵਾਲੀਆਂ ਐਲਬਮਾਂ ਲਈ ਬੰਦ ਕਰੋ</string>
     <string name="crossfade_gapless_desc">ਬਿਨਾਂ ਵਕਫ਼ੇ ਚੱਲਣ ਲਈ ਬਣੀਆਂ ਐਲਬਮਾਂ ਵਿੱਚ ਕ੍ਰੌਸਫੇਡ ਛੱਡੋ</string>
-    <string name="lyrics_romanize_title">ਰੋਮਨ ਲਿਪੀ</string>
-    <string name="line_by_line_option_title">ਲਾਈਨ-ਦਰ-ਲਾਈਨ ਭਾਸ਼ਾ ਪਛਾਣੋ</string>
-    <string name="romanize_current_track">ਮੌਜੂਦਾ ਗੀਤ ਰੋਮਨ ਵਿੱਚ ਦਿਖਾਓ</string>
-    <string name="lyrics_offset">ਬੋਲਾਂ ਦਾ ਸਮਾਂ-ਫ਼ਰਕ</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">ਸਾਰੇ ਸਰੋਤਾਂ ਵਿੱਚ ਲੱਭੋ</string>
     <string name="lyrics_sources">ਸਰੋਤ</string>
-    <string name="lyrics_choose_source">ਬੋਲ ਚੁਣੋ</string>
-    <string name="lyrics_choose_source_desc">ਇਸ ਗੀਤ ਲਈ ਕੋਈ ਸਰੋਤ ਜਾਂ ਭਾਸ਼ਾ ਚੁਣੋ</string>
     <string name="home_greeting_morning">ਸ਼ੁਭ\nਸਵੇਰ 🌅</string>
     <string name="home_greeting_afternoon">ਸ਼ੁਭ\nਦੁਪਹਿਰ ☀️</string>
     <string name="home_greeting_evening">ਸ਼ੁਭ\nਸ਼ਾਮ 🌆</string>
@@ -398,7 +362,6 @@
     <string name="varispeed_description">ਪਿੱਚ ਨੂੰ ਚਲਾਉਣ ਦੀ ਰਫ਼ਤਾਰ ਨਾਲ ਜੋੜੋ, ਜਿਸ ਨਾਲ ਟੇਪ ਵਰਗਾ ਤੇਜ਼ ਅਤੇ ਹੌਲੀ ਹੋਣ ਦਾ ਪ੍ਰਭਾਵ ਮਿਲਦਾ ਹੈ</string>
     <string name="audio_track_playback_params">ਹਾਰਡਵੇਅਰ ਆਡੀਓ ਪ੍ਰੋਸੈਸਿੰਗ ਵਰਤੋ</string>
     <string name="audio_track_playback_params_description">ਰਫ਼ਤਾਰ/ਪਿੱਚ ਬਦਲਣ ਲਈ ਸਾਫ਼ਟਵੇਅਰ ਪ੍ਰੋਸੈਸਿੰਗ ਦੀ ਥਾਂ Android ਦਾ AudioTrack ਵਰਤੋ। ਬਹੁਤ ਜ਼ਿਆਦਾ ਪਿੱਚ ਮੁੱਲਾਂ ਲਈ ਵਧੇਰੇ ਭਰੋਸੇਯੋਗ</string>
-    <string name="lyrics_romanize_as_main">ਰੋਮਨ ਬੋਲ ਮੁੱਖ ਵਜੋਂ ਦਿਖਾਓ</string>
     <string name="integrations">ਏਕੀਕਰਨ</string>
     <string name="username">ਯੂਜ਼ਰਨੇਮ</string>
     <string name="password">ਪਾਸਵਰਡ</string>
@@ -408,14 +371,6 @@
     <string name="last_fm_send_likes">Loved ਅਤੇ Unloved ਸਿੰਕ ਕਰੋ</string>
     <string name="last_fm_send_likes_description">Blazify ਵਿੱਚ ਗੀਤ ਪਸੰਦ ਜਾਂ ਨਾਪਸੰਦ ਕਰਨ ’ਤੇ Last.fm ਵਿੱਚ ਵੀ love ਜਾਂ unlove ਕਰੋ</string>
     <string name="logging_in">ਲਾਗ-ਇਨ ਹੋ ਰਿਹਾ ਹੈ…</string>
-    <string name="japanese_dict_title">ਜਾਪਾਨੀ ਪੜ੍ਹਨ ਵਾਲਾ ਸ਼ਬਦਕੋਸ਼</string>
-    <string name="japanese_dict_needed">ਜਾਪਾਨੀ ਬੋਲ ਅੰਗਰੇਜ਼ੀ ਅੱਖਰਾਂ ਵਿੱਚ ਦਿਖਾਉਣ ਲਈ ਇਸ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰੋ (%1$d MB, ਇੱਕ ਵਾਰ)</string>
-    <string name="japanese_dict_installed">ਡਾਊਨਲੋਡ ਹੋ ਗਿਆ। ਜਾਪਾਨੀ ਬੋਲ ਅੰਗਰੇਜ਼ੀ ਅੱਖਰਾਂ ਵਿੱਚ ਦਿਖ ਸਕਦੇ ਹਨ</string>
-    <string name="japanese_dict_downloading">ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ… %1$d%%</string>
-    <string name="japanese_dict_failed">ਡਾਊਨਲੋਡ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ। ਆਪਣਾ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
-    <string name="japanese_dict_prompt">ਜਾਪਾਨੀ ਬੋਲ ਅੰਗਰੇਜ਼ੀ ਅੱਖਰਾਂ ਵਿੱਚ ਦਿਖਾਈਏ? ਇਹ ਇੱਕ ਵਾਰ %1$d MB ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ।</string>
-    <string name="japanese_dict_download">ਡਾਊਨਲੋਡ ਕਰੋ</string>
-    <string name="japanese_dict_not_now">ਹੁਣ ਨਹੀਂ</string>
     <string name="lastfm_own_key">ਤੁਹਾਡੀ Last.fm API ਕੁੰਜੀ</string>
     <string name="lastfm_own_key_set">ਜੋੜੀ ਗਈ</string>
     <string name="lastfm_own_key_missing">ਲਾਗ-ਇਨ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਲੋੜੀਂਦੀ</string>
@@ -545,25 +500,16 @@
     <string name="together_paste">ਪੇਸਟ ਕਰੋ</string>
     <string name="unblock">ਅਨਬਲੌਕ ਕਰੋ</string>
     <string name="ai_lyrics_translation">AI ਬੋਲ ਅਨੁਵਾਦ</string>
-    <string name="ai_translating_lyrics">ਬੋਲਾਂ ਦਾ ਅਨੁਵਾਦ ਹੋ ਰਿਹਾ ਹੈ…</string>
-    <string name="ai_lyrics_translated">ਬੋਲਾਂ ਦਾ ਅਨੁਵਾਦ ਹੋ ਗਿਆ</string>
     <string name="ai_provider">ਪ੍ਰਦਾਤਾ</string>
     <string name="ai_base_url">ਬੇਸ URL</string>
     <string name="ai_api_key">API ਕੁੰਜੀ</string>
     <string name="ai_model">ਮਾਡਲ</string>
     <string name="ai_translation_mode">ਅਨੁਵਾਦ ਮੋਡ</string>
-    <string name="ai_target_language">ਟੀਚਾ ਭਾਸ਼ਾ</string>
     <string name="ai_setup_guide">API ਪ੍ਰਮਾਣ-ਪੱਤਰ</string>
     <string name="ai_translation_literal">ਅਨੁਵਾਦ</string>
     <string name="ai_translation_literal_desc">ਅਰਥ ਨੂੰ ਟੀਚਾ ਭਾਸ਼ਾ ਵਿੱਚ ਅਨੁਵਾਦ ਕਰਦਾ ਹੈ</string>
     <string name="ai_translation_transcribed">ਲਿਪੀਅੰਤਰਨ</string>
     <string name="ai_translation_transcribed_desc">ਉਚਾਰਨ ਨੂੰ ਟੀਚਾ ਲਿਪੀ ਵਿੱਚ ਬਦਲਦਾ ਹੈ</string>
-    <string name="ai_api_key_required">API ਕੁੰਜੀ ਲੋੜੀਂਦੀ ਹੈ</string>
-    <string name="ai_error_api_key_required">API ਕੁੰਜੀ ਲੋੜੀਂਦੀ ਹੈ</string>
-    <string name="ai_error_no_lyrics">ਅਨੁਵਾਦ ਲਈ ਕੋਈ ਬੋਲ ਨਹੀਂ</string>
-    <string name="ai_error_lyrics_empty">ਬੋਲ ਖਾਲੀ ਹਨ</string>
-    <string name="ai_error_language_required">ਟੀਚਾ ਭਾਸ਼ਾ ਲੋੜੀਂਦੀ ਹੈ</string>
-    <string name="ai_error_unknown">ਇੱਕ ਅਗਿਆਤ ਤਰੁੱਟੀ ਹੋਈ</string>
     <string name="ai_error_translation_failed">ਅਨੁਵਾਦ ਅਸਫਲ ਰਿਹਾ</string>
     <string name="ai_provider_help">API ਕੁੰਜੀਆਂ ਲਓ</string>
     <string name="ai_provider_openrouter_help">ਮੁਫ਼ਤ ਅਤੇ ਭੁਗਤਾਨ ਵਾਲੇ ਮਾਡਲਾਂ ਲਈ https://openrouter.ai ’ਤੇ ਜਾਓ</string>
@@ -809,8 +755,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">ਭਾਸ਼ਾ</string>
     <string name="app_language_desc">ਸਿਸਟਮ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਐਪ ਦੀ ਦਿਖਣ ਵਾਲੀ ਭਾਸ਼ਾ ਚੁਣੋ</string>
-    <string name="romanize_select_all">ਸਭ ਚੁਣੋ</string>
-    <string name="romanize_languages_title">ਰੋਮਨ ਵਿੱਚ ਬਦਲਣ ਵਾਲੀਆਂ ਭਾਸ਼ਾਵਾਂ</string>
     <string name="report_problem">ਸਮੱਸਿਆ ਦੀ ਰਿਪੋਰਟ ਕਰੋ</string>
     <string name="hint_report_problem">ਕੁਝ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ? ਮੈਨੂੰ ਦੱਸੋ</string>
     <string name="report_problem_body">ਤੁਹਾਨੂੰ ਕੁਝ ਵੀ ਲਿਖਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਰਿਪੋਰਟ ਵਿੱਚ ਤੁਹਾਡਾ ਸੰਸਕਰਣ ਅਤੇ ਫ਼ੋਨ, ਇਸ ਵੇਲੇ ਸਾਊਂਡ ਕਿਵੇਂ ਸੈੱਟ ਹੈ ਅਤੇ ਐਪ ਦਾ ਹਾਲੀਆ ਲੌਗ ਹੁੰਦਾ ਹੈ, ਤਾਂ ਜੋ ਸਿਰਫ਼ ਇਸੇ ਤੋਂ ਸਮੱਸਿਆ ਲੱਭੀ ਜਾ ਸਕੇ। ਲਿੰਕ ਅਤੇ ਖਾਤੇ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤੇ ਜਾਂਦੇ, ਅਤੇ ਜਦ ਤੱਕ ਤੁਸੀਂ ਨਾ ਭੇਜੋ, ਕੁਝ ਵੀ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।</string>
@@ -859,10 +803,7 @@
     <string name="onboard_start">ਸੁਣਨਾ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="onboard_1_title">ਸਾਰਾ ਸੰਗੀਤ, ਕੋਈ ਝੰਜਟ ਨਹੀਂ</string>
     <string name="onboard_1_body">ਲੱਖਾਂ ਗੀਤ, ਐਲਬਮਾਂ ਅਤੇ ਕਲਾਕਾਰ ਖੋਜੋ ਅਤੇ ਸਟ੍ਰੀਮ ਕਰੋ, ਅਤੇ ਆਫ਼ਲਾਈਨ ਸੁਣਨ ਲਈ ਰੱਖੋ। ਆਪਣੇ ਵੱਲੋਂ ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।</string>
-    <string name="onboard_2_title">ਨਾਲ-ਨਾਲ ਚੱਲਣ ਵਾਲੇ ਬੋਲ</string>
-    <string name="onboard_2_body">ਕਈ ਸਰੋਤਾਂ ਤੋਂ ਸ਼ਬਦ-ਦਰ-ਸ਼ਬਦ ਸਿੰਕ ਹੋਏ ਬੋਲ, ਕਿਸੇ ਵੀ ਭਾਸ਼ਾ ਵਿੱਚ ਨਾਲ ਗਾਉਣ ਲਈ ਅਨੁਵਾਦ ਅਤੇ ਰੋਮਨ ਲਿਪੀ ਸਮੇਤ।</string>
     <string name="onboard_4_title">ਇਸ ਨੂੰ ਆਪਣਾ ਬਣਾਓ</string>
-    <string name="onboard_4_body">ਰੰਗ ਤੁਹਾਡੀ ਐਲਬਮ ਆਰਟ ਮੁਤਾਬਕ ਬਦਲਦੇ ਹਨ, ਅਤੇ ਤੁਸੀਂ ਪਲੇਅਰ, ਮਿੰਨੀ-ਪਲੇਅਰ, ਬੋਲ ਅਤੇ ਨੈਵੀਗੇਸ਼ਨ ਦੀ ਸ਼ੈਲੀ ਲਾਈਵ ਝਲਕ ਨਾਲ ਬਦਲ ਸਕਦੇ ਹੋ।</string>
     <string name="nav_bar_style">ਨੈਵੀਗੇਸ਼ਨ ਬਾਰ ਦੀ ਸ਼ੈਲੀ</string>
     <string name="nav_style_pill">ਗੋਲੀ (Material)</string>
     <string name="nav_style_gradient">ਗ੍ਰੇਡੀਐਂਟ ਕੈਪਸੂਲ</string>
@@ -873,8 +814,6 @@
     <string name="show_home_search_bar">ਘਰ ’ਤੇ ਖੋਜ ਬਾਰ ਦਿਖਾਓ</string>
     <string name="show_home_search_bar_desc">ਤੁਸੀਂ ਫਿਰ ਵੀ ਖੋਜ ਟੈਬ ਤੋਂ ਖੋਜ ਸਕਦੇ ਹੋ</string>
     <string name="lyrics_sources_group">ਸਰੋਤ ਅਤੇ ਅਨੁਵਾਦ</string>
-    <string name="lyrics_display_group">ਡਿਸਪਲੇ</string>
-    <string name="hint_lyrics_home">ਸਰੋਤ, ਸਿੰਕ, ਅਨੁਵਾਦ, ਡਿਸਪਲੇ</string>
     <string name="hint_player">ਕੁਆਲਿਟੀ, ਕ੍ਰੌਸਫੇਡ, ਸਲੀਪ ਟਾਈਮਰ, ਕਤਾਰ</string>
     <string name="hint_content">ਖੇਤਰ, ਅਸ਼ਲੀਲ, ਵੀਡੀਓ ਗੀਤ</string>
     <string name="hint_lyrics">ਬੋਲਾਂ ਦੇ ਸਰੋਤ ਅਤੇ ਆਟੋ-ਅਨੁਵਾਦ</string>
@@ -903,7 +842,6 @@
     <string name="mini_player_design_floating">ਤੈਰਦਾ</string>
     <string name="enable_dynamic_theme_desc">ਚੱਲ ਰਹੇ ਗੀਤ ਦੀ ਐਲਬਮ ਆਰਟ ਤੋਂ ਐਪ ਨੂੰ ਰੰਗ ਦਿਓ</string>
     <string name="enable_swipe_thumbnail_desc">ਗੀਤ ਬਦਲਣ ਲਈ ਮਿੰਨੀ-ਪਲੇਅਰ ਦੇ ਆਰਟਵਰਕ ਨੂੰ ਸਵਾਈਪ ਕਰੋ</string>
-    <string name="lyrics_click_change_desc">ਉਸ ਪਲ ’ਤੇ ਜਾਣ ਲਈ ਬੋਲਾਂ ਦੀ ਲਾਈਨ ’ਤੇ ਟੈਪ ਕਰੋ</string>
     <string name="swipe_song_to_add_desc">ਗੀਤ ਨੂੰ ਕਤਾਰ ਵਿੱਚ ਜੋੜਨ ਲਈ ਸਵਾਈਪ ਕਰੋ</string>
     <string name="swipe_song_to_remove_desc">ਗੀਤ ਨੂੰ ਕਤਾਰ ਵਿੱਚੋਂ ਹਟਾਉਣ ਲਈ ਸਵਾਈਪ ਕਰੋ</string>
     <string name="show_liked_playlist_desc">ਆਪਣੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਪਸੰਦ ਕੀਤੇ ਗੀਤਾਂ ਦੀ ਆਟੋ-ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>
@@ -917,18 +855,6 @@
     <string name="clear_all">ਸਾਫ਼ ਕਰੋ</string>
     <string name="beta_updates">ਬੀਟਾ ਅੱਪਡੇਟ ਲਓ</string>
     <string name="beta_updates_desc">ਨਵੇਂ ਸੰਸਕਰਣ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਅਜ਼ਮਾਓ। ਬੀਟਾ ਵਿੱਚ ਗੜਬੜੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ; ਅਗਲੇ ਸਥਿਰ ਅੱਪਡੇਟ ਦੀ ਉਡੀਕ ਲਈ ਇਸ ਨੂੰ ਬੰਦ ਕਰੋ।</string>
-    <string name="sync_lyrics_title">ਬੋਲ ਸਿੰਕ ਕਰੋ</string>
-    <string name="sync_lyrics_menu_desc">ਹਰ ਲਾਈਨ ਦਾ ਸਮਾਂ ਮਿਥਣ ਲਈ ਗੀਤ ਚੱਲਦਿਆਂ ਨਾਲ-ਨਾਲ ਟੈਪ ਕਰੋ</string>
-    <string name="sync_lyrics_hint">ਹਰ ਲਾਈਨ ਸ਼ੁਰੂ ਹੋਣ ’ਤੇ ਟੈਪ ਕਰੋ</string>
-    <string name="sync_lyrics_tap">ਟੈਪ</string>
-    <string name="sync_lyrics_restart">ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ</string>
-    <string name="sync_lyrics_progress">%2$d ਵਿੱਚੋਂ %1$d ਲਾਈਨਾਂ</string>
-    <string name="sync_lyrics_done">ਹਰ ਲਾਈਨ ਦਾ ਸਮਾਂ ਤੈਅ ਹੋ ਗਿਆ। ਰੱਖਣ ਲਈ ਸਾਂਭੋ।</string>
-    <string name="sync_lyrics_saved">ਬੋਲ ਸਿੰਕ ਹੋ ਗਏ</string>
-    <string name="sync_lyrics_other_song">ਇਸ ਗੀਤ ਦੇ ਬੋਲ ਸਿੰਕ ਕਰਨ ਲਈ ਇਸ ਨੂੰ ਚਲਾਓ</string>
-    <string name="sync_lyrics_leave">ਸਾਂਭੇ ਬਿਨਾਂ ਛੱਡਣਾ ਹੈ?</string>
-    <string name="sync_lyrics_leave_desc">ਤੁਹਾਡੇ ਟੈਪ ਕੀਤੇ ਸਮੇਂ ਗੁਆਚ ਜਾਣਗੇ।</string>
-    <string name="sync_lyrics_leave_confirm">ਛੱਡੋ</string>
     <string name="queue_selection">ਚੁਣੇ ਹੋਏ ਗੀਤ</string>
     <string name="offline_mix">ਇਸ ਫ਼ੋਨ ’ਤੇ ਸਾਂਭੇ</string>
     <string name="offline_mix_empty">ਕੋਈ ਕਨੈਕਸ਼ਨ ਨਹੀਂ, ਅਤੇ ਇਸ ਫ਼ੋਨ ’ਤੇ ਹਾਲੇ ਕੋਈ ਗੀਤ ਸਾਂਭਿਆ ਨਹੀਂ। ਆਫ਼ਲਾਈਨ ਸੁਣਨ ਲਈ ਗੀਤ ਡਾਊਨਲੋਡ ਕਰੋ।</string>
@@ -1038,8 +964,6 @@
     <string name="whats_new_recognition_wave_desc">ਇਹ ਦਿਖਾਉਂਦੀ ਹੈ ਕਿ ਕਦੋਂ ਸੁਣ ਰਹੀ ਹੈ ਅਤੇ ਕਦੋਂ ਖੋਜ ਰਹੀ ਹੈ, ਅਤੇ ਗੀਤ ਨਾ ਮਿਲਣ ’ਤੇ ਸੁਝਾਅ ਦਿੰਦੀ ਹੈ।</string>
     <string name="whats_new_core_downloads_title">ਆਫ਼ਲਾਈਨ ਚਲਾਉਣ ਲਈ ਗੀਤ <annotation type="accent">ਡਾਊਨਲੋਡ ਕਰੋ</annotation></string>
     <string name="whats_new_core_downloads_desc">ਕਿਸੇ ਗੀਤ, ਐਲਬਮ ਜਾਂ ਪਲੇਲਿਸਟ ’ਤੇ ਤੀਰ ਟੈਪ ਕਰੋ, ਅਤੇ ਇਹ ਬਿਨਾਂ ਕਨੈਕਸ਼ਨ ਚੱਲਦਾ ਹੈ।</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">ਸਿੰਕ ਹੋਏ ਬੋਲ</annotation> ਸ਼ਬਦ-ਦਰ-ਸ਼ਬਦ ਚਮਕਦੇ ਹਨ</string>
-    <string name="whats_new_core_lyrics_desc">ਤੁਹਾਡੇ ਚੁਣੇ ਸਰੋਤਾਂ ਤੋਂ, ਅਨੁਵਾਦ ਅਤੇ ਰੋਮਨ ਲਿਪੀ ਸਮੇਤ।</string>
     <string name="whats_new_core_player_designs_title">ਚੁਣਨ ਲਈ <annotation type="accent">ਛੇ ਪਲੇਅਰ ਡਿਜ਼ਾਈਨ</annotation></string>
     <string name="whats_new_core_player_designs_desc">ਕਲਾਸਿਕ, ਰਿੰਗ, ਪੂਰੀ ਆਰਟ, ਰਿਕਾਰਡ, ਕੈਸੇਟ ਅਤੇ ਰੇਡੀਓ, ਗੀਤ ਦੇ ਰੰਗਾਂ ਵਿੱਚ।</string>
     <string name="whats_new_core_equalizer_title">ਪ੍ਰੀਸੈੱਟਾਂ ਵਾਲਾ <annotation type="accent">10-ਬੈਂਡ ਈਕੋਲਾਈਜ਼ਰ</annotation></string>
@@ -1051,7 +975,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">ਤੁਹਾਡਾ ਆਪਣਾ ਸੰਗੀਤ</annotation> ਸਟ੍ਰੀਮਿੰਗ ਦੇ ਨਾਲ ਚੱਲਦਾ ਹੈ</string>
     <string name="whats_new_core_local_music_desc">ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੀਆਂ ਸੰਗੀਤ ਫਾਈਲਾਂ ਉਹੀ ਲਾਇਬ੍ਰੇਰੀ, ਕਤਾਰ ਅਤੇ ਪਲੇਅਰ ਵਰਤਦੀਆਂ ਹਨ।</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">ਦਿੱਖ ਅਤੇ ਅਹਿਸਾਸ</annotation> ਐਪ ਦੀ ਸ਼ੈਲੀ ਬਦਲਦਾ ਹੈ</string>
-    <string name="whats_new_core_look_and_feel_desc">ਥੀਮ, ਪਲੇਅਰ, ਮਿੰਨੀ-ਪਲੇਅਰ, ਬੋਲ ਅਤੇ ਘਰ, ਨਾਲ-ਨਾਲ ਲਾਈਵ ਝਲਕ ਨਾਲ।</string>
     <string name="whats_new_import_title"><annotation type="accent">ਕਿਸੇ ਵੀ ਐਪ</annotation> ਤੋਂ ਪਲੇਲਿਸਟਾਂ ਲਿਆਓ</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ਜਾਂ Gaana ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ। Blazify ਐਪ ਨੂੰ ਪਛਾਣ ਲੈਂਦਾ ਹੈ ਅਤੇ ਹਰ ਗੀਤ ਲੱਭ ਲੈਂਦਾ ਹੈ।</string>
     <string name="wrapped_msg_1_tease">ਮੈਨੂੰ ਸੱਚਮੁੱਚ ਉਮੀਦ ਹੈ ਕਿ ਤੁਸੀਂ ਨਿਰਾਸ਼ ਨਹੀਂ ਹੋ...</string>

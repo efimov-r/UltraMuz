@@ -424,13 +424,6 @@ val HistoryDuration = floatPreferencesKey("historyDuration")
 
 val PlayerButtonsStyleKey = stringPreferencesKey("player_buttons_style")
 val PlayerBackgroundStyleKey = stringPreferencesKey("playerBackgroundStyle")
-val LyricsTextPositionKey = stringPreferencesKey("lyricsTextPosition")
-val LyricsClickKey = booleanPreferencesKey("lyricsClick")
-val HideStatusBarOnFullscreenKey = booleanPreferencesKey("hideStatusBarOnFullscreen")
-val LyricsRomanizeAsMainKey = booleanPreferencesKey("lyricsRomanizeAsMain")
-val LyricsRomanizeCyrillicByLineKey = booleanPreferencesKey("lyricsRomanizeCyrillicByLine")
-// "Not now" on the Japanese dictionary prompt in lyrics; it can still be downloaded in settings
-val JapaneseDictionaryDeclinedKey = booleanPreferencesKey("japaneseDictionaryDeclined")
 val OpenRouterApiKey = stringPreferencesKey("openRouterApiKey")
 val AiProviderKey = stringPreferencesKey("aiProvider")
 val OpenRouterBaseUrlKey = stringPreferencesKey("openRouterBaseUrl")
@@ -440,7 +433,6 @@ const val OpenRouterDefaultBaseUrl = "https://openrouter.ai/api/v1/chat/completi
 const val OpenRouterDefaultModel = "google/gemini-2.5-flash-lite"
 
 val TranslateModeKey = stringPreferencesKey("translateMode")
-val TranslateLanguageKey = stringPreferencesKey("translateLanguage")
 val DeeplApiKey = stringPreferencesKey("deeplApiKey")
 val DeeplFormalityKey = stringPreferencesKey("deeplFormality")
 val AiSystemPromptKey = stringPreferencesKey("aiSystemPrompt")
@@ -454,21 +446,6 @@ CRITICAL RULES:
 4. Preserve empty lines as empty strings ""
 5. Return EXACTLY {lineCount} items in the array
 6. If uncertain, provide best approximation but maintain line count"""
-val LyricsGlowEffectKey = booleanPreferencesKey("lyricsGlowEffect")
-
-val LyricsRomanizeList = stringPreferencesKey("lyricsRomanizeList")
-val LyricsAnimationStyleKey = stringPreferencesKey("lyricsAnimationStyle")
-
-// How a synced line lights up: word by word as it is sung, or the whole line fading in.
-enum class LyricsAnimationStyle {
-    KARAOKE,
-    FADE,
-}
-
-val LyricsTextSizeKey = floatPreferencesKey("lyricsTextSize")
-val LyricsLineSpacingKey = floatPreferencesKey("lyricsLineSpacing")
-val RespectAgentPositioningKey = booleanPreferencesKey("respectAgentPositioning")
-val ShowIntervalIndicatorKey = booleanPreferencesKey("showIntervalIndicator")
 
 val PlayerVolumeKey = floatPreferencesKey("playerVolume")
 val SleepTimerDefaultKey = floatPreferencesKey("sleepTimerDefault")

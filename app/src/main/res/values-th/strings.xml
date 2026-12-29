@@ -93,7 +93,6 @@
     <string name="file_size">ขนาดไฟล์</string>
     <string name="unknown">ไม่ทราบ</string>
     <string name="copied">คัดลอกไปยังคลิปบอร์ดแล้ว</string>
-    <string name="search_lyrics">ค้นหาเนื้อเพลง</string>
     <string name="edit_song">แก้ไขเพลง</string>
     <string name="song_title">ชื่อเพลง</string>
     <string name="song_artists">ศิลปิน</string>
@@ -151,10 +150,6 @@
     <string name="enable_dynamic_theme">เปิดใช้งานธีมแบบไดนามิก</string>
     <string name="pure_black">ดำสนิท</string>
     <string name="player">เครื่องเล่น</string>
-    <string name="lyrics_text_position">ตำแหน่งข้อความเนื้อเพลง</string>
-    <string name="left">ซ้าย</string>
-    <string name="center">กึ่งกลาง</string>
-    <string name="right">ขวา</string>
     <string name="player_slider_style">รูปแบบแถบเลื่อนของเครื่องเล่น</string>
     <string name="squiggly">แบบหยัก</string>
     <string name="misc">อื่น ๆ</string>

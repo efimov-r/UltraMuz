@@ -67,7 +67,6 @@
     <string name="view_album">Вижте албум</string>
     <string name="action_sync">Синхронизиране</string>
     <string name="media_id">ID на медия</string>
-    <string name="search_lyrics">Търси текстове</string>
     <string name="unknown">Неизвестен</string>
     <string name="mime_type">Тип MIME</string>
     <string name="codecs">Кодеци</string>
@@ -161,8 +160,6 @@
     <string name="pure_black">Чисто черно</string>
     <string name="skip_silence">Пропусни тишината</string>
     <string name="audio_quality_low">Ниско</string>
-    <string name="right">Надясно</string>
-    <string name="lyrics_text_position">Позиция на текста на песен</string>
     <string name="queue_searched_songs">Търсени песни</string>
     <string name="player_slider_style">Плъзгащ стил на плейъра</string>
     <string name="content_country">Държава на съдържание по подразбиране</string>
@@ -180,7 +177,6 @@
     <string name="about">Относно</string>
     <string name="theme">Тема</string>
     <string name="backup_restore">Архивиране и възстановяване</string>
-    <string name="center">Център</string>
     <string name="content">Съдържание</string>
     <string name="auto_skip_next_on_error_desc">Осигурете си непрекъснато изживяване при възпроизвеждане</string>
     <string name="pause_listen_history">Пауза на историята на слушане</string>
@@ -189,7 +185,6 @@
     <string name="system_default">Система по подразбиране</string>
     <string name="music_player">Музикален плейър</string>
     <string name="appearance">Външен вид</string>
-    <string name="left">Наляво</string>
     <string name="misc">Разни</string>
     <string name="default_open_tab">Отвори раздел по подразбиране</string>
     <string name="grid_cell_size">Размер на мрежовата клетка</string>

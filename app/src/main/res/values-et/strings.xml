@@ -126,10 +126,6 @@
     <string name="enable_dynamic_theme">Kasuta dünaamilist kujundust</string>
     <string name="pure_black">Õige must kujundus</string>
     <string name="player">Muusikamängija</string>
-    <string name="lyrics_text_position">Laulusõnade asukoht</string>
-    <string name="left">Vasakul</string>
-    <string name="center">Keskel</string>
-    <string name="right">Paremal</string>
     <string name="player_slider_style">Muusikamängija liugurnupu stiil</string>
     <string name="squiggly">Väänlev</string>
     <string name="misc">Varia</string>
@@ -171,7 +167,6 @@
     <string name="sample_rate">Diskreetimissagedus</string>
     <string name="file_size">Faili suurus</string>
     <string name="bitrate">Bitikiirus</string>
-    <string name="search_lyrics">Otsi laulusõnu</string>
     <string name="unknown">Teadmata</string>
     <string name="loudness">Valjus</string>
     <string name="copied">Kopeeritud lõikelauale</string>

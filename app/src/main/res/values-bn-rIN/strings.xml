@@ -72,7 +72,6 @@
     <string name="file_size">ফাইলের আকার</string>
     <string name="unknown">অজানা</string>
     <string name="copied">ক্লিপবোর্ডে কপি করা হয়েছে</string>
-    <string name="search_lyrics">গানের কথা অনুসন্ধান</string>
     <string name="edit_song">গান সম্পাদনা করুন</string>
     <string name="song_title">শিরোনাম</string>
     <string name="song_artists">শিল্পী</string>
@@ -126,10 +125,6 @@
     <string name="enable_dynamic_theme">গতিশীল থিম সক্ষম করুন</string>
     <string name="pure_black">কালো</string>
     <string name="default_open_tab">ডিফল্ট প্রধান ট্যাব</string>
-    <string name="lyrics_text_position">গানের কথার অবস্থান</string>
-    <string name="left">বাম</string>
-    <string name="center">কেন্দ্র</string>
-    <string name="right">ডান</string>
     <string name="content">কনটেন্ট</string>
     <string name="login">সাইন ইন</string>
     <string name="content_language">ডিফল্ট কন্টেন্টের ভাষা</string>

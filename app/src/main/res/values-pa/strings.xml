@@ -82,7 +82,6 @@
     <string name="file_size">ਫਾਈਲ ਆਕਾਰ</string>
     <string name="unknown">ਅਗਿਆਤ</string>
     <string name="copied">ਕਲਿੱਪਬੋਰਡ \'ਤੇ ਕਾਪੀ ਕੀਤਾ ਗਿਆ</string>
-    <string name="search_lyrics">ਬੋਲ ਖੋਜੋ</string>
     <string name="edit_song">ਗੀਤ ਸੰਪਾਦਿਤ ਕਰੋ</string>
     <string name="song_title">ਗੀਤ ਦਾ ਸਿਰਲੇਖ</string>
     <string name="song_artists">ਗੀਤ ਕਲਾਕਾਰ</string>
@@ -141,10 +140,6 @@
     <string name="enable_dynamic_theme">ਡਾਇਨੈਮਿਕ ਥੀਮ ਚਾਲੂ ਕਰੋ</string>
     <string name="pure_black">ਸ਼ਾਹ ਕਾਲ੍ਹਾ</string>
     <string name="default_open_tab">ਡੀਫ਼ਾਲਟ ਟੈਬ</string>
-    <string name="lyrics_text_position">ਬੋਲਾਂ ਦੀ ਸਥਿਤੀ</string>
-    <string name="left">ਖੱਬੇ</string>
-    <string name="center">ਵਿਚਕਾਰ</string>
-    <string name="right">ਸੱਜੇ</string>
     <string name="content">ਸਮੱਗਰੀ</string>
     <string name="login">ਲਾਗ-ਇਨ</string>
     <string name="content_language">ਡੀਫ਼ਾਲਟ ਸਮੱਗਰੀ ਭਾਸ਼ਾ</string>

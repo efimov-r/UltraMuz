@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="about_built_on">На нём основано это приложение. Автор: Rajendra Pandey</string>
+    <string name="better_lyrics_desc">Синхронизация текста по слогам для любой песни</string>
+    <string name="onboard_lyrics_title">Тексты, которые можно скопировать</string>
+    <string name="onboard_lyrics_body">Откройте текст песни целиком, скопируйте любой его кусок, выберите источник и переведите на свой язык.</string>
+    <string name="onboard_look_body">Цвета подстраиваются под обложку альбома, а плеер, мини-плеер и навигацию можно переоформить — с живым предпросмотром.</string>
+    <string name="whats_new_lyrics_window_title"><annotation type="accent">Текст песни целиком</annotation>: читайте и копируйте</string>
+    <string name="whats_new_lyrics_window_desc">С переводом, из выбранных вами источников.</string>
+    <string name="whats_new_look_desc">Тема, плеер, мини-плеер и Главная, с живым предпросмотром по ходу настройки.</string>
 </resources>

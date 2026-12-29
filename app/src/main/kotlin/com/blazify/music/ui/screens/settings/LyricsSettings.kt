@@ -22,7 +22,6 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Slider
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
@@ -49,49 +48,20 @@ import com.blazify.music.constants.EnableKugouKey
 import com.blazify.music.constants.EnableLrcLibKey
 import com.blazify.music.constants.EnableLyricsPlus
 import com.blazify.music.constants.EnablePaxsenixKey
-import com.blazify.music.constants.HideStatusBarOnFullscreenKey
-import com.blazify.music.constants.LyricsAnimationStyle
-import com.blazify.music.constants.LyricsAnimationStyleKey
-import com.blazify.music.constants.LyricsGlowEffectKey
-import com.blazify.music.constants.LyricsLineSpacingKey
 import com.blazify.music.constants.LyricsProviderOrderKey
-import com.blazify.music.constants.LyricsClickKey
-import com.blazify.music.constants.LyricsTextPositionKey
-import com.blazify.music.constants.LyricsTextSizeKey
-import com.blazify.music.constants.RespectAgentPositioningKey
 import com.blazify.music.lyrics.LyricsProviderRegistry
 import com.blazify.music.ui.component.DraggableLyricsProviderItem
 import com.blazify.music.ui.component.DraggableLyricsProviderList
-import com.blazify.music.ui.component.EnumDialog
 import com.blazify.music.ui.component.IconButton
 import com.blazify.music.ui.component.Material3SettingsGroup
 import com.blazify.music.ui.component.Material3SettingsItem
 import com.blazify.music.ui.utils.backToMain
-import com.blazify.music.utils.rememberEnumPreference
 import com.blazify.music.utils.rememberPreference
-import kotlin.math.roundToInt
 
-/**
- * One home for lyrics settings — display, sources, translation and romanization —
- * so users don't have to hunt across three separate screens.
- */
+/** One home for lyrics settings: where they come from and what translates them. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LyricsSettings(navController: NavController) {
-    val (lyricsPosition, onLyricsPositionChange) =
-        rememberEnumPreference(LyricsTextPositionKey, defaultValue = LyricsPosition.CENTER)
-    val (lyricsClick, onLyricsClickChange) = rememberPreference(LyricsClickKey, defaultValue = true)
-    val (hideStatusBarOnFullscreen, onHideStatusBarOnFullscreenChange) =
-        rememberPreference(HideStatusBarOnFullscreenKey, defaultValue = false)
-    val (respectAgentPositioning, onRespectAgentPositioningChange) =
-        rememberPreference(RespectAgentPositioningKey, defaultValue = true)
-    val (lyricsTextSize, onLyricsTextSizeChange) = rememberPreference(LyricsTextSizeKey, defaultValue = 36f)
-    val (lyricsLineSpacing, onLyricsLineSpacingChange) = rememberPreference(LyricsLineSpacingKey, defaultValue = 1.3f)
-    val (lyricsGlow, onLyricsGlowChange) = rememberPreference(LyricsGlowEffectKey, defaultValue = true)
-    val (lyricsAnimationStyle, onLyricsAnimationStyleChange) =
-        rememberEnumPreference(LyricsAnimationStyleKey, defaultValue = LyricsAnimationStyle.KARAOKE)
-
-    // Sources (moved from Content).
     val (enableKugou, onEnableKugouChange) = rememberPreference(EnableKugouKey, defaultValue = true)
     val (enableLrclib, onEnableLrclibChange) = rememberPreference(EnableLrcLibKey, defaultValue = true)
     val (enableBetterLyrics, onEnableBetterLyricsChange) = rememberPreference(EnableBetterLyricsKey, defaultValue = true)
@@ -111,18 +81,8 @@ fun LyricsSettings(navController: NavController) {
         "YouTube" to "YouTube",
     )
 
-    var showLyricsPositionDialog by rememberSaveable { mutableStateOf(false) }
-    var showAnimationStyleDialog by rememberSaveable { mutableStateOf(false) }
     var showProviderSelectionDialog by rememberSaveable { mutableStateOf(false) }
     var showProviderPriorityDialog by rememberSaveable { mutableStateOf(false) }
-
-    fun switchIcon(checked: Boolean): @Composable () -> Unit = {
-        Icon(
-            painter = painterResource(id = if (checked) R.drawable.check else R.drawable.close),
-            contentDescription = null,
-            modifier = Modifier.size(SwitchDefaults.IconSize),
-        )
-    }
 
     Column(
         Modifier
@@ -133,7 +93,6 @@ fun LyricsSettings(navController: NavController) {
         Spacer(Modifier.windowInsetsPadding(LocalPlayerAwareWindowInsets.current.only(WindowInsetsSides.Top)))
         Spacer(Modifier.height(64.dp))
 
-        // ── Sources / translation / romanization (links for now; see step B) ──
         Material3SettingsGroup(
             title = stringResource(R.string.lyrics_sources_group),
             items = listOf(
@@ -155,142 +114,10 @@ fun LyricsSettings(navController: NavController) {
                     description = { Text(stringResource(R.string.hint_lyrics)) },
                     onClick = { navController.navigate("settings/ai") },
                 ),
-                Material3SettingsItem(
-                    icon = painterResource(R.drawable.language),
-                    title = { Text(stringResource(R.string.lyrics_romanize_title)) },
-                    onClick = { navController.navigate("settings/content/romanization") },
-                ),
             ),
         )
 
-        Spacer(Modifier.height(27.dp))
-
-        // ── Display (moved from Appearance) ──
-        Material3SettingsGroup(
-            title = stringResource(R.string.lyrics_display_group),
-            items = buildList {
-                add(
-                    Material3SettingsItem(
-                        icon = painterResource(R.drawable.lyrics),
-                        title = { Text(stringResource(R.string.lyrics_text_position)) },
-                        description = { Text(lyricsPosition.positionLabel()) },
-                        onClick = { showLyricsPositionDialog = true },
-                    ),
-                )
-                add(
-                    Material3SettingsItem(
-                        icon = painterResource(R.drawable.lyrics),
-                        title = { Text(stringResource(R.string.lyrics_text_size)) },
-                        description = {
-                            Column {
-                                Text(lyricsTextSize.roundToInt().toString())
-                                Slider(
-                                    value = lyricsTextSize,
-                                    onValueChange = { onLyricsTextSizeChange(it.roundToInt().toFloat()) },
-                                    valueRange = 24f..48f,
-                                    steps = 11,
-                                )
-                            }
-                        },
-                    ),
-                )
-                add(
-                    Material3SettingsItem(
-                        icon = painterResource(R.drawable.lyrics),
-                        title = { Text(stringResource(R.string.lyrics_line_spacing)) },
-                        description = {
-                            Column {
-                                Text("%.1f×".format(lyricsLineSpacing))
-                                Slider(
-                                    value = lyricsLineSpacing,
-                                    onValueChange = { onLyricsLineSpacingChange((it * 10).roundToInt() / 10f) },
-                                    valueRange = 1.0f..1.8f,
-                                    steps = 7,
-                                )
-                            }
-                        },
-                    ),
-                )
-                add(
-                    Material3SettingsItem(
-                        icon = painterResource(R.drawable.lyrics),
-                        title = { Text(stringResource(R.string.lyrics_animation_style)) },
-                        description = { Text(lyricsAnimationStyle.styleLabel()) },
-                        onClick = { showAnimationStyleDialog = true },
-                    ),
-                )
-                // The glow sits on the word being sung, so it only means something word by word.
-                if (lyricsAnimationStyle == LyricsAnimationStyle.KARAOKE) {
-                    add(
-                        Material3SettingsItem(
-                            icon = painterResource(R.drawable.lyrics),
-                            title = { Text(stringResource(R.string.lyrics_glow_effect)) },
-                            trailingContent = {
-                                Switch(checked = lyricsGlow, onCheckedChange = onLyricsGlowChange, thumbContent = switchIcon(lyricsGlow))
-                            },
-                            onClick = { onLyricsGlowChange(!lyricsGlow) },
-                        ),
-                    )
-                }
-                add(
-                    Material3SettingsItem(
-                        icon = painterResource(R.drawable.lyrics),
-                        title = { Text(stringResource(R.string.respect_agent_positioning)) },
-                        description = { Text(stringResource(R.string.respect_agent_positioning_desc)) },
-                        trailingContent = {
-                            Switch(checked = respectAgentPositioning, onCheckedChange = onRespectAgentPositioningChange, thumbContent = switchIcon(respectAgentPositioning))
-                        },
-                        onClick = { onRespectAgentPositioningChange(!respectAgentPositioning) },
-                    ),
-                )
-                add(
-                    Material3SettingsItem(
-                        icon = painterResource(R.drawable.lyrics),
-                        title = { Text(stringResource(R.string.lyrics_click_change)) },
-                        description = { Text(stringResource(R.string.lyrics_click_change_desc)) },
-                        trailingContent = {
-                            Switch(checked = lyricsClick, onCheckedChange = onLyricsClickChange, thumbContent = switchIcon(lyricsClick))
-                        },
-                        onClick = { onLyricsClickChange(!lyricsClick) },
-                    ),
-                )
-                add(
-                    Material3SettingsItem(
-                        icon = painterResource(R.drawable.lyrics),
-                        title = { Text(stringResource(R.string.hide_status_bar_fullscreen)) },
-                        description = { Text(stringResource(R.string.hide_status_bar_fullscreen_desc)) },
-                        trailingContent = {
-                            Switch(checked = hideStatusBarOnFullscreen, onCheckedChange = onHideStatusBarOnFullscreenChange, thumbContent = switchIcon(hideStatusBarOnFullscreen))
-                        },
-                        onClick = { onHideStatusBarOnFullscreenChange(!hideStatusBarOnFullscreen) },
-                    ),
-                )
-            },
-        )
-
         Spacer(Modifier.height(24.dp))
-    }
-
-    if (showLyricsPositionDialog) {
-        EnumDialog(
-            onDismiss = { showLyricsPositionDialog = false },
-            onSelect = { onLyricsPositionChange(it); showLyricsPositionDialog = false },
-            title = stringResource(R.string.lyrics_text_position),
-            current = lyricsPosition,
-            values = LyricsPosition.values().toList(),
-            valueText = { it.positionLabel() },
-        )
-    }
-
-    if (showAnimationStyleDialog) {
-        EnumDialog(
-            onDismiss = { showAnimationStyleDialog = false },
-            onSelect = { onLyricsAnimationStyleChange(it); showAnimationStyleDialog = false },
-            title = stringResource(R.string.lyrics_animation_style),
-            current = lyricsAnimationStyle,
-            values = LyricsAnimationStyle.entries,
-            valueText = { it.styleLabel() },
-        )
     }
 
     if (showProviderSelectionDialog) {
@@ -304,7 +131,7 @@ fun LyricsSettings(navController: NavController) {
                 ) {
                     providerSwitchRow(stringResource(R.string.enable_lrclib), stringResource(R.string.enable_lrclib_desc), enableLrclib, onEnableLrclibChange)
                     providerSwitchRow(stringResource(R.string.enable_kugou), stringResource(R.string.enable_kugou_desc), enableKugou, onEnableKugouChange)
-                    providerSwitchRow(stringResource(R.string.enable_better_lyrics), stringResource(R.string.enable_better_lyrics_desc), enableBetterLyrics, onEnableBetterLyricsChange)
+                    providerSwitchRow(stringResource(R.string.enable_better_lyrics), stringResource(R.string.better_lyrics_desc), enableBetterLyrics, onEnableBetterLyricsChange)
                     providerSwitchRow(stringResource(R.string.enable_paxsenix), stringResource(R.string.enable_paxsenix_desc), enablePaxsenix, onEnablePaxsenixChange)
                     providerSwitchRow(stringResource(R.string.enable_lyricsplus), stringResource(R.string.enable_lyricsplus_desc), enableLyricsPlus, onEnableLyricsPlusChange)
                     Text(
@@ -405,17 +232,4 @@ private fun providerSwitchRow(title: String, desc: String, checked: Boolean, onC
             },
         )
     }
-}
-
-@Composable
-private fun LyricsAnimationStyle.styleLabel(): String = when (this) {
-    LyricsAnimationStyle.KARAOKE -> stringResource(R.string.lyrics_animation_karaoke)
-    LyricsAnimationStyle.FADE -> stringResource(R.string.lyrics_animation_fade)
-}
-
-@Composable
-private fun LyricsPosition.positionLabel(): String = when (this) {
-    LyricsPosition.LEFT -> stringResource(R.string.left)
-    LyricsPosition.CENTER -> stringResource(R.string.center)
-    LyricsPosition.RIGHT -> stringResource(R.string.right)
 }

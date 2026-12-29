@@ -91,7 +91,6 @@
     <string name="file_size">Saiz fail</string>
     <string name="unknown">Tidak diketahui</string>
     <string name="copied">Disalin ke papan keratan</string>
-    <string name="search_lyrics">Cari lirik</string>
     <string name="edit_song">Edit lagu</string>
     <string name="song_title">Tajuk lagu</string>
     <string name="song_artists">Artis lagu</string>
@@ -130,10 +129,6 @@
     <string name="enable_dynamic_theme">Dayakan tema dinamik</string>
     <string name="pure_black">Hitam pekat</string>
     <string name="player">Pemain</string>
-    <string name="lyrics_text_position">Kedudukan teks lirik</string>
-    <string name="left">Kiri</string>
-    <string name="center">Tengah</string>
-    <string name="right">Kanan</string>
     <string name="player_slider_style">Gaya peluncur pemain</string>
     <string name="squiggly">Berliku</string>
     <string name="misc">Pelbagai</string>

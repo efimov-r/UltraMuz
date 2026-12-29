@@ -65,8 +65,9 @@ fun BottomSheet(
     onDismiss: (() -> Unit)? = null,
     collapsedContent: @Composable BoxScope.() -> Unit,
     isExpandable: Boolean = true,
-    // False while the content has its own layer open that Back should close first.
-    collapseOnBack: Boolean = true,
+    // When false, a tap on the collapsed sheet beside its buttons does nothing, and only a swipe up
+    // or a button opens it.
+    expandOnTap: Boolean = true,
     content: @Composable BoxScope.() -> Unit,
 ) {
     Box(
@@ -115,7 +116,7 @@ fun BottomSheet(
             }
     ) {
         if (!state.isCollapsed && !state.isDismissed) {
-            PredictiveBackHandler(enabled = collapseOnBack) { progress ->
+            PredictiveBackHandler { progress ->
                 val initialValue = state.value
                 try {
                     val range = initialValue - state.collapsedBound
@@ -149,10 +150,16 @@ fun BottomSheet(
                 Modifier
                     .graphicsLayer {
                         alpha = 1f - (state.progress * 4).coerceAtMost(1f)
-                    }.clickable(
-                        interactionSource = remember { MutableInteractionSource() },
-                        indication = null,
-                        onClick = { if (isExpandable) state.expandSoft() },
+                    }.then(
+                        if (expandOnTap) {
+                            Modifier.clickable(
+                                interactionSource = remember { MutableInteractionSource() },
+                                indication = null,
+                                onClick = { if (isExpandable) state.expandSoft() },
+                            )
+                        } else {
+                            Modifier
+                        },
                     )
                     .focusable(false)
                     .fillMaxWidth()

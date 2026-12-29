@@ -91,7 +91,6 @@
     <string name="file_size">Величина датотеке</string>
     <string name="unknown">Непознато</string>
     <string name="copied">Копирано у међуспремник</string>
-    <string name="search_lyrics">Претражи текстове</string>
     <string name="edit_song">Измени песму</string>
     <string name="song_title">Наслов песме</string>
     <string name="song_artists">Извођачи песме</string>
@@ -130,10 +129,6 @@
     <string name="enable_dynamic_theme">Омогући динамичку тему</string>
     <string name="pure_black">Потпуно црна</string>
     <string name="player">Плејер</string>
-    <string name="lyrics_text_position">Положај текста песме</string>
-    <string name="left">Лево</string>
-    <string name="center">Центар</string>
-    <string name="right">Десно</string>
     <string name="player_slider_style">Стил клизача плејера</string>
     <string name="squiggly">Вијугаво</string>
     <string name="misc">Разно</string>

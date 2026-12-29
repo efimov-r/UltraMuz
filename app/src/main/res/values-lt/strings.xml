@@ -91,7 +91,6 @@
     <string name="file_size">Failo dydis</string>
     <string name="unknown">Nežinoma</string>
     <string name="copied">Nukopijuota į iškarpinę</string>
-    <string name="search_lyrics">Ieškoti dainos žodžių</string>
     <string name="edit_song">Redaguoti dainą</string>
     <string name="song_title">Dainos pavadinimas</string>
     <string name="song_artists">Dainos atlikėjai</string>
@@ -130,10 +129,6 @@
     <string name="enable_dynamic_theme">Įjungti dinaminę temą</string>
     <string name="pure_black">Visiškai juoda</string>
     <string name="player">Grotuvas</string>
-    <string name="lyrics_text_position">Dainos žodžių padėtis</string>
-    <string name="left">Kairėje</string>
-    <string name="center">Centre</string>
-    <string name="right">Dešinėje</string>
     <string name="player_slider_style">Grotuvo slankiklio stilius</string>
     <string name="squiggly">Vingiuotas</string>
     <string name="misc">Kita</string>

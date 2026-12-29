@@ -23,7 +23,6 @@ import com.blazify.music.constants.AudioQuality
 import com.blazify.music.constants.AudioQualityKey
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.FormatEntity
-import com.blazify.music.db.entities.LyricsEntity
 import com.blazify.music.db.entities.SongEntity
 import com.blazify.music.di.DownloadCache
 import com.blazify.music.di.PlayerCache
@@ -387,17 +386,10 @@ constructor(
      */
     private suspend fun ensureLyricsAvailableOffline(songId: String) {
         try {
-            if (database.lyrics(songId).first() != null) return
             val song = database.song(songId).first() ?: return
             val mediaMetadata = song.toMediaMetadata()
             if (mediaMetadata.duration <= 0) return
-            val fetched = lyricsHelper.getLyrics(mediaMetadata)
-            if (fetched.lyrics != LyricsEntity.LYRICS_NOT_FOUND) {
-                database.query {
-                    upsert(LyricsEntity(songId, fetched.lyrics, fetched.provider))
-                }
-                Timber.tag(TAG).d("Cached lyrics offline for downloaded song $songId (${fetched.provider})")
-            }
+            lyricsHelper.saveLyrics(mediaMetadata)
         } catch (e: Exception) {
             Timber.tag(TAG).w(e, "Failed to cache offline lyrics for $songId")
         }

@@ -15,17 +15,7 @@
     <string name="my_top">我的最爱</string>
     <string name="cached_playlist">已缓存</string>
     <string name="sync_playlist">同步播放列表</string>
-    <string name="generating_image">正在生成图片…</string>
-    <string name="please_wait">请稍候</string>
     <string name="cancel">取消</string>
-    <string name="share_as_text">以文本形式分享</string>
-    <string name="share_as_image">以图片形式分享</string>
-    <string name="max_selection_limit">已达到最大选择限制</string>
-    <string name="share_selected">分享已选内容</string>
-    <string name="customize_colors">自定义颜色</string>
-    <string name="text_color">文本颜色</string>
-    <string name="secondary_text_color">次要文本颜色</string>
-    <string name="background_color">背景颜色</string>
     <string name="remove_from_cache">从缓存中删除</string>
     <string name="copy_link">复制链接</string>
     <string name="select">全选</string>
@@ -79,7 +69,6 @@
     <string name="continuous">连续</string>
     <string name="allows_for_sync_witch_youtube">注意：此选项会启用与 YouTube Music 的同步功能，且之后无法更改</string>
     <string name="sync_disabled">同步已禁用</string>
-    <string name="share_lyrics">分享歌词</string>
     <string name="views">浏览量</string>
     <string name="show_downloaded_playlist">显示已下载播放列表</string>
     <string name="past_24_hours">过去 24 小时</string>
@@ -88,7 +77,6 @@
     <string name="information">信息</string>
     <string name="dislike_all">倒赞所有</string>
     <string name="sort_by_last_updated">更新日期</string>
-    <string name="lyrics_click_change">点击即可更改歌词</string>
     <string name="auto_playlists">自动播放列表</string>
     <string name="show_liked_playlist">显示已点赞播放列表</string>
     <string name="history_duration">历史持续长度</string>
@@ -116,9 +104,6 @@
     <string name="starting_radio">正在启动电台…</string>
     <string name="proxy_username">代理用户名</string>
     <string name="proxy_password">代理密码</string>
-    <string name="lyrics_romanize_title">罗马化</string>
-    <string name="line_by_line_option_title">逐行检测语言</string>
-    <string name="romanize_current_track">罗马化当前曲目</string>
     <string name="edit_playlist_cover">编辑播放列表封面</string>
     <string name="edit_playlist_cover_note">注意：您的 YouTube Music 账号必须绑定电话号码并通过验证才能更改播放列表封面</string>
     <string name="edit_playlist_cover_note_wait">选择图片后，请稍等片刻，新封面将出现在您的播放列表中</string>
@@ -154,10 +139,7 @@
     <string name="sync_playlist_desc">将此播放列表与 YouTube Music 同步</string>
     <string name="primary_color_style">主色</string>
     <string name="tertiary_color_style">第三色</string>
-    <string name="lyrics_glow_effect">启用歌词发光效果</string>
     <string name="enable_better_lyrics">启用 Better Lyrics 提供歌词</string>
-    <string name="enable_better_lyrics_desc">支持任意歌曲的逐音节同步歌词，非常适合卡拉OK</string>
-    <string name="auto_scroll">对齐歌词</string>
     <string name="shuffle_playlist_first">先对播放列表或专辑进行随机播放</string>
     <string name="shuffle_playlist_first_desc">随机播放时，先播放当前播放列表或专辑中的所有歌曲，然后再播放相似内容的歌曲</string>
     <string name="show_wrapped_card">显示年度总结卡片</string>
@@ -182,10 +164,7 @@
     <string name="cache_size_warning_title">且慢！</string>
     <string name="cache_size_warning_message">您选择的限制（%1$s）小于应用当前使用的限制。继续可能会导致部分已缓存的 %2$s 被移除。仍要继续？</string>
     <string name="cache_size_warning_confirm">继续</string>
-    <string name="lyrics_animation_style">歌词动画样式</string>
     <string name="none">无</string>
-    <string name="lyrics_text_size">歌词文字大小</string>
-    <string name="lyrics_line_spacing">歌词行间距</string>
     <string name="album_art_for">%s 的专辑封面</string>
     <string name="wrapped_total_albums_title">您已听了</string>
     <string name="wrapped_total_albums_subtitle">独特的专辑！</string>
@@ -256,7 +235,6 @@
     <string name="skip_silence_instant_desc">在静音片段快进而非加速播放</string>
     <string name="remember_shuffle_and_repeat">记住随机播放和循环设置</string>
     <string name="remember_shuffle_and_repeat_desc">重启应用时，记住随机播放和循环设置</string>
-    <string name="lyrics_offset">歌词偏移</string>
     <string name="persistent_shuffle_title">持续随机播放</string>
     <string name="persistent_shuffle_desc">开始播放新歌曲或播放列表时，保持随机播放功能开启</string>
     <string name="error_playback_failed">播放失败</string>
@@ -306,22 +284,13 @@
     <string name="cd_palette_item">样式 %1$s</string>
     <string name="unblock">取消屏蔽</string>
     <string name="ai_lyrics_translation">AI 歌词翻译</string>
-    <string name="ai_translating_lyrics">正在翻译歌词…</string>
-    <string name="ai_lyrics_translated">歌词已翻译</string>
     <string name="ai_provider">提供商</string>
     <string name="ai_base_url">基础URL</string>
     <string name="ai_api_key">API 密钥</string>
     <string name="ai_model">模型</string>
     <string name="ai_translation_mode">翻译模式</string>
-    <string name="ai_target_language">目标语言</string>
     <string name="ai_setup_guide">API 凭据</string>
     <string name="ai_translation_literal">翻译</string>
-    <string name="ai_api_key_required">需要 API 密钥</string>
-    <string name="ai_error_api_key_required">需要 API 密钥</string>
-    <string name="ai_error_no_lyrics">没有可翻译的歌词</string>
-    <string name="ai_error_lyrics_empty">无歌词</string>
-    <string name="ai_error_language_required">需要目标语言</string>
-    <string name="ai_error_unknown">发生未知错误</string>
     <string name="ai_error_translation_failed">翻译失败</string>
     <string name="play_all">播放全部</string>
     <string name="ai_translation_transcribed">转录</string>
@@ -371,8 +340,6 @@
     <string name="ai_deepl_formality_more">更正式</string>
     <string name="ai_deepl_formality_less">不太正式</string>
     <string name="resume_on_bluetooth_connect">蓝牙连接后恢复播放</string>
-    <string name="lyrics_romanize_as_main">将罗马化歌词设为主要显示</string>
-    <string name="player_background_solid">纯色</string>
     <string name="display_density">显示密度</string>
     <string name="restart">重启</string>
     <string name="restart_required">需要重启！</string>
@@ -553,15 +520,6 @@
     <string name="ai_system_prompt_default">默认</string>
     <string name="ai_system_prompt_reset">重置为默认</string>
     <string name="your_daily_discover">您的每日发现</string>
-    <string name="lyrics_from_provider">来自 %s 的歌词</string>
-    <string name="hide_status_bar_fullscreen">全屏时隐藏状态栏</string>
-    <string name="hide_status_bar_fullscreen_desc">歌词全屏模式开启时隐藏状态栏</string>
-    <string name="show_interval_indicator">显示间隔指示器</string>
-    <string name="show_interval_indicator_desc">在较长的纯音乐间隙期间显示进度条</string>
-    <string name="respect_agent_positioning">遵循声部定位</string>
-    <string name="respect_agent_positioning_desc">根据声部角色（例如和声）对齐歌词</string>
-    <string name="lyrics_animation_fade">淡化</string>
-    <string name="lyrics_animation_karaoke">卡拉OK</string>
     <string name="enable_paxsenix">启用 Paxsenix</string>
     <string name="enable_paxsenix_desc">通过 Paxsenix API 获取高质量的同步歌词</string>
     <string name="parsed_from_link">从链接解析</string>
@@ -667,10 +625,6 @@
     <string name="sleep_timer_start">开始</string>
     <string name="sleep_timer_reset">重置</string>
     <string name="sleep_timer_end">结束</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">在所有来源中查找</string>
-    <string name="lyrics_choose_source">选择歌词</string>
-    <string name="lyrics_choose_source_desc">为这首歌选择来源或语言</string>
     <string name="live">直播</string>
     <string name="update_download">下载</string>
     <string name="update_downloading">正在下载… %1$d%%</string>
@@ -756,8 +710,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">语言</string>
     <string name="app_language_desc">在系统设置中选择应用的显示语言</string>
-    <string name="romanize_select_all">全选</string>
-    <string name="romanize_languages_title">要转写为罗马字的语言</string>
     <string name="report_problem">报告问题</string>
     <string name="hint_report_problem">有什么不正常？告诉我</string>
     <string name="report_problem_body">你不需要写任何内容。报告包含你的版本和手机信息、当前的声音设置以及应用最近的日志，仅凭它就能找到问题。链接和账号不会包含在内，只有你亲自发送，才会发出任何内容。</string>
@@ -803,10 +755,7 @@
     <string name="onboard_start">开始聆听</string>
     <string name="onboard_1_title">所有音乐，毫无杂乱</string>
     <string name="onboard_1_body">数百万首歌曲、专辑和艺人——搜索、播放，还能下载离线收听，没有广告打扰。</string>
-    <string name="onboard_2_title">紧跟节奏的歌词</string>
-    <string name="onboard_2_body">来自多个来源的逐字同步歌词，支持翻译和罗马字转写，任何语言都能跟着唱。</string>
     <string name="onboard_4_title">打造属于你的风格</string>
-    <string name="onboard_4_body">颜色会跟随专辑封面，你还可以重新设计播放器、迷你播放器、歌词和导航栏，并实时预览效果。</string>
     <string name="nav_bar_style">导航栏样式</string>
     <string name="nav_style_pill">药丸（Material）</string>
     <string name="nav_style_gradient">渐变胶囊</string>
@@ -817,8 +766,6 @@
     <string name="show_home_search_bar">在主页显示搜索栏</string>
     <string name="show_home_search_bar_desc">你仍然可以在“搜索”标签页中搜索</string>
     <string name="lyrics_sources_group">来源与翻译</string>
-    <string name="lyrics_display_group">显示</string>
-    <string name="hint_lyrics_home">来源、同步、翻译、显示</string>
     <string name="hint_player">音质、淡入淡出、睡眠定时器、待播列表</string>
     <string name="hint_content">地区、露骨内容、音乐视频</string>
     <string name="hint_lyrics">歌词来源和自动翻译</string>
@@ -846,7 +793,6 @@
     <string name="mini_player_design_floating">悬浮</string>
     <string name="enable_dynamic_theme_desc">根据正在播放歌曲的专辑封面为应用着色</string>
     <string name="enable_swipe_thumbnail_desc">滑动迷你播放器的封面来切换歌曲</string>
-    <string name="lyrics_click_change_desc">点按一行歌词即可跳到该位置</string>
     <string name="swipe_song_to_add_desc">滑动歌曲即可加入待播列表</string>
     <string name="swipe_song_to_remove_desc">滑动歌曲即可从待播列表中移除</string>
     <string name="show_liked_playlist_desc">在音乐库中显示“喜欢的歌曲”自动歌单</string>
@@ -898,14 +844,6 @@
     <string name="fewer_genres">收起流派</string>
     <string name="lyrics_sources">来源</string>
     <string name="home_for_you">为你推荐</string>
-    <string name="japanese_dict_title">日语读音词典</string>
-    <string name="japanese_dict_needed">下载后可用罗马音显示日语歌词（%1$d MB，仅需一次）</string>
-    <string name="japanese_dict_installed">已下载，日语歌词可以用罗马音显示</string>
-    <string name="japanese_dict_downloading">正在下载… %1$d%%</string>
-    <string name="japanese_dict_failed">下载未完成。请检查网络连接后重试</string>
-    <string name="japanese_dict_prompt">用罗马音显示日语歌词？这将一次性下载 %1$d MB。</string>
-    <string name="japanese_dict_download">下载</string>
-    <string name="japanese_dict_not_now">以后再说</string>
     <string name="lastfm_own_key">你的 Last.fm API 密钥</string>
     <string name="lastfm_own_key_set">已添加</string>
     <string name="lastfm_own_key_missing">登录前需要设置</string>
@@ -933,18 +871,6 @@
     <string name="blocked_artists_empty">没有已屏蔽的音乐人。在音乐人或歌曲的菜单中选择“屏蔽”即可屏蔽。</string>
     <string name="about_open_source">基于 GPL-3.0 的免费开源软件</string>
     <string name="local_music_reason">原因：%1$s</string>
-    <string name="sync_lyrics_title">同步歌词</string>
-    <string name="sync_lyrics_menu_desc">随歌曲播放点按，为每一行设定时间</string>
-    <string name="sync_lyrics_hint">在每一行开始时点按</string>
-    <string name="sync_lyrics_tap">点按</string>
-    <string name="sync_lyrics_restart">重新开始</string>
-    <string name="sync_lyrics_progress">%1$d / %2$d 行</string>
-    <string name="sync_lyrics_done">每一行都已设定时间。保存即可保留。</string>
-    <string name="sync_lyrics_saved">歌词已同步</string>
-    <string name="sync_lyrics_other_song">播放这首歌才能同步它的歌词</string>
-    <string name="sync_lyrics_leave">不保存就离开？</string>
-    <string name="sync_lyrics_leave_desc">你点按的时间将会丢失。</string>
-    <string name="sync_lyrics_leave_confirm">离开</string>
     <string name="queue_selection">已选歌曲</string>
     <string name="offline_mix">已保存在本机</string>
     <string name="offline_mix_empty">没有网络连接，本机也还没有保存歌曲。下载歌曲即可离线收听。</string>
@@ -1061,8 +987,6 @@
     <string name="whats_new_recognition_wave_desc">会显示正在聆听和搜索，找不到歌曲时还会给出提示。</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">下载</annotation>歌曲，离线播放</string>
     <string name="whats_new_core_downloads_desc">点按歌曲、专辑或播放列表上的箭头，没有网络也能播放。</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">同步歌词</annotation>逐字点亮</string>
-    <string name="whats_new_core_lyrics_desc">支持翻译和罗马化，歌词来源由你选择。</string>
     <string name="whats_new_core_player_designs_title"><annotation type="accent">六种播放器样式</annotation>任你选</string>
     <string name="whats_new_core_player_designs_desc">经典、圆环、全幅封面、唱片、磁带和收音机，颜色随歌曲变化。</string>
     <string name="whats_new_core_equalizer_title">带预设的<annotation type="accent">十段均衡器</annotation></string>
@@ -1074,7 +998,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">你自己的音乐</annotation>与在线音乐一起播放</string>
     <string name="whats_new_core_local_music_desc">手机上的音乐文件共用同一个媒体库、待播列表和播放器。</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">外观与体验</annotation>重塑应用风格</string>
-    <string name="whats_new_core_look_and_feel_desc">主题、播放器、迷你播放器、歌词和首页，调整时可实时预览。</string>
     <string name="player_design_radio">收音机</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">复古收音机</annotation>为你播放歌曲</string>
     <string name="whats_new_radio_player_desc">全新播放器样式：封面嵌在窗口里，调频指针随歌曲移动，一个旋钮用来播放和暂停，另一个用来调节音量。</string>

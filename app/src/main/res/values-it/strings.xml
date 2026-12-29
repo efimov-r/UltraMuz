@@ -83,7 +83,6 @@
     <string name="file_size">Dimensioni</string>
     <string name="unknown">Sconosciuto</string>
     <string name="copied">Copiato negli appunti</string>
-    <string name="search_lyrics">Cerca testo</string>
     <string name="edit_song">Modifica brano</string>
     <string name="song_title">Titolo del brano</string>
     <string name="song_artists">Artisti del brano</string>
@@ -149,10 +148,6 @@
     <string name="enable_dynamic_theme">Abilita il tema dinamico</string>
     <string name="pure_black">Nero</string>
     <string name="default_open_tab">Scheda principale predefinita</string>
-    <string name="lyrics_text_position">Posizione del testo dei brani</string>
-    <string name="left">Sinistra</string>
-    <string name="center">Centro</string>
-    <string name="right">Destra</string>
     <string name="content">Contenuti</string>
     <string name="login">Accesso</string>
     <string name="content_language">Lingua predefinita dei contenuti</string>

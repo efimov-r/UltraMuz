@@ -75,8 +75,6 @@ import androidx.compose.ui.unit.sp
 import com.blazify.music.R
 import androidx.compose.ui.graphics.lerp
 import com.blazify.music.ui.screens.settings.DarkMode
-import com.blazify.music.ui.screens.settings.LyricsPosition
-import com.blazify.music.ui.screens.settings.LyricsSampleInterior
 import com.blazify.music.ui.screens.settings.ThemePhoneFrame
 import com.blazify.music.ui.screens.settings.SmallMockWidth
 import com.blazify.music.ui.screens.settings.ThemePhoneMock
@@ -111,8 +109,8 @@ fun OnboardingScreen(onFinish: () -> Unit) {
     val pages = remember {
         listOf(
             OnboardPage(R.string.onboard_1_title, R.string.onboard_1_body, R.drawable.play, OnboardScreen.HOME, OnboardScreen.LYRICS),
-            OnboardPage(R.string.onboard_2_title, R.string.onboard_2_body, R.drawable.lyrics, OnboardScreen.LYRICS, OnboardScreen.HOME),
-            OnboardPage(R.string.onboard_4_title, R.string.onboard_4_body, R.drawable.gradient, OnboardScreen.THEME, OnboardScreen.LYRICS),
+            OnboardPage(R.string.onboard_lyrics_title, R.string.onboard_lyrics_body, R.drawable.lyrics, OnboardScreen.LYRICS, OnboardScreen.HOME),
+            OnboardPage(R.string.onboard_4_title, R.string.onboard_look_body, R.drawable.gradient, OnboardScreen.THEME, OnboardScreen.LYRICS),
         )
     }
     val pagerState = rememberPagerState(pageCount = { pages.size })
@@ -361,9 +359,9 @@ private fun OnboardWords(page: OnboardPage) {
 }
 
 /**
- * Picks the mock shown inside a phone frame. HOME and LYRICS reuse the same
- * previews the Look & Feel hub renders; THEME is drawn after the real
- * Look & Feel screen, card for card.
+ * Picks the mock shown inside a phone frame. HOME reuses the preview the
+ * Look & Feel hub renders; LYRICS and THEME are drawn after the real lyrics
+ * window and the real Look & Feel screen.
  */
 @Composable
 private fun OnboardInterior(screen: OnboardScreen) {
@@ -374,14 +372,60 @@ private fun OnboardInterior(screen: OnboardScreen) {
     when (screen) {
         OnboardScreen.HOME ->
             ThemePhonePreview(darkMode = DarkMode.ON, pureBlack = pureBlack, themeColor = accent)
-        OnboardScreen.LYRICS ->
-            LyricsSampleInterior(
-                darkMode = DarkMode.ON,
-                pureBlack = pureBlack,
-                themeColor = accent,
-                position = LyricsPosition.CENTER,
-            )
+        OnboardScreen.LYRICS -> LyricsSampleInterior(accent, pureBlack)
         OnboardScreen.THEME -> LookAndFeelSampleInterior(accent, pureBlack)
+    }
+}
+
+/** Words of our own, so the page quotes nobody's song. */
+private val SampleVerses =
+    listOf(
+        "City lights are fading slow\nI can hear the river call\nHold the moment, let it glow\nEvery echo finds its home",
+        "Paper boats along the shore\nCarry what we couldn't say\nLeave a lantern at the door\nI will find you on the way",
+        "City lights are fading slow\nMorning paints the river gold\nHold the moment, let it go\nEvery echo finds its home",
+    )
+
+/** The lyrics window: its header, the source button and the words as plain text. */
+@Composable
+private fun LyricsSampleInterior(accent: Color, pureBlack: Boolean) {
+    BlazifyTheme(darkTheme = true, pureBlack = pureBlack, themeColor = accent) {
+        val cs = MaterialTheme.colorScheme
+        Column(modifier = Modifier.fillMaxSize().background(cs.surface).padding(horizontal = 10.dp, vertical = 10.dp)) {
+            // Header: close · title and artist · translate · copy.
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.fillMaxWidth().padding(top = 12.dp),
+            ) {
+                Icon(painterResource(R.drawable.close), null, tint = cs.onSurface, modifier = Modifier.size(10.dp))
+                Spacer(Modifier.width(7.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("River Lights", color = cs.onSurface, fontSize = 8.sp, lineHeight = 9.sp, maxLines = 1)
+                    Text("Paper Boats", color = cs.onSurfaceVariant, fontSize = 6.sp, lineHeight = 7.sp, maxLines = 1)
+                }
+                Icon(painterResource(R.drawable.translate), null, tint = cs.onSurface, modifier = Modifier.size(10.dp))
+                Spacer(Modifier.width(9.dp))
+                Icon(painterResource(R.drawable.content_copy), null, tint = cs.onSurface, modifier = Modifier.size(10.dp))
+            }
+            Spacer(Modifier.height(9.dp))
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .clip(CircleShape)
+                    .background(cs.primaryContainer)
+                    .padding(horizontal = 7.dp, vertical = 4.dp),
+            ) {
+                Icon(painterResource(R.drawable.lyrics), null, tint = cs.onPrimaryContainer, modifier = Modifier.size(8.dp))
+                Spacer(Modifier.width(3.dp))
+                Text("LrcLib", color = cs.onPrimaryContainer, fontSize = 6.5.sp, lineHeight = 7.5.sp)
+                Icon(painterResource(R.drawable.expand_more), null, tint = cs.onPrimaryContainer, modifier = Modifier.size(8.dp))
+            }
+            Spacer(Modifier.height(11.dp))
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                SampleVerses.forEach { verse ->
+                    Text(verse, color = cs.onSurface, fontSize = 8.sp, lineHeight = 12.sp)
+                }
+            }
+        }
     }
 }
 
@@ -391,7 +435,7 @@ private val HubPreviewHeight = 425.dp
 
 /**
  * The Look & Feel hub as it really is: the live phone preview on top, the
- * Theme / Player / Mini-player / Lyrics tabs, and the Theme tab's mode circles
+ * Theme / Player / Mini-player / Home tabs, and the Theme tab's mode circles
  * and colour palette underneath.
  */
 @Composable
@@ -439,7 +483,7 @@ private fun LookAndFeelSampleInterior(accent: Color, pureBlack: Boolean) {
                     modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState(), enabled = false),
                     horizontalArrangement = Arrangement.spacedBy(4.dp),
                 ) {
-                    listOf(R.string.theme, R.string.player, R.string.mini_player, R.string.lyrics).forEachIndexed { i, label ->
+                    listOf(R.string.theme, R.string.player, R.string.mini_player, R.string.home).forEachIndexed { i, label ->
                         val active = i == 0
                         Box(
                             modifier = Modifier

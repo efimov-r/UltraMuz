@@ -100,7 +100,6 @@
     <string name="song_title">Título de la canción</string>
     <string name="save">Guardar</string>
     <string name="edit_playlist">Editar lista de reproducción</string>
-    <string name="search_lyrics">Buscar letra</string>
     <string name="edit_song">Editar canción</string>
     <string name="artist_name">Nombre del artista</string>
     <string name="duplicates">Duplicados</string>
@@ -164,10 +163,6 @@
     <string name="enable_dynamic_theme">Activar tema dinámico</string>
     <string name="pure_black">Negro puro</string>
     <string name="player">Reproductor</string>
-    <string name="lyrics_text_position">Posición del texto de la letra</string>
-    <string name="left">Izquierda</string>
-    <string name="center">Centro</string>
-    <string name="right">Derecha</string>
     <string name="player_slider_style">Estilo del control deslizante del reproductor</string>
     <string name="misc">Varios</string>
     <string name="default_open_tab">Pestaña predeterminada abierta</string>

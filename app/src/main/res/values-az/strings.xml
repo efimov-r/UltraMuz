@@ -91,7 +91,6 @@
     <string name="file_size">Fayl ölçüsü</string>
     <string name="unknown">Naməlum</string>
     <string name="copied">Mübadilə buferinə kopyalandı</string>
-    <string name="search_lyrics">Mahnı sözlərini axtar</string>
     <string name="edit_song">Mahnını redaktə et</string>
     <string name="song_title">Mahnının adı</string>
     <string name="song_artists">Mahnının sənətçiləri</string>
@@ -130,10 +129,6 @@
     <string name="enable_dynamic_theme">Dinamik temanı aktiv et</string>
     <string name="pure_black">Tam qara</string>
     <string name="player">Pleyer</string>
-    <string name="lyrics_text_position">Mahnı sözlərinin mövqeyi</string>
-    <string name="left">Sol</string>
-    <string name="center">Mərkəz</string>
-    <string name="right">Sağ</string>
     <string name="player_slider_style">Pleyer sürgüsünün üslubu</string>
     <string name="squiggly">Qıvrım</string>
     <string name="misc">Digər</string>

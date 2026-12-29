@@ -14,12 +14,7 @@
     <string name="sync_playlist">Сінхранізаваць плей-ліст</string>
     <string name="sync_disabled">Сінхранізацыя адключана</string>
     <string name="allows_for_sync_witch_youtube">Заўвага: Гэта дазволіць сінхранізацыю з YouTube Music. Гэта НЕЛЬГА змяніць пазней.</string>
-    <string name="generating_image">Генерацыя відарыса</string>
-    <string name="please_wait">Пачакайце, калі ласка</string>
     <string name="cancel">Скасаваць</string>
-    <string name="share_lyrics">Падзяліцца тэкстам песні</string>
-    <string name="share_as_text">Абагуліць як тэкст</string>
-    <string name="share_as_image">Абагуліць як відарыс</string>
     <string name="cd_dark_mode">Цёмны рэжым</string>
     <string name="cd_system_mode">Сістэмны рэжым</string>
     <string name="palette_green">Зялёны</string>
@@ -40,7 +35,6 @@
     <string name="remote_history">Дістанцыйны</string>
     <string name="uploaded_playlist">Загружаны</string>
     <string name="filter_uploaded">Загружаны</string>
-    <string name="max_selection_limit">Максімальны ліміт выбара</string>
     <string name="show_more">Паказаць больш</string>
     <string name="show_less">Паказаць менш</string>
     <string name="show_artist_subscriber_count">Паказаць колькасць падпісчыкаў</string>

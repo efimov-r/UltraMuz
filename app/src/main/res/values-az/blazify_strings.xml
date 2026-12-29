@@ -18,18 +18,7 @@
     <string name="sync_playlist">Pleylisti sinxronizasiya et</string>
     <string name="sync_disabled">Sinxronizasiya qeyri-aktivdir</string>
     <string name="allows_for_sync_witch_youtube">Qeyd: Bu, YouTube Music ilə sinxronizasiya etməyə imkan verir. Bu sonradan dəyişdirilə bilməz.</string>
-    <string name="generating_image">Şəkil yaradılır…</string>
-    <string name="please_wait">Zəhmət olmasa gözləyin</string>
     <string name="cancel">Ləğv et</string>
-    <string name="share_lyrics">Mahnı sözlərini paylaş</string>
-    <string name="share_as_text">Mətn kimi paylaş</string>
-    <string name="share_as_image">Şəkil kimi paylaş</string>
-    <string name="max_selection_limit">Maksimum seçim limitinə çatıldı</string>
-    <string name="share_selected">Seçilmişləri paylaş</string>
-    <string name="customize_colors">Rəngləri fərdiləşdirin</string>
-    <string name="text_color">Mətnin rəngi</string>
-    <string name="secondary_text_color">İkinci dərəcəli mətn rəngi</string>
-    <string name="background_color">Fon rəngi</string>
     <string name="remove_from_cache">Keşdən sil</string>
     <string name="copy_link">Linki kopyala</string>
     <string name="select">Hamısın seç</string>
@@ -79,18 +68,14 @@
     <string name="enable_swipe_thumbnail">Sürtüşdürmək ilə mahnini deyişməyi yandır</string>
     <string name="swipe_song_to_add">Mahnını sola sürüşdürərək sıraya əlavə elə, vəya sıradakı mahnı olaraq oynamağ üçün sağa</string>
     <string name="swipe_song_to_remove">Sürüşdürərək mahnını pleylistdən sil</string>
-    <string name="lyrics_click_change">Lirikləri bir klikde dəyişdir</string>
-    <string name="lyrics_glow_effect">Parıldayan lirik effektin yandır</string>
     <string name="enable_lrclib_desc">Icma tərəfindən sinxron liriklər databazası</string>
     <string name="enable_kugou_desc">Populyar çinli mahnı platforması, KuGou-dan liriklər götürür</string>
     <string name="youtube_music_lyrics_note">QEYD: Başqa platformalarda liriklər tapılmasa avtomatik YouTube Music-dən götürür. Adətən belə götürülmüş liriklər avtomatik sinxron olmur.</string>
     <string name="enable_better_lyrics">Better Lyrics yandır</string>
-    <string name="enable_better_lyrics_desc">Karaoke üçün sinxron olunmuş liriklər</string>
     <string name="enable_lyricsplus">LyricsPlus yandır</string>
     <string name="enable_lyricsplus_desc">Bir neçə mövqedən alınmış liriklər</string>
     <string name="lyrics_provider_selection">Provayder seçimi</string>
     <string name="lyrics_provider_selection_desc">Hansı lirik provayderin seçilmiş olduğunu dəyiş</string>
-    <string name="auto_scroll">Tezdən sinxronlaşdır</string>
     <string name="slim">Incə</string>
     <string name="slim_navbar">Incə alt naviqasiya paneli</string>
     <string name="auto_playlists">Avtomatik playlistlər</string>
@@ -121,19 +106,6 @@
     <string name="seek_amount">Keçid addımı</string>
     <string name="seek_amount_description">Üzlüyə iki dəfə toxunduqda və ya plastinkanı fırlatdıqda nə qədər irəli keçir: %1$d saniyə</string>
     <string name="seek_amount_seconds">%1$d saniyə</string>
-    <string name="player_background_solid">Tək rəng</string>
-    <string name="lyrics_from_provider">Mahnı sözləri: %s</string>
-    <string name="hide_status_bar_fullscreen">Tam ekranda status panelini gizlət</string>
-    <string name="hide_status_bar_fullscreen_desc">Mahnı sözləri tam ekran rejimində olanda status panelini gizlət</string>
-    <string name="show_interval_indicator">Fasilə göstəricisini göstər</string>
-    <string name="show_interval_indicator_desc">Uzun instrumental fasilələrdə irəliləmə zolağı göstərir</string>
-    <string name="respect_agent_positioning">İfaçı mövqeyinə uyğunlaş</string>
-    <string name="respect_agent_positioning_desc">Mahnı sözlərini ifaçının roluna görə düz (məs. arxa vokal)</string>
-    <string name="lyrics_animation_style">Mahnı sözlərinin animasiya üslubu</string>
-    <string name="lyrics_animation_fade">Solma</string>
-    <string name="lyrics_animation_karaoke">Karaoke</string>
-    <string name="lyrics_text_size">Mahnı sözlərinin ölçüsü</string>
-    <string name="lyrics_line_spacing">Sətirlərarası məsafə</string>
     <string name="enable_paxsenix">Paxsenix-i aktiv et</string>
     <string name="enable_paxsenix_desc">Paxsenix API-dən yüksək keyfiyyətli sinxron mahnı sözləri</string>
     <string name="slider_style_capsule">Kapsul</string>
@@ -361,15 +333,7 @@
     <string name="crossfade_duration">Keçid effektinin müddəti</string>
     <string name="crossfade_gapless">Fasiləsiz albomlarda söndür</string>
     <string name="crossfade_gapless_desc">Fasiləsiz oxunmaq üçün hazırlanmış albomlarda keçid effektini tətbiq etmə</string>
-    <string name="lyrics_romanize_title">Latın hərflərinə çevirmə</string>
-    <string name="line_by_line_option_title">Dili sətir-sətir müəyyən et</string>
-    <string name="romanize_current_track">Cari mahnını latınlaşdır</string>
-    <string name="lyrics_offset">Mahnı sözlərinin sürüşməsi</string>
-    <string name="lyrics_search_google">Google</string>
-    <string name="lyrics_find_all_sources">Bütün mənbələrdə axtar</string>
     <string name="lyrics_sources">Mənbələr</string>
-    <string name="lyrics_choose_source">Mahnı sözlərini seç</string>
-    <string name="lyrics_choose_source_desc">Bu mahnı üçün mənbə və ya dil seçin</string>
     <string name="home_greeting_morning">Sabahınız\nxeyir 🌅</string>
     <string name="home_greeting_afternoon">Gününüz\nxeyir ☀️</string>
     <string name="home_greeting_evening">Axşamınız\nxeyir 🌆</string>
@@ -407,7 +371,6 @@
     <string name="varispeed_description">Səs tonunu oxutma sürətinə bağlayır, nəticədə lent kimi sürətlənmə və yavaşlama effekti yaranır</string>
     <string name="audio_track_playback_params">Aparat audio emalından istifadə et</string>
     <string name="audio_track_playback_params_description">Sürət/ton dəyişiklikləri üçün proqram emalı əvəzinə Android-in AudioTrack-indən istifadə et. Ekstremal ton dəyərlərində daha etibarlıdır</string>
-    <string name="lyrics_romanize_as_main">Latınlaşdırılmış sözləri əsas kimi göstər</string>
     <string name="integrations">İnteqrasiyalar</string>
     <string name="username">İstifadəçi adı</string>
     <string name="password">Parol</string>
@@ -417,14 +380,6 @@
     <string name="last_fm_send_likes">Sevimliləri sinxronlaşdır</string>
     <string name="last_fm_send_likes_description">Blazify-da mahnını bəyəndikdə və ya bəyənməni geri götürdükdə Last.fm-də də sevimlilərə əlavə et və ya çıxar</string>
     <string name="logging_in">Daxil olunur…</string>
-    <string name="japanese_dict_title">Yapon oxunuş lüğəti</string>
-    <string name="japanese_dict_needed">Yapon mahnı sözlərini latın hərfləri ilə göstərmək üçün yükləyin (%1$d MB, bir dəfə)</string>
-    <string name="japanese_dict_installed">Yükləndi. Yapon mahnı sözləri latın hərfləri ilə göstərilə bilər</string>
-    <string name="japanese_dict_downloading">Yüklənir… %1$d%%</string>
-    <string name="japanese_dict_failed">Yükləmə başa çatmadı. Bağlantını yoxlayıb yenidən cəhd edin</string>
-    <string name="japanese_dict_prompt">Yapon mahnı sözləri latın hərfləri ilə göstərilsin? Bu, bir dəfə %1$d MB yükləyir.</string>
-    <string name="japanese_dict_download">Yüklə</string>
-    <string name="japanese_dict_not_now">İndi yox</string>
     <string name="lastfm_own_key">Last.fm API açarınız</string>
     <string name="lastfm_own_key_set">Əlavə edilib</string>
     <string name="lastfm_own_key_missing">Daxil olmazdan əvvəl lazımdır</string>
@@ -554,25 +509,16 @@
     <string name="together_paste">Yapışdır</string>
     <string name="unblock">Blokdan çıxar</string>
     <string name="ai_lyrics_translation">Mahnı sözlərinin süni intellektlə tərcüməsi</string>
-    <string name="ai_translating_lyrics">Mahnı sözləri tərcümə olunur…</string>
-    <string name="ai_lyrics_translated">Mahnı sözləri tərcümə olundu</string>
     <string name="ai_provider">Provayder</string>
     <string name="ai_base_url">Əsas URL</string>
     <string name="ai_api_key">API açarı</string>
     <string name="ai_model">Model</string>
     <string name="ai_translation_mode">Tərcümə rejimi</string>
-    <string name="ai_target_language">Hədəf dil</string>
     <string name="ai_setup_guide">API məlumatları</string>
     <string name="ai_translation_literal">Tərcümə</string>
     <string name="ai_translation_literal_desc">Mənanı hədəf dilə tərcümə edir</string>
     <string name="ai_translation_transcribed">Transkripsiya</string>
     <string name="ai_translation_transcribed_desc">Tələffüzü hədəf əlifbaya çevirir</string>
-    <string name="ai_api_key_required">API açarı tələb olunur</string>
-    <string name="ai_error_api_key_required">API açarı tələb olunur</string>
-    <string name="ai_error_no_lyrics">Tərcümə ediləcək mahnı sözləri yoxdur</string>
-    <string name="ai_error_lyrics_empty">Mahnı sözləri boşdur</string>
-    <string name="ai_error_language_required">Hədəf dil tələb olunur</string>
-    <string name="ai_error_unknown">Naməlum xəta baş verdi</string>
     <string name="ai_error_translation_failed">Tərcümə alınmadı</string>
     <string name="ai_provider_help">API açarlarını əldə edin</string>
     <string name="ai_provider_openrouter_help">Pulsuz və ödənişli modellər üçün https://openrouter.ai saytına keçin</string>
@@ -818,8 +764,6 @@
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Dil</string>
     <string name="app_language_desc">Tətbiqin interfeys dilini sistem ayarlarında seçin</string>
-    <string name="romanize_select_all">Hamısını seç</string>
-    <string name="romanize_languages_title">Latınlaşdırılacaq dillər</string>
     <string name="report_problem">Problem bildir</string>
     <string name="hint_report_problem">Nəsə işləmir? Mənə deyin</string>
     <string name="report_problem_body">Heç nə yazmağınız lazım deyil. Hesabatda versiyanız və telefonunuz, səsin hazırkı ayarları və tətbiqin son jurnalı var, belə ki, problemi yalnız ondan tapmaq olar. Linklər və hesablar daxil edilmir və siz göndərməsəniz, heç nə göndərilmir.</string>
@@ -868,10 +812,7 @@
     <string name="onboard_start">Dinləməyə başla</string>
     <string name="onboard_1_title">Bütün musiqi, heç bir qarışıqlıq olmadan</string>
     <string name="onboard_1_body">Milyonlarla mahnı, albom və sənətçini axtarın, dinləyin və oflayn dinləmək üçün saxlayın. Özünün heç bir reklamı yoxdur.</string>
-    <string name="onboard_2_title">Ayaq uyduran mahnı sözləri</string>
-    <string name="onboard_2_body">Bir neçə mənbədən söz-söz sinxronlaşdırılmış mahnı sözləri, istənilən dildə birlikdə oxumaq istəyəndə tərcümə və latınlaşdırma ilə.</string>
     <string name="onboard_4_title">Özünüzə uyğunlaşdırın</string>
-    <string name="onboard_4_body">Rənglər albom üzlüyünə uyğunlaşır, pleyeri, mini pleyeri, mahnı sözlərini və naviqasiyanı canlı önizləmə ilə yenidən tərtib edə bilərsiniz.</string>
     <string name="nav_bar_style">Naviqasiya panelinin üslubu</string>
     <string name="nav_style_pill">Həb (Material)</string>
     <string name="nav_style_gradient">Qradiyent kapsul</string>
@@ -882,8 +823,6 @@
     <string name="show_home_search_bar">Ana səhifədə axtarış panelini göstər</string>
     <string name="show_home_search_bar_desc">Axtarış bölməsindən yenə də axtara bilərsiniz</string>
     <string name="lyrics_sources_group">Mənbələr və tərcümə</string>
-    <string name="lyrics_display_group">Görünüş</string>
-    <string name="hint_lyrics_home">Mənbələr, sinxronizasiya, tərcümə, görünüş</string>
     <string name="hint_player">Keyfiyyət, keçid effekti, yuxu taymeri, növbə</string>
     <string name="hint_content">Region, açıq-saçıq məzmun, video mahnılar</string>
     <string name="hint_lyrics">Mahnı sözü mənbələri və avtomatik tərcümə</string>
@@ -911,7 +850,6 @@
     <string name="mini_player_design_floating">Üzən</string>
     <string name="enable_dynamic_theme_desc">Tətbiqi oxunan mahnının albom üzlüyünə görə rənglə</string>
     <string name="enable_swipe_thumbnail_desc">Mahnını dəyişmək üçün mini pleyerin üzlüyünü sürüşdürün</string>
-    <string name="lyrics_click_change_desc">O ana keçmək üçün mahnı sözü sətrinə toxunun</string>
     <string name="swipe_song_to_add_desc">Növbəyə əlavə etmək üçün mahnını sürüşdürün</string>
     <string name="swipe_song_to_remove_desc">Növbədən silmək üçün mahnını sürüşdürün</string>
     <string name="show_liked_playlist_desc">Kitabxananızda Bəyənilən mahnılar avtomatik pleylistini göstər</string>
@@ -925,18 +863,6 @@
     <string name="clear_all">Təmizlə</string>
     <string name="beta_updates">Beta yeniləmələri al</string>
     <string name="beta_updates_desc">Yeni versiyaları hamıdan əvvəl sınayın. Betalarda xəta ola bilər; növbəti stabil yeniləməni gözləmək üçün bunu söndürün.</string>
-    <string name="sync_lyrics_title">Mahnı sözlərini sinxronlaşdır</string>
-    <string name="sync_lyrics_menu_desc">Hər sətrin vaxtını təyin etmək üçün mahnı oxunduqca toxunun</string>
-    <string name="sync_lyrics_hint">Hər sətir başlayanda toxunun</string>
-    <string name="sync_lyrics_tap">Toxun</string>
-    <string name="sync_lyrics_restart">Yenidən başla</string>
-    <string name="sync_lyrics_progress">%2$d sətirdən %1$d</string>
-    <string name="sync_lyrics_done">Hər sətrin vaxtı var. Saxlamaq üçün Saxla düyməsini basın.</string>
-    <string name="sync_lyrics_saved">Mahnı sözləri sinxronlaşdırıldı</string>
-    <string name="sync_lyrics_other_song">Sözlərini sinxronlaşdırmaq üçün bu mahnını oxudun</string>
-    <string name="sync_lyrics_leave">Saxlamadan çıxılsın?</string>
-    <string name="sync_lyrics_leave_desc">Toxunduğunuz vaxtlar itəcək.</string>
-    <string name="sync_lyrics_leave_confirm">Çıx</string>
     <string name="queue_selection">Seçilmiş mahnılar</string>
     <string name="offline_mix">Bu telefonda saxlananlar</string>
     <string name="offline_mix_empty">Bağlantı yoxdur və bu telefonda hələ saxlanmış mahnı yoxdur. Oflayn dinləmək üçün mahnıları yükləyin.</string>
@@ -1044,8 +970,6 @@
     <string name="whats_new_recognition_wave_desc">Nə vaxt dinlədiyini və axtardığını göstərir, mahnı tapılmayanda isə məsləhətlər verir.</string>
     <string name="whats_new_core_downloads_title">Oflayn dinləmək üçün mahnıları <annotation type="accent">yükləyin</annotation></string>
     <string name="whats_new_core_downloads_desc">Mahnı, albom və ya pleylistdəki oxa toxunun, bağlantı olmadan oxunacaq.</string>
-    <string name="whats_new_core_lyrics_title"><annotation type="accent">Sinxron mahnı sözləri</annotation> söz-söz işıqlanır</string>
-    <string name="whats_new_core_lyrics_desc">Seçdiyiniz mənbələrdən, tərcümə və latınlaşdırma ilə.</string>
     <string name="whats_new_core_equalizer_title">Hazır ayarlı <annotation type="accent">10 zolaqlı ekvalayzer</annotation></string>
     <string name="whats_new_core_equalizer_desc">Hər zolağı sürükləyin, hazır ayar seçin və ya qulaqlığınız üçün AutoEQ profili idxal edin.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Yuxu taymeri</annotation> musiqini sizin yerinizə dayandırır</string>
@@ -1055,7 +979,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Öz musiqiniz</annotation> yayımla yanaşı oxunur</string>
     <string name="whats_new_core_local_music_desc">Telefonunuzdakı musiqi faylları eyni kitabxana, növbə və pleyerdən istifadə edir.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Görünüş və hiss</annotation> tətbiqin üslubunu dəyişir</string>
-    <string name="whats_new_core_look_and_feel_desc">Tema, pleyer, mini pleyer, mahnı sözləri və Ana səhifə, canlı önizləmə ilə.</string>
     <string name="whats_new_import_title">Pleylistləri <annotation type="accent">istənilən tətbiqdən</annotation> gətirin</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer və ya Gaana linkini yapışdırın. Blazify tətbiqi tanıyır və hər mahnını tapır.</string>
     <string name="wrapped_msg_1_tease">Ümid edirəm, məyus olmamısınız...</string>

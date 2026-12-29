@@ -64,7 +64,6 @@ import com.blazify.music.ui.screens.settings.PlayerSettings
 import com.blazify.music.ui.screens.settings.PrivacySettings
 import com.blazify.music.ui.screens.settings.BlockedArtistsSettings
 import com.blazify.music.ui.screens.settings.HiddenSongsSettings
-import com.blazify.music.ui.screens.settings.RomanizationSettings
 import com.blazify.music.ui.screens.settings.SettingsScreen
 import com.blazify.music.ui.screens.settings.StorageSettings
 import com.blazify.music.ui.component.PlaylistImportDialog
@@ -470,10 +469,6 @@ fun NavGraphBuilder.navigationBuilder(
 
     composable("settings/content") {
         ContentSettings(navController)
-    }
-
-    composable("settings/content/romanization") {
-        RomanizationSettings(navController)
     }
 
     composable("settings/content/hidden_songs") {

@@ -193,4 +193,14 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 - Обе папки оставить удалёнными. Автор меняет `fastlane/` почти в каждом релизе: правки прежних файлов дают конфликт, а новые (`changelogs/<versionCode>.txt`, картинки) приходят без него. После слияния проверить, что папок нет.
 - В `app/build.gradle.kts` не возвращать `create("izzy")`, в `Updater.kt` — пропуск файлов `-izzy`.
 
+Прежний экран текста песни удалён 2026-12-29 ([decisions.md](decisions.md)):
+
+- Оставить удалёнными `ExperimentalLyrics.kt`, `Lyrics.kt`, `LyricsLine.kt`, `LyricsCommon.kt`, `LyricsImageCard.kt`, `LyricsBackgroundStyle.kt`, `LyricsMenu.kt`, `SyncLyricsDialog.kt`, `ShowOffsetDialog.kt`, `LyricsViewModel.kt`, `ComposeToImage.kt`, `LyricsSync.kt`, `JapaneseDictionary.kt`, `RomanizationSettings.kt`, `LyricsDemo.kt` и их тесты.
+- Источники текстов (`*LyricsProvider.kt`, `LyricsHelper.kt`, `betterlyrics/`, `kugou/`, `lrclib/`, `paxsenix/`) и разбор в `LyricsUtils.kt` — наши правки их не касались или касались только удалением: исправления автора брать. Из `LyricsUtils.kt` не возвращать романизацию и `findActiveLineIndices()`.
+- `LyricsComponents.kt`, `LyricsTranslationHelper.kt` и `LyricsMenuViewModel.kt` у нас переписаны: брать только правки поиска и перевода, вручную.
+- В `LyricsHelper.kt` наше — `saveLyrics()`, `hasSavedLyrics()` и `database` в конструкторе: ими пользуются `MusicService` и `DownloadUtil` вместо своих копий сохранения. Там же чистка старых текстов, её запросы в `DatabaseDao.kt` — `markLyricsUsed()` и `deleteOldLyrics()`.
+- В `Player.kt` не возвращать `showInlineLyrics`, `isFullScreen`, `InlineLyricsView` и `FetchMissingLyrics`: текст открывает `lyricsSong`, а ищет его `MusicService`. В `MusicService.kt` не возвращать `sponsorSkippedMs`.
+- Не возвращать `kuromoji` и `tinypinyin` в `libs.versions.toml`, `app/build.gradle.kts` и `proguard-rules.pro`.
+- В `MainActivity.kt` `BottomSheetPlayer` вызывается один раз, а не в двух ветках, как у автора: иначе текст и очередь закрываются при повороте ([gotchas.md](gotchas.md)). Правки автора в обеих ветках переносить в этот один вызов.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

@@ -81,7 +81,6 @@
     <string name="file_size">파일 크기</string>
     <string name="unknown">알 수 없음</string>
     <string name="copied">클립보드에 복사됨</string>
-    <string name="search_lyrics">가사 검색</string>
     <string name="edit_song">노래 편집</string>
     <string name="song_title">노래 제목</string>
     <string name="song_artists">노래 아티스트</string>
@@ -133,10 +132,6 @@
     <string name="enable_dynamic_theme">동적 테마 활성화</string>
     <string name="pure_black">퓨어 블랙</string>
     <string name="default_open_tab">시작 시 열리는 탭</string>
-    <string name="lyrics_text_position">가사 위치</string>
-    <string name="left">왼쪽</string>
-    <string name="center">중앙</string>
-    <string name="right">오른쪽</string>
     <string name="content">콘텐츠</string>
     <string name="login">로그인</string>
     <string name="content_language">기본 콘텐츠 언어</string>

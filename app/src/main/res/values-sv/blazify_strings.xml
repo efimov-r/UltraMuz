@@ -340,8 +340,6 @@
     <string name="update_open_downloads">Öppna Nedladdningar</string>
     <string name="update_no_download">Den här versionen har ingen nedladdningsbar fil bifogad.</string>
     <string name="update_up_to_date">Du har den senaste versionen</string>
-    <string name="audio_offload">Aktivera ljudavlastning</string>
-    <string name="audio_offload_description">Använder hårdvarans ljudavlastning för uppspelning. Att stänga av den kan öka batteriförbrukningen, men kan hjälpa om du har problem med uppspelning eller ljudbearbetning</string>
     <string name="speed">Uppspelningshastighet</string>
     <string name="varispeed">Aktivera varispeed</string>
     <string name="varispeed_description">Koppla tonhöjden till uppspelningshastigheten, för bandspelarlik uppsnabbning och nedsaktning</string>

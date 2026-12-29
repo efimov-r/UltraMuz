@@ -162,8 +162,6 @@
     <string name="shuffle_playlist_first_desc">Ao reproduzir aleatoriamente, reproduza primeiro todas as músicas da lista de reprodução/álbum original e, em seguida, conteúdo semelhante</string>
     <string name="show_wrapped_card">Mostrar cartão \"Wrapped\"</string>
     <string name="update_channel_name">Atualizações da aplicação</string>
-    <string name="audio_offload">Habilitar descarregamento</string>
-    <string name="audio_offload_description">Use o caminho de descarregamento de áudio para reprodução de áudio. Desativar essa opção pode aumentar o consumo de energia, mas pode ser útil se você tiver problemas com a reprodução de áudio ou pós-processamento</string>
     <string name="integrations">Integrações</string>
     <string name="username">Utilizador</string>
     <string name="password">Palavra-passe</string>

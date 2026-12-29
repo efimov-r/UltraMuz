@@ -108,8 +108,6 @@
     <string name="edit_playlist_cover_note_wait">După selectarea unei imagini, așteaptă un moment pentru ca noua coperta să apară la playlistul tău</string>
     <string name="choose_from_library">Alege din bibliotecă</string>
     <string name="remove_custom_image">Elimină imaginea personalizată</string>
-    <string name="audio_offload">Activează offload-ul audio</string>
-    <string name="audio_offload_description">Utilizează calea hardware a offload-ului audio pentru redare. Dezactivarea acestei setări poate crește utilizarea bateriei, dar poate fi de ajutor dacă întâmpini probleme cu redarea sau cu post procesarea audio</string>
     <string name="uploaded_playlist">Încărcate</string>
     <string name="filter_uploaded">Încărcate</string>
     <string name="show_uploaded_playlist">Arată playlistul Încărcate</string>

@@ -340,8 +340,6 @@
     <string name="update_open_downloads">Åpne Nedlastinger</string>
     <string name="update_no_download">Denne utgivelsen har ingen nedlastbar versjon vedlagt.</string>
     <string name="update_up_to_date">Du har nyeste versjon</string>
-    <string name="audio_offload">Slå på lydavlastning</string>
-    <string name="audio_offload_description">Bruker maskinvarens lydavlastning til avspilling. Å slå dette av kan øke batteribruken, men kan hjelpe hvis du har problemer med avspilling eller etterbehandling av lyd</string>
     <string name="speed">Avspillingshastighet</string>
     <string name="varispeed">Slå på varispeed</string>
     <string name="varispeed_description">Knytt tonehøyden til avspillingshastigheten, slik at du får kassettlignende effekter når farten økes eller senkes</string>

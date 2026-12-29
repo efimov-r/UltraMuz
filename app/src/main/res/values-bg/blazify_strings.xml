@@ -115,8 +115,6 @@
     <string name="update_available_title">Налична е актуализация</string>
     <string name="update_channel_name">Актуализации на приложения</string>
     <string name="update_channel_desc">Известия за нови версии на приложението</string>
-    <string name="audio_offload">Активиране на хардуерна аудио обработка</string>
-    <string name="audio_offload_description">Използва хардуерна аудио обработка за възпроизвеждане. Изключването на тази опция може да увеличи разхода на батерията, но може да помогне, ако срещате проблеми при възпроизвеждането или при последващата обработка на звука</string>
     <string name="integrations">Интеграции</string>
     <string name="username">Потребителско име</string>
     <string name="password">Парола</string>

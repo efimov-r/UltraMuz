@@ -394,9 +394,7 @@
     <string name="update_no_download">This release has no downloadable build attached.</string>
     <string name="update_up_to_date">You are on the latest version</string>
 
-    <!-- Offload -->
-    <string name="audio_offload">Enable audio offload</string>
-    <string name="audio_offload_description">Uses the hardware audio offload path for playback. Disabling this may increase battery usage, but can help if you experience issues with playback or audio post-processing</string>
+    <!-- Audio focus -->
     <string name="ignore_audio_focus">Ignore audio focus</string>
     <string name="ignore_audio_focus_description">Keep playing music without pausing or ducking during voice calls (such as Snapchat or Discord) or other apps</string>
 

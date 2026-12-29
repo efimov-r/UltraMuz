@@ -108,8 +108,6 @@
     <string name="edit_playlist_cover_note_wait">Dopo aver selezionato un\'immagine, si deve attendere un momento affinché compaia la nuova immagine della tua playlist</string>
     <string name="choose_from_library">Scegli dalla galleria</string>
     <string name="remove_custom_image">Rimuovi immagine personalizzata</string>
-    <string name="audio_offload">Abilita lo scaricamento audio</string>
-    <string name="audio_offload_description">Utilizza il percorso di offload audio hardware per la riproduzione. Disabilitare questa opzione potrebbe aumentare l\'utilizzo della batteria, ma può essere d\'aiuto in caso di problemi con la riproduzione o la post-elaborazione audio</string>
     <string name="filter_uploaded">Caricato</string>
     <string name="uploaded_playlist">Caricato</string>
     <string name="show_uploaded_playlist">Mostra la playlist dei brani caricati</string>

@@ -108,8 +108,6 @@
     <string name="edit_playlist_cover_note_wait">Después de seleccionar una imagen, espera un momento hasta que la nueva portada aparezca en la lista de reproducción</string>
     <string name="choose_from_library">Elegir desde la biblioteca</string>
     <string name="remove_custom_image">Eliminar imagen personalizada</string>
-    <string name="audio_offload">Habilitar descarga de audio (offload)</string>
-    <string name="audio_offload_description">Usa la ruta de descarga de audio (offload) del hardware para la reproducción. Desactivar esta opción podría aumentar el consumo de energía, pero puede ser útil si experimentas problemas con la reproducción o el posprocesado de audio</string>
     <string name="uploaded_playlist">Subidas</string>
     <string name="filter_uploaded">Subido</string>
     <string name="show_uploaded_playlist">Mostrar lista de reproducción «Subidas»</string>

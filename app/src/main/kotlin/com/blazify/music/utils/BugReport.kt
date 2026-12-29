@@ -141,7 +141,6 @@ object BugReport {
         val parts = mutableListOf<String>()
         if (p != null) {
             fun b(name: String) = p[booleanPreferencesKey(name)]
-            parts += "offload ${b("enableOffload") ?: false}"
             parts += "skip silence ${b("skipSilence") ?: false}"
             parts += "loudness normalisation ${b("audioNormalization") ?: "default"}"
             parts += "volume slider ${p[floatPreferencesKey("playerVolume")] ?: 1f}"
@@ -256,9 +255,8 @@ object BugReport {
         }
 
     /**
-     * What the sound path did: the format each song opened with (and whether it went to the
-     * hardware directly, "offload"), and every failure of the sound output. These are exactly
-     * the facts a "plays but I hear nothing" report needs.
+     * What the sound path did: the format each song opened with, and every failure of the sound
+     * output. These are exactly the facts a "plays but I hear nothing" report needs.
      */
     @UnstableApi
     object SoundListener : AnalyticsListener {
@@ -269,7 +267,7 @@ object BugReport {
             ProblemLog.note(
                 "Sound",
                 "output opened: encoding ${audioTrackConfig.encoding}, ${audioTrackConfig.sampleRate} Hz, " +
-                    "channels ${Integer.bitCount(audioTrackConfig.channelConfig)}, offload ${audioTrackConfig.offload}, " +
+                    "channels ${Integer.bitCount(audioTrackConfig.channelConfig)}, " +
                     "tunneling ${audioTrackConfig.tunneling}",
             )
         }

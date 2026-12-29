@@ -130,8 +130,6 @@
     <string name="update_available_title">Actualización disponible</string>
     <string name="update_channel_name">Actualizaciones de la app</string>
     <string name="update_channel_desc">Notificaciones de nuevas versiones</string>
-    <string name="audio_offload">Habilitar descarga de audio</string>
-    <string name="audio_offload_description">Usar la ruta de descarga de audio para la reproducción. Desactivar esto puede aumentar el consumo de batería, pero podría ser útil si estás experimentando problemas con la reproducción o posprocesado de audio</string>
     <string name="integrations">Integraciones</string>
     <string name="username">Nombre de usuario</string>
     <string name="password">Contraseña</string>

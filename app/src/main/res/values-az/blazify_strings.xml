@@ -340,8 +340,6 @@
     <string name="update_open_downloads">Yükləmələri aç</string>
     <string name="update_no_download">Bu buraxılışa yüklənə bilən fayl əlavə edilməyib.</string>
     <string name="update_up_to_date">Ən son versiyadan istifadə edirsiniz</string>
-    <string name="audio_offload">Audio offload-u aktiv et</string>
-    <string name="audio_offload_description">Oxutma üçün aparat audio offload yolundan istifadə edir. Bunu söndürmək batareya sərfini artıra bilər, amma oxutma və ya audio emalı ilə problem yaşayırsınızsa kömək edə bilər</string>
     <string name="speed">Oxutma sürəti</string>
     <string name="varispeed">Varispeed-i aktiv et</string>
     <string name="varispeed_description">Səs tonunu oxutma sürətinə bağlayır, nəticədə lent kimi sürətlənmə və yavaşlama effekti yaranır</string>

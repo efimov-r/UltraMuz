@@ -107,8 +107,6 @@
     <string name="remove_custom_image">Özel görseli kaldır</string>
     <string name="proxy_username">Proxy kullanıcı adı</string>
     <string name="proxy_password">Proxy şifresi</string>
-    <string name="audio_offload">Ses offload özelliğini etkinleştir</string>
-    <string name="audio_offload_description">Oynatma için donanım ses offload yolunu kullanır. Bunu devre dışı bırakmak pil kullanımını artırabilir ancak oynatma veya ses işleme sorunları yaşıyorsanız yardımcı olabilir</string>
     <string name="uploaded_playlist">Yüklenenler</string>
     <string name="filter_uploaded">Yüklenenler</string>
     <string name="show_uploaded_playlist">Yüklenenler listesini göster</string>

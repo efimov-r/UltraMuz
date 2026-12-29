@@ -331,8 +331,6 @@
     <string name="update_open_downloads">Downloads തുറക്കുക</string>
     <string name="update_no_download">ഈ റിലീസിനൊപ്പം ഡൗൺലോഡ് ചെയ്യാവുന്ന ബിൽഡ് ഇല്ല.</string>
     <string name="update_up_to_date">നിങ്ങൾ ഏറ്റവും പുതിയ പതിപ്പിലാണ്</string>
-    <string name="audio_offload">ഓഡിയോ ഓഫ്‌ലോഡ് ഓണാക്കുക</string>
-    <string name="audio_offload_description">പ്ലേബാക്കിനായി ഹാർഡ്‌വെയർ ഓഡിയോ ഓഫ്‌ലോഡ് ഉപയോഗിക്കുന്നു. ഇത് ഓഫാക്കിയാൽ ബാറ്ററി ഉപയോഗം കൂടിയേക്കാം, പക്ഷേ പ്ലേബാക്കിലോ ഓഡിയോ പോസ്റ്റ്-പ്രോസസ്സിംഗിലോ പ്രശ്നങ്ങളുണ്ടെങ്കിൽ സഹായിക്കും</string>
     <string name="speed">പ്ലേബാക്ക് വേഗത</string>
     <string name="varispeed">വേരിസ്പീഡ് ഓണാക്കുക</string>
     <string name="varispeed_description">പിച്ച് പ്ലേബാക്ക് വേഗതയുമായി ബന്ധിപ്പിക്കുക, ടേപ്പ് പോലെ വേഗം കൂട്ടുകയും കുറയ്ക്കുകയും ചെയ്യുന്ന ഇഫക്റ്റ് ലഭിക്കും</string>

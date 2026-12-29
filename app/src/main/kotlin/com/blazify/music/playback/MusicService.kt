@@ -110,7 +110,6 @@ import com.blazify.music.MainActivity
 import com.blazify.music.R
 import com.blazify.music.constants.AndroidAutoTargetPlaylistKey
 import com.blazify.music.constants.AudioNormalizationKey
-import com.blazify.music.constants.AudioOffload
 import com.blazify.music.constants.AutoDownloadOnLikeKey
 import com.blazify.music.constants.AutoLoadMoreKey
 import com.blazify.music.constants.AutoSkipNextOnErrorKey
@@ -174,7 +173,6 @@ import com.blazify.music.extensions.currentMetadata
 import com.blazify.music.extensions.findNextMediaItemById
 import com.blazify.music.extensions.mediaItems
 import com.blazify.music.extensions.metadata
-import com.blazify.music.extensions.setOffloadEnabled
 import com.blazify.music.extensions.toEnum
 import com.blazify.music.extensions.toMediaItem
 import com.blazify.music.extensions.toPersistQueue
@@ -297,8 +295,6 @@ class MusicService :
     lateinit var eqProfileRepository: EQProfileRepository
 
     private lateinit var audioManager: AudioManager
-    private val audioModeFlow = MutableStateFlow(AudioManager.MODE_NORMAL)
-    private var audioModeChangedListener: Any? = null
     private var audioFocusRequest: AudioFocusRequest? = null
     private var lastAudioFocusState = AudioManager.AUDIOFOCUS_NONE
     private var wasPlayingBeforeAudioFocusLoss = false
@@ -317,7 +313,6 @@ class MusicService :
     @Volatile
     var controllerChoseQueue = false
 
-    private val offloadFailed = MutableStateFlow(false)
     private var hasAudioFocus = false
     private var cachedIgnoreAudioFocus = false
     private var reentrantFocusGain = false
@@ -796,12 +791,6 @@ class MusicService :
         Timber.tag(TAG).d("Player successfully initialized")
 
         audioManager = getSystemService(Context.AUDIO_SERVICE) as AudioManager
-        audioModeFlow.value = audioManager.mode
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            val listener = AudioManager.OnModeChangedListener { mode -> audioModeFlow.value = mode }
-            audioModeChangedListener = listener
-            audioManager.addOnModeChangedListener(mainExecutor, listener)
-        }
         setupAudioFocusRequest()
 
         mediaLibrarySessionCallback.apply {
@@ -1031,27 +1020,6 @@ class MusicService :
             loudnessLevelCached = loudnessLevel
             setupAudioNormalization()
         }
-
-        combine(
-            // Off for the rest of this run once the sound chip has failed a song: on some phones
-            // offloaded sound stalls mid-song, and each retry on the same path stalls again.
-            dataStore.data.map { it[AudioOffload] ?: false }.combine(offloadFailed) { pref, failed -> pref && !failed },
-            dataStore.data.map { it[IgnoreAudioFocusKey] ?: false },
-            audioModeFlow,
-        ) { offloadPref, ignoreAudioFocus, audioMode ->
-            // VoIP/call mixing requires software mixing.
-            if (ignoreAudioFocus ||
-                audioMode == AudioManager.MODE_IN_COMMUNICATION ||
-                audioMode == AudioManager.MODE_IN_CALL
-            ) {
-                false
-            } else {
-                offloadPref
-            }
-        }.distinctUntilChanged()
-            .collectLatest(scope) { useOffload ->
-                player.setOffloadEnabled(useOffload)
-            }
 
         // Watch the clock against whatever SponsorBlock marked, so a talking intro or a set of
         // end credits is jumped the moment playback reaches it. Runs on the player's own thread,
@@ -1339,12 +1307,6 @@ class MusicService :
         player.trackSelectionParameters =
             player.trackSelectionParameters.buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true).build()
 
-        val inCallMode =
-            audioModeFlow.value == AudioManager.MODE_IN_COMMUNICATION ||
-                audioModeFlow.value == AudioManager.MODE_IN_CALL
-        val offload = prefs[AudioOffload] ?: false
-        val ignoreFocus = prefs[IgnoreAudioFocusKey] ?: false
-        player.setOffloadEnabled(if (ignoreFocus || inCallMode) false else offload)
         player.skipSilenceEnabled = skipSilence
         player.addAnalyticsListener(PlaybackStatsListener(false, this@MusicService))
         player.addAnalyticsListener(BugReport.SoundListener)
@@ -1373,7 +1335,6 @@ class MusicService :
 
     private fun handleAudioFocusChange(focusChange: Int) {
         ProblemLog.note("Sound", "audio focus ${BugReport.focusName(focusChange)} (playing=${player.isPlaying})")
-        audioModeFlow.value = audioManager.mode
         if (cachedIgnoreAudioFocus) return
         when (focusChange) {
             AudioManager.AUDIOFOCUS_GAIN,
@@ -3944,14 +3905,6 @@ class MusicService :
 
         incrementRetryCount(mediaId)
 
-        if (!offloadFailed.value && player.trackSelectionParameters.audioOffloadPreferences.audioOffloadMode ==
-            androidx.media3.common.TrackSelectionParameters.AudioOffloadPreferences.AUDIO_OFFLOAD_MODE_ENABLED
-        ) {
-            Timber.tag(TAG).w("Sound output failed with offload on: playing without offload until the app restarts")
-            ProblemLog.note("Sound", "offload turned off after an output failure")
-            offloadFailed.value = true
-        }
-
         // Whether music was meant to be playing when the output failed. Recovery has to give it
         // back: it used to stay paused, so on a speaker whose link kept dropping, every press of
         // its button bought only a few seconds of music.
@@ -5349,7 +5302,7 @@ class MusicService :
             player.audioFormat?.let { appendLine("Song sound: ${it.sampleMimeType} ${it.sampleRate} Hz, ${it.channelCount} ch") }
             appendLine(
                 "Speed ${player.playbackParameters.speed}, pitch ${player.playbackParameters.pitch}, " +
-                    "skip silence ${player.skipSilenceEnabled}, offload ${player.trackSelectionParameters.audioOffloadPreferences.audioOffloadMode == androidx.media3.common.TrackSelectionParameters.AudioOffloadPreferences.AUDIO_OFFLOAD_MODE_ENABLED}",
+                    "skip silence ${player.skipSilenceEnabled}",
             )
             player.playerError?.let { append("Player error: ${it.errorCodeName}: ${it.message}") }
         }.trimEnd()
@@ -5377,12 +5330,6 @@ class MusicService :
         }
 
         audioManager.unregisterAudioDeviceCallback(audioDeviceCallback)
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            (audioModeChangedListener as? AudioManager.OnModeChangedListener)?.let {
-                audioManager.removeOnModeChangedListener(it)
-            }
-            audioModeChangedListener = null
-        }
         if (dataStore.get(PersistentQueueKey, true)) {
             saveQueueToDisk()
         }

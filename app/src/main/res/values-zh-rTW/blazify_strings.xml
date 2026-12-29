@@ -116,8 +116,6 @@
     <string name="update_notifications">開啟更新通知</string>
     <string name="update_channel_name">應用程式更新</string>
     <string name="update_channel_desc">新版本更新通知</string>
-    <string name="audio_offload">啟動音訊卸載</string>
-    <string name="audio_offload_description">使用卸載音訊路徑進行播放。停用此功能可能會增加耗電量，但若遇到音訊播放或後處理問題，建議將其關閉</string>
     <string name="integrations">整合</string>
     <string name="username">使用者名稱</string>
     <string name="password">密碼</string>

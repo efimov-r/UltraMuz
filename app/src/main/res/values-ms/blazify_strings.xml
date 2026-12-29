@@ -339,8 +339,6 @@
     <string name="update_open_downloads">Buka Muat Turun</string>
     <string name="update_no_download">Keluaran ini tidak mempunyai binaan yang boleh dimuat turun.</string>
     <string name="update_up_to_date">Anda menggunakan versi terkini</string>
-    <string name="audio_offload">Dayakan audio offload</string>
-    <string name="audio_offload_description">Menggunakan laluan audio offload perkakasan untuk main balik. Menyahdayakan ini mungkin meningkatkan penggunaan bateri, tetapi boleh membantu jika anda menghadapi masalah dengan main balik atau pemprosesan audio</string>
     <string name="speed">Kelajuan Main Balik</string>
     <string name="varispeed">Dayakan varispeed</string>
     <string name="varispeed_description">Kaitkan nada dengan kelajuan main balik, menghasilkan kesan laju dan perlahan seperti pita</string>

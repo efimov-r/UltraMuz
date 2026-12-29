@@ -96,8 +96,6 @@
     <string name="enable_scrobbling">Įjungti skroblavimą</string>
     <string name="update_notifications">Įjungti pranešimus apie atnaujinimus</string>
     <string name="update_channel_desc">Pranešimai apie naujas versijas</string>
-    <string name="audio_offload">Įjungti perkėlimą</string>
-    <string name="audio_offload_description">Naudoti kitą garso atkūrimo metodą. Išjungiant šį nustatymą gali padidėti baterijos sąnaudos, tačiau gali būti naudinga, jei patiriate problemų su garso atkūrimu arba garso apdorojimu</string>
     <string name="integrations">Integracijos</string>
     <string name="views">Peržiūros</string>
     <string name="likes">Mėgiami</string>

@@ -109,8 +109,6 @@
     <string name="edit_playlist_cover_note_wait">Po vybrání obrázku prosím počkejte, než se nový obal objeví ve vašem playlistu</string>
     <string name="choose_from_library">Vybrat z knihovny</string>
     <string name="remove_custom_image">Odstranit vlastní obrázek</string>
-    <string name="audio_offload">Povolit offload zvuku</string>
-    <string name="audio_offload_description">Povolit offload hardwarové zvukové cesty pro přehrávání. Zakázání může zvýšit spotřebu energie, ale může pomoci, pokud máte problémy s přehráváním nebo následným zpracováním zvuku</string>
     <string name="uploaded_playlist">Nahráno</string>
     <string name="filter_uploaded">Nahráno</string>
     <string name="show_uploaded_playlist">Zobrazit playlist Nahráno</string>

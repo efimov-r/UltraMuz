@@ -107,8 +107,6 @@
     <string name="subscribed">Harpidetzatua</string>
     <string name="disable_load_more_when_repeat_all">\"Errepikatu guztiak\" moduan automatikoki kargatzea desgaitu</string>
     <string name="disable_load_more_when_repeat_all_desc">Ez kargatu automatikoki abesti gehiago eta antzeko edukia \"Errepikatu guztiak\" modua aktibatuta dagoenean</string>
-    <string name="audio_offload">Audio offfload gaitu</string>
-    <string name="audio_offload_description">Erabili offload audio-bidea audioa erreproduzitzeko. Hau desgaitzeak energia-kontsumoa handitu dezake, baina erabilgarria izan daiteke audioa erreproduzitzean edo post-prozesamenduan arazoak badituzu</string>
     <string name="about_artist">Honi buruz</string>
     <string name="show_more">Gehiago ikusi</string>
     <string name="show_less">Gutxiago ikusi</string>

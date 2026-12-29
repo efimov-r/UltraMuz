@@ -105,8 +105,6 @@
     <string name="proxy_username">Username proksi</string>
     <string name="proxy_password">Password proksi</string>
     <string name="choose_from_library">Pilih dari galeri</string>
-    <string name="audio_offload">Aktifkan audio offload</string>
-    <string name="audio_offload_description">Menggunakan jalur audio offload perangkat keras untuk pemutaran. Menonaktifkan ini dapat meningkatkan penggunaan baterai, tetapi dapat membantu jika Anda mengalami masalah dengan pemutaran atau pemrosesan audio</string>
     <string name="remove_custom_image">Hapus gambar kustom</string>
     <string name="uploaded_playlist">Diunggah</string>
     <string name="filter_uploaded">Diunggah</string>

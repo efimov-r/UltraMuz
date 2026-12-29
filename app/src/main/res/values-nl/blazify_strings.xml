@@ -396,8 +396,6 @@
     <string name="update_open_downloads">Downloads openen</string>
     <string name="update_no_download">Bij deze release zit geen build om te downloaden.</string>
     <string name="update_up_to_date">Je hebt de nieuwste versie</string>
-    <string name="audio_offload">Audio-offload inschakelen</string>
-    <string name="audio_offload_description">Gebruikt de audio-offload van de hardware voor het afspelen. Uitschakelen kan meer batterij kosten, maar kan helpen bij problemen met afspelen of audionabewerking</string>
     <string name="speed">Afspeelsnelheid</string>
     <string name="varispeed">Varispeed inschakelen</string>
     <string name="varispeed_description">Koppel de toonhoogte aan de afspeelsnelheid, voor een versnellings- en vertragingseffect zoals bij een bandrecorder</string>

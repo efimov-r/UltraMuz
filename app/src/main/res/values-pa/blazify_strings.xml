@@ -331,8 +331,6 @@
     <string name="update_open_downloads">ਡਾਊਨਲੋਡ ਖੋਲ੍ਹੋ</string>
     <string name="update_no_download">ਇਸ ਰਿਲੀਜ਼ ਨਾਲ ਕੋਈ ਡਾਊਨਲੋਡ ਕਰਨਯੋਗ ਬਿਲਡ ਨਹੀਂ ਜੁੜਿਆ।</string>
     <string name="update_up_to_date">ਤੁਸੀਂ ਨਵੀਨਤਮ ਸੰਸਕਰਣ ’ਤੇ ਹੋ</string>
-    <string name="audio_offload">ਆਡੀਓ ਆਫ਼ਲੋਡ ਚਾਲੂ ਕਰੋ</string>
-    <string name="audio_offload_description">ਚਲਾਉਣ ਲਈ ਹਾਰਡਵੇਅਰ ਆਡੀਓ ਆਫ਼ਲੋਡ ਰਸਤਾ ਵਰਤਦਾ ਹੈ। ਇਸ ਨੂੰ ਬੰਦ ਕਰਨ ਨਾਲ ਬੈਟਰੀ ਵੱਧ ਖ਼ਰਚ ਹੋ ਸਕਦੀ ਹੈ, ਪਰ ਜੇ ਚਲਾਉਣ ਜਾਂ ਆਡੀਓ ਪੋਸਟ-ਪ੍ਰੋਸੈਸਿੰਗ ਵਿੱਚ ਸਮੱਸਿਆ ਆਵੇ ਤਾਂ ਮਦਦ ਮਿਲ ਸਕਦੀ ਹੈ</string>
     <string name="speed">ਚਲਾਉਣ ਦੀ ਰਫ਼ਤਾਰ</string>
     <string name="varispeed">ਵੈਰੀਸਪੀਡ ਚਾਲੂ ਕਰੋ</string>
     <string name="varispeed_description">ਪਿੱਚ ਨੂੰ ਚਲਾਉਣ ਦੀ ਰਫ਼ਤਾਰ ਨਾਲ ਜੋੜੋ, ਜਿਸ ਨਾਲ ਟੇਪ ਵਰਗਾ ਤੇਜ਼ ਅਤੇ ਹੌਲੀ ਹੋਣ ਦਾ ਪ੍ਰਭਾਵ ਮਿਲਦਾ ਹੈ</string>

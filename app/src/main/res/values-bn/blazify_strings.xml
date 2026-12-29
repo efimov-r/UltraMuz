@@ -170,8 +170,6 @@
     <string name="update_available_title">আপডেট উপলব্ধ আছে</string>
     <string name="update_channel_name">অ্যাপ আপডেট</string>
     <string name="update_channel_desc">অ্যাপের নতুন সংস্করণ সম্পর্কে নোটিফিকেশন</string>
-    <string name="audio_offload">স্বয়ংক্রিয় অফলোড চালু করুন</string>
-    <string name="audio_offload_description">প্লেব্যাকের জন্য হার্ডওয়্যার অডিও অফলোড পাথ ব্যবহার করে। এটি নিষ্ক্রিয় করলে ব্যাটারির ব্যবহার বাড়তে পারে, কিন্তু প্লেব্যাক বা অডিও পোস্ট-প্রসেসিং-এ সমস্যা হলে তা সহায়ক হতে পারে</string>
     <string name="speed">প্লেব্যাক গতি</string>
     <string name="varispeed">Varispeed সক্রিয় করুন</string>
     <string name="varispeed_description">পিচকে প্লেব্যাক গতির সাথে সংযোগ করে, যার ফলে টেপ-স্টাইলের গতি বৃদ্ধি এবং হ্রাসের প্রভাব তৈরি হয়</string>

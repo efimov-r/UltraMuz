@@ -336,8 +336,6 @@
     <string name="update_open_downloads">Buksan ang Downloads</string>
     <string name="update_no_download">Walang naka-attach na build na mada-download sa release na ito.</string>
     <string name="update_up_to_date">Nasa pinakabagong bersyon ka</string>
-    <string name="audio_offload">Paganahin ang audio offload</string>
-    <string name="audio_offload_description">Ginagamit ang hardware audio offload para sa pagtugtog. Maaaring dumami ang gamit ng baterya kapag in-disable ito, pero makakatulong kung may problema ka sa pagtugtog o audio post-processing</string>
     <string name="speed">Bilis ng Pagtugtog</string>
     <string name="varispeed">Paganahin ang varispeed</string>
     <string name="varispeed_description">Iugnay ang tono sa bilis ng pagtugtog, para sa epektong parang bumibilis at bumabagal na tape</string>

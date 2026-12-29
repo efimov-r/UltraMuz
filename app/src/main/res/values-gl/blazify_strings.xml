@@ -149,8 +149,6 @@
     <string name="update_available_title">Actualización dispoñible</string>
     <string name="update_channel_name">Actualizacións da aplicación</string>
     <string name="update_channel_desc">Notificacións sobre novas versións da aplicación</string>
-    <string name="audio_offload">Activar descarga de audio</string>
-    <string name="audio_offload_description">Usar a ruta de descarga de audio para a súa reprodución. Desactivar isto pode aumentar o uso da batería, pero pode axudar no caso de experimentar problemas coa reprodución ou o procesamento posterior do audio</string>
     <string name="speed">Velocidade de reprodución</string>
     <string name="varispeed">Activar control de velocidade</string>
     <string name="password">Contrasinal</string>

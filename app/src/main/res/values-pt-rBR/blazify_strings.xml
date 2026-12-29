@@ -108,8 +108,6 @@
     <string name="proxy_password">Senha da proxy</string>
     <string name="choose_from_library">Escolher da biblioteca</string>
     <string name="remove_custom_image">Remover imagem customizada</string>
-    <string name="audio_offload">Ativar descarga de áudio</string>
-    <string name="audio_offload_description">Usar o caminho de descarga de áudio para a reprodução de áudio. Desativar isto pode aumentar o consumo de bateria, mas pode ajudar se você experienciar problemas com a reprodução ou pós-processamento de áudio</string>
     <string name="uploaded_playlist">Enviadas</string>
     <string name="filter_uploaded">Enviado</string>
     <string name="show_uploaded_playlist">Mostrar playlist das Enviadas</string>

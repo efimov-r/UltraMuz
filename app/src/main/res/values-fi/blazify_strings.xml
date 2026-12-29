@@ -331,8 +331,6 @@
     <string name="update_open_downloads">Avaa Lataukset</string>
     <string name="update_no_download">Tähän julkaisuun ei ole liitetty ladattavaa versiota.</string>
     <string name="update_up_to_date">Käytössäsi on uusin versio</string>
-    <string name="audio_offload">Ota äänen siirtokäsittely käyttöön</string>
-    <string name="audio_offload_description">Käyttää toistossa laitteiston äänen siirtokäsittelyä (audio offload). Tämän poistaminen käytöstä voi lisätä akun kulutusta, mutta voi auttaa, jos toistossa tai äänen jälkikäsittelyssä on ongelmia</string>
     <string name="speed">Toistonopeus</string>
     <string name="varispeed">Ota varispeed käyttöön</string>
     <string name="varispeed_description">Sido sävelkorkeus toistonopeuteen, jolloin nopeutus ja hidastus kuulostavat nauhalta</string>

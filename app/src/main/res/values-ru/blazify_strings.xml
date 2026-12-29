@@ -109,8 +109,6 @@
     <string name="edit_playlist_cover_note_wait">После выбора изображения подождите немного, пока новая обложка появится в вашем плейлисте</string>
     <string name="remove_custom_image">Удалить собственное изображение</string>
     <string name="choose_from_library">Выбрать из библиотеки</string>
-    <string name="audio_offload">Включить аппаратное ускорение аудио</string>
-    <string name="audio_offload_description">Использует аппаратный путь вывода аудио для воспроизведения. Отключение может увеличить расход батареи, но может помочь при проблемах с воспроизведением или постобработкой звука</string>
     <string name="uploaded_playlist">Загруженные</string>
     <string name="filter_uploaded">Загруженные</string>
     <string name="show_uploaded_playlist">Показывать плейлист «Загруженные»</string>

@@ -238,4 +238,10 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 - Не возвращать строки `enable_automatic_sleeptimer`, `sleeptimer_description`, `sleep_timer_repeat*`, `sleep_timer_daily`, `sleep_timer_week*`, `sleep_timer_custom`, `sleep_timer_start_time`, `sleep_timer_end_time` и дни недели `sleep_timer_*day`. `sleep_timer_start` и `sleep_timer_end` — кнопки обычного таймера, они нужны.
 - После слияния искать `AutomaticSleepTimer`, `DayTimes` и `sleeptimer_` по `app/src`: остаться должен только `baseline-prof.txt`.
 
+«Аппаратное ускорение аудио» удалено 2026-12-30 ([decisions.md](decisions.md)):
+
+- В `MusicService.kt` не возвращать `offloadFailed`, `audioModeFlow`, `audioModeChangedListener` и `combine(...)` с `AudioOffload`, в `PlayerExt.kt` — `setOffloadEnabled()`, в `PreferenceKeys.kt` — `AudioOffload`. Остальные правки автора в `handleAudioRendererError()` брать: она нужна при любом сбое вывода звука.
+- Не возвращать строки `audio_offload*` и слово `offload` в `BugReport.kt` и `problemSnapshot()`.
+- После слияния искать `offload` по `app/src` без учёта регистра: остаться должен только `baseline-prof.txt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

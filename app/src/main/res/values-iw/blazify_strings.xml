@@ -226,8 +226,6 @@
     <string name="update_available_title">עדכון זמין</string>
     <string name="update_channel_name">עדכוני אפליקציה</string>
     <string name="update_channel_desc">התראות על גרסאות חדשות</string>
-    <string name="audio_offload">הפעל פריקה</string>
-    <string name="audio_offload_description">השתמש בנתיב השמעה של עומס (offload audio) להשמעת שמע. השבתת אפשרות זו עשויה להגביר את צריכת החשמל, אך יכולה להיות שימושית אם אתה נתקל בבעיות בהשמעת שמע או בעיבוד לאחר מכן</string>
     <string name="integrations">אינטגרציות</string>
     <string name="username">שם משתמש</string>
     <string name="password">סיסמה</string>

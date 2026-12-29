@@ -149,8 +149,6 @@
     <string name="proxy_username">Uporabniško ime za posredniški strežnik (proxy)</string>
     <string name="proxy_password">Geslo posredniškega strežnika (proxy)</string>
     <string name="edit_playlist_cover_note_wait">Po izbiri slike počakajte trenutek, da se na seznamu predvajanja prikaže nova naslovnica.</string>
-    <string name="audio_offload">Omogoči razbremenitev</string>
-    <string name="audio_offload_description">Za predvajanje zvoka uporabi razbremenjeno zvočno pot. Izklop te možnosti lahko poveča porabo energije, vendar je lahko koristen, če imate težave s predvajanjem zvoka ali z naknadno obdelavo</string>
     <string name="choose_from_library">Izberi iz knjižnice</string>
     <string name="remove_custom_image">Odstrani naslovnico po meri</string>
     <string name="updater">Posodobitve</string>

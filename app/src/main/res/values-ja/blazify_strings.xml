@@ -116,8 +116,6 @@
     <string name="update_available_title">アップデートが利用可能です</string>
     <string name="update_channel_name">アプリをアップデート</string>
     <string name="update_channel_desc">新しいアプリのバージョンの通知</string>
-    <string name="audio_offload">オフロード再生</string>
-    <string name="audio_offload_description">音声の再生にオフロードのオーディオパスを使用します。この設定をオフにすると、バッテリー消費が増える場合がありますが、再生や音声の処理に関する問題が改善する場合があります</string>
     <string name="integrations">外部のサービスと連携</string>
     <string name="username">ユーザー名</string>
     <string name="password">パスワード</string>

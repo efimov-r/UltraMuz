@@ -106,8 +106,6 @@
     <string name="proxy_password">Mật khẩu proxy</string>
     <string name="choose_from_library">Chọn từ thư viện</string>
     <string name="remove_custom_image">Xoá ảnh bìa tùy chỉnh</string>
-    <string name="audio_offload">Bật tính năng giảm tải âm thanh</string>
-    <string name="audio_offload_description">Sử dụng đường dẫn giảm tải âm thanh phần cứng (hardware audio offload) để phát nhạc. Việc tắt tùy chọn này có thể làm tăng mức tiêu thụ pin, nhưng có thể khắc phục các lỗi liên quan đến phát nhạc hoặc hậu xử lý âm thanh</string>
     <string name="uploaded_playlist">Đã tải lên</string>
     <string name="filter_uploaded">Đã tải lên</string>
     <string name="download_playlist_desc">Tải tất cả các bài hát để phát ngoại tuyến</string>

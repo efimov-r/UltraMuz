@@ -129,8 +129,6 @@
     <string name="update_available_title">Frissítés elérhető</string>
     <string name="update_channel_name">Alkalmazás frissítések</string>
     <string name="update_channel_desc">Értesítések új app verziókról</string>
-    <string name="audio_offload">Hang tehermentesítés bekapcsolása</string>
-    <string name="audio_offload_description">A zene hardver használata a lejátszáshoz, ezzel tehermentesítve a processzort. Kikapcsolása növelheti az akkumulátor használatot, de segíthet ha lejátszási vagy zenefeldolgozási hibákba ütközik</string>
     <string name="integrations">Integrációk</string>
     <string name="username">Felhasználónév</string>
     <string name="password">Jelszó</string>

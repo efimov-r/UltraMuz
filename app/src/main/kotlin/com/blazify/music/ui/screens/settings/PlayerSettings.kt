@@ -44,7 +44,6 @@ import androidx.navigation.NavController
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.R
 import com.blazify.music.constants.AudioNormalizationKey
-import com.blazify.music.constants.AudioOffload
 import com.blazify.music.constants.IgnoreAudioFocusKey
 import com.blazify.music.constants.AutoDownloadOnLikeKey
 import com.blazify.music.constants.DownloadOnWifiOnlyKey
@@ -137,11 +136,6 @@ fun PlayerSettings(
     val (loudnessLevel, onLoudnessLevelChange) = rememberEnumPreference(
         LoudnessLevelKey,
         defaultValue = LoudnessLevel.BALANCED,
-    )
-
-    val (audioOffload, onAudioOffloadChange) = rememberPreference(
-        key = AudioOffload,
-        defaultValue = false
     )
 
     val (ignoreAudioFocus, onIgnoreAudioFocusChange) = rememberPreference(
@@ -400,27 +394,6 @@ fun PlayerSettings(
                         onClick = { showLoudnessLevelDialog = true }
                     ))
                 }
-                add(Material3SettingsItem(
-                    icon = painterResource(R.drawable.graphic_eq),
-                    title = { Text(stringResource(R.string.audio_offload)) },
-                    description = { Text(stringResource(R.string.audio_offload_description)) },
-                    trailingContent = {
-                        Switch(
-                            checked = audioOffload,
-                            onCheckedChange = onAudioOffloadChange,
-                            thumbContent = {
-                                Icon(
-                                    painter = painterResource(
-                                        id = if (audioOffload) R.drawable.check else R.drawable.close
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(SwitchDefaults.IconSize)
-                                )
-                            }
-                        )
-                    },
-                    onClick = { onAudioOffloadChange(!audioOffload) }
-                ))
                 add(Material3SettingsItem(
                     icon = painterResource(R.drawable.volume_up),
                     title = { Text(stringResource(R.string.ignore_audio_focus)) },

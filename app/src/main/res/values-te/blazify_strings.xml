@@ -340,8 +340,6 @@
     <string name="update_open_downloads">Downloads తెరువు</string>
     <string name="update_no_download">ఈ విడుదలకు డౌన్‌లోడ్ చేయగల బిల్డ్ జత చేయబడలేదు.</string>
     <string name="update_up_to_date">మీరు తాజా వెర్షన్‌లో ఉన్నారు</string>
-    <string name="audio_offload">ఆడియో ఆఫ్‌లోడ్ ఆన్ చేయి</string>
-    <string name="audio_offload_description">ప్లేబ్యాక్ కోసం హార్డ్‌వేర్ ఆడియో ఆఫ్‌లోడ్ మార్గాన్ని ఉపయోగిస్తుంది. దీన్ని ఆఫ్ చేస్తే బ్యాటరీ వినియోగం పెరగవచ్చు, కానీ ప్లేబ్యాక్ లేదా ఆడియో పోస్ట్-ప్రాసెసింగ్‌లో సమస్యలు ఉంటే సహాయపడవచ్చు</string>
     <string name="speed">ప్లేబ్యాక్ వేగం</string>
     <string name="varispeed">వేరిస్పీడ్ ఆన్ చేయి</string>
     <string name="varispeed_description">పిచ్‌ను ప్లేబ్యాక్ వేగానికి లింక్ చేస్తుంది, దీనివల్ల టేప్ లాంటి వేగం పెరగడం, తగ్గడం ఎఫెక్ట్‌లు వస్తాయి</string>

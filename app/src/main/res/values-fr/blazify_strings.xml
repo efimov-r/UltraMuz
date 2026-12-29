@@ -108,8 +108,6 @@
     <string name="edit_playlist_cover_note_wait">Après avoir sélectionné une image, veuillez patienter quelques instants le temps que la nouvelle couverture apparaisse dans votre playlist</string>
     <string name="choose_from_library">Choisissez dans la bibliothèque</string>
     <string name="remove_custom_image">Supprimer l\'image personnalisée</string>
-    <string name="audio_offload">Activer le déchargement audio</string>
-    <string name="audio_offload_description">Utilise le chemin de déchargement audio matériel pour la lecture. La désactivation de cette option peut augmenter la consommation de la batterie, mais peut s\'avérer utile en cas de problèmes de lecture ou de post-traitement audio</string>
     <string name="show_uploaded_playlist">Afficher la playlist « Téléchargés »</string>
     <string name="uploaded_playlist">Téléchargés</string>
     <string name="filter_uploaded">Téléchargés</string>

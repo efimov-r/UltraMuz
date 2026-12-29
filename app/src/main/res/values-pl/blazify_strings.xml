@@ -109,8 +109,6 @@
     <string name="remove_custom_image">Usuń niestandardowy obraz</string>
     <string name="proxy_username">Nazwa użytkownika proxy</string>
     <string name="proxy_password">Hasło proxy</string>
-    <string name="audio_offload">Włącz odciążenie</string>
-    <string name="audio_offload_description">Użyj ścieżki audio do odtwarzania dźwięku. Wyłączenie tej opcji może zwiększyć zużycie energii, ale może być przydatne w przypadku problemów z odtwarzaniem dźwięku lub jego przetwarzaniem</string>
     <string name="uploaded_playlist">Przesłane</string>
     <string name="filter_uploaded">Przesłane</string>
     <string name="show_uploaded_playlist">Pokaż playlistę \"Przesłane\"</string>

@@ -130,7 +130,6 @@ val DownloadOnWifiOnlyKey = booleanPreferencesKey("downloadOnWifiOnly")
 // Playback speed chosen for each podcast show, as "showId=speed;showId=speed".
 val PodcastSpeedsKey = stringPreferencesKey("podcastSpeeds")
 
-val AudioOffload = booleanPreferencesKey("enableOffload")
 val IgnoreAudioFocusKey = booleanPreferencesKey("ignoreAudioFocus")
 
 val VarispeedKey = booleanPreferencesKey("varispeed")

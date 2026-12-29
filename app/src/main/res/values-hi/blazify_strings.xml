@@ -306,8 +306,6 @@
     <string name="update_open_downloads">डाउनलोड खोलें</string>
     <string name="update_no_download">इस रिलीज़ में डाउनलोड करने लायक कोई बिल्ड नहीं है।</string>
     <string name="update_up_to_date">आप सबसे नया वर्शन इस्तेमाल कर रहे हैं</string>
-    <string name="audio_offload">ऑडियो ऑफ़लोड चालू करें</string>
-    <string name="audio_offload_description">प्लेबैक के लिए हार्डवेयर ऑडियो ऑफ़लोड का इस्तेमाल करता है। इसे बंद करने से बैटरी ज़्यादा खर्च हो सकती है, लेकिन प्लेबैक या ऑडियो प्रोसेसिंग में समस्या हो तो मदद मिल सकती है</string>
     <string name="speed">प्लेबैक स्पीड</string>
     <string name="varispeed">वेरीस्पीड चालू करें</string>
     <string name="varispeed_description">पिच को प्लेबैक स्पीड से जोड़ें, जिससे टेप जैसा तेज़ और धीमा होने का असर आता है</string>

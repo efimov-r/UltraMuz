@@ -331,8 +331,6 @@
     <string name="update_open_downloads">Отвори Преузимања</string>
     <string name="update_no_download">Уз ово издање није приложена датотека за преузимање.</string>
     <string name="update_up_to_date">Имаш најновију верзију</string>
-    <string name="audio_offload">Омогући аудио офлоуд</string>
-    <string name="audio_offload_description">Користи хардверски пут за обраду звука при репродукцији. Искључивање може повећати потрошњу батерије, али може помоћи ако имаш проблема са репродукцијом или накнадном обрадом звука</string>
     <string name="speed">Брзина репродукције</string>
     <string name="varispeed">Омогући varispeed</string>
     <string name="varispeed_description">Повежи висину тона са брзином репродукције, за ефекат убрзавања и успоравања као код траке</string>

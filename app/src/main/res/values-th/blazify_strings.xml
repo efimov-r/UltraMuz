@@ -147,8 +147,6 @@
     <string name="update_available_title">มีการอัปเดตใหม่</string>
     <string name="update_channel_name">การอัปเดตแอป</string>
     <string name="update_channel_desc">การแจ้งเตือนเกี่ยวกับเวอร์ชันใหม่</string>
-    <string name="audio_offload">เปิดใช้งาน Audio Offload</string>
-    <string name="audio_offload_description">ใช้เส้นทางการเล่นเสียงแบบ Hardware Audio Offload การปิดใช้งานอาจทำให้ใช้พลังงานแบตเตอรี่มากขึ้น แต่สามารถช่วยได้หากคุณพบปัญหาเกี่ยวกับการเล่นเสียงหรือการประมวลผลเสียงภายหลัง</string>
     <string name="integrations">การเชื่อมต่อบริการ</string>
     <string name="username">ชื่อผู้ใช้</string>
     <string name="password">รหัสผ่าน</string>

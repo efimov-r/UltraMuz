@@ -506,9 +506,6 @@
     <string name="enable_paxsenix">Povolit Paxsenix</string>
     <string name="enable_paxsenix_desc">Vysoce kvalitní synchronizované texty z API Paxsenix</string>
     <string name="parsed_from_link">Získáno z odkazu</string>
-    <string name="speed">Rychlost přehrávání</string>
-    <string name="varispeed">Povolit variabilní rychlost</string>
-    <string name="varispeed_description">Propojit výšku tónu s rychlostí přehrávání, čímž se docílí efektů zrychlení a zpomalení podobných těm u magnetofonových nahrávek</string>
     <string name="autoplay">Automatické přehrávání</string>
     <string name="autoplay_desc">Automaticky přehrát další skladbu po skončení té aktuální</string>
     <string name="back">Zpět</string>

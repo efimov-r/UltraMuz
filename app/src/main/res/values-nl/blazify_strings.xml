@@ -396,9 +396,6 @@
     <string name="update_open_downloads">Downloads openen</string>
     <string name="update_no_download">Bij deze release zit geen build om te downloaden.</string>
     <string name="update_up_to_date">Je hebt de nieuwste versie</string>
-    <string name="speed">Afspeelsnelheid</string>
-    <string name="varispeed">Varispeed inschakelen</string>
-    <string name="varispeed_description">Koppel de toonhoogte aan de afspeelsnelheid, voor een versnellings- en vertragingseffect zoals bij een bandrecorder</string>
     <string name="lastfm_now_playing">Status Nu aan het afspelen verzenden</string>
     <string name="last_fm_send_likes">Loved en Unloved synchroniseren</string>
     <string name="last_fm_send_likes_description">Markeer nummers op Last.fm als loved of unloved wanneer je ze in Blazify leuk of niet meer leuk vindt</string>

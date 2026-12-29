@@ -483,9 +483,6 @@
     <string name="alarm_exact_permission_desc">Permitir las alarmas exactas mejora la fiabilidad de la app en segundo plano</string>
     <string name="alarm_battery_optimization_title">Optimización de la batería</string>
     <string name="alarm_battery_optimization_desc">Deshabilitar la optimización de la batería para mejorar la fiabilidad de la alarma en segundo plano</string>
-    <string name="speed">Velocidad de reproducción</string>
-    <string name="varispeed">Habilitar Varispeed</string>
-    <string name="varispeed_description">Vincular el tono con la velocidad de reproducción para lograr efectos tipo cinta al acelerar o ralentizar</string>
     <string name="system_equalizer_desc">Abrir el ecualizador por defecto de android</string>
     <string name="eq_wizard">Asistente de AutoEQ</string>
     <string name="eq_download_db">Descargar base de datos de AutoEQ (17 MB)</string>

@@ -246,10 +246,7 @@
     <string name="update_available_title">업데이트 사용 가능</string>
     <string name="update_channel_name">앱 업데이트</string>
     <string name="update_channel_desc">앱의 새로운 버전에 대한 알림을 받습니다</string>
-    <string name="speed">재생 속도</string>
     <string name="integrations">서비스 연동</string>
-    <string name="varispeed">배리스피드 활성화</string>
-    <string name="varispeed_description">속도에 맞춰 피치를 조절하여, 테이프를 빨리 감거나 늦게 감는 듯한 효과를 줍니다</string>
     <string name="lastfm_integration">Last.fm 연동</string>
     <string name="enable_scrobbling">스크로블링 활성화</string>
     <string name="lastfm_now_playing">현재 재생 정보 전송</string>

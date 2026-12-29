@@ -72,7 +72,6 @@ import com.blazify.music.constants.SponsorBlockEnabledKey
 import com.blazify.music.utils.SponsorBlock
 import com.blazify.music.constants.SkipSilenceKey
 import com.blazify.music.constants.StopMusicOnTaskClearKey
-import com.blazify.music.constants.VarispeedKey
 import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.ui.component.EnumDialog
 import com.blazify.music.ui.component.IconButton
@@ -140,11 +139,6 @@ fun PlayerSettings(
 
     val (ignoreAudioFocus, onIgnoreAudioFocusChange) = rememberPreference(
         key = IgnoreAudioFocusKey,
-        defaultValue = false
-    )
-
-    val (varispeed, onVarispeedChange) = rememberPreference(
-        key = VarispeedKey,
         defaultValue = false
     )
 
@@ -416,31 +410,6 @@ fun PlayerSettings(
                         )
                     },
                     onClick = { onIgnoreAudioFocusChange(!ignoreAudioFocus) }
-                ))
-                add(Material3SettingsItem(
-                    icon = painterResource(R.drawable.graphic_eq),
-                    title = { Text(stringResource(R.string.varispeed)) },
-                    description = {
-                        Text(
-                            stringResource(R.string.varispeed_description)
-                        )
-                    },
-                    trailingContent = {
-                        Switch(
-                            checked = varispeed,
-                            onCheckedChange = onVarispeedChange,
-                            thumbContent = {
-                                Icon(
-                                    painter = painterResource(
-                                        id = if (varispeed) R.drawable.check else R.drawable.close
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(SwitchDefaults.IconSize)
-                                )
-                            }
-                        )
-                    },
-                    onClick = { onVarispeedChange(!varispeed) }
                 ))
                 add(Material3SettingsItem(
                     icon = painterResource(R.drawable.fast_forward),

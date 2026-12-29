@@ -502,9 +502,6 @@
     <string name="enable_paxsenix">Ativar Paxsenix</string>
     <string name="enable_paxsenix_desc">Letras sincronizadas de alta qualidade da API do Paxsenix</string>
     <string name="parsed_from_link">Analisar pelo link</string>
-    <string name="speed">Velocidade de reprodução</string>
-    <string name="varispeed">Habilitar velocidade de reprodução variável</string>
-    <string name="varispeed_description">Vincular tom à velocidade de reprodução, resultando em efeitos de aceleração e desaceleração estilo fita</string>
     <string name="back">Voltar</string>
     <string name="clear_search">Limpar pesquisa</string>
     <string name="switch_to_list_view">Mudar para visualização em lista</string>

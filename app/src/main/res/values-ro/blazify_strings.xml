@@ -502,9 +502,6 @@
     <string name="parsed_from_link">S-a analizat din link</string>
     <string name="enable_paxsenix">Activează Paxsenix</string>
     <string name="enable_paxsenix_desc">Versuri sincronizate de înaltă calitate de la API-ul Paxsenix</string>
-    <string name="speed">Viteza de redare</string>
-    <string name="varispeed">Activează varispeed</string>
-    <string name="varispeed_description">Corelează tonalitatea cu viteza de redare, obținând astfel efecte de accelerare și încetinire similare celor de pe casetele audio</string>
     <string name="back">Înapoi</string>
     <string name="clear_search">Elimină căutarea</string>
     <string name="switch_to_list_view">Schimbă la vizualizarea de tip listă</string>

@@ -421,9 +421,6 @@
         <item quantity="other">%d bài hát</item>
     </plurals>
     <string name="alarm_exact_permission_desc">Cho phép thiết lập thời gian báo thức chính xác, giúp tăng độ tin cậy khi ứng dụng đang chạy ở chế độ nền</string>
-    <string name="speed">Tốc độ phát</string>
-    <string name="varispeed">Bật chế độ tốc độ phát</string>
-    <string name="varispeed_description">Liên kết tốc độ phát lại với tốc độ phát, tạo ra hiệu ứng tăng tốc và giảm tốc giống như băng cassette</string>
     <string name="plays">phát</string>
     <string name="failed_to_parse_proxy">Không thể phân tích URL proxy</string>
     <string name="ai_setup_guide">Thông tin xác thực API</string>

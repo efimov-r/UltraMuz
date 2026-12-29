@@ -398,13 +398,6 @@
     <string name="ignore_audio_focus">Ignore audio focus</string>
     <string name="ignore_audio_focus_description">Keep playing music without pausing or ducking during voice calls (such as Snapchat or Discord) or other apps</string>
 
-    <!-- Varispeed -->
-    <string name="speed">Playback Speed</string>
-    <string name="varispeed">Enable varispeed</string>
-    <string name="varispeed_description">Link pitch to playback speed, resulting in tape-style speedup and slowdown effects</string>
-
-    <!-- AudioTrack Playback Parameters -->
-
     <string name="integrations">Integrations</string>
     <string name="username">Username</string>
     <string name="password">Password</string>

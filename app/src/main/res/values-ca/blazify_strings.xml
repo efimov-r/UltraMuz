@@ -586,9 +586,6 @@
     <string name="update_open_downloads">Obre Baixades</string>
     <string name="update_no_download">Aquesta versió no té cap fitxer per baixar.</string>
     <string name="update_up_to_date">Tens la versió més recent</string>
-    <string name="speed">Velocitat de reproducció</string>
-    <string name="varispeed">Activa el varispeed</string>
-    <string name="varispeed_description">Lliga el to a la velocitat de reproducció, amb efectes d\'acceleració i alentiment com en una cinta</string>
     <string name="lastfm_own_key">La teva clau d\'API de Last.fm</string>
     <string name="lastfm_own_key_set">Afegida</string>
     <string name="lastfm_own_key_missing">Cal abans de poder iniciar la sessió</string>

@@ -336,9 +336,6 @@
     <string name="update_open_downloads">Downloads ஐத் திற</string>
     <string name="update_no_download">இந்த வெளியீட்டில் பதிவிறக்கக்கூடிய பில்ட் எதுவும் இணைக்கப்படவில்லை.</string>
     <string name="update_up_to_date">நீங்கள் சமீபத்திய பதிப்பில் உள்ளீர்கள்</string>
-    <string name="speed">இயக்க வேகம்</string>
-    <string name="varispeed">வேரிஸ்பீடை இயக்கு</string>
-    <string name="varispeed_description">சுருதியை இயக்க வேகத்துடன் இணைக்கும், இதனால் டேப் போன்ற வேகக்கூட்டல் மற்றும் குறைப்பு விளைவுகள் கிடைக்கும்</string>
     <string name="integrations">ஒருங்கிணைப்புகள்</string>
     <string name="username">பயனர்பெயர்</string>
     <string name="password">கடவுச்சொல்</string>

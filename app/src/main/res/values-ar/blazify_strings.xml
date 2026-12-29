@@ -491,8 +491,6 @@
     <string name="alarm_exact_permission_desc">يمنح التطبيق إذنًا لتحديد توقيت التنبيه بدقة، مما يحسن إمكانية عمل التنبيه عندما يكون التطبيق يعمل في الخلفية</string>
     <string name="alarm_battery_optimization_title">تحسين البطارية</string>
     <string name="alarm_battery_optimization_desc">قم بتعطيل تحسين البطارية للحصول على أداء تنيه يعمل بدقة أكبر في الخلفية</string>
-    <string name="speed">سرعة التشغيل</string>
-    <string name="varispeed">تفعيل خاصية تغيير السرعة</string>
     <string name="seek_amount">مقدار القفز</string>
     <string name="seek_amount_description">مقدار القفز عند النقر مرتين على الغلاف أو تدوير الأسطوانة: %1$d ثانية</string>
     <string name="seek_amount_seconds">%1$d ثانية</string>
@@ -566,7 +564,6 @@
     <string name="update_open_downloads">فتح التنزيلات</string>
     <string name="update_no_download">لا يتضمن هذا الإصدار ملفًا قابلًا للتنزيل.</string>
     <string name="update_up_to_date">أنت تستخدم أحدث إصدار</string>
-    <string name="varispeed_description">ربط طبقة الصوت بسرعة التشغيل، ليصبح التسريع والإبطاء بأسلوب الشريط</string>
     <string name="system_equalizer_desc">فتح المعادِل المدمج في Android</string>
     <string name="eq_wizard">معالج AutoEQ</string>
     <string name="eq_download_db">تنزيل قاعدة بيانات AutoEQ ‏(17 ميغابايت)</string>

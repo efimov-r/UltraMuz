@@ -340,9 +340,6 @@
     <string name="update_open_downloads">باز کردن Downloads</string>
     <string name="update_no_download">این انتشار فایل قابل دانلودی ندارد.</string>
     <string name="update_up_to_date">از جدیدترین نسخه استفاده می‌کنید</string>
-    <string name="speed">سرعت پخش</string>
-    <string name="varispeed">فعال کردن Varispeed</string>
-    <string name="varispeed_description">گام صدا به سرعت پخش وابسته می‌شود و جلوه تند و کند شدن مثل نوار کاست ایجاد می‌کند</string>
     <string name="integrations">یکپارچه‌سازی‌ها</string>
     <string name="username">نام کاربری</string>
     <string name="password">رمز عبور</string>

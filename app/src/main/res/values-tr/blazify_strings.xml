@@ -500,9 +500,6 @@
     <string name="switch_to_list_view">Liste görünümüne geç</string>
     <string name="clear_search">Aramayı temizle</string>
     <string name="back">Geri</string>
-    <string name="varispeed_description">Perdeyi oynatma hızıyla ilişkilendirerek kaset tarzı hızlanma ve yavaşlama efektleri sağlar</string>
-    <string name="varispeed">Değişken hızı etkinleştir</string>
-    <string name="speed">Oynatma Hızı</string>
     <string name="enable_paxsenix_desc">Paxsenix API\'den yüksek kaliteli senkronize şarkı sözleri</string>
     <string name="enable_paxsenix">Paxsenix\'i Etkinleştir</string>
     <string name="parsed_from_link">Bağlantıdan ayrıştırıldı</string>

@@ -331,9 +331,6 @@
     <string name="update_open_downloads">Downloads തുറക്കുക</string>
     <string name="update_no_download">ഈ റിലീസിനൊപ്പം ഡൗൺലോഡ് ചെയ്യാവുന്ന ബിൽഡ് ഇല്ല.</string>
     <string name="update_up_to_date">നിങ്ങൾ ഏറ്റവും പുതിയ പതിപ്പിലാണ്</string>
-    <string name="speed">പ്ലേബാക്ക് വേഗത</string>
-    <string name="varispeed">വേരിസ്പീഡ് ഓണാക്കുക</string>
-    <string name="varispeed_description">പിച്ച് പ്ലേബാക്ക് വേഗതയുമായി ബന്ധിപ്പിക്കുക, ടേപ്പ് പോലെ വേഗം കൂട്ടുകയും കുറയ്ക്കുകയും ചെയ്യുന്ന ഇഫക്റ്റ് ലഭിക്കും</string>
     <string name="integrations">ഇന്റഗ്രേഷനുകൾ</string>
     <string name="username">ഉപയോക്തൃനാമം</string>
     <string name="password">പാസ്‌വേഡ്</string>

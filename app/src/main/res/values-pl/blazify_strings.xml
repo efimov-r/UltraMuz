@@ -639,9 +639,6 @@
     <string name="update_open_downloads">Otwórz Pobrane</string>
     <string name="update_no_download">To wydanie nie ma dołączonej wersji do pobrania.</string>
     <string name="update_up_to_date">Masz najnowszą wersję</string>
-    <string name="speed">Prędkość odtwarzania</string>
-    <string name="varispeed">Włącz varispeed</string>
-    <string name="varispeed_description">Powiąż wysokość dźwięku z prędkością odtwarzania, co daje efekt przyspieszania i zwalniania jak na taśmie</string>
     <string name="lastfm_own_key">Twój klucz API Last.fm</string>
     <string name="lastfm_own_key_set">Dodano</string>
     <string name="lastfm_own_key_missing">Wymagany przed zalogowaniem</string>

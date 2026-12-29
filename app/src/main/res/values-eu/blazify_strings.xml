@@ -250,9 +250,6 @@
     <string name="update_available_title">Eguneraketa erabilgarri</string>
     <string name="update_channel_name">Aplikazioaren eguneraketak</string>
     <string name="update_channel_desc">Aplikazioaren bertsio berriei buruzko jakinarazpenak</string>
-    <string name="speed">Erreprodukzio abiadura</string>
-    <string name="varispeed">Varispeed gaitu</string>
-    <string name="varispeed_description">Tonua erreprodukzio-abiadurarekin lotu, zinta batean bezalako azkartze eta moteltze efektuak lortzeko</string>
     <string name="integrations">Integrazioak</string>
     <string name="username">Erabiltzailea</string>
     <string name="password">Pasahitza</string>

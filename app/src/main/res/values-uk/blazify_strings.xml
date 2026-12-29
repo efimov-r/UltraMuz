@@ -314,7 +314,6 @@
     <string name="alarm_battery_optimization_title">Оптимізація батареї</string>
     <string name="alarm_battery_optimization_desc">Вимкніть оптимізацію батареї, щоб гарантувати вчасне спрацьовування будильника у фоновому режимі</string>
     <string name="resume_on_bluetooth_connect">Продовжити при підключенні Bluetooth</string>
-    <string name="speed">Швидкість відтворення</string>
     <string name="hide_youtube_shorts">Приховати YouTube Shorts</string>
     <string name="system_equalizer_desc">Відкриває вбудований еквалайзер Android</string>
     <string name="export_playlist">Експортувати список відтворення</string>
@@ -513,8 +512,6 @@
     <string name="update_open_downloads">Відкрити «Завантаження»</string>
     <string name="update_no_download">До цього випуску не додано збірки для завантаження.</string>
     <string name="update_up_to_date">У вас найновіша версія</string>
-    <string name="varispeed">Увімкнути варіошвидкість</string>
-    <string name="varispeed_description">Пов’язати висоту тону зі швидкістю відтворення, як на магнітній стрічці</string>
     <string name="lastfm_own_key">Ваш API-ключ Last.fm</string>
     <string name="lastfm_own_key_set">Додано</string>
     <string name="lastfm_own_key_missing">Потрібен перед входом</string>

@@ -80,7 +80,6 @@ import com.blazify.music.ui.component.AudioOutputDialog
 import com.blazify.music.utils.AudioOutput
 import com.blazify.music.constants.HiddenSongIdsKey
 import com.blazify.music.constants.ListItemHeight
-import com.blazify.music.constants.VarispeedKey
 import com.blazify.music.models.MediaMetadata
 import com.blazify.music.playback.ExoDownloadService
 import com.blazify.music.db.entities.Song
@@ -141,8 +140,6 @@ fun PlayerMenu(
     val liveBroadcasts by playerConnection.liveBroadcasts.collectAsStateWithLifecycle()
     val isLive = mediaMetadata.id in liveBroadcasts
     val playerVolume = playerConnection.service.playerVolume.collectAsStateWithLifecycle()
-
-    val varispeedMode by rememberPreference(VarispeedKey, defaultValue = false)
 
     val librarySong by database.song(mediaMetadata.id).collectAsStateWithLifecycle(initialValue = null)
     val coroutineScope = rememberCoroutineScope()
@@ -250,16 +247,6 @@ fun PlayerMenu(
     if (showPitchTempoDialog) {
         TempoPitchDialog(
             onDismiss = { showPitchTempoDialog = false },
-        )
-    }
-
-    var showSpeedDialog by rememberSaveable {
-        mutableStateOf(false)
-    }
-
-    if (showSpeedDialog) {
-        SpeedDialog(
-            onDismiss = { showSpeedDialog = false },
         )
     }
 
@@ -795,10 +782,7 @@ fun PlayerMenu(
                                             modifier = Modifier.size(24.dp),
                                         )
                                     },
-                                    onClick = {
-                                        if (!varispeedMode) showPitchTempoDialog = true
-                                        else showSpeedDialog = true
-                                    },
+                                    onClick = { showPitchTempoDialog = true },
                                 ),
                             )
                         }
@@ -882,64 +866,6 @@ fun TempoPitchDialog(onDismiss: () -> Unit) {
     )
 }
 
-@Composable
-fun SpeedDialog(onDismiss: () -> Unit) {
-    val playerConnection = LocalPlayerConnection.current ?: return
-    var speed by remember {
-        mutableFloatStateOf(playerConnection.player.playbackParameters.speed)
-    }
-    val updatePlaybackParameters = {
-        playerConnection.player.playbackParameters =
-            PlaybackParameters(speed, speed)
-    }
-
-    AlertDialog(
-        properties = DialogProperties(usePlatformDefaultWidth = false),
-        onDismissRequest = onDismiss,
-        title = {
-            Text(stringResource(R.string.speed))
-        },
-        dismissButton = {
-            TextButton(
-                onClick = {
-                    speed = 1f
-                    updatePlaybackParameters()
-                },
-            ) {
-                Text(stringResource(R.string.reset))
-            }
-        },
-        confirmButton = {
-            TextButton(
-                onClick = onDismiss,
-            ) {
-                Text(stringResource(android.R.string.ok))
-            }
-        },
-        text = {
-            Column {
-                ValueAdjuster(
-                    icon = R.drawable.speed,
-                    currentValue = speed,
-                    values = (0..35).map { round((0.25f + it * 0.05f) * 100) / 100 },
-                    onValueUpdate = {
-                        speed = it
-                        updatePlaybackParameters()
-                    },
-                    valueText = { "x$it" },
-                    modifier = Modifier.padding(bottom = 12.dp),
-                )
-                if (playerConnection.player.currentMetadata?.isEpisode == true) {
-                    Text(
-                        text = stringResource(R.string.podcast_speed_remembered),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            }
-        },
-    )
-}
 @Composable
 fun <T> ValueAdjuster(
     @DrawableRes icon: Int,

@@ -466,9 +466,6 @@
     <string name="enable_paxsenix">啟用 Paxsenix</string>
     <string name="enable_paxsenix_desc">來自 Paxsenix API 的高品質同步歌詞</string>
     <string name="alarm_disabled">已停用</string>
-    <string name="speed">播放速度</string>
-    <string name="varispeed">啟用變速功能</string>
-    <string name="varispeed_description">將音調與播放速度關聯起來，從而產生類似磁帶的加速和減速效果</string>
     <plurals name="alarm_playlist_song_count">
         <item quantity="other">%d 首歌曲</item>
     </plurals>

@@ -124,7 +124,6 @@ import com.blazify.music.constants.IgnoreAudioFocusKey
 import com.blazify.music.constants.HiddenSongIdsKey
 import com.blazify.music.constants.BlockedArtistsKey
 import com.blazify.music.constants.PodcastSpeedsKey
-import com.blazify.music.constants.VarispeedKey
 import com.blazify.music.constants.HistoryDuration
 import com.blazify.music.constants.LastFMUseNowPlaying
 import com.blazify.music.constants.MediaSessionConstants
@@ -526,8 +525,6 @@ class MusicService :
     private var lastPodcastSpeed: Float? = null
     // What songs were playing at before episodes started; put back when songs resume.
     private var speedBeforeEpisodes: Float? = null
-    @Volatile
-    private var cachedVarispeed = false
     @Volatile
     private var cachedShufflePlaylistFirst = false
     @Volatile
@@ -1126,9 +1123,6 @@ class MusicService :
         }
         scope.launch {
             dataStore.data.map { it[PodcastSpeedsKey].orEmpty() }.distinctUntilChanged().collect { podcastSpeeds = decodePodcastSpeeds(it) }
-        }
-        scope.launch {
-            dataStore.data.map { it[VarispeedKey] ?: false }.distinctUntilChanged().collect { cachedVarispeed = it }
         }
         scope.launch {
             dataStore.data.map { it[ShufflePlaylistFirstKey] ?: false }.distinctUntilChanged().collect { cachedShufflePlaylistFirst = it }
@@ -2918,9 +2912,7 @@ class MusicService :
             }
         if (target == current.speed) return
         lastPodcastSpeed = target
-        // Varispeed moves pitch along with speed; the default tempo and pitch mode leaves pitch alone.
-        val pitch = if (cachedVarispeed) target else current.pitch
-        player.playbackParameters = PlaybackParameters(target, pitch)
+        player.playbackParameters = PlaybackParameters(target, current.pitch)
     }
 
     /** Saves a speed the listener picked during an episode for that episode's show. */

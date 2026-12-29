@@ -422,9 +422,6 @@
     <string name="alarm_exact_permission_desc">Habilita el permiso para un tiempo preciso en la alarma, mejorando la fiabilidad cuando la aplicación esté en segundo plano</string>
     <string name="alarm_battery_optimization_title">Optimización de la batería</string>
     <string name="alarm_battery_optimization_desc">Deshabilita la optimización de batería para una alarma mas precisa en segundo plano</string>
-    <string name="speed">Velocidad de la reproducción</string>
-    <string name="varispeed">Habilitar Varispeed</string>
-    <string name="varispeed_description">Sincronizar el tono con la velocidad de reproducción para lograr efectos tipo cinta (más agudo al acelerar y más grave al ralentizar)</string>
     <string name="system_equalizer_desc">Abrir el ecualizador por defecto de Android</string>
     <string name="eq_wizard">Asistente de AutoEQ</string>
     <string name="eq_download_db">Descargar la base de datos de AutoEQ (17 MB)</string>

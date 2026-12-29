@@ -132,8 +132,6 @@ val PodcastSpeedsKey = stringPreferencesKey("podcastSpeeds")
 
 val IgnoreAudioFocusKey = booleanPreferencesKey("ignoreAudioFocus")
 
-val VarispeedKey = booleanPreferencesKey("varispeed")
-
 val PersistentQueueKey = booleanPreferencesKey("persistentQueue")
 val PersistentShuffleAcrossQueuesKey = booleanPreferencesKey("persistentShuffleAcrossQueues")
 val RememberShuffleAndRepeatKey = booleanPreferencesKey("rememberShuffleAndRepeat")

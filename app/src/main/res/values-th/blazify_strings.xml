@@ -469,9 +469,6 @@
     <string name="alarm_exact_permission_desc">อนุญาตให้ใช้งานการปลุกแบบตรงเวลา เพื่อเพิ่มความแม่นยำและความน่าเชื่อถือขณะทำงานอยู่เบื้องหลัง</string>
     <string name="alarm_battery_optimization_title">การเพิ่มประสิทธิภาพแบตเตอรี่</string>
     <string name="alarm_battery_optimization_desc">ปิดการเพิ่มประสิทธิภาพแบตเตอรี่ เพื่อให้นาฬิกาปลุกทำงานเบื้องหลังได้อย่างเสถียรมากขึ้น</string>
-    <string name="speed">ความเร็วในการเล่น</string>
-    <string name="varispeed">เปิดใช้งาน Varispeed</string>
-    <string name="varispeed_description">เชื่อมระดับเสียง (Pitch) กับความเร็วในการเล่น ทำให้เกิดเอฟเฟกต์เร่งหรือชะลอความเร็วแบบเทป</string>
     <string name="system_equalizer_desc">เปิดอีควอไลเซอร์ของระบบ Android</string>
     <string name="eq_wizard">ตัวช่วยตั้งค่า AutoEQ</string>
     <string name="eq_download_db">ดาวน์โหลดฐานข้อมูล AutoEQ (17 MB)</string>

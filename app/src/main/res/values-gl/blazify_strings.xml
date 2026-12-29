@@ -149,8 +149,6 @@
     <string name="update_available_title">Actualización dispoñible</string>
     <string name="update_channel_name">Actualizacións da aplicación</string>
     <string name="update_channel_desc">Notificacións sobre novas versións da aplicación</string>
-    <string name="speed">Velocidade de reprodución</string>
-    <string name="varispeed">Activar control de velocidade</string>
     <string name="password">Contrasinal</string>
     <string name="lastfm_integration">Integración con Last.fm</string>
     <string name="enable_scrobbling">Activar rexistro de reproducións</string>
@@ -454,7 +452,6 @@
     <string name="updater">Actualizador</string>
     <string name="check_for_updates">Procurar actualizacións automaticamente</string>
     <string name="update_notifications">Activar notificacións de actualización</string>
-    <string name="varispeed_description">Vincular o ton á velocidade de reprodución, creando un efecto de aceleración e desaceleración ao estilo dun casete</string>
     <string name="integrations">Integracións</string>
     <string name="username">Nome de usuario</string>
     <string name="mute">Silenciar</string>

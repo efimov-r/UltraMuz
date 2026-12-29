@@ -502,9 +502,6 @@
     <string name="parsed_from_link">Analizzato dal collegamento</string>
     <string name="enable_paxsenix">Abilita Paxsenix</string>
     <string name="enable_paxsenix_desc">Testi sincronizzati di alta qualità tramite API Paxsenix</string>
-    <string name="speed">Velocità di riproduzione</string>
-    <string name="varispeed">Abilita la velocità variabile</string>
-    <string name="varispeed_description">Collega l\'intonazione alla velocità di riproduzione, ottenendo effetti di accelerazione e rallentamento in stile nastro</string>
     <string name="back">Indietro</string>
     <string name="clear_search">Cancella ricerca</string>
     <string name="switch_to_list_view">Passa alla visualizzazione elenco</string>

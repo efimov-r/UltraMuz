@@ -170,9 +170,6 @@
     <string name="update_available_title">আপডেট উপলব্ধ আছে</string>
     <string name="update_channel_name">অ্যাপ আপডেট</string>
     <string name="update_channel_desc">অ্যাপের নতুন সংস্করণ সম্পর্কে নোটিফিকেশন</string>
-    <string name="speed">প্লেব্যাক গতি</string>
-    <string name="varispeed">Varispeed সক্রিয় করুন</string>
-    <string name="varispeed_description">পিচকে প্লেব্যাক গতির সাথে সংযোগ করে, যার ফলে টেপ-স্টাইলের গতি বৃদ্ধি এবং হ্রাসের প্রভাব তৈরি হয়</string>
     <string name="integrations">ইন্টিগ্রেশন</string>
     <string name="username">ব্যবহারকারীর নাম</string>
     <string name="password">পাসওয়ার্ড</string>

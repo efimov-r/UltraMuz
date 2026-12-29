@@ -146,7 +146,6 @@
     <string name="content_country">ডিফল্ট কন্টেন্টের দেশ</string>
     <string name="system_default">সিস্টেমের ডিফল্ট</string>
     <string name="player_and_audio">প্লেয়ার ও অডিও</string>
-    <string name="audio_quality">অডিও কোয়ালিটি</string>
     <string name="persistent_queue">অনবরত কিউ</string>
     <string name="skip_silence">নীরব সময়টুকু স্কিপ করুন</string>
     <string name="audio_normalization">অডিও নরমালাইজেশন</string>

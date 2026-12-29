@@ -327,10 +327,6 @@
     <string name="ai_deepl_formality_more">ทางการมากขึ้น</string>
     <string name="ai_deepl_formality_less">ทางการน้อยลง</string>
     <string name="resume_on_bluetooth_connect">เล่นต่อเมื่อเชื่อมต่อบลูทูธ</string>
-    <string name="display_density">ความหนาแน่นการแสดงผล</string>
-    <string name="restart">เริ่มต้นใหม่</string>
-    <string name="restart_required">ต้องรีสตาร์ท!</string>
-    <string name="density_restart_message">การเปลี่ยนความหนาแน่นของหน้าจอจะมีผลหลังจากรีสตาร์ทแอป คุณต้องการรีสตาร์ทตอนนี้หรือไม่?</string>
     <string name="enable_lrclib_desc">ฐานข้อมูลเนื้อเพลงแบบซิงค์ที่ขับเคลื่อนโดยชุมชนผู้ใช้</string>
     <string name="enable_kugou_desc">ดึงเนื้อเพลงจาก KuGou แพลตฟอร์มเพลงยอดนิยมของจีน</string>
     <string name="youtube_music_lyrics_note">หมายเหตุ: เนื้อเพลงจาก YouTube Music จะแสดงโดยอัตโนมัติเมื่อไม่มีแหล่งเนื้อเพลงอื่นให้ใช้งาน โดยทั่วไปเนื้อเพลงเหล่านี้มักไม่ซิงค์กับจังหวะเพลง</string>
@@ -631,8 +627,6 @@
     <string name="add_to_playlist_top">เพิ่มเพลงใหม่ไว้ด้านบนสุดของเพลย์ลิสต์</string>
     <string name="add_to_playlist_top_desc">ปิดเพื่อเพิ่มไว้ท้ายสุดแทน</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">ปรับขนาดในแนวนอน</string>
-    <string name="enable_landscape_scaling_desc">ปรับขนาดหน้าจอแอปในโหมดแนวนอนสำหรับจอขนาดใหญ่</string>
     <string name="song_not_found">ไม่พบเพลง</string>
     <string name="song_not_found_hint">ถือโทรศัพท์ให้ใกล้เสียงเพลงมากขึ้น รอช่วงที่มีเสียงร้องหรือทำนองที่ชัดเจน แล้วลองอีกครั้ง</string>
     <string name="finding_the_song">กำลังค้นหาเพลง…</string>

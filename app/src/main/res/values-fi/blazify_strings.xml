@@ -69,10 +69,6 @@
     <string name="default_style">Oletus</string>
     <string name="primary_color_style">Pääväri</string>
     <string name="tertiary_color_style">Tertiäärinen väri</string>
-    <string name="display_density">Näytön tiheys</string>
-    <string name="restart">Käynnistä uudelleen</string>
-    <string name="restart_required">Uudelleenkäynnistys vaaditaan!</string>
-    <string name="density_restart_message">Näytön tiheyden muutos tulee voimaan, kun sovellus käynnistetään uudelleen. Käynnistetäänkö nyt?</string>
     <string name="wavy">Aaltoileva</string>
     <string name="enable_swipe_thumbnail">Vaihda kappaletta pyyhkäisemällä</string>
     <string name="swipe_song_to_add">Pyyhkäise vasemmalle lisätäksesi kappaleen jonoon tai oikealle toistaaksesi sen seuraavaksi</string>
@@ -506,8 +502,6 @@
     <string name="play_all">Toista kaikki</string>
     <string name="enable_high_refresh_rate">Ota korkea virkistystaajuus käyttöön</string>
     <string name="enable_high_refresh_rate_desc">Pakottaa näytön toimimaan suurimmalla tuetulla virkistystaajuudella (esim. 120 Hz)</string>
-    <string name="enable_landscape_scaling">Vaakasuunnan skaalaus</string>
-    <string name="enable_landscape_scaling_desc">Skaalaa käyttöliittymä vaakatilassa suurempia näyttöjä varten</string>
     <string name="recognize_music">Tunnista musiikki</string>
     <string name="tap_to_recognize">Tunnista napauttamalla</string>
     <string name="listening">Kuunnellaan…</string>

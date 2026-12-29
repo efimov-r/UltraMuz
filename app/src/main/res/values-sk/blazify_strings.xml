@@ -241,10 +241,6 @@
     <string name="seek_amount">Dĺžka skoku</string>
     <string name="seek_amount_description">O koľko sa posunie dvojité klepnutie na obal alebo otočenie platne: %1$d s</string>
     <string name="seek_amount_seconds">%1$d s</string>
-    <string name="display_density">Hustota zobrazenia</string>
-    <string name="restart">Reštartovať</string>
-    <string name="restart_required">Vyžaduje sa reštart!</string>
-    <string name="density_restart_message">Zmena hustoty zobrazenia sa prejaví po reštarte aplikácie. Reštartovať teraz?</string>
     <string name="enable_lrclib_desc">Komunitná databáza synchronizovaných textov</string>
     <string name="enable_kugou_desc">Načíta texty z KuGou, populárnej čínskej hudobnej platformy</string>
     <string name="youtube_music_lyrics_note">POZNÁMKA: Texty z YouTube Music sa zobrazia automaticky, keď nie je dostupný iný zdroj. Zvyčajne nie sú synchronizované</string>
@@ -523,8 +519,6 @@
     <string name="play_all">Prehrať všetko</string>
     <string name="enable_high_refresh_rate">Povoliť vysokú obnovovaciu frekvenciu</string>
     <string name="enable_high_refresh_rate_desc">Vynúti, aby displej bežal na najvyššej podporovanej obnovovacej frekvencii (napr. 120 Hz)</string>
-    <string name="enable_landscape_scaling">Škálovanie na šírku</string>
-    <string name="enable_landscape_scaling_desc">Škálovať rozhranie v režime na šírku pre väčšie obrazovky</string>
     <string name="recognize_music">Rozpoznať hudbu</string>
     <string name="tap_to_recognize">Klepnutím rozpoznáte</string>
     <string name="listening">Počúva sa…</string>

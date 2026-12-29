@@ -116,8 +116,6 @@
     <string name="weekly_most_playlist_name">Veckans mest</string>
     <string name="monthly_most_playlist_name">Månadens mest</string>
     <string name="crop_album_art_desc">Tvinga kvadratiskt bildformat genom att beskära videons minatyrbild</string>
-    <string name="restart">Starta om</string>
-    <string name="restart_required">Omstart krävs</string>
     <string name="enable_lrclib_desc">Communitydriven synkroniserad databas för låttexter</string>
     <string name="enable_kugou_desc">Hämtar låttexter från KoGou, en populär Kinesisk musikplattform</string>
     <string name="youtube_music_lyrics_note">OBS: Låttexter från YouTube Music kommer användas när andra låttexttjänster inte är tillgängliga. Låttexter från YTM är oftast inte synkroniserade.</string>
@@ -132,8 +130,6 @@
     <string name="seek_amount">Hopplängd</string>
     <string name="seek_amount_description">Hur långt ett dubbeltryck på omslaget, eller ett varv på skivan, hoppar: %1$d sekunder</string>
     <string name="seek_amount_seconds">%1$d sekunder</string>
-    <string name="display_density">Skärmtäthet</string>
-    <string name="density_restart_message">Ändringen av skärmtäthet börjar gälla när appen startas om. Starta om nu?</string>
     <string name="enable_paxsenix">Aktivera Paxsenix</string>
     <string name="enable_paxsenix_desc">Synkroniserade låttexter i hög kvalitet från Paxsenix API</string>
     <string name="enable_lyricsplus">Aktivera LyricsPlus</string>
@@ -515,8 +511,6 @@
     <string name="play_all">Spela alla</string>
     <string name="enable_high_refresh_rate">Aktivera hög uppdateringsfrekvens</string>
     <string name="enable_high_refresh_rate_desc">Tvingar skärmen att köra med högsta uppdateringsfrekvens som stöds (t.ex. 120 Hz)</string>
-    <string name="enable_landscape_scaling">Skalning i liggande läge</string>
-    <string name="enable_landscape_scaling_desc">Skala gränssnittet i liggande läge för större skärmar</string>
     <string name="recognize_music">Känn igen musik</string>
     <string name="tap_to_recognize">Tryck för att känna igen</string>
     <string name="listening">Lyssnar…</string>

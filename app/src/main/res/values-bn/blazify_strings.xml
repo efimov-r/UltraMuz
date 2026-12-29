@@ -53,10 +53,6 @@
     <string name="default_style">ডিফল্ট</string>
     <string name="primary_color_style">প্রাথমিক রং</string>
     <string name="tertiary_color_style">তৃতীয় স্তরের রং</string>
-    <string name="display_density">ডিসপ্লে ঘনত্ব</string>
-    <string name="restart">রিস্টার্ট</string>
-    <string name="restart_required">রিস্টার্ট করা প্রয়োজন!</string>
-    <string name="density_restart_message">অ্যাপটি রিস্টার্ট করার পর ডিসপ্লে ঘনত্বের পরিবর্তনটি কার্যকর হবে। এখনই রিস্টার্ট করবেন?</string>
     <string name="wavy">ঢেউ খেলানো</string>
     <string name="enable_swipe_thumbnail">সোয়াইপ করে গান পরিবর্তন করার সুবিধাটি চালু করুন</string>
     <string name="swipe_song_to_add">গানটি সারিতে যোগ করতে বামে সোয়াইপ করুন, অথবা এরপরে বাজাতে ডানে সোয়াইপ করুন</string>
@@ -630,8 +626,6 @@
     <string name="add_to_playlist_top">নতুন গান প্লেলিস্টের শুরুতে যোগ করুন</string>
     <string name="add_to_playlist_top_desc">বন্ধ করলে গানগুলো শেষে যোগ হবে</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">ল্যান্ডস্কেপ স্কেলিং</string>
-    <string name="enable_landscape_scaling_desc">বড় স্ক্রিনের জন্য ল্যান্ডস্কেপ মোডে UI স্কেল করুন</string>
     <string name="song_not_found">গান পাওয়া যায়নি</string>
     <string name="song_not_found_hint">ফোনটি গানের আরও কাছে ধরুন, গাওয়া বা স্পষ্ট সুরের কোনো অংশের জন্য অপেক্ষা করুন, তারপর আবার চেষ্টা করুন।</string>
     <string name="finding_the_song">গানটি খোঁজা হচ্ছে…</string>

@@ -333,10 +333,6 @@
     <string name="ai_deepl_formality_more">Более формально</string>
     <string name="ai_deepl_formality_less">Менее формально</string>
     <string name="resume_on_bluetooth_connect">Возобновлять при подключении Bluetooth</string>
-    <string name="display_density">Плотность интерфейса</string>
-    <string name="restart">Перезапустить</string>
-    <string name="restart_required">Требуется перезапуск!</string>
-    <string name="density_restart_message">Изменение плотности интерфейса вступит в силу после перезапуска приложения. Перезапустить сейчас?</string>
     <string name="enable_lrclib_desc">База синхронизированных текстов песен, поддерживаемая сообществом</string>
     <string name="enable_kugou_desc">Загружает тексты песен из KuGou, популярной китайской музыкальной платформы</string>
     <string name="youtube_music_lyrics_note">ПРИМЕЧАНИЕ: Тексты из YouTube Music будут показываться автоматически, если нет других источников. Обычно они не синхронизированы</string>
@@ -591,8 +587,6 @@
     <string name="add_to_playlist_top">Добавлять новые песни в начало плейлистов</string>
     <string name="add_to_playlist_top_desc">Отключите, чтобы добавлять их в конец</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Масштаб в горизонтальном режиме</string>
-    <string name="enable_landscape_scaling_desc">Масштабировать интерфейс в горизонтальной ориентации для больших экранов</string>
     <string name="speed_dial_pin_hint">Оставляет в сетке вверху Главной</string>
     <string name="speed_dial_unpin_hint">Убирает из сетки вверху Главной</string>
     <string name="dont_play_this_song">Не включать эту песню</string>

@@ -342,10 +342,6 @@
         <item quantity="many">%d épisodes</item>
         <item quantity="other">%d épisodes</item>
     </plurals>
-    <string name="display_density">Densité d\'affichage</string>
-    <string name="restart">Redémarrer</string>
-    <string name="restart_required">Redémarrage requis !</string>
-    <string name="density_restart_message">La modification de la densité d\'affichage sera effective après le redémarrage de l\'application. Redémarrer maintenant ?</string>
     <string name="enable_lrclib_desc">Base de données communautaire de paroles synchronisées</string>
     <string name="enable_kugou_desc">Récupère les paroles depuis KuGou, une plateforme musicale chinoise très populaire</string>
     <string name="youtube_music_lyrics_note">REMARQUE : les paroles de YouTube Music s\'affichent automatiquement lorsqu\'aucune autre source n\'est disponible. Elles ne sont généralement pas synchronisées</string>
@@ -588,8 +584,6 @@
     <string name="add_to_playlist_top">Ajouter les nouveaux titres en haut des playlists</string>
     <string name="add_to_playlist_top_desc">Désactivez pour les ajouter à la fin</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Mise à l\'échelle en paysage</string>
-    <string name="enable_landscape_scaling_desc">Adapter l\'interface en mode paysage pour les grands écrans</string>
     <string name="speed_dial_pin_hint">Le maintient dans la grille en haut de la page d\'accueil</string>
     <string name="speed_dial_unpin_hint">Le retire de la grille en haut de la page d\'accueil</string>
     <string name="dont_play_this_song">Ne pas lire ce titre</string>

@@ -78,10 +78,6 @@
     <string name="seek_amount_seconds">%1$d సెకన్లు</string>
     <string name="primary_color_style">ప్రాథమిక రంగు</string>
     <string name="tertiary_color_style">తృతీయ రంగు</string>
-    <string name="display_density">డిస్‌ప్లే సాంద్రత</string>
-    <string name="restart">రీస్టార్ట్ చేయి</string>
-    <string name="restart_required">రీస్టార్ట్ అవసరం!</string>
-    <string name="density_restart_message">యాప్‌ను రీస్టార్ట్ చేసిన తర్వాత డిస్‌ప్లే సాంద్రత మార్పు అమలవుతుంది. ఇప్పుడే రీస్టార్ట్ చేయాలా?</string>
     <string name="wavy">అలల ఆకారం</string>
     <string name="enable_swipe_thumbnail">స్వైప్ చేసి పాట మార్చడం ఆన్ చేయి</string>
     <string name="swipe_song_to_add">పాటను క్యూలో చేర్చడానికి ఎడమకు, తర్వాత ప్లే చేయడానికి కుడికి స్వైప్ చేయండి</string>
@@ -515,8 +511,6 @@
     <string name="play_all">అన్నీ ప్లే చేయి</string>
     <string name="enable_high_refresh_rate">అధిక రిఫ్రెష్ రేట్ ఆన్ చేయి</string>
     <string name="enable_high_refresh_rate_desc">డిస్‌ప్లేను దాని గరిష్ఠ రిఫ్రెష్ రేట్‌లో (ఉదా. 120Hz) నడిచేలా చేస్తుంది</string>
-    <string name="enable_landscape_scaling">ల్యాండ్‌స్కేప్ స్కేలింగ్</string>
-    <string name="enable_landscape_scaling_desc">పెద్ద స్క్రీన్‌ల కోసం ల్యాండ్‌స్కేప్ మోడ్‌లో UIని స్కేల్ చేయి</string>
     <string name="recognize_music">సంగీతాన్ని గుర్తించు</string>
     <string name="tap_to_recognize">గుర్తించడానికి ట్యాప్ చేయండి</string>
     <string name="listening">వింటోంది…</string>

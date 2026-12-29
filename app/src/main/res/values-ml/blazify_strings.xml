@@ -69,10 +69,6 @@
     <string name="default_style">ഡിഫോൾട്ട്</string>
     <string name="primary_color_style">പ്രാഥമിക നിറം</string>
     <string name="tertiary_color_style">തൃതീയ നിറം</string>
-    <string name="display_density">ഡിസ്‌പ്ലേ ഡെൻസിറ്റി</string>
-    <string name="restart">റീസ്റ്റാർട്ട്</string>
-    <string name="restart_required">റീസ്റ്റാർട്ട് ആവശ്യമാണ്!</string>
-    <string name="density_restart_message">ആപ്പ് റീസ്റ്റാർട്ട് ചെയ്ത ശേഷം ഡിസ്‌പ്ലേ ഡെൻസിറ്റി മാറ്റം പ്രാബല്യത്തിൽ വരും. ഇപ്പോൾ റീസ്റ്റാർട്ട് ചെയ്യണോ?</string>
     <string name="wavy">തരംഗം</string>
     <string name="enable_swipe_thumbnail">പാട്ട് മാറ്റാൻ സ്വൈപ്പ് ഓണാക്കുക</string>
     <string name="swipe_song_to_add">പാട്ട് ക്യൂവിൽ ചേർക്കാൻ ഇടത്തോട്ടും അടുത്തതായി പ്ലേ ചെയ്യാൻ വലത്തോട്ടും സ്വൈപ്പ് ചെയ്യുക</string>
@@ -506,8 +502,6 @@
     <string name="play_all">എല്ലാം പ്ലേ ചെയ്യുക</string>
     <string name="enable_high_refresh_rate">ഉയർന്ന റിഫ്രഷ് റേറ്റ് ഓണാക്കുക</string>
     <string name="enable_high_refresh_rate_desc">ഡിസ്‌പ്ലേ പിന്തുണയ്ക്കുന്ന ഏറ്റവും ഉയർന്ന റിഫ്രഷ് റേറ്റിൽ (ഉദാ. 120Hz) പ്രവർത്തിപ്പിക്കുന്നു</string>
-    <string name="enable_landscape_scaling">ലാൻഡ്‌സ്‌കേപ്പ് സ്കെയിലിംഗ്</string>
-    <string name="enable_landscape_scaling_desc">വലിയ സ്ക്രീനുകൾക്കായി ലാൻഡ്‌സ്‌കേപ്പ് മോഡിൽ UI സ്കെയിൽ ചെയ്യുക</string>
     <string name="recognize_music">സംഗീതം തിരിച്ചറിയുക</string>
     <string name="tap_to_recognize">തിരിച്ചറിയാൻ ടാപ്പ് ചെയ്യുക</string>
     <string name="listening">കേൾക്കുന്നു…</string>

@@ -242,14 +242,10 @@
     <string name="crop_album_art">Обрізати обкладинку альбому</string>
     <string name="crop_album_art_desc">Примусово обрізати мініатюри відео для збереження квадратного співвідношення сторін</string>
     <string name="keep_screen_on_when_player_is_expanded">Залишати екран увімкненим, коли програвач розгорнуто</string>
-    <string name="display_density">Щільність відображення</string>
-    <string name="restart">Перезапустити</string>
-    <string name="density_restart_message">Зміна щільності відображення почне діяти після перезапуску програми. Ви хочете перезапустити зараз?</string>
     <string name="mixes">Мікси</string>
     <string name="parsed_from_link">Отримано з посилання</string>
     <string name="weekly_most_playlist_name">Найпопулярніше за тиждень</string>
     <string name="monthly_most_playlist_name">Найпопулярніше за місяць</string>
-    <string name="restart_required">Потрібен перезапуск!</string>
     <string name="enable_lrclib_desc">База синхронізованих текстів пісень, яку підтримує спільнота</string>
     <string name="enable_kugou_desc">Завантажує тексти пісень з KuGou, популярної китайської музичної платформи</string>
     <string name="youtube_music_lyrics_note">ПРИМІТКА: Тексти пісень з YouTube Music відображатимуться автоматично, якщо інших джерел немає. Зазвичай вони не синхронізуються</string>
@@ -536,8 +532,6 @@
     <string name="palette_amber">Бурштинова</string>
     <string name="palette_blue_grey">Синьо-сіра</string>
     <string name="cd_palette_item">Палітра %1$s</string>
-    <string name="enable_landscape_scaling">Масштабування в альбомному режимі</string>
-    <string name="enable_landscape_scaling_desc">Масштабувати інтерфейс в альбомному режимі для великих екранів</string>
     <string name="song_not_found">Пісню не знайдено</string>
     <string name="song_not_found_hint">Піднесіть телефон ближче до музики, дочекайтеся частини зі співом або чіткою мелодією та спробуйте ще раз.</string>
     <string name="finding_the_song">Шукаємо пісню…</string>

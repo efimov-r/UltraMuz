@@ -327,10 +327,6 @@
     <string name="prevent_duplicate_tracks_in_queue">Cegah lagu yang sama di antrean</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Saat menambahkan lagu yang sudah ada di antrean, lagu tersebut akan dipindahkan dari posisi sebelumnya daripada ditambahkan lagi</string>
     <string name="resume_on_bluetooth_connect">Lanjutkan saat koneksi Bluetooth tersambung</string>
-    <string name="display_density">Skala tampilan</string>
-    <string name="restart">Mulai ulang</string>
-    <string name="restart_required">Perlu dinyalakan ulang!</string>
-    <string name="density_restart_message">Perubahan kepadatan tampilan akan berlaku setelah aplikasi di-restart. Restart sekarang?</string>
     <string name="enable_lrclib_desc">Database lirik sinkron dari komunitas</string>
     <string name="enable_kugou_desc">Mengambil lirik dari KuGou, platform musik populer asal Cina</string>
     <string name="youtube_music_lyrics_note">CATATAN: Lirik dari YouTube Music akan otomatis ditampilkan jika lirik lain tidak tersedia. Biasanya lirik tidak sinkron.</string>
@@ -582,8 +578,6 @@
     <string name="add_to_playlist_top">Tambahkan lagu baru ke atas playlist</string>
     <string name="add_to_playlist_top_desc">Matikan untuk menambahkannya ke akhir</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Skala Lanskap</string>
-    <string name="enable_landscape_scaling_desc">Skalakan UI dalam mode lanskap untuk layar yang lebih besar</string>
     <string name="speed_dial_pin_hint">Menyimpannya di kisi bagian atas Beranda</string>
     <string name="speed_dial_unpin_hint">Mengeluarkannya dari kisi bagian atas Beranda</string>
     <string name="dont_play_this_song">Jangan putar lagu ini</string>

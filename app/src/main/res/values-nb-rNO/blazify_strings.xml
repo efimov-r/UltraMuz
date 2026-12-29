@@ -92,7 +92,6 @@
     <string name="show_wrapped_card">Vis Wrapped-kort</string>
     <string name="skip_silence_desc">Hopp forbi stille deler av sanger</string>
     <string name="monthly_most_playlist_name">Månedlig mest</string>
-    <string name="restart">Restart</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">En <annotation type="accent">gammeldags radio</annotation> spiller sangene dine</string>
     <string name="whats_new_radio_player_desc">Et nytt spillerdesign: omslaget i et vindu, en skalanål som følger sangen, én knott for avspilling og pause og én for lydstyrken.</string>
@@ -105,9 +104,6 @@
     <string name="seek_amount">Spolelengde</string>
     <string name="seek_amount_description">Hvor langt et dobbelttrykk på omslaget, eller en vridning av platen, hopper: %1$d sekunder</string>
     <string name="seek_amount_seconds">%1$d sekunder</string>
-    <string name="display_density">Skjermtetthet</string>
-    <string name="restart_required">Omstart kreves!</string>
-    <string name="density_restart_message">Endringen av skjermtetthet trer i kraft etter at appen startes på nytt. Starte på nytt nå?</string>
     <string name="enable_lrclib_desc">Fellesskapsdrevet database med synkroniserte sangtekster</string>
     <string name="enable_kugou_desc">Henter sangtekster fra KuGou, en populær kinesisk musikkplattform</string>
     <string name="youtube_music_lyrics_note">MERK: Sangtekster fra YouTube Music vises automatisk når ingen annen kilde er tilgjengelig. De er vanligvis ikke synkroniserte</string>
@@ -515,8 +511,6 @@
     <string name="play_all">Spill alle</string>
     <string name="enable_high_refresh_rate">Slå på høy oppdateringsfrekvens</string>
     <string name="enable_high_refresh_rate_desc">Tvinger skjermen til å kjøre på høyeste støttede oppdateringsfrekvens (f.eks. 120 Hz)</string>
-    <string name="enable_landscape_scaling">Skalering i liggende modus</string>
-    <string name="enable_landscape_scaling_desc">Skaler grensesnittet i liggende modus for større skjermer</string>
     <string name="recognize_music">Gjenkjenn musikk</string>
     <string name="tap_to_recognize">Trykk for å gjenkjenne</string>
     <string name="listening">Lytter…</string>

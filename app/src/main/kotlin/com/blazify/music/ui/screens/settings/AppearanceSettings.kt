@@ -6,9 +6,6 @@
 
 package com.blazify.music.ui.screens.settings
 
-import android.app.Activity
-import android.content.Context
-import android.content.Intent
 import android.os.Build
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -59,17 +56,13 @@ import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.core.content.edit
 import androidx.navigation.NavController
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.R
 import com.blazify.music.constants.CropAlbumArtDefault
 import com.blazify.music.constants.CropAlbumArtKey
-import com.blazify.music.constants.DensityScale
-import com.blazify.music.constants.DensityScaleKey
 import com.blazify.music.constants.DynamicThemeKey
 import com.blazify.music.constants.EnableHighRefreshRateKey
-import com.blazify.music.constants.EnableLandscapeScalingKey
 import com.blazify.music.constants.HidePlayerThumbnailKey
 import com.blazify.music.constants.MiniPlayerBackgroundStyle
 import com.blazify.music.constants.MiniPlayerBackgroundStyleKey
@@ -117,7 +110,6 @@ import androidx.compose.ui.zIndex
 @Composable
 fun AppearanceSettings(
     navController: NavController,
-    activity: Activity,
     snackbarHostState: SnackbarHostState,
 ) {
     val (dynamicTheme, onDynamicThemeChange) =
@@ -129,11 +121,6 @@ fun AppearanceSettings(
         rememberPreference(
             EnableHighRefreshRateKey,
             defaultValue = true,
-        )
-    val (enableLandscapeScaling, onEnableLandscapeScalingChange) =
-        rememberPreference(
-            EnableLandscapeScalingKey,
-            defaultValue = false,
         )
     val (selectedThemeColorInt) =
         rememberPreference(
@@ -177,26 +164,6 @@ fun AppearanceSettings(
             SwipeSensitivityKey,
             defaultValue = 0.73f,
         )
-
-    // Density scale preferences
-    val context = activity as Context
-    val sharedPreferences = remember { context.getSharedPreferences("blazify_settings", Context.MODE_PRIVATE) }
-    val prefDensityScale =
-        remember(sharedPreferences) {
-            sharedPreferences.getFloat("density_scale_factor", 1.0f)
-        }
-    val (densityScale, setDensityScale) = rememberPreference(DensityScaleKey, defaultValue = prefDensityScale)
-    var showRestartDialog by rememberSaveable { mutableStateOf(false) }
-    var showDensityScaleDialog by rememberSaveable { mutableStateOf(false) }
-
-    val onDensityScaleChange: (Float) -> Unit = { newScale ->
-        setDensityScale(newScale)
-        // Write to SharedPreferences for DensityScaler to read on next startup
-        sharedPreferences.edit {
-            putFloat("density_scale_factor", newScale)
-        }
-        showRestartDialog = true
-    }
 
     val (swipeToSong, onSwipeToSongChange) =
         rememberPreference(
@@ -289,85 +256,6 @@ fun AppearanceSettings(
         )
     }
 
-    if (showRestartDialog) {
-        DefaultDialog(
-            onDismiss = { showRestartDialog = false },
-            buttons = {
-                TextButton(
-                    onClick = { showRestartDialog = false },
-                ) {
-                    Text(text = stringResource(android.R.string.cancel))
-                }
-                TextButton(
-                    onClick = {
-                        showRestartDialog = false
-                        val intent =
-                            context.packageManager.getLaunchIntentForPackage(context.packageName)?.apply {
-                                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-                            }
-                        context.startActivity(intent)
-                        Runtime.getRuntime().exit(0)
-                    },
-                ) {
-                    Text(text = stringResource(R.string.restart))
-                }
-            },
-        ) {
-            Column(
-                verticalArrangement = Arrangement.spacedBy(16.dp),
-            ) {
-                Text(
-                    text = stringResource(R.string.restart_required),
-                    style = MaterialTheme.typography.titleLarge,
-                )
-                Text(
-                    text = stringResource(R.string.density_restart_message),
-                    style = MaterialTheme.typography.bodyMedium,
-                )
-            }
-        }
-    }
-
-    if (showDensityScaleDialog) {
-        DefaultDialog(
-            onDismiss = { showDensityScaleDialog = false },
-            buttons = {
-                TextButton(
-                    onClick = { showDensityScaleDialog = false },
-                ) {
-                    Text(text = stringResource(android.R.string.cancel))
-                }
-            },
-        ) {
-            Column {
-                DensityScale.entries.forEach { scale ->
-                    Row(
-                        modifier =
-                            Modifier
-                                .fillMaxWidth()
-                                .clickable {
-                                    onDensityScaleChange(scale.value)
-                                    showDensityScaleDialog = false
-                                }.padding(16.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Text(
-                            text = scale.label,
-                            style = MaterialTheme.typography.bodyLarge,
-                            color =
-                                if (densityScale == scale.value) {
-                                    MaterialTheme.colorScheme.primary
-                                } else {
-                                    MaterialTheme.colorScheme.onSurface
-                                },
-                        )
-                    }
-                }
-            }
-        }
-    }
-
-
     Column(
         Modifier
             .windowInsetsPadding(LocalPlayerAwareWindowInsets.current)
@@ -400,30 +288,6 @@ fun AppearanceSettings(
                                 )
                             },
                             onClick = { onEnableHighRefreshRateChange(!enableHighRefreshRate) },
-                        ),
-                    )
-                    add(
-                        Material3SettingsItem(
-                            icon = painterResource(R.drawable.fullscreen),
-                            title = { Text(stringResource(R.string.enable_landscape_scaling)) },
-                            description = { Text(stringResource(R.string.enable_landscape_scaling_desc)) },
-                            trailingContent = {
-                                Switch(
-                                    checked = enableLandscapeScaling,
-                                    onCheckedChange = onEnableLandscapeScalingChange,
-                                    thumbContent = {
-                                        Icon(
-                                            painter =
-                                                painterResource(
-                                                    id = if (enableLandscapeScaling) R.drawable.check else R.drawable.close,
-                                                ),
-                                            contentDescription = null,
-                                            modifier = Modifier.size(SwitchDefaults.IconSize),
-                                        )
-                                    },
-                                )
-                            },
-                            onClick = { onEnableLandscapeScalingChange(!enableLandscapeScaling) },
                         ),
                     )
                     // Only show dynamic theme option when using the default/dynamic color
@@ -698,14 +562,6 @@ fun AppearanceSettings(
                             )
                         },
                         onClick = { onSwipeToRemoveSongChange(!swipeToRemoveSong) },
-                    ),
-                    Material3SettingsItem(
-                        icon = painterResource(R.drawable.grid_view),
-                        title = { Text(stringResource(R.string.display_density)) },
-                        description = {
-                            Text(DensityScale.fromValue(densityScale).label)
-                        },
-                        onClick = { showDensityScaleDialog = true },
                     ),
                 ),
         )

@@ -327,10 +327,6 @@
     <string name="ai_deepl_formality_more">更正式</string>
     <string name="ai_deepl_formality_less">不太正式</string>
     <string name="resume_on_bluetooth_connect">蓝牙连接后恢复播放</string>
-    <string name="display_density">显示密度</string>
-    <string name="restart">重启</string>
-    <string name="restart_required">需要重启！</string>
-    <string name="density_restart_message">显示密度更改将在重启应用后生效。现在重启？</string>
     <string name="enable_lrclib_desc">社区驱动的同步歌词数据库</string>
     <string name="enable_kugou_desc">从中国热门音乐平台酷狗获取歌词</string>
     <string name="youtube_music_lyrics_note">注意：当没有其他可用来源时，YouTube Music 的歌词将自动显示，这些歌词通常不同步</string>
@@ -582,8 +578,6 @@
     <string name="add_to_playlist_top">将新歌曲添加到歌单顶部</string>
     <string name="add_to_playlist_top_desc">关闭后会添加到末尾</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">横屏缩放</string>
-    <string name="enable_landscape_scaling_desc">在横屏模式下为大屏幕缩放界面</string>
     <string name="speed_dial_pin_hint">将其保留在主页顶部的网格中</string>
     <string name="speed_dial_unpin_hint">将其从主页顶部的网格中移除</string>
     <string name="dont_play_this_song">不要播放这首歌</string>

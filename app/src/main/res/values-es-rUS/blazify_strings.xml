@@ -331,10 +331,6 @@
     <string name="importing_csv">Importando CSV</string>
     <string name="recently_converted">Convertidos Recientemente</string>
     <string name="column_label">Columna %d</string>
-    <string name="display_density">Densidad de la pantalla</string>
-    <string name="restart">Reiniciar</string>
-    <string name="restart_required">Reinicio requerido!</string>
-    <string name="density_restart_message">El cambio de densidad de la pantalla se aplicará después de reiniciar la aplicación. ¿Reiniciar ahora?</string>
     <string name="found_in_settings_content">Encontrado en ajustes &gt; Contenido</string>
     <string name="plays">reproducciones</string>
     <string name="speed_dial">Velocidad de reproducción</string>
@@ -583,8 +579,6 @@
     <string name="add_to_playlist_top">Agregar canciones nuevas al principio de las listas</string>
     <string name="add_to_playlist_top_desc">Desactívalo para agregarlas al final</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Escala en horizontal</string>
-    <string name="enable_landscape_scaling_desc">Escala la interfaz en horizontal para pantallas grandes</string>
     <string name="speed_dial_pin_hint">La mantiene en la cuadrícula de arriba de Inicio</string>
     <string name="speed_dial_unpin_hint">La quita de la cuadrícula de arriba de Inicio</string>
     <string name="dont_play_this_song">No reproducir esta canción</string>

@@ -331,10 +331,6 @@
     <string name="ai_deepl_formality_more">Mai formal</string>
     <string name="ai_deepl_formality_less">Mai puțin formal</string>
     <string name="resume_on_bluetooth_connect">Reia redarea la conectarea unui dispozitiv Bluetooth</string>
-    <string name="display_density">Densitatea afișajului</string>
-    <string name="restart">Repornire</string>
-    <string name="restart_required">Repornire necesară!</string>
-    <string name="density_restart_message">Modificarea densității afișajului va avea efect după repornirea aplicației. Repornești acum?</string>
     <string name="enable_lrclib_desc">Bază de date pentru versuri sincronizate condusă de comunitate</string>
     <string name="enable_kugou_desc">Preia versurile de pe KuGou, o platformă populară chinezească de muzică</string>
     <string name="youtube_music_lyrics_note">NOTĂ: Versurile de pe YouTube Music vor fi afișate automat atunci când alte versuri nu sunt disponibile. Acestea nu sunt de obicei sincronizate</string>
@@ -639,8 +635,6 @@
     <string name="add_to_playlist_top">Adaugă melodiile noi la începutul playlisturilor</string>
     <string name="add_to_playlist_top_desc">Dezactivează pentru a le adăuga la final</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Scalare în modul peisaj</string>
-    <string name="enable_landscape_scaling_desc">Scalează interfața în modul peisaj pentru ecrane mai mari</string>
     <string name="song_not_found">Melodia nu a fost găsită</string>
     <string name="song_not_found_hint">Ține telefonul mai aproape de muzică, așteaptă o parte cu voce sau o melodie clară și încearcă din nou.</string>
     <string name="finding_the_song">Se caută melodia…</string>

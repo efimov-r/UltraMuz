@@ -74,10 +74,6 @@
     <string name="default_style">இயல்புநிலை</string>
     <string name="primary_color_style">முதன்மை நிறம்</string>
     <string name="tertiary_color_style">மூன்றாம் நிலை நிறம்</string>
-    <string name="display_density">திரை அடர்த்தி</string>
-    <string name="restart">மறுதொடக்கு</string>
-    <string name="restart_required">மறுதொடக்கம் தேவை!</string>
-    <string name="density_restart_message">ஆப்பை மறுதொடக்கம் செய்த பிறகு திரை அடர்த்தி மாற்றம் நடைமுறைக்கு வரும். இப்போது மறுதொடக்கம் செய்யவா?</string>
     <string name="wavy">அலை</string>
     <string name="enable_swipe_thumbnail">பாடலை மாற்ற ஸ்வைப் செய்வதை இயக்கு</string>
     <string name="swipe_song_to_add">வரிசையில் சேர்க்க இடப்பக்கம் ஸ்வைப் செய்யவும், அடுத்து இயக்க வலப்பக்கம் ஸ்வைப் செய்யவும்</string>
@@ -511,8 +507,6 @@
     <string name="play_all">அனைத்தையும் இயக்கு</string>
     <string name="enable_high_refresh_rate">உயர் புதுப்பிப்பு வீதத்தை இயக்கு</string>
     <string name="enable_high_refresh_rate_desc">திரையை அதன் அதிகபட்ச புதுப்பிப்பு வீதத்தில் இயங்கச் செய்யும் (எ.கா. 120Hz)</string>
-    <string name="enable_landscape_scaling">கிடைமட்ட அளவாக்கம்</string>
-    <string name="enable_landscape_scaling_desc">பெரிய திரைகளுக்கு கிடைமட்டப் பயன்முறையில் UI ஐ அளவாக்கு</string>
     <string name="recognize_music">இசையை அடையாளம் காண்</string>
     <string name="tap_to_recognize">அடையாளம் காணத் தட்டவும்</string>
     <string name="listening">கேட்கிறது…</string>

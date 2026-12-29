@@ -82,10 +82,6 @@
     <string name="seek_amount">Korak premotavanja</string>
     <string name="seek_amount_description">Koliko skače dvostruki dodir na omot ili okret ploče: %1$d sekundi</string>
     <string name="seek_amount_seconds">%1$d sekundi</string>
-    <string name="display_density">Gustina prikaza</string>
-    <string name="restart">Ponovo pokreni</string>
-    <string name="restart_required">Potrebno je ponovno pokretanje!</string>
-    <string name="density_restart_message">Promena gustine prikaza stupiće na snagu nakon ponovnog pokretanja aplikacije. Pokrenuti ponovo sada?</string>
     <string name="wavy">Talasasto</string>
     <string name="swipe_song_to_remove">Prevuci da ukloniš pesmu iz plejliste</string>
     <string name="enable_lrclib_desc">Baza sinhronizovanih tekstova koju gradi zajednica</string>
@@ -516,8 +512,6 @@
     <string name="play_all">Pusti sve</string>
     <string name="enable_high_refresh_rate">Omogući visoku učestalost osvežavanja</string>
     <string name="enable_high_refresh_rate_desc">Primorava ekran da radi na najvišoj podržanoj učestalosti osvežavanja (npr. 120Hz)</string>
-    <string name="enable_landscape_scaling">Skaliranje u položenom režimu</string>
-    <string name="enable_landscape_scaling_desc">Skaliraj interfejs u položenom režimu za veće ekrane</string>
     <string name="recognize_music">Prepoznaj muziku</string>
     <string name="tap_to_recognize">Dodirni za prepoznavanje</string>
     <string name="listening">Slušam…</string>

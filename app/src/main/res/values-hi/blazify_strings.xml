@@ -73,10 +73,6 @@
     <string name="default_style">डिफ़ॉल्ट</string>
     <string name="primary_color_style">मुख्य रंग</string>
     <string name="tertiary_color_style">तीसरा रंग</string>
-    <string name="display_density">डिस्प्ले डेंसिटी</string>
-    <string name="restart">फिर से शुरू करें</string>
-    <string name="restart_required">ऐप फिर से शुरू करना ज़रूरी है!</string>
-    <string name="density_restart_message">डिस्प्ले डेंसिटी का बदलाव ऐप फिर से शुरू करने के बाद लागू होगा। अभी फिर से शुरू करें?</string>
     <string name="wavy">लहरदार</string>
     <string name="enable_swipe_thumbnail">स्वाइप करके गाना बदलें</string>
     <string name="swipe_song_to_add">गाने को कतार में जोड़ने के लिए बाएँ, या उसे अगला चलाने के लिए दाएँ स्वाइप करें</string>
@@ -467,8 +463,6 @@
     <string name="play_all">सभी चलाएँ</string>
     <string name="enable_high_refresh_rate">हाई रिफ़्रेश रेट चालू करें</string>
     <string name="enable_high_refresh_rate_desc">डिस्प्ले को उसके सबसे ज़्यादा सपोर्ट किए गए रिफ़्रेश रेट पर चलाता है (जैसे 120Hz)</string>
-    <string name="enable_landscape_scaling">लैंडस्केप में स्केलिंग</string>
-    <string name="enable_landscape_scaling_desc">बड़ी स्क्रीन के लिए लैंडस्केप मोड में इंटरफ़ेस का आकार बदलें</string>
     <string name="recognize_music">संगीत पहचानें</string>
     <string name="tap_to_recognize">पहचानने के लिए टैप करें</string>
     <string name="listening">सुन रहे हैं…</string>

@@ -209,8 +209,6 @@
     <string name="remember_shuffle_and_repeat">Atsiminti maišymą ir kartojimą</string>
     <string name="remember_shuffle_and_repeat_desc">Perkraunant programėlę, atsiminti maišymą ir kartojimo režimą</string>
     <string name="percentage_format">%d%%</string>
-    <string name="restart">Paleisti iš naujo</string>
-    <string name="restart_required">Reikalingas paleidimas iš naujo</string>
     <string name="enable_lrclib_desc">Bendruomenės kuriama sinchronizuota dainų tekstų duomenų bazė</string>
     <string name="enable_kugou_desc">Naudoja dainų tekstus iš KuGou, populiarios kinų muzikos platformos</string>
     <string name="youtube_music_lyrics_note">SVARBU: Dainų tekstai iš YouTube Music bus automatiškai rodomi, kai kiti dainų tekstai nebus galimi. Dainų tekstai iš YTM paprastai nėra sinchronizuoti.</string>
@@ -269,8 +267,6 @@
     <string name="description">Aprašymas</string>
     <string name="resume_on_bluetooth_connect">Tęsti prijungus Bluetooth</string>
     <string name="keep_screen_on_when_player_is_expanded">Palikti ekraną įjungtą, kai grotuvas padidintas</string>
-    <string name="display_density">Ekrano elementų tankis</string>
-    <string name="density_restart_message">Ekrano elementų tankio nustatymo pakeitimas bus pritaikytas tik paleidus programėlę iš naujo. Ar norėtumėte tai padaryti dabar?</string>
     <string name="lastfm_now_playing">Siųsti dabar grojančią dainą</string>
     <string name="last_fm_send_likes">Siųsti Mėgiamus/Nemėgiamus</string>
     <string name="last_fm_send_likes_description">Mylėti/Nemylėti dainas Last.fm kai jos yra susietos su Mėgiamomis/Nemėgiamomis Blazify</string>
@@ -523,8 +519,6 @@
     <string name="play_all">Groti viską</string>
     <string name="enable_high_refresh_rate">Įjungti didelį atnaujinimo dažnį</string>
     <string name="enable_high_refresh_rate_desc">Priverčia ekraną veikti didžiausiu palaikomu atnaujinimo dažniu (pvz., 120 Hz)</string>
-    <string name="enable_landscape_scaling">Gulsčio režimo mastelis</string>
-    <string name="enable_landscape_scaling_desc">Didinti sąsają gulsčiame režime dideliuose ekranuose</string>
     <string name="recognize_music">Atpažinti muziką</string>
     <string name="tap_to_recognize">Palieskite, kad atpažintumėte</string>
     <string name="listening">Klausomasi…</string>

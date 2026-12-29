@@ -162,8 +162,6 @@
     <string name="add_to_queue_desc">Voeg toe aan het einde van je wachtrij</string>
     <string name="share_desc">Deel een link naar dit item</string>
     <string name="delete_desc">Dit item permanent verwijderen</string>
-    <string name="restart">Herstart</string>
-    <string name="restart_required">Herstart verplicht!</string>
     <string name="palette_cyan">Cyaan</string>
     <string name="palette_teal">Blauwgroen</string>
     <string name="palette_green">Groen</string>
@@ -199,8 +197,6 @@
     <string name="seek_amount">Spoelafstand</string>
     <string name="seek_amount_description">Hoe ver dubbeltikken op de hoes of een draai aan de plaat springt: %1$d seconden</string>
     <string name="seek_amount_seconds">%1$d seconden</string>
-    <string name="display_density">Weergavedichtheid</string>
-    <string name="density_restart_message">De nieuwe weergavedichtheid werkt pas na een herstart van de app. Nu herstarten?</string>
     <string name="enable_lrclib_desc">Gesynchroniseerde songteksten uit een database van de community</string>
     <string name="enable_kugou_desc">Haalt songteksten op van KuGou, een populair Chinees muziekplatform</string>
     <string name="youtube_music_lyrics_note">LET OP: songteksten van YouTube Music worden automatisch getoond als er geen andere bron is. Ze zijn meestal niet gesynchroniseerd</string>
@@ -525,8 +521,6 @@
     <string name="palette_sky_blue">Hemelsblauw</string>
     <string name="cd_palette_item">Palet %1$s</string>
     <string name="enable_high_refresh_rate_desc">Laat het scherm draaien op de hoogste ondersteunde verversingssnelheid (bijv. 120Hz)</string>
-    <string name="enable_landscape_scaling">Schalen in liggende stand</string>
-    <string name="enable_landscape_scaling_desc">Schaal de interface in liggende stand voor grotere schermen</string>
     <string name="song_not_found">Nummer niet gevonden</string>
     <string name="song_not_found_hint">Houd je telefoon dichter bij de muziek, wacht op een stuk met zang of een duidelijke melodie en probeer het opnieuw.</string>
     <string name="finding_the_song">Nummer zoeken…</string>

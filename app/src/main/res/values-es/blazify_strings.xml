@@ -331,10 +331,6 @@
     <string name="ai_deepl_formality_default">Predeterminado</string>
     <string name="ai_deepl_formality_more">Más formal</string>
     <string name="ai_deepl_formality_less">Menos formal</string>
-    <string name="display_density">Densidad de pantalla</string>
-    <string name="restart">Reiniciar</string>
-    <string name="restart_required">¡Se requiere reiniciar!</string>
-    <string name="density_restart_message">El cambio en la densidad de pantalla se aplicará después de reiniciar la aplicación. ¿Reiniciar ahora?</string>
     <string name="found_in_settings_content">Se encuentra en Ajustes &gt; Contenido</string>
     <string name="plays">reproducciones</string>
     <string name="speed_dial">Acceso rápido</string>
@@ -588,8 +584,6 @@
     <string name="add_to_playlist_top">Añadir canciones nuevas al principio de las listas</string>
     <string name="add_to_playlist_top_desc">Desactívalo para añadirlas al final</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Escalado en horizontal</string>
-    <string name="enable_landscape_scaling_desc">Escala la interfaz en horizontal para pantallas grandes</string>
     <string name="speed_dial_pin_hint">La mantiene en la cuadrícula de arriba de Inicio</string>
     <string name="speed_dial_unpin_hint">La quita de la cuadrícula de arriba de Inicio</string>
     <string name="dont_play_this_song">No reproducir esta canción</string>

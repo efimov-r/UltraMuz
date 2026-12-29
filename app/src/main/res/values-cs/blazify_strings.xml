@@ -333,10 +333,6 @@
     <string name="ai_deepl_formality_default">Výchozí</string>
     <string name="ai_deepl_formality_more">Formálnější</string>
     <string name="ai_deepl_formality_less">Méně formální</string>
-    <string name="display_density">Hustota displeje</string>
-    <string name="restart">Restartovat</string>
-    <string name="restart_required">Je vyžadován restart!</string>
-    <string name="density_restart_message">Změna hustoty displeje se použije po restartu aplikace. Provést restart?</string>
     <string name="found_in_settings_content">Najdete to v Nastavení &gt; Obsah</string>
     <string name="plays">přehrání</string>
     <string name="speed_dial">Rychlý výběr</string>
@@ -643,8 +639,6 @@
     <string name="add_to_playlist_top">Přidávat nové skladby na začátek playlistů</string>
     <string name="add_to_playlist_top_desc">Vypněte, chcete-li je přidávat na konec</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Škálování na šířku</string>
-    <string name="enable_landscape_scaling_desc">Škálovat rozhraní v režimu na šířku pro větší obrazovky</string>
     <string name="song_not_found">Skladba nenalezena</string>
     <string name="song_not_found_hint">Přibližte telefon k hudbě, počkejte na část se zpěvem nebo zřetelnou melodií a zkuste to znovu.</string>
     <string name="finding_the_song">Hledání skladby…</string>

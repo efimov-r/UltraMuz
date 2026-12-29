@@ -66,8 +66,6 @@
     <string name="default_style">Predeterminado</string>
     <string name="primary_color_style">Cor primaria</string>
     <string name="tertiary_color_style">Cor terciaria</string>
-    <string name="display_density">Densidade da pantalla</string>
-    <string name="restart">Reiniciar</string>
     <string name="enable_lyricsplus">Activar LyricsPlus</string>
     <string name="enable_lyricsplus_desc">Letras sincronizadas desde múltiples fontes</string>
     <string name="lyrics_provider_selection">Selección de provedor</string>
@@ -465,8 +463,6 @@
     <string name="sleep_timer_stop_after_current_song_title">Parar ao rematar a canción actual</string>
     <string name="crop_album_art_desc">Forzar unha relación de aspecto cadrada cortando as miniaturas de vídeo</string>
     <string name="already_in_playlist">Xa está na lista de reprodución:</string>
-    <string name="restart_required">Precísase reiniciar!</string>
-    <string name="density_restart_message">O cambio na densidade da pantalla terá efecto despois de reiniciar a aplicación. Reiniciar agora?</string>
     <string name="wavy">Ondulado</string>
     <string name="enable_paxsenix">Activar Paxsenix</string>
     <string name="enable_paxsenix_desc">Letras sincronizadas de alta calidade desde a API Paxsenix</string>
@@ -637,8 +633,6 @@
     <string name="add_to_playlist_top_desc">Desactívao para engadilas ao final</string>
     <string name="together_paste">Pegar</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Escalado en horizontal</string>
-    <string name="enable_landscape_scaling_desc">Escalar a interface en modo horizontal para pantallas grandes</string>
     <string name="song_not_found">Non se atopou a canción</string>
     <string name="song_not_found_hint">Achega o teléfono á música, agarda a unha parte cantada ou cunha melodía clara e téntao de novo.</string>
     <string name="finding_the_song">Buscando a canción…</string>

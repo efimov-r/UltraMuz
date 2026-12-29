@@ -331,10 +331,6 @@
     <string name="prevent_duplicate_tracks_in_queue">Previeni tracce duplicate in coda</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Quando si aggiunge una traccia già in coda, questa verrà spostata dalla posizione precedente anziché aggiunta nuovamente</string>
     <string name="resume_on_bluetooth_connect">Riprendi dalla connessione Bluetooth</string>
-    <string name="display_density">Densità dello schermo</string>
-    <string name="restart">Riavvia</string>
-    <string name="restart_required">Il riavvio è necessario!</string>
-    <string name="density_restart_message">Il cambio della densità dello schermo si applicherà dopo aver riavviato l\'app. Riavvia ora?</string>
     <string name="enable_lrclib_desc">Database di testi sincronizzati gestito dalla comunità</string>
     <string name="enable_kugou_desc">Ottiene i testi da KuGou, una piattaforma cinese popolare di musica</string>
     <string name="youtube_music_lyrics_note">NOTA: i testi tratti da YouTube Music saranno mostrati automaticamente quando nessun\'altra fonte è disponibile. Solitamente non sono sincronizzati</string>
@@ -636,8 +632,6 @@
     <string name="add_to_playlist_top">Aggiungi i nuovi brani in cima alle playlist</string>
     <string name="add_to_playlist_top_desc">Disattiva per aggiungerli invece in fondo</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Ridimensionamento orizzontale</string>
-    <string name="enable_landscape_scaling_desc">Ridimensiona l\'interfaccia in orizzontale per schermi più grandi</string>
     <string name="song_not_found">Brano non trovato</string>
     <string name="song_not_found_hint">Avvicina il telefono alla musica, aspetta una parte cantata o una melodia chiara e riprova.</string>
     <string name="finding_the_song">Ricerca del brano…</string>

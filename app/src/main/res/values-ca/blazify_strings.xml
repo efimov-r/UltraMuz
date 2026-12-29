@@ -331,10 +331,6 @@
     <string name="recently_converted">Convertit recentment</string>
     <string name="column_label">Col %d</string>
     <string name="resume_on_bluetooth_connect">Reprèn la connexió Bluetooth</string>
-    <string name="display_density">Densitat de pantalla</string>
-    <string name="restart">Reinicia</string>
-    <string name="restart_required">Cal reiniciar!</string>
-    <string name="density_restart_message">En canvi de densitat de pantalla es farà efectiu després de reiniciar l\'aplicació. La vol reiniciar ara?</string>
     <string name="found_in_settings_content">Es troba a Configuració &gt; Contingut</string>
     <string name="plays">reproduccions</string>
     <string name="speed_dial">Accés ràpid</string>
@@ -598,8 +594,6 @@
     <string name="ai_system_prompt_default">Per defecte</string>
     <string name="ai_system_prompt_reset">Restableix el valor per defecte</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Escalat en horitzontal</string>
-    <string name="enable_landscape_scaling_desc">Escala la interfície en mode horitzontal per a pantalles grans</string>
     <string name="song_not_found">No s\'ha trobat la cançó</string>
     <string name="song_not_found_hint">Acosta el telèfon a la música, espera una part cantada o amb una melodia clara i torna-ho a provar.</string>
     <string name="finding_the_song">S\'està cercant la cançó…</string>

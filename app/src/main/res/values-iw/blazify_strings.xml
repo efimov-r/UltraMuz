@@ -87,10 +87,6 @@
     <string name="remove_download_playlist_desc">הסר את כל השירים שהורדו מרשימת השמעה זו</string>
     <string name="download_in_progress_desc">הורדה בתהליך</string>
     <string name="share_playlist_desc">שתף רשימת השמעה זו עם אחרים</string>
-    <string name="display_density">דחיסות תצוגה</string>
-    <string name="restart">הפעלה מחדש</string>
-    <string name="restart_required">נחוצה הפעלה מחדש</string>
-    <string name="density_restart_message">שינוי דחיסות תצוגה תושפע לאחר הפעלה מחדש של הישומון. התרצה להפעיל מחדש כעת?</string>
     <string name="enable_lrclib_desc">מסד נתונים מסונכרן מונע-מקהילה</string>
     <string name="enable_kugou_desc">לקיחת מילות שיר מקוגו, אסדת מוזיקה סינית אהודה</string>
     <string name="youtube_music_lyrics_note">הערה: שירים מיוטיוב מיוזיק יוצגו באופן ממוכן כשמילות שיר אחרות לא זמינות. מילות שיר מיוטיוב מיוזיק בדר\"כ אינן מסונכרנות.</string>
@@ -549,8 +545,6 @@
     <string name="add_to_playlist_top_desc">כבה כדי להוסיף אותם לסוף במקום</string>
     <string name="ai_deepl_formality">רמת רשמיות</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">התאמת גודל לרוחב</string>
-    <string name="enable_landscape_scaling_desc">שנה את קנה המידה של הממשק במצב רוחב למסכים גדולים</string>
     <string name="song_not_found">השיר לא נמצא</string>
     <string name="song_not_found_hint">קרב את הטלפון למוזיקה, חכה לקטע עם שירה או מנגינה ברורה ונסה שוב.</string>
     <string name="finding_the_song">מחפש את השיר…</string>

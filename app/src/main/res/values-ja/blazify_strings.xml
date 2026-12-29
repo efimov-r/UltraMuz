@@ -327,10 +327,6 @@
     <string name="ai_deepl_formality_more">より丁寧</string>
     <string name="ai_deepl_formality_less">よりカジュアル</string>
     <string name="resume_on_bluetooth_connect">Bluetooth接続時に再生を再開</string>
-    <string name="display_density">表示サイズ</string>
-    <string name="restart">再起動</string>
-    <string name="restart_required">アプリの再起動が必要です！</string>
-    <string name="density_restart_message">表示サイズの変更は、アプリを再起動すると反映されます。再起動しますか？</string>
     <string name="speed_dial">クイック再生</string>
     <string name="pin_to_speed_dial">クイック再生にピン留め</string>
     <string name="unpin_from_speed_dial">クイック再生のピン留めを解除</string>
@@ -577,8 +573,6 @@
     <string name="add_to_playlist_top">新しい曲をプレイリストの先頭に追加</string>
     <string name="add_to_playlist_top_desc">オフにすると末尾に追加します</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">横向き時のスケーリング</string>
-    <string name="enable_landscape_scaling_desc">大きな画面向けに横向きで UI を拡大縮小</string>
     <string name="speed_dial_pin_hint">ホーム上部のグリッドに残します</string>
     <string name="speed_dial_unpin_hint">ホーム上部のグリッドから外します</string>
     <string name="dont_play_this_song">この曲を再生しない</string>

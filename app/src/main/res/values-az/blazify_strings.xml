@@ -60,10 +60,6 @@
     <string name="default_style">Standart</string>
     <string name="primary_color_style">Əsas rəng</string>
     <string name="tertiary_color_style">Ikinci rəng</string>
-    <string name="display_density">Göstəriş sıxlıqı</string>
-    <string name="restart">Təzədən başlad</string>
-    <string name="restart_required">Təzədən basladmağa ehtiyac var</string>
-    <string name="density_restart_message">Göstəriş sıxlıqı ancaq programı yenidən basladandan sonra effekt göstərəcək. Programı indi yenidən basladmağ isteyirsiz?</string>
     <string name="wavy">Dalğalı</string>
     <string name="enable_swipe_thumbnail">Sürtüşdürmək ilə mahnini deyişməyi yandır</string>
     <string name="swipe_song_to_add">Mahnını sola sürüşdürərək sıraya əlavə elə, vəya sıradakı mahnı olaraq oynamağ üçün sağa</string>
@@ -515,8 +511,6 @@
     <string name="play_all">Hamısını oxut</string>
     <string name="enable_high_refresh_rate">Yüksək yeniləmə tezliyini aktiv et</string>
     <string name="enable_high_refresh_rate_desc">Ekranı dəstəklənən ən yüksək yeniləmə tezliyində işləməyə məcbur edir (məs. 120Hz)</string>
-    <string name="enable_landscape_scaling">Üfüqi rejimdə miqyaslama</string>
-    <string name="enable_landscape_scaling_desc">Böyük ekranlar üçün interfeysi üfüqi rejimdə miqyasla</string>
     <string name="recognize_music">Musiqini tanı</string>
     <string name="tap_to_recognize">Tanımaq üçün toxunun</string>
     <string name="listening">Dinlənilir…</string>

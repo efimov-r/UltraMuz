@@ -329,10 +329,6 @@
     <string name="ai_deepl_formality_more">Daha resmi</string>
     <string name="ai_deepl_formality_less">Daha az resmi</string>
     <string name="resume_on_bluetooth_connect">Bluetooth bağlandığında oynatmayı sürdür</string>
-    <string name="display_density">Ekran yoğunluğu</string>
-    <string name="restart">Yeniden başlat</string>
-    <string name="restart_required">Yeniden başlatma gerekli!</string>
-    <string name="density_restart_message">Ekran yoğunluğu değişikliği, uygulama yeniden başlatıldıktan sonra geçerli olacaktır. Şimdi yeniden başlatılsın mı?</string>
     <string name="enable_lrclib_desc">Topluluk odaklı senkronize şarkı sözü veritabanı</string>
     <string name="enable_kugou_desc">Şarkı sözlerini popüler Çin müzik platformu KuGou\'dan çeker</string>
     <string name="youtube_music_lyrics_note">NOT: Başka kaynak bulunmadığında YouTube Music sözleri otomatik gösterilir. Genellikle senkronize değildir</string>
@@ -585,8 +581,6 @@
     <string name="add_to_playlist_top">Yeni şarkıları çalma listelerinin başına ekle</string>
     <string name="add_to_playlist_top_desc">Sona eklemek için kapatın</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Yatay Ölçekleme</string>
-    <string name="enable_landscape_scaling_desc">Büyük ekranlar için yatay modda arayüzü ölçekle</string>
     <string name="speed_dial_pin_hint">Ana Sayfa\'nın üstündeki ızgarada tutar</string>
     <string name="speed_dial_unpin_hint">Ana Sayfa\'nın üstündeki ızgaradan çıkarır</string>
     <string name="dont_play_this_song">Bu şarkıyı çalma</string>

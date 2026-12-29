@@ -6,7 +6,6 @@
 
 package com.blazify.music.ui.screens
 
-import android.app.Activity
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -103,7 +102,6 @@ fun NavGraphBuilder.navigationBuilder(
     navController: NavHostController,
     scrollBehavior: TopAppBarScrollBehavior,
     latestVersionName: String,
-    activity: Activity,
     snackbarHostState: SnackbarHostState,
 ) {
     composable(Screens.Home.route) {
@@ -456,7 +454,7 @@ fun NavGraphBuilder.navigationBuilder(
     }
 
     composable("settings/appearance") {
-        AppearanceSettings(navController, activity, snackbarHostState)
+        AppearanceSettings(navController, snackbarHostState)
     }
 
     composable("settings/appearance/look_and_feel") {

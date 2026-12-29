@@ -214,10 +214,6 @@
     <string name="view_podcast">Xem podcast</string>
     <string name="no_account_found">Không tìm thấy tài khoản</string>
     <string name="ai_lyrics_translation">Dịch lời bài hát bằng AI</string>
-    <string name="display_density">Mật độ hiển thị</string>
-    <string name="restart">Khởi động lại</string>
-    <string name="restart_required">Cần khởi động lại!</string>
-    <string name="density_restart_message">Mật độ hiển thị đã thay đổi sẽ có hiệu lực ngay sau khi khởi động lại ứng dụng. Bạn có muốn khởi động lại ngay không?</string>
     <string name="enable_lrclib_desc">Cơ sở dữ liệu lời bài hát khớp thời gian do cộng đồng đóng góp</string>
     <string name="enable_kugou_desc">Lời bài hát được lấy từ KuGou, một nền tảng âm nhạc phổ biến của Trung Quốc</string>
     <string name="youtube_music_lyrics_note">LƯU Ý: Lời bài hát từ YouTube Music sẽ được hiển thị tự động khi không có nguồn nào khác. Lời bài hát của chúng thường không được đồng bộ với nhau</string>
@@ -582,8 +578,6 @@
     <string name="add_to_playlist_top">Thêm bài hát mới lên đầu danh sách phát</string>
     <string name="add_to_playlist_top_desc">Tắt để thêm vào cuối danh sách</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Co giãn khi xoay ngang</string>
-    <string name="enable_landscape_scaling_desc">Co giãn giao diện ở chế độ ngang cho màn hình lớn</string>
     <string name="speed_dial_pin_hint">Giữ nó trong lưới ở đầu Trang chủ</string>
     <string name="speed_dial_unpin_hint">Bỏ nó khỏi lưới ở đầu Trang chủ</string>
     <string name="dont_play_this_song">Không phát bài này</string>

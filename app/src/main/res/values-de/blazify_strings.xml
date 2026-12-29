@@ -329,10 +329,6 @@
     <string name="ai_deepl_formality_default">Standard</string>
     <string name="ai_deepl_formality_more">Etwas formeller</string>
     <string name="ai_deepl_formality_less">Weniger formell</string>
-    <string name="restart">Neustart</string>
-    <string name="restart_required">Neustart erforderlich!</string>
-    <string name="display_density">Anzeigedichte</string>
-    <string name="density_restart_message">Die Änderung der Anzeigedichte wird nach dem Neustart der App wirksam. Jetzt neu starten?</string>
     <string name="found_in_settings_content">Zu finden unter Einstellungen &gt; Inhalt</string>
     <string name="speed_dial">Schnellwahl</string>
     <string name="pin_to_speed_dial">An Schnellwahl anheften</string>
@@ -585,8 +581,6 @@
     <string name="add_to_playlist_top">Neue Songs oben in Playlists einfügen</string>
     <string name="add_to_playlist_top_desc">Ausschalten, um sie stattdessen ans Ende zu setzen</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Skalierung im Querformat</string>
-    <string name="enable_landscape_scaling_desc">Oberfläche im Querformat für größere Bildschirme skalieren</string>
     <string name="speed_dial_pin_hint">Bleibt im Raster oben auf der Startseite</string>
     <string name="speed_dial_unpin_hint">Entfernt es aus dem Raster oben auf der Startseite</string>
     <string name="dont_play_this_song">Diesen Song nicht abspielen</string>

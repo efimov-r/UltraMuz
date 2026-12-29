@@ -69,10 +69,6 @@
     <string name="default_style">Подразумевано</string>
     <string name="primary_color_style">Примарна боја</string>
     <string name="tertiary_color_style">Терцијарна боја</string>
-    <string name="display_density">Густина приказа</string>
-    <string name="restart">Поново покрени</string>
-    <string name="restart_required">Потребно је поновно покретање!</string>
-    <string name="density_restart_message">Промена густине приказа ступиће на снагу након поновног покретања апликације. Покренути поново сада?</string>
     <string name="wavy">Таласасто</string>
     <string name="enable_swipe_thumbnail">Омогући превлачење за промену песме</string>
     <string name="swipe_song_to_add">Превуци песму улево да је додаш у ред, или удесно да је пустиш одмах после</string>
@@ -506,8 +502,6 @@
     <string name="play_all">Пусти све</string>
     <string name="enable_high_refresh_rate">Омогући високу учесталост освежавања</string>
     <string name="enable_high_refresh_rate_desc">Приморава екран да ради на највишој подржаној учесталости освежавања (нпр. 120Hz)</string>
-    <string name="enable_landscape_scaling">Скалирање у положеном режиму</string>
-    <string name="enable_landscape_scaling_desc">Скалирај интерфејс у положеном режиму за веће екране</string>
     <string name="recognize_music">Препознај музику</string>
     <string name="tap_to_recognize">Додирни за препознавање</string>
     <string name="listening">Слушам…</string>

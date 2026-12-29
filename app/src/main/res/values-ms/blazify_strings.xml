@@ -77,10 +77,6 @@
     <string name="seek_amount">Jarak langkau</string>
     <string name="seek_amount_description">Sejauh mana ketik dua kali pada seni album, atau pusingan piring hitam, melompat: %1$d saat</string>
     <string name="seek_amount_seconds">%1$d saat</string>
-    <string name="display_density">Ketumpatan paparan</string>
-    <string name="restart">Mulakan semula</string>
-    <string name="restart_required">Perlu dimulakan semula!</string>
-    <string name="density_restart_message">Perubahan ketumpatan paparan akan berkuat kuasa selepas aplikasi dimulakan semula. Mulakan semula sekarang?</string>
     <string name="wavy">Beralun</string>
     <string name="enable_swipe_thumbnail">Leret untuk menukar lagu</string>
     <string name="swipe_song_to_add">Leret ke kiri untuk menambah lagu ke barisan, atau ke kanan untuk memainkannya seterusnya</string>
@@ -514,8 +510,6 @@
     <string name="play_all">Mainkan semua</string>
     <string name="enable_high_refresh_rate">Dayakan kadar segar semula tinggi</string>
     <string name="enable_high_refresh_rate_desc">Memaksa paparan berjalan pada kadar segar semula tertinggi yang disokong (cth. 120Hz)</string>
-    <string name="enable_landscape_scaling">Penskalaan Landskap</string>
-    <string name="enable_landscape_scaling_desc">Skalakan UI dalam mod landskap untuk skrin yang lebih besar</string>
     <string name="recognize_music">Kenal pasti muzik</string>
     <string name="tap_to_recognize">Ketik untuk mengenal pasti</string>
     <string name="listening">Mendengar…</string>

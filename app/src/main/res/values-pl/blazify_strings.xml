@@ -248,10 +248,6 @@
     <string name="filter_channels">Kanały</string>
     <string name="auto_playlist">Automatyczna playlista</string>
     <string name="restore_confirm_title">Przywrócić kopię?</string>
-    <string name="display_density">Gęstość wyświetlania</string>
-    <string name="restart">Uruchom ponownie</string>
-    <string name="restart_required">Wymagane ponowne uruchomienie!</string>
-    <string name="density_restart_message">Zmiana gęstości wyświetlania zacznie obowiązywać po ponownym uruchomieniu aplikacji. Uruchomić ją ponownie teraz?</string>
     <string name="enable_lyricsplus">Włącz LyricsPlus</string>
     <string name="enable_lyricsplus_desc">Synchronizuje teksty piosenek z różnych zródeł</string>
     <string name="lyrics_provider_selection">Wybór dostawcy tekstów utworów</string>
@@ -631,8 +627,6 @@
     <string name="add_to_playlist_top">Dodawaj nowe utwory na początek playlist</string>
     <string name="add_to_playlist_top_desc">Wyłącz, aby dodawać je na koniec</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Skalowanie w poziomie</string>
-    <string name="enable_landscape_scaling_desc">Skaluj interfejs w trybie poziomym na większych ekranach</string>
     <string name="song_not_found">Nie znaleziono utworu</string>
     <string name="song_not_found_hint">Zbliż telefon do muzyki, poczekaj na fragment ze śpiewem lub wyraźną melodią i spróbuj ponownie.</string>
     <string name="finding_the_song">Szukanie utworu…</string>

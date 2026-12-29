@@ -69,10 +69,6 @@
     <string name="default_style">ਡੀਫ਼ਾਲਟ</string>
     <string name="primary_color_style">ਮੁੱਖ ਰੰਗ</string>
     <string name="tertiary_color_style">ਤੀਜਾ ਰੰਗ</string>
-    <string name="display_density">ਡਿਸਪਲੇ ਘਣਤਾ</string>
-    <string name="restart">ਮੁੜ-ਚਾਲੂ ਕਰੋ</string>
-    <string name="restart_required">ਮੁੜ-ਚਾਲੂ ਕਰਨਾ ਲੋੜੀਂਦਾ ਹੈ!</string>
-    <string name="density_restart_message">ਡਿਸਪਲੇ ਘਣਤਾ ਦੀ ਤਬਦੀਲੀ ਐਪ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਤੋਂ ਬਾਅਦ ਲਾਗੂ ਹੋਵੇਗੀ। ਹੁਣੇ ਮੁੜ-ਚਾਲੂ ਕਰੀਏ?</string>
     <string name="wavy">ਲਹਿਰਦਾਰ</string>
     <string name="enable_swipe_thumbnail">ਗੀਤ ਬਦਲਣ ਲਈ ਸਵਾਈਪ ਚਾਲੂ ਕਰੋ</string>
     <string name="swipe_song_to_add">ਗੀਤ ਨੂੰ ਕਤਾਰ ਵਿੱਚ ਜੋੜਨ ਲਈ ਖੱਬੇ ਸਵਾਈਪ ਕਰੋ, ਜਾਂ ਅਗਲਾ ਚਲਾਉਣ ਲਈ ਸੱਜੇ</string>
@@ -506,8 +502,6 @@
     <string name="play_all">ਸਾਰੇ ਚਲਾਓ</string>
     <string name="enable_high_refresh_rate">ਉੱਚ ਰਿਫ੍ਰੈਸ਼ ਰੇਟ ਚਾਲੂ ਕਰੋ</string>
     <string name="enable_high_refresh_rate_desc">ਡਿਸਪਲੇ ਨੂੰ ਉਸਦੇ ਸਭ ਤੋਂ ਉੱਚੇ ਸਮਰਥਿਤ ਰਿਫ੍ਰੈਸ਼ ਰੇਟ (ਜਿਵੇਂ 120Hz) ’ਤੇ ਚਲਾਉਂਦਾ ਹੈ</string>
-    <string name="enable_landscape_scaling">ਲੈਂਡਸਕੇਪ ਸਕੇਲਿੰਗ</string>
-    <string name="enable_landscape_scaling_desc">ਵੱਡੀਆਂ ਸਕ੍ਰੀਨਾਂ ਲਈ ਲੈਂਡਸਕੇਪ ਮੋਡ ਵਿੱਚ UI ਸਕੇਲ ਕਰੋ</string>
     <string name="recognize_music">ਸੰਗੀਤ ਪਛਾਣੋ</string>
     <string name="tap_to_recognize">ਪਛਾਣਨ ਲਈ ਟੈਪ ਕਰੋ</string>
     <string name="listening">ਸੁਣ ਰਿਹਾ ਹੈ…</string>

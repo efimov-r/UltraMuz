@@ -20,8 +20,6 @@
     <string name="close">Mbyll</string>
     <string name="hide_player_thumbnail">Fshih miniaturen e riprodhuesit</string>
     <string name="follow_theme">Ndjek temën</string>
-    <string name="restart">Rinisje</string>
-    <string name="restart_required">Nevojitët rinisje!</string>
     <string name="default_style">Parazgjedhur</string>
     <string name="play_all">Luaj të gjitha</string>
     <string name="palette_orange">Portokalli</string>
@@ -97,8 +95,6 @@
     <string name="player_buttons_style">Ngjyra e butoneve e riprodhuesit</string>
     <string name="primary_color_style">Ngjyra e parë</string>
     <string name="tertiary_color_style">Ngjyra e tretë</string>
-    <string name="display_density">Dendësia e ekranit</string>
-    <string name="density_restart_message">Ndryshimi i dendësisë së ekranit do të hyjë në fuqi pas rinisjes së aplikacionit. Të riniset tani?</string>
     <string name="wavy">Si dallgë</string>
     <string name="enable_swipe_thumbnail">Aktivizo rrëshqitjen për të ndryshuar këngën</string>
     <string name="swipe_song_to_add">Rrëshqit majtas për të shtuar këngën në radhë, ose djathtas për ta luajtur më pas</string>

@@ -74,10 +74,6 @@
     <string name="default_style">Default</string>
     <string name="primary_color_style">Pangunahing kulay</string>
     <string name="tertiary_color_style">Ikatlong kulay</string>
-    <string name="display_density">Density ng display</string>
-    <string name="restart">I-restart</string>
-    <string name="restart_required">Kailangang i-restart!</string>
-    <string name="density_restart_message">Magkakabisa ang pagbabago sa density ng display pagkatapos i-restart ang app. I-restart ngayon?</string>
     <string name="wavy">Kulot</string>
     <string name="enable_swipe_thumbnail">Mag-swipe para palitan ang kanta</string>
     <string name="swipe_song_to_add">Mag-swipe pakaliwa para idagdag ang kanta sa pila, o pakanan para ito ang susunod na tumugtog</string>
@@ -511,8 +507,6 @@
     <string name="play_all">Patugtugin lahat</string>
     <string name="enable_high_refresh_rate">Paganahin ang mataas na refresh rate</string>
     <string name="enable_high_refresh_rate_desc">Pinipilit ang display na tumakbo sa pinakamataas nitong refresh rate (hal. 120Hz)</string>
-    <string name="enable_landscape_scaling">Pag-scale sa Landscape</string>
-    <string name="enable_landscape_scaling_desc">I-scale ang UI sa landscape mode para sa mas malalaking screen</string>
     <string name="recognize_music">Kilalanin ang musika</string>
     <string name="tap_to_recognize">I-tap para kilalanin</string>
     <string name="listening">Nakikinig…</string>

@@ -263,4 +263,12 @@ Varispeed удалён 2026-12-30 ([decisions.md](decisions.md)):
 - Не возвращать строки `alarm` и `alarm_*`.
 - После слияния искать `alarm` по `app/src` без учёта регистра: остаться должны `StorageSettings.kt` и `LocalMusic.kt` (звуки будильников в папке с музыкой) и `baseline-prof.txt`.
 
+«Плотность интерфейса» и «Масштаб в горизонтальном режиме» удалены 2026-12-30 ([decisions.md](decisions.md)):
+
+- Папку `com/dpi/` и `fullscreen.xml` оставить удалёнными. Иконку вернуть, если автор начал использовать её в другом месте.
+- Не возвращать provider `com.dpi.DensityScaler` в манифесте, `DensityScale`, `DensityScaleKey` и `EnableLandscapeScalingKey` в `PreferenceKeys.kt`, `scaledDensity` и обёртку `CompositionLocalProvider(LocalDensity provides …)` в `MainActivity.kt`. Вместе с обёрткой уходит одна закрывающая скобка в конце `setContent`.
+- У `navigationBuilder()` и `AppearanceSettings()` нет параметра `activity`. Если он понадобился автору для другого — вернуть.
+- Не возвращать строки `display_density`, `density_restart_message`, `enable_landscape_scaling*`, `restart` и `restart_required`. Две последние вернуть, если автор начал использовать их в другом месте.
+- После слияния искать `DensityScal`, `LandscapeScaling` и `com.dpi` по `app/src`: остаться должен только `baseline-prof.txt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

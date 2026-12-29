@@ -354,10 +354,6 @@
     <string name="hide_changelog">Ocultar novidades</string>
     <string name="view_changelog">Ver novidades</string>
     <string name="failed_to_check_updates">Erro ao verificar atualizações: %s</string>
-    <string name="display_density">Densidade de exibição</string>
-    <string name="restart">Reiniciar</string>
-    <string name="restart_required">Reinicialização necessária!</string>
-    <string name="density_restart_message">A mudança de densidade de exibição vai ser aplicada após reiniciar o app. Você deseja reiniciar agora?</string>
     <string name="found_in_settings_content">Encontrado em Configurações &gt; Conteúdo</string>
     <string name="plays">reproduções</string>
     <string name="error_episode_save">Falha ao salvar episódio</string>
@@ -583,8 +579,6 @@
     <string name="add_to_playlist_top">Adicionar músicas novas no topo das playlists</string>
     <string name="add_to_playlist_top_desc">Desative para adicioná-las ao final</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">Escala no modo paisagem</string>
-    <string name="enable_landscape_scaling_desc">Ajusta a interface no modo paisagem para telas maiores</string>
     <string name="speed_dial_pin_hint">Mantém na grade no topo do Início</string>
     <string name="speed_dial_unpin_hint">Tira da grade no topo do Início</string>
     <string name="dont_play_this_song">Não tocar esta música</string>

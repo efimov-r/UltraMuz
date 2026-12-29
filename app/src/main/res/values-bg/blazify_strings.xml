@@ -156,10 +156,6 @@
     <string name="sync_playlist_desc">Синхронизирайте този плейлист с YouTube Music</string>
     <string name="crop_album_art">Изрязване на обложката на албума</string>
     <string name="crop_album_art_desc">Принудително квадратно съотношение на страните чрез изрязване на миниатюрите на видеоклиповете</string>
-    <string name="display_density">Плътност на интерфейса</string>
-    <string name="restart">Рестартиране</string>
-    <string name="restart_required">Необходимо е рестартиране!</string>
-    <string name="density_restart_message">Промяната в плътността на интерфейса ще влезе в сила след рестартиране на приложението. Да се рестартира ли сега?</string>
     <string name="wavy">Вълнообразен</string>
     <string name="enable_lrclib_desc">База данни със синхронизирани текстове на песни, управлявана от общността</string>
     <string name="enable_kugou_desc">Изтегля текстове на песни от KuGou, популярна китайска музикална платформа</string>
@@ -515,8 +511,6 @@
     <string name="play_all">Пусни всички</string>
     <string name="enable_high_refresh_rate">Висока честота на опресняване</string>
     <string name="enable_high_refresh_rate_desc">Кара дисплея да работи с най-високата поддържана честота на опресняване (напр. 120Hz)</string>
-    <string name="enable_landscape_scaling">Мащабиране в хоризонтален режим</string>
-    <string name="enable_landscape_scaling_desc">Мащабира интерфейса в хоризонтален режим за по-големи екрани</string>
     <string name="recognize_music">Разпознаване на музика</string>
     <string name="tap_to_recognize">Докоснете за разпознаване</string>
     <string name="listening">Слушане…</string>

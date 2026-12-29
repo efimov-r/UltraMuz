@@ -337,10 +337,6 @@
     <string name="ai_deepl_formality_default">افتراضي</string>
     <string name="ai_deepl_formality_more">أكثر رسمية</string>
     <string name="ai_deepl_formality_less">أقل رسمية</string>
-    <string name="display_density">كثافة الشاشة</string>
-    <string name="restart">إعادة التشغيل</string>
-    <string name="restart_required">إعادة التشغيل مطلوبة!</string>
-    <string name="density_restart_message">سيتم تطبيق تغيير كثافة العرض بعد إعادة تشغيل التطبيق. هل تريد إعادة التشغيل الآن؟</string>
     <string name="found_in_settings_content">موجود في الإعدادات &gt; المحتوى</string>
     <string name="plays">مرات التشغيل</string>
     <string name="speed_dial">الاتصال السريع</string>
@@ -556,8 +552,6 @@
     <string name="ai_system_prompt_default">افتراضي</string>
     <string name="ai_system_prompt_reset">إعادة إلى الافتراضي</string>
     <string name="palette_blaze">Blaze</string>
-    <string name="enable_landscape_scaling">التحجيم في الوضع الأفقي</string>
-    <string name="enable_landscape_scaling_desc">تحجيم الواجهة في الوضع الأفقي للشاشات الكبيرة</string>
     <string name="recognition_notification_channel_name">التعرّف على الموسيقى</string>
     <string name="recognition_notification_channel_desc">يعرض إشعارًا أثناء التعرّف على أغنية من الإعدادات السريعة</string>
     <string name="recognition_notification_listening">جارٍ الاستماع إلى الموسيقى…</string>

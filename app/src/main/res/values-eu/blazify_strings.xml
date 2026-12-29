@@ -129,10 +129,6 @@
     <string name="filter_uploaded">Igotakoak</string>
     <string name="primary_color_style">Kolore nagusia</string>
     <string name="tertiary_color_style">Hirugarren kolorea</string>
-    <string name="display_density">Pantailaren dentsitatea</string>
-    <string name="restart">Berrabiarazi</string>
-    <string name="restart_required">Berrabiaraztea beharrezkoa!</string>
-    <string name="density_restart_message">Pantailaren dentsitatearen aldaketak berrabiarazi ondoren izango du eragina. Orain berrabiarazi?</string>
     <string name="swipe_song_to_remove">Irristatu abestia erreprodukzio-zerrendatik kentzeko</string>
     <string name="enable_better_lyrics">Better Lyrics gaitu</string>
     <string name="enable_paxsenix">Paxsenix gaitu</string>

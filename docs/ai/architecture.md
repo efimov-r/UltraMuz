@@ -65,8 +65,6 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | `viewmodels` | ViewModel экранов |
 | `whatsnew` | карточки «What's new» и правило их показа |
 
-Отдельно `com/dpi` — масштаб плотности экрана.
-
 ### Самые большие файлы
 
 | Файл | Размер | О чём |

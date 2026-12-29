@@ -150,7 +150,6 @@ import com.blazify.music.constants.DefaultOpenTabKey
 import com.blazify.music.constants.DisableScreenshotKey
 import com.blazify.music.constants.DynamicThemeKey
 import com.blazify.music.constants.EnableHighRefreshRateKey
-import com.blazify.music.constants.EnableLandscapeScalingKey
 import androidx.datastore.preferences.core.edit
 import com.blazify.music.constants.LastSeenVersionKey
 import com.blazify.music.constants.UpdateDeclinedAtKey
@@ -685,7 +684,6 @@ class MainActivity : ComponentActivity() {
             setSystemBarAppearance(useDarkTheme)
         }
 
-        val enableLandscapeScaling by rememberPreference(EnableLandscapeScalingKey, defaultValue = false)
         val pureBlackEnabled by rememberPreference(PureBlackKey, defaultValue = true)
         val pureBlack =
             remember(pureBlackEnabled, useDarkTheme) {
@@ -760,31 +758,6 @@ class MainActivity : ComponentActivity() {
             pureBlack = pureBlack,
             themeColor = themeColor,
         ) {
-            val currentDensity = LocalDensity.current
-            val windowInfo = LocalWindowInfo.current
-            val containerSize = windowInfo.containerDpSize
-            val smallestDimensionDp = minOf(containerSize.width, containerSize.height)
-
-            val densityScale = remember(smallestDimensionDp, enableLandscapeScaling) {
-                if (enableLandscapeScaling) {
-                    when {
-                        smallestDimensionDp >= 840.dp -> 1.15f
-                        smallestDimensionDp >= 720.dp -> 1.1f
-                        smallestDimensionDp >= 600.dp -> 1.05f
-                        else -> 1.0f
-                    }
-                } else {
-                    1.0f
-                }
-            }
-            val scaledDensity: Density = remember(currentDensity, densityScale) {
-                Density(
-                    density = currentDensity.density * densityScale,
-                    fontScale = currentDensity.fontScale,
-                )
-            }
-
-            CompositionLocalProvider(LocalDensity provides scaledDensity) {
             BoxWithConstraints(
                 modifier =
                     Modifier
@@ -1534,7 +1507,6 @@ class MainActivity : ComponentActivity() {
                                         navController = navController,
                                         scrollBehavior = topAppBarScrollBehavior,
                                         latestVersionName = latestVersionName,
-                                        activity = this@MainActivity,
                                         snackbarHostState = snackbarHostState,
                                     )
                                 }
@@ -1597,7 +1569,6 @@ class MainActivity : ComponentActivity() {
                         }
                     }
                 }
-            }
             }
         }
     }

@@ -89,8 +89,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import com.blazify.music.ui.screens.settings.PlayerDesignScreen
 import com.blazify.music.ui.screens.settings.UpdaterScreen
-import com.blazify.music.ui.screens.settings.integrations.IntegrationScreen
-import com.blazify.music.ui.screens.settings.integrations.LastFMSettings
 
 import com.blazify.music.ui.screens.whatsnew.WhatsNewScreen
 import com.blazify.music.ui.screens.wrapped.WrappedScreen
@@ -499,14 +497,6 @@ fun NavGraphBuilder.navigationBuilder(
 
     composable("settings/backup_restore") {
         BackupAndRestore(navController)
-    }
-
-    composable("settings/integrations") {
-        IntegrationScreen(navController)
-    }
-
-    composable("settings/integrations/lastfm") {
-        LastFMSettings(navController)
     }
 
     composable("settings/updater") {

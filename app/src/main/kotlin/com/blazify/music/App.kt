@@ -26,8 +26,6 @@ import com.blazify.innertube.YouTube
 import com.blazify.innertube.models.ArtistConjunctions
 import com.blazify.innertube.models.YouTubeLocale
 import com.blazify.kugou.KuGou
-import com.blazify.lastfm.LastFM
-import com.blazify.music.BuildConfig
 import com.blazify.music.constants.*
 import com.blazify.music.di.ApplicationScope
 import com.blazify.music.extensions.toEnum
@@ -180,17 +178,6 @@ class App :
             KuGou.useTraditionalChinese = true
         }
 
-        // Blazify's own Last.fm key when this build has one, otherwise the key the user
-        // added in Last.fm settings (the F-Droid build ships without ours)
-        if (BuildConfig.LASTFM_API_KEY.isNotEmpty()) {
-            LastFM.initialize(apiKey = BuildConfig.LASTFM_API_KEY, secret = BuildConfig.LASTFM_SECRET)
-        } else {
-            LastFM.initialize(
-                apiKey = settings[LastFMUserApiKeyKey].orEmpty(),
-                secret = settings[LastFMUserSecretKey].orEmpty(),
-            )
-        }
-
         // Secure DNS applies at once and follows the setting while the app runs.
         com.blazify.innertube.NetworkRoute.secureDns =
             settings[SecureDnsKey].toEnum(com.blazify.innertube.NetworkRoute.SecureDns.OFF)
@@ -221,8 +208,8 @@ class App :
                 settings[ProxyUrlKey]?.let {
                     val proxy = Proxy(type, it.toInetSocketAddress())
                     YouTube.proxy = proxy
-                    // Every other connection the app makes (lyrics, scrobbling, update
-                    // checks) asks the system's proxy choice; it gets the same proxy. Not an HTTP
+                    // Every other connection the app makes (lyrics, update checks) asks the
+                    // system's proxy choice; it gets the same proxy. Not an HTTP
                     // proxy with a password: those connections can't send it and would be refused,
                     // so they go direct as before. SOCKS passwords are sent for every connection.
                     if (type == Proxy.Type.SOCKS || (username.isEmpty() && password.isEmpty())) java.net.ProxySelector.setDefault(
@@ -317,19 +304,6 @@ class App :
                     } catch (e: Exception) {
                         Timber.e(e, "Could not parse cookie. Clearing existing cookie.")
                         forgetAccount(this@App)
-                    }
-                }
-        }
-
-        applicationScope.launch(Dispatchers.IO) {
-            dataStore.data
-                .map { it[LastFMSessionKey] }
-                .distinctUntilChanged()
-                .collect { session ->
-                    try {
-                        LastFM.sessionKey = session
-                    } catch (e: Exception) {
-                        Timber.e("Error while loading last.fm session key. %s", e.message)
                     }
                 }
         }

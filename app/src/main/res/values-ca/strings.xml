@@ -148,7 +148,6 @@
     <string name="action_logout">Finalitza la sessió</string>
     <string name="small">Petita</string>
     <string name="big">Gran</string>
-    <string name="action_login">Inicia la sessió</string>
     <string name="login">Compte</string>
     <string name="content_language">Llengua per defecte del contingut</string>
     <string name="content_country">País per defecte del contingut</string>
@@ -177,7 +176,6 @@
     <string name="action_restore">Restaura</string>
     <string name="hide_explicit">Amaga el contingut explícit</string>
     <string name="backup_restore">Còpia de seguretat i restauració</string>
-    <string name="options">Opcions</string>
     <string name="backup_create_failed">No s’ha pogut crear la còpia de seguretat</string>
     <string name="restore_failed">No s’ha pogut restaurar la còpia de seguretat</string>
     <string name="backup_create_success">S’ha creat la còpia de seguretat satisfactòriament</string>
@@ -208,7 +206,6 @@
     <string name="player_slider_style">Estil del lliscador del reproductor</string>
     <string name="misc">Miscel·lània</string>
     <string name="grid_cell_size">Mida de les caselles</string>
-    <string name="not_logged_in">Sessió no iniciada</string>
     <string name="persistent_queue_desc">Recupera la última cua de reproducció quan reinicieu l\'aplicació</string>
     <string name="auto_load_more_desc">Afegiu més cançons automàticament quan s\'arribi al final de la cua de reproducció, si és possible</string>
     <string name="skip_silence">Saltar el silenci</string>

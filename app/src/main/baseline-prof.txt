@@ -49713,9 +49713,6 @@ Lcom/blazify/innertube/pages/NewReleaseAlbumPage;
 Lcom/blazify/innertube/pages/PageHelper$LibraryFeedbackTokens;
 Lcom/blazify/innertube/pages/PageHelper;
 Lcom/blazify/innertube/utils/UtilsKt;
-Lcom/blazify/lastfm/LastFM$$ExternalSyntheticLambda0;
-Lcom/blazify/lastfm/LastFM$$ExternalSyntheticLambda1;
-Lcom/blazify/lastfm/LastFM;
 Lcom/blazify/music/App$$ExternalSyntheticLambda0;
 Lcom/blazify/music/App$$ExternalSyntheticLambda1;
 Lcom/blazify/music/App$$ExternalSyntheticLambda2;
@@ -72085,14 +72082,6 @@ SPLcom/blazify/innertube/pages/NewReleaseAlbumPage;-><clinit>()V
 SPLcom/blazify/innertube/pages/NewReleaseAlbumPage;-><init>()V
 SPLcom/blazify/innertube/pages/NewReleaseAlbumPage;->fromMusicTwoRowItemRenderer(Lcom/blazify/innertube/models/MusicTwoRowItemRenderer;)Lcom/blazify/innertube/models/AlbumItem;
 SPLcom/blazify/innertube/utils/UtilsKt;->parseCookieString(Ljava/lang/String;)Ljava/util/Map;
-SPLcom/blazify/lastfm/LastFM$$ExternalSyntheticLambda0;-><init>()V
-SPLcom/blazify/lastfm/LastFM$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-SPLcom/blazify/lastfm/LastFM$$ExternalSyntheticLambda1;-><init>()V
-SPLcom/blazify/lastfm/LastFM;-><clinit>()V
-SPLcom/blazify/lastfm/LastFM;-><init>()V
-SPLcom/blazify/lastfm/LastFM;->initialize(Ljava/lang/String;Ljava/lang/String;)V
-SPLcom/blazify/lastfm/LastFM;->json$lambda$0(Lkotlinx/serialization/json/JsonBuilder;)Lkotlin/Unit;
-SPLcom/blazify/lastfm/LastFM;->setSessionKey(Ljava/lang/String;)V
 SPLcom/blazify/music/App$$ExternalSyntheticLambda0;-><init>(Lcom/blazify/music/App;)V
 SPLcom/blazify/music/App$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 SPLcom/blazify/music/App$$ExternalSyntheticLambda1;-><init>(Lcom/blazify/music/App;)V
@@ -72686,7 +72675,6 @@ SPLcom/blazify/music/constants/PreferenceKeysKt;->getDynamicThemeKey()Landroidx/
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getEnableGoogleCastKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getEnableHighRefreshRateKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getEnableLandscapeScalingKey()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getEnableLastFMScrobblingKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getGridItemsSizeKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getHiddenSongIdsKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getHideExplicitKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -72697,9 +72685,6 @@ SPLcom/blazify/music/constants/PreferenceKeysKt;->getHideYoutubeShortsKey()Landr
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getInnerTubeCookieKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getKeepScreenOn()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getLanguageCodeToName()Ljava/util/Map;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getLastFMSessionKey()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getLastFMUseNowPlaying()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getLastFMUseSendLikes()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getLastFullSyncKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getLastSeenVersionKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getListenTogetherBlockedUsersKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -72734,9 +72719,6 @@ SPLcom/blazify/music/constants/PreferenceKeysKt;->getRandomizeHomeOrderKey()Land
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getRememberShuffleAndRepeatKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getRepeatModeKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getSaveDataOnMobileKey()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getScrobbleDelayPercentKey()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getScrobbleDelaySecondsKey()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getScrobbleMinSongDurationKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getSeekAmountSecondsKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getSeekExtraSeconds()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getSelectedThemeColorKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -73841,7 +73823,6 @@ SPLcom/blazify/music/playback/MusicService;->access$getOpenedForLinkAt$cp()J
 SPLcom/blazify/music/playback/MusicService;->access$getPendingWidgetUpdate$p(Lcom/blazify/music/playback/MusicService;)Lkotlin/Pair;
 SPLcom/blazify/music/playback/MusicService;->access$getPlayerNormalizationProcessors$p(Lcom/blazify/music/playback/MusicService;)Ljava/util/HashMap;
 SPLcom/blazify/music/playback/MusicService;->access$getPlayerSilenceProcessors$p(Lcom/blazify/music/playback/MusicService;)Ljava/util/HashMap;
-SPLcom/blazify/music/playback/MusicService;->access$getScrobbleManager$p(Lcom/blazify/music/playback/MusicService;)Lcom/blazify/music/utils/ScrobbleManager;
 SPLcom/blazify/music/playback/MusicService;->access$getSecondaryPlayer$p(Lcom/blazify/music/playback/MusicService;)Landroidx/media3/exoplayer/ExoPlayer;
 SPLcom/blazify/music/playback/MusicService;->access$getSilenceSkipJob$p(Lcom/blazify/music/playback/MusicService;)Lkotlinx/coroutines/Job;
 SPLcom/blazify/music/playback/MusicService;->access$getSponsorSegments$p(Lcom/blazify/music/playback/MusicService;)Ljava/util/List;
@@ -75221,7 +75202,6 @@ SPLcom/blazify/music/utils/SyncUtils;->access$getContext$p(Lcom/blazify/music/ut
 SPLcom/blazify/music/utils/SyncUtils;->access$getSyncChannel$p(Lcom/blazify/music/utils/SyncUtils;)Lkotlinx/coroutines/channels/Channel;
 SPLcom/blazify/music/utils/SyncUtils;->access$isLoggedIn(Lcom/blazify/music/utils/SyncUtils;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 SPLcom/blazify/music/utils/SyncUtils;->access$setCachedLastSyncEpoch$p(Lcom/blazify/music/utils/SyncUtils;J)V
-SPLcom/blazify/music/utils/SyncUtils;->access$setLastfmSendLikes$p(Lcom/blazify/music/utils/SyncUtils;Z)V
 SPLcom/blazify/music/utils/SyncUtils;->isLoggedIn(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 SPLcom/blazify/music/utils/SyncUtils;->startProcessingQueue()V
 SPLcom/blazify/music/utils/SyncUtils;->tryAutoSync()V

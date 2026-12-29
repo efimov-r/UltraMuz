@@ -183,7 +183,6 @@
     <string name="big">Великий</string>
     <string name="content">Контент</string>
     <string name="login">Логін</string>
-    <string name="not_logged_in">Не авторизовано</string>
     <string name="content_language">Мова контенту</string>
     <string name="content_country">Країна контенту</string>
     <string name="system_default">Використовувати налаштування системи</string>
@@ -229,11 +228,9 @@
     <string name="backup_create_failed">Не вдалося створити резервну копію</string>
     <string name="restore_failed">Не вдалося відновити з резервної копії</string>
     <string name="dismiss">Закрити</string>
-    <string name="options">Налаштування</string>
     <string name="preview">Попередній перегляд</string>
     <string name="action_logout">Вийти</string>
     <string name="about">Про програму</string>
-    <string name="action_login">Увійти</string>
     <string name="pause">Пауза</string>
     <string name="theme_mode">Режим теми</string>
     <string name="color_palette">Палітра кольорів</string>

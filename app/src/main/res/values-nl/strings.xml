@@ -203,7 +203,6 @@
     <string name="grid_cell_size">Rastercelgrootte</string>
     <string name="small">Klein</string>
     <string name="big">Groot</string>
-    <string name="not_logged_in">Niet ingelogd</string>
     <string name="queue">Wachtrij</string>
     <string name="persistent_queue_desc">Herstel je laatste wachtrij wanneer de app start</string>
     <string name="auto_load_more">Automatisch meer nummers laden</string>
@@ -214,10 +213,8 @@
     <string name="disable_screenshot">Schermafbeelding uitschakelen</string>
     <string name="disable_screenshot_desc">Als deze optie is ingeschakeld, zijn schermafbeeldingen en de weergave van de app in Recente bestanden uitgeschakeld.</string>
     <string name="hide_explicit">Expliciete inhoud verbergen</string>
-    <string name="options">Opties</string>
     <string name="preview">Voorbeeld</string>
     <string name="action_logout">Afmelden</string>
-    <string name="action_login">Inloggen</string>
     <string name="pause">Pauzeren</string>
     <string name="theme_mode">Themamodus</string>
     <string name="color_palette">Kleurenpalet</string>

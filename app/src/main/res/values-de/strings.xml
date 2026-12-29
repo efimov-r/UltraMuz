@@ -183,7 +183,6 @@
     <string name="library_album_empty">Alben aus der Bibliothek werden hier angezeigt</string>
     <string name="similar_to">Ähnlich wie</string>
     <string name="listen_history">Hörverlauf</string>
-    <string name="not_logged_in">Nicht angemeldet</string>
     <string name="remove_from_queue">Aus Warteschlange entfernen</string>
     <string name="duplicates">Duplikate</string>
     <string name="auto_skip_next_on_error">Automatisch zum nächsten Song springen, wenn ein Fehler auftritt</string>
@@ -202,7 +201,6 @@
     <string name="skip_duplicates">Duplikate überspringen</string>
     <string name="remove_from_playlist">Aus Playlist entfernen</string>
     <string name="tempo_and_pitch">Tempo und Tonhöhe</string>
-    <string name="options">Optionen</string>
     <string name="big">Groß</string>
     <string name="keep_listening">Weiterhören</string>
     <string name="library_playlist_empty">Deine Playlists werden hier angezeigt</string>
@@ -217,7 +215,6 @@
     <string name="duplicates_description_single">Der Song befindet sich bereits in deiner Playlist</string>
     <string name="persistent_queue_desc">Wiederherstellung der letzten Warteschlange beim Starten der App</string>
     <string name="auto_load_more_desc">Automatisches Hinzufügen weiterer Songs, wenn das Ende der Warteschlange erreicht ist, sofern möglich</string>
-    <string name="action_login">Anmelden</string>
     <string name="pause">Pause</string>
     <string name="theme_mode">Designmodus</string>
     <string name="color_palette">Farbpalette</string>

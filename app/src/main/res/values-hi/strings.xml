@@ -165,7 +165,6 @@
     <string name="misc">विविध</string>
     <string name="default_open_tab">डिफ़ॉल्ट खुला टैब</string>
     <string name="action_logout">लॉग आउट</string>
-    <string name="action_login">लॉग इन</string>
     <string name="login">लॉगिन</string>
     <string name="pause">रोकें</string>
     <string name="theme_mode">थीम मोड</string>
@@ -173,7 +172,6 @@
     <string name="squiggly">लहरदार</string>
     <string name="grid_cell_size">ग्रिड सेल का आकार</string>
     <string name="content">कॉन्टेंट</string>
-    <string name="not_logged_in">लॉग इन नहीं है</string>
     <string name="content_language">डिफ़ॉल्ट कॉन्टेंट भाषा</string>
     <string name="content_country">डिफ़ॉल्ट कॉन्टेंट देश</string>
     <string name="system_default">सिस्टम डिफ़ॉल्ट</string>
@@ -218,7 +216,6 @@
     <string name="backup_create_failed">बैकअप नहीं बन सका</string>
     <string name="restore_failed">बैकअप रीस्टोर नहीं हो सका</string>
     <string name="dismiss">खारिज करें</string>
-    <string name="options">विकल्प</string>
     <string name="preview">प्रीव्यू</string>
     <string name="about">जानकारी</string>
 </resources>

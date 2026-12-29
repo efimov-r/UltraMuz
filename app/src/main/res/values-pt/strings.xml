@@ -155,7 +155,6 @@
     <string name="big">Grande</string>
     <string name="content">Conteúdo</string>
     <string name="login">Iniciar sessão</string>
-    <string name="not_logged_in">Sessão não iniciada</string>
     <string name="content_language">Idioma predefinido do conteúdo</string>
     <string name="system_default">Predefinição do sistema</string>
     <string name="player_and_audio">Reprodução e áudio</string>
@@ -213,7 +212,6 @@
     <string name="action_restore">Restaurar</string>
     <string name="action_backup">Efetuar Cópia</string>
     <string name="backup_create_failed">Não foi possível criar a cópia de segurança</string>
-    <string name="options">Opções</string>
     <string name="preview">Prever</string>
     <string name="pause_listen_history">Pausar histórico de reprodução</string>
     <string name="clear_listen_history">Limpar histórico de reprodução</string>
@@ -225,7 +223,6 @@
     <string name="auto_skip_next_on_error_desc">Garante um experiência contínua de reprodução</string>
     <string name="auto_skip_next_on_error">Avançar automaticamente para a música seguinte se ocorrer algum erro</string>
     <string name="stop_music_on_task_clear">Parar ao limpar a tarefa</string>
-    <string name="action_login">Iniciar sessão</string>
     <string name="pause">Pausa</string>
     <string name="theme_mode">Modo do tema</string>
     <string name="color_palette">Paleta de cores</string>

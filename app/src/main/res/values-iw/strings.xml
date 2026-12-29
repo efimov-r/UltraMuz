@@ -175,9 +175,7 @@
     <string name="big">גדול</string>
     <string name="content">תוכן</string>
     <string name="action_logout">התנתקות</string>
-    <string name="action_login">התחברות</string>
     <string name="login">התחברות</string>
-    <string name="not_logged_in">לא מחובר</string>
     <string name="content_language">שפת תוכן ברירת מחדל</string>
     <string name="content_country">מדינת תוכן ברירת מחדל</string>
     <string name="system_default">ברירת מחדל מערכת</string>
@@ -223,7 +221,6 @@
     <string name="backup_create_failed">לא ניתן היה ליצור גיבוי</string>
     <string name="restore_failed">שחזור הגיבוי נכשל</string>
     <string name="dismiss">התעלמות</string>
-    <string name="options">אפשרויות</string>
     <string name="preview">תצוגה מקדימה</string>
     <string name="about">אודות</string>
     <string name="pause">השהה</string>

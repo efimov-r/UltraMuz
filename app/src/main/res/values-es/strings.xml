@@ -174,7 +174,6 @@
     <string name="big">Grande</string>
     <string name="content">Contenido</string>
     <string name="login">Iniciar sesión</string>
-    <string name="not_logged_in">Sesión no iniciada</string>
     <string name="content_language">Idioma de contenido predeterminado</string>
     <string name="content_country">País de contenido predeterminado</string>
     <string name="system_default">Predeterminado del sistema</string>
@@ -214,7 +213,6 @@
     <string name="backup_create_failed">No se ha podido crear la copia de seguridad</string>
     <string name="restore_failed">Error al restaurar la copia de seguridad</string>
     <string name="dismiss">Descartar</string>
-    <string name="options">Opciones</string>
     <string name="preview">Vista previa</string>
     <string name="action_logout">Finalizar sesión</string>
     <string name="about">Acerca de</string>
@@ -225,7 +223,6 @@
     <string name="disable_screenshot_desc">Cuando esta opción está activada, las capturas de pantalla y la vista de la aplicación en Recientes estará deshabilitada.</string>
     <string name="auto_load_more_desc">Añade automáticamente más canciones cuando llegues al final de la cola, si es posible</string>
     <string name="other_versions">Otras versiones</string>
-    <string name="action_login">Acceder</string>
     <string name="pause">Pausar</string>
     <string name="theme_mode">Modo del tema</string>
     <string name="color_palette">Paleta de colores</string>

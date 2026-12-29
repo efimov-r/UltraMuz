@@ -131,18 +131,6 @@
     <string name="skip_silence_desc">Izreži tihe dele iz pesmi</string>
     <string name="edit_playlist_cover">Uredi naslovnico seznama predvajanja</string>
     <string name="update_channel_desc">Obvestila o novih različicah</string>
-    <string name="integrations">Integracije</string>
-    <string name="username">Uporabniško ime</string>
-    <string name="password">Geslo</string>
-    <string name="lastfm_integration">Integracija z Last.fm</string>
-    <string name="enable_scrobbling">Omogoči beleženje</string>
-    <string name="lastfm_now_playing">Pošlji status trenutnega predvajanja</string>
-    <string name="scrobbling_configuration">Nastavitve beleženja</string>
-    <string name="scrobble_min_track_duration">Beleži pesmi, daljše od</string>
-    <string name="scrobble_delay_percent">Odstotek zakasnitve beleženja</string>
-    <string name="scrobble_delay_minutes">Zakasnitev beleženja v minutah</string>
-    <string name="last_fm_send_likes">Pošlji všečke/nevšečke</string>
-    <string name="last_fm_send_likes_description">Dodaj/odstrani pesmi med priljubljenimi na Last.fm, ko jih všečkaš/odvšečkaš v Blazifyu</string>
     <string name="edit_playlist_cover_note">Opomba: Vaš račun mora biti povezan s telefonsko številko in preverjen na YouTube Music, da lahko spremenite naslovnico seznama predvajanja.</string>
     <string name="proxy_username">Uporabniško ime za posredniški strežnik (proxy)</string>
     <string name="proxy_password">Geslo posredniškega strežnika (proxy)</string>
@@ -172,7 +160,6 @@
     <string name="cache_size_warning_title">Pozor!</string>
     <string name="cache_size_warning_message">Izbrali ste omejitev velikosti predpomnilnika, ki je manjša od tega, kar aplikacija trenutno uporablja (%1$s). Če nadaljujete, lahko aplikacija odstrani nekaj predpomnjenih %2$s, da bo ustrezala novi omejitvi. Želite vseeno nadaljevati?</string>
     <string name="cache_size_warning_confirm">Nadaljuj</string>
-    <string name="logging_in">Prijavljanje…</string>
     <string name="none">Brez</string>
     <string name="album_art_for">Naslovnica albuma za %s</string>
     <string name="wrapped_total_albums_title">Poslušali ste</string>

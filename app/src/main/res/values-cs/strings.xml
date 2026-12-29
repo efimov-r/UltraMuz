@@ -210,7 +210,6 @@
     <string name="skip_duplicates">Přeskočit duplikáty</string>
     <string name="add_anyway">Přesto přidat</string>
     <string name="duplicates_description_multiple">%d skladeb se již nachází ve vašem playlistu</string>
-    <string name="not_logged_in">Nejste přihlášeni</string>
     <string name="persistent_queue_desc">Obnovit poslední frontu po spuštění aplikace</string>
     <string name="auto_load_more_desc">Automaticky přidat více skladeb po dosažení konce fronty, pokud je to možné</string>
     <string name="auto_skip_next_on_error">Automaticky přejít na další skladbu při výskytu chyby</string>
@@ -220,12 +219,10 @@
     <string name="disable_screenshot">Zakázat snímky obrazovky</string>
     <string name="enable_lrclib">Povolit poskytovatele textů LrcLib</string>
     <string name="hide_explicit">Skrýt explicitní obsah</string>
-    <string name="options">Možnosti</string>
     <string name="preview">Náhled</string>
     <string name="delete_playlist_confirm">Opravdu chcete odstranit playlist „%s“?</string>
     <string name="theme">Motiv</string>
     <string name="action_logout">Odhlásit se</string>
-    <string name="action_login">Přihlásit se</string>
     <string name="pause">Pozastavit</string>
     <string name="theme_mode">Režim motivu</string>
     <string name="color_palette">Paleta barev</string>

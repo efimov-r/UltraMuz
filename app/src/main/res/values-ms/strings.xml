@@ -138,9 +138,7 @@
     <string name="big">Besar</string>
     <string name="content">Kandungan</string>
     <string name="action_logout">Log keluar</string>
-    <string name="action_login">Log masuk</string>
     <string name="login">Log masuk</string>
-    <string name="not_logged_in">Belum log masuk</string>
     <string name="content_language">Bahasa kandungan lalai</string>
     <string name="content_country">Negara kandungan lalai</string>
     <string name="system_default">Lalai sistem</string>
@@ -186,7 +184,6 @@
     <string name="backup_create_failed">Tidak dapat mencipta sandaran</string>
     <string name="restore_failed">Gagal memulihkan sandaran</string>
     <string name="dismiss">Ketepikan</string>
-    <string name="options">Pilihan</string>
     <string name="preview">Pratonton</string>
     <string name="about">Perihal</string>
     <plurals name="n_selected">

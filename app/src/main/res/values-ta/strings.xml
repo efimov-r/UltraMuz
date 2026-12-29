@@ -172,7 +172,6 @@
     <string name="big">பெரியது</string>
     <string name="content">உள்ளடக்கம்</string>
     <string name="login">புகுபதிவு</string>
-    <string name="not_logged_in">உள்நுழையவில்லை</string>
     <string name="player_and_audio">பிளேயர் மற்றும் ஆடியோ</string>
     <string name="persistent_queue_desc">பயன்பாடு தொடங்கும் போது உங்கள் கடைசி வரிசையை மீட்டெடுக்கவும்</string>
     <string name="auto_load_more_desc">முடிந்தால், வரிசையின் முடிவை எட்டும்போது தானாகவே அதிகமான பாடல்களைச் சேர்க்கவும்</string>
@@ -209,7 +208,6 @@
     <string name="backup_create_failed">காப்புப்பிரதியை உருவாக்க முடியவில்லை</string>
     <string name="restore_failed">காப்புப்பிரதியை மீட்டெடுப்பதில் தோல்வி</string>
     <string name="dismiss">தள்ளுபடி</string>
-    <string name="options">விருப்பங்கள்</string>
     <string name="preview">முன்னோட்டம்</string>
     <string name="action_logout">வெளியேறு</string>
     <string name="about">பற்றி</string>
@@ -217,7 +215,6 @@
         <item quantity="one">%d தேர்ந்தெடுக்கப்பட்டது</item>
         <item quantity="other">%d தேர்ந்தெடுக்கப்பட்டன</item>
     </plurals>
-    <string name="action_login">புகுபதிகை</string>
     <string name="pause">இடைநிறுத்து</string>
     <string name="theme_mode">தீம் பயன்முறை</string>
     <string name="color_palette">வண்ணத்தொகுப்பு</string>

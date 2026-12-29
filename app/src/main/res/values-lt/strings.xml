@@ -138,9 +138,7 @@
     <string name="big">Didelis</string>
     <string name="content">Turinys</string>
     <string name="action_logout">Atsijungti</string>
-    <string name="action_login">Prisijungti</string>
     <string name="login">Prisijungimas</string>
-    <string name="not_logged_in">Neprisijungta</string>
     <string name="content_language">Numatytoji turinio kalba</string>
     <string name="content_country">Numatytoji turinio šalis</string>
     <string name="system_default">Sistemos numatytoji</string>
@@ -186,7 +184,6 @@
     <string name="backup_create_failed">Nepavyko sukurti atsarginės kopijos</string>
     <string name="restore_failed">Nepavyko atkurti atsarginės kopijos</string>
     <string name="dismiss">Atmesti</string>
-    <string name="options">Parinktys</string>
     <string name="preview">Peržiūra</string>
     <string name="about">Apie</string>
     <plurals name="n_selected">

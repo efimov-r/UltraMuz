@@ -142,7 +142,6 @@
     <string name="grid_cell_size">Veličina ćelije mreže</string>
     <string name="small">Malo</string>
     <string name="login">Prijavi se</string>
-    <string name="not_logged_in">Niste prijavljeni</string>
     <string name="content_language">Podrazumevani jezik sadržaja</string>
     <string name="system_default">Sistemski podrazumevano</string>
     <string name="player_and_audio">Plejer i zvuk</string>
@@ -179,7 +178,6 @@
     <string name="backup_create_failed">Nije moguće napraviti rezervnu kopiju</string>
     <string name="restore_failed">Neuspešno vraćanje rezervne kopije</string>
     <string name="dismiss">Odbaci</string>
-    <string name="options">Opcije</string>
     <string name="about">O Blazify-u</string>
     <string name="library_artist_empty">Izvođači biblioteke će se pojaviti ovde</string>
     <string name="library_album_empty">Albumi biblioteke će se pojaviti ovde</string>
@@ -225,7 +223,6 @@
     <string name="clear_image_cache">Obrišite keš slika</string>
     <string name="preview">Pregled</string>
     <string name="action_logout">Izloguj se</string>
-    <string name="action_login">Uloguj se</string>
     <string name="pause">Pauziraj</string>
     <string name="theme_mode">Režim teme</string>
     <string name="color_palette">Paleta boja</string>

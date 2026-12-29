@@ -117,17 +117,6 @@
     <string name="update_available_title">Διαθέσιμη ενημέρωση</string>
     <string name="update_channel_name">Ενημερώσεις εφαρμογής</string>
     <string name="update_channel_desc">Ειδοποιήσεις για νέες εκδόσεις</string>
-    <string name="integrations">Ενσωματώσεις</string>
-    <string name="username">Όνομα χρήστη</string>
-    <string name="password">Κωδικός πρόσβασης</string>
-    <string name="lastfm_integration">Ενσωμάτωση Last.fm</string>
-    <string name="enable_scrobbling">Ενεργοποίηση scrobbling</string>
-    <string name="lastfm_now_playing">Αποστολή Τρέχοντος τραγουδιού</string>
-    <string name="scrobbling_configuration">Ρύθμιση Scrobbling</string>
-    <string name="scrobble_min_track_duration">Σκρόμπλαρε τραγούδια μεγαλύτερα από</string>
-    <string name="scrobble_delay_percent">Ποσοστό καθυστέρησης σκρομπλαρίσματος</string>
-    <string name="scrobble_delay_minutes">Λεπτά καθυστέρησης καταγραφής ως «scrobbled»</string>
-    <string name="last_fm_send_likes">Αποστολή Likes/Unlikes</string>
     <string name="about_artist">Πληροφορίες καλλιτέχνη</string>
     <string name="show_more">Εμφάνιση περισσότερων</string>
     <string name="show_less">Εμφάνιση λιγότερων</string>
@@ -156,7 +145,6 @@
     <string name="remember_shuffle_and_repeat">Απομνημόνευση τυχαίας αναπαραγωγής και επανάληψης</string>
     <string name="remember_shuffle_and_repeat_desc">Απομνημόνευση τυχαίας αναπαραγωγής και επανάληψης κατά την επανεκκίνηση της εφαρμογής</string>
     <string name="pause_music_when_media_is_muted">Παύση μουσικής όταν τα πολυμέσα είναι σε σίγαση</string>
-    <string name="logging_in">Σύνδεση…</string>
     <string name="hide_video_songs">Απόκρυψη τραγουδιών με βίντεο</string>
     <string name="details_desc">Προβολή πληροφοριών τραγουδιού</string>
     <string name="edit_desc">Αλλαγή τίτλου ή καλλιτέχνη</string>
@@ -217,7 +205,6 @@
     <string name="next">Επόμενο</string>
     <string name="like">Μου αρέσει</string>
     <string name="keep_screen_on_when_player_is_expanded">Διατήρηση της οθόνης ενεργοποιημένης όταν το πρόγραμμα αναπαραγωγής έχει επεκταθεί</string>
-    <string name="last_fm_send_likes_description">Να γίνονται τα τραγούδια Love/Unlove όταν γίνεται Like/Unlike στο Blazify</string>
     <string name="play_next_desc">Προσθήκη στην κορυφή της σειράς αναπαραγωγής</string>
     <string name="add_to_queue_desc">Προσθήκη στο τέλος της σειράς αναπαραγωγής</string>
     <string name="mini_player">Μίνι πρόγραμμα αναπαραγωγής</string>
@@ -401,14 +388,6 @@
     <string name="update_open_downloads">Άνοιγμα Λήψεων</string>
     <string name="update_no_download">Αυτή η έκδοση δεν έχει συνημμένο αρχείο για λήψη.</string>
     <string name="update_up_to_date">Έχετε την πιο πρόσφατη έκδοση</string>
-    <string name="lastfm_own_key">Το κλειδί σας Last.fm API</string>
-    <string name="lastfm_own_key_set">Προστέθηκε</string>
-    <string name="lastfm_own_key_missing">Απαιτείται πριν από τη σύνδεση</string>
-    <string name="lastfm_own_key_explain">Αυτή η έκδοση του Blazify δεν περιλαμβάνει κλειδί Last.fm. Δημιουργήστε ένα δωρεάν στο Last.fm σε περίπου δύο λεπτά και επικολλήστε εδώ το κλειδί API και το κοινόχρηστο μυστικό.</string>
-    <string name="lastfm_own_key_create">Δημιουργία κλειδιού στο Last.fm</string>
-    <string name="lastfm_api_key">Κλειδί API</string>
-    <string name="lastfm_shared_secret">Κοινόχρηστο μυστικό</string>
-    <string name="lastfm_own_key_invalid">Επικολλήστε και τις δύο τιμές, η καθεμία με 32 γράμματα και αριθμούς</string>
     <string name="hide_youtube_shorts">Απόκρυψη YouTube Shorts</string>
     <string name="queue_plays_next">Το %s παίζει μετά</string>
     <string name="repeat">Επανάληψη</string>
@@ -740,7 +719,6 @@
     <string name="blaze_greeting_default_name">Λάτρη της μουσικής</string>
     <string name="star_prompt_yes">Βάλτε αστέρι</string>
     <string name="settings_group_connections">Συνδέσεις</string>
-    <string name="hint_integrations">Scrobbling στο Last.fm</string>
     <string name="downloading_tap_to_stop">Γίνεται λήψη… πατήστε για διακοπή</string>
     <string name="stop_downloading_title">Διακοπή λήψης;</string>
     <string name="stop_downloading_text">Τα τραγούδια που περιμένουν ή κατεβαίνουν ακόμη σταματούν. Όσα έχουν ήδη ολοκληρωθεί μένουν στο τηλέφωνό σας.</string>

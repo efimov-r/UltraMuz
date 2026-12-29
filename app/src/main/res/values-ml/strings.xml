@@ -101,7 +101,6 @@
     <string name="auto_load_more_desc">സാധ്യമെങ്കിൽ, ക്യൂവിന്റെ അവസാനം എത്തുമ്പോൾ കൂടുതൽ പാട്ടുകൾ യാന്ത്രികമായി ചേർക്കുക</string>
     <string name="search_history">തിരയൽ ചരിത്രം</string>
     <string name="skip_duplicates">പകര്‍പ്പുകള്‍ ഒഴിവാക്കുക</string>
-    <string name="options">ഓപ്ഷനുകൾ</string>
     <string name="disable_screenshot_desc">ഈ ഓപ്ഷൻ ഓണായിരിക്കുമ്പോൾ, സ്ക്രീൻഷോട്ടുകളും സമീപകാലങ്ങളിലെ ആപ്പിന്റെ കാഴ്ചയും പ്രവർത്തനരഹിതമാകും.</string>
     <string name="delete_playlist_confirm">\"%s\" എന്ന പ്ലേലിസ്റ്റ് ഡിലീറ്റ് ചെയ്യാന്‍ നിങ്ങൾ ശരിക്കും ആഗ്രഹിക്കുന്നുണ്ടോ?</string>
     <string name="persistent_queue_desc">ആപ്പ് പുനരാരംഭിക്കുമ്പോൾ നിങ്ങളുടെ അവസാന ക്യൂ പുനഃസ്ഥാപിക്കുക</string>
@@ -124,7 +123,6 @@
     <string name="grid_cell_size">ഗ്രിഡ് സെൽ വലുപ്പം</string>
     <string name="small">ചെറുത്</string>
     <string name="big">വലുത്</string>
-    <string name="not_logged_in">Login ചെയ്തിട്ടില്ല</string>
     <string name="queue">ക്യൂ</string>
     <string name="auto_load_more">കൂടുതൽ പാട്ടുകൾ സ്വയമേവ ലോഡ് ചെയ്യുക</string>
     <string name="auto_skip_next_on_error">പിശക് സംഭവിക്കുമ്പോൾ അടുത്ത പാട്ടിലേക്ക് യാന്ത്രികമായി പോകുക</string>
@@ -201,7 +199,6 @@
     <string name="queue_searched_songs">തിരഞ്ഞ പാട്ടുകൾ</string>
     <string name="enable_dynamic_theme">ഡൈനാമിക് തീം ഓൺ ആക്കുക</string>
     <string name="pure_black">ശുദ്ധ കറുപ്പ്</string>
-    <string name="action_login">ലോഗ് ഇൻ</string>
     <string name="login">ലോഗിൻ</string>
     <string name="skip_silence">നിശബ്ദത ഒഴിവാക്കുക</string>
     <string name="audio_normalization">ശബ്ദ സാധാരണവൽക്കരണം</string>

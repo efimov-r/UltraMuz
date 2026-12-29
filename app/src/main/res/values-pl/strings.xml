@@ -224,16 +224,13 @@
     <string name="player_slider_style">Styl suwaka odtwarzacza</string>
     <string name="misc">Różne</string>
     <string name="grid_cell_size">Rozmiar komórki siatki</string>
-    <string name="not_logged_in">Nie zalogowano</string>
     <string name="listen_history">Słuchaj historii</string>
     <string name="search_history">Szukaj w historii</string>
     <string name="disable_screenshot">Wyłącz zrzut ekranu</string>
     <string name="hide_explicit">Ukryj wulgarne treści</string>
     <string name="dismiss">Odrzuć</string>
-    <string name="options">Opcje</string>
     <string name="preview">Podgląd</string>
     <string name="action_logout">Wyloguj</string>
-    <string name="action_login">Zaloguj</string>
     <string name="pause">Wstrzymaj</string>
     <string name="theme_mode">Tryb motywu</string>
     <string name="color_palette">Paleta kolorów</string>

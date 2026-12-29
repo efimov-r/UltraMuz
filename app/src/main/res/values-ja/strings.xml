@@ -159,7 +159,6 @@
     <string name="big">大</string>
     <string name="content">コンテンツ</string>
     <string name="login">ログイン</string>
-    <string name="not_logged_in">ログインしていません</string>
     <string name="content_language">コンテンツの既定の言語</string>
     <string name="content_country">コンテンツの既定の国</string>
     <string name="system_default">システムに従う</string>
@@ -205,11 +204,9 @@
     <string name="backup_create_failed">バックアップを作成できませんでした</string>
     <string name="restore_failed">バックアップの復元に失敗しました</string>
     <string name="dismiss">非表示</string>
-    <string name="options">オプション</string>
     <string name="preview">プレビュー</string>
     <string name="action_logout">ログアウト</string>
     <string name="about">アプリについて</string>
-    <string name="action_login">ログイン</string>
     <string name="pause">一時停止</string>
     <string name="theme_mode">テーマモード</string>
     <string name="color_palette">カラーパレット</string>

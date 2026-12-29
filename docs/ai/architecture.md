@@ -12,7 +12,6 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
                               │
                               ├─ playback/queues — откуда берутся песни
                               ├─ eq, playback/audio — обработка звука
-                              ├─ lastfm — скробблинг
                               └─ MediaLibrarySessionCallback — Android Auto
 ```
 
@@ -28,7 +27,6 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | `kugou` | `com.blazify.kugou` | тексты KuGou |
 | `lrclib` | `com.blazify.lrclib` | тексты LRCLIB |
 | `paxsenix` | `com.blazify.paxsenix` | тексты Paxsenix (Apple Music) |
-| `lastfm` | `com.blazify.lastfm` | скробблинг Last.fm |
 | `shazamkit` | `com.blazify.shazamkit` | распознавание песен |
 
 ### `innertube`
@@ -138,7 +136,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 | | Что |
 |---|---|
-| Попадает | все таблицы базы; все ключи DataStore, в том числе cookie YouTube, сессия Last.fm, API-ключи переводчиков, пароль proxy |
+| Попадает | все таблицы базы; все ключи DataStore, в том числе cookie YouTube, API-ключи переводчиков, пароль proxy |
 | Не попадает: файлы | скачанное и кэш плеера, индекс загрузок (`exoplayer_internal.db`), сами локальные файлы, свои обложки локальных плейлистов (лежат в `cacheDir`, в базе только ссылка) |
 | Не попадает: SharedPreferences | профили эквалайзера (`nanosonic_eq_profiles`), bass boost, virtualizer и реверберация (`blazify_audio_effects`) |
 
@@ -172,7 +170,6 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 | тексты | LRCLIB, KuGou, Better Lyrics, LyricsPlus, Paxsenix |
 | перевод текстов | DeepL, OpenRouter, Mistral |
 | импорт плейлистов | Spotify, Deezer, JioSaavn, Gaana и другие (`utils/PlaylistSources`, `Spotify*`) |
-| история прослушивания | Last.fm |
 | звук | AutoEQ (данные с GitHub) |
 | распознавание | Shazam |
 | обновления | GitHub Releases форка |
@@ -188,7 +185,6 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 | Что | Где |
 |---|---|
 | подпись release | `app/keystore/release.keystore` + `STORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD` из переменных окружения или `local.properties`; без них — debug-ключ |
-| Last.fm | `LASTFM_API_KEY`, `LASTFM_SECRET` — там же |
 | имя и id сборки | `BLAZIFY_APPLICATION_ID`, `BLAZIFY_APP_NAME` |
 | debug-ключ | `BLAZIFY_DEBUG_KEYSTORE_PATH`, `…_PASSWORD`, `BLAZIFY_DEBUG_KEY_ALIAS`, `…_PASSWORD` |
 | проверка окон | `-PforceFestival=diwali`, `-PforceStarPrompt=true`, `-PforceUpdatePrompt=true` |

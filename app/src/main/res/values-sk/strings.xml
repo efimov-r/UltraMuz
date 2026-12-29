@@ -183,9 +183,7 @@
     <string name="big">Veľké</string>
     <string name="content">Kontent</string>
     <string name="action_logout">Odhlásiť sa</string>
-    <string name="action_login">Prihlásiť sa</string>
     <string name="login">Prihlásenie</string>
-    <string name="not_logged_in">Nie ste prihlásený</string>
     <string name="content_language">Predvolený jazyk obsahu</string>
     <string name="content_country">Predvolená krajina obsahu</string>
     <string name="system_default">Predvolené systémom</string>
@@ -231,7 +229,6 @@
     <string name="backup_create_failed">Nepodarilo sa vytvoriť zálohu</string>
     <string name="restore_failed">Nepodarilo sa obnoviť zálohu</string>
     <string name="dismiss">Zatvoriť</string>
-    <string name="options">Možnosťi</string>
     <string name="preview">Náhľad</string>
     <string name="about">Informácie</string>
     <string name="pause">Pozastaviť</string>

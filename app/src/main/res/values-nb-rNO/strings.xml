@@ -109,7 +109,6 @@
     <string name="small">Liten</string>
     <string name="content">Innhold</string>
     <string name="login">Logg inn</string>
-    <string name="not_logged_in">Ikke innlogget</string>
     <string name="content_language">Forvalginnholdspråk</string>
     <string name="system_default">Systemforvalg</string>
     <string name="player_and_audio">Spiller og lyd</string>
@@ -132,7 +131,6 @@
     <string name="enable_kugou">Slå på KuGou-sangteksttilbyder</string>
     <string name="action_backup">Sikkerhetskopier</string>
     <string name="dismiss">Avvis</string>
-    <string name="options">Innstillinger</string>
     <plurals name="n_week">
         <item quantity="one">%d uke</item>
         <item quantity="other">%d uker</item>
@@ -220,5 +218,4 @@
     <string name="pause">Pause</string>
     <string name="theme_mode">Temamodus</string>
     <string name="color_palette">Fargepalett</string>
-    <string name="action_login">Logg inn</string>
 </resources>

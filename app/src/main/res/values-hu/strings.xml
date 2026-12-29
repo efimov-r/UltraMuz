@@ -200,8 +200,6 @@
     <string name="small">Kicsi</string>
     <string name="big">Nagy</string>
     <string name="action_logout">Kijelentkezés</string>
-    <string name="action_login">Bejelentkezés</string>
-    <string name="not_logged_in">Nincs bejelentkezve</string>
     <string name="queue">Lista</string>
     <string name="persistent_queue_desc">Utoljára használt lista visszaállítása app indításnál</string>
     <string name="auto_load_more">Automatikusan betölt még dalokat</string>
@@ -216,7 +214,6 @@
     <string name="enable_lrclib">A LrcLib dalszöveg szolgáltató engedélyezése</string>
     <string name="hide_explicit">Felnőtt tartalom elrejtése</string>
     <string name="dismiss">Elrejtés</string>
-    <string name="options">Opciók</string>
     <string name="preview">Előnézet</string>
     <string name="pause">Szünet</string>
     <string name="theme_mode">Téma mód</string>

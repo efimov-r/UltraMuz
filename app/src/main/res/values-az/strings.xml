@@ -138,9 +138,7 @@
     <string name="big">Böyük</string>
     <string name="content">Məzmun</string>
     <string name="action_logout">Çıxış et</string>
-    <string name="action_login">Daxil ol</string>
     <string name="login">Giriş</string>
-    <string name="not_logged_in">Daxil olunmayıb</string>
     <string name="content_language">Standart məzmun dili</string>
     <string name="content_country">Standart məzmun ölkəsi</string>
     <string name="system_default">Sistem standartı</string>
@@ -186,7 +184,6 @@
     <string name="backup_create_failed">Ehtiyat nüsxə yaratmaq mümkün olmadı</string>
     <string name="restore_failed">Ehtiyat nüsxəni bərpa etmək alınmadı</string>
     <string name="dismiss">Bağla</string>
-    <string name="options">Seçimlər</string>
     <string name="preview">Önizləmə</string>
     <string name="about">Haqqında</string>
     <plurals name="n_selected">

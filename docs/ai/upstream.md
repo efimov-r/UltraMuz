@@ -184,7 +184,7 @@ Discord удалён 2026-12-29 ([decisions.md](decisions.md)):
 ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 
 - `ListenBrainz.kt`, `ListenBrainzSettings.kt` и `ListenBrainzTest.kt` оставить удалёнными.
-- В `ScrobbleManager.kt` не возвращать вызовы `ListenBrainz`, правки автора для Last.fm брать. Не возвращать ключи `ListenBrainz*` и `EnableListenBrainzKey` в `PreferenceKeys.kt`, чтение токена в `App.kt`, маршрут и пункт в «Интеграциях».
+- Не возвращать ключи `ListenBrainz*` и `EnableListenBrainzKey` в `PreferenceKeys.kt`, чтение токена в `App.kt`, маршрут. `ScrobbleManager.kt` и «Интеграции» удалены 2026-12-30 вместе с Last.fm, см. ниже.
 - Новые строки автора `listenbrainz_*` не брать.
 - После слияния искать `listenbrainz` по `app/src` без учёта регистра: остаться ничего не должно.
 
@@ -270,5 +270,12 @@ Varispeed удалён 2026-12-30 ([decisions.md](decisions.md)):
 - У `navigationBuilder()` и `AppearanceSettings()` нет параметра `activity`. Если он понадобился автору для другого — вернуть.
 - Не возвращать строки `display_density`, `density_restart_message`, `enable_landscape_scaling*`, `restart` и `restart_required`. Две последние вернуть, если автор начал использовать их в другом месте.
 - После слияния искать `DensityScal`, `LandscapeScaling` и `com.dpi` по `app/src`: остаться должен только `baseline-prof.txt`.
+
+Last.fm и экран «Интеграции» удалены 2026-12-30 ([decisions.md](decisions.md)):
+
+- Модуль `lastfm/`, папку `ui/screens/settings/integrations/`, `IntegrationCard.kt` и `ScrobbleManager.kt` оставить удалёнными. Новый файл в этих папках приходит без конфликта: после слияния проверить, что их нет. Если автор добавил в «Интеграции» другой сервис — решить с пользователем, нужен ли он.
+- Не возвращать `include(":lastfm")` в `settings.gradle.kts`, `project(":lastfm")` и `LASTFM_*` в `app/build.gradle.kts`, `scrobbleManager` в `MusicService.kt`, `lastfmSendLikes` в `SyncUtils.kt`, ключи `LastFM*`, `Scrobble*` и `EnableLastFMScrobblingKey` в `PreferenceKeys.kt`, маршруты `settings/integrations*`.
+- Не возвращать строки `lastfm_*`, `last_fm_*`, `scrobbl*`, `enable_scrobbling`, `integrations`, `hint_integrations`. Строки `username`, `password`, `logging_in`, `options`, `not_logged_in` и `action_login` вернуть, если автор начал использовать их в другом месте.
+- После слияния искать `lastfm` и `scrobbl` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

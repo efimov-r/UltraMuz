@@ -203,8 +203,6 @@
     <string name="small">ਛੋਟਾ</string>
     <string name="big">ਵੱਡਾ</string>
     <string name="action_logout">ਲਾਗ-ਆਊਟ</string>
-    <string name="action_login">ਲਾਗ-ਇਨ</string>
-    <string name="not_logged_in">ਲਾਗ-ਇਨ ਨਹੀਂ ਕੀਤਾ</string>
     <string name="queue">ਕਤਾਰ</string>
     <string name="persistent_queue_desc">ਐਪ ਸ਼ੁਰੂ ਹੋਣ ’ਤੇ ਤੁਹਾਡੀ ਪਿਛਲੀ ਕਤਾਰ ਵਾਪਸ ਲਿਆਓ</string>
     <string name="auto_load_more">ਆਪਣੇ-ਆਪ ਹੋਰ ਗੀਤ ਲੋਡ ਕਰੋ</string>
@@ -219,6 +217,5 @@
     <string name="enable_lrclib">LrcLib ਬੋਲ ਪ੍ਰਦਾਤਾ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ</string>
     <string name="hide_explicit">ਅਸ਼ਲੀਲ ਸਮੱਗਰੀ ਲੁਕਾਓ</string>
     <string name="dismiss">ਖਾਰਜ ਕਰੋ</string>
-    <string name="options">ਵਿਕਲਪ</string>
     <string name="preview">ਝਲਕ</string>
 </resources>

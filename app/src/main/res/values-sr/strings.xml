@@ -138,9 +138,7 @@
     <string name="big">Велико</string>
     <string name="content">Садржај</string>
     <string name="action_logout">Одјави се</string>
-    <string name="action_login">Пријави се</string>
     <string name="login">Пријава</string>
-    <string name="not_logged_in">Ниси пријављен</string>
     <string name="content_language">Подразумевани језик садржаја</string>
     <string name="content_country">Подразумевана земља садржаја</string>
     <string name="system_default">Системски подразумевано</string>
@@ -186,7 +184,6 @@
     <string name="backup_create_failed">Није могуће направити резервну копију</string>
     <string name="restore_failed">Враћање резервне копије није успело</string>
     <string name="dismiss">Одбаци</string>
-    <string name="options">Опције</string>
     <string name="preview">Преглед</string>
     <string name="about">О апликацији</string>
     <plurals name="n_selected">

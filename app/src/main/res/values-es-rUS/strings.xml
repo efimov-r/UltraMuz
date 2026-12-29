@@ -170,13 +170,11 @@
     <string name="big">Grande</string>
     <string name="content">Contenido</string>
     <string name="action_logout">Cerrar sesión</string>
-    <string name="action_login">Iniciar sesión</string>
     <string name="sleep_timer">Temporizador de apagado</string>
     <string name="repeat_mode_off">Modo de repetición desactivado</string>
     <string name="appearance">Apariencia</string>
     <string name="grid_cell_size">Tamaño de celda de la cuadrícula</string>
     <string name="login">Inicio</string>
-    <string name="not_logged_in">No ha iniciado sesión</string>
     <string name="content_language">Idioma predeterminado del contenido</string>
     <string name="content_country">País predeterminado del contenido</string>
     <string name="system_default">Predeterminado del sistema</string>
@@ -222,7 +220,6 @@
     <string name="backup_create_failed">No se pudo crear la copia de seguridad</string>
     <string name="restore_failed">No se pudo restaurar la copia de seguridad</string>
     <string name="dismiss">Desestimar</string>
-    <string name="options">Opciones</string>
     <string name="preview">Vista previa</string>
     <string name="about">Sobre</string>
     <string name="squiggly">Ondulado</string>

@@ -60,7 +60,6 @@
     <string name="skip_silence">నిశ్శబ్దాన్ని దాటవేయి</string>
     <string name="storage">నిల్వ</string>
     <string name="unlimited">అపరిమితం</string>
-    <string name="options">ఎంపికలు</string>
     <string name="about">గురించి</string>
     <string name="songs">పాటలు</string>
     <string name="keep_listening">వింటూ ఉండండి</string>
@@ -174,9 +173,7 @@
     <string name="grid_cell_size">గ్రిడ్ సెల్ సైజు</string>
     <string name="content">విషయం</string>
     <string name="action_logout">లాగ్ అవుట్</string>
-    <string name="action_login">లాగిన్</string>
     <string name="login">లాగిన్</string>
-    <string name="not_logged_in">లాగిన్ కాలేదు</string>
     <string name="content_language">డిఫాల్ట్ కంటెంట్ భాష</string>
     <string name="content_country">డిఫాల్ట్ కంటెంట్ దేశం</string>
     <string name="system_default">సిస్టమ్ డిఫాల్ట్</string>

@@ -167,7 +167,6 @@
     <string name="default_open_tab">النافذة الافتراضية عند الفتح</string>
     <string name="small">صغير</string>
     <string name="grid_cell_size">حجم خلايا الشبكة</string>
-    <string name="not_logged_in">غير مسجل الدخول</string>
     <string name="content_language">لغة المحتوى الافتراضية</string>
     <string name="queue">قائمة الانتظار</string>
     <string name="auto_load_more">تحميل تلقائي لمزيد من الأغاني</string>
@@ -243,13 +242,11 @@
     <string name="action_backup">نسخة احتياطيه</string>
     <string name="backup_create_success">تم إنشاء النسخة الاحتياطية بنجاح</string>
     <string name="restore_failed">فشل في استعادة النسخة الاحتياطية</string>
-    <string name="options">خيارات</string>
     <string name="preview">معاينة</string>
     <string name="dismiss">صرف</string>
     <string name="about">حول</string>
     <string name="action_logout">تسجيل الخروج</string>
     <string name="disable_screenshot_desc">عند تفعيل هذا الخيار، يتم تعطيل اخذ لقطات للشاشة وعدم اظهار محتوى التطبيق في التطبيقات الأخيرة.</string>
-    <string name="action_login">تسجيل دخول</string>
     <string name="pause">إيقاف مؤقت</string>
     <string name="theme_mode">وضع المظهر</string>
     <string name="color_palette">لوحة الألوان</string>

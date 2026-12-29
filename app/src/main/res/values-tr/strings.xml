@@ -176,7 +176,6 @@
     <string name="restore_failed">Yedekleme geri yüklenemedi</string>
     <string name="about">Hakkında</string>
     <string name="big">Büyük</string>
-    <string name="options">Seçenekler</string>
     <string name="dismiss">İptal</string>
     <string name="auto_load_more">Daha fazla şarkıyı otomatik ekle</string>
     <string name="preview">Ön izleme</string>
@@ -211,13 +210,11 @@
     <string name="misc">Çeşitli</string>
     <string name="grid_cell_size">Izgara boyutu</string>
     <string name="small">Küçük</string>
-    <string name="not_logged_in">Oturum açılmadı</string>
     <string name="auto_skip_next_on_error_desc">Kesintisiz dinleme deneyimi sağlar</string>
     <string name="stop_music_on_task_clear">Arka plandan temizlendiğinde çalmayı durdur</string>
     <string name="search_history">Arama geçmişi</string>
     <string name="hide_explicit">Uygunsuz içeriği gizle</string>
     <string name="action_logout">Oturumu kapat</string>
-    <string name="action_login">Giriş Yap</string>
     <string name="pause">Duraklat</string>
     <string name="theme_mode">Tema Modu</string>
     <string name="color_palette">Renk Paleti</string>

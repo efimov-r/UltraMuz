@@ -174,10 +174,8 @@
     <string name="duplicates_description_multiple">%d bài hát đã có trong danh sách phát của bạn</string>
     <string name="remove_download_playlist_confirm">Bạn có thực sự muốn xóa tất cả \"%s\" bài hát trong danh sách phát khỏi bộ nhớ Bài hát được tải xuống không?</string>
     <string name="delete_playlist_confirm">Bạn có thực sự muốn xóa \"%s\" danh sách phát không?</string>
-    <string name="not_logged_in">Chưa đăng nhập</string>
     <string name="enable_lrclib">Bật nhà cung cấp lời bài hát LrcLib</string>
     <string name="dismiss">Bỏ qua</string>
-    <string name="options">Tùy chọn</string>
     <string name="preview">Xem trước</string>
     <string name="action_logout">Đăng xuất</string>
     <string name="hide_explicit">Ẩn nội dung phản cảm</string>
@@ -209,7 +207,6 @@
     <string name="auto_skip_next_on_error_desc">Đảm bảo trải nghiệm phát lại liên tục của bạn</string>
     <string name="search_history">Lịch sử tìm kiếm</string>
     <string name="disable_screenshot_desc">Khi tùy chọn này được bật, ảnh chụp màn hình và chế độ xem ứng dụng trong mục Gần đây sẽ bị vô hiệu hóa.</string>
-    <string name="action_login">Đăng nhập</string>
     <string name="pause">Tạm dừng</string>
     <string name="theme_mode">Chế độ giao diện</string>
     <string name="color_palette">Bảng màu</string>

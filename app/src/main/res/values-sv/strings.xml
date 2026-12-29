@@ -138,9 +138,7 @@
     <string name="big">Stor</string>
     <string name="content">Innehåll</string>
     <string name="action_logout">Logga ut</string>
-    <string name="action_login">Logga in</string>
     <string name="login">Inloggning</string>
-    <string name="not_logged_in">Inte inloggad</string>
     <string name="content_language">Standardspråk för innehåll</string>
     <string name="content_country">Standardland för innehåll</string>
     <string name="system_default">Systemstandard</string>
@@ -186,7 +184,6 @@
     <string name="backup_create_failed">Kunde inte skapa säkerhetskopia</string>
     <string name="restore_failed">Kunde inte återställa säkerhetskopian</string>
     <string name="dismiss">Stäng</string>
-    <string name="options">Alternativ</string>
     <string name="preview">Förhandsvisning</string>
     <string name="about">Om</string>
     <plurals name="n_selected">

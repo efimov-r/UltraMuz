@@ -181,7 +181,6 @@
     <string name="queue">Antrean</string>
     <string name="hide_explicit">Sembunyikan konten eksplisit</string>
     <string name="auto_skip_next_on_error">Lewati secara otomatis ke lagu berikutnya ketika terjadi kesalahan</string>
-    <string name="options">Opsi</string>
     <string name="add_anyway">Tetap tambahkan</string>
     <string name="action_logout">Keluar</string>
     <string name="misc">Lainnya</string>
@@ -198,7 +197,6 @@
     <string name="small">Kecil</string>
     <string name="big">Besar</string>
     <string name="auto_load_more">Memuat lebih banyak lagu secara otomatis</string>
-    <string name="not_logged_in">Belum login</string>
     <string name="auto_load_more_desc">Otomatis menambahkan lebih banyak lagu ketika akhir antrean tercapai, jika memungkinkan</string>
     <string name="auto_skip_next_on_error_desc">Memastikan pengalaman pemutaran Anda yang mulus</string>
     <string name="stop_music_on_task_clear">Hentikan musik saat menghapus tugas</string>
@@ -209,7 +207,6 @@
     <string name="enable_lrclib">Aktifkan penyedia lirik LrcLib</string>
     <string name="dismiss">Tutup</string>
     <string name="preview">Pratinjau</string>
-    <string name="action_login">Masuk</string>
     <string name="pause">Jeda</string>
     <string name="theme_mode">Mode Tema</string>
     <string name="color_palette">Palet Warna</string>

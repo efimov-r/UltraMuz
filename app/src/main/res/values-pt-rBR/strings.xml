@@ -192,10 +192,8 @@
     <string name="duplicates_description_single">Esta música já está na sua playlist</string>
     <string name="duplicates_description_multiple">%d músicas já estão na sua playlist</string>
     <string name="dismiss">Ignorar</string>
-    <string name="options">Opções</string>
     <string name="preview">Prévia</string>
     <string name="action_logout">Desconectar-se</string>
-    <string name="not_logged_in">Não está conectado à uma conta</string>
     <string name="hide_explicit">Ocultar conteúdo explícito</string>
     <string name="player_slider_style">Estilo do controle deslizante do tocador</string>
     <string name="squiggly">Cobrinha</string>
@@ -225,7 +223,6 @@
     <string name="forgotten_favorites">Favoritos esquecidos</string>
     <string name="library_playlist_empty">Suas playlists aparecerão aqui</string>
     <string name="theme">Tema</string>
-    <string name="action_login">Conectar-se</string>
     <string name="pause">Pausar</string>
     <string name="theme_mode">Modo do tema</string>
     <string name="color_palette">Paleta de cores</string>

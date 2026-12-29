@@ -174,9 +174,6 @@ fun SettingsScreen(
             }
         },
         stringResource(R.string.settings_group_connections) to listOf(
-            SettingRow(R.drawable.link, stringResource(R.string.integrations), stringResource(R.string.hint_integrations)) {
-                navController.navigate("settings/integrations")
-            },
             SettingRow(R.drawable.wifi_proxy, stringResource(R.string.connection_title), stringResource(R.string.hint_connection)) {
                 navController.navigate("settings/connection")
             },

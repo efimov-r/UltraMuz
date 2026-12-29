@@ -16,9 +16,7 @@ import com.blazify.innertube.models.PodcastItem
 import com.blazify.innertube.models.SongItem
 import com.blazify.innertube.utils.completed
 import com.blazify.innertube.utils.parseCookieString
-import com.blazify.lastfm.LastFM
 import com.blazify.music.constants.InnerTubeCookieKey
-import com.blazify.music.constants.LastFMUseSendLikes
 import com.blazify.music.constants.LastFullSyncKey
 import com.blazify.music.constants.SYNC_COOLDOWN
 import com.blazify.music.db.MusicDatabase
@@ -28,7 +26,6 @@ import com.blazify.music.db.entities.PlaylistSongMap
 import com.blazify.music.db.entities.PodcastEntity
 import com.blazify.music.db.entities.SetVideoIdEntity
 import com.blazify.music.db.entities.SongEntity
-import com.blazify.music.extensions.collectLatest
 import com.blazify.music.extensions.isInternetConnected
 import com.blazify.music.extensions.isSyncEnabled
 import com.blazify.music.models.toMediaMetadata
@@ -43,7 +40,6 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.firstOrNull
 import kotlinx.coroutines.flow.map
@@ -110,7 +106,6 @@ class SyncUtils @Inject constructor(
     private val _syncState = MutableStateFlow(SyncState())
     val syncState: StateFlow<SyncState> = _syncState.asStateFlow()
 
-    private var lastfmSendLikes = false
     @Volatile private var cachedLastSyncEpoch: Long = 0L
     private val playlistsBeingModified = ConcurrentHashMap<String, AtomicInteger>()
     // Tracks songs currently being added to YouTube — browseId → set of songIds
@@ -136,13 +131,6 @@ class SyncUtils @Inject constructor(
         (playlistsBeingModified[playlistId]?.get() ?: 0) > 0 ||
                 pendingRemovals.any { (_, set) -> set.any { it.third == playlistId } }
     init {
-        context.dataStore.data
-            .map { it[LastFMUseSendLikes] ?: false }
-            .distinctUntilChanged()
-            .collectLatest(syncScope) {
-                lastfmSendLikes = it
-            }
-
         syncScope.launch {
             val loaded = context.dataStore.get(LastFullSyncKey, 0L)
             cachedLastSyncEpoch = maxOf(cachedLastSyncEpoch, loaded)
@@ -496,19 +484,6 @@ class SyncUtils @Inject constructor(
             YouTube.likeVideo(s.id, s.liked)
         }.onFailure { e ->
             Timber.e(e, "Failed to like song on YouTube: ${s.id}")
-        }
-
-        if (lastfmSendLikes) {
-            try {
-                val dbSong = database.song(s.id).firstOrNull()
-                LastFM.setLoveStatus(
-                    artist = dbSong?.artists?.joinToString { a -> a.name } ?: "",
-                    track = s.title,
-                    love = s.liked
-                )
-            } catch (e: Exception) {
-                Timber.e(e, "Failed to update LastFM love status")
-            }
         }
     }
 

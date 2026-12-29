@@ -128,10 +128,6 @@
     <string name="update_available_title">Đã có cập nhật mới</string>
     <string name="update_channel_name">Cập nhật ứng dụng</string>
     <string name="update_channel_desc">Thông báo về phiên bản mới của ứng dụng</string>
-    <string name="integrations">Tích hợp tiện ích</string>
-    <string name="username">Tên người dùng</string>
-    <string name="password">Mật khẩu</string>
-    <string name="lastfm_integration">Tích hợp Last.fm</string>
     <string name="about_artist">Giới thiệu nghệ sĩ</string>
     <string name="show_more">Hiển thị thêm</string>
     <string name="show_less">Hiện ít hơn</string>
@@ -189,8 +185,6 @@
     <string name="remember_shuffle_and_repeat_desc">Ghi nhớ các cài đặt phát xáo trộn và phát lại khi khởi động lại ứng dụng</string>
     <string name="pause_music_when_media_is_muted">Tạm dừng nhạc khi tắt tiếng media</string>
     <string name="keep_screen_on_when_player_is_expanded">Giữ màn hình bật khi mở trình phát</string>
-    <string name="last_fm_send_likes_description">Tự động Yêu thích hoặc Bỏ yêu thích bài hát trên Last.fm khi bạn thích hoặc bỏ thích chúng trên Blazify</string>
-    <string name="logging_in">Đang đăng nhập…</string>
     <string name="hide_video_songs">Ẩn bài hát video</string>
     <string name="details_desc">Xem thông tin chi tiết của bài hát</string>
     <string name="edit_desc">Sửa tên bài hát hoặc nghệ sĩ</string>
@@ -240,13 +234,6 @@
     <string name="view_changelog">Hiện lịch sử cập nhật</string>
     <string name="failed_to_check_updates">Kiểm tra cập nhật không thành công: %s</string>
     <string name="resume_on_bluetooth_connect">Tiếp tục khi kết nối Bluetooth</string>
-    <string name="enable_scrobbling">Kích hoạt scrobbling</string>
-    <string name="lastfm_now_playing">Gửi trạng thái Đang phát</string>
-    <string name="last_fm_send_likes">Đồng bộ bài hát Yêu thích và Không yêu thích</string>
-    <string name="scrobbling_configuration">Cấu hình Scrobble</string>
-    <string name="scrobble_min_track_duration">Scrobble các bài hát dài hơn (giây)</string>
-    <string name="scrobble_delay_percent">Độ trễ scrobble (phần trăm)</string>
-    <string name="scrobble_delay_minutes">Phút chờ Scrobble (phút)</string>
     <string name="hide_youtube_shorts">Ẩn YouTube Shorts</string>
     <string name="start_radio_desc">Bắt đầu phát radio dựa trên mục này</string>
     <string name="mini_player">Trình phát mini</string>
@@ -673,7 +660,6 @@
     <string name="blaze_greeting_default_name">Người yêu nhạc</string>
     <string name="star_prompt_yes">Gắn sao</string>
     <string name="settings_group_connections">Kết nối</string>
-    <string name="hint_integrations">Scrobble Last.fm</string>
     <string name="quick_theme_auto">Tự động</string>
     <string name="quick_theme_dark">Tối</string>
     <string name="quick_theme_light">Sáng</string>
@@ -772,14 +758,6 @@
     <string name="fewer_genres">Thu gọn thể loại</string>
     <string name="lyrics_sources">Nguồn</string>
     <string name="home_for_you">Dành cho bạn</string>
-    <string name="lastfm_own_key">Khóa API Last.fm của bạn</string>
-    <string name="lastfm_own_key_set">Đã thêm</string>
-    <string name="lastfm_own_key_missing">Cần có trước khi đăng nhập</string>
-    <string name="lastfm_own_key_explain">Phiên bản Blazify này không kèm khóa Last.fm. Hãy tạo một khóa miễn phí trên Last.fm trong khoảng hai phút, rồi dán khóa API và shared secret vào đây.</string>
-    <string name="lastfm_own_key_create">Tạo khóa trên Last.fm</string>
-    <string name="lastfm_api_key">Khóa API</string>
-    <string name="lastfm_shared_secret">Shared secret</string>
-    <string name="lastfm_own_key_invalid">Hãy dán cả hai giá trị, mỗi giá trị dài 32 chữ cái và chữ số</string>
     <string name="queue_plays_next">Tiếp theo sẽ phát %s</string>
     <string name="repeat">Lặp lại</string>
     <string name="copy_link_hint">Liên kết đến bài hát này trên YouTube Music</string>

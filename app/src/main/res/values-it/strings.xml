@@ -203,7 +203,6 @@
     <string name="remove_download_playlist_confirm">Vuoi davvero rimuovere tutti i brani della playlist \"%s\" dalla memoria dei Brani Scaricati?</string>
     <string name="skip_duplicates">Salta duplicati</string>
     <string name="library_artist_empty">Gli artisti della libreria verranno visualizzati qui</string>
-    <string name="not_logged_in">Non autenticato</string>
     <string name="small">Piccolo</string>
     <string name="big">Grande</string>
     <string name="misc">Altro</string>
@@ -221,11 +220,9 @@
     <string name="disable_screenshot">Disabilita screenshot</string>
     <string name="disable_screenshot_desc">Quando questa opzione è attiva, gli screenshot e la visualizzazione dell\'app nei Recenti sono disabilitati.</string>
     <string name="hide_explicit">Nascondi contenuti espliciti</string>
-    <string name="options">Opzioni</string>
     <string name="preview">Anteprima</string>
     <string name="action_logout">Esci</string>
     <string name="dismiss">Ignorare</string>
-    <string name="action_login">Accedi</string>
     <string name="pause">Pausa</string>
     <string name="theme_mode">Modalità tema</string>
     <string name="color_palette">Tavolozza colori</string>

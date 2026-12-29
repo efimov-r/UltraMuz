@@ -138,9 +138,7 @@
     <string name="big">Grande</string>
     <string name="content">Contido</string>
     <string name="action_logout">Pechar sesión</string>
-    <string name="action_login">Iniciar sesión</string>
     <string name="login">Inicio de sesión</string>
-    <string name="not_logged_in">Sen sesión iniciada</string>
     <string name="content_language">Idioma predeterminado do contido</string>
     <string name="content_country">País predeterminado do contido</string>
     <string name="system_default">Predeterminado do sistema</string>
@@ -186,7 +184,6 @@
     <string name="backup_create_failed">Non se puido crear a copia de seguridade</string>
     <string name="restore_failed">Non se puido restaurar a copia de seguridade</string>
     <string name="dismiss">Descartar</string>
-    <string name="options">Opcións</string>
     <string name="preview">Vista previa</string>
     <string name="about">Sobre</string>
     <plurals name="n_selected">

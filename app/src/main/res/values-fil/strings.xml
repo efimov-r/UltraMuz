@@ -163,9 +163,7 @@
     <string name="big">Malaki</string>
     <string name="content">Nilalaman</string>
     <string name="action_logout">Mag-log out</string>
-    <string name="action_login">Mag-log in</string>
     <string name="login">Login</string>
-    <string name="not_logged_in">Hindi naka-log in</string>
     <string name="content_language">Default na wika ng nilalaman</string>
     <string name="content_country">Default na bansa ng nilalaman</string>
     <string name="system_default">Default ng sistema</string>
@@ -211,7 +209,6 @@
     <string name="backup_create_failed">Hindi makagawa ng backup</string>
     <string name="restore_failed">Nabigong ibalik ang backup</string>
     <string name="dismiss">Balewalain</string>
-    <string name="options">Mga Opsyon</string>
     <string name="preview">Pasilip</string>
     <string name="about">Tungkol sa</string>
     <string name="pause">I-pause</string>

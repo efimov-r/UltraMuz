@@ -105,7 +105,6 @@ import com.blazify.innertube.YouTube
 import com.blazify.innertube.utils.parseCookieString
 import com.blazify.innertube.models.SongItem
 import com.blazify.innertube.models.WatchEndpoint
-import com.blazify.lastfm.LastFM
 import com.blazify.music.MainActivity
 import com.blazify.music.R
 import com.blazify.music.constants.AndroidAutoTargetPlaylistKey
@@ -115,7 +114,6 @@ import com.blazify.music.constants.AutoLoadMoreKey
 import com.blazify.music.constants.AutoSkipNextOnErrorKey
 import com.blazify.music.constants.AutoplayKey
 import com.blazify.music.constants.DisableLoadMoreWhenRepeatAllKey
-import com.blazify.music.constants.EnableLastFMScrobblingKey
 import com.blazify.music.constants.EnableSongCacheKey
 import com.blazify.music.constants.MaxSongCacheSizeKey
 import com.blazify.music.constants.HideExplicitKey
@@ -125,7 +123,6 @@ import com.blazify.music.constants.HiddenSongIdsKey
 import com.blazify.music.constants.BlockedArtistsKey
 import com.blazify.music.constants.PodcastSpeedsKey
 import com.blazify.music.constants.HistoryDuration
-import com.blazify.music.constants.LastFMUseNowPlaying
 import com.blazify.music.constants.MediaSessionConstants
 import com.blazify.music.constants.MediaSessionConstants.CommandAddToTargetPlaylist
 import com.blazify.music.constants.MediaSessionConstants.CommandToggleLike
@@ -141,9 +138,6 @@ import com.blazify.music.constants.PreventDuplicateTracksInQueueKey
 import com.blazify.music.constants.RememberShuffleAndRepeatKey
 import com.blazify.music.constants.RepeatModeKey
 import com.blazify.music.constants.ResumeOnBluetoothConnectKey
-import com.blazify.music.constants.ScrobbleDelayPercentKey
-import com.blazify.music.constants.ScrobbleDelaySecondsKey
-import com.blazify.music.constants.ScrobbleMinSongDurationKey
 import com.blazify.music.constants.ShuffleModeKey
 import com.blazify.music.constants.ShufflePlaylistFirstKey
 import com.blazify.music.constants.SimilarContent
@@ -202,7 +196,6 @@ import com.blazify.music.constants.LoudnessLevel
 import com.blazify.music.constants.LoudnessLevelKey
 import com.blazify.music.utils.CoilBitmapLoader
 import com.blazify.music.utils.NetworkConnectivityObserver
-import com.blazify.music.utils.ScrobbleManager
 import com.blazify.music.utils.SyncUtils
 import com.blazify.music.utils.ConnectionHealth
 import com.blazify.music.utils.LocalMusic
@@ -312,9 +305,9 @@ class MusicService :
     // A SupervisorJob keeps one failed child from taking its siblings down, but
     // an uncaught exception in any of them still reaches the default handler and
     // closes the app. Sixty-odd pieces of background work run on this scope, and
-    // none of them is worth closing a music player for: a scrobble that fails, a
-    // cover that will not load, a queue that cannot be saved. They are recorded
-    // here instead so they can be found, and playing carries on.
+    // none of them is worth closing a music player for: a cover that will not
+    // load, a queue that cannot be saved. They are recorded here instead so they
+    // can be found, and playing carries on.
     private val scope =
         CoroutineScope(
             Dispatchers.Main + SupervisorJob() +
@@ -431,8 +424,6 @@ class MusicService :
 
     @Volatile
     private var latestMediaNotification: Notification? = null
-
-    private var scrobbleManager: ScrobbleManager? = null
 
     val automixItems = MutableStateFlow<List<MediaItem>>(emptyList())
 
@@ -1006,53 +997,6 @@ class MusicService :
                 }
             }
         }
-
-        dataStore.data
-            .map { it[EnableLastFMScrobblingKey] ?: false }
-            .debounce(300)
-            .distinctUntilChanged()
-            .collect(scope) { enabled ->
-                if (enabled && scrobbleManager == null) {
-                    val delayPercent = dataStore.get(ScrobbleDelayPercentKey, LastFM.DEFAULT_SCROBBLE_DELAY_PERCENT)
-                    val minSongDuration =
-                        dataStore.get(ScrobbleMinSongDurationKey, LastFM.DEFAULT_SCROBBLE_MIN_SONG_DURATION)
-                    val delaySeconds = dataStore.get(ScrobbleDelaySecondsKey, LastFM.DEFAULT_SCROBBLE_DELAY_SECONDS)
-                    scrobbleManager =
-                        ScrobbleManager(
-                            scope,
-                            minSongDuration = minSongDuration,
-                            scrobbleDelayPercent = delayPercent,
-                            scrobbleDelaySeconds = delaySeconds,
-                        )
-                    scrobbleManager?.useNowPlaying = dataStore.get(LastFMUseNowPlaying, false)
-                } else if (!enabled && scrobbleManager != null) {
-                    scrobbleManager?.destroy()
-                    scrobbleManager = null
-                }
-            }
-
-        dataStore.data
-            .map { it[LastFMUseNowPlaying] ?: false }
-            .distinctUntilChanged()
-            .collectLatest(scope) {
-                scrobbleManager?.useNowPlaying = it
-            }
-
-        dataStore.data
-            .map { prefs ->
-                Triple(
-                    prefs[ScrobbleDelayPercentKey] ?: LastFM.DEFAULT_SCROBBLE_DELAY_PERCENT,
-                    prefs[ScrobbleMinSongDurationKey] ?: LastFM.DEFAULT_SCROBBLE_MIN_SONG_DURATION,
-                    prefs[ScrobbleDelaySecondsKey] ?: LastFM.DEFAULT_SCROBBLE_DELAY_SECONDS,
-                )
-            }.distinctUntilChanged()
-            .collect(scope) { (delayPercent, minSongDuration, delaySeconds) ->
-                scrobbleManager?.let {
-                    it.scrobbleDelayPercent = delayPercent
-                    it.minSongDuration = minSongDuration
-                    it.scrobbleDelaySeconds = delaySeconds
-                }
-            }
 
         // Observe and cache common preferences to avoid runBlocking reads in playback callbacks
         scope.launch {
@@ -3097,11 +3041,6 @@ class MusicService :
 
         setupAudioNormalization()
 
-        scrobbleManager?.onSongStop()
-        if (player.playWhenReady && player.playbackState == Player.STATE_READY) {
-            scrobbleManager?.onSongStart(player.currentMetadata, duration = player.duration)
-        }
-
         if (reason != Player.MEDIA_ITEM_TRANSITION_REASON_REPEAT) {
             maybeLoadMore()
             // An album, a playlist or a list from the library has an end, and reaching it used to
@@ -3264,10 +3203,6 @@ class MusicService :
                 Timber.tag(TAG).d("Playback successful for $mediaId, reset retry count")
             }
         }
-
-        if (playbackState == Player.STATE_IDLE || playbackState == Player.STATE_ENDED) {
-            scrobbleManager?.onSongStop()
-        }
     }
 
     override fun onPlayWhenReadyChanged(
@@ -3338,10 +3273,6 @@ class MusicService :
         }
         if (events.containsAny(EVENT_TIMELINE_CHANGED, EVENT_POSITION_DISCONTINUITY)) {
             currentMediaMetadata.value = player.currentMetadata
-        }
-
-        if (events.containsAny(Player.EVENT_IS_PLAYING_CHANGED)) {
-            scrobbleManager?.onPlayerStateChanged(player.isPlaying, player.currentMetadata, duration = player.duration)
         }
     }
 

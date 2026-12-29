@@ -182,7 +182,6 @@
     <string name="backup_create_failed">Impossible de créer la sauvegarde</string>
     <string name="restore_failed">Échec de la restauration de la sauvegarde</string>
     <string name="about">À propos</string>
-    <string name="not_logged_in">Non connecté</string>
     <string name="remove_from_playlist">Retirer de la playlist</string>
     <string name="duplicates">Doublons</string>
     <string name="skip_duplicates">Passer les doublons</string>
@@ -192,7 +191,6 @@
     <string name="enable_lrclib">Activer le fournisseur de paroles LrcLib</string>
     <string name="hide_explicit">Masquer le contenu explicite</string>
     <string name="dismiss">Abandonner</string>
-    <string name="options">Options</string>
     <string name="preview">Prévisualisation</string>
     <string name="action_logout">Se déconnecter</string>
     <string name="delete_playlist_confirm">Voulez-vous vraiment supprimer la playlist « %s » ?</string>
@@ -225,7 +223,6 @@
     <string name="queue">File d\'attente</string>
     <string name="auto_load_more">Charger automatiquement plus de titres</string>
     <string name="auto_skip_next_on_error">Aller au titre suivant si une erreur apparaît</string>
-    <string name="action_login">Se connecter</string>
     <string name="pause">Pause</string>
     <string name="theme_mode">Mode du thème</string>
     <string name="color_palette">Palette de couleurs</string>

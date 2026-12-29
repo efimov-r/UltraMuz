@@ -188,7 +188,6 @@
     <string name="misc">Ostalo</string>
     <string name="content">Sadržaj</string>
     <string name="system_default">Sistemski zadano</string>
-    <string name="not_logged_in">Niste prijavljeni</string>
     <string name="content_language">Zadani jezik sadržaja</string>
     <string name="content_country">Zadana zemlja sadržaja</string>
     <string name="player_and_audio">Plejer i zvuk</string>
@@ -221,9 +220,7 @@
     <string name="backup_restore">Rezervne kopije i povratak</string>
     <string name="action_backup">Rezervna kopija</string>
     <string name="action_restore">Povratak</string>
-    <string name="options">Opcije</string>
     <string name="preview">Pregled</string>
     <string name="action_logout">Izpiši se</string>
     <string name="about">O Blazify-u</string>
-    <string name="action_login">Prijavite se</string>
 </resources>

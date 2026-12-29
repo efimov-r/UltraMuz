@@ -167,9 +167,7 @@
     <string name="big">Stor</string>
     <string name="content">Innhald</string>
     <string name="action_logout">Logga ut</string>
-    <string name="action_login">Logga inn</string>
     <string name="login">Logga inn</string>
-    <string name="not_logged_in">Ikkje innlogga</string>
     <string name="content_language">Førevalt innhaldsmål</string>
     <string name="content_country">Førevalt innhaldsland</string>
     <string name="system_default">Systemføreval</string>
@@ -215,7 +213,6 @@
     <string name="backup_create_failed">Klarte ikkje å oppretta tryggleikskopiering</string>
     <string name="restore_failed">Klarte ikkje å atteroppretta frå tryggleikskopiering</string>
     <string name="dismiss">Avvis</string>
-    <string name="options">Innstillingar</string>
     <string name="preview">Førehandsvisning</string>
     <string name="about">Om</string>
 </resources>

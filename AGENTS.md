@@ -44,7 +44,7 @@ Flavor один — `foss`. Авторские `gms` (Google Cast) и `izzy` (F-
 - `app/` — приложение: UI, плеер, база, настройки
 - `innertube/` — клиент внутреннего API YouTube Music
 - `betterlyrics/`, `kugou/`, `lrclib/`, `paxsenix/` — источники текстов песен
-- `lastfm/`, `shazamkit/` — скробблинг и распознавание
+- `shazamkit/` — распознавание
 - `docs/ai/` — память этого проекта; сайт upstream из `docs/` удалён
 
 ## Правила работы

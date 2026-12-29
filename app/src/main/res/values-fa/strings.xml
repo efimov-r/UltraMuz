@@ -203,8 +203,6 @@
     <string name="small">کوچک</string>
     <string name="big">بزرگ</string>
     <string name="action_logout">خروج</string>
-    <string name="action_login">ورود</string>
-    <string name="not_logged_in">وارد نشده‌اید</string>
     <string name="queue">صف</string>
     <string name="persistent_queue_desc">هنگام باز شدن برنامه، آخرین صف بازگردانی شود</string>
     <string name="auto_load_more">بارگیری خودکار آهنگ‌های بیشتر</string>
@@ -219,6 +217,5 @@
     <string name="enable_lrclib">فعال کردن منبع متن آهنگ LrcLib</string>
     <string name="hide_explicit">پنهان کردن محتوای نامناسب</string>
     <string name="dismiss">بستن</string>
-    <string name="options">گزینه‌ها</string>
     <string name="preview">پیش‌نمایش</string>
 </resources>

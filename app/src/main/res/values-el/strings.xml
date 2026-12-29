@@ -166,7 +166,6 @@
     <string name="big">Μεγάλο</string>
     <string name="content">Περιεχόμενο</string>
     <string name="login">Σύνδεση</string>
-    <string name="not_logged_in">Δεν έχετε συνδεθεί</string>
     <string name="content_language">Προεπιλεγμένη γλώσσα περιεχομένου</string>
     <string name="content_country">Προεπιλεγμένη χώρα περιεχομένου</string>
     <string name="system_default">Προεπιλογή συστήματος</string>
@@ -206,7 +205,6 @@
     <string name="backup_create_failed">Αδυναμία δημιουργίας αντιγράφων ασφαλείας</string>
     <string name="restore_failed">Αποτυχία επαναφοράς αντιγράφου ασφαλείας</string>
     <string name="dismiss">Απόρριψη</string>
-    <string name="options">Επιλογές</string>
     <string name="preview">Προεπισκόπηση</string>
     <string name="action_logout">Αποσύνδεση</string>
     <string name="about">Σχετικά</string>
@@ -217,7 +215,6 @@
     <string name="auto_load_more">Αυτόματη φόρτωση περισσότερων τραγουδιών</string>
     <string name="search_history">Ιστορικό αναζήτησης</string>
     <string name="disable_screenshot">Απενεργοποίηση στιγμιότυπων οθόνης</string>
-    <string name="action_login">Συνδεθείτε</string>
     <string name="pause">Παύση</string>
     <string name="theme_mode">Λειτουργία θέματος</string>
     <string name="color_palette">Παλέτα χρωμάτων</string>

@@ -90,13 +90,8 @@
     <string name="eq_disabled">Išjungtas</string>
     <string name="check_for_updates">Automatiškai tikrinti, ar yra atnaujinimų</string>
     <string name="updater">Atnaujinimas</string>
-    <string name="username">Vartotojo vardas</string>
-    <string name="password">Slaptažodis</string>
-    <string name="lastfm_integration">Last.fm integracija</string>
-    <string name="enable_scrobbling">Įjungti skroblavimą</string>
     <string name="update_notifications">Įjungti pranešimus apie atnaujinimus</string>
     <string name="update_channel_desc">Pranešimai apie naujas versijas</string>
-    <string name="integrations">Integracijos</string>
     <string name="views">Peržiūros</string>
     <string name="likes">Mėgiami</string>
     <string name="dislikes">Nemėgiami</string>
@@ -267,14 +262,6 @@
     <string name="description">Aprašymas</string>
     <string name="resume_on_bluetooth_connect">Tęsti prijungus Bluetooth</string>
     <string name="keep_screen_on_when_player_is_expanded">Palikti ekraną įjungtą, kai grotuvas padidintas</string>
-    <string name="lastfm_now_playing">Siųsti dabar grojančią dainą</string>
-    <string name="last_fm_send_likes">Siųsti Mėgiamus/Nemėgiamus</string>
-    <string name="last_fm_send_likes_description">Mylėti/Nemylėti dainas Last.fm kai jos yra susietos su Mėgiamomis/Nemėgiamomis Blazify</string>
-    <string name="logging_in">Prisijungiama…</string>
-    <string name="scrobbling_configuration">Skroblavimo konfigūracija</string>
-    <string name="scrobble_min_track_duration">Skrobluoti dainas ilgesnes nei</string>
-    <string name="scrobble_delay_percent">Skroblavimo vėlinimas procentais</string>
-    <string name="scrobble_delay_minutes">Skroblavimo vėlinimas minutėmis</string>
     <string name="hide_youtube_shorts">Slėpti YouTube Shorts</string>
     <string name="player_design_radio">Radijas</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Senovinis radijas</annotation> groja jūsų dainas</string>
@@ -406,14 +393,6 @@
     <string name="update_open_downloads">Atidaryti „Atsisiuntimai“</string>
     <string name="update_no_download">Prie šio leidimo nėra pridėto atsisiunčiamo failo.</string>
     <string name="update_up_to_date">Naudojate naujausią versiją</string>
-    <string name="lastfm_own_key">Jūsų Last.fm API raktas</string>
-    <string name="lastfm_own_key_set">Pridėtas</string>
-    <string name="lastfm_own_key_missing">Reikalingas prieš prisijungiant</string>
-    <string name="lastfm_own_key_explain">Ši Blazify versija neturi Last.fm rakto. Per maždaug dvi minutes susikurkite nemokamą raktą Last.fm, tada įklijuokite čia API raktą ir bendrinamą slaptą raktą.</string>
-    <string name="lastfm_own_key_create">Sukurti raktą Last.fm</string>
-    <string name="lastfm_api_key">API raktas</string>
-    <string name="lastfm_shared_secret">Bendrinamas slaptas raktas</string>
-    <string name="lastfm_own_key_invalid">Įklijuokite abi reikšmes, kiekviena po 32 raides ir skaitmenis</string>
     <string name="queue_plays_next">%s gros kita</string>
     <string name="repeat">Kartoti</string>
     <string name="copy_link_hint">Nuoroda į šią dainą YouTube Music</string>
@@ -738,7 +717,6 @@
     <string name="blaze_greeting_default_name">Muzikos mylėtojau</string>
     <string name="star_prompt_yes">Pažymėti žvaigždute</string>
     <string name="settings_group_connections">Ryšiai</string>
-    <string name="hint_integrations">Last.fm skroblavimas</string>
     <string name="downloading_tap_to_stop">Atsisiunčiama… palieskite, kad sustabdytumėte</string>
     <string name="stop_downloading_title">Sustabdyti atsisiuntimą?</string>
     <string name="stop_downloading_text">Laukiančios ir dar siunčiamos dainos bus sustabdytos. Jau atsisiųstos dainos liks telefone.</string>

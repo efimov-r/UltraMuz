@@ -159,9 +159,7 @@
     <string name="big">ใหญ่</string>
     <string name="content">เนื้อหา</string>
     <string name="action_logout">ออกจากระบบ</string>
-    <string name="action_login">เข้าสู่ระบบ</string>
     <string name="login">เข้าสู่ระบบ</string>
-    <string name="not_logged_in">ยังไม่ได้เข้าสู่ระบบ</string>
     <string name="content_language">ภาษาเริ่มต้นของเนื้อหา</string>
     <string name="content_country">ประเทศเริ่มต้นของเนื้อหา</string>
     <string name="system_default">ค่าเริ่มต้นของระบบ</string>
@@ -207,7 +205,6 @@
     <string name="backup_create_failed">ไม่สามารถสร้างไฟล์สำรองข้อมูลได้</string>
     <string name="restore_failed">ไม่สามารถกู้คืนข้อมูลสำรองได้</string>
     <string name="dismiss">ปิด</string>
-    <string name="options">ตัวเลือก</string>
     <string name="preview">ตัวอย่าง</string>
     <string name="about">เกี่ยวกับ</string>
     <string name="pause">หยุดชั่วคราว</string>

@@ -319,11 +319,6 @@
     <string name="pause_music_when_media_is_muted">മീഡിയ മ്യൂട്ട് ചെയ്യുമ്പോൾ സംഗീതം താൽക്കാലികമായി നിർത്തുക</string>
     <string name="resume_on_bluetooth_connect">Bluetooth കണക്റ്റ് ആകുമ്പോൾ തുടരുക</string>
     <string name="keep_screen_on_when_player_is_expanded">പ്ലെയർ വലുതാക്കിയിരിക്കുമ്പോൾ സ്ക്രീൻ ഓണാക്കി വയ്ക്കുക</string>
-    <string name="crossfade">ക്രോസ്ഫേഡ്</string>
-    <string name="crossfade_desc">അടുത്ത പാട്ട് പതിയെ തുടങ്ങുമ്പോൾ നിലവിലെ പാട്ട് പതിയെ മങ്ങുന്നു</string>
-    <string name="crossfade_duration">ക്രോസ്ഫേഡ് ദൈർഘ്യം</string>
-    <string name="crossfade_gapless">ഗ്യാപ്‌ലെസ് ആൽബങ്ങൾക്ക് ഓഫാക്കുക</string>
-    <string name="crossfade_gapless_desc">ഇടവേളയില്ലാതെ പ്ലേ ചെയ്യാൻ രൂപകൽപ്പന ചെയ്ത ആൽബങ്ങൾക്ക് ക്രോസ്ഫേഡ് ഒഴിവാക്കുക</string>
     <string name="lyrics_sources">ഉറവിടങ്ങൾ</string>
     <string name="home_greeting_morning">സുപ്രഭാതം\n🌅</string>
     <string name="home_greeting_afternoon">ശുഭ\nഉച്ച ☀️</string>
@@ -356,7 +351,6 @@
     <string name="update_up_to_date">നിങ്ങൾ ഏറ്റവും പുതിയ പതിപ്പിലാണ്</string>
     <string name="audio_offload">ഓഡിയോ ഓഫ്‌ലോഡ് ഓണാക്കുക</string>
     <string name="audio_offload_description">പ്ലേബാക്കിനായി ഹാർഡ്‌വെയർ ഓഡിയോ ഓഫ്‌ലോഡ് ഉപയോഗിക്കുന്നു. ഇത് ഓഫാക്കിയാൽ ബാറ്ററി ഉപയോഗം കൂടിയേക്കാം, പക്ഷേ പ്ലേബാക്കിലോ ഓഡിയോ പോസ്റ്റ്-പ്രോസസ്സിംഗിലോ പ്രശ്നങ്ങളുണ്ടെങ്കിൽ സഹായിക്കും</string>
-    <string name="audio_offload_disabled_by_crossfade">ക്രോസ്ഫേഡ് ഓണായതിനാൽ ഓഫാണ്</string>
     <string name="speed">പ്ലേബാക്ക് വേഗത</string>
     <string name="varispeed">വേരിസ്പീഡ് ഓണാക്കുക</string>
     <string name="varispeed_description">പിച്ച് പ്ലേബാക്ക് വേഗതയുമായി ബന്ധിപ്പിക്കുക, ടേപ്പ് പോലെ വേഗം കൂട്ടുകയും കുറയ്ക്കുകയും ചെയ്യുന്ന ഇഫക്റ്റ് ലഭിക്കും</string>
@@ -812,7 +806,7 @@
     <string name="show_home_search_bar">ഹോമിൽ സെർച്ച് ബാർ കാണിക്കുക</string>
     <string name="show_home_search_bar_desc">തിരയൽ ടാബിൽ നിന്ന് നിങ്ങൾക്ക് ഇപ്പോഴും തിരയാം</string>
     <string name="lyrics_sources_group">ഉറവിടങ്ങളും വിവർത്തനവും</string>
-    <string name="hint_player">ക്രോസ്ഫേഡ്, സ്ലീപ്പ് ടൈമർ, ക്യൂ</string>
+    <string name="hint_player">സ്ലീപ്പ് ടൈമർ, ക്യൂ</string>
     <string name="hint_content">പ്രദേശം, എക്സ്പ്ലിസിറ്റ്, വീഡിയോ പാട്ടുകൾ</string>
     <string name="hint_lyrics">വരി ഉറവിടങ്ങളും സ്വയം വിവർത്തനവും</string>
     <string name="hint_android_auto">കാറിലെ ലേഔട്ട്</string>
@@ -1024,10 +1018,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d തവണ</item>
         <item quantity="other">%1$d തവണ</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="one">1 സെക്കൻഡ്</item>
-        <item quantity="other">%d സെക്കൻഡ്</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d പാട്ട്</item>

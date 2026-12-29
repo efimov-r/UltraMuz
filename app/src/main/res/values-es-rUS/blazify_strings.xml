@@ -77,11 +77,6 @@
     <string name="not_logged_in_youtube">No haz iniciado sesión en YouTube</string>
     <string name="default_links">Abrir links soportados</string>
     <string name="dislikes">No me gusta</string>
-    <plurals name="seconds">
-        <item quantity="one">1 segundo</item>
-        <item quantity="many">%d segundos</item>
-        <item quantity="other">%d segundos</item>
-    </plurals>
     <string name="trending">Tendencia</string>
     <string name="link_copied">Link copiado al portapapeles</string>
     <string name="token_adv_login_description">Este es un método de inicio de sesión AVANZADO. En lugar de usar el portal web, puedes ingresar o actualizar tu token de inicio de sesión directamente. Esto puede ser útil para iniciar sesión rápidamente en varios dispositivos. Los tokens en un formato no reconocido serán rechazados</string>
@@ -256,12 +251,6 @@
     <string name="prevent_duplicate_tracks_in_queue">Previene el duplicado de canciones en la cola de reproducción</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Al agregar una canción que ya está en la cola, se moverá desde su posición anterior en lugar de añadirse de nuevo</string>
     <string name="resume_on_bluetooth_connect">Resumir al conectar Bluetooth</string>
-    <string name="crossfade">Transición suave</string>
-    <string name="crossfade_desc">Desvanece la canción actual mientras comienza suavemente la siguiente</string>
-    <string name="crossfade_duration">Duración del desvanecido</string>
-    <string name="crossfade_gapless">Desactivar para álbumes sin pausas</string>
-    <string name="crossfade_gapless_desc">Omitir la transición suave en álbumes diseñados para reproducción sin pausas</string>
-    <string name="audio_offload_disabled_by_crossfade">Deshabilitado porque el desvanecido esta activo</string>
     <string name="hide_youtube_shorts">Ocultar Youtube Shorts</string>
     <string name="mute">Silenciar</string>
     <string name="unmute">Activar sonido</string>
@@ -776,7 +765,7 @@
     <string name="show_home_search_bar">Mostrar barra de búsqueda en Inicio</string>
     <string name="show_home_search_bar_desc">Puedes seguir buscando desde la pestaña Buscar</string>
     <string name="lyrics_sources_group">Fuentes y traducción</string>
-    <string name="hint_player">Transición, temporizador, cola</string>
+    <string name="hint_player">Temporizador, cola</string>
     <string name="hint_content">Región, contenido explícito, videoclips</string>
     <string name="hint_lyrics">Fuentes de letras y traducción automática</string>
     <string name="hint_android_auto">Diseño para el auto</string>

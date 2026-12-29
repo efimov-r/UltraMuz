@@ -243,10 +243,6 @@
     <string name="dislikes">नापसंद</string>
     <string name="subscribe">सब्सक्राइब करें</string>
     <string name="subscribed">सब्सक्राइब किया</string>
-    <plurals name="seconds">
-        <item quantity="one">1 सेकंड</item>
-        <item quantity="other">%d सेकंड</item>
-    </plurals>
     <string name="sleep_timer_stop_music_after">संगीत इतने समय बाद रोकें</string>
     <string name="sleep_timer_start">शुरू करें</string>
     <string name="sleep_timer_reset">रीसेट करें</string>
@@ -307,11 +303,6 @@
     <string name="pause_music_when_media_is_muted">मीडिया म्यूट होने पर संगीत रोकें</string>
     <string name="resume_on_bluetooth_connect">ब्लूटूथ कनेक्ट होने पर फिर से चलाएँ</string>
     <string name="keep_screen_on_when_player_is_expanded">प्लेयर खुला रहने पर स्क्रीन चालू रखें</string>
-    <string name="crossfade">क्रॉसफ़ेड</string>
-    <string name="crossfade_desc">अगला गाना शुरू होते समय मौजूदा गाने की आवाज़ धीरे-धीरे कम करता है</string>
-    <string name="crossfade_duration">क्रॉसफ़ेड की अवधि</string>
-    <string name="crossfade_gapless">बिना गैप वाले एल्बम में बंद रखें</string>
-    <string name="crossfade_gapless_desc">बिना रुकावट चलने के लिए बने एल्बम में क्रॉसफ़ेड न करें</string>
     <string name="live">लाइव</string>
     <string name="updater">अपडेटर</string>
     <string name="check_for_updates">अपने आप अपडेट देखें</string>
@@ -335,7 +326,6 @@
     <string name="update_up_to_date">आप सबसे नया वर्शन इस्तेमाल कर रहे हैं</string>
     <string name="audio_offload">ऑडियो ऑफ़लोड चालू करें</string>
     <string name="audio_offload_description">प्लेबैक के लिए हार्डवेयर ऑडियो ऑफ़लोड का इस्तेमाल करता है। इसे बंद करने से बैटरी ज़्यादा खर्च हो सकती है, लेकिन प्लेबैक या ऑडियो प्रोसेसिंग में समस्या हो तो मदद मिल सकती है</string>
-    <string name="audio_offload_disabled_by_crossfade">क्रॉसफ़ेड चालू होने की वजह से बंद है</string>
     <string name="speed">प्लेबैक स्पीड</string>
     <string name="varispeed">वेरीस्पीड चालू करें</string>
     <string name="varispeed_description">पिच को प्लेबैक स्पीड से जोड़ें, जिससे टेप जैसा तेज़ और धीमा होने का असर आता है</string>
@@ -770,7 +760,7 @@
     <string name="show_home_search_bar">होम पर खोज बार दिखाएँ</string>
     <string name="show_home_search_bar_desc">आप खोज टैब से अब भी खोज सकते हैं</string>
     <string name="lyrics_sources_group">स्रोत और अनुवाद</string>
-    <string name="hint_player">क्रॉसफ़ेड, स्लीप टाइमर, कतार</string>
+    <string name="hint_player">स्लीप टाइमर, कतार</string>
     <string name="hint_content">क्षेत्र, अश्लील कॉन्टेंट, म्यूज़िक वीडियो</string>
     <string name="hint_lyrics">बोल के स्रोत और अपने आप अनुवाद</string>
     <string name="hint_android_auto">कार में लेआउट</string>

@@ -142,7 +142,6 @@ object BugReport {
         if (p != null) {
             fun b(name: String) = p[booleanPreferencesKey(name)]
             parts += "offload ${b("enableOffload") ?: false}"
-            parts += "crossfade ${b("crossfadeEnabled") ?: false}"
             parts += "skip silence ${b("skipSilence") ?: false}"
             parts += "loudness normalisation ${b("audioNormalization") ?: "default"}"
             parts += "volume slider ${p[floatPreferencesKey("playerVolume")] ?: 1f}"

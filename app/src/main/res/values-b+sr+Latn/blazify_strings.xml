@@ -38,11 +38,6 @@
     <string name="default_style">Podrazumevano</string>
     <string name="enable_swipe_thumbnail">Omogući prevlačenje za promenu pesme</string>
     <string name="swipe_song_to_add">Prevuci pesmu ulevo da je dodaš u red, ili udesno da je pustiš odmah posle</string>
-    <plurals name="seconds">
-        <item quantity="one">%d sekunda</item>
-        <item quantity="few">%d sekunde</item>
-        <item quantity="other">%d sekundi</item>
-    </plurals>
     <string name="starting_radio">Pokretanje radija…</string>
     <string name="now_playing">Trentuno pušteno</string>
     <string name="hide_player_thumbnail">Sakrij ikonu plejera</string>
@@ -334,11 +329,6 @@
     <string name="pause_music_when_media_is_muted">Pauziraj muziku kada je zvuk medija isključen</string>
     <string name="resume_on_bluetooth_connect">Nastavi pri povezivanju Bluetooth-a</string>
     <string name="keep_screen_on_when_player_is_expanded">Drži ekran uključenim kada je plejer proširen</string>
-    <string name="crossfade">Pretapanje</string>
-    <string name="crossfade_desc">Utišava trenutnu pesmu dok se sledeća pojačava</string>
-    <string name="crossfade_duration">Trajanje pretapanja</string>
-    <string name="crossfade_gapless">Isključi za albume bez pauza</string>
-    <string name="crossfade_gapless_desc">Preskoči pretapanje za albume namenjene slušanju bez pauza</string>
     <string name="lyrics_sources">Izvori</string>
     <string name="home_greeting_morning">Dobro\njutro 🌅</string>
     <string name="home_greeting_afternoon">Dobar\ndan ☀️</string>
@@ -371,7 +361,6 @@
     <string name="update_up_to_date">Imaš najnoviju verziju</string>
     <string name="audio_offload">Omogući audio ofloud</string>
     <string name="audio_offload_description">Koristi hardverski put za obradu zvuka pri reprodukciji. Isključivanje može povećati potrošnju baterije, ali može pomoći ako imaš problema sa reprodukcijom ili naknadnom obradom zvuka</string>
-    <string name="audio_offload_disabled_by_crossfade">Onemogućeno jer je pretapanje uključeno</string>
     <string name="speed">Brzina reprodukcije</string>
     <string name="varispeed">Omogući varispeed</string>
     <string name="varispeed_description">Poveži visinu tona sa brzinom reprodukcije, za efekat ubrzavanja i usporavanja kao kod trake</string>
@@ -827,7 +816,7 @@
     <string name="show_home_search_bar">Prikaži traku za pretragu na Početnoj</string>
     <string name="show_home_search_bar_desc">I dalje možeš da pretražuješ sa kartice Pretraga</string>
     <string name="lyrics_sources_group">Izvori i prevod</string>
-    <string name="hint_player">Pretapanje, tajmer za spavanje, red</string>
+    <string name="hint_player">Tajmer za spavanje, red</string>
     <string name="hint_content">Region, eksplicitno, video pesme</string>
     <string name="hint_lyrics">Izvori tekstova i automatski prevod</string>
     <string name="hint_android_auto">Raspored u automobilu</string>

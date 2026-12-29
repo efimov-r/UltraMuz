@@ -29,11 +29,6 @@
     <string name="show_top_playlist">Afficher la playlist « Top »</string>
     <string name="show_cached_playlist">Afficher la playlist « Mise en Cache »</string>
     <string name="token_adv_login_description">Il s\'agit d\'une méthode de connexion AVANCÉE. Au lieu d\'utiliser le portail Web, vous pouvez saisir ou mettre à jour votre jeton de connexion directement. Cela peut s\'avérer utile pour vous connecter rapidement sur plusieurs appareils. Les jetons dont le format n\'est pas reconnu seront rejetés</string>
-    <plurals name="seconds">
-        <item quantity="one">%d seconde</item>
-        <item quantity="many">%d secondes</item>
-        <item quantity="other">%d secondes</item>
-    </plurals>
     <string name="open_app_settings_error">Impossible d\'ouvrir les paramètres de l\'application</string>
     <string name="local_history">Local</string>
     <string name="charts">Classements</string>
@@ -322,12 +317,6 @@
     <string name="play_on_app">Jouer sur Blazify</string>
     <string name="listening">Écoute…</string>
     <string name="continue_action">Continuer</string>
-    <string name="crossfade">Fondu enchaîné</string>
-    <string name="crossfade_desc">Le titre en cours s\'estompe progressivement tandis que le suivant commence à s\'entendre</string>
-    <string name="crossfade_duration">Durée du fondu enchaîné</string>
-    <string name="crossfade_gapless">Désactiver pour les albums sans interruption</string>
-    <string name="crossfade_gapless_desc">Désactiver le fondu enchaîné pour les albums conçus pour être lus sans interruption</string>
-    <string name="audio_offload_disabled_by_crossfade">Désactivé car le fondu enchaîné est actif</string>
     <string name="hide_youtube_shorts">Masquer YouTube Shorts</string>
     <string name="prevent_duplicate_tracks_in_queue">Empêcher les doublons dans la file d\'attente</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Lorsqu\'un titre déjà présent dans la file d\'attente est ajouté, il sera déplacé de sa position précédente plutôt que d\'être ajouté à nouveau</string>
@@ -776,7 +765,7 @@
     <string name="show_home_search_bar">Afficher la barre de recherche sur la page d\'accueil</string>
     <string name="show_home_search_bar_desc">Vous pouvez toujours effectuer une recherche à partir de l\'onglet « Recherche »</string>
     <string name="lyrics_sources_group">Sources et traduction</string>
-    <string name="hint_player">Fondu enchaîné, minuterie, file d\'attente</string>
+    <string name="hint_player">Minuterie, file d\'attente</string>
     <string name="hint_content">Région, contenu explicite, clips</string>
     <string name="hint_lyrics">Sources de paroles et traduction automatique</string>
     <string name="hint_android_auto">Affichage en voiture</string>

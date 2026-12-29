@@ -82,12 +82,6 @@
     <string name="release_notes">Informacje o wersji</string>
     <string name="history_duration">Czas trwania historii</string>
     <string name="dislikes">Dislajki</string>
-    <plurals name="seconds">
-        <item quantity="one">%d sekunda</item>
-        <item quantity="few">%d sekund</item>
-        <item quantity="many">%d sekund</item>
-        <item quantity="other">%d sekund</item>
-    </plurals>
     <string name="import_online">Importuj listę odtwarzania \"m3u\"</string>
     <string name="import_csv">Importuj playlistę CSV</string>
     <string name="playlist_add_local_to_synced_note">Notatka: Dodawanie lokalnej muzyki do synchronizowanej/zewnętrznej listy odtworzeń nie jest wspierane. Wszelkie inne kombinacje są poprawne</string>
@@ -301,12 +295,6 @@
     <string name="sleep_timer_saturday">Sobota</string>
     <string name="sleep_timer_sunday">Niedziela</string>
     <string name="resume_on_bluetooth_connect">Wznów po podłączeniu Bluetooth</string>
-    <string name="crossfade">Crossfade</string>
-    <string name="crossfade_desc">Płynne przejście między utworami</string>
-    <string name="crossfade_duration">Czas płynnego przejścia między utworami</string>
-    <string name="crossfade_gapless">Wyłącz dla albumów bez przerw</string>
-    <string name="crossfade_gapless_desc">Nie stosuj płynnego przejścia jeśli album jest bez przerw</string>
-    <string name="audio_offload_disabled_by_crossfade">Wyłączone ponieważ włączono Crossfade</string>
     <string name="hide_youtube_shorts">Ukryj YouTube Shorts</string>
     <string name="export_playlist">Eksportuj playlistę</string>
     <string name="export_as_csv">Eksportuj jako CSV</string>
@@ -853,7 +841,7 @@
     <string name="show_home_search_bar">Pokazuj pasek wyszukiwania na stronie głównej</string>
     <string name="show_home_search_bar_desc">Nadal możesz szukać na karcie Szukaj</string>
     <string name="lyrics_sources_group">Źródła i tłumaczenie</string>
-    <string name="hint_player">Przenikanie, wyłącznik czasowy, kolejka</string>
+    <string name="hint_player">Wyłącznik czasowy, kolejka</string>
     <string name="hint_content">Region, treści dla dorosłych, teledyski</string>
     <string name="hint_lyrics">Źródła tekstów i automatyczne tłumaczenie</string>
     <string name="hint_android_auto">Układ w samochodzie</string>

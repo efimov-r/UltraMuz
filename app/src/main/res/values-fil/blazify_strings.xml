@@ -324,11 +324,6 @@
     <string name="pause_music_when_media_is_muted">I-pause ang musika kapag naka-mute ang media</string>
     <string name="resume_on_bluetooth_connect">Ituloy kapag kumonekta ang Bluetooth</string>
     <string name="keep_screen_on_when_player_is_expanded">Panatilihing bukas ang screen kapag nakabukas ang player</string>
-    <string name="crossfade">Crossfade</string>
-    <string name="crossfade_desc">Unti-unting hinihinaan ang kasalukuyang kanta habang lumalakas ang susunod</string>
-    <string name="crossfade_duration">Tagal ng crossfade</string>
-    <string name="crossfade_gapless">I-disable para sa gapless na album</string>
-    <string name="crossfade_gapless_desc">Laktawan ang crossfade sa mga album na ginawang tumugtog nang walang patlang</string>
     <string name="lyrics_sources">Mga mapagkukunan</string>
     <string name="home_greeting_morning">Magandang\nUmaga 🌅</string>
     <string name="home_greeting_afternoon">Magandang\nHapon ☀️</string>
@@ -361,7 +356,6 @@
     <string name="update_up_to_date">Nasa pinakabagong bersyon ka</string>
     <string name="audio_offload">Paganahin ang audio offload</string>
     <string name="audio_offload_description">Ginagamit ang hardware audio offload para sa pagtugtog. Maaaring dumami ang gamit ng baterya kapag in-disable ito, pero makakatulong kung may problema ka sa pagtugtog o audio post-processing</string>
-    <string name="audio_offload_disabled_by_crossfade">Naka-disable dahil aktibo ang crossfade</string>
     <string name="speed">Bilis ng Pagtugtog</string>
     <string name="varispeed">Paganahin ang varispeed</string>
     <string name="varispeed_description">Iugnay ang tono sa bilis ng pagtugtog, para sa epektong parang bumibilis at bumabagal na tape</string>
@@ -817,7 +811,7 @@
     <string name="show_home_search_bar">Ipakita ang search bar sa Home</string>
     <string name="show_home_search_bar_desc">Makakapaghanap ka pa rin mula sa tab na Maghanap</string>
     <string name="lyrics_sources_group">Mga mapagkukunan at pagsasalin</string>
-    <string name="hint_player">Crossfade, sleep timer, pila</string>
+    <string name="hint_player">Sleep timer, pila</string>
     <string name="hint_content">Rehiyon, explicit, mga video na kanta</string>
     <string name="hint_lyrics">Mga mapagkukunan ng liriko at awtomatikong pagsasalin</string>
     <string name="hint_android_auto">Layout sa sasakyan</string>
@@ -1024,10 +1018,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d beses</item>
         <item quantity="other">%1$d beses</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="one">1 segundo</item>
-        <item quantity="other">%d segundo</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d kanta</item>

@@ -50,12 +50,6 @@
     <string name="past_year">Минулий рік</string>
     <string name="top_length">Довжина мого топ-списку</string>
     <string name="history_duration">Довжина історії</string>
-    <plurals name="seconds">
-        <item quantity="one">%d секунда</item>
-        <item quantity="few">%d секунди</item>
-        <item quantity="many">%d cекунд</item>
-        <item quantity="other">%d cекунд</item>
-    </plurals>
     <string name="charts">Чарти</string>
     <string name="back_button_desc">Назад</string>
     <string name="album_cover_desc">Обкладинка альбому</string>
@@ -337,12 +331,6 @@
     <string name="alarm_battery_optimization_title">Оптимізація батареї</string>
     <string name="alarm_battery_optimization_desc">Вимкніть оптимізацію батареї, щоб гарантувати вчасне спрацьовування будильника у фоновому режимі</string>
     <string name="resume_on_bluetooth_connect">Продовжити при підключенні Bluetooth</string>
-    <string name="crossfade">Перехресне згасання (Crossfade)</string>
-    <string name="crossfade_desc">Плавний перехід між треками: поточна пісня затихає, а наступна — набирає гучність</string>
-    <string name="crossfade_duration">Тривалість переходу</string>
-    <string name="crossfade_gapless">Вимкнути для альбомів без пауз</string>
-    <string name="crossfade_gapless_desc">Не застосовувати перехід між треками для альбомів, що мають відтворюватися безперервно</string>
-    <string name="audio_offload_disabled_by_crossfade">Вимкнено, оскільки активна функція перехресного згасання</string>
     <string name="speed">Швидкість відтворення</string>
     <string name="hide_youtube_shorts">Приховати YouTube Shorts</string>
     <string name="system_equalizer_desc">Відкриває вбудований еквалайзер Android</string>
@@ -853,7 +841,7 @@
     <string name="show_home_search_bar">Показувати пошук на головній</string>
     <string name="show_home_search_bar_desc">Шукати все одно можна на вкладці «Пошук»</string>
     <string name="lyrics_sources_group">Джерела й переклад</string>
-    <string name="hint_player">Перехід, таймер сну, черга</string>
+    <string name="hint_player">Таймер сну, черга</string>
     <string name="hint_content">Регіон, відвертий вміст, відеопісні</string>
     <string name="hint_lyrics">Джерела текстів і автопереклад</string>
     <string name="hint_android_auto">Макет для авто</string>

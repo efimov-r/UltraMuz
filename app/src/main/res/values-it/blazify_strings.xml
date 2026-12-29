@@ -78,11 +78,6 @@
     <string name="views">Visualizzazioni</string>
     <string name="likes">Piaciuti</string>
     <string name="dislikes">Non mi piace</string>
-    <plurals name="seconds">
-        <item quantity="one">1 secondo</item>
-        <item quantity="many">%d secondi</item>
-        <item quantity="other">%d secondi</item>
-    </plurals>
     <string name="cancel">Annulla</string>
     <string name="auto_download_on_like">Scarica automaticamente quando si mette Mi piace</string>
     <string name="auto_download_on_like_desc">Scarica automaticamente i brani quando si mette Mi piace</string>
@@ -322,12 +317,6 @@
     <string name="play_on_app">Riproduci su Blazify</string>
     <string name="listening">In ascolto…</string>
     <string name="continue_action">Continua</string>
-    <string name="crossfade">Dissolvenza incrociata</string>
-    <string name="crossfade_desc">Dissolve la canzone corrente mentre quella successiva si dissolve in apertura</string>
-    <string name="crossfade_duration">Durata della dissolvenza incrociata</string>
-    <string name="crossfade_gapless">Disabilita per album senza interruzioni</string>
-    <string name="crossfade_gapless_desc">Salta la dissolvenza incrociata per gli album da riprodurre senza interruzioni</string>
-    <string name="audio_offload_disabled_by_crossfade">Disabilitato perché la dissolvenza incrociata è attiva</string>
     <string name="hide_youtube_shorts">Nascondi gli Shorts di YouTube</string>
     <string name="ai_translation_literal_desc">Traduce il significato nella lingua di destinazione</string>
     <string name="ai_translation_transcribed_desc">Converte la pronuncia nello script di destinazione</string>
@@ -847,7 +836,7 @@
     <string name="show_home_search_bar">Mostra la barra di ricerca nella Home</string>
     <string name="show_home_search_bar_desc">Puoi comunque cercare dalla scheda Cerca</string>
     <string name="lyrics_sources_group">Fonti e traduzione</string>
-    <string name="hint_player">Dissolvenza incrociata, timer, coda</string>
+    <string name="hint_player">Timer, coda</string>
     <string name="hint_content">Regione, contenuti espliciti, video musicali</string>
     <string name="hint_lyrics">Fonti dei testi e traduzione automatica</string>
     <string name="hint_android_auto">Layout per l\'auto</string>

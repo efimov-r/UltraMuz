@@ -77,10 +77,6 @@
     <string name="views">Προβολές</string>
     <string name="likes">Τα likes μου</string>
     <string name="dislikes">Τα dislikes μου</string>
-    <plurals name="seconds">
-        <item quantity="one">1 δευτερόλεπτο</item>
-        <item quantity="other">%d δευτερόλεπτα</item>
-    </plurals>
     <string name="cancel">Ακύρωση</string>
     <string name="auto_download_on_like">Αυτόματη λήψη όταν κάνω like</string>
     <string name="auto_download_on_like_desc">Αυτόματη λήψη τραγουδιών όταν έχω πατήσει like</string>
@@ -436,11 +432,6 @@
     <string name="alarm_battery_optimization_title">Βελτιστοποίηση μπαταρίας</string>
     <string name="alarm_battery_optimization_desc">Απενεργοποιήστε τη βελτιστοποίηση μπαταρίας για πιο αξιόπιστη λειτουργία του ξυπνητηριού στο παρασκήνιο</string>
     <string name="resume_on_bluetooth_connect">Συνέχιση κατά τη σύνδεση Bluetooth</string>
-    <string name="crossfade">Ομαλή μετάβαση (crossfade)</string>
-    <string name="crossfade_desc">Σβήνει σταδιακά το τρέχον τραγούδι καθώς ξεκινά σταδιακά το επόμενο</string>
-    <string name="crossfade_duration">Διάρκεια crossfade</string>
-    <string name="crossfade_gapless">Απενεργοποίηση για άλμπουμ χωρίς κενά</string>
-    <string name="crossfade_gapless_desc">Παράλειψη crossfade για άλμπουμ που είναι φτιαγμένα να παίζουν χωρίς κενά</string>
     <string name="lyrics_sources">Πηγές</string>
     <string name="home_greeting_morning">Καλή\nσας μέρα 🌅</string>
     <string name="home_greeting_afternoon">Καλό\nαπόγευμα ☀️</string>
@@ -465,7 +456,6 @@
     <string name="update_open_downloads">Άνοιγμα Λήψεων</string>
     <string name="update_no_download">Αυτή η έκδοση δεν έχει συνημμένο αρχείο για λήψη.</string>
     <string name="update_up_to_date">Έχετε την πιο πρόσφατη έκδοση</string>
-    <string name="audio_offload_disabled_by_crossfade">Απενεργοποιημένο επειδή το crossfade είναι ενεργό</string>
     <string name="speed">Ταχύτητα αναπαραγωγής</string>
     <string name="varispeed">Ενεργοποίηση varispeed</string>
     <string name="varispeed_description">Σύνδεση του τόνου με την ταχύτητα αναπαραγωγής, για εφέ επιτάχυνσης και επιβράδυνσης σαν κασέτα</string>
@@ -839,7 +829,7 @@
     <string name="show_home_search_bar">Εμφάνιση γραμμής αναζήτησης στην Αρχική</string>
     <string name="show_home_search_bar_desc">Μπορείτε ακόμη να κάνετε αναζήτηση από την καρτέλα Αναζήτηση</string>
     <string name="lyrics_sources_group">Πηγές &amp; μετάφραση</string>
-    <string name="hint_player">Crossfade, χρονοδιακόπτης ύπνου, ουρά</string>
+    <string name="hint_player">Χρονοδιακόπτης ύπνου, ουρά</string>
     <string name="hint_content">Περιοχή, ακατάλληλο περιεχόμενο, τραγούδια βίντεο</string>
     <string name="hint_lyrics">Πηγές στίχων και αυτόματη μετάφραση</string>
     <string name="hint_android_auto">Διάταξη για το αυτοκίνητο</string>

@@ -4,10 +4,6 @@
         <item quantity="one">%d kord</item>
         <item quantity="other">%d korda</item>
     </plurals>
-    <plurals name="seconds">
-        <item quantity="one">1 sekund</item>
-        <item quantity="other">%d sekundit</item>
-    </plurals>
     <string name="cancel">Katkesta</string>
     <string name="copy_link">Kopeeri link</string>
     <string name="select">Vali kõik</string>

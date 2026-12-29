@@ -23,12 +23,6 @@
     <string name="views">Просмотры</string>
     <string name="enable_swipe_thumbnail">Включить переключение треков свайпом</string>
     <string name="copy_link">Скопировать ссылку</string>
-    <plurals name="seconds">
-        <item quantity="one">%d секунда</item>
-        <item quantity="few">%d секунды</item>
-        <item quantity="many">%d секунд</item>
-        <item quantity="other">%d секунд</item>
-    </plurals>
     <string name="allows_for_sync_witch_youtube">ПРИМЕЧАНИЕ: Эта опция включает синхронизацию с YouTube Music, и её НЕЛЬЗЯ изменить позже</string>
     <string name="player_background_blur">Размытие</string>
     <string name="slim_navbar">Тонкая панель навигации</string>
@@ -325,12 +319,6 @@
     <string name="play_on_app">Играть в Blazify</string>
     <string name="listening">Слушаем…</string>
     <string name="continue_action">Продолжить</string>
-    <string name="crossfade">Кроссфейд</string>
-    <string name="crossfade_desc">Плавно затухает текущий трек по мере нарастания звука следующего</string>
-    <string name="crossfade_duration">Длительность кроссфейда</string>
-    <string name="crossfade_gapless">Отключать для альбомов без пауз</string>
-    <string name="crossfade_gapless_desc">Отключить кроссфейд для альбомов, воспроизводимых без пауз</string>
-    <string name="audio_offload_disabled_by_crossfade">Отключено, так как включён кроссфейд</string>
     <string name="hide_youtube_shorts">Скрыть YouTube Shorts</string>
     <string name="prevent_duplicate_tracks_in_queue">Исключать дубликаты в очереди</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Если трек уже есть в очереди, он будет перемещён, а не добавлен повторно</string>
@@ -782,7 +770,7 @@
     <string name="show_home_search_bar">Показывать поиск на Главной</string>
     <string name="show_home_search_bar_desc">Искать по-прежнему можно на вкладке «Поиск»</string>
     <string name="lyrics_sources_group">Источники и перевод</string>
-    <string name="hint_player">Кроссфейд, таймер сна, очередь</string>
+    <string name="hint_player">Таймер сна, очередь</string>
     <string name="hint_content">Регион, 18+, клипы</string>
     <string name="hint_lyrics">Источники текстов и автоперевод</string>
     <string name="hint_android_auto">Интерфейс в автомобиле</string>

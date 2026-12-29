@@ -83,11 +83,6 @@
     <string name="percentage_format">%d%%</string>
     <string name="not_logged_in_youtube">Niste prijavljeni na YouTube</string>
     <string name="history_duration">Trajanje istorije</string>
-    <plurals name="seconds">
-        <item quantity="one">%dsekund</item>
-        <item quantity="few">%dsekunde</item>
-        <item quantity="other">%dsekundi</item>
-    </plurals>
     <string name="token_adv_login_description">Ovo je NAPREDNA metoda prijave. Kao alternativa web portalu, ovdje možete direktno unijeti ili ažurirati svoj token za prijavu. Na primjer, ovo može ubrzati prijavu na više uređaja. Imajte na umu da neće biti prihvaćeni nevažeći formati tokena koje aplikacija ne uspije analizirati</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Stari radio</annotation> pušta tvoje pjesme</string>

@@ -121,10 +121,6 @@
     <string name="dislikes">Mislikar</string>
     <string name="subscribe">Abonner</string>
     <string name="subscribed">Abonnert</string>
-    <plurals name="seconds">
-        <item quantity="one">1 sekund</item>
-        <item quantity="other">%d sekund</item>
-    </plurals>
     <string name="disable_load_more_when_repeat_all">Ikkje lad inn fleire når alt tvitekst</string>
     <string name="disable_load_more_when_repeat_all_desc">Ikkje lad sjølvverkande inn fleire songar og liknande innhald når tvitek alt-modus er påslege</string>
     <string name="about_artist">Om</string>

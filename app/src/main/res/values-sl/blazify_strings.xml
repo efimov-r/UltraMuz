@@ -93,12 +93,6 @@
     <string name="dislikes">Ne Všeč</string>
     <string name="subscribe">Naroči se</string>
     <string name="subscribed">Naročeni ste</string>
-    <plurals name="seconds">
-        <item quantity="one">%d sekunda</item>
-        <item quantity="two">%d sekundi</item>
-        <item quantity="few">%d sekunde</item>
-        <item quantity="other">%d sekund</item>
-    </plurals>
     <string name="now_playing">Igra zdaj</string>
     <string name="close">Zapri</string>
     <string name="hide_player_thumbnail">Skrij predogled predvajalnika</string>

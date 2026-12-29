@@ -131,18 +131,6 @@ class SleepTimer(
         }
     }
 
-    /**
-     * Notify the sleep timer that a song transition has occurred outside of normal
-     * player callbacks (e.g. during crossfade player swap). If "end of song" mode
-     * is active, this will pause the player and deactivate the timer.
-     */
-    fun notifySongTransition() {
-        onSongAdvanced()
-        if (pauseWhenSongEnd) {
-            completeTimerAndPause()
-        }
-    }
-
     fun clear() {
         sleepTimerJob?.cancel()
         sleepTimerJob = null

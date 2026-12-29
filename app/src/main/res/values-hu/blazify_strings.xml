@@ -91,10 +91,6 @@
     <string name="dislikes">Nem kedveltek</string>
     <string name="subscribe">Feliratkozás</string>
     <string name="subscribed">Feliratkozva</string>
-    <plurals name="seconds">
-        <item quantity="one">1 másodperc</item>
-        <item quantity="other">%d másodperc</item>
-    </plurals>
     <string name="now_playing">Jelenleg játszott</string>
     <string name="close">Bezárás</string>
     <string name="hide_player_thumbnail">Lejátszó előkép elrejtése</string>
@@ -243,12 +239,6 @@
     <string name="sleep_timer_fade_out_description">Folyamatosan lehalkítja a hangerőt az utolsó percben</string>
     <string name="resume_on_bluetooth_connect">Bluetooth kapcsolódásnál folytatás</string>
     <string name="keep_screen_on_when_player_is_expanded">Teljes lejátszónál maradjon a képernyő bekapcsolva</string>
-    <string name="crossfade">Áttűnés</string>
-    <string name="crossfade_desc">Miközben a jelenlegi dal elnémul, a következő felerősödik</string>
-    <string name="crossfade_duration">Áttünés hossza</string>
-    <string name="crossfade_gapless">Kikapcsolás szünet nélküli albumoknál</string>
-    <string name="crossfade_gapless_desc">Ne kapcsolja be azon albumok esetében, ahol a dalok egymást követően folytatólagosan játszódnak le</string>
-    <string name="audio_offload_disabled_by_crossfade">Kikapcsolva mert az áttünés aktív</string>
     <string name="hide_youtube_shorts">YouTube Short-ok elrejtése</string>
     <string name="equalizer_desc">Hangszínszabályzó megnyitása</string>
     <string name="mini_player">Mini-lejátszó</string>
@@ -839,7 +829,7 @@
     <string name="show_home_search_bar">Keresősáv megjelenítése a Kezdőlapon</string>
     <string name="show_home_search_bar_desc">A Keresés lapon továbbra is kereshetsz</string>
     <string name="lyrics_sources_group">Források és fordítás</string>
-    <string name="hint_player">Áttűnés, alvásidőzítő, lejátszási sor</string>
+    <string name="hint_player">Alvásidőzítő, lejátszási sor</string>
     <string name="hint_content">Régió, szókimondó tartalom, videós dalok</string>
     <string name="hint_lyrics">Dalszövegforrások és automatikus fordítás</string>
     <string name="hint_android_auto">Autós elrendezés</string>

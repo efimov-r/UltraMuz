@@ -182,11 +182,6 @@
     <string name="dislikes">סימוני לא אהבתי</string>
     <string name="subscribe">הירשם</string>
     <string name="subscribed">מנוי</string>
-    <plurals name="seconds">
-        <item quantity="one">שנייה אחת</item>
-        <item quantity="two">%d שניות</item>
-        <item quantity="other">%d sשניות</item>
-    </plurals>
     <string name="enable_automatic_sleeptimer">הפעל טיימר שינה אוטומטי</string>
     <string name="sleeptimer_description">מפעיל את טיימר השינה באופן אוטומטי עם ערך ברירת המחדל לפי זמן מותאם אישית</string>
     <string name="sleep_timer_repeat_description">הגדר יום ושעה מותאמים אישית שבהם טיימר השינה אמור להיות מופעל אוטומטית</string>
@@ -243,11 +238,6 @@
     <string name="pause_music_when_media_is_muted">השהיית מוזיקה כאשר המדיה מושתקת</string>
     <string name="resume_on_bluetooth_connect">חידוש הפעלה בעת חיבור Bluetooth</string>
     <string name="keep_screen_on_when_player_is_expanded">השאר את המסך דלוק כאשר הנגן מורחב</string>
-    <string name="crossfade">עיוות קרוס</string>
-    <string name="crossfade_desc">עיוות בין שירים</string>
-    <string name="crossfade_duration">משך זמן הצלבה</string>
-    <string name="crossfade_gapless">השבת עבור אלבומים ללא פערים</string>
-    <string name="crossfade_gapless_desc">אין לבצע מעבר בין קטעים (crossfade) אם האלבום ללא פערים</string>
     <string name="updater">מעדכן</string>
     <string name="check_for_updates">בדיקה אוטומטית של עדכונים</string>
     <string name="update_notifications">הפעל התראות עדכון</string>
@@ -256,7 +246,6 @@
     <string name="update_channel_desc">התראות על גרסאות חדשות</string>
     <string name="audio_offload">הפעל פריקה</string>
     <string name="audio_offload_description">השתמש בנתיב השמעה של עומס (offload audio) להשמעת שמע. השבתת אפשרות זו עשויה להגביר את צריכת החשמל, אך יכולה להיות שימושית אם אתה נתקל בבעיות בהשמעת שמע או בעיבוד לאחר מכן</string>
-    <string name="audio_offload_disabled_by_crossfade">מושבת מכיוון שמעבר בין-עיוות פעיל</string>
     <string name="integrations">אינטגרציות</string>
     <string name="username">שם משתמש</string>
     <string name="password">סיסמה</string>
@@ -846,7 +835,7 @@
     <string name="show_home_search_bar">הצג שורת חיפוש במסך הבית</string>
     <string name="show_home_search_bar_desc">עדיין אפשר לחפש מלשונית החיפוש</string>
     <string name="lyrics_sources_group">מקורות ותרגום</string>
-    <string name="hint_player">מעבר הדרגתי, טיימר שינה, תור</string>
+    <string name="hint_player">טיימר שינה, תור</string>
     <string name="hint_content">אזור, תוכן בוטה, שירי וידאו</string>
     <string name="hint_lyrics">מקורות מילות שיר ותרגום אוטומטי</string>
     <string name="hint_android_auto">פריסה לרכב</string>

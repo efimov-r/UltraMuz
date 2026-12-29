@@ -41,10 +41,6 @@
     <string name="information">اطلاعات</string>
     <string name="description">توضیحات</string>
     <string name="likes">پسندها</string>
-    <plurals name="seconds">
-        <item quantity="one">%d ثانیه</item>
-        <item quantity="other">%d ثانیه</item>
-    </plurals>
     <string name="dislikes">نپسندیدن</string>
     <string name="local_history">محلی</string>
     <string name="back_button_desc">بازگشت</string>
@@ -332,11 +328,6 @@
     <string name="pause_music_when_media_is_muted">مکث موسیقی وقتی صدای رسانه بی‌صداست</string>
     <string name="resume_on_bluetooth_connect">ادامه پخش هنگام اتصال Bluetooth</string>
     <string name="keep_screen_on_when_player_is_expanded">روشن ماندن صفحه وقتی پخش‌کننده باز است</string>
-    <string name="crossfade">انتقال محو</string>
-    <string name="crossfade_desc">آهنگ فعلی محو می‌شود و هم‌زمان آهنگ بعدی آرام شروع می‌شود</string>
-    <string name="crossfade_duration">مدت انتقال محو</string>
-    <string name="crossfade_gapless">غیرفعال برای آلبوم‌های بی‌فاصله</string>
-    <string name="crossfade_gapless_desc">برای آلبوم‌هایی که برای پخش بی‌فاصله ساخته شده‌اند، انتقال محو انجام نشود</string>
     <string name="lyrics_sources">منابع</string>
     <string name="home_greeting_morning">صبح\nبخیر 🌅</string>
     <string name="home_greeting_afternoon">ظهر\nبخیر ☀️</string>
@@ -369,7 +360,6 @@
     <string name="update_up_to_date">از جدیدترین نسخه استفاده می‌کنید</string>
     <string name="audio_offload">فعال کردن پردازش سخت‌افزاری صدا</string>
     <string name="audio_offload_description">برای پخش از مسیر پردازش سخت‌افزاری صدا استفاده می‌کند. غیرفعال کردن آن ممکن است مصرف باتری را بیشتر کند، اما اگر با پخش یا پس‌پردازش صدا مشکل دارید می‌تواند کمک کند</string>
-    <string name="audio_offload_disabled_by_crossfade">غیرفعال است چون انتقال محو روشن است</string>
     <string name="speed">سرعت پخش</string>
     <string name="varispeed">فعال کردن Varispeed</string>
     <string name="varispeed_description">گام صدا به سرعت پخش وابسته می‌شود و جلوه تند و کند شدن مثل نوار کاست ایجاد می‌کند</string>
@@ -825,7 +815,7 @@
     <string name="show_home_search_bar">نمایش نوار جستجو در خانه</string>
     <string name="show_home_search_bar_desc">همچنان می‌توانید از زبانه جستجو استفاده کنید</string>
     <string name="lyrics_sources_group">منابع و ترجمه</string>
-    <string name="hint_player">انتقال محو، تایمر خواب، صف</string>
+    <string name="hint_player">تایمر خواب، صف</string>
     <string name="hint_content">منطقه، محتوای نامناسب، آهنگ‌های ویدیویی</string>
     <string name="hint_lyrics">منابع متن آهنگ و ترجمه خودکار</string>
     <string name="hint_android_auto">چیدمان داخل خودرو</string>

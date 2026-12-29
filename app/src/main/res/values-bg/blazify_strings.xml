@@ -60,10 +60,6 @@
     <string name="views">Гледания</string>
     <string name="likes">Харесвания</string>
     <string name="dislikes">Нехаресвания</string>
-    <plurals name="seconds">
-        <item quantity="one">1 секунда</item>
-        <item quantity="other">%d секунди</item>
-    </plurals>
     <string name="local_history">Локални</string>
     <string name="remote_history">Дистанционно</string>
     <string name="continuous">Продължаващо</string>
@@ -266,11 +262,6 @@
     <string name="alarm_battery_optimization_title">Оптимизация на батерията</string>
     <string name="alarm_battery_optimization_desc">Изключва оптимизацията на батерията за по стабилно поведение на алармата във фона</string>
     <string name="keep_screen_on_when_player_is_expanded">Екранът да остане включен когато плейърът е разширен</string>
-    <string name="crossfade">Плавно застъпване (Crossfade)</string>
-    <string name="crossfade_desc">Намалява звука на текущата песен, докато следващата плавно се усилва</string>
-    <string name="crossfade_duration">Продължителност на застъпването</string>
-    <string name="crossfade_gapless">Изключи за албуми без паузи</string>
-    <string name="audio_offload_disabled_by_crossfade">Изключено заради плавното отстъпване</string>
     <string name="speed">Скорост на произвеждане</string>
     <string name="varispeed">Свързване на височината на тона със скоростта</string>
     <string name="varispeed_description">Свързва височината на тона със скоростта на възпроизвеждане, създавайки ефект на забързване и забавяня за подобен ефект като при касетофон</string>
@@ -441,7 +432,6 @@
     <string name="sleep_timer_reset">НУЛИРАЙ</string>
     <string name="sleep_timer_end">КРАЙ</string>
     <string name="alarm_not_scheduled">Не е насрочено</string>
-    <string name="crossfade_gapless_desc">Без плавен преход за албуми, създадени да се слушат без паузи</string>
     <string name="lyrics_sources">Източници</string>
     <string name="home_greeting_morning">Добро\nутро 🌅</string>
     <string name="home_greeting_afternoon">Добър\nден ☀️</string>
@@ -829,7 +819,7 @@
     <string name="show_home_search_bar">Показвай лентата за търсене в Начало</string>
     <string name="show_home_search_bar_desc">Все още можете да търсите от раздела „Търсене“</string>
     <string name="lyrics_sources_group">Източници и превод</string>
-    <string name="hint_player">Плавен преход, таймер за заспиване, опашка</string>
+    <string name="hint_player">Таймер за заспиване, опашка</string>
     <string name="hint_content">Регион, нецензурно съдържание, видео песни</string>
     <string name="hint_lyrics">Източници на текстове и автоматичен превод</string>
     <string name="hint_android_auto">Оформление в колата</string>

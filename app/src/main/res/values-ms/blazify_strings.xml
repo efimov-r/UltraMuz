@@ -327,11 +327,6 @@
     <string name="pause_music_when_media_is_muted">Jeda muzik apabila media dibisukan</string>
     <string name="resume_on_bluetooth_connect">Sambung semula apabila Bluetooth bersambung</string>
     <string name="keep_screen_on_when_player_is_expanded">Kekalkan skrin menyala apabila pemain dikembangkan</string>
-    <string name="crossfade">Resap silang</string>
-    <string name="crossfade_desc">Memudarkan lagu semasa sambil lagu seterusnya muncul perlahan-lahan</string>
-    <string name="crossfade_duration">Tempoh resap silang</string>
-    <string name="crossfade_gapless">Nyahdayakan untuk album tanpa jeda</string>
-    <string name="crossfade_gapless_desc">Langkau resap silang untuk album yang direka untuk dimainkan tanpa jeda</string>
     <string name="lyrics_sources">Sumber</string>
     <string name="home_greeting_morning">Selamat\nPagi 🌅</string>
     <string name="home_greeting_afternoon">Selamat\nTengah Hari ☀️</string>
@@ -364,7 +359,6 @@
     <string name="update_up_to_date">Anda menggunakan versi terkini</string>
     <string name="audio_offload">Dayakan audio offload</string>
     <string name="audio_offload_description">Menggunakan laluan audio offload perkakasan untuk main balik. Menyahdayakan ini mungkin meningkatkan penggunaan bateri, tetapi boleh membantu jika anda menghadapi masalah dengan main balik atau pemprosesan audio</string>
-    <string name="audio_offload_disabled_by_crossfade">Dinyahdayakan kerana resap silang aktif</string>
     <string name="speed">Kelajuan Main Balik</string>
     <string name="varispeed">Dayakan varispeed</string>
     <string name="varispeed_description">Kaitkan nada dengan kelajuan main balik, menghasilkan kesan laju dan perlahan seperti pita</string>
@@ -820,7 +814,7 @@
     <string name="show_home_search_bar">Tunjukkan bar carian di Utama</string>
     <string name="show_home_search_bar_desc">Anda masih boleh mencari dari tab Carian</string>
     <string name="lyrics_sources_group">Sumber &amp; terjemahan</string>
-    <string name="hint_player">Resap silang, pemasa tidur, barisan</string>
+    <string name="hint_player">Pemasa tidur, barisan</string>
     <string name="hint_content">Rantau, eksplisit, lagu video</string>
     <string name="hint_lyrics">Sumber lirik dan terjemahan automatik</string>
     <string name="hint_android_auto">Susun atur dalam kereta</string>
@@ -1022,9 +1016,6 @@
     <string name="wrapped_msg_fallback_reveal">Tetapi anda pasti telah mendengar **%d minit** muzik.</string>
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d kali</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="other">%d saat</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="other">%d lagu</item>

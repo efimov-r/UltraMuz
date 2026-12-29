@@ -41,10 +41,6 @@
     <string name="views">Aufrufe</string>
     <string name="likes">Likes</string>
     <string name="dislikes">Dislikes</string>
-    <plurals name="seconds">
-        <item quantity="one">1 Sekunde</item>
-        <item quantity="other">%d Sekunden</item>
-    </plurals>
     <string name="not_logged_in_youtube">Nicht bei YouTube angemeldet</string>
     <string name="percentage_format">%d%%</string>
     <string name="local_history">Lokal</string>
@@ -319,12 +315,6 @@
     <string name="play_on_app">Auf Blazify abspielen</string>
     <string name="listening">Hören…</string>
     <string name="continue_action">Weitermachen</string>
-    <string name="crossfade">Song-Überblendung (Crossfade)</string>
-    <string name="crossfade_desc">Der aktuelle Titel wird ausgeblendet, während der nächste Titel eingeblendet wird. (Crossfade)</string>
-    <string name="crossfade_duration">Überblenddauer</string>
-    <string name="crossfade_gapless">Deaktivieren für lückenlose Alben</string>
-    <string name="crossfade_gapless_desc">Nicht Überblenden, wenn das Album lückenlos abgespielt werden soll</string>
-    <string name="audio_offload_disabled_by_crossfade">Deaktiviert, da Song-Überblendung (Crossfade) aktiv ist</string>
     <string name="hide_youtube_shorts">YouTube Shorts ausblenden</string>
     <string name="prevent_duplicate_tracks_in_queue">Doppelte Songs in der Warteschlange vermeiden</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Wenn ein Titel zur Warteschlange hinzugefügt wird, der bereits in dieser ist, ihn von seiner vorherigen Position verschieben statt erneut hinzuzufügen</string>
@@ -770,7 +760,7 @@
     <string name="show_home_search_bar">Suchleiste auf der Startseite anzeigen</string>
     <string name="show_home_search_bar_desc">Du kannst weiterhin über den Tab Suche suchen</string>
     <string name="lyrics_sources_group">Quellen &amp; Übersetzung</string>
-    <string name="hint_player">Crossfade, Schlaf-Timer, Warteschlange</string>
+    <string name="hint_player">Schlaf-Timer, Warteschlange</string>
     <string name="hint_content">Region, explizit, Musikvideos</string>
     <string name="hint_lyrics">Songtextquellen und automatische Übersetzung</string>
     <string name="hint_android_auto">Layout im Auto</string>

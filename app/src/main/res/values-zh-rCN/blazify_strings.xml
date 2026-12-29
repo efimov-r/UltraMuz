@@ -63,9 +63,6 @@
     <string name="past_year">过去一年</string>
     <string name="top_length">我的热门列表长度</string>
     <string name="description">描述</string>
-    <plurals name="seconds">
-        <item quantity="other">%d 秒</item>
-    </plurals>
     <string name="continuous">连续</string>
     <string name="allows_for_sync_witch_youtube">注意：此选项会启用与 YouTube Music 的同步功能，且之后无法更改</string>
     <string name="sync_disabled">同步已禁用</string>
@@ -316,12 +313,6 @@
     <string name="play_on_app">在 Blazify 上播放</string>
     <string name="listening">正在听…</string>
     <string name="continue_action">继续</string>
-    <string name="crossfade">淡入淡出</string>
-    <string name="crossfade_desc">当前歌曲逐渐淡出，同时下一首歌曲逐渐淡入</string>
-    <string name="crossfade_duration">淡入淡出时长</string>
-    <string name="crossfade_gapless">对无间隙专辑禁用</string>
-    <string name="crossfade_gapless_desc">对于无间隙专辑时，跳过淡入淡出功能</string>
-    <string name="audio_offload_disabled_by_crossfade">因淡入淡出功能已启用而被禁用</string>
     <string name="hide_youtube_shorts">隐藏 YouTube Shorts 短视频</string>
     <string name="prevent_duplicate_tracks_in_queue">防止待播列表中出现重复曲目</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">如果添加的曲目已在待播列表中，则会将其从先前位置移动，而不是再次添加</string>
@@ -764,7 +755,7 @@
     <string name="show_home_search_bar">在主页显示搜索栏</string>
     <string name="show_home_search_bar_desc">你仍然可以在“搜索”标签页中搜索</string>
     <string name="lyrics_sources_group">来源与翻译</string>
-    <string name="hint_player">淡入淡出、睡眠定时器、待播列表</string>
+    <string name="hint_player">睡眠定时器、待播列表</string>
     <string name="hint_content">地区、露骨内容、音乐视频</string>
     <string name="hint_lyrics">歌词来源和自动翻译</string>
     <string name="hint_android_auto">车载布局</string>

@@ -328,11 +328,6 @@
     <string name="pause_music_when_media_is_muted">Media səsi söndürüləndə musiqini dayandır</string>
     <string name="resume_on_bluetooth_connect">Bluetooth qoşulanda davam et</string>
     <string name="keep_screen_on_when_player_is_expanded">Pleyer açıq olanda ekranı sönməyə qoyma</string>
-    <string name="crossfade">Keçid effekti</string>
-    <string name="crossfade_desc">Növbəti mahnı yavaş-yavaş başlayanda cari mahnı tədricən sönür</string>
-    <string name="crossfade_duration">Keçid effektinin müddəti</string>
-    <string name="crossfade_gapless">Fasiləsiz albomlarda söndür</string>
-    <string name="crossfade_gapless_desc">Fasiləsiz oxunmaq üçün hazırlanmış albomlarda keçid effektini tətbiq etmə</string>
     <string name="lyrics_sources">Mənbələr</string>
     <string name="home_greeting_morning">Sabahınız\nxeyir 🌅</string>
     <string name="home_greeting_afternoon">Gününüz\nxeyir ☀️</string>
@@ -365,7 +360,6 @@
     <string name="update_up_to_date">Ən son versiyadan istifadə edirsiniz</string>
     <string name="audio_offload">Audio offload-u aktiv et</string>
     <string name="audio_offload_description">Oxutma üçün aparat audio offload yolundan istifadə edir. Bunu söndürmək batareya sərfini artıra bilər, amma oxutma və ya audio emalı ilə problem yaşayırsınızsa kömək edə bilər</string>
-    <string name="audio_offload_disabled_by_crossfade">Keçid effekti aktiv olduğu üçün söndürülüb</string>
     <string name="speed">Oxutma sürəti</string>
     <string name="varispeed">Varispeed-i aktiv et</string>
     <string name="varispeed_description">Səs tonunu oxutma sürətinə bağlayır, nəticədə lent kimi sürətlənmə və yavaşlama effekti yaranır</string>
@@ -821,7 +815,7 @@
     <string name="show_home_search_bar">Ana səhifədə axtarış panelini göstər</string>
     <string name="show_home_search_bar_desc">Axtarış bölməsindən yenə də axtara bilərsiniz</string>
     <string name="lyrics_sources_group">Mənbələr və tərcümə</string>
-    <string name="hint_player">Keçid effekti, yuxu taymeri, növbə</string>
+    <string name="hint_player">Yuxu taymeri, növbə</string>
     <string name="hint_content">Region, açıq-saçıq məzmun, video mahnılar</string>
     <string name="hint_lyrics">Mahnı sözü mənbələri və avtomatik tərcümə</string>
     <string name="hint_android_auto">Avtomobil daxili görünüş</string>
@@ -1024,10 +1018,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d dəfə</item>
         <item quantity="other">%1$d dəfə</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="one">1 saniyə</item>
-        <item quantity="other">%d saniyə</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d mahnı</item>

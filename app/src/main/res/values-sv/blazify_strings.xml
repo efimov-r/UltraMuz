@@ -11,10 +11,6 @@
     <string name="auto_download_on_like">Ladda ner automatiskt vid gilla</string>
     <string name="history_duration">Historikens längd</string>
     <string name="enable_similar_content">Aktivera liknande innehåll</string>
-    <plurals name="seconds">
-        <item quantity="one">1 sekund</item>
-        <item quantity="other">%d sekunder</item>
-    </plurals>
     <string name="import_online">Importera M3U-spellista</string>
     <string name="auto_download_on_like_desc">Ladda automatiskt ner låtar när du gillar dem</string>
     <string name="open_app_settings_error">Kunde inte öppna appinställningar</string>
@@ -332,11 +328,6 @@
     <string name="pause_music_when_media_is_muted">Pausa musiken när mediavolymen är avstängd</string>
     <string name="resume_on_bluetooth_connect">Återuppta när Bluetooth ansluts</string>
     <string name="keep_screen_on_when_player_is_expanded">Håll skärmen på när spelaren är expanderad</string>
-    <string name="crossfade">Övertoning</string>
-    <string name="crossfade_desc">Tonar ut den aktuella låten medan nästa tonas in</string>
-    <string name="crossfade_duration">Övertoningens längd</string>
-    <string name="crossfade_gapless">Inaktivera för sömlösa album</string>
-    <string name="crossfade_gapless_desc">Hoppa över övertoning för album som är gjorda för att spelas utan pauser</string>
     <string name="lyrics_sources">Källor</string>
     <string name="home_greeting_morning">God\nmorgon 🌅</string>
     <string name="home_greeting_afternoon">God\neftermiddag ☀️</string>
@@ -369,7 +360,6 @@
     <string name="update_up_to_date">Du har den senaste versionen</string>
     <string name="audio_offload">Aktivera ljudavlastning</string>
     <string name="audio_offload_description">Använder hårdvarans ljudavlastning för uppspelning. Att stänga av den kan öka batteriförbrukningen, men kan hjälpa om du har problem med uppspelning eller ljudbearbetning</string>
-    <string name="audio_offload_disabled_by_crossfade">Inaktiverad eftersom övertoning är på</string>
     <string name="speed">Uppspelningshastighet</string>
     <string name="varispeed">Aktivera varispeed</string>
     <string name="varispeed_description">Koppla tonhöjden till uppspelningshastigheten, för bandspelarlik uppsnabbning och nedsaktning</string>
@@ -825,7 +815,7 @@
     <string name="show_home_search_bar">Visa sökfältet på Hem</string>
     <string name="show_home_search_bar_desc">Du kan fortfarande söka från fliken Sök</string>
     <string name="lyrics_sources_group">Källor och översättning</string>
-    <string name="hint_player">Övertoning, insomningstimer, kö</string>
+    <string name="hint_player">Insomningstimer, kö</string>
     <string name="hint_content">Region, explicit, videolåtar</string>
     <string name="hint_lyrics">Låttextkällor och automatisk översättning</string>
     <string name="hint_android_auto">Layout i bilen</string>

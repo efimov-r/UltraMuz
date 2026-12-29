@@ -105,10 +105,6 @@
     <string name="dislikes">Ez gustokoak</string>
     <string name="subscribe">Harpidetu</string>
     <string name="subscribed">Harpidetzatua</string>
-    <plurals name="seconds">
-        <item quantity="one">Segundu %d</item>
-        <item quantity="other">%d segundu</item>
-    </plurals>
     <string name="disable_load_more_when_repeat_all">\"Errepikatu guztiak\" moduan automatikoki kargatzea desgaitu</string>
     <string name="disable_load_more_when_repeat_all_desc">Ez kargatu automatikoki abesti gehiago eta antzeko edukia \"Errepikatu guztiak\" modua aktibatuta dagoenean</string>
     <string name="audio_offload">Audio offfload gaitu</string>
@@ -268,18 +264,12 @@
     <string name="pause_music_when_media_is_muted">Musika gelditu multimedia mututzean</string>
     <string name="resume_on_bluetooth_connect">Bluetooth konektatzean jarraitu</string>
     <string name="keep_screen_on_when_player_is_expanded">Mantendu pantaila piztuta erreproduzitzailea handituta dagoenean</string>
-    <string name="crossfade">Trantsizio leuna</string>
-    <string name="crossfade_desc">Uneko abestiaren bolumena jaisten du hurrengoarena igotzen duen bitartean</string>
-    <string name="crossfade_duration">Trantsizio leunaren iraupena</string>
-    <string name="crossfade_gapless">Etenik gabeko albumetan ezgaitu</string>
-    <string name="crossfade_gapless_desc">Etenik gabe entzuteko diseinatutako albumetan trantsizio leuna saltatu</string>
     <string name="updater">Eguneratzailea</string>
     <string name="check_for_updates">Eguneratzeak automatikoki bilatu</string>
     <string name="update_notifications">Eguneratzeen jakinarazpenak gaitu</string>
     <string name="update_available_title">Eguneraketa erabilgarri</string>
     <string name="update_channel_name">Aplikazioaren eguneraketak</string>
     <string name="update_channel_desc">Aplikazioaren bertsio berriei buruzko jakinarazpenak</string>
-    <string name="audio_offload_disabled_by_crossfade">Ezgaituta trantsizio leuna gaituta dagoelako</string>
     <string name="speed">Erreprodukzio abiadura</string>
     <string name="varispeed">Varispeed gaitu</string>
     <string name="varispeed_description">Tonua erreprodukzio-abiadurarekin lotu, zinta batean bezalako azkartze eta moteltze efektuak lortzeko</string>

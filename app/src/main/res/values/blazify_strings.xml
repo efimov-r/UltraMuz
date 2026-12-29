@@ -306,10 +306,6 @@
     <string name="dislikes">Dislikes</string>
     <string name="subscribe">Subscribe</string>
     <string name="subscribed">Subscribed</string>
-    <plurals name="seconds">
-        <item quantity="one">1 second</item>
-        <item quantity="other">%d seconds</item>
-    </plurals>
 
     <!-- Sleep timer -->
     <string name="sleep_timer_stop_music_after">Stop music after</string>
@@ -377,12 +373,6 @@
     <string name="resume_on_bluetooth_connect">Resume on Bluetooth connection</string>
     <string name="keep_screen_on_when_player_is_expanded">Keep screen on when player is expanded</string>
 
-    <string name="crossfade">Crossfade</string>
-    <string name="crossfade_desc">Fades out the current song as the next one fades in</string>
-    <string name="crossfade_duration">Crossfade duration</string>
-    <string name="crossfade_gapless">Disable for gapless albums</string>
-    <string name="crossfade_gapless_desc">Skip crossfade for albums designed to play without gaps</string>
-
     <!-- Lyrics search dialog -->
     <string name="lyrics_sources">Sources</string>
 
@@ -425,7 +415,6 @@
     <!-- Offload -->
     <string name="audio_offload">Enable audio offload</string>
     <string name="audio_offload_description">Uses the hardware audio offload path for playback. Disabling this may increase battery usage, but can help if you experience issues with playback or audio post-processing</string>
-    <string name="audio_offload_disabled_by_crossfade">Disabled because crossfade is active</string>
     <string name="ignore_audio_focus">Ignore audio focus</string>
     <string name="ignore_audio_focus_description">Keep playing music without pausing or ducking during voice calls (such as Snapchat or Discord) or other apps</string>
 
@@ -978,7 +967,7 @@
     <string name="show_home_search_bar">Show search bar on Home</string>
     <string name="show_home_search_bar_desc">You can still search from the Search tab</string>
     <string name="lyrics_sources_group">Sources &amp; translation</string>
-    <string name="hint_player">Crossfade, sleep timer, queue</string>
+    <string name="hint_player">Sleep timer, queue</string>
     <string name="hint_content">Region, explicit, video songs</string>
     <string name="hint_lyrics">Lyric sources and auto-translate</string>
     <string name="hint_android_auto">In-car layout</string>

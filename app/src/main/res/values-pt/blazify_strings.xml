@@ -92,11 +92,6 @@
     <string name="dislikes">Desgostados</string>
     <string name="subscribe">Inscrever-se</string>
     <string name="subscribed">Inscrito</string>
-    <plurals name="seconds">
-        <item quantity="one">%d segundo</item>
-        <item quantity="many">%d de segundos</item>
-        <item quantity="other">%d segundos</item>
-    </plurals>
     <string name="close">Fechar</string>
     <string name="disable_load_more_when_repeat_all_desc">Não carregar automaticamente mais músicas e conteúdo semelhante quando o modo repetir tudo está ativado</string>
     <string name="now_playing">Agora a Tocar</string>
@@ -250,9 +245,6 @@
     <string name="skip_silence_desc">Avançar durante as partes silenciosas das músicas</string>
     <string name="prevent_duplicate_tracks_in_queue">Impedir faixas duplicadas em fila</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Ao adicionar uma faixa à fila, remova-a da sua posição anterior se já estiver presente</string>
-    <string name="crossfade">Transição suave</string>
-    <string name="crossfade_desc">Transição suave entre músicas</string>
-    <string name="crossfade_duration">Duração da transição suave</string>
     <string name="weekly_most_playlist_name">Mais populares da semana</string>
     <string name="monthly_most_playlist_name">Mais populares do mês</string>
     <string name="display_density">Densidade do ecrã</string>
@@ -349,10 +341,7 @@
     <string name="lyrics_provider_priority_desc">Arraste para re-ordenar os provedores por preferência. Quanto maior for a posição, maior será a prioridade.</string>
     <string name="alarm_battery_optimization_desc">Desabilite optimizações de bateria para um melhor comportamento do alarme em segundo plano</string>
     <string name="resume_on_bluetooth_connect">Resumir musica quando um dispositivo bluetooth for conectado.</string>
-    <string name="crossfade_gapless">Desabilitar para álbuns sem espaço de intervalo entre musicas</string>
-    <string name="crossfade_gapless_desc">Ignorar entrelaçamento entre musicas para álbuns desenhados para tocar sem espaços entre eles</string>
     <string name="mixes">Misturas</string>
-    <string name="audio_offload_disabled_by_crossfade">Desativado porque o crossfade está ativo</string>
     <string name="speed">Velocidade de Reprodução</string>
     <string name="and">e</string>
     <string name="seek_amount">Salto de avanço</string>
@@ -843,7 +832,7 @@
     <string name="show_home_search_bar">Mostrar barra de pesquisa no Início</string>
     <string name="show_home_search_bar_desc">Pode continuar a pesquisar no separador Pesquisar</string>
     <string name="lyrics_sources_group">Fontes e tradução</string>
-    <string name="hint_player">Transição, temporizador, fila</string>
+    <string name="hint_player">Temporizador, fila</string>
     <string name="hint_content">Região, explícito, músicas em vídeo</string>
     <string name="hint_lyrics">Fontes de letras e tradução automática</string>
     <string name="hint_android_auto">Disposição no carro</string>

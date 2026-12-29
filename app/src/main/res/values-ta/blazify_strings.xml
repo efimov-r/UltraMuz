@@ -324,11 +324,6 @@
     <string name="pause_music_when_media_is_muted">மீடியா ஒலி அணைக்கப்படும்போது இசையை இடைநிறுத்து</string>
     <string name="resume_on_bluetooth_connect">Bluetooth இணைந்ததும் மீண்டும் தொடர்</string>
     <string name="keep_screen_on_when_player_is_expanded">பிளேயர் விரிவாக்கப்பட்டிருக்கும்போது திரையை இயக்கத்தில் வை</string>
-    <string name="crossfade">கிராஸ்ஃபேட்</string>
-    <string name="crossfade_desc">அடுத்த பாடல் மெல்ல ஒலிக்கத் தொடங்கும்போது தற்போதைய பாடல் மெல்ல மங்கும்</string>
-    <string name="crossfade_duration">கிராஸ்ஃபேட் கால அளவு</string>
-    <string name="crossfade_gapless">இடைவெளியற்ற ஆல்பங்களுக்கு முடக்கு</string>
-    <string name="crossfade_gapless_desc">இடைவெளி இல்லாமல் இயங்க வடிவமைக்கப்பட்ட ஆல்பங்களுக்குக் கிராஸ்ஃபேட்டைத் தவிர்</string>
     <string name="lyrics_sources">மூலங்கள்</string>
     <string name="home_greeting_morning">காலை\nவணக்கம் 🌅</string>
     <string name="home_greeting_afternoon">மதிய\nவணக்கம் ☀️</string>
@@ -361,7 +356,6 @@
     <string name="update_up_to_date">நீங்கள் சமீபத்திய பதிப்பில் உள்ளீர்கள்</string>
     <string name="audio_offload">ஆடியோ ஆஃப்லோடை இயக்கு</string>
     <string name="audio_offload_description">இயக்கத்திற்கு ஹார்டுவேர் ஆடியோ ஆஃப்லோட் வழியைப் பயன்படுத்துகிறது. இதை முடக்கினால் பேட்டரி பயன்பாடு அதிகரிக்கலாம், ஆனால் இயக்கம் அல்லது ஆடியோ பிந்தைய செயலாக்கத்தில் சிக்கல் இருந்தால் உதவக்கூடும்</string>
-    <string name="audio_offload_disabled_by_crossfade">கிராஸ்ஃபேட் இயக்கத்தில் இருப்பதால் முடக்கப்பட்டது</string>
     <string name="speed">இயக்க வேகம்</string>
     <string name="varispeed">வேரிஸ்பீடை இயக்கு</string>
     <string name="varispeed_description">சுருதியை இயக்க வேகத்துடன் இணைக்கும், இதனால் டேப் போன்ற வேகக்கூட்டல் மற்றும் குறைப்பு விளைவுகள் கிடைக்கும்</string>
@@ -817,7 +811,7 @@
     <string name="show_home_search_bar">முகப்பில் தேடல் பட்டியைக் காட்டு</string>
     <string name="show_home_search_bar_desc">தேடல் தாவலிலிருந்தும் நீங்கள் தேடலாம்</string>
     <string name="lyrics_sources_group">மூலங்கள் &amp; மொழிபெயர்ப்பு</string>
-    <string name="hint_player">கிராஸ்ஃபேட், உறக்க டைமர், வரிசை</string>
+    <string name="hint_player">உறக்க டைமர், வரிசை</string>
     <string name="hint_content">பகுதி, வெளிப்படையானவை, வீடியோ பாடல்கள்</string>
     <string name="hint_lyrics">பாடல் வரி மூலங்கள் மற்றும் தானியங்கு மொழிபெயர்ப்பு</string>
     <string name="hint_android_auto">காருக்கான அமைப்பு</string>
@@ -1024,10 +1018,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d முறை</item>
         <item quantity="other">%1$d முறை</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="one">1 விநாடி</item>
-        <item quantity="other">%d விநாடிகள்</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d பாடல்</item>

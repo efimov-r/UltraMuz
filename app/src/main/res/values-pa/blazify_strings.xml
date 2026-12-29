@@ -319,11 +319,6 @@
     <string name="pause_music_when_media_is_muted">ਮੀਡੀਆ ਮਿਊਟ ਹੋਣ ’ਤੇ ਸੰਗੀਤ ਰੋਕੋ</string>
     <string name="resume_on_bluetooth_connect">Bluetooth ਕਨੈਕਟ ਹੋਣ ’ਤੇ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="keep_screen_on_when_player_is_expanded">ਪਲੇਅਰ ਖੁੱਲ੍ਹਾ ਹੋਣ ’ਤੇ ਸਕ੍ਰੀਨ ਚਾਲੂ ਰੱਖੋ</string>
-    <string name="crossfade">ਕ੍ਰੌਸਫੇਡ</string>
-    <string name="crossfade_desc">ਅਗਲਾ ਗੀਤ ਹੌਲੀ-ਹੌਲੀ ਸ਼ੁਰੂ ਹੁੰਦਿਆਂ ਮੌਜੂਦਾ ਗੀਤ ਹੌਲੀ-ਹੌਲੀ ਖ਼ਤਮ ਕਰਦਾ ਹੈ</string>
-    <string name="crossfade_duration">ਕ੍ਰੌਸਫੇਡ ਦੀ ਮਿਆਦ</string>
-    <string name="crossfade_gapless">ਬਿਨਾਂ-ਵਕਫ਼ੇ ਵਾਲੀਆਂ ਐਲਬਮਾਂ ਲਈ ਬੰਦ ਕਰੋ</string>
-    <string name="crossfade_gapless_desc">ਬਿਨਾਂ ਵਕਫ਼ੇ ਚੱਲਣ ਲਈ ਬਣੀਆਂ ਐਲਬਮਾਂ ਵਿੱਚ ਕ੍ਰੌਸਫੇਡ ਛੱਡੋ</string>
     <string name="lyrics_sources">ਸਰੋਤ</string>
     <string name="home_greeting_morning">ਸ਼ੁਭ\nਸਵੇਰ 🌅</string>
     <string name="home_greeting_afternoon">ਸ਼ੁਭ\nਦੁਪਹਿਰ ☀️</string>
@@ -356,7 +351,6 @@
     <string name="update_up_to_date">ਤੁਸੀਂ ਨਵੀਨਤਮ ਸੰਸਕਰਣ ’ਤੇ ਹੋ</string>
     <string name="audio_offload">ਆਡੀਓ ਆਫ਼ਲੋਡ ਚਾਲੂ ਕਰੋ</string>
     <string name="audio_offload_description">ਚਲਾਉਣ ਲਈ ਹਾਰਡਵੇਅਰ ਆਡੀਓ ਆਫ਼ਲੋਡ ਰਸਤਾ ਵਰਤਦਾ ਹੈ। ਇਸ ਨੂੰ ਬੰਦ ਕਰਨ ਨਾਲ ਬੈਟਰੀ ਵੱਧ ਖ਼ਰਚ ਹੋ ਸਕਦੀ ਹੈ, ਪਰ ਜੇ ਚਲਾਉਣ ਜਾਂ ਆਡੀਓ ਪੋਸਟ-ਪ੍ਰੋਸੈਸਿੰਗ ਵਿੱਚ ਸਮੱਸਿਆ ਆਵੇ ਤਾਂ ਮਦਦ ਮਿਲ ਸਕਦੀ ਹੈ</string>
-    <string name="audio_offload_disabled_by_crossfade">ਬੰਦ ਹੈ ਕਿਉਂਕਿ ਕ੍ਰੌਸਫੇਡ ਚਾਲੂ ਹੈ</string>
     <string name="speed">ਚਲਾਉਣ ਦੀ ਰਫ਼ਤਾਰ</string>
     <string name="varispeed">ਵੈਰੀਸਪੀਡ ਚਾਲੂ ਕਰੋ</string>
     <string name="varispeed_description">ਪਿੱਚ ਨੂੰ ਚਲਾਉਣ ਦੀ ਰਫ਼ਤਾਰ ਨਾਲ ਜੋੜੋ, ਜਿਸ ਨਾਲ ਟੇਪ ਵਰਗਾ ਤੇਜ਼ ਅਤੇ ਹੌਲੀ ਹੋਣ ਦਾ ਪ੍ਰਭਾਵ ਮਿਲਦਾ ਹੈ</string>
@@ -812,7 +806,7 @@
     <string name="show_home_search_bar">ਘਰ ’ਤੇ ਖੋਜ ਬਾਰ ਦਿਖਾਓ</string>
     <string name="show_home_search_bar_desc">ਤੁਸੀਂ ਫਿਰ ਵੀ ਖੋਜ ਟੈਬ ਤੋਂ ਖੋਜ ਸਕਦੇ ਹੋ</string>
     <string name="lyrics_sources_group">ਸਰੋਤ ਅਤੇ ਅਨੁਵਾਦ</string>
-    <string name="hint_player">ਕ੍ਰੌਸਫੇਡ, ਸਲੀਪ ਟਾਈਮਰ, ਕਤਾਰ</string>
+    <string name="hint_player">ਸਲੀਪ ਟਾਈਮਰ, ਕਤਾਰ</string>
     <string name="hint_content">ਖੇਤਰ, ਅਸ਼ਲੀਲ, ਵੀਡੀਓ ਗੀਤ</string>
     <string name="hint_lyrics">ਬੋਲਾਂ ਦੇ ਸਰੋਤ ਅਤੇ ਆਟੋ-ਅਨੁਵਾਦ</string>
     <string name="hint_android_auto">ਕਾਰ ਵਿਚਲਾ ਲੇਆਊਟ</string>
@@ -1024,10 +1018,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d ਵਾਰ</item>
         <item quantity="other">%1$d ਵਾਰ</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="one">%d ਸਕਿੰਟ</item>
-        <item quantity="other">%d ਸਕਿੰਟ</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d ਗੀਤ</item>

@@ -146,17 +146,11 @@
     <string name="pause_music_when_media_is_muted">Pausar a música cando está en silencio a multimedia</string>
     <string name="resume_on_bluetooth_connect">Continuar ao conectar por bluetooth</string>
     <string name="keep_screen_on_when_player_is_expanded">Manter a pantalla acesa cando o reprodutor está expandido</string>
-    <string name="crossfade">Transición suave</string>
-    <string name="crossfade_desc">Esvaecer a canción actual mentres comeza suavemente a seguinte</string>
-    <string name="crossfade_duration">Duración da transición suave</string>
-    <string name="crossfade_gapless">Desactivar para álbums sen pausas entre cancións</string>
-    <string name="crossfade_gapless_desc">Saltar a transición suave para álbums deseñados para reproducirse sen pausas entre cancións</string>
     <string name="update_available_title">Actualización dispoñible</string>
     <string name="update_channel_name">Actualizacións da aplicación</string>
     <string name="update_channel_desc">Notificacións sobre novas versións da aplicación</string>
     <string name="audio_offload">Activar descarga de audio</string>
     <string name="audio_offload_description">Usar a ruta de descarga de audio para a súa reprodución. Desactivar isto pode aumentar o uso da batería, pero pode axudar no caso de experimentar problemas coa reprodución ou o procesamento posterior do audio</string>
-    <string name="audio_offload_disabled_by_crossfade">Desactivado porque a transición suave está activada</string>
     <string name="speed">Velocidade de reprodución</string>
     <string name="varispeed">Activar control de velocidade</string>
     <string name="password">Contrasinal</string>
@@ -829,7 +823,7 @@
     <string name="show_home_search_bar">Amosar a barra de busca en Inicio</string>
     <string name="show_home_search_bar_desc">Podes seguir buscando desde a lapela Buscar</string>
     <string name="lyrics_sources_group">Fontes e tradución</string>
-    <string name="hint_player">Transición suave, temporizador, cola</string>
+    <string name="hint_player">Temporizador, cola</string>
     <string name="hint_content">Rexión, contido explícito, cancións en vídeo</string>
     <string name="hint_lyrics">Fontes de letras e tradución automática</string>
     <string name="hint_android_auto">Deseño para o coche</string>
@@ -1032,10 +1026,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d vez</item>
         <item quantity="other">%1$d veces</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="one">1 segundo</item>
-        <item quantity="other">%d segundos</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d canción</item>

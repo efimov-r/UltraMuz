@@ -77,10 +77,6 @@
     <string name="views">Görüntüleme</string>
     <string name="likes">Beğeni</string>
     <string name="dislikes">Beğenmeme</string>
-    <plurals name="seconds">
-        <item quantity="one">1 saniye</item>
-        <item quantity="other">%d saniye</item>
-    </plurals>
     <string name="cancel">İptal</string>
     <string name="yt_sync">Hesapla otomatik eşitle</string>
     <string name="more_content">Daha fazla içerik</string>
@@ -319,12 +315,6 @@
     <string name="play_on_app">Blazify\'te Oynat</string>
     <string name="listening">Dinleniliyor…</string>
     <string name="continue_action">Devam et</string>
-    <string name="crossfade">Çapraz geçiş</string>
-    <string name="crossfade_desc">Bir sonraki şarkı başlarken mevcut şarkının sesini kısar</string>
-    <string name="crossfade_duration">Çapraz geçiş süresi</string>
-    <string name="crossfade_gapless">Kesintisiz albümler için kapat</string>
-    <string name="crossfade_gapless_desc">Kesintisiz çalma için tasarlanmış albümlerde çapraz geçişi atla</string>
-    <string name="audio_offload_disabled_by_crossfade">Çapraz geçiş etkin olduğu için devre dışı bırakıldı</string>
     <string name="hide_youtube_shorts">YouTube Shorts\'u gizle</string>
     <string name="prevent_duplicate_tracks_in_queue">Sıradaki yinelenenleri önle</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Sırada zaten bulunan bir parça eklendiğinde, tekrar eklenmek yerine önceki konumundan taşınır</string>
@@ -770,7 +760,7 @@
     <string name="show_home_search_bar">Ana Sayfa\'da arama çubuğunu göster</string>
     <string name="show_home_search_bar_desc">Arama sekmesinden aramaya devam edebilirsiniz</string>
     <string name="lyrics_sources_group">Kaynaklar ve çeviri</string>
-    <string name="hint_player">Çapraz geçiş, uyku zamanlayıcısı, sıra</string>
+    <string name="hint_player">Uyku zamanlayıcısı, sıra</string>
     <string name="hint_content">Bölge, açık içerik, müzik videoları</string>
     <string name="hint_lyrics">Şarkı sözü kaynakları ve otomatik çeviri</string>
     <string name="hint_android_auto">Araç içi düzen</string>

@@ -319,11 +319,6 @@
     <string name="pause_music_when_media_is_muted">Паузирај музику када је звук медија искључен</string>
     <string name="resume_on_bluetooth_connect">Настави при повезивању Bluetooth-а</string>
     <string name="keep_screen_on_when_player_is_expanded">Држи екран укљученим када је плејер проширен</string>
-    <string name="crossfade">Претапање</string>
-    <string name="crossfade_desc">Утишава тренутну песму док се следећа појачава</string>
-    <string name="crossfade_duration">Трајање претапања</string>
-    <string name="crossfade_gapless">Искључи за албуме без пауза</string>
-    <string name="crossfade_gapless_desc">Прескочи претапање за албуме намењене слушању без пауза</string>
     <string name="lyrics_sources">Извори</string>
     <string name="home_greeting_morning">Добро\nјутро 🌅</string>
     <string name="home_greeting_afternoon">Добар\nдан ☀️</string>
@@ -356,7 +351,6 @@
     <string name="update_up_to_date">Имаш најновију верзију</string>
     <string name="audio_offload">Омогући аудио офлоуд</string>
     <string name="audio_offload_description">Користи хардверски пут за обраду звука при репродукцији. Искључивање може повећати потрошњу батерије, али може помоћи ако имаш проблема са репродукцијом или накнадном обрадом звука</string>
-    <string name="audio_offload_disabled_by_crossfade">Онемогућено јер је претапање укључено</string>
     <string name="speed">Брзина репродукције</string>
     <string name="varispeed">Омогући varispeed</string>
     <string name="varispeed_description">Повежи висину тона са брзином репродукције, за ефекат убрзавања и успоравања као код траке</string>
@@ -812,7 +806,7 @@
     <string name="show_home_search_bar">Прикажи траку за претрагу на Почетној</string>
     <string name="show_home_search_bar_desc">И даље можеш да претражујеш са картице Претрага</string>
     <string name="lyrics_sources_group">Извори и превод</string>
-    <string name="hint_player">Претапање, тајмер за спавање, ред</string>
+    <string name="hint_player">Тајмер за спавање, ред</string>
     <string name="hint_content">Регион, експлицитно, видео песме</string>
     <string name="hint_lyrics">Извори текстова и аутоматски превод</string>
     <string name="hint_android_auto">Распоред у аутомобилу</string>
@@ -1026,11 +1020,6 @@
         <item quantity="one">%1$d пут</item>
         <item quantity="few">%1$d пута</item>
         <item quantity="other">%1$d пута</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="one">%d секунда</item>
-        <item quantity="few">%d секунде</item>
-        <item quantity="other">%d секунди</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d песма</item>

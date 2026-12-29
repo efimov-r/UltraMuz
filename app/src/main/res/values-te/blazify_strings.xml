@@ -328,11 +328,6 @@
     <string name="pause_music_when_media_is_muted">మీడియా మ్యూట్ అయినప్పుడు సంగీతాన్ని పాజ్ చేయి</string>
     <string name="resume_on_bluetooth_connect">Bluetooth కనెక్ట్ అయినప్పుడు కొనసాగించు</string>
     <string name="keep_screen_on_when_player_is_expanded">ప్లేయర్ పెద్దదిగా ఉన్నప్పుడు స్క్రీన్ ఆన్‌లో ఉంచు</string>
-    <string name="crossfade">క్రాస్‌ఫేడ్</string>
-    <string name="crossfade_desc">తదుపరి పాట మెల్లగా మొదలవుతుండగా ప్రస్తుత పాట మెల్లగా తగ్గుతుంది</string>
-    <string name="crossfade_duration">క్రాస్‌ఫేడ్ వ్యవధి</string>
-    <string name="crossfade_gapless">గ్యాప్‌లెస్ ఆల్బమ్‌లకు ఆఫ్ చేయి</string>
-    <string name="crossfade_gapless_desc">విరామం లేకుండా ప్లే అయ్యేలా రూపొందించిన ఆల్బమ్‌లకు క్రాస్‌ఫేడ్ దాటవేయి</string>
     <string name="lyrics_sources">మూలాలు</string>
     <string name="home_greeting_morning">శుభోదయం\n🌅</string>
     <string name="home_greeting_afternoon">శుభ\nమధ్యాహ్నం ☀️</string>
@@ -365,7 +360,6 @@
     <string name="update_up_to_date">మీరు తాజా వెర్షన్‌లో ఉన్నారు</string>
     <string name="audio_offload">ఆడియో ఆఫ్‌లోడ్ ఆన్ చేయి</string>
     <string name="audio_offload_description">ప్లేబ్యాక్ కోసం హార్డ్‌వేర్ ఆడియో ఆఫ్‌లోడ్ మార్గాన్ని ఉపయోగిస్తుంది. దీన్ని ఆఫ్ చేస్తే బ్యాటరీ వినియోగం పెరగవచ్చు, కానీ ప్లేబ్యాక్ లేదా ఆడియో పోస్ట్-ప్రాసెసింగ్‌లో సమస్యలు ఉంటే సహాయపడవచ్చు</string>
-    <string name="audio_offload_disabled_by_crossfade">క్రాస్‌ఫేడ్ ఆన్‌లో ఉన్నందున ఆఫ్ చేయబడింది</string>
     <string name="speed">ప్లేబ్యాక్ వేగం</string>
     <string name="varispeed">వేరిస్పీడ్ ఆన్ చేయి</string>
     <string name="varispeed_description">పిచ్‌ను ప్లేబ్యాక్ వేగానికి లింక్ చేస్తుంది, దీనివల్ల టేప్ లాంటి వేగం పెరగడం, తగ్గడం ఎఫెక్ట్‌లు వస్తాయి</string>
@@ -821,7 +815,7 @@
     <string name="show_home_search_bar">హోమ్‌లో సెర్చ్ బార్ చూపు</string>
     <string name="show_home_search_bar_desc">సెర్చ్ ట్యాబ్ నుండి మీరు ఇప్పటికీ వెతకవచ్చు</string>
     <string name="lyrics_sources_group">మూలాలు &amp; అనువాదం</string>
-    <string name="hint_player">క్రాస్‌ఫేడ్, స్లీప్ టైమర్, క్యూ</string>
+    <string name="hint_player">స్లీప్ టైమర్, క్యూ</string>
     <string name="hint_content">ప్రాంతం, ఎక్స్‌ప్లిసిట్, వీడియో పాటలు</string>
     <string name="hint_lyrics">సాహిత్య మూలాలు మరియు ఆటో-అనువాదం</string>
     <string name="hint_android_auto">కారులో లేఅవుట్</string>
@@ -1024,10 +1018,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d సారి</item>
         <item quantity="other">%1$d సార్లు</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="one">1 సెకను</item>
-        <item quantity="other">%d సెకన్లు</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d పాట</item>

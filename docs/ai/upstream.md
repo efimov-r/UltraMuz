@@ -217,4 +217,10 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 - Не возвращать `AudioQuality`, `AudioQualityKey`, `SaveDataOnMobileKey`, `enumPreference()` в `DataStore.kt`, строки `audio_quality*` и `save_data_on_mobile*`; в `hint_player` нет слова «качество».
 - После слияния искать `audioQuality`, `audio_quality` и `saveDataOnMobile` по `app/src`: остаться должны `baseline-prof.txt` и поле `audioQuality` у формата YouTube (`BestAudio.kt`, `YTPlayerUtils.kt`, тесты).
 
+Кроссфейд удалён 2026-12-30 ([decisions.md](decisions.md)):
+
+- В `MusicService.kt` не возвращать `secondaryPlayer`, `fadingPlayer`, `isCrossfading` и функции от `scheduleCrossfade()` до `cleanupCrossfade()`, в `SleepTimer.kt` — `notifySongTransition()`. Проверку `if (isCrossfading)` в правках автора отбросить, оставить обычную ветку.
+- Не возвращать ключи `Crossfade*` в `PreferenceKeys.kt`, строки `crossfade*` и `audio_offload_disabled_by_crossfade`, plurals `seconds`, иконку `linear_scale.xml`; в `hint_player` нет слова «кроссфейд».
+- После слияния искать `crossfad` по `app/src` без учёта регистра: остаться должны картинки и анимация (`App.kt`, `MainActivity.kt`, `HomeScreen.kt`, `LookAndFeelScreen.kt`), музыка итогов года (`WrappedAudioService.kt`) и `baseline-prof.txt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

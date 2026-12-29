@@ -328,11 +328,6 @@
     <string name="pause_music_when_media_is_muted">Sett musikken på pause når medielyden er dempet</string>
     <string name="resume_on_bluetooth_connect">Fortsett ved Bluetooth-tilkobling</string>
     <string name="keep_screen_on_when_player_is_expanded">Hold skjermen på når spilleren er utvidet</string>
-    <string name="crossfade">Krysstoning</string>
-    <string name="crossfade_desc">Toner ut gjeldende sang mens den neste tones inn</string>
-    <string name="crossfade_duration">Varighet for krysstoning</string>
-    <string name="crossfade_gapless">Slå av for sømløse album</string>
-    <string name="crossfade_gapless_desc">Hopp over krysstoning for album som er laget for å spilles uten pauser</string>
     <string name="lyrics_sources">Kilder</string>
     <string name="home_greeting_morning">God\nmorgen 🌅</string>
     <string name="home_greeting_afternoon">God\nettermiddag ☀️</string>
@@ -365,7 +360,6 @@
     <string name="update_up_to_date">Du har nyeste versjon</string>
     <string name="audio_offload">Slå på lydavlastning</string>
     <string name="audio_offload_description">Bruker maskinvarens lydavlastning til avspilling. Å slå dette av kan øke batteribruken, men kan hjelpe hvis du har problemer med avspilling eller etterbehandling av lyd</string>
-    <string name="audio_offload_disabled_by_crossfade">Slått av fordi krysstoning er på</string>
     <string name="speed">Avspillingshastighet</string>
     <string name="varispeed">Slå på varispeed</string>
     <string name="varispeed_description">Knytt tonehøyden til avspillingshastigheten, slik at du får kassettlignende effekter når farten økes eller senkes</string>
@@ -821,7 +815,7 @@
     <string name="show_home_search_bar">Vis søkefelt på Hjem</string>
     <string name="show_home_search_bar_desc">Du kan fortsatt søke fra Søk-fanen</string>
     <string name="lyrics_sources_group">Kilder og oversettelse</string>
-    <string name="hint_player">Krysstoning, søvntidsur, kø</string>
+    <string name="hint_player">Søvntidsur, kø</string>
     <string name="hint_content">Region, eksplisitt innhold, videosanger</string>
     <string name="hint_lyrics">Sangtekstkilder og automatisk oversettelse</string>
     <string name="hint_android_auto">Oppsett i bilen</string>
@@ -1024,10 +1018,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d gang</item>
         <item quantity="other">%1$d ganger</item>
-    </plurals>
-    <plurals name="seconds">
-        <item quantity="one">1 sekund</item>
-        <item quantity="other">%d sekunder</item>
     </plurals>
     <plurals name="alarm_playlist_song_count">
         <item quantity="one">%d sang</item>

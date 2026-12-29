@@ -105,10 +105,6 @@
     <string name="swipe_song_to_remove">Rrëshqit për të hequr këngën nga lista e këngëve</string>
     <string name="subscribe">Abonohu</string>
     <string name="subscribed">Abonuar</string>
-    <plurals name="seconds">
-        <item quantity="one">1 sekondë</item>
-        <item quantity="other">%d sekonda</item>
-    </plurals>
     <string name="sleep_timer_friday">E premte</string>
     <string name="sleep_timer_saturday">E shtunë</string>
     <string name="sleep_timer_sunday">E diele</string>

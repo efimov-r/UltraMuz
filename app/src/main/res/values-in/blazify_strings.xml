@@ -90,9 +90,6 @@
     <string name="top_length">Panjang daftar Teratas Saya</string>
     <string name="subscribe">Subscribe</string>
     <string name="subscribed">Disubscribe</string>
-    <plurals name="seconds">
-        <item quantity="other">%d detik</item>
-    </plurals>
     <string name="close">Tutup</string>
     <string name="disable_load_more_when_repeat_all">Nonaktifkan muat otomatis dalam mode ulangi semua</string>
     <string name="disable_load_more_when_repeat_all_desc">Jangan memuat lebih banyak lagu atau konten serupa secara otomatis saat ulangi semua diaktifkan</string>
@@ -294,12 +291,6 @@
     <string name="ai_translation_transcribed">Transkripsi</string>
     <string name="ai_error_translation_failed">Terjemahan gagal</string>
     <string name="play_all">Putar semua</string>
-    <string name="crossfade">Transisi silang</string>
-    <string name="crossfade_desc">Memudar keluar lagu saat ini seiring lagu berikutnya memudar masuk</string>
-    <string name="crossfade_duration">Durasi crossfade</string>
-    <string name="crossfade_gapless">Nonaktifkan untuk album tanpa jeda</string>
-    <string name="crossfade_gapless_desc">Lewati crossfade untuk album yang dirancang untuk diputar tanpa jeda</string>
-    <string name="audio_offload_disabled_by_crossfade">Dinonaktifkan karena crossfade aktif</string>
     <string name="hide_youtube_shorts">Sembunyikan YouTube Shorts</string>
     <string name="ai_translation_literal_desc">Menerjemahkan makna ke dalam bahasa target</string>
     <string name="ai_translation_transcribed_desc">Mengonversi pengucapan ke dalam aksara target</string>
@@ -764,7 +755,7 @@
     <string name="show_home_search_bar">Tampilkan bilah pencarian di Beranda</string>
     <string name="show_home_search_bar_desc">Anda tetap bisa mencari dari tab Cari</string>
     <string name="lyrics_sources_group">Sumber &amp; terjemahan</string>
-    <string name="hint_player">Transisi silang, waktu tidur, antrean</string>
+    <string name="hint_player">Waktu tidur, antrean</string>
     <string name="hint_content">Wilayah, eksplisit, video musik</string>
     <string name="hint_lyrics">Sumber lirik dan terjemahan otomatis</string>
     <string name="hint_android_auto">Tata letak di mobil</string>

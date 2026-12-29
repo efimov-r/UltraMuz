@@ -82,12 +82,6 @@
     <string name="views">Zhlédnutí</string>
     <string name="likes">Líbí se</string>
     <string name="dislikes">Nelíbí se</string>
-    <plurals name="seconds">
-        <item quantity="one">1 sekunda</item>
-        <item quantity="few">%d sekundy</item>
-        <item quantity="many">%d sekund</item>
-        <item quantity="other">%d sekund</item>
-    </plurals>
     <string name="import_csv">Importovat playlist CSV</string>
     <string name="import_online">Importovat playlist M3U</string>
     <string name="playlist_add_local_to_synced_note">UPOZORNĚNÍ: Přidávání místních skladeb do synchronizovaných nebo vzdálených playlistů není podporováno. Jakákoli jiná kombinace je platná</string>
@@ -325,12 +319,6 @@
     <string name="continue_action">Pokračovat</string>
     <string name="ai_base_url">Základní URL</string>
     <string name="play_all">Přehrát vše</string>
-    <string name="crossfade">Prolnutí</string>
-    <string name="crossfade_desc">Postupně zeslabí aktuální skladbu, zatímco další se postupně zesílí</string>
-    <string name="crossfade_duration">Trvání prolnutí</string>
-    <string name="crossfade_gapless">Zakázat pro alba bez mezer</string>
-    <string name="crossfade_gapless_desc">Přeskočit křížové prolnutí u alb navržených pro přehrávání bez mezer</string>
-    <string name="audio_offload_disabled_by_crossfade">Zakázáno z důvodu aktivního prolínání</string>
     <string name="hide_youtube_shorts">Skrýt YouTube Shorts</string>
     <string name="prevent_duplicate_tracks_in_queue">Zabránit duplikovaným skladbám ve frontě</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Při přidávání skladby, která se již ve frontě nachází, bude přesunuta z její předchozí pozice namísto jejího opětovného přidání</string>
@@ -853,7 +841,7 @@
     <string name="show_home_search_bar">Zobrazit vyhledávací lištu na Domů</string>
     <string name="show_home_search_bar_desc">Hledat můžete i nadále na kartě Vyhledávání</string>
     <string name="lyrics_sources_group">Zdroje a překlad</string>
-    <string name="hint_player">Prolínání, časovač spánku, fronta</string>
+    <string name="hint_player">Časovač spánku, fronta</string>
     <string name="hint_content">Oblast, explicitní obsah, hudební videa</string>
     <string name="hint_lyrics">Zdroje textů a automatický překlad</string>
     <string name="hint_android_auto">Rozvržení do auta</string>

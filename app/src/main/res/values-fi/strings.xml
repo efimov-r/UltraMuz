@@ -150,7 +150,6 @@
     <string name="player">Soitin</string>
     <string name="auto_load_more">Automaattisesti lataa lisää kappaleita</string>
     <string name="auto_load_more_desc">Automaattisesti lisää enemmän kappaleita, kun jonon loppu saavutetaan, jos mahdollista</string>
-    <string name="auto_skip_next_on_error">Automaattisesti ohita seuraavaan kappaleeseen, kun tapahtuu virhe</string>
     <string name="listen_history">Kuunteluhistoria</string>
     <string name="skip_duplicates">Ohita kaksoiskappaleet</string>
     <string name="disable_screenshot">Poista kuvakaappaukset käytöstä</string>
@@ -170,7 +169,6 @@
     <string name="squiggly">Koukeroinen</string>
     <string name="grid_cell_size">Ruudukon solun koko</string>
     <string name="persistent_queue_desc">Palauta viimeinen jonosi, kun sovellus käynnistyy</string>
-    <string name="auto_skip_next_on_error_desc">Varmista jatkuva toistokokemus</string>
     <string name="stop_music_on_task_clear">Pysäytä musiikki, kun sovellus suljetaan</string>
     <string name="search_history">Hakuhistoria</string>
     <string name="disable_screenshot_desc">Kun tämä asetus on päällä, kuvakaappaukset ja sovelluksen näkyminen äskeisissä sovelluksissa poistetaan käytöstä.</string>

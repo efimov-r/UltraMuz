@@ -454,8 +454,6 @@
     <string name="switch_to_list_view">Mudar para visualização em lista</string>
     <string name="switch_to_grid_view">Mudar para visualização em grade</string>
     <string name="more_options">Mais opções</string>
-    <string name="autoplay">Reprodução Automática</string>
-    <string name="autoplay_desc">Reproduzir automaticamente a próxima música quando a atual terminar</string>
     <string name="system_equalizer_desc">Abrir o Equalizador nativo do Android</string>
     <string name="eq_wizard">Asistente do AutoEQ</string>
     <string name="eq_download_db">Baixar banco de dados do AutoEQ (17 MB)</string>

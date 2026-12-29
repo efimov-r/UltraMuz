@@ -199,8 +199,6 @@
     <string name="equalizer">Ekvalizator</string>
     <string name="clear_song_cache">Obriši keš pjesama</string>
     <string name="persistent_queue">Uporan red</string>
-    <string name="auto_skip_next_on_error">Automatski preskoči do sljedeće pjesme kada dođe do greške</string>
-    <string name="auto_skip_next_on_error_desc">Obezbjedite svoje neprekidno iskustvo reprodukcije</string>
     <string name="stop_music_on_task_clear">Zaustavite muziku kada se procesi obrišu</string>
     <string name="clear_all_downloads">Obrišite sva preuzimanja</string>
     <string name="max_image_cache_size">Maksimalna veličina keša slika</string>

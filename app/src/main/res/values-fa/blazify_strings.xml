@@ -613,8 +613,6 @@
     <string name="time_transfer_listen_time_label">زمان گوش دادن:</string>
     <string name="time_transfer_convert">تبدیل</string>
     <string name="song_dropdown_more_results">برای محدود کردن نتایج به تایپ ادامه دهید (%d مورد دیگر)</string>
-    <string name="autoplay">پخش خودکار</string>
-    <string name="autoplay_desc">وقتی آهنگ فعلی تمام شد، آهنگ بعدی خودکار پخش شود</string>
     <string name="back">بازگشت</string>
     <string name="clear_search">پاک کردن جستجو</string>
     <string name="switch_to_list_view">نمای فهرستی</string>

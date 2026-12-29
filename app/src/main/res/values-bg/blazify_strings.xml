@@ -613,8 +613,6 @@
     <string name="time_transfer_listen_time_label">Време на слушане:</string>
     <string name="time_transfer_convert">Прехвърли</string>
     <string name="song_dropdown_more_results">Продължете да пишете, за да стесните резултатите (още %d)</string>
-    <string name="autoplay">Автоматично пускане</string>
-    <string name="autoplay_desc">Автоматично пуска следващата песен, когато текущата свърши</string>
     <string name="back">Назад</string>
     <string name="clear_search">Изчисти търсенето</string>
     <string name="switch_to_list_view">Изглед списък</string>

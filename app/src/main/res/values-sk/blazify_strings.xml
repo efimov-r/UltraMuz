@@ -621,8 +621,6 @@
     <string name="time_transfer_listen_time_label">Čas počúvania:</string>
     <string name="time_transfer_convert">Previesť</string>
     <string name="song_dropdown_more_results">Píšte ďalej na zúženie výsledkov (ďalšie: %d)</string>
-    <string name="autoplay">Automatické prehrávanie</string>
-    <string name="autoplay_desc">Po skončení aktuálnej skladby automaticky prehrať ďalšiu</string>
     <string name="back">Späť</string>
     <string name="clear_search">Vymazať vyhľadávanie</string>
     <string name="switch_to_list_view">Prepnúť na zobrazenie zoznamu</string>

@@ -624,8 +624,6 @@
     <string name="time_transfer_listen_time_label">זמן האזנה:</string>
     <string name="time_transfer_convert">המר</string>
     <string name="song_dropdown_more_results">המשך להקליד כדי לצמצם את התוצאות (עוד %d)</string>
-    <string name="autoplay">ניגון אוטומטי</string>
-    <string name="autoplay_desc">נגן אוטומטית את השיר הבא כשהנוכחי מסתיים</string>
     <string name="back">חזרה</string>
     <string name="clear_search">נקה חיפוש</string>
     <string name="switch_to_list_view">עבור לתצוגת רשימה</string>

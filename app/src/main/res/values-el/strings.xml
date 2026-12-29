@@ -175,8 +175,6 @@
     <string name="persistent_queue_desc">Επαναγορά τελευταίας ουράς κατά την εκκίνηση εφαρμογής</string>
     <string name="skip_silence">Παράλειψη σιωπής</string>
     <string name="audio_normalization">Κανονικοποίηση ήχου</string>
-    <string name="auto_skip_next_on_error">Αυτόματη μετάβαση στο επόμενο τραγούδι όταν προκύψει σφάλμα</string>
-    <string name="auto_skip_next_on_error_desc">Εξασφάλιση της συνεχούς εμπειρίας αναπαραγωγής σας</string>
     <string name="stop_music_on_task_clear">Διακοπή μουσικής στην εργασία εκκαθάριση</string>
     <string name="equalizer">Ισοσταθμιστής</string>
     <string name="storage">Αποθήκευση</string>

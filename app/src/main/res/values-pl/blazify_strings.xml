@@ -463,8 +463,6 @@
     <string name="wizard_no_models">Nie znaleziono modelu</string>
     <string name="pin">Przypnij</string>
     <string name="unpin">Odepnij</string>
-    <string name="autoplay">Autoodtwarzanie</string>
-    <string name="autoplay_desc">Automatycznie odtwarzaj następny utwór, gdy poprzedni się skończy</string>
     <string name="back">Wróć</string>
     <string name="switch_to_list_view">Przełącz na widok listy</string>
     <string name="switch_to_grid_view">Przełącz na widok siatki</string>

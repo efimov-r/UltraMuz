@@ -624,8 +624,6 @@
     <string name="time_transfer_listen_time_label">Temps d\'escolta:</string>
     <string name="time_transfer_convert">Converteix</string>
     <string name="song_dropdown_more_results">Continua escrivint per filtrar els resultats (%d més)</string>
-    <string name="autoplay">Reproducció automàtica</string>
-    <string name="autoplay_desc">Reprodueix automàticament la cançó següent quan s\'acaba l\'actual</string>
     <string name="back">Enrere</string>
     <string name="clear_search">Esborra la cerca</string>
     <string name="switch_to_list_view">Canvia a la vista de llista</string>

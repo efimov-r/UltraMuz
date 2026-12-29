@@ -111,8 +111,6 @@ import com.blazify.music.constants.AndroidAutoTargetPlaylistKey
 import com.blazify.music.constants.AudioNormalizationKey
 import com.blazify.music.constants.AutoDownloadOnLikeKey
 import com.blazify.music.constants.AutoLoadMoreKey
-import com.blazify.music.constants.AutoSkipNextOnErrorKey
-import com.blazify.music.constants.AutoplayKey
 import com.blazify.music.constants.DisableLoadMoreWhenRepeatAllKey
 import com.blazify.music.constants.EnableSongCacheKey
 import com.blazify.music.constants.MaxSongCacheSizeKey
@@ -482,8 +480,6 @@ class MusicService :
     // Cached preferences to avoid runBlocking DataStore reads in hot paths
     @Volatile
     private var cachedPersistentQueue = true
-    @Volatile
-    private var cachedAutoplay = true
     @Volatile
     private var cachedDisableLoadMoreWhenRepeatAll = false
     @Volatile
@@ -1001,9 +997,6 @@ class MusicService :
         // Observe and cache common preferences to avoid runBlocking reads in playback callbacks
         scope.launch {
             dataStore.data.map { it[PersistentQueueKey] ?: true }.distinctUntilChanged().collect { cachedPersistentQueue = it }
-        }
-        scope.launch {
-            dataStore.data.map { it[AutoplayKey] ?: true }.distinctUntilChanged().collect { cachedAutoplay = it }
         }
         scope.launch {
             dataStore.data.map { it[DisableLoadMoreWhenRepeatAllKey] ?: false }.distinctUntilChanged().collect { cachedDisableLoadMoreWhenRepeatAll = it }
@@ -3178,7 +3171,7 @@ class MusicService :
                 return
             }
 
-            if (cachedAutoplay && player.hasNextMediaItem()) {
+            if (player.hasNextMediaItem()) {
                 player.seekToNextMediaItem()
                 player.prepare()
                 player.play()
@@ -3712,13 +3705,9 @@ class MusicService :
             return
         }
 
-        if (dataStore.get(AutoSkipNextOnErrorKey, false)) {
-            Timber.tag(TAG).d("Auto-skipping to next track due to unrecoverable error")
-            skipOnError()
-        } else {
-            Timber.tag(TAG).d("Stopping playback due to unrecoverable error")
-            stopOnError()
-        }
+        // What is left (a decoder that fails, a format the phone cannot read) fails the same way
+        // on every try, so the song is not tried again.
+        handleFinalFailure()
     }
 
     /**
@@ -4021,14 +4010,11 @@ class MusicService :
     }
 
     /**
-     * Handles final failure when all recovery attempts have been exhausted.
+     * Handles final failure when all recovery attempts have been exhausted: goes on to the next
+     * song, or stops when there is none. [skipOnError] stops too after several failures in a row.
      */
     private fun handleFinalFailure() {
-        val autoSkipOnError = dataStore.get(AutoSkipNextOnErrorKey, false)
-        val autoplay = dataStore.get(AutoplayKey, true)
-        val canAdvance = player.hasNextMediaItem()
-
-        if (autoSkipOnError || (autoplay && canAdvance)) {
+        if (player.hasNextMediaItem()) {
             Timber.tag(TAG).d("All recovery attempts exhausted, auto-skipping to next track")
             skipOnError()
         } else {

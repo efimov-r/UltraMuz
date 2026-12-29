@@ -207,8 +207,6 @@
     <string name="persistent_queue_desc">هنگام باز شدن برنامه، آخرین صف بازگردانی شود</string>
     <string name="auto_load_more">بارگیری خودکار آهنگ‌های بیشتر</string>
     <string name="auto_load_more_desc">در صورت امکان، وقتی به انتهای صف رسید آهنگ‌های بیشتری خودکار اضافه شود</string>
-    <string name="auto_skip_next_on_error">رفتن خودکار به آهنگ بعدی هنگام خطا</string>
-    <string name="auto_skip_next_on_error_desc">پخش شما بدون وقفه ادامه یابد</string>
     <string name="stop_music_on_task_clear">توقف موسیقی با بستن برنامه</string>
     <string name="listen_history">تاریخچه شنیدن</string>
     <string name="search_history">تاریخچه جستجو</string>

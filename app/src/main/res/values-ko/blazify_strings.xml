@@ -567,8 +567,6 @@
     <string name="pin">고정</string>
     <string name="unpin">고정 해제</string>
     <string name="restore_database_incompatible">백업을 복원할 수 없습니다. 데이터베이스 버전이 호환되지 않습니다. 현재 데이터는 그대로 보존되었습니다.</string>
-    <string name="autoplay">자동 재생</string>
-    <string name="autoplay_desc">현재 곡이 끝나면 다음 곡을 자동으로 재생합니다</string>
     <string name="loudness_level">음량 수준</string>
     <string name="loudness_level_aggressive">강하게(-7dB)</string>
     <string name="loudness_level_loud">크게(-11dB)</string>

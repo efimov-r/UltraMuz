@@ -627,8 +627,6 @@
     <string name="time_transfer_listen_time_label">Час прослуховування:</string>
     <string name="time_transfer_convert">Перенести</string>
     <string name="song_dropdown_more_results">Продовжуйте вводити, щоб звузити результати (ще %d)</string>
-    <string name="autoplay">Автовідтворення</string>
-    <string name="autoplay_desc">Автоматично вмикати наступну пісню, коли поточна закінчиться</string>
     <string name="back">Назад</string>
     <string name="clear_search">Очистити пошук</string>
     <string name="switch_to_list_view">Перейти до вигляду списком</string>

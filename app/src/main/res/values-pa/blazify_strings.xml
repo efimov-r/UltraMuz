@@ -604,8 +604,6 @@
     <string name="time_transfer_listen_time_label">ਸੁਣਨ ਦਾ ਸਮਾਂ:</string>
     <string name="time_transfer_convert">ਬਦਲੋ</string>
     <string name="song_dropdown_more_results">ਨਤੀਜੇ ਘਟਾਉਣ ਲਈ ਲਿਖਦੇ ਰਹੋ (%d ਹੋਰ)</string>
-    <string name="autoplay">ਆਟੋਪਲੇ</string>
-    <string name="autoplay_desc">ਮੌਜੂਦਾ ਗੀਤ ਖ਼ਤਮ ਹੋਣ ’ਤੇ ਅਗਲਾ ਗੀਤ ਆਪਣੇ-ਆਪ ਚਲਾਓ</string>
     <string name="back">ਪਿੱਛੇ</string>
     <string name="clear_search">ਖੋਜ ਸਾਫ਼ ਕਰੋ</string>
     <string name="switch_to_list_view">ਸੂਚੀ ਦ੍ਰਿਸ਼ ’ਤੇ ਜਾਓ</string>

@@ -204,8 +204,6 @@
     <string name="persistent_queue_desc">Utoljára használt lista visszaállítása app indításnál</string>
     <string name="auto_load_more">Automatikusan betölt még dalokat</string>
     <string name="auto_load_more_desc">Ha lehetséges, automatikusan hozzáad dalokat a listához, amint a végéhez ért</string>
-    <string name="auto_skip_next_on_error">Hiba esetén átlép a következő dalra</string>
-    <string name="auto_skip_next_on_error_desc">Biztosítva a folyamatos zene hallgatást</string>
     <string name="stop_music_on_task_clear">Zene megállítása a feladat ürítéskor</string>
     <string name="listen_history">Hallgatás előzmény</string>
     <string name="search_history">Keresési előzmények</string>

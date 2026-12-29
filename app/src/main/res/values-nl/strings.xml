@@ -206,8 +206,6 @@
     <string name="queue">Wachtrij</string>
     <string name="persistent_queue_desc">Herstel je laatste wachtrij wanneer de app start</string>
     <string name="auto_load_more">Automatisch meer nummers laden</string>
-    <string name="auto_skip_next_on_error">Automatisch overspringen naar het volgende nummer bij een fout</string>
-    <string name="auto_skip_next_on_error_desc">Zorg voor een continue afspeelervaring</string>
     <string name="listen_history">Luistergeschiedenis</string>
     <string name="search_history">Zoekgeschiedenis</string>
     <string name="disable_screenshot">Schermafbeelding uitschakelen</string>

@@ -118,7 +118,6 @@
     <string name="auto_load_more">Last inn flere sanger automatisk</string>
     <string name="auto_load_more_desc">Legg til flere sanger automatisk når køens slutt er nådd, om mulig</string>
     <string name="skip_silence">Hopp over stillhet</string>
-    <string name="auto_skip_next_on_error_desc">Sørger for at avspillingen er fortløpende</string>
     <string name="stop_music_on_task_clear">Stopp musikk når programmet dras bort</string>
     <string name="equalizer">Tonekontroll</string>
     <string name="image_cache">Bildehurtiglager</string>
@@ -190,7 +189,6 @@
     <string name="squiggly">Snirklete</string>
     <string name="big">Stor</string>
     <string name="content_country">Forvalginnholdsland</string>
-    <string name="auto_skip_next_on_error">Hopp til neste sang automatisk når en feil oppstår</string>
     <string name="audio_normalization">Lydnormalisering</string>
     <string name="song_cache">Sanghurtiglagring</string>
     <string name="storage">Lagring</string>

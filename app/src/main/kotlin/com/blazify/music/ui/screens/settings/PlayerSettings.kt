@@ -49,8 +49,6 @@ import com.blazify.music.constants.AutoDownloadOnLikeKey
 import com.blazify.music.constants.DownloadOnWifiOnlyKey
 import com.blazify.music.constants.AutoLoadMoreKey
 import com.blazify.music.constants.AutoRadioQueueKey
-import com.blazify.music.constants.AutoSkipNextOnErrorKey
-import com.blazify.music.constants.AutoplayKey
 import com.blazify.music.constants.DisableLoadMoreWhenRepeatAllKey
 import com.blazify.music.constants.HistoryDuration
 import com.blazify.music.constants.KeepScreenOn
@@ -166,14 +164,6 @@ fun PlayerSettings(
     val (downloadOnWifiOnly, onDownloadOnWifiOnlyChange) = rememberPreference(DownloadOnWifiOnlyKey, defaultValue = false)
     val (similarContentEnabled, similarContentEnabledChange) = rememberPreference(
         key = SimilarContent,
-        defaultValue = true
-    )
-    val (autoSkipNextOnError, onAutoSkipNextOnErrorChange) = rememberPreference(
-        AutoSkipNextOnErrorKey,
-        defaultValue = false
-    )
-    val (autoplay, onAutoplayChange) = rememberPreference(
-        AutoplayKey,
         defaultValue = true
     )
     val (persistentShuffleAcrossQueues, onPersistentShuffleAcrossQueuesChange) = rememberPreference(
@@ -547,27 +537,6 @@ fun PlayerSettings(
                     onClick = { onAutoRadioQueueChange(!autoRadioQueue) }
                 ),
                 Material3SettingsItem(
-                    icon = painterResource(R.drawable.skip_next),
-                    title = { Text(stringResource(R.string.autoplay)) },
-                    description = { Text(stringResource(R.string.autoplay_desc)) },
-                    trailingContent = {
-                        Switch(
-                            checked = autoplay,
-                            onCheckedChange = onAutoplayChange,
-                            thumbContent = {
-                                Icon(
-                                    painter = painterResource(
-                                        id = if (autoplay) R.drawable.check else R.drawable.close
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(SwitchDefaults.IconSize)
-                                )
-                            }
-                        )
-                    },
-                    onClick = { onAutoplayChange(!autoplay) }
-                ),
-                Material3SettingsItem(
                     icon = painterResource(R.drawable.repeat),
                     title = { Text(stringResource(R.string.disable_load_more_when_repeat_all)) },
                     description = { Text(stringResource(R.string.disable_load_more_when_repeat_all_desc)) },
@@ -734,27 +703,6 @@ fun PlayerSettings(
                         )
                     },
                     onClick = { onPreventDuplicateTracksInQueueChange(!preventDuplicateTracksInQueue) }
-                ),
-                Material3SettingsItem(
-                    icon = painterResource(R.drawable.skip_next),
-                    title = { Text(stringResource(R.string.auto_skip_next_on_error)) },
-                    description = { Text(stringResource(R.string.auto_skip_next_on_error_desc)) },
-                    trailingContent = {
-                        Switch(
-                            checked = autoSkipNextOnError,
-                            onCheckedChange = onAutoSkipNextOnErrorChange,
-                            thumbContent = {
-                                Icon(
-                                    painter = painterResource(
-                                        id = if (autoSkipNextOnError) R.drawable.check else R.drawable.close
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(SwitchDefaults.IconSize)
-                                )
-                            }
-                        )
-                    },
-                    onClick = { onAutoSkipNextOnErrorChange(!autoSkipNextOnError) }
                 )
             )
         )

@@ -451,8 +451,6 @@
     <string name="enable_paxsenix_desc">Paxsenix API\'den yüksek kaliteli senkronize şarkı sözleri</string>
     <string name="enable_paxsenix">Paxsenix\'i Etkinleştir</string>
     <string name="parsed_from_link">Bağlantıdan ayrıştırıldı</string>
-    <string name="autoplay">Oto oynatma</string>
-    <string name="autoplay_desc">Mevcut şarkı bittiğinde sonraki şarkıyı otomatik olarak çal</string>
     <string name="system_equalizer_desc">Android\'in içinde gelen ekolayzeri aç</string>
     <string name="eq_wizard">OtoEQ aracı</string>
     <string name="eq_download_db">OtoEQ veritabanını indir (17 MB)</string>

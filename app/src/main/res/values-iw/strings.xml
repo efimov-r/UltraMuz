@@ -187,8 +187,6 @@
     <string name="auto_load_more_desc">הוסף אוטומטית שירים נוספים כאשר מגיעים לסוף התור, אם אפשר</string>
     <string name="skip_silence">דילוג על שקט</string>
     <string name="audio_normalization">נרמול שמע</string>
-    <string name="auto_skip_next_on_error">דילוג אוטומטי לשיר הבא כאשר מתרחשת שגיאה</string>
-    <string name="auto_skip_next_on_error_desc">הבטיחו את חוויית ההשמעה הרציפה שלכם</string>
     <string name="stop_music_on_task_clear">עצירת מוזיקה בעת ניקוי המשימה</string>
     <string name="equalizer">אקלוייזר</string>
     <string name="storage">אחסון</string>

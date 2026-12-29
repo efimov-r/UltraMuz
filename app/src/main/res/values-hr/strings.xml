@@ -137,8 +137,6 @@
     <string name="persistent_queue">Trajni red</string>
     <string name="auto_load_more">Automatski učitaj više pjesama</string>
     <string name="auto_load_more_desc">Automatski dodaj više pjesama kada se dosegne kraj reda, ako je moguće</string>
-    <string name="auto_skip_next_on_error">Automatski preskoči do sljedeće pjesme kada dođe do greške</string>
-    <string name="auto_skip_next_on_error_desc">Osigurajte vaše kontinuirano iskustvo reprodukcije</string>
     <string name="stop_music_on_task_clear">Zaustavi glazbu nakon brisanja zadatka</string>
     <string name="song_cache">Predmemorija pjesama</string>
     <string name="unlimited">Neograničeno</string>

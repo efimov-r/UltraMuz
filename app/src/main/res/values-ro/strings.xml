@@ -184,8 +184,6 @@
     <string name="auto_load_more_desc">Adaugă în mod automat mai multe melodii când ajungi la finalul cozii, dacă este posibil</string>
     <string name="skip_silence">Omite liniștea</string>
     <string name="audio_normalization">Normalizare audio</string>
-    <string name="auto_skip_next_on_error">Sari automat la următoarea melodie atunci când apare o eroare</string>
-    <string name="auto_skip_next_on_error_desc">Asigură-ți experiența continuă de redare</string>
     <string name="stop_music_on_task_clear">Oprește muzica la terminarea sarcinii</string>
     <string name="equalizer">Egalizator</string>
     <string name="storage">Stocare</string>

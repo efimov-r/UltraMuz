@@ -183,8 +183,6 @@
     <string name="auto_load_more_desc">कतार खत्म होने पर, हो सके तो अपने आप और गाने जोड़ें</string>
     <string name="skip_silence">चुप्पी छोड़ें</string>
     <string name="audio_normalization">ऑडियो नॉर्मलाइज़ेशन</string>
-    <string name="auto_skip_next_on_error">गड़बड़ी होने पर अपने आप अगले गाने पर जाएँ</string>
-    <string name="auto_skip_next_on_error_desc">संगीत बिना रुके चलता रहे</string>
     <string name="stop_music_on_task_clear">ऐप हटाने पर संगीत रोकें</string>
     <string name="equalizer">इक्वलाइज़र</string>
     <string name="storage">स्टोरेज</string>

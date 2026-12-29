@@ -150,8 +150,6 @@
     <string name="auto_load_more_desc">Аутоматски додај још песама када се стигне до краја реда, ако је могуће</string>
     <string name="skip_silence">Прескочи тишину</string>
     <string name="audio_normalization">Нормализација звука</string>
-    <string name="auto_skip_next_on_error">Аутоматски пређи на следећу песму при грешци</string>
-    <string name="auto_skip_next_on_error_desc">Обезбеди непрекидно слушање</string>
     <string name="stop_music_on_task_clear">Заустави музику при затварању апликације</string>
     <string name="equalizer">Еквилајзер</string>
     <string name="storage">Складиште</string>

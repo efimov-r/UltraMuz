@@ -150,8 +150,6 @@
     <string name="auto_load_more_desc">Növbənin sonuna çatdıqda, mümkünsə, avtomatik daha çox mahnı əlavə et</string>
     <string name="skip_silence">Səssizliyi ötür</string>
     <string name="audio_normalization">Səsin normallaşdırılması</string>
-    <string name="auto_skip_next_on_error">Xəta baş verəndə avtomatik növbəti mahnıya keç</string>
-    <string name="auto_skip_next_on_error_desc">Fasiləsiz dinləmə təcrübəsini təmin edin</string>
     <string name="stop_music_on_task_clear">Tapşırıq təmizlənəndə musiqini dayandır</string>
     <string name="equalizer">Ekvalayzer</string>
     <string name="storage">Yaddaş</string>

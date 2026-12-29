@@ -198,13 +198,11 @@
     <string name="auto_load_more">Tự động tải thêm bài hát</string>
     <string name="stop_music_on_task_clear">Dừng nhạc khi đóng ứng dụng</string>
     <string name="disable_screenshot">Vô hiệu ảnh chụp màn hình</string>
-    <string name="auto_skip_next_on_error">Tự động chuyển sang bài hát tiếp theo khi xảy ra lỗi</string>
     <string name="similar_to">Tương tự</string>
     <string name="auto_load_more_desc">Tự động thêm nhiều bài hát hơn khi hàng đợi kết thúc, nếu có thể</string>
     <string name="remove_from_queue">Xóa khỏi hàng đợi</string>
     <string name="listen_history">Lịch sử nghe</string>
     <string name="theme">Chủ đề</string>
-    <string name="auto_skip_next_on_error_desc">Đảm bảo trải nghiệm phát lại liên tục của bạn</string>
     <string name="search_history">Lịch sử tìm kiếm</string>
     <string name="disable_screenshot_desc">Khi tùy chọn này được bật, ảnh chụp màn hình và chế độ xem ứng dụng trong mục Gần đây sẽ bị vô hiệu hóa.</string>
     <string name="pause">Tạm dừng</string>

@@ -463,8 +463,6 @@
     <string name="android_auto_target_playlist">Destinación de agregado rapido</string>
     <string name="android_auto_target_playlist_auto">No establecido</string>
     <string name="android_auto_target_playlist_not_set">Ninguna lista de reproducción seleccionada. Elige una en los ajustes de Android Auto</string>
-    <string name="autoplay">Reproducción automatica</string>
-    <string name="autoplay_desc">Reproducir la siguiente canción de forma automática cuando la actual termine</string>
     <string name="back">Atrás</string>
     <string name="clear_search">Limpiar búsqueda</string>
     <string name="switch_to_list_view">Cambiar a vista de lista</string>

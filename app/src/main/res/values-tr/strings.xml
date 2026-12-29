@@ -191,7 +191,6 @@
     <string name="player_slider_style">Oynatıcı kaydırma biçimi</string>
     <string name="queue">Sıra</string>
     <string name="persistent_queue_desc">Uygulama başladığında son şarkı sırasını geri getirir</string>
-    <string name="auto_skip_next_on_error">Hata oluştuğunda sonraki şarkıya otomatik atla</string>
     <string name="listen_history">Dinleme geçmişi</string>
     <string name="forgotten_favorites">Unutulan favoriler</string>
     <string name="keep_listening">Dinlemeye devam edin</string>
@@ -210,7 +209,6 @@
     <string name="misc">Çeşitli</string>
     <string name="grid_cell_size">Izgara boyutu</string>
     <string name="small">Küçük</string>
-    <string name="auto_skip_next_on_error_desc">Kesintisiz dinleme deneyimi sağlar</string>
     <string name="stop_music_on_task_clear">Arka plandan temizlendiğinde çalmayı durdur</string>
     <string name="search_history">Arama geçmişi</string>
     <string name="hide_explicit">Uygunsuz içeriği gizle</string>

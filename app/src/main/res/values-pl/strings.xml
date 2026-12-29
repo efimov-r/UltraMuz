@@ -190,14 +190,12 @@
     <string name="backup_create_failed">Nie udało się stworzyć kopii zapasowej</string>
     <string name="restore_failed">Nie udało się przywrócić kopii zapasowej</string>
     <string name="about">O aplikacji</string>
-    <string name="auto_skip_next_on_error_desc">Zapewnij ciągłość odtwarzania</string>
     <string name="big">Duży</string>
     <string name="theme">Motyw</string>
     <string name="queue">Kolejka</string>
     <string name="persistent_queue_desc">Przywróć ostatnią kolejkę podczas uruchomienia aplikacji</string>
     <string name="auto_load_more">Automatycznie załaduj więcej utworów</string>
     <string name="auto_load_more_desc">Automatycznie dodaj więcej utworów, kiedy kolejka się skończy, o ile to możliwe</string>
-    <string name="auto_skip_next_on_error">Automatycznie pomiń do następnego utworu, gdy wystąpi błąd</string>
     <string name="stop_music_on_task_clear">Zatrzymaj muzykę po wykonaniu zadania</string>
     <string name="disable_screenshot_desc">Gdy ta opcja jest włączona, zrzuty ekranu i widok aplikacji na ekranie Ostatnie są wyłączone.</string>
     <string name="enable_lrclib">Pobieraj teksty utworów z LrcLib</string>

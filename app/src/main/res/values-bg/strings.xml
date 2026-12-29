@@ -164,7 +164,6 @@
     <string name="image_cache">Кеш на изображение</string>
     <string name="storage">Съхранение</string>
     <string name="search_history">История на търсене</string>
-    <string name="auto_skip_next_on_error">Автоматично премини към следваща песен, когато възникне грешка</string>
     <string name="settings">Настройки</string>
     <string name="action_restore">Възстановяване</string>
     <string name="player">Плейър</string>
@@ -175,7 +174,6 @@
     <string name="theme">Тема</string>
     <string name="backup_restore">Архивиране и възстановяване</string>
     <string name="content">Съдържание</string>
-    <string name="auto_skip_next_on_error_desc">Осигурете си непрекъснато изживяване при възпроизвеждане</string>
     <string name="pause_listen_history">Пауза на историята на слушане</string>
     <string name="enable_kugou">Активирай доставчик на текстове KuGou</string>
     <string name="squiggly">Криволичещо</string>

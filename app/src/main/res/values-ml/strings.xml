@@ -125,8 +125,6 @@
     <string name="big">വലുത്</string>
     <string name="queue">ക്യൂ</string>
     <string name="auto_load_more">കൂടുതൽ പാട്ടുകൾ സ്വയമേവ ലോഡ് ചെയ്യുക</string>
-    <string name="auto_skip_next_on_error">പിശക് സംഭവിക്കുമ്പോൾ അടുത്ത പാട്ടിലേക്ക് യാന്ത്രികമായി പോകുക</string>
-    <string name="auto_skip_next_on_error_desc">തുടർച്ചയായ പ്ലേബാക്ക് അനുഭവം ഉറപ്പാക്കുക</string>
     <string name="stop_music_on_task_clear">ടാസ്‌ക് ക്ലിയറാകുമ്പോൾ സംഗീതം നിർത്തുക</string>
     <string name="disable_screenshot">സ്ക്രീൻഷോട്ട് പ്രവർത്തനരഹിതമാക്കുക</string>
     <string name="hide_explicit">അശ്ലീല ഉള്ളടക്കം മറയ്ക്കുക</string>

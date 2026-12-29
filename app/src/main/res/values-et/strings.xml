@@ -194,11 +194,9 @@
     <string name="persistent_queue_desc">Rakenduse uuesti käivitamisel taasta viimatikasutatud esitusjärjekord</string>
     <string name="queue">Esitusjärjekord</string>
     <string name="auto_load_more_desc">Esitusjärjekorra lõppedes, kui vähegi võimalik, siis laadi automaatselt täiendavaid lugusid</string>
-    <string name="auto_skip_next_on_error">Vea puhul hüppa automaatselt järgmise loo juurde</string>
     <string name="skip_silence">Jäta vaikus vahele</string>
     <string name="stop_music_on_task_clear">Tegumist eemaldamisel peata muusika esitamine</string>
     <string name="audio_normalization">Heli normaliseerimine</string>
-    <string name="auto_skip_next_on_error_desc">Taga jätkuv taasesitus</string>
     <string name="equalizer">Ekvalaiser</string>
     <string name="about">Rakenduse teave</string>
     <string name="small">Väike</string>

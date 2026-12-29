@@ -292,4 +292,10 @@ Last.fm и экран «Интеграции» удалены 2026-12-30 ([decis
 - Не возвращать ключи `ShowMostStatsPlaylistsKey`, `LastWeeklyMostPlaylistSyncKey` и `LastMonthlyMostPlaylistSyncKey`, `WEEKLY_MOST_PLAYLIST_ID` и `MONTHLY_MOST_PLAYLIST_ID` в `PlaylistEntity.kt`, строки `weekly_most_playlist_name`, `monthly_most_playlist_name` и `show_most_stats_playlists*`. `stats.xml` оставить удалённым; вернуть, если автор начал использовать иконку в другом месте.
 - После слияния искать `MostPlaylist`, `weekly_most` и `most_stats` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
+«Автовоспроизведение» и «Автопереход при ошибке» удалены 2026-12-30 ([decisions.md](decisions.md)):
+
+- В `MusicService.kt` не возвращать `cachedAutoplay` и чтение обоих ключей в `onPlayerError()` и `handleFinalFailure()`: у нас любая неудача кончается в `handleFinalFailure()`. Новые виды ошибок и повторные попытки автора брать.
+- Не возвращать `AutoplayKey` и `AutoSkipNextOnErrorKey` в `PreferenceKeys.kt`, два пункта в `PlayerSettings.kt`, строки `autoplay`, `autoplay_desc` и `auto_skip_next_on_error*`.
+- После слияния искать `AutoplayKey`, `cachedAutoplay` и `AutoSkipNext` по `app/src`: остаться должен только `baseline-prof.txt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

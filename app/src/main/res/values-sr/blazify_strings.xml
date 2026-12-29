@@ -604,8 +604,6 @@
     <string name="time_transfer_listen_time_label">Време слушања:</string>
     <string name="time_transfer_convert">Конвертуј</string>
     <string name="song_dropdown_more_results">Настави да куцаш да сузиш резултате (још %d)</string>
-    <string name="autoplay">Аутоматско пуштање</string>
-    <string name="autoplay_desc">Аутоматски пусти следећу песму када се тренутна заврши</string>
     <string name="back">Назад</string>
     <string name="clear_search">Обриши претрагу</string>
     <string name="switch_to_list_view">Пређи на приказ листе</string>

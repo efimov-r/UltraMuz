@@ -619,8 +619,6 @@
     <string name="time_transfer_listen_time_label">Luistertijd:</string>
     <string name="time_transfer_convert">Omzetten</string>
     <string name="song_dropdown_more_results">Typ verder om de resultaten te verfijnen (nog %d)</string>
-    <string name="autoplay">Automatisch afspelen</string>
-    <string name="autoplay_desc">Speel automatisch het volgende nummer af als het huidige is afgelopen</string>
     <string name="back">Terug</string>
     <string name="clear_search">Zoekopdracht wissen</string>
     <string name="switch_to_list_view">Naar lijstweergave</string>

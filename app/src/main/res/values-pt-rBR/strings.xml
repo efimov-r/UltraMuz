@@ -215,8 +215,6 @@
     <string name="queue">Fila</string>
     <string name="persistent_queue_desc">Restaurar sua última fila ao iniciar o app</string>
     <string name="auto_load_more">Carregar mais músicas automaticamente</string>
-    <string name="auto_skip_next_on_error">Pular automaticamente para a próxima música quando um erro ocorre</string>
-    <string name="auto_skip_next_on_error_desc">Garanta uma experiência de reprodução contínua</string>
     <string name="stop_music_on_task_clear">Parar música ao remover dos apps recentes</string>
     <string name="search_history">Histórico de pesquisa</string>
     <string name="disable_screenshot_desc">Quando esta opção está ativada, as capturas de tela e a visualização do app nos recentes são desativadas.</string>

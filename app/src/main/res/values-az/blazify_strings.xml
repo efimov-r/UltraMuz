@@ -613,8 +613,6 @@
     <string name="time_transfer_listen_time_label">Dinləmə vaxtı:</string>
     <string name="time_transfer_convert">Çevir</string>
     <string name="song_dropdown_more_results">Nəticələri daraltmaq üçün yazmağa davam edin (daha %d)</string>
-    <string name="autoplay">Avtomatik oxutma</string>
-    <string name="autoplay_desc">Cari mahnı bitdikdə növbətini avtomatik oxut</string>
     <string name="back">Geri</string>
     <string name="clear_search">Axtarışı təmizlə</string>
     <string name="switch_to_list_view">Siyahı görünüşünə keç</string>

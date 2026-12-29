@@ -150,8 +150,6 @@
     <string name="auto_load_more_desc">Engadir automaticamente máis cancións ao chegar ao final da cola, se é posible</string>
     <string name="skip_silence">Saltar o silencio</string>
     <string name="audio_normalization">Normalización do audio</string>
-    <string name="auto_skip_next_on_error">Saltar automaticamente á seguinte canción se hai un erro</string>
-    <string name="auto_skip_next_on_error_desc">Garante unha reprodución continua</string>
     <string name="stop_music_on_task_clear">Deter a música ao pechar a aplicación</string>
     <string name="equalizer">Ecualizador</string>
     <string name="storage">Almacenamento</string>

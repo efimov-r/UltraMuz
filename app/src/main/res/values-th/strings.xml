@@ -171,8 +171,6 @@
     <string name="auto_load_more_desc">เพิ่มเพลงอัตโนมัติเมื่อถึงท้ายคิว หากเป็นไปได้</string>
     <string name="skip_silence">ข้ามช่วงเงียบ</string>
     <string name="audio_normalization">ปรับระดับเสียงให้สม่ำเสมอ</string>
-    <string name="auto_skip_next_on_error">ข้ามไปเพลงถัดไปอัตโนมัติเมื่อเกิดข้อผิดพลาด</string>
-    <string name="auto_skip_next_on_error_desc">เพื่อให้การเล่นเพลงต่อเนื่องไม่สะดุด</string>
     <string name="stop_music_on_task_clear">หยุดเพลงเมื่อปิดแอปจากหน้าจอแอปล่าสุด</string>
     <string name="equalizer">อีควอไลเซอร์</string>
     <string name="storage">พื้นที่จัดเก็บ</string>

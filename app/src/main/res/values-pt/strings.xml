@@ -220,8 +220,6 @@
     <string name="auto_load_more_desc">Se possível, adicionar mais músicas automaticamente quando é atingido o fim da fila</string>
     <string name="clear_listen_history_confirm">Deseja limpar todo o histórico de reprodução?</string>
     <string name="search_history">Histórico de pesquisas</string>
-    <string name="auto_skip_next_on_error_desc">Garante um experiência contínua de reprodução</string>
-    <string name="auto_skip_next_on_error">Avançar automaticamente para a música seguinte se ocorrer algum erro</string>
     <string name="stop_music_on_task_clear">Parar ao limpar a tarefa</string>
     <string name="pause">Pausa</string>
     <string name="theme_mode">Modo do tema</string>

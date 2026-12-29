@@ -565,8 +565,6 @@
     <string name="time_transfer_listen_time_label">सुनने का समय: </string>
     <string name="time_transfer_convert">बदलें</string>
     <string name="song_dropdown_more_results">नतीजे कम करने के लिए लिखते रहें (%d और)</string>
-    <string name="autoplay">ऑटोप्ले</string>
-    <string name="autoplay_desc">मौजूदा गाना खत्म होने पर अगला गाना अपने आप चलाएँ</string>
     <string name="back">पीछे</string>
     <string name="clear_search">खोज साफ़ करें</string>
     <string name="switch_to_list_view">सूची व्यू पर जाएँ</string>

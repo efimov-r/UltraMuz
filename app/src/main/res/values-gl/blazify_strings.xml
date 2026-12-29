@@ -330,8 +330,6 @@
     <string name="time_transfer_listen_time_label">Tempo de reprodución:</string>
     <string name="time_transfer_convert">Converter</string>
     <string name="song_dropdown_more_results">Segue escribindo para filtrar os resultados (%d máis)</string>
-    <string name="autoplay">Reprodución automática</string>
-    <string name="autoplay_desc">Reproducir automaticamente a seguinte canción cando remate a actual</string>
     <string name="back">Voltar</string>
     <string name="clear_search">Limpar procura</string>
     <plurals name="n_time">

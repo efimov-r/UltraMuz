@@ -577,8 +577,6 @@
     <string name="time_transfer_listen_time_label">وقت الاستماع: </string>
     <string name="time_transfer_convert">تحويل</string>
     <string name="song_dropdown_more_results">تابع الكتابة لتضييق النتائج (%d أخرى)</string>
-    <string name="autoplay">تشغيل تلقائي</string>
-    <string name="autoplay_desc">تشغيل الأغنية التالية تلقائيًا عند انتهاء الحالية</string>
     <string name="back">رجوع</string>
     <string name="clear_search">مسح البحث</string>
     <string name="switch_to_list_view">التبديل إلى عرض القائمة</string>

@@ -448,8 +448,6 @@
     <string name="switch_to_list_view">切换到列表视图</string>
     <string name="switch_to_grid_view">切换到网格视图</string>
     <string name="more_options">更多选项</string>
-    <string name="autoplay">自动播放</string>
-    <string name="autoplay_desc">当前歌曲播放结束后，自动播放下一首歌曲</string>
     <string name="system_equalizer_desc">打开 Android 内置的均衡器</string>
     <string name="eq_wizard">AutoEQ 向导</string>
     <string name="eq_download_db">下载 AutoEQ 数据库（17 MB）</string>

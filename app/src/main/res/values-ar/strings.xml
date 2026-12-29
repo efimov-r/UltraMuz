@@ -172,8 +172,6 @@
     <string name="auto_load_more">تحميل تلقائي لمزيد من الأغاني</string>
     <string name="skip_silence">تخطي الصمت</string>
     <string name="audio_normalization">تسوية الصوت</string>
-    <string name="auto_skip_next_on_error">انتقل تلقائيًا إلى الأغنية التالية عند حدوث خطأ</string>
-    <string name="auto_skip_next_on_error_desc">أضمن تجربة التشغيل المستمر الخاصة بك</string>
     <string name="stop_music_on_task_clear">إيقاف الموسيقى عند إيقاف تطبيقات الخلفية</string>
     <string name="equalizer">موازن الصوت</string>
     <string name="unlimited">غير محدود</string>

@@ -451,7 +451,6 @@
     <string name="switch_to_list_view">Zur Listenansicht wechseln</string>
     <string name="switch_to_grid_view">Zur Rasteransicht wechseln</string>
     <string name="more_options">Weitere Optionen</string>
-    <string name="autoplay_desc">Spiele den nächsten Song automatisch ab, wenn der aktuelle endet</string>
     <string name="system_equalizer_desc">Öffnen Sie den integrierten Equalizer von Android</string>
     <string name="eq_wizard">AutoEQ-Assistent</string>
     <string name="eq_download_db">AutoEQ-Datenbank herunterladen (17 MB)</string>
@@ -466,7 +465,6 @@
     <string name="wizard_multiple_variants">Mehrere Varianten verfügbar</string>
     <string name="wizard_select_eq_profiles">Wählen Sie EQ-Profile für %s</string>
     <string name="wizard_save_profiles">Profile speichern</string>
-    <string name="autoplay">Automatische Wiedergabe</string>
     <string name="loudness_level">Lautstärkepegel</string>
     <string name="loudness_level_aggressive">Aggressiv (-7 dB)</string>
     <string name="loudness_level_loud">Laut (-11 dB)</string>

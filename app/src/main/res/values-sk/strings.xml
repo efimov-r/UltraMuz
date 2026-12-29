@@ -195,8 +195,6 @@
     <string name="auto_load_more_desc">Automaticky pridávať ďalšie skladby, keď sa dosiahne koniec fronty, ak je to možné</string>
     <string name="skip_silence">Preskočiť ticho</string>
     <string name="audio_normalization">Normalizácia zvuku</string>
-    <string name="auto_skip_next_on_error">Automaticky preskočiť na ďalšiu skladbu, keď nastane chyba</string>
-    <string name="auto_skip_next_on_error_desc">Zabezpečte plynulé prehrávanie</string>
     <string name="stop_music_on_task_clear">Zastaviť hudbu pri vymazaní úlohy</string>
     <string name="equalizer">Ekvalizér</string>
     <string name="storage">Úložisko</string>

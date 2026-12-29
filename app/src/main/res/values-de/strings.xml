@@ -185,7 +185,6 @@
     <string name="listen_history">Hörverlauf</string>
     <string name="remove_from_queue">Aus Warteschlange entfernen</string>
     <string name="duplicates">Duplikate</string>
-    <string name="auto_skip_next_on_error">Automatisch zum nächsten Song springen, wenn ein Fehler auftritt</string>
     <string name="library_artist_empty">Künstler aus der Bibliothek werden hier angezeigt</string>
     <string name="player">Player</string>
     <string name="preview">Vorschau</string>
@@ -193,7 +192,6 @@
     <string name="add_anyway">Trotzdem hinzufügen</string>
     <string name="player_slider_style">Stil des Player-Schiebereglers</string>
     <string name="duplicates_description_multiple">%d Songs sind bereits in deiner Playlist</string>
-    <string name="auto_skip_next_on_error_desc">Sorge für ein kontinuierliches Wiedergabeerlebnis</string>
     <string name="dismiss">Ablehnen</string>
     <string name="disable_screenshot">Screenshots deaktivieren</string>
     <string name="small">Klein</string>

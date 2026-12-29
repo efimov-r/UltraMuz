@@ -175,8 +175,6 @@
     <string name="auto_load_more_desc">Awtomatikong magdagdag ang higit pang mga kanta kapag naabot na ang dulo ng pila, kung maaari</string>
     <string name="skip_silence">Laktawan ang katahimikan</string>
     <string name="audio_normalization">Normalisasyon ng tunog</string>
-    <string name="auto_skip_next_on_error">Awtomatikong lumaktaw sa susunod na kanta kapag may naganap na pagkakamali</string>
-    <string name="auto_skip_next_on_error_desc">Tiyakin ang iyong tuluy-tuloy na karanasan sa pag-playback</string>
     <string name="stop_music_on_task_clear">Ihinto ang musika sa itinigil na gawain</string>
     <string name="equalizer">Pangbalanse</string>
     <string name="storage">Imbakan</string>

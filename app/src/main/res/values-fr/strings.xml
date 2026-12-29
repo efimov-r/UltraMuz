@@ -213,7 +213,6 @@
     <string name="misc">Divers</string>
     <string name="grid_cell_size">Taille des cellules de la grille</string>
     <string name="auto_load_more_desc">Ajouter automatiquement, si possible, des titres à la fin de la file d\'attente quand elle est atteinte</string>
-    <string name="auto_skip_next_on_error_desc">Permet d\'assurer une lecture continue</string>
     <string name="library_album_empty">Les albums de la bibliothèque s\'afficheront ici</string>
     <string name="remove_from_queue">Retirer de la file d\'attente</string>
     <string name="small">Petit</string>
@@ -222,7 +221,6 @@
     <string name="persistent_queue_desc">Restaurer la file d\'attente lorsque l\'application est relancée</string>
     <string name="queue">File d\'attente</string>
     <string name="auto_load_more">Charger automatiquement plus de titres</string>
-    <string name="auto_skip_next_on_error">Aller au titre suivant si une erreur apparaît</string>
     <string name="pause">Pause</string>
     <string name="theme_mode">Mode du thème</string>
     <string name="color_palette">Palette de couleurs</string>

@@ -621,8 +621,6 @@
     <string name="time_transfer_listen_time_label">Klausymo laikas:</string>
     <string name="time_transfer_convert">Konvertuoti</string>
     <string name="song_dropdown_more_results">Rašykite toliau, kad susiaurintumėte rezultatus (dar %d)</string>
-    <string name="autoplay">Automatinis grojimas</string>
-    <string name="autoplay_desc">Automatiškai groti kitą dainą, kai baigiasi dabartinė</string>
     <string name="back">Atgal</string>
     <string name="clear_search">Išvalyti paiešką</string>
     <string name="switch_to_list_view">Perjungti į sąrašo rodinį</string>

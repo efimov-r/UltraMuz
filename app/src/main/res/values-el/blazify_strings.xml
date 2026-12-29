@@ -619,8 +619,6 @@
     <string name="time_transfer_listen_time_label">Χρόνος ακρόασης: </string>
     <string name="time_transfer_convert">Μετατροπή</string>
     <string name="song_dropdown_more_results">Συνεχίστε να πληκτρολογείτε για να περιορίσετε τα αποτελέσματα (%d ακόμη)</string>
-    <string name="autoplay">Αυτόματη αναπαραγωγή</string>
-    <string name="autoplay_desc">Αυτόματη αναπαραγωγή του επόμενου τραγουδιού όταν τελειώσει το τρέχον</string>
     <string name="back">Πίσω</string>
     <string name="clear_search">Εκκαθάριση αναζήτησης</string>
     <string name="switch_to_list_view">Προβολή λίστας</string>

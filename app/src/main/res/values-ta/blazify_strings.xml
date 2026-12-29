@@ -609,8 +609,6 @@
     <string name="time_transfer_listen_time_label">கேட்ட நேரம்:</string>
     <string name="time_transfer_convert">மாற்று</string>
     <string name="song_dropdown_more_results">முடிவுகளைக் குறைக்கத் தொடர்ந்து தட்டச்சு செய்யவும் (இன்னும் %d)</string>
-    <string name="autoplay">தானியங்கு இயக்கம்</string>
-    <string name="autoplay_desc">தற்போதைய பாடல் முடிந்ததும் அடுத்த பாடலைத் தானாக இயக்கு</string>
     <string name="back">பின்செல்</string>
     <string name="clear_search">தேடலை அழி</string>
     <string name="switch_to_list_view">பட்டியல் காட்சிக்கு மாறு</string>

@@ -604,8 +604,6 @@
     <string name="time_transfer_listen_time_label">Kuunteluaika:</string>
     <string name="time_transfer_convert">Muunna</string>
     <string name="song_dropdown_more_results">Jatka kirjoittamista tarkentaaksesi tuloksia (%d lisää)</string>
-    <string name="autoplay">Automaattinen toisto</string>
-    <string name="autoplay_desc">Toista seuraava kappale automaattisesti, kun nykyinen päättyy</string>
     <string name="back">Takaisin</string>
     <string name="clear_search">Tyhjennä haku</string>
     <string name="switch_to_list_view">Vaihda luettelonäkymään</string>

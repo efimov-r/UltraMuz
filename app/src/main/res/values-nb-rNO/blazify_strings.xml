@@ -613,8 +613,6 @@
     <string name="time_transfer_listen_time_label">Lyttetid:</string>
     <string name="time_transfer_convert">Konverter</string>
     <string name="song_dropdown_more_results">Fortsett å skrive for å snevre inn treffene (%d til)</string>
-    <string name="autoplay">Autoavspilling</string>
-    <string name="autoplay_desc">Spill neste sang automatisk når den gjeldende er ferdig</string>
     <string name="back">Tilbake</string>
     <string name="clear_search">Tøm søket</string>
     <string name="switch_to_list_view">Bytt til listevisning</string>

@@ -443,8 +443,6 @@
     <string name="android_auto_target_playlist_auto">Belum diatur</string>
     <string name="android_auto_target_playlist_not_set">Tidak ada playlist yang dipilih. Pilih salah satu di pengaturan Android Auto</string>
     <string name="parsed_from_link">Diurai dari tautan</string>
-    <string name="autoplay">Putar otomatis</string>
-    <string name="autoplay_desc">Secara otomatis memutar lagu berikutnya ketika lagu saat ini selesai</string>
     <string name="back">Kembali</string>
     <string name="clear_search">Hapus pencarian</string>
     <string name="switch_to_list_view">Beralih ke tampilan daftar</string>

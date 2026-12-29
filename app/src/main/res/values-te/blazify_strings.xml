@@ -613,8 +613,6 @@
     <string name="time_transfer_listen_time_label">విన్న సమయం:</string>
     <string name="time_transfer_convert">మార్చు</string>
     <string name="song_dropdown_more_results">ఫలితాలను తగ్గించడానికి టైప్ చేస్తూ ఉండండి (ఇంకా %d)</string>
-    <string name="autoplay">ఆటోప్లే</string>
-    <string name="autoplay_desc">ప్రస్తుత పాట ముగిసినప్పుడు తదుపరి పాటను ఆటోమేటిక్‌గా ప్లే చేయి</string>
     <string name="back">వెనుకకు</string>
     <string name="clear_search">సెర్చ్ క్లియర్ చేయి</string>
     <string name="switch_to_list_view">జాబితా వీక్షణకు మారు</string>

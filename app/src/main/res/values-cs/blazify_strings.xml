@@ -452,8 +452,6 @@
     <string name="enable_paxsenix">Povolit Paxsenix</string>
     <string name="enable_paxsenix_desc">Vysoce kvalitní synchronizované texty z API Paxsenix</string>
     <string name="parsed_from_link">Získáno z odkazu</string>
-    <string name="autoplay">Automatické přehrávání</string>
-    <string name="autoplay_desc">Automaticky přehrát další skladbu po skončení té aktuální</string>
     <string name="back">Zpět</string>
     <string name="clear_search">Vymazat vyhledávání</string>
     <string name="switch_to_list_view">Přepnout na zobrazení v seznamu</string>

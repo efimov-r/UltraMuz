@@ -150,8 +150,6 @@
     <string name="auto_load_more_desc">Tambah lebih banyak lagu secara automatik apabila sampai ke penghujung barisan, jika boleh</string>
     <string name="skip_silence">Langkau senyap</string>
     <string name="audio_normalization">Penormalan audio</string>
-    <string name="auto_skip_next_on_error">Langkau ke lagu seterusnya secara automatik apabila ralat berlaku</string>
-    <string name="auto_skip_next_on_error_desc">Pastikan main balik anda berterusan</string>
     <string name="stop_music_on_task_clear">Hentikan muzik apabila tugas dikosongkan</string>
     <string name="equalizer">Penyama</string>
     <string name="storage">Storan</string>

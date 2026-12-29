@@ -190,7 +190,6 @@
     <string name="big">크게</string>
     <string name="queue">대기열</string>
     <string name="auto_load_more">자동으로 더 많은 노래 불러오기</string>
-    <string name="auto_skip_next_on_error">오류 발생 시 다음 곡으로 자동 건너뛰기</string>
     <string name="disable_screenshot">스크린샷 비활성화</string>
     <string name="auto_load_more_desc">가능하다면 대기열 끝에 도달하면 자동으로 노래를 더 추가합니다</string>
     <string name="listen_history">다시 듣기</string>
@@ -205,7 +204,6 @@
     <string name="search_history">검색 내역</string>
     <string name="stop_music_on_task_clear">앱 종료시 음악 중지</string>
     <string name="similar_to">아래 아티스트와 유사한 음악 추천</string>
-    <string name="auto_skip_next_on_error_desc">끊김 없는 재생 경험 보장</string>
     <string name="disable_screenshot_desc">이 설정을 켜면, 스크린샷이 비활성화되고 최근 앱에서 보이는 앱 화면이 숨겨집니다.</string>
     <string name="pause">일시정지</string>
     <string name="theme_mode">테마 모드</string>

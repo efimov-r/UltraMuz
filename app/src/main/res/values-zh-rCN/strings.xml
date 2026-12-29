@@ -199,13 +199,11 @@
     <string name="disable_screenshot">禁用截屏</string>
     <string name="disable_screenshot_desc">启用此选项后， 您无法截屏，也无法在“最近用过”中看到此应用的内容。</string>
     <string name="remove_from_queue">从待播列表中移除</string>
-    <string name="auto_skip_next_on_error_desc">确保您的连续播放体验</string>
     <string name="forgotten_favorites">重温最爱</string>
     <string name="similar_to">类似风格</string>
     <string name="persistent_queue_desc">应用启动时还原上次的待播列表</string>
     <string name="auto_load_more">自动加载更多歌曲</string>
     <string name="auto_load_more_desc">如果可能，在待播列表快结束时自动添加更多歌曲</string>
-    <string name="auto_skip_next_on_error">发生错误时自动跳到下一首歌曲</string>
     <string name="stop_music_on_task_clear">任务清除时停止音乐</string>
     <string name="pause">暂停</string>
     <string name="theme_mode">主题模式</string>

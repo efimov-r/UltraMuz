@@ -609,8 +609,6 @@
     <string name="time_transfer_listen_time_label">Oras ng pakikinig:</string>
     <string name="time_transfer_convert">I-convert</string>
     <string name="song_dropdown_more_results">Mag-type pa para paliitin ang resulta (%d pa)</string>
-    <string name="autoplay">Autoplay</string>
-    <string name="autoplay_desc">Awtomatikong patugtugin ang susunod na kanta kapag natapos ang kasalukuyan</string>
     <string name="back">Bumalik</string>
     <string name="clear_search">Burahin ang hinanap</string>
     <string name="switch_to_list_view">Lumipat sa list view</string>

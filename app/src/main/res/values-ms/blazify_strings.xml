@@ -612,8 +612,6 @@
     <string name="time_transfer_listen_time_label">Masa mendengar:</string>
     <string name="time_transfer_convert">Tukar</string>
     <string name="song_dropdown_more_results">Teruskan menaip untuk mengecilkan hasil (%d lagi)</string>
-    <string name="autoplay">Main automatik</string>
-    <string name="autoplay_desc">Mainkan lagu seterusnya secara automatik apabila lagu semasa tamat</string>
     <string name="back">Kembali</string>
     <string name="clear_search">Kosongkan carian</string>
     <string name="switch_to_list_view">Tukar ke paparan senarai</string>

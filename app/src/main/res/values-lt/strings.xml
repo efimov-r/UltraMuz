@@ -150,8 +150,6 @@
     <string name="auto_load_more_desc">Jei įmanoma, automatiškai pridėti daugiau dainų pasiekus eilės pabaigą</string>
     <string name="skip_silence">Praleisti tylą</string>
     <string name="audio_normalization">Garso normalizavimas</string>
-    <string name="auto_skip_next_on_error">Įvykus klaidai, automatiškai pereiti prie kitos dainos</string>
-    <string name="auto_skip_next_on_error_desc">Užtikrina nepertraukiamą grojimą</string>
     <string name="stop_music_on_task_clear">Sustabdyti muziką uždarius programėlę</string>
     <string name="equalizer">Ekvalaizeris</string>
     <string name="storage">Saugykla</string>

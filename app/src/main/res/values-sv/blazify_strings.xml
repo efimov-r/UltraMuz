@@ -613,8 +613,6 @@
     <string name="time_transfer_listen_time_label">Lyssningstid:</string>
     <string name="time_transfer_convert">Konvertera</string>
     <string name="song_dropdown_more_results">Fortsätt skriva för att begränsa resultaten (%d till)</string>
-    <string name="autoplay">Autouppspelning</string>
-    <string name="autoplay_desc">Spela automatiskt nästa låt när den aktuella tar slut</string>
     <string name="back">Tillbaka</string>
     <string name="clear_search">Rensa sökning</string>
     <string name="switch_to_list_view">Byt till listvy</string>

@@ -125,16 +125,6 @@ val CheckForUpdatesKey = booleanPreferencesKey("checkForUpdates")
 val UpdateNotificationsEnabledKey = booleanPreferencesKey("updateNotifications")
 val BetaUpdatesKey = booleanPreferencesKey("betaUpdates")
 
-val AudioQualityKey = stringPreferencesKey("audioQuality")
-
-enum class AudioQuality {
-    AUTO,
-    LOW,
-    HIGH,
-}
-
-// On mobile data, Auto quality streams at 128 kbps unless this is turned off.
-val SaveDataOnMobileKey = booleanPreferencesKey("saveDataOnMobile")
 // Downloads wait for Wi-Fi (an unmetered network) when this is on.
 val DownloadOnWifiOnlyKey = booleanPreferencesKey("downloadOnWifiOnly")
 // Playback speed chosen for each podcast show, as "showId=speed;showId=speed".

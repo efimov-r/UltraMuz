@@ -665,8 +665,6 @@
     <string name="hidden_songs_desc">Sizin için çalınmamasını istediğiniz şarkılar</string>
     <string name="hidden_songs_empty">Gizlenen şarkı yok. Gizlemek için bir şarkının menüsünde Bu şarkıyı çalma\'yı seçin.</string>
     <string name="unhide">Göster</string>
-    <string name="save_data_on_mobile">Mobil ağda veri tasarrufu yap</string>
-    <string name="save_data_on_mobile_desc">Ses kalitesi Otomatik iken mobil veride 128 kbps ile yayın yapar. Her yerde tam kalite için kapatın</string>
     <string name="download_wifi_only">Yalnızca Wi-Fi\'da indir</string>
     <string name="download_wifi_only_desc">İndirmeler Wi-Fi\'ı bekler ve bağlandığınızda kendiliğinden devam eder</string>
     <string name="qs_tile_playback">Oynat veya duraklat</string>
@@ -772,7 +770,7 @@
     <string name="show_home_search_bar">Ana Sayfa\'da arama çubuğunu göster</string>
     <string name="show_home_search_bar_desc">Arama sekmesinden aramaya devam edebilirsiniz</string>
     <string name="lyrics_sources_group">Kaynaklar ve çeviri</string>
-    <string name="hint_player">Kalite, çapraz geçiş, uyku zamanlayıcısı, sıra</string>
+    <string name="hint_player">Çapraz geçiş, uyku zamanlayıcısı, sıra</string>
     <string name="hint_content">Bölge, açık içerik, müzik videoları</string>
     <string name="hint_lyrics">Şarkı sözü kaynakları ve otomatik çeviri</string>
     <string name="hint_android_auto">Araç içi düzen</string>

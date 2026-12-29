@@ -742,8 +742,6 @@
     <string name="blocked_artists">Blocked artists</string>
     <string name="blocked_artists_desc">Artists you asked not to hear</string>
     <string name="blocked_artists_empty">No blocked artists. Choose Block in an artist\'s or song\'s menu to block one.</string>
-    <string name="save_data_on_mobile">Save data on mobile networks</string>
-    <string name="save_data_on_mobile_desc">With Audio quality on Auto, stream at 128 kbps on mobile data. Turn off for full quality everywhere</string>
     <string name="download_wifi_only">Download only on Wi-Fi</string>
     <string name="download_wifi_only_desc">Downloads wait for Wi-Fi and carry on by themselves once you connect</string>
     <string name="qs_tile_playback">Play or pause</string>
@@ -980,7 +978,7 @@
     <string name="show_home_search_bar">Show search bar on Home</string>
     <string name="show_home_search_bar_desc">You can still search from the Search tab</string>
     <string name="lyrics_sources_group">Sources &amp; translation</string>
-    <string name="hint_player">Quality, crossfade, sleep timer, queue</string>
+    <string name="hint_player">Crossfade, sleep timer, queue</string>
     <string name="hint_content">Region, explicit, video songs</string>
     <string name="hint_lyrics">Lyric sources and auto-translate</string>
     <string name="hint_android_auto">In-car layout</string>

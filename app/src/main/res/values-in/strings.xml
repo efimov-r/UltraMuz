@@ -138,10 +138,6 @@
     <string name="content_country">Negara konten bawaan</string>
     <string name="system_default">Bawaan sistem</string>
     <string name="player_and_audio">Pemutar dan audio</string>
-    <string name="audio_quality">Kualitas audio</string>
-    <string name="audio_quality_auto">Otomatis</string>
-    <string name="audio_quality_high">Tinggi</string>
-    <string name="audio_quality_low">Rendah</string>
     <string name="persistent_queue">Antrean persisten</string>
     <string name="skip_silence">Lewati keheningan</string>
     <string name="audio_normalization">Normalisasi audio</string>

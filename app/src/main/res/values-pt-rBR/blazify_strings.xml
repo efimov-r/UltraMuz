@@ -665,8 +665,6 @@
     <string name="hidden_songs_desc">Músicas que você pediu para não tocar</string>
     <string name="hidden_songs_empty">Nenhuma música oculta. Escolha Não tocar esta música no menu de uma música para ocultá-la.</string>
     <string name="unhide">Mostrar</string>
-    <string name="save_data_on_mobile">Economizar dados na rede móvel</string>
-    <string name="save_data_on_mobile_desc">Com a qualidade de áudio em Automática, transmite a 128 kbps nos dados móveis. Desative para qualidade máxima sempre</string>
     <string name="download_wifi_only">Baixar só no Wi-Fi</string>
     <string name="download_wifi_only_desc">Os downloads esperam o Wi-Fi e continuam sozinhos quando você se conecta</string>
     <string name="qs_tile_playback">Tocar ou pausar</string>
@@ -778,7 +776,7 @@
     <string name="show_home_search_bar">Mostrar barra de pesquisa no Início</string>
     <string name="show_home_search_bar_desc">Você ainda pode pesquisar pela aba Pesquisar</string>
     <string name="lyrics_sources_group">Fontes e tradução</string>
-    <string name="hint_player">Qualidade, transição, timer, fila</string>
+    <string name="hint_player">Transição, timer, fila</string>
     <string name="hint_content">Região, explícito, clipes</string>
     <string name="hint_lyrics">Fontes de letras e tradução automática</string>
     <string name="hint_android_auto">Layout para o carro</string>

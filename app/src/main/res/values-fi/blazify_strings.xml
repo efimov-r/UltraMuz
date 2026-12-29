@@ -622,8 +622,6 @@
     <string name="blocked_artists">Estetyt artistit</string>
     <string name="blocked_artists_desc">Artistit, joita et halua kuulla</string>
     <string name="blocked_artists_empty">Ei estettyjä artisteja. Estä artisti valitsemalla Estä artistin tai kappaleen valikosta.</string>
-    <string name="save_data_on_mobile">Säästä dataa mobiiliverkoissa</string>
-    <string name="save_data_on_mobile_desc">Kun äänenlaatu on Automaattinen, suoratoista mobiilidatalla 128 kbps:n laadulla. Poista käytöstä saadaksesi täyden laadun kaikkialla</string>
     <string name="download_wifi_only">Lataa vain Wi-Fi-yhteydellä</string>
     <string name="download_wifi_only_desc">Lataukset odottavat Wi-Fi-yhteyttä ja jatkuvat itsestään, kun yhdistät</string>
     <string name="qs_tile_playback">Toista tai keskeytä</string>
@@ -814,7 +812,7 @@
     <string name="show_home_search_bar">Näytä hakupalkki etusivulla</string>
     <string name="show_home_search_bar_desc">Voit edelleen hakea Haku-välilehdeltä</string>
     <string name="lyrics_sources_group">Lähteet ja käännös</string>
-    <string name="hint_player">Laatu, ristihäivytys, uniajastin, jono</string>
+    <string name="hint_player">Ristihäivytys, uniajastin, jono</string>
     <string name="hint_content">Alue, sopimaton sisältö, videokappaleet</string>
     <string name="hint_lyrics">Sanoituslähteet ja automaattinen käännös</string>
     <string name="hint_android_auto">Autonäkymä</string>

@@ -652,8 +652,6 @@
     <string name="blocked_artists">Заблоковані виконавці</string>
     <string name="blocked_artists_desc">Виконавці, яких ви не хочете чути</string>
     <string name="blocked_artists_empty">Заблокованих виконавців немає. Щоб заблокувати, виберіть «Заблокувати» в меню виконавця або пісні.</string>
-    <string name="save_data_on_mobile">Економити трафік у мобільній мережі</string>
-    <string name="save_data_on_mobile_desc">Коли якість звуку «Авто», транслювати 128 кбіт/с через мобільні дані. Вимкніть для повної якості всюди</string>
     <string name="download_wifi_only">Завантажувати лише через Wi-Fi</string>
     <string name="download_wifi_only_desc">Завантаження чекають на Wi-Fi і продовжуються самі, щойно ви підключитеся</string>
     <string name="qs_tile_playback">Відтворення або пауза</string>
@@ -855,7 +853,7 @@
     <string name="show_home_search_bar">Показувати пошук на головній</string>
     <string name="show_home_search_bar_desc">Шукати все одно можна на вкладці «Пошук»</string>
     <string name="lyrics_sources_group">Джерела й переклад</string>
-    <string name="hint_player">Якість, перехід, таймер сну, черга</string>
+    <string name="hint_player">Перехід, таймер сну, черга</string>
     <string name="hint_content">Регіон, відвертий вміст, відеопісні</string>
     <string name="hint_lyrics">Джерела текстів і автопереклад</string>
     <string name="hint_android_auto">Макет для авто</string>

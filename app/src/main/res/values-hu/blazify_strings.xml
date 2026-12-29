@@ -722,8 +722,6 @@
     <string name="blocked_artists">Letiltott előadók</string>
     <string name="blocked_artists_desc">Előadók, akiket nem szeretnél hallani</string>
     <string name="blocked_artists_empty">Nincsenek letiltott előadók. Egy előadó letiltásához válaszd a Letiltás lehetőséget az előadó vagy egy dal menüjében.</string>
-    <string name="save_data_on_mobile">Adatforgalom spórolása mobilhálózaton</string>
-    <string name="save_data_on_mobile_desc">Ha a hangminőség Automatikus, mobiladaton 128 kbps-sel streamel. Kapcsold ki a mindenhol teljes minőséghez</string>
     <string name="download_wifi_only">Letöltés csak Wi-Fi-n</string>
     <string name="download_wifi_only_desc">A letöltések megvárják a Wi-Fi-t, és csatlakozás után maguktól folytatódnak</string>
     <string name="qs_tile_playback">Lejátszás vagy szünet</string>
@@ -841,7 +839,7 @@
     <string name="show_home_search_bar">Keresősáv megjelenítése a Kezdőlapon</string>
     <string name="show_home_search_bar_desc">A Keresés lapon továbbra is kereshetsz</string>
     <string name="lyrics_sources_group">Források és fordítás</string>
-    <string name="hint_player">Minőség, áttűnés, alvásidőzítő, lejátszási sor</string>
+    <string name="hint_player">Áttűnés, alvásidőzítő, lejátszási sor</string>
     <string name="hint_content">Régió, szókimondó tartalom, videós dalok</string>
     <string name="hint_lyrics">Dalszövegforrások és automatikus fordítás</string>
     <string name="hint_android_auto">Autós elrendezés</string>

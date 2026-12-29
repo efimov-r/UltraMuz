@@ -630,8 +630,6 @@
     <string name="blocked_artists">Artis disekat</string>
     <string name="blocked_artists_desc">Artis yang anda minta supaya tidak didengar</string>
     <string name="blocked_artists_empty">Tiada artis disekat. Pilih Sekat dalam menu artis atau lagu untuk menyekatnya.</string>
-    <string name="save_data_on_mobile">Jimatkan data pada rangkaian mudah alih</string>
-    <string name="save_data_on_mobile_desc">Dengan Kualiti audio pada Auto, strim pada 128 kbps menggunakan data mudah alih. Matikan untuk kualiti penuh di mana-mana</string>
     <string name="download_wifi_only">Muat turun hanya melalui Wi-Fi</string>
     <string name="download_wifi_only_desc">Muat turun menunggu Wi-Fi dan bersambung sendiri sebaik sahaja anda disambungkan</string>
     <string name="qs_tile_playback">Main atau jeda</string>
@@ -822,7 +820,7 @@
     <string name="show_home_search_bar">Tunjukkan bar carian di Utama</string>
     <string name="show_home_search_bar_desc">Anda masih boleh mencari dari tab Carian</string>
     <string name="lyrics_sources_group">Sumber &amp; terjemahan</string>
-    <string name="hint_player">Kualiti, resap silang, pemasa tidur, barisan</string>
+    <string name="hint_player">Resap silang, pemasa tidur, barisan</string>
     <string name="hint_content">Rantau, eksplisit, lagu video</string>
     <string name="hint_lyrics">Sumber lirik dan terjemahan automatik</string>
     <string name="hint_android_auto">Susun atur dalam kereta</string>

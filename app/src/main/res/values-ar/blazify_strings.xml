@@ -649,8 +649,6 @@
     <string name="hidden_songs_desc">الأغاني التي طلبت ألا تُشغَّل لك</string>
     <string name="hidden_songs_empty">لا توجد أغانٍ مخفية. اختر «عدم تشغيل هذه الأغنية» من قائمة الأغنية لإخفائها.</string>
     <string name="unhide">إظهار</string>
-    <string name="save_data_on_mobile">توفير البيانات على شبكة الجوّال</string>
-    <string name="save_data_on_mobile_desc">عندما تكون جودة الصوت على «تلقائي»، يتم البث بمعدل 128 كيلوبت/ث على بيانات الجوّال. أوقفه للحصول على الجودة الكاملة في كل مكان</string>
     <string name="download_wifi_only">التنزيل عبر Wi-Fi فقط</string>
     <string name="download_wifi_only_desc">تنتظر التنزيلات شبكة Wi-Fi وتتابع تلقائيًا عند الاتصال</string>
     <string name="qs_tile_playback">تشغيل أو إيقاف مؤقت</string>
@@ -794,7 +792,7 @@
     <string name="show_home_search_bar">عرض شريط البحث في الصفحة الرئيسية</string>
     <string name="show_home_search_bar_desc">لا يزال بإمكانك البحث من تبويب البحث</string>
     <string name="lyrics_sources_group">المصادر والترجمة</string>
-    <string name="hint_player">الجودة، التلاشي المتداخل، مؤقت النوم، قائمة الانتظار</string>
+    <string name="hint_player">التلاشي المتداخل، مؤقت النوم، قائمة الانتظار</string>
     <string name="hint_content">المنطقة، المحتوى الصريح، الفيديوهات الموسيقية</string>
     <string name="hint_lyrics">مصادر الكلمات والترجمة التلقائية</string>
     <string name="hint_android_auto">تخطيط السيارة</string>

@@ -647,8 +647,6 @@
     <string name="blocked_artists">אמנים חסומים</string>
     <string name="blocked_artists_desc">אמנים שביקשת לא לשמוע</string>
     <string name="blocked_artists_empty">אין אמנים חסומים. בחר \"חסום\" בתפריט של אמן או של שיר כדי לחסום אותו.</string>
-    <string name="save_data_on_mobile">חסוך בנתונים ברשת סלולרית</string>
-    <string name="save_data_on_mobile_desc">כשאיכות השמע על אוטומטי, הזרם ב-128 kbps בנתונים סלולריים. כבה לאיכות מלאה בכל מקום</string>
     <string name="download_wifi_only">הורד רק ב-Wi-Fi</string>
     <string name="download_wifi_only_desc">ההורדות ממתינות ל-Wi-Fi וממשיכות מעצמן כשתתחבר</string>
     <string name="qs_tile_playback">נגן או השהה</string>
@@ -848,7 +846,7 @@
     <string name="show_home_search_bar">הצג שורת חיפוש במסך הבית</string>
     <string name="show_home_search_bar_desc">עדיין אפשר לחפש מלשונית החיפוש</string>
     <string name="lyrics_sources_group">מקורות ותרגום</string>
-    <string name="hint_player">איכות, מעבר הדרגתי, טיימר שינה, תור</string>
+    <string name="hint_player">מעבר הדרגתי, טיימר שינה, תור</string>
     <string name="hint_content">אזור, תוכן בוטה, שירי וידאו</string>
     <string name="hint_lyrics">מקורות מילות שיר ותרגום אוטומטי</string>
     <string name="hint_android_auto">פריסה לרכב</string>

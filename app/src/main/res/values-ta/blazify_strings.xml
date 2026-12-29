@@ -627,8 +627,6 @@
     <string name="blocked_artists">தடுக்கப்பட்ட கலைஞர்கள்</string>
     <string name="blocked_artists_desc">நீங்கள் கேட்க வேண்டாம் என்று சொன்ன கலைஞர்கள்</string>
     <string name="blocked_artists_empty">தடுக்கப்பட்ட கலைஞர்கள் இல்லை. ஒருவரைத் தடுக்க, கலைஞர் அல்லது பாடலின் மெனுவில் தடு என்பதைத் தேர்வுசெய்யவும்.</string>
-    <string name="save_data_on_mobile">மொபைல் நெட்வொர்க்குகளில் டேட்டாவைச் சேமி</string>
-    <string name="save_data_on_mobile_desc">ஆடியோ தரம் தானியங்கில் இருக்கும்போது, மொபைல் டேட்டாவில் 128 kbps இல் ஸ்ட்ரீம் செய்யும். எல்லா இடத்திலும் முழுத் தரத்திற்கு இதை அணைக்கவும்</string>
     <string name="download_wifi_only">Wi-Fi இல் மட்டும் பதிவிறக்கு</string>
     <string name="download_wifi_only_desc">பதிவிறக்கங்கள் Wi-Fi க்காகக் காத்திருந்து, நீங்கள் இணைந்ததும் தாமாகவே தொடரும்</string>
     <string name="qs_tile_playback">இயக்கு அல்லது இடைநிறுத்து</string>
@@ -819,7 +817,7 @@
     <string name="show_home_search_bar">முகப்பில் தேடல் பட்டியைக் காட்டு</string>
     <string name="show_home_search_bar_desc">தேடல் தாவலிலிருந்தும் நீங்கள் தேடலாம்</string>
     <string name="lyrics_sources_group">மூலங்கள் &amp; மொழிபெயர்ப்பு</string>
-    <string name="hint_player">தரம், கிராஸ்ஃபேட், உறக்க டைமர், வரிசை</string>
+    <string name="hint_player">கிராஸ்ஃபேட், உறக்க டைமர், வரிசை</string>
     <string name="hint_content">பகுதி, வெளிப்படையானவை, வீடியோ பாடல்கள்</string>
     <string name="hint_lyrics">பாடல் வரி மூலங்கள் மற்றும் தானியங்கு மொழிபெயர்ப்பு</string>
     <string name="hint_android_auto">காருக்கான அமைப்பு</string>

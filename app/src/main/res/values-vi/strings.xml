@@ -138,10 +138,6 @@
     <string name="content_country">Nội dung quốc gia mặc định</string>
     <string name="system_default">Mặc định hệ thống</string>
     <string name="player_and_audio">Trình phát và âm thanh</string>
-    <string name="audio_quality">Chất lượng âm thanh</string>
-    <string name="audio_quality_auto">Tự động</string>
-    <string name="audio_quality_high">Cao</string>
-    <string name="audio_quality_low">Thấp</string>
     <string name="persistent_queue">Cố định hàng đợi</string>
     <string name="skip_silence">Bỏ qua khoảng lặng</string>
     <string name="audio_normalization">Chuẩn hoá âm lượng</string>

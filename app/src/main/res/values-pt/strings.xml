@@ -168,7 +168,6 @@
     <string name="enable_kugou">Ativar provedor de letras KuGou</string>
     <string name="hide_explicit">Ocultar conteúdo explícito</string>
     <string name="backup_restore">Cópia de segurança e restauro</string>
-    <string name="audio_quality_low">Baixa</string>
     <string name="queue">Fila</string>
     <string name="persistent_queue">Fila persistente</string>
     <string name="persistent_queue_desc">Restaurar a sua última fila quando a aplicação inicia</string>
@@ -216,9 +215,6 @@
     <string name="backup_create_failed">Não foi possível criar a cópia de segurança</string>
     <string name="options">Opções</string>
     <string name="preview">Prever</string>
-    <string name="audio_quality">Qualidade do áudio</string>
-    <string name="audio_quality_high">Alta</string>
-    <string name="audio_quality_auto">Automática</string>
     <string name="pause_listen_history">Pausar histórico de reprodução</string>
     <string name="clear_listen_history">Limpar histórico de reprodução</string>
     <string name="storage">Armazenamento</string>

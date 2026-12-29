@@ -635,8 +635,6 @@
     <string name="blocked_artists">Blockerade artister</string>
     <string name="blocked_artists_desc">Artister som du bett att slippa höra</string>
     <string name="blocked_artists_empty">Inga blockerade artister. Välj Blockera i en artists eller låts meny för att blockera en.</string>
-    <string name="save_data_on_mobile">Spara data på mobilnät</string>
-    <string name="save_data_on_mobile_desc">När ljudkvaliteten är Auto streamas 128 kbps på mobildata. Stäng av för full kvalitet överallt</string>
     <string name="download_wifi_only">Ladda bara ner via Wi-Fi</string>
     <string name="download_wifi_only_desc">Nedladdningar väntar på Wi-Fi och fortsätter av sig själva när du ansluter</string>
     <string name="qs_tile_playback">Spela eller pausa</string>
@@ -827,7 +825,7 @@
     <string name="show_home_search_bar">Visa sökfältet på Hem</string>
     <string name="show_home_search_bar_desc">Du kan fortfarande söka från fliken Sök</string>
     <string name="lyrics_sources_group">Källor och översättning</string>
-    <string name="hint_player">Kvalitet, övertoning, insomningstimer, kö</string>
+    <string name="hint_player">Övertoning, insomningstimer, kö</string>
     <string name="hint_content">Region, explicit, videolåtar</string>
     <string name="hint_lyrics">Låttextkällor och automatisk översättning</string>
     <string name="hint_android_auto">Layout i bilen</string>

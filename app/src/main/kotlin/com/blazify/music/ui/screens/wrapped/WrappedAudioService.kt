@@ -7,16 +7,12 @@
 package com.blazify.music.ui.screens.wrapped
 
 import android.content.Context
-import android.net.ConnectivityManager
 import androidx.core.net.toUri
 import androidx.media3.common.MediaItem
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
-import com.blazify.music.constants.AudioQuality
 import com.blazify.music.utils.YTPlayerUtils
-import com.blazify.music.utils.dataStore
-import com.blazify.music.utils.get
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Dispatchers
@@ -55,7 +51,6 @@ class WrappedAudioService(
 ) {
     private val context = context.applicationContext
     private val scope = CoroutineScope(Dispatchers.Main + SupervisorJob())
-    private val connectivityManager = this.context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
     private val chorusFinder by lazy { ChorusFinder(this.context) }
 
     private class Clip(
@@ -162,13 +157,9 @@ class WrappedAudioService(
 
     private suspend fun resolve(id: String): Clip? =
         runCatching {
-            val quality =
-                context.dataStore.get(com.blazify.music.constants.AudioQualityKey).let { value ->
-                    if (value == "VERY_HIGH") AudioQuality.HIGH else AudioQuality.entries.find { it.name == value } ?: AudioQuality.AUTO
-                }
             val url =
                 YTPlayerUtils
-                    .playerResponseForPlayback(videoId = id, audioQuality = quality, connectivityManager = connectivityManager)
+                    .playerResponseForPlayback(videoId = id)
                     .getOrNull()
                     ?.streamUrl
                     ?.takeIf { it.isNotBlank() } ?: return@runCatching null

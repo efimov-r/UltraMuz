@@ -154,10 +154,6 @@
     <string name="content_country">Paese predefinito dei contenuti</string>
     <string name="system_default">Predefinito di sistema</string>
     <string name="player_and_audio">Riproduttore e audio</string>
-    <string name="audio_quality">Qualità dell\'audio</string>
-    <string name="audio_quality_auto">Automatica</string>
-    <string name="audio_quality_high">Alta</string>
-    <string name="audio_quality_low">Bassa</string>
     <string name="persistent_queue">Coda persistente</string>
     <string name="skip_silence">Salta il silenzio</string>
     <string name="audio_normalization">Normalizzazione dell\'audio</string>

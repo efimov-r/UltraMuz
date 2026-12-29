@@ -145,10 +145,6 @@
     <string name="content_country">Standart məzmun ölkəsi</string>
     <string name="system_default">Sistem standartı</string>
     <string name="player_and_audio">Pleyer və audio</string>
-    <string name="audio_quality">Audio keyfiyyəti</string>
-    <string name="audio_quality_auto">Avtomatik</string>
-    <string name="audio_quality_high">Yüksək</string>
-    <string name="audio_quality_low">Aşağı</string>
     <string name="queue">Növbə</string>
     <string name="persistent_queue">Daimi növbə</string>
     <string name="persistent_queue_desc">Tətbiq açılanda son növbənizi bərpa et</string>

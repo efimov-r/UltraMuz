@@ -113,7 +113,6 @@ import com.blazify.music.R
 import com.blazify.music.constants.AndroidAutoTargetPlaylistKey
 import com.blazify.music.constants.AudioNormalizationKey
 import com.blazify.music.constants.AudioOffload
-import com.blazify.music.constants.AudioQualityKey
 import com.blazify.music.constants.AudioTrackPlaybackParamsKey
 import com.blazify.music.constants.AutoDownloadOnLikeKey
 import com.blazify.music.constants.AutoLoadMoreKey
@@ -133,7 +132,6 @@ import com.blazify.music.constants.HiddenSongIdsKey
 import com.blazify.music.constants.BlockedArtistsKey
 import com.blazify.music.constants.PodcastSpeedsKey
 import com.blazify.music.constants.VarispeedKey
-import com.blazify.music.constants.SaveDataOnMobileKey
 import com.blazify.music.constants.HistoryDuration
 import com.blazify.music.constants.LastFMUseNowPlaying
 import com.blazify.music.constants.MediaSessionConstants
@@ -381,8 +379,6 @@ class MusicService :
     /** Goes up by one with each new connection: back from none, or a different network. */
     private val reconnections = MutableStateFlow(0)
     val currentStreamClient = MutableStateFlow<String?>(null)
-
-    private lateinit var audioQuality: com.blazify.music.constants.AudioQuality
 
     private var currentQueue: Queue = EmptyQueue
     var queueTitle: String? = null
@@ -639,9 +635,6 @@ class MusicService :
         }
     )
 
-    // Flag to bypass cache when quality changes - forces fresh stream fetch
-    private val bypassCacheForQualityChange = mutableSetOf<String>()
-
     private var currentMediaIdRetryCount = mutableMapOf<String, Int>()
     private val MAX_RETRY_PER_SONG = 3
     private val RETRY_DELAY_MS = 1000L
@@ -886,10 +879,6 @@ class MusicService :
 
         audioManager.registerAudioDeviceCallback(audioDeviceCallback, null)
 
-        audioQuality = startupPrefs!![AudioQualityKey]?.let { value ->
-            if (value == "VERY_HIGH") com.blazify.music.constants.AudioQuality.HIGH
-            else com.blazify.music.constants.AudioQuality.entries.find { it.name == value }
-        } ?: com.blazify.music.constants.AudioQuality.AUTO
         playerVolume = MutableStateFlow((startupPrefs!![PlayerVolumeKey] ?: 1f).coerceIn(0f, 1f))
 
         // Collecting this flow activates the internal map that updates lyricsProviders in LyricsHelper
@@ -933,66 +922,6 @@ class MusicService :
                     triggerRetry()
                 }
             }
-        }
-
-        // Watch for audio quality setting changes
-        var isFirstQualityEmit = true
-        scope.launch {
-            dataStore.data
-                .map {
-                    it[AudioQualityKey]?.let { value ->
-                        if (value == "VERY_HIGH") com.blazify.music.constants.AudioQuality.HIGH
-                        else com.blazify.music.constants.AudioQuality.entries.find { it.name == value }
-                    } ?: com.blazify.music.constants.AudioQuality.AUTO
-                }.distinctUntilChanged()
-                .collect { newQuality ->
-                    val oldQuality = audioQuality
-                    audioQuality = newQuality
-
-                    if (isFirstQualityEmit) {
-                        isFirstQualityEmit = false
-                        Timber.tag(TAG).i("QUALITY INIT: $newQuality")
-                        return@collect
-                    }
-
-                    Timber.tag(TAG).i("QUALITY CHANGED: $oldQuality -> $newQuality")
-
-                    val mediaId = player.currentMediaItem?.mediaId ?: return@collect
-                    val currentPosition = player.currentPosition
-                    val wasPlaying = player.isPlaying
-                    val currentIndex = player.currentMediaItemIndex
-
-                    Timber.tag(TAG).i("RELOADING STREAM: $mediaId at position ${currentPosition}ms")
-
-                    songUrlCache.remove(mediaId)
-
-                    // CRITICAL: Clear caches synchronously to prevent format parsing errors
-                    runBlocking(Dispatchers.IO) {
-                        try {
-                            playerCache.removeResource(mediaId)
-                            // A finished download is the person's own copy: it stays, and keeps
-                            // playing at the quality it was saved in. Only a partial one is dropped.
-                            val savedLength = androidx.media3.datasource.cache.ContentMetadata.getContentLength(downloadCache.getContentMetadata(mediaId))
-                            if (savedLength <= 0 || !downloadCache.isCached(mediaId, 0, savedLength)) {
-                                downloadCache.removeResource(mediaId)
-                            }
-                            Timber.tag(TAG).d("Cleared player cache for $mediaId")
-                        } catch (e: Exception) {
-                            Timber.tag(TAG).e(e, "Failed to clear cache for $mediaId")
-                        }
-                    }
-
-                    // Set bypass flag so resolver skips cache checks
-                    bypassCacheForQualityChange.add(mediaId)
-                    Timber.tag(TAG).d("Set bypass cache flag for $mediaId")
-
-                    player.stop()
-                    player.seekTo(currentIndex, currentPosition)
-                    player.prepare()
-                    if (wasPlaying) {
-                        player.play()
-                    }
-                }
         }
 
         combine(
@@ -1314,9 +1243,6 @@ class MusicService :
         }
         scope.launch {
             dataStore.data.map { it[BlockedArtistsKey] ?: emptySet() }.distinctUntilChanged().collect { cachedBlockedArtists = it }
-        }
-        scope.launch {
-            dataStore.data.map { it[SaveDataOnMobileKey] ?: true }.distinctUntilChanged().collect { YTPlayerUtils.saveDataOnMobile = it }
         }
         scope.launch {
             // In a car the setting is set aside: a car plays only the app that holds the sound,
@@ -4472,19 +4398,22 @@ class MusicService :
         Timber.tag(TAG).d("Cache gap in $mediaId: looking its stream up")
         val playback =
             runBlocking(Dispatchers.IO) {
-                withTimeoutOrNull(STREAM_RESOLVE_TIMEOUT_MS) {
-                    YTPlayerUtils.playerResponseForPlayback(
-                        mediaId,
-                        audioQuality = audioQuality,
-                        connectivityManager = connectivityManager,
-                    )
-                }
+                withTimeoutOrNull(STREAM_RESOLVE_TIMEOUT_MS) { YTPlayerUtils.playerResponseForPlayback(mediaId) }
             }?.getOrNull() ?: return null
         if (playback.isLive || playback.isProgressive) return null
+        if (!playerCache.keepOneFile(mediaId, playback.format, fromStart = false)) throw anotherFileError(mediaId)
         progressiveSongs.remove(mediaId)
         songUrlCache[mediaId] = playback.streamUrl to System.currentTimeMillis() + (playback.streamExpiresInSeconds * 1000L)
         return playback.streamUrl.toUri()
     }
+
+    /**
+     * The rest of [mediaId] is only offered as another file than the one it began with. To
+     * [onPlayerError] this is an ordinary IO error: it drops the cached part and starts the song
+     * again from the same place, in one piece.
+     */
+    private fun anotherFileError(mediaId: String) =
+        PlaybackException("Only another file of $mediaId is offered now", null, PlaybackException.ERROR_CODE_IO_UNSPECIFIED)
 
     /** Songs whose current stream is the last-resort progressive file. */
     private val progressiveSongs: MutableSet<String> = java.util.concurrent.ConcurrentHashMap.newKeySet()
@@ -4585,11 +4514,7 @@ class MusicService :
         if (downloadCache.isCached(nextId, 0, 1)) return
         if (dataStore.get(EnableSongCacheKey, true) && playerCache.isCached(nextId, 0, 1)) return
 
-        val playback = YTPlayerUtils.playerResponseForPlayback(
-            nextId,
-            audioQuality = audioQuality,
-            connectivityManager = connectivityManager,
-        ).getOrNull() ?: return
+        val playback = YTPlayerUtils.playerResponseForPlayback(nextId).getOrNull() ?: return
         // The last resort is not looked up ahead: the song is asked again when it is reached,
         // when the better sources may answer.
         if (playback.isProgressive) return
@@ -4624,6 +4549,8 @@ class MusicService :
             return
         }
 
+        // The cache can hold the end of a song without its beginning: the oldest pieces go first.
+        playerCache.keepOneFile(nextId, format, fromStart = true)
         progressiveSongs.remove(nextId)
         songUrlCache[nextId] =
             playback.streamUrl to System.currentTimeMillis() + (playback.streamExpiresInSeconds * 1000L)
@@ -5031,55 +4958,45 @@ class MusicService :
                 return@Factory dataSpec.withUri(path.toUri())
             }
 
-            val shouldBypassCache = bypassCacheForQualityChange.contains(mediaId)
+            val usePlayerCache = dataStore.get(EnableSongCacheKey, true)
 
-            if (!shouldBypassCache) {
-                val usePlayerCache = dataStore.get(EnableSongCacheKey, true)
-
-                val contentLength =
-                    runBlocking(Dispatchers.IO) {
-                        database.song(mediaId).first()?.format?.contentLength
-                    }
-                val requiredLength =
-                    when {
-                        dataSpec.length >= 0 -> dataSpec.length
-                        contentLength != null -> (contentLength - dataSpec.position).coerceAtLeast(1)
-                        else -> CHUNK_LENGTH // contentLength unknown yet — fall back to old probe size
-                    }
-
-                if (downloadCache.isCached(mediaId, dataSpec.position, requiredLength)) {
-                    recoverSongDeduped(mediaId)
-                    return@Factory dataSpec
+            val contentLength =
+                runBlocking(Dispatchers.IO) {
+                    database.song(mediaId).first()?.format?.contentLength
+                }
+            val requiredLength =
+                when {
+                    dataSpec.length >= 0 -> dataSpec.length
+                    contentLength != null -> (contentLength - dataSpec.position).coerceAtLeast(1)
+                    else -> CHUNK_LENGTH // contentLength unknown yet — fall back to old probe size
                 }
 
-                if (usePlayerCache && playerCache.isCached(mediaId, dataSpec.position, requiredLength)) {
-                    if (dataSpec.length < 0) Timber.tag(TAG).d("From the song cache: $mediaId")
-                    recoverSongDeduped(mediaId)
-                    return@Factory dataSpec
-                }
-
-                songUrlCache[mediaId]?.takeIf { it.second > System.currentTimeMillis() }?.let {
-                    recoverSongDeduped(mediaId)
-                    return@Factory dataSpec.withUri(it.first.toUri()).let { spec ->
-                        if (mediaId in progressiveSongs) spec.buildUpon().setKey(progressiveCacheKey(mediaId)).build() else spec
-                    }
-                }
-            } else {
-                Timber.tag(TAG).i("BYPASSING CACHE for $mediaId due to quality change")
+            if (downloadCache.isCached(mediaId, dataSpec.position, requiredLength)) {
+                recoverSongDeduped(mediaId)
+                return@Factory dataSpec
             }
 
-            Timber.tag(TAG).i("FETCHING STREAM: $mediaId | quality=$audioQuality")
+            if (usePlayerCache && playerCache.isCached(mediaId, dataSpec.position, requiredLength)) {
+                if (dataSpec.length < 0) Timber.tag(TAG).d("From the song cache: $mediaId")
+                recoverSongDeduped(mediaId)
+                return@Factory dataSpec
+            }
+
+            songUrlCache[mediaId]?.takeIf { it.second > System.currentTimeMillis() }?.let {
+                recoverSongDeduped(mediaId)
+                return@Factory dataSpec.withUri(it.first.toUri()).let { spec ->
+                    if (mediaId in progressiveSongs) spec.buildUpon().setKey(progressiveCacheKey(mediaId)).build() else spec
+                }
+            }
+
+            Timber.tag(TAG).i("FETCHING STREAM: $mediaId")
             // This runs on the player's own thread: whatever happens, it has to come back.
             // Without the limit a lookup that never answers leaves the player buffering
             // forever, with no error and nothing on screen to act on.
             val playbackData =
                 runBlocking(Dispatchers.IO) {
                     withTimeoutOrNull(STREAM_RESOLVE_TIMEOUT_MS) {
-                        YTPlayerUtils.playerResponseForPlayback(
-                            mediaId,
-                            audioQuality = audioQuality,
-                            connectivityManager = connectivityManager,
-                        )
+                        YTPlayerUtils.playerResponseForPlayback(mediaId)
                     } ?: Result.failure(java.net.SocketTimeoutException("Stream lookup timed out"))
                 }.getOrElse { throwable ->
                     when (throwable) {
@@ -5132,7 +5049,6 @@ class MusicService :
             if (nonNullPlayback.isProgressive) {
                 Timber.tag(TAG).w("$mediaId plays from the last-resort progressive file")
                 progressiveSongs.add(mediaId)
-                bypassCacheForQualityChange.remove(mediaId)
                 currentStreamClient.value = nonNullPlayback.streamClient
                 streamClients[mediaId] = nonNullPlayback.streamClient
                 songUrlCache[mediaId] =
@@ -5140,6 +5056,9 @@ class MusicService :
                 return@Factory dataSpec.withUri(nonNullPlayback.streamUrl.toUri())
                     .buildUpon().setKey(progressiveCacheKey(mediaId)).build()
                     .subrange(dataSpec.uriPositionOffset, CHUNK_LENGTH)
+            }
+            if (!playerCache.keepOneFile(mediaId, nonNullPlayback.format, fromStart = dataSpec.position == 0L)) {
+                throw anotherFileError(mediaId)
             }
             progressiveSongs.remove(mediaId)
             run {
@@ -5180,10 +5099,6 @@ class MusicService :
                     }
                 }
                 recoverSongDeduped(mediaId, nonNullPlayback)
-
-                if (bypassCacheForQualityChange.remove(mediaId)) {
-                    Timber.tag(TAG).d("Cleared bypass cache flag for $mediaId after fresh fetch")
-                }
 
                 val streamUrl = nonNullPlayback.streamUrl
                 currentStreamClient.value = nonNullPlayback.streamClient

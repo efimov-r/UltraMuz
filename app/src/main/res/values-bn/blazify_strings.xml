@@ -722,8 +722,6 @@
     <string name="blocked_artists">ব্লক করা আর্টিস্ট</string>
     <string name="blocked_artists_desc">যেসব আর্টিস্ট আপনি শুনতে চান না</string>
     <string name="blocked_artists_empty">কোনো ব্লক করা আর্টিস্ট নেই। কাউকে ব্লক করতে আর্টিস্ট বা গানের মেনুতে \"ব্লক\" বেছে নিন।</string>
-    <string name="save_data_on_mobile">মোবাইল নেটওয়ার্কে ডেটা বাঁচান</string>
-    <string name="save_data_on_mobile_desc">অডিও কোয়ালিটি অটো থাকলে মোবাইল ডেটায় 128 kbps-এ স্ট্রিম করে। সব জায়গায় পূর্ণ কোয়ালিটির জন্য বন্ধ করুন</string>
     <string name="download_wifi_only">শুধু Wi-Fi-তে ডাউনলোড করুন</string>
     <string name="download_wifi_only_desc">ডাউনলোডগুলো Wi-Fi-এর জন্য অপেক্ষা করে এবং কানেক্ট হলে নিজে থেকেই চলতে থাকে</string>
     <string name="qs_tile_playback">প্লে বা পজ</string>
@@ -841,7 +839,7 @@
     <string name="show_home_search_bar">হোমে সার্চ বার দেখান</string>
     <string name="show_home_search_bar_desc">সার্চ ট্যাব থেকে তবুও সার্চ করতে পারবেন</string>
     <string name="lyrics_sources_group">সোর্স ও অনুবাদ</string>
-    <string name="hint_player">কোয়ালিটি, ক্রসফেড, স্লিপ টাইমার, কিউ</string>
+    <string name="hint_player">ক্রসফেড, স্লিপ টাইমার, কিউ</string>
     <string name="hint_content">অঞ্চল, এক্সপ্লিসিট, ভিডিও গান</string>
     <string name="hint_lyrics">লিরিক্সের সোর্স ও অটো-অনুবাদ</string>
     <string name="hint_android_auto">গাড়ির জন্য লেআউট</string>

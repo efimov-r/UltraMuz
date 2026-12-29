@@ -641,8 +641,6 @@
     <string name="blocked_artists">Geblokkeerde artiesten</string>
     <string name="blocked_artists_desc">Artiesten die je niet wilt horen</string>
     <string name="blocked_artists_empty">Geen geblokkeerde artiesten. Kies Blokkeren in het menu van een artiest of nummer om er een te blokkeren.</string>
-    <string name="save_data_on_mobile">Data besparen op mobiele netwerken</string>
-    <string name="save_data_on_mobile_desc">Met audiokwaliteit op Automatisch wordt op mobiele data gestreamd op 128 kbps. Zet uit voor volle kwaliteit overal</string>
     <string name="download_wifi_only">Alleen downloaden via wifi</string>
     <string name="download_wifi_only_desc">Downloads wachten op wifi en gaan vanzelf verder zodra je verbonden bent</string>
     <string name="qs_tile_playback">Afspelen of pauzeren</string>
@@ -841,7 +839,7 @@
     <string name="show_home_search_bar">Zoekbalk op Thuis tonen</string>
     <string name="show_home_search_bar_desc">Je kunt nog steeds zoeken via het tabblad Zoeken</string>
     <string name="lyrics_sources_group">Bronnen &amp; vertaling</string>
-    <string name="hint_player">Kwaliteit, crossfade, slaaptimer, wachtrij</string>
+    <string name="hint_player">Crossfade, slaaptimer, wachtrij</string>
     <string name="hint_content">Regio, expliciet, videonummers</string>
     <string name="hint_lyrics">Songtekstbronnen en automatisch vertalen</string>
     <string name="hint_android_auto">Indeling in de auto</string>

@@ -174,10 +174,6 @@
     <string name="content_country">Førevalt innhaldsland</string>
     <string name="system_default">Systemføreval</string>
     <string name="player_and_audio">Spelar og ljod</string>
-    <string name="audio_quality">Ljodkvalitet</string>
-    <string name="audio_quality_auto">Sjølvverkande</string>
-    <string name="audio_quality_high">Høg</string>
-    <string name="audio_quality_low">Låg</string>
     <string name="queue">Kø</string>
     <string name="persistent_queue">Vedvarande kø</string>
     <string name="persistent_queue_desc">Atteroppretta den førre køen din når appen startar opp</string>

@@ -655,8 +655,6 @@
     <string name="hidden_songs_desc">再生しないよう指定した曲</string>
     <string name="hidden_songs_empty">非表示の曲はありません。曲のメニューで「この曲を再生しない」を選ぶと非表示にできます。</string>
     <string name="unhide">再表示</string>
-    <string name="save_data_on_mobile">モバイルネットワークでデータを節約</string>
-    <string name="save_data_on_mobile_desc">音質が「自動」のとき、モバイルデータでは 128 kbps で再生します。オフにすると常に最高音質で再生します</string>
     <string name="download_wifi_only">Wi-Fi 接続時のみダウンロード</string>
     <string name="download_wifi_only_desc">ダウンロードは Wi-Fi を待ち、接続すると自動で再開します</string>
     <string name="qs_tile_playback">再生または一時停止</string>
@@ -766,7 +764,7 @@
     <string name="show_home_search_bar">ホームに検索バーを表示</string>
     <string name="show_home_search_bar_desc">検索タブからはいつでも検索できます</string>
     <string name="lyrics_sources_group">ソースと翻訳</string>
-    <string name="hint_player">音質、クロスフェード、スリープタイマー、キュー</string>
+    <string name="hint_player">クロスフェード、スリープタイマー、キュー</string>
     <string name="hint_content">地域、露骨な表現、ミュージックビデオ</string>
     <string name="hint_lyrics">歌詞のソースと自動翻訳</string>
     <string name="hint_android_auto">車内向けレイアウト</string>

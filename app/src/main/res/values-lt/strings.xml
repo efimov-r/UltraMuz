@@ -145,10 +145,6 @@
     <string name="content_country">Numatytoji turinio šalis</string>
     <string name="system_default">Sistemos numatytoji</string>
     <string name="player_and_audio">Grotuvas ir garsas</string>
-    <string name="audio_quality">Garso kokybė</string>
-    <string name="audio_quality_auto">Automatinė</string>
-    <string name="audio_quality_high">Aukšta</string>
-    <string name="audio_quality_low">Žema</string>
     <string name="queue">Eilė</string>
     <string name="persistent_queue">Nuolatinė eilė</string>
     <string name="persistent_queue_desc">Atkurti paskutinę eilę paleidus programėlę</string>

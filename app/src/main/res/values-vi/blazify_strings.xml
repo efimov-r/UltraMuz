@@ -660,8 +660,6 @@
     <string name="hidden_songs_desc">Những bài bạn yêu cầu không phát cho bạn</string>
     <string name="hidden_songs_empty">Không có bài hát nào bị ẩn. Chọn Không phát bài này trong menu của bài hát để ẩn.</string>
     <string name="unhide">Bỏ ẩn</string>
-    <string name="save_data_on_mobile">Tiết kiệm dữ liệu khi dùng mạng di động</string>
-    <string name="save_data_on_mobile_desc">Khi chất lượng âm thanh là Tự động, phát ở 128 kbps khi dùng dữ liệu di động. Tắt để luôn dùng chất lượng đầy đủ</string>
     <string name="download_wifi_only">Chỉ tải xuống qua Wi-Fi</string>
     <string name="download_wifi_only_desc">Việc tải xuống sẽ chờ Wi-Fi và tự tiếp tục khi bạn kết nối</string>
     <string name="qs_tile_playback">Phát hoặc tạm dừng</string>
@@ -766,7 +764,7 @@
     <string name="show_home_search_bar">Hiện thanh tìm kiếm trên Trang chủ</string>
     <string name="show_home_search_bar_desc">Bạn vẫn có thể tìm kiếm từ thẻ Tìm kiếm</string>
     <string name="lyrics_sources_group">Nguồn &amp; bản dịch</string>
-    <string name="hint_player">Chất lượng, chuyển tiếp, hẹn giờ ngủ, hàng đợi</string>
+    <string name="hint_player">Chuyển tiếp, hẹn giờ ngủ, hàng đợi</string>
     <string name="hint_content">Khu vực, nội dung phản cảm, video ca nhạc</string>
     <string name="hint_lyrics">Nguồn lời bài hát và tự động dịch</string>
     <string name="hint_android_auto">Bố cục trên ô tô</string>

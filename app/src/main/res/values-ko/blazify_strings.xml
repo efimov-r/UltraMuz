@@ -646,8 +646,6 @@
     <string name="hidden_songs_desc">재생하지 않도록 요청한 노래</string>
     <string name="hidden_songs_empty">숨긴 노래가 없습니다. 노래 메뉴에서 \'이 노래 재생 안 함\'을 선택하면 숨길 수 있습니다.</string>
     <string name="unhide">숨기기 해제</string>
-    <string name="save_data_on_mobile">모바일 네트워크에서 데이터 절약</string>
-    <string name="save_data_on_mobile_desc">음질이 자동일 때 모바일 데이터에서는 128kbps로 스트리밍합니다. 끄면 항상 최고 음질로 재생합니다</string>
     <string name="download_wifi_only">Wi-Fi에서만 다운로드</string>
     <string name="download_wifi_only_desc">다운로드는 Wi-Fi를 기다렸다가 연결되면 자동으로 이어집니다</string>
     <string name="qs_tile_playback">재생 또는 일시정지</string>
@@ -766,7 +764,7 @@
     <string name="show_home_search_bar">홈에 검색창 표시</string>
     <string name="show_home_search_bar_desc">검색 탭에서는 언제든 검색할 수 있습니다</string>
     <string name="lyrics_sources_group">소스 및 번역</string>
-    <string name="hint_player">음질, 크로스페이드, 수면 타이머, 대기열</string>
+    <string name="hint_player">크로스페이드, 수면 타이머, 대기열</string>
     <string name="hint_content">지역, 청소년 유해, 뮤직비디오</string>
     <string name="hint_lyrics">가사 소스 및 자동 번역</string>
     <string name="hint_android_auto">차량용 레이아웃</string>

@@ -655,8 +655,6 @@
     <string name="hidden_songs_desc">你要求不要為你播放的歌曲</string>
     <string name="hidden_songs_empty">沒有隱藏的歌曲。在歌曲選單中選擇「不要播放這首歌」即可隱藏。</string>
     <string name="unhide">取消隱藏</string>
-    <string name="save_data_on_mobile">使用行動網路時節省數據用量</string>
-    <string name="save_data_on_mobile_desc">音質設為「自動」時，使用行動數據以 128 kbps 串流。關閉後在任何網路下都使用完整音質</string>
     <string name="download_wifi_only">僅透過 Wi-Fi 下載</string>
     <string name="download_wifi_only_desc">下載會等待 Wi-Fi，連線後自動繼續</string>
     <string name="qs_tile_playback">播放或暫停</string>
@@ -766,7 +764,7 @@
     <string name="show_home_search_bar">在首頁顯示搜尋列</string>
     <string name="show_home_search_bar_desc">你仍然可以在「搜尋」分頁中搜尋</string>
     <string name="lyrics_sources_group">來源與翻譯</string>
-    <string name="hint_player">音質、淡入淡出、睡眠定時器、播放佇列</string>
+    <string name="hint_player">淡入淡出、睡眠定時器、播放佇列</string>
     <string name="hint_content">地區、露骨內容、音樂影片</string>
     <string name="hint_lyrics">歌詞來源和自動翻譯</string>
     <string name="hint_android_auto">車用版面配置</string>

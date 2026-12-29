@@ -49,11 +49,8 @@ import com.blazify.music.constants.AudioNormalizationKey
 import com.blazify.music.constants.AudioOffload
 import com.blazify.music.constants.IgnoreAudioFocusKey
 import com.blazify.music.constants.AudioTrackPlaybackParamsKey
-import com.blazify.music.constants.AudioQuality
-import com.blazify.music.constants.AudioQualityKey
 import com.blazify.music.constants.AutoDownloadOnLikeKey
 import com.blazify.music.constants.DownloadOnWifiOnlyKey
-import com.blazify.music.constants.SaveDataOnMobileKey
 import com.blazify.music.constants.CrossfadeDurationKey
 import com.blazify.music.constants.CrossfadeEnabledKey
 import com.blazify.music.constants.CrossfadeGaplessKey
@@ -110,11 +107,6 @@ import com.blazify.music.ui.utils.getLoudnessLevelLabel
 fun PlayerSettings(
     navController: NavController
 ) {
-    val (audioQuality, onAudioQualityChange) = rememberEnumPreference(
-        AudioQualityKey,
-        defaultValue = AudioQuality.AUTO
-    )
-    val (saveDataOnMobile, onSaveDataOnMobileChange) = rememberPreference(SaveDataOnMobileKey, defaultValue = true)
     val (crossfadeEnabled, onCrossfadeEnabledChange) = rememberPreference(
         CrossfadeEnabledKey,
         defaultValue = false
@@ -270,10 +262,6 @@ fun PlayerSettings(
         defaultValue = 30f
     )
 
-    var showAudioQualityDialog by remember {
-        mutableStateOf(false)
-    }
-
     var showLoudnessLevelDialog by remember {
         mutableStateOf(false)
     }
@@ -289,26 +277,6 @@ fun PlayerSettings(
             current = seekAmountSeconds,
             values = listOf(5, 10, 15, 30),
             valueText = { stringResource(R.string.seek_amount_seconds, it) },
-        )
-    }
-
-    if (showAudioQualityDialog) {
-        EnumDialog(
-            onDismiss = { showAudioQualityDialog = false },
-            onSelect = {
-                onAudioQualityChange(it)
-                showAudioQualityDialog = false
-            },
-            title = stringResource(R.string.audio_quality),
-            current = audioQuality,
-            values = AudioQuality.values().toList(),
-            valueText = {
-                when (it) {
-                    AudioQuality.AUTO -> stringResource(R.string.audio_quality_auto)
-                    AudioQuality.HIGH -> stringResource(R.string.audio_quality_high)
-                    AudioQuality.LOW -> stringResource(R.string.audio_quality_low)
-                }
-            }
         )
     }
 
@@ -347,43 +315,6 @@ fun PlayerSettings(
         Material3SettingsGroup(
             title = stringResource(R.string.player),
             items = buildList {
-                add(Material3SettingsItem(
-                    icon = painterResource(R.drawable.graphic_eq),
-                    title = { Text(stringResource(R.string.audio_quality)) },
-                    description = {
-                        Text(
-                            when (audioQuality) {
-                                AudioQuality.AUTO -> stringResource(R.string.audio_quality_auto)
-                                AudioQuality.HIGH -> stringResource(R.string.audio_quality_high)
-                                AudioQuality.LOW -> stringResource(R.string.audio_quality_low)
-                            }
-                        )
-                    },
-                    onClick = { showAudioQualityDialog = true }
-                ))
-                add(
-                Material3SettingsItem(
-                    icon = painterResource(R.drawable.speed),
-                    title = { Text(stringResource(R.string.save_data_on_mobile)) },
-                    description = { Text(stringResource(R.string.save_data_on_mobile_desc)) },
-                    trailingContent = {
-                        Switch(
-                            checked = saveDataOnMobile,
-                            onCheckedChange = onSaveDataOnMobileChange,
-                            thumbContent = {
-                                Icon(
-                                    painter = painterResource(
-                                        id = if (saveDataOnMobile) R.drawable.check else R.drawable.close
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(SwitchDefaults.IconSize)
-                                )
-                            }
-                        )
-                    },
-                    onClick = { onSaveDataOnMobileChange(!saveDataOnMobile) }
-                )
-                )
                 add(Material3SettingsItem(
                     icon = painterResource(R.drawable.linear_scale),
                     title = { Text(stringResource(R.string.crossfade)) },

@@ -695,8 +695,6 @@
     <string name="blocked_artists">Artistes blocats</string>
     <string name="blocked_artists_desc">Artistes que has demanat no sentir</string>
     <string name="blocked_artists_empty">No hi ha artistes blocats. Tria Bloca al menú d\'un artista o d\'una cançó per blocar-ne un.</string>
-    <string name="save_data_on_mobile">Estalvia dades a la xarxa mòbil</string>
-    <string name="save_data_on_mobile_desc">Amb la qualitat d\'àudio en Automàtica, reprodueix a 128 kbps amb dades mòbils. Desactiva-ho per tenir qualitat completa a tot arreu</string>
     <string name="download_wifi_only">Baixa només amb Wi-Fi</string>
     <string name="download_wifi_only_desc">Les baixades esperen la Wi-Fi i continuen soles quan et connectes</string>
     <string name="qs_tile_playback">Reprodueix o pausa</string>
@@ -839,7 +837,7 @@
     <string name="show_home_search_bar">Mostra la barra de cerca a l\'Inici</string>
     <string name="show_home_search_bar_desc">Encara pots cercar des de la pestanya Cerca</string>
     <string name="lyrics_sources_group">Fonts i traducció</string>
-    <string name="hint_player">Qualitat, transició suau, temporitzador, cua</string>
+    <string name="hint_player">Transició suau, temporitzador, cua</string>
     <string name="hint_content">Regió, contingut explícit, vídeos musicals</string>
     <string name="hint_lyrics">Fonts de lletres i traducció automàtica</string>
     <string name="hint_android_auto">Disseny per al cotxe</string>

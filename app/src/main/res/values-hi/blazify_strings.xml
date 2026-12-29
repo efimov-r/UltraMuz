@@ -579,8 +579,6 @@
     <string name="hidden_songs_desc">वे गाने जिन्हें आपने न चलाने को कहा है</string>
     <string name="hidden_songs_empty">कोई गाना छिपा नहीं है। किसी गाने को छिपाने के लिए उसके मेन्यू में यह गाना न चलाएँ चुनें।</string>
     <string name="unhide">फिर से दिखाएँ</string>
-    <string name="save_data_on_mobile">मोबाइल नेटवर्क पर डेटा बचाएँ</string>
-    <string name="save_data_on_mobile_desc">ऑडियो क्वालिटी ऑटो होने पर मोबाइल डेटा पर 128 kbps में स्ट्रीम करें। हर जगह पूरी क्वालिटी के लिए बंद करें</string>
     <string name="download_wifi_only">सिर्फ़ Wi-Fi पर डाउनलोड करें</string>
     <string name="download_wifi_only_desc">डाउनलोड Wi-Fi का इंतज़ार करेंगे और कनेक्ट होते ही अपने आप चालू हो जाएँगे</string>
     <string name="qs_tile_playback">चलाएँ या रोकें</string>
@@ -772,7 +770,7 @@
     <string name="show_home_search_bar">होम पर खोज बार दिखाएँ</string>
     <string name="show_home_search_bar_desc">आप खोज टैब से अब भी खोज सकते हैं</string>
     <string name="lyrics_sources_group">स्रोत और अनुवाद</string>
-    <string name="hint_player">क्वालिटी, क्रॉसफ़ेड, स्लीप टाइमर, कतार</string>
+    <string name="hint_player">क्रॉसफ़ेड, स्लीप टाइमर, कतार</string>
     <string name="hint_content">क्षेत्र, अश्लील कॉन्टेंट, म्यूज़िक वीडियो</string>
     <string name="hint_lyrics">बोल के स्रोत और अपने आप अनुवाद</string>
     <string name="hint_android_auto">कार में लेआउट</string>

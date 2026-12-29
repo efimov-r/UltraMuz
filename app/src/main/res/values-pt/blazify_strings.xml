@@ -645,8 +645,6 @@
     <string name="blocked_artists">Artistas bloqueados</string>
     <string name="blocked_artists_desc">Artistas que pediu para não ouvir</string>
     <string name="blocked_artists_empty">Não há artistas bloqueados. Escolha Bloquear no menu de um artista ou de uma música para bloquear um.</string>
-    <string name="save_data_on_mobile">Poupar dados em redes móveis</string>
-    <string name="save_data_on_mobile_desc">Com a qualidade de áudio em Automática, reproduz a 128 kbps com dados móveis. Desative para qualidade total em todo o lado</string>
     <string name="download_wifi_only">Transferir só por Wi-Fi</string>
     <string name="download_wifi_only_desc">As transferências esperam pelo Wi-Fi e continuam sozinhas quando se ligar</string>
     <string name="qs_tile_playback">Reproduzir ou pausar</string>
@@ -845,7 +843,7 @@
     <string name="show_home_search_bar">Mostrar barra de pesquisa no Início</string>
     <string name="show_home_search_bar_desc">Pode continuar a pesquisar no separador Pesquisar</string>
     <string name="lyrics_sources_group">Fontes e tradução</string>
-    <string name="hint_player">Qualidade, transição, temporizador, fila</string>
+    <string name="hint_player">Transição, temporizador, fila</string>
     <string name="hint_content">Região, explícito, músicas em vídeo</string>
     <string name="hint_lyrics">Fontes de letras e tradução automática</string>
     <string name="hint_android_auto">Disposição no carro</string>

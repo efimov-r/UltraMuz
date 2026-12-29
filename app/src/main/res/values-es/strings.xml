@@ -179,10 +179,6 @@
     <string name="content_country">País de contenido predeterminado</string>
     <string name="system_default">Predeterminado del sistema</string>
     <string name="player_and_audio">Reproductor y sonido</string>
-    <string name="audio_quality">Calidad de sonido</string>
-    <string name="audio_quality_auto">Automática</string>
-    <string name="audio_quality_high">Alta</string>
-    <string name="audio_quality_low">Baja</string>
     <string name="queue">Cola</string>
     <string name="persistent_queue">Cola persistente</string>
     <string name="persistent_queue_desc">Restaura tu última cola al iniciar la aplicación</string>

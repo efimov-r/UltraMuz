@@ -190,10 +190,6 @@
     <string name="error_no_internet">Võrguühendus puudub</string>
     <string name="action_like">Meeldib</string>
     <string name="action_remove_like">Eemalda meeldivaks märkimine</string>
-    <string name="audio_quality_low">Madal</string>
-    <string name="audio_quality">Helikvaliteet</string>
-    <string name="audio_quality_auto">Automaatne</string>
-    <string name="audio_quality_high">Kõrge</string>
     <string name="persistent_queue">Püsiv esitusjärjekotrd</string>
     <string name="persistent_queue_desc">Rakenduse uuesti käivitamisel taasta viimatikasutatud esitusjärjekord</string>
     <string name="queue">Esitusjärjekord</string>

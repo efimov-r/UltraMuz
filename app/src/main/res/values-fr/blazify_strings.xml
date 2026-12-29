@@ -670,8 +670,6 @@
     <string name="hidden_songs_desc">Les titres que vous ne voulez plus entendre automatiquement</string>
     <string name="hidden_songs_empty">Aucun titre masqué. Choisissez Ne pas lire ce titre dans le menu d\'un titre pour le masquer.</string>
     <string name="unhide">Afficher</string>
-    <string name="save_data_on_mobile">Économiser les données mobiles</string>
-    <string name="save_data_on_mobile_desc">Avec la qualité audio sur Auto, diffuser à 128 kbit/s en données mobiles. Désactivez pour la qualité maximale partout</string>
     <string name="download_wifi_only">Télécharger uniquement en Wi-Fi</string>
     <string name="download_wifi_only_desc">Les téléchargements attendent le Wi-Fi et reprennent tout seuls une fois connecté</string>
     <string name="qs_tile_playback">Lecture ou pause</string>
@@ -778,7 +776,7 @@
     <string name="show_home_search_bar">Afficher la barre de recherche sur la page d\'accueil</string>
     <string name="show_home_search_bar_desc">Vous pouvez toujours effectuer une recherche à partir de l\'onglet « Recherche »</string>
     <string name="lyrics_sources_group">Sources et traduction</string>
-    <string name="hint_player">Qualité, fondu enchaîné, minuterie, file d\'attente</string>
+    <string name="hint_player">Fondu enchaîné, minuterie, file d\'attente</string>
     <string name="hint_content">Région, contenu explicite, clips</string>
     <string name="hint_lyrics">Sources de paroles et traduction automatique</string>
     <string name="hint_android_auto">Affichage en voiture</string>

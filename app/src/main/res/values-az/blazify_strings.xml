@@ -631,8 +631,6 @@
     <string name="blocked_artists">Bloklanmış sənətçilər</string>
     <string name="blocked_artists_desc">Eşitmək istəmədiyiniz sənətçilər</string>
     <string name="blocked_artists_empty">Bloklanmış sənətçi yoxdur. Bloklamaq üçün sənətçinin və ya mahnının menyusunda Blokla seçin.</string>
-    <string name="save_data_on_mobile">Mobil şəbəkədə trafikə qənaət et</string>
-    <string name="save_data_on_mobile_desc">Audio keyfiyyəti Avtomatik olanda mobil internetdə 128 kbps ilə yayımla. Hər yerdə tam keyfiyyət üçün söndürün</string>
     <string name="download_wifi_only">Yalnız Wi-Fi ilə yüklə</string>
     <string name="download_wifi_only_desc">Yükləmələr Wi-Fi gözləyir və qoşulan kimi özü davam edir</string>
     <string name="qs_tile_playback">Oxut və ya dayandır</string>
@@ -823,7 +821,7 @@
     <string name="show_home_search_bar">Ana səhifədə axtarış panelini göstər</string>
     <string name="show_home_search_bar_desc">Axtarış bölməsindən yenə də axtara bilərsiniz</string>
     <string name="lyrics_sources_group">Mənbələr və tərcümə</string>
-    <string name="hint_player">Keyfiyyət, keçid effekti, yuxu taymeri, növbə</string>
+    <string name="hint_player">Keçid effekti, yuxu taymeri, növbə</string>
     <string name="hint_content">Region, açıq-saçıq məzmun, video mahnılar</string>
     <string name="hint_lyrics">Mahnı sözü mənbələri və avtomatik tərcümə</string>
     <string name="hint_android_auto">Avtomobil daxili görünüş</string>

@@ -179,10 +179,6 @@
     <string name="content_country">Țara prestabilită a conținutului</string>
     <string name="system_default">Prestabilită de sistem</string>
     <string name="player_and_audio">Player și audio</string>
-    <string name="audio_quality">Calitate audio</string>
-    <string name="audio_quality_auto">Automată</string>
-    <string name="audio_quality_high">Înaltă</string>
-    <string name="audio_quality_low">Scăzută</string>
     <string name="queue">Coadă</string>
     <string name="persistent_queue">Coadă persistentă</string>
     <string name="persistent_queue_desc">Restaurează ultima ta coadă atunci când aplicația pornește</string>

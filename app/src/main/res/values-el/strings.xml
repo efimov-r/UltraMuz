@@ -171,10 +171,6 @@
     <string name="content_country">Προεπιλεγμένη χώρα περιεχομένου</string>
     <string name="system_default">Προεπιλογή συστήματος</string>
     <string name="player_and_audio">Αναπαραγωγέας και ήχος</string>
-    <string name="audio_quality">Ποιότητα ήχου</string>
-    <string name="audio_quality_auto">Αυτόματο</string>
-    <string name="audio_quality_high">Υψηλή</string>
-    <string name="audio_quality_low">Χαμηλή</string>
     <string name="queue">Ουρά</string>
     <string name="persistent_queue">Επίμονη ουρά</string>
     <string name="persistent_queue_desc">Επαναγορά τελευταίας ουράς κατά την εκκίνηση εφαρμογής</string>

@@ -622,8 +622,6 @@
     <string name="blocked_artists">Блокирани извођачи</string>
     <string name="blocked_artists_desc">Извођачи које си тражио да не слушаш</string>
     <string name="blocked_artists_empty">Нема блокираних извођача. Изабери „Блокирај“ у менију извођача или песме да га блокираш.</string>
-    <string name="save_data_on_mobile">Штеди податке на мобилној мрежи</string>
-    <string name="save_data_on_mobile_desc">Када је квалитет звука на Аутоматски, стримуј у 128 kbps на мобилним подацима. Искључи за пун квалитет свуда</string>
     <string name="download_wifi_only">Преузимај само преко Wi-Fi-ја</string>
     <string name="download_wifi_only_desc">Преузимања чекају Wi-Fi и сама настављају чим се повежеш</string>
     <string name="qs_tile_playback">Пусти или паузирај</string>
@@ -814,7 +812,7 @@
     <string name="show_home_search_bar">Прикажи траку за претрагу на Почетној</string>
     <string name="show_home_search_bar_desc">И даље можеш да претражујеш са картице Претрага</string>
     <string name="lyrics_sources_group">Извори и превод</string>
-    <string name="hint_player">Квалитет, претапање, тајмер за спавање, ред</string>
+    <string name="hint_player">Претапање, тајмер за спавање, ред</string>
     <string name="hint_content">Регион, експлицитно, видео песме</string>
     <string name="hint_lyrics">Извори текстова и аутоматски превод</string>
     <string name="hint_android_auto">Распоред у аутомобилу</string>

@@ -11,7 +11,6 @@
     <string name="content_language">Zadani jezik sadržaja</string>
     <string name="big">Veliko</string>
     <string name="content_country">Zadana zemlja sadržaja</string>
-    <string name="audio_quality_high">Visoka</string>
     <string name="persistent_queue_desc">Obnovite svoj zadnji red kada se aplikacija ponovo pokrene</string>
     <string name="skip_silence">Preskoči tišinu</string>
     <string name="audio_normalization">Normalizacija zvuka</string>
@@ -135,9 +134,6 @@
     <string name="not_logged_in">Niste prijavljeni</string>
     <string name="system_default">Zadano sustavom</string>
     <string name="player_and_audio">Plejer i zvuk</string>
-    <string name="audio_quality">Kvaliteta zvuka</string>
-    <string name="audio_quality_auto">Automatski</string>
-    <string name="audio_quality_low">Niska</string>
     <string name="queue">Red</string>
     <string name="persistent_queue">Trajni red</string>
     <string name="auto_load_more">Automatski učitaj više pjesama</string>

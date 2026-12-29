@@ -641,8 +641,6 @@
     <string name="blocked_artists">Αποκλεισμένοι καλλιτέχνες</string>
     <string name="blocked_artists_desc">Καλλιτέχνες που ζητήσατε να μην ακούτε</string>
     <string name="blocked_artists_empty">Δεν υπάρχουν αποκλεισμένοι καλλιτέχνες. Επιλέξτε «Αποκλεισμός» στο μενού ενός καλλιτέχνη ή τραγουδιού για να τον αποκλείσετε.</string>
-    <string name="save_data_on_mobile">Εξοικονόμηση δεδομένων σε δίκτυα κινητής</string>
-    <string name="save_data_on_mobile_desc">Με την ποιότητα ήχου στο Αυτόματο, ροή στα 128 kbps με δεδομένα κινητής. Απενεργοποιήστε το για πλήρη ποιότητα παντού</string>
     <string name="download_wifi_only">Λήψη μόνο μέσω Wi-Fi</string>
     <string name="download_wifi_only_desc">Οι λήψεις περιμένουν Wi-Fi και συνεχίζουν μόνες τους μόλις συνδεθείτε</string>
     <string name="qs_tile_playback">Αναπαραγωγή ή παύση</string>
@@ -841,7 +839,7 @@
     <string name="show_home_search_bar">Εμφάνιση γραμμής αναζήτησης στην Αρχική</string>
     <string name="show_home_search_bar_desc">Μπορείτε ακόμη να κάνετε αναζήτηση από την καρτέλα Αναζήτηση</string>
     <string name="lyrics_sources_group">Πηγές &amp; μετάφραση</string>
-    <string name="hint_player">Ποιότητα, crossfade, χρονοδιακόπτης ύπνου, ουρά</string>
+    <string name="hint_player">Crossfade, χρονοδιακόπτης ύπνου, ουρά</string>
     <string name="hint_content">Περιοχή, ακατάλληλο περιεχόμενο, τραγούδια βίντεο</string>
     <string name="hint_lyrics">Πηγές στίχων και αυτόματη μετάφραση</string>
     <string name="hint_android_auto">Διάταξη για το αυτοκίνητο</string>

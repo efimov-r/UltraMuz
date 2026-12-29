@@ -57,7 +57,6 @@
     <string name="misc">మిగిలినవి</string>
     <string name="small">చిన్నది</string>
     <string name="big">పెద్దది</string>
-    <string name="audio_quality_low">తక్కువ</string>
     <string name="skip_silence">నిశ్శబ్దాన్ని దాటవేయి</string>
     <string name="storage">నిల్వ</string>
     <string name="unlimited">అపరిమితం</string>
@@ -75,7 +74,6 @@
     <string name="sort_by_song_count">పాటల లెక్క</string>
     <string name="repeat_mode_one">ఈ పాటని మళ్ళీ వినిపించు</string>
     <string name="queue">వరుస</string>
-    <string name="audio_quality_high">ఎక్కువ</string>
     <string name="listen_history">పాటలు వినిన చరిత్ర</string>
     <string name="albums">ఆల్బమ్‌లు</string>
     <string name="playlists">ప్లేలిస్ట్‌లు</string>
@@ -183,8 +181,6 @@
     <string name="content_country">డిఫాల్ట్ కంటెంట్ దేశం</string>
     <string name="system_default">సిస్టమ్ డిఫాల్ట్</string>
     <string name="player_and_audio">ప్లేయర్ మరియు ఆడియో</string>
-    <string name="audio_quality">ఆడియో నాణ్యత</string>
-    <string name="audio_quality_auto">స్వీయ</string>
     <string name="persistent_queue">నిరంతర క్యూ</string>
     <string name="persistent_queue_desc">యాప్ ప్రారంభమైనప్పుడు మీ చివరి క్యూను పునరుద్ధరించండి</string>
     <string name="auto_load_more">మరిన్ని పాటలను ఆటో లోడ్ చేయి</string>

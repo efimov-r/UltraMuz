@@ -739,8 +739,6 @@
     <string name="blocked_artists">Blokovaní interpreti</string>
     <string name="blocked_artists_desc">Interpreti, které nechcete slyšet</string>
     <string name="blocked_artists_empty">Žádní blokovaní interpreti. Interpreta zablokujete volbou Blokovat v nabídce interpreta nebo skladby.</string>
-    <string name="save_data_on_mobile">Šetřit data v mobilní síti</string>
-    <string name="save_data_on_mobile_desc">Při kvalitě zvuku Automaticky streamovat v mobilních datech v 128 kb/s. Vypněte pro plnou kvalitu všude</string>
     <string name="download_wifi_only">Stahovat jen přes Wi-Fi</string>
     <string name="download_wifi_only_desc">Stahování počká na Wi-Fi a po připojení samo pokračuje</string>
     <string name="qs_tile_playback">Přehrát nebo pozastavit</string>
@@ -855,7 +853,7 @@
     <string name="show_home_search_bar">Zobrazit vyhledávací lištu na Domů</string>
     <string name="show_home_search_bar_desc">Hledat můžete i nadále na kartě Vyhledávání</string>
     <string name="lyrics_sources_group">Zdroje a překlad</string>
-    <string name="hint_player">Kvalita, prolínání, časovač spánku, fronta</string>
+    <string name="hint_player">Prolínání, časovač spánku, fronta</string>
     <string name="hint_content">Oblast, explicitní obsah, hudební videa</string>
     <string name="hint_lyrics">Zdroje textů a automatický překlad</string>
     <string name="hint_android_auto">Rozvržení do auta</string>

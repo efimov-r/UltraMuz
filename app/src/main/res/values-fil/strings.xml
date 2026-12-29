@@ -170,10 +170,6 @@
     <string name="content_country">Default na bansa ng nilalaman</string>
     <string name="system_default">Default ng sistema</string>
     <string name="player_and_audio">Manlalaro at tunog</string>
-    <string name="audio_quality">Kalidad ng tunog</string>
-    <string name="audio_quality_auto">Awtomatiko</string>
-    <string name="audio_quality_high">Mataas</string>
-    <string name="audio_quality_low">Mababa</string>
     <string name="queue">Pila</string>
     <string name="persistent_queue">Paulit-ulit na pila</string>
     <string name="persistent_queue_desc">Ibalik ang iyong huling pila kapag nagsimula ang aplikasyon</string>

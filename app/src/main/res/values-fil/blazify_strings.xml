@@ -627,8 +627,6 @@
     <string name="blocked_artists">Mga naka-block na artista</string>
     <string name="blocked_artists_desc">Mga artistang hiniling mong huwag marinig</string>
     <string name="blocked_artists_empty">Walang naka-block na artista. Piliin ang I-block sa menu ng artista o kanta para mag-block.</string>
-    <string name="save_data_on_mobile">Magtipid ng data sa mobile network</string>
-    <string name="save_data_on_mobile_desc">Kapag Awtomatiko ang Kalidad ng tunog, mag-stream sa 128 kbps sa mobile data. I-off para sa buong kalidad saanman</string>
     <string name="download_wifi_only">Mag-download lang sa Wi-Fi</string>
     <string name="download_wifi_only_desc">Naghihintay ng Wi-Fi ang mga download at kusang nagpapatuloy kapag nakakonekta ka na</string>
     <string name="qs_tile_playback">Patugtugin o i-pause</string>
@@ -819,7 +817,7 @@
     <string name="show_home_search_bar">Ipakita ang search bar sa Home</string>
     <string name="show_home_search_bar_desc">Makakapaghanap ka pa rin mula sa tab na Maghanap</string>
     <string name="lyrics_sources_group">Mga mapagkukunan at pagsasalin</string>
-    <string name="hint_player">Kalidad, crossfade, sleep timer, pila</string>
+    <string name="hint_player">Crossfade, sleep timer, pila</string>
     <string name="hint_content">Rehiyon, explicit, mga video na kanta</string>
     <string name="hint_lyrics">Mga mapagkukunan ng liriko at awtomatikong pagsasalin</string>
     <string name="hint_android_auto">Layout sa sasakyan</string>

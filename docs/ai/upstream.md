@@ -58,7 +58,7 @@ InnerTune → Metrolist → Blazify. Сказано в `NOTICE` и README.
 | 9.13.0 | 2026-09-04 | 9.19.0 | 2026-11-15 |
 | 9.13.2 | 2026-09-06 | 9.20.0 | 2026-12-02 |
 | 9.13.3 | 2026-09-08 | 9.21.0 | 2026-12-12 |
-| 9.14.0 | 2026-09-15 | 9.22.0 | готовится |
+| 9.14.0 | 2026-09-15 | 9.22.0 | 2026-12-28, ещё не влит |
 
 9.17.0 выпущена из отдельной ветки `release/9.17.0`: тег `v9.17.0` указывает на коммит от 2026-10-09 и в историю `main` не входит, поэтому приходит только с `git fetch upstream`.
 
@@ -208,5 +208,13 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 - В `MusicService.kt` не возвращать сохранение похожих песен в `recoverSong()`: у нас это `saveRelatedSongs()`, вызов в `onPlaybackStatsReady()`. Правки автора в этом куске переносить туда.
 - В `FormatEntity(...)` в `MusicService.kt` и `DownloadUtil.kt` не возвращать `playbackUrl`.
 - В `ArtistViewModel.kt` страница артиста читается и пишется через `KeptArtistPages`, а не `cachedPageJson`; добавление артиста в базу при просмотре не возвращать.
+
+Выбор качества звука удалён 2026-12-29 ([decisions.md](decisions.md)):
+
+- В `YTPlayerUtils.kt` не возвращать параметры `audioQuality` и `connectivityManager`, `saveDataOnMobile`, `bestFallback*`, `scoreFallback*` и `hasHighQuality`. `findFormat()` у нас вызывает `bestAudioFormat()`: правку автора в выборе формата переносить в `BestAudio.kt`. Остальные его правки в файле брать целиком.
+- Новый вызов `playerResponseForPlayback(…)` у автора приходит с лишними аргументами и не соберётся: оставить только `videoId` и `playlistId`.
+- В `MusicService.kt` не возвращать `audioQuality`, `bypassCacheForQualityChange` и перезагрузку песни при смене качества, но сохранить вызовы `keepOneFile()`. В `DownloadUtil.kt` порядок в `dataSourceFactory` наш, правки автора переносить вручную.
+- Не возвращать `AudioQuality`, `AudioQualityKey`, `SaveDataOnMobileKey`, `enumPreference()` в `DataStore.kt`, строки `audio_quality*` и `save_data_on_mobile*`; в `hint_player` нет слова «качество».
+- После слияния искать `audioQuality`, `audio_quality` и `saveDataOnMobile` по `app/src`: остаться должны `baseline-prof.txt` и поле `audioQuality` у формата YouTube (`BestAudio.kt`, `YTPlayerUtils.kt`, тесты).
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

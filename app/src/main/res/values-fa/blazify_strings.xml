@@ -635,8 +635,6 @@
     <string name="blocked_artists">هنرمندان مسدودشده</string>
     <string name="blocked_artists_desc">هنرمندانی که خواسته‌اید نشنوید</string>
     <string name="blocked_artists_empty">هنرمند مسدودشده‌ای نیست. برای مسدود کردن، در منوی هنرمند یا آهنگ گزینه مسدود کردن را انتخاب کنید.</string>
-    <string name="save_data_on_mobile">صرفه‌جویی در داده روی شبکه موبایل</string>
-    <string name="save_data_on_mobile_desc">وقتی کیفیت صدا روی خودکار است، روی داده موبایل با 128 kbps پخش می‌شود. برای کیفیت کامل در همه‌جا خاموش کنید</string>
     <string name="download_wifi_only">دانلود فقط با Wi-Fi</string>
     <string name="download_wifi_only_desc">دانلودها منتظر Wi-Fi می‌مانند و پس از اتصال خودشان ادامه می‌یابند</string>
     <string name="qs_tile_playback">پخش یا مکث</string>
@@ -827,7 +825,7 @@
     <string name="show_home_search_bar">نمایش نوار جستجو در خانه</string>
     <string name="show_home_search_bar_desc">همچنان می‌توانید از زبانه جستجو استفاده کنید</string>
     <string name="lyrics_sources_group">منابع و ترجمه</string>
-    <string name="hint_player">کیفیت، انتقال محو، تایمر خواب، صف</string>
+    <string name="hint_player">انتقال محو، تایمر خواب، صف</string>
     <string name="hint_content">منطقه، محتوای نامناسب، آهنگ‌های ویدیویی</string>
     <string name="hint_lyrics">منابع متن آهنگ و ترجمه خودکار</string>
     <string name="hint_android_auto">چیدمان داخل خودرو</string>

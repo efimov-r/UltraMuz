@@ -154,9 +154,6 @@
     <string name="content_country">País per defecte del contingut</string>
     <string name="system_default">Valor per defecte del sistema</string>
     <string name="player_and_audio">Reproductor i àudio</string>
-    <string name="audio_quality">Qualitat de l’àudio</string>
-    <string name="audio_quality_auto">Automàtica</string>
-    <string name="audio_quality_low">Baixa</string>
     <string name="queue">Cua</string>
     <string name="persistent_queue">Cua persistent</string>
     <string name="auto_load_more">Carrega més cançons automàticament</string>
@@ -195,7 +192,6 @@
     <string name="remove_from_playlist">Elimina de la llista</string>
     <string name="tempo_and_pitch">Tempo i to</string>
     <string name="sort_by_year">Any</string>
-    <string name="audio_quality_high">Alta</string>
     <plurals name="n_selected">
         <item quantity="one">%d seleccionada</item>
         <item quantity="many">%d de seleccionades</item>

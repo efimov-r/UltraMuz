@@ -146,10 +146,6 @@
     <string name="content_country">ਡੀਫ਼ਾਲਟ ਸਮੱਗਰੀ ਦੇਸ਼</string>
     <string name="system_default">ਸਿਸਟਮ ਡੀਫ਼ਾਲਟ</string>
     <string name="player_and_audio">ਪਲੇਅਰ ਅਤੇ ਆਡੀਓ</string>
-    <string name="audio_quality">ਆਡੀਓ ਕੁਆਲਿਟੀ</string>
-    <string name="audio_quality_auto">ਆਟੋ</string>
-    <string name="audio_quality_high">ਉੱਚ</string>
-    <string name="audio_quality_low">ਘੱਟ</string>
     <string name="persistent_queue">ਨਿਰੰਤਰ ਕਤਾਰ</string>
     <string name="skip_silence">ਚੁੱਪ ਤੇ ਸਕਿੱਪ ਕਰੋ</string>
     <string name="audio_normalization">ਆਡੀਓ ਨਾਰਮਲਾਈਜ਼ੇਸ਼ਨ</string>

@@ -670,8 +670,6 @@
     <string name="hidden_songs_desc">Canciones que pediste que no se te pusieran</string>
     <string name="hidden_songs_empty">No hay canciones ocultas. Elige No reproducir esta canción en el menú de una canción para ocultarla.</string>
     <string name="unhide">Mostrar</string>
-    <string name="save_data_on_mobile">Ahorrar datos en redes móviles</string>
-    <string name="save_data_on_mobile_desc">Con la calidad de audio en Automática, transmite a 128 kbps con datos móviles. Desactívalo para tener calidad completa siempre</string>
     <string name="download_wifi_only">Descargar solo con Wi-Fi</string>
     <string name="download_wifi_only_desc">Las descargas esperan al Wi-Fi y continúan solas cuando te conectas</string>
     <string name="qs_tile_playback">Reproducir o pausar</string>
@@ -778,7 +776,7 @@
     <string name="show_home_search_bar">Mostrar barra de búsqueda en Inicio</string>
     <string name="show_home_search_bar_desc">Puedes seguir buscando desde la pestaña Buscar</string>
     <string name="lyrics_sources_group">Fuentes y traducción</string>
-    <string name="hint_player">Calidad, transición, temporizador, cola</string>
+    <string name="hint_player">Transición, temporizador, cola</string>
     <string name="hint_content">Región, contenido explícito, videoclips</string>
     <string name="hint_lyrics">Fuentes de letras y traducción automática</string>
     <string name="hint_android_auto">Diseño para el coche</string>

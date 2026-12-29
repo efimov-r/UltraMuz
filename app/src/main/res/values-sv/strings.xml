@@ -145,10 +145,6 @@
     <string name="content_country">Standardland för innehåll</string>
     <string name="system_default">Systemstandard</string>
     <string name="player_and_audio">Spelare och ljud</string>
-    <string name="audio_quality">Ljudkvalitet</string>
-    <string name="audio_quality_auto">Auto</string>
-    <string name="audio_quality_high">Hög</string>
-    <string name="audio_quality_low">Låg</string>
     <string name="queue">Kö</string>
     <string name="persistent_queue">Bestående kö</string>
     <string name="persistent_queue_desc">Återställ din senaste kö när appen startar</string>

@@ -155,11 +155,9 @@
     <string name="enable_dynamic_theme">Активирай динамична тема</string>
     <string name="clear_song_cache">Изчисти кеша на песен</string>
     <string name="queue">Опашка</string>
-    <string name="audio_quality_auto">Автоматично</string>
     <string name="login">Вход</string>
     <string name="pure_black">Чисто черно</string>
     <string name="skip_silence">Пропусни тишината</string>
-    <string name="audio_quality_low">Ниско</string>
     <string name="queue_searched_songs">Търсени песни</string>
     <string name="player_slider_style">Плъзгащ стил на плейъра</string>
     <string name="content_country">Държава на съдържание по подразбиране</string>
@@ -192,8 +190,6 @@
     <string name="big">Голям</string>
     <string name="content_language">Език на съдържание по подразбиране</string>
     <string name="player_and_audio">Плейър и аудио</string>
-    <string name="audio_quality">Качество на звука</string>
-    <string name="audio_quality_high">Високо</string>
     <string name="persistent_queue">Постоянна опашка</string>
     <string name="persistent_queue_desc">Възстанови последната си опашка при стартиране на приложението</string>
     <string name="auto_load_more">Автоматично зареди още песни</string>

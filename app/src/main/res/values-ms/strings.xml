@@ -145,10 +145,6 @@
     <string name="content_country">Negara kandungan lalai</string>
     <string name="system_default">Lalai sistem</string>
     <string name="player_and_audio">Pemain dan audio</string>
-    <string name="audio_quality">Kualiti audio</string>
-    <string name="audio_quality_auto">Auto</string>
-    <string name="audio_quality_high">Tinggi</string>
-    <string name="audio_quality_low">Rendah</string>
     <string name="queue">Barisan</string>
     <string name="persistent_queue">Barisan berterusan</string>
     <string name="persistent_queue_desc">Pulihkan barisan terakhir anda apabila aplikasi dimulakan</string>

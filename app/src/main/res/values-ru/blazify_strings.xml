@@ -675,8 +675,6 @@
     <string name="hidden_songs_desc">Песни, которые вы попросили не включать</string>
     <string name="hidden_songs_empty">Скрытых песен нет. Чтобы скрыть песню, выберите «Не включать эту песню» в её меню.</string>
     <string name="unhide">Показать</string>
-    <string name="save_data_on_mobile">Экономить трафик в мобильной сети</string>
-    <string name="save_data_on_mobile_desc">При качестве «Авто» воспроизводить в 128 кбит/с через мобильный интернет. Отключите для полного качества везде</string>
     <string name="download_wifi_only">Скачивать только по Wi-Fi</string>
     <string name="download_wifi_only_desc">Загрузки ждут Wi-Fi и продолжаются сами после подключения</string>
     <string name="qs_tile_playback">Воспроизведение или пауза</string>
@@ -784,7 +782,7 @@
     <string name="show_home_search_bar">Показывать поиск на Главной</string>
     <string name="show_home_search_bar_desc">Искать по-прежнему можно на вкладке «Поиск»</string>
     <string name="lyrics_sources_group">Источники и перевод</string>
-    <string name="hint_player">Качество, кроссфейд, таймер сна, очередь</string>
+    <string name="hint_player">Кроссфейд, таймер сна, очередь</string>
     <string name="hint_content">Регион, 18+, клипы</string>
     <string name="hint_lyrics">Источники текстов и автоперевод</string>
     <string name="hint_android_auto">Интерфейс в автомобиле</string>

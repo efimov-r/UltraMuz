@@ -622,8 +622,6 @@
     <string name="blocked_artists">ਬਲੌਕ ਕੀਤੇ ਕਲਾਕਾਰ</string>
     <string name="blocked_artists_desc">ਉਹ ਕਲਾਕਾਰ ਜਿਹਨਾਂ ਨੂੰ ਤੁਸੀਂ ਨਾ ਸੁਣਨ ਲਈ ਕਿਹਾ</string>
     <string name="blocked_artists_empty">ਕੋਈ ਬਲੌਕ ਕੀਤਾ ਕਲਾਕਾਰ ਨਹੀਂ। ਕਿਸੇ ਨੂੰ ਬਲੌਕ ਕਰਨ ਲਈ ਕਲਾਕਾਰ ਜਾਂ ਗੀਤ ਦੇ ਮੀਨੂ ਵਿੱਚ ਬਲੌਕ ਚੁਣੋ।</string>
-    <string name="save_data_on_mobile">ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ’ਤੇ ਡਾਟਾ ਬਚਾਓ</string>
-    <string name="save_data_on_mobile_desc">ਆਡੀਓ ਕੁਆਲਿਟੀ ਆਟੋ ’ਤੇ ਹੋਣ ’ਤੇ, ਮੋਬਾਈਲ ਡਾਟਾ ’ਤੇ 128 kbps ’ਤੇ ਸਟ੍ਰੀਮ ਕਰੋ। ਹਰ ਥਾਂ ਪੂਰੀ ਕੁਆਲਿਟੀ ਲਈ ਬੰਦ ਕਰੋ</string>
     <string name="download_wifi_only">ਸਿਰਫ਼ Wi-Fi ’ਤੇ ਡਾਊਨਲੋਡ ਕਰੋ</string>
     <string name="download_wifi_only_desc">ਡਾਊਨਲੋਡ Wi-Fi ਦੀ ਉਡੀਕ ਕਰਦੇ ਹਨ ਅਤੇ ਕਨੈਕਟ ਹੁੰਦਿਆਂ ਹੀ ਆਪਣੇ-ਆਪ ਜਾਰੀ ਹੋ ਜਾਂਦੇ ਹਨ</string>
     <string name="qs_tile_playback">ਚਲਾਓ ਜਾਂ ਰੋਕੋ</string>
@@ -814,7 +812,7 @@
     <string name="show_home_search_bar">ਘਰ ’ਤੇ ਖੋਜ ਬਾਰ ਦਿਖਾਓ</string>
     <string name="show_home_search_bar_desc">ਤੁਸੀਂ ਫਿਰ ਵੀ ਖੋਜ ਟੈਬ ਤੋਂ ਖੋਜ ਸਕਦੇ ਹੋ</string>
     <string name="lyrics_sources_group">ਸਰੋਤ ਅਤੇ ਅਨੁਵਾਦ</string>
-    <string name="hint_player">ਕੁਆਲਿਟੀ, ਕ੍ਰੌਸਫੇਡ, ਸਲੀਪ ਟਾਈਮਰ, ਕਤਾਰ</string>
+    <string name="hint_player">ਕ੍ਰੌਸਫੇਡ, ਸਲੀਪ ਟਾਈਮਰ, ਕਤਾਰ</string>
     <string name="hint_content">ਖੇਤਰ, ਅਸ਼ਲੀਲ, ਵੀਡੀਓ ਗੀਤ</string>
     <string name="hint_lyrics">ਬੋਲਾਂ ਦੇ ਸਰੋਤ ਅਤੇ ਆਟੋ-ਅਨੁਵਾਦ</string>
     <string name="hint_android_auto">ਕਾਰ ਵਿਚਲਾ ਲੇਆਊਟ</string>

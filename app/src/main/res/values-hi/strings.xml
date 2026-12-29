@@ -178,10 +178,6 @@
     <string name="content_country">डिफ़ॉल्ट कॉन्टेंट देश</string>
     <string name="system_default">सिस्टम डिफ़ॉल्ट</string>
     <string name="player_and_audio">प्लेयर और ऑडियो</string>
-    <string name="audio_quality">ऑडियो क्वालिटी</string>
-    <string name="audio_quality_auto">ऑटो</string>
-    <string name="audio_quality_high">हाई</string>
-    <string name="audio_quality_low">लो</string>
     <string name="queue">कतार</string>
     <string name="persistent_queue">कतार याद रखें</string>
     <string name="persistent_queue_desc">ऐप शुरू होने पर आपकी पिछली कतार वापस लाएँ</string>

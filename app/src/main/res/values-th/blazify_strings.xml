@@ -721,8 +721,6 @@
     <string name="blocked_artists">ศิลปินที่บล็อก</string>
     <string name="blocked_artists_desc">ศิลปินที่คุณไม่ต้องการฟัง</string>
     <string name="blocked_artists_empty">ไม่มีศิลปินที่บล็อก เลือก \"บล็อก\" ในเมนูของศิลปินหรือเพลงเพื่อบล็อก</string>
-    <string name="save_data_on_mobile">ประหยัดดาต้าบนเครือข่ายมือถือ</string>
-    <string name="save_data_on_mobile_desc">เมื่อตั้งคุณภาพเสียงเป็นอัตโนมัติ จะสตรีมที่ 128 kbps เมื่อใช้ดาต้ามือถือ ปิดเพื่อใช้คุณภาพเต็มทุกที่</string>
     <string name="download_wifi_only">ดาวน์โหลดผ่าน Wi-Fi เท่านั้น</string>
     <string name="download_wifi_only_desc">การดาวน์โหลดจะรอ Wi-Fi และดำเนินต่อเองเมื่อคุณเชื่อมต่อ</string>
     <string name="qs_tile_playback">เล่นหรือหยุดชั่วคราว</string>
@@ -834,7 +832,7 @@
     <string name="show_home_search_bar">แสดงแถบค้นหาบนหน้าแรก</string>
     <string name="show_home_search_bar_desc">คุณยังค้นหาได้จากแท็บค้นหา</string>
     <string name="lyrics_sources_group">แหล่งที่มาและการแปล</string>
-    <string name="hint_player">คุณภาพ ครอสเฟด ตั้งเวลาปิดเพลง คิว</string>
+    <string name="hint_player">ครอสเฟด ตั้งเวลาปิดเพลง คิว</string>
     <string name="hint_content">ภูมิภาค เนื้อหาไม่เหมาะสม เพลงแบบวิดีโอ</string>
     <string name="hint_lyrics">แหล่งเนื้อเพลงและการแปลอัตโนมัติ</string>
     <string name="hint_android_auto">เลย์เอาต์สำหรับในรถยนต์</string>

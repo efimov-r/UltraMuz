@@ -637,8 +637,6 @@
     <string name="blocked_artists">Blokirani izvođači</string>
     <string name="blocked_artists_desc">Izvođači koje si tražio da ne slušaš</string>
     <string name="blocked_artists_empty">Nema blokiranih izvođača. Izaberi „Blokiraj“ u meniju izvođača ili pesme da ga blokiraš.</string>
-    <string name="save_data_on_mobile">Štedi podatke na mobilnoj mreži</string>
-    <string name="save_data_on_mobile_desc">Kada je kvalitet zvuka na Automatski, strimuj u 128 kbps na mobilnim podacima. Isključi za pun kvalitet svuda</string>
     <string name="download_wifi_only">Preuzimaj samo preko Wi-Fi-ja</string>
     <string name="download_wifi_only_desc">Preuzimanja čekaju Wi-Fi i sama nastavljaju čim se povežeš</string>
     <string name="qs_tile_playback">Pusti ili pauziraj</string>
@@ -829,7 +827,7 @@
     <string name="show_home_search_bar">Prikaži traku za pretragu na Početnoj</string>
     <string name="show_home_search_bar_desc">I dalje možeš da pretražuješ sa kartice Pretraga</string>
     <string name="lyrics_sources_group">Izvori i prevod</string>
-    <string name="hint_player">Kvalitet, pretapanje, tajmer za spavanje, red</string>
+    <string name="hint_player">Pretapanje, tajmer za spavanje, red</string>
     <string name="hint_content">Region, eksplicitno, video pesme</string>
     <string name="hint_lyrics">Izvori tekstova i automatski prevod</string>
     <string name="hint_android_auto">Raspored u automobilu</string>

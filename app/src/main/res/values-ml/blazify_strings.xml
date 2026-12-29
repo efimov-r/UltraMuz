@@ -622,8 +622,6 @@
     <string name="blocked_artists">ബ്ലോക്ക് ചെയ്ത ആർട്ടിസ്റ്റുകൾ</string>
     <string name="blocked_artists_desc">കേൾക്കേണ്ടെന്ന് നിങ്ങൾ പറഞ്ഞ ആർട്ടിസ്റ്റുകൾ</string>
     <string name="blocked_artists_empty">ബ്ലോക്ക് ചെയ്ത ആർട്ടിസ്റ്റുകളില്ല. ഒരാളെ ബ്ലോക്ക് ചെയ്യാൻ ആർട്ടിസ്റ്റിന്റെയോ പാട്ടിന്റെയോ മെനുവിൽ ബ്ലോക്ക് തിരഞ്ഞെടുക്കുക.</string>
-    <string name="save_data_on_mobile">മൊബൈൽ നെറ്റ്‌വർക്കിൽ ഡാറ്റ ലാഭിക്കുക</string>
-    <string name="save_data_on_mobile_desc">ഓഡിയോ നിലവാരം Auto ആണെങ്കിൽ, മൊബൈൽ ഡാറ്റയിൽ 128 kbps-ൽ സ്ട്രീം ചെയ്യുക. എല്ലായിടത്തും പൂർണ്ണ നിലവാരത്തിന് ഓഫാക്കുക</string>
     <string name="download_wifi_only">Wi-Fi-ൽ മാത്രം ഡൗൺലോഡ് ചെയ്യുക</string>
     <string name="download_wifi_only_desc">ഡൗൺലോഡുകൾ Wi-Fi-നായി കാത്തിരിക്കും, കണക്റ്റ് ചെയ്താൽ സ്വയം തുടരും</string>
     <string name="qs_tile_playback">പ്ലേ അല്ലെങ്കിൽ പോസ്</string>
@@ -814,7 +812,7 @@
     <string name="show_home_search_bar">ഹോമിൽ സെർച്ച് ബാർ കാണിക്കുക</string>
     <string name="show_home_search_bar_desc">തിരയൽ ടാബിൽ നിന്ന് നിങ്ങൾക്ക് ഇപ്പോഴും തിരയാം</string>
     <string name="lyrics_sources_group">ഉറവിടങ്ങളും വിവർത്തനവും</string>
-    <string name="hint_player">നിലവാരം, ക്രോസ്ഫേഡ്, സ്ലീപ്പ് ടൈമർ, ക്യൂ</string>
+    <string name="hint_player">ക്രോസ്ഫേഡ്, സ്ലീപ്പ് ടൈമർ, ക്യൂ</string>
     <string name="hint_content">പ്രദേശം, എക്സ്പ്ലിസിറ്റ്, വീഡിയോ പാട്ടുകൾ</string>
     <string name="hint_lyrics">വരി ഉറവിടങ്ങളും സ്വയം വിവർത്തനവും</string>
     <string name="hint_android_auto">കാറിലെ ലേഔട്ട്</string>

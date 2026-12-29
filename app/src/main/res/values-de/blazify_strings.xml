@@ -665,8 +665,6 @@
     <string name="hidden_songs_desc">Songs, die dir nicht mehr vorgespielt werden sollen</string>
     <string name="hidden_songs_empty">Keine ausgeblendeten Songs. Wähle im Menü eines Songs „Diesen Song nicht abspielen“, um ihn auszublenden.</string>
     <string name="unhide">Einblenden</string>
-    <string name="save_data_on_mobile">Im Mobilfunknetz Daten sparen</string>
-    <string name="save_data_on_mobile_desc">Bei Audioqualität Automatisch mit 128 kbit/s über mobile Daten streamen. Ausschalten für volle Qualität überall</string>
     <string name="download_wifi_only">Nur über WLAN herunterladen</string>
     <string name="download_wifi_only_desc">Downloads warten auf WLAN und laufen von selbst weiter, sobald du verbunden bist</string>
     <string name="qs_tile_playback">Abspielen oder pausieren</string>
@@ -772,7 +770,7 @@
     <string name="show_home_search_bar">Suchleiste auf der Startseite anzeigen</string>
     <string name="show_home_search_bar_desc">Du kannst weiterhin über den Tab Suche suchen</string>
     <string name="lyrics_sources_group">Quellen &amp; Übersetzung</string>
-    <string name="hint_player">Qualität, Crossfade, Schlaf-Timer, Warteschlange</string>
+    <string name="hint_player">Crossfade, Schlaf-Timer, Warteschlange</string>
     <string name="hint_content">Region, explizit, Musikvideos</string>
     <string name="hint_lyrics">Songtextquellen und automatische Übersetzung</string>
     <string name="hint_android_auto">Layout im Auto</string>

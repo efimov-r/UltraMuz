@@ -6,7 +6,6 @@
 
 package com.blazify.music.utils
 
-import android.net.ConnectivityManager
 import android.net.Uri
 import androidx.media3.common.PlaybackException
 import com.blazify.innertube.NewPipeExtractor
@@ -18,7 +17,6 @@ import com.blazify.innertube.models.YouTubeClient.Companion.VISIONOS
 import com.blazify.innertube.models.YouTubeClient.Companion.WEB_CREATOR
 import com.blazify.innertube.models.YouTubeClient.Companion.WEB_REMIX
 import com.blazify.innertube.models.response.PlayerResponse
-import com.blazify.music.constants.AudioQuality
 import com.blazify.music.utils.YTPlayerUtils.MAIN_CLIENT
 import com.blazify.music.utils.YTPlayerUtils.STREAM_FALLBACK_CLIENTS
 import com.blazify.music.utils.YTPlayerUtils.validateStatus
@@ -332,10 +330,6 @@ object YTPlayerUtils {
     @Volatile
     var disabledStreamClients: Set<String> = emptySet()
 
-    // Settings → Player → Save data on mobile networks. Only changes Auto quality.
-    @Volatile
-    var saveDataOnMobile: Boolean = true
-
     /**
      * Told when the session identity has to be replaced, so it can be kept.
      *
@@ -488,8 +482,6 @@ object YTPlayerUtils {
     suspend fun playerResponseForPlayback(
         videoId: String,
         playlistId: String? = null,
-        audioQuality: AudioQuality,
-        connectivityManager: ConnectivityManager,
     ): Result<PlaybackData> {
         // Refused a moment ago: every client would only say so again, two seconds later.
         unavailableSongs[videoId]?.let { refusedAt ->
@@ -502,13 +494,13 @@ object YTPlayerUtils {
             unavailableSongs.remove(videoId)
         }
 
-        val first = resolveWithHeadStart(videoId, playlistId, audioQuality, connectivityManager)
+        val first = resolveWithHeadStart(videoId, playlistId)
         if (first.isSuccess) return first
         // A fresh identity does not change what YouTube will play in this country.
         if (isSongUnavailable(first.exceptionOrNull())) return first
 
         if (!renewIdentity()) return first
-        return resolveForPlayback(videoId, playlistId, audioQuality, connectivityManager)
+        return resolveForPlayback(videoId, playlistId)
     }
 
     /** How long the usual way gets before a client that needs no token is asked as well. */
@@ -527,15 +519,13 @@ object YTPlayerUtils {
     private suspend fun resolveWithHeadStart(
         videoId: String,
         playlistId: String?,
-        audioQuality: AudioQuality,
-        connectivityManager: ConnectivityManager,
     ): Result<PlaybackData> = coroutineScope {
-        val usual = async(Dispatchers.IO) { resolveForPlayback(videoId, playlistId, audioQuality, connectivityManager) }
+        val usual = async(Dispatchers.IO) { resolveForPlayback(videoId, playlistId) }
         val quickClient = quickClient() ?: return@coroutineScope usual.await()
         withTimeoutOrNull(HEAD_START_MS) { usual.await() }?.let { return@coroutineScope it }
 
         Timber.tag(TAG).i("$videoId is slow to resolve: asking ${quickClient.clientName} ${quickClient.clientVersion} as well")
-        val quick = async(Dispatchers.IO) { resolveQuick(videoId, playlistId, quickClient, audioQuality, connectivityManager) }
+        val quick = async(Dispatchers.IO) { resolveQuick(videoId, playlistId, quickClient) }
         val firstDone = select<Pair<String, Result<PlaybackData>>> {
             usual.onAwait { "usual" to it }
             quick.onAwait { "quick" to it }
@@ -576,13 +566,11 @@ object YTPlayerUtils {
         videoId: String,
         playlistId: String?,
         client: YouTubeClient,
-        audioQuality: AudioQuality,
-        connectivityManager: ConnectivityManager,
     ): Result<PlaybackData> = runCatching {
         val response = YouTube.player(videoId, playlistId, client, null, null).getOrThrow()
         check(response.playabilityStatus.status == "OK") { "${client.clientName}: ${response.playabilityStatus.reason}" }
         check(response.videoDetails?.isLive != true) { "a live broadcast" }
-        val format = checkNotNull(findFormat(response, audioQuality, connectivityManager)) { "no format" }
+        val format = checkNotNull(findFormat(response)) { "no format" }
         val url = checkNotNull(format.url) { "no direct address" }
         check(validateStatus(url, format.contentLength)) { "stream refused" }
         PlaybackData(
@@ -599,13 +587,10 @@ object YTPlayerUtils {
     private suspend fun resolveForPlayback(
         videoId: String,
         playlistId: String? = null,
-        audioQuality: AudioQuality,
-        connectivityManager: ConnectivityManager,
     ): Result<PlaybackData> = runCatching { coroutineScope {
         Timber.tag(TAG).d("=== PLAYER RESPONSE FOR PLAYBACK ===")
         Timber.tag(TAG).d("videoId: $videoId")
         Timber.tag(TAG).d("playlistId: $playlistId")
-        Timber.tag(TAG).d("audioQuality: $audioQuality")
 
         // Check if this is an uploaded/privately owned track
         val isUploadedTrack = playlistId == "MLPT" || playlistId?.contains("MLPT") == true
@@ -797,14 +782,7 @@ object YTPlayerUtils {
             else -> -1
         }
 
-        var bestFallbackFormat: PlayerResponse.StreamingData.Format? = null
-        var bestFallbackUrl: String? = null
-        var bestFallbackExpiry: Int? = null
-        var bestFallbackResponse: PlayerResponse? = null
-        var bestFallbackClient: String? = null
         var successClient: String? = null
-
-        val hasHighQuality = mainPlayerResponse.streamingData?.adaptiveFormats?.any { it.audioQuality == "AUDIO_QUALITY_HIGH" } == true
 
         // Without a token the main client's stream is not dropped, only moved to the back. Where
         // every other client is refused as well (a network YouTube is asking to prove it is not a
@@ -830,7 +808,6 @@ object YTPlayerUtils {
                 baseOrder
             }
         var successIndex: Int? = null
-        var bestFallbackIndex: Int? = null
 
         // Whether any client was turned away with a bot check. That is the identity being doubted,
         // not the song being blocked, and a fresh identity clears it; but the last client's answer
@@ -928,11 +905,7 @@ object YTPlayerUtils {
                     if (progressiveClient) {
                         progressiveFormat(responseToUse)
                     } else {
-                        findFormat(
-                            responseToUse,
-                            audioQuality,
-                            connectivityManager,
-                        )
+                        findFormat(responseToUse)
                     }
 
                 if (format == null) {
@@ -1043,42 +1016,6 @@ object YTPlayerUtils {
 
                 Timber.tag(logTag).d("Stream expires in: $streamExpiresInSeconds seconds")
 
-                fun scoreFallbackQuality(quality: String?): Int = when (quality) {
-                    "AUDIO_QUALITY_HIGH" -> 3
-                    "AUDIO_QUALITY_MEDIUM" -> 2
-                    "AUDIO_QUALITY_LOW" -> 1
-                    else -> 0
-                }
-
-                fun scoreFallbackCodec(mimeType: String): Int = when {
-                    mimeType.contains("opus", ignoreCase = true) -> 2
-                    mimeType.contains("mp4a", ignoreCase = true) -> 1
-                    else -> 0
-                }
-
-                // Never for the 360p last resort: it is kept only after its own test (below), as a stub of it
-                // played untested sat loading for a minute and a half.
-                if (audioQuality == AudioQuality.HIGH && format.audioQuality != "AUDIO_QUALITY_HIGH" && hasHighQuality && !currentClient.progressiveOnly) {
-                    val isBetter = bestFallbackFormat == null ||
-                        compareValuesBy(
-                            format, bestFallbackFormat,
-                            { scoreFallbackQuality(it.audioQuality) },
-                            { it.audioChannels ?: 2 },
-                            { scoreFallbackCodec(it.mimeType) },
-                            { it.bitrate }
-                        ) > 0
-                    if (isBetter) {
-                        Timber.tag(logTag).d("Saving fallback format: ${format.mimeType}, bitrate: ${format.bitrate}")
-                        bestFallbackFormat = format
-                        bestFallbackUrl = streamUrl
-                        bestFallbackExpiry = streamExpiresInSeconds
-                        bestFallbackResponse = streamPlayerResponse
-                        bestFallbackClient = currentClient.clientName
-                        bestFallbackIndex = clientIndex
-                    }
-                    continue
-                }
-
                 // The 360p last resort is tested all the same: YouTube sometimes keeps only a stub
                 // of that file (76 KB of a three-minute song, then "not found"), and played
                 // untested the song sat loading for a minute and a half before failing.
@@ -1146,16 +1083,6 @@ object YTPlayerUtils {
                     botChecked = true
                 }
             }
-        }
-
-        if (audioQuality == AudioQuality.HIGH && format?.audioQuality != "AUDIO_QUALITY_HIGH" && bestFallbackFormat != null) {
-            Timber.tag(logTag).d("Using best fallback format: ${bestFallbackFormat.mimeType}, bitrate: ${bestFallbackFormat.bitrate}")
-            format = bestFallbackFormat
-            streamUrl = bestFallbackUrl
-            streamExpiresInSeconds = bestFallbackExpiry
-            streamPlayerResponse = bestFallbackResponse
-            successClient = bestFallbackClient
-            successIndex = bestFallbackIndex
         }
 
         if (streamPlayerResponse == null) {
@@ -1248,80 +1175,8 @@ object YTPlayerUtils {
             ?.let { formats -> formats.firstOrNull { it.itag == 18 } ?: formats.minByOrNull { it.bitrate } }
             ?.also { Timber.tag(logTag).d("Progressive format: itag=${it.itag}, ${it.mimeType}") }
 
-    private fun findFormat(
-        playerResponse: PlayerResponse,
-        audioQuality: AudioQuality,
-        connectivityManager: ConnectivityManager,
-    ): PlayerResponse.StreamingData.Format? {
-        Timber.tag(logTag).d("Finding format with audioQuality: $audioQuality, network metered: ${connectivityManager.isActiveNetworkMetered}")
-
-        val adaptiveFormats = playerResponse.streamingData?.adaptiveFormats ?: return null
-
-        val audioCapableFormats = adaptiveFormats.filter { it.isAudio }
-        if (audioCapableFormats.isEmpty()) return null
-
-        val maxBitrate = audioCapableFormats.maxOfOrNull { it.bitrate } ?: return null
-
-        fun scoreCodec(mimeType: String): Int = when {
-            mimeType.contains("opus", ignoreCase = true) -> 2
-            mimeType.contains("mp4a", ignoreCase = true) -> 1
-            else -> 0
-        }
-
-        val format = when (audioQuality) {
-            AudioQuality.HIGH -> {
-                audioCapableFormats.maxWithOrNull(
-                    compareBy<PlayerResponse.StreamingData.Format> { format ->
-                        when (format.audioQuality) {
-                            "AUDIO_QUALITY_HIGH" -> 3
-                            "AUDIO_QUALITY_MEDIUM" -> 2
-                            "AUDIO_QUALITY_LOW" -> 1
-                            else -> 0
-                        }
-                    }.thenBy { it.audioChannels ?: 2 }
-                        .thenBy { scoreCodec(it.mimeType) }
-                        .thenBy { it.bitrate }
-                )
-            }
-
-            AudioQuality.LOW -> {
-                val cappedFormats = audioCapableFormats.filter { it.bitrate <= 128000 }
-                val lowFormat = cappedFormats
-                    .filter { it.isOriginal }
-                    .maxByOrNull { it.bitrate }
-                    ?: cappedFormats.maxByOrNull { it.bitrate }
-                    ?: audioCapableFormats
-                        .filter { it.isOriginal }
-                        .minByOrNull { kotlin.math.abs(it.bitrate.toDouble() - 128000.0) }
-                    ?: audioCapableFormats.maxByOrNull { it.bitrate }
-
-                if (lowFormat != null) {
-                    Timber.tag(logTag).d("Selected LOW format: itag=${lowFormat.itag}, bitrate: ${lowFormat.bitrate}")
-                }
-
-                lowFormat
-            }
-
-            AudioQuality.AUTO -> {
-                val targetBitrate =
-                    if (saveDataOnMobile && connectivityManager.isActiveNetworkMetered) 128000.0 else maxBitrate.toDouble()
-                val cappedFormats = audioCapableFormats.filter { it.bitrate <= targetBitrate }
-                val autoFormat = cappedFormats
-                    .filter { it.isOriginal }
-                    .maxByOrNull { it.bitrate }
-                    ?: cappedFormats.maxByOrNull { it.bitrate }
-                    ?: audioCapableFormats
-                        .filter { it.isOriginal }
-                        .minByOrNull { kotlin.math.abs(it.bitrate - targetBitrate) }
-                    ?: audioCapableFormats.maxByOrNull { it.bitrate }
-
-                if (autoFormat != null) {
-                    Timber.tag(logTag).d("Selected AUTO format: itag=${autoFormat.itag}, bitrate: ${autoFormat.bitrate}")
-                }
-
-                autoFormat
-            }
-        }
+    private fun findFormat(playerResponse: PlayerResponse): PlayerResponse.StreamingData.Format? {
+        val format = bestAudioFormat(playerResponse.streamingData?.adaptiveFormats.orEmpty())
 
         if (format != null) {
             Timber.tag(logTag).d("Selected format: itag=${format.itag}, mimeType=${format.mimeType}, bitrate=${format.bitrate}, audioQuality label: ${format.audioQuality}")

@@ -631,8 +631,6 @@
     <string name="blocked_artists">బ్లాక్ చేసిన కళాకారులు</string>
     <string name="blocked_artists_desc">మీరు వినకూడదని అడిగిన కళాకారులు</string>
     <string name="blocked_artists_empty">బ్లాక్ చేసిన కళాకారులు లేరు. ఒకరిని బ్లాక్ చేయడానికి కళాకారుడు లేదా పాట మెనూలో బ్లాక్ ఎంచుకోండి.</string>
-    <string name="save_data_on_mobile">మొబైల్ నెట్‌వర్క్‌లలో డేటా ఆదా చేయి</string>
-    <string name="save_data_on_mobile_desc">ఆడియో నాణ్యత ఆటోలో ఉన్నప్పుడు, మొబైల్ డేటాలో 128 kbpsతో స్ట్రీమ్ చేయి. అన్ని చోట్లా పూర్తి నాణ్యత కోసం ఆఫ్ చేయండి</string>
     <string name="download_wifi_only">Wi-Fiలో మాత్రమే డౌన్‌లోడ్ చేయి</string>
     <string name="download_wifi_only_desc">డౌన్‌లోడ్‌లు Wi-Fi కోసం వేచి ఉండి, మీరు కనెక్ట్ అయిన వెంటనే వాటంతట అవే కొనసాగుతాయి</string>
     <string name="qs_tile_playback">ప్లే లేదా పాజ్</string>
@@ -823,7 +821,7 @@
     <string name="show_home_search_bar">హోమ్‌లో సెర్చ్ బార్ చూపు</string>
     <string name="show_home_search_bar_desc">సెర్చ్ ట్యాబ్ నుండి మీరు ఇప్పటికీ వెతకవచ్చు</string>
     <string name="lyrics_sources_group">మూలాలు &amp; అనువాదం</string>
-    <string name="hint_player">నాణ్యత, క్రాస్‌ఫేడ్, స్లీప్ టైమర్, క్యూ</string>
+    <string name="hint_player">క్రాస్‌ఫేడ్, స్లీప్ టైమర్, క్యూ</string>
     <string name="hint_content">ప్రాంతం, ఎక్స్‌ప్లిసిట్, వీడియో పాటలు</string>
     <string name="hint_lyrics">సాహిత్య మూలాలు మరియు ఆటో-అనువాదం</string>
     <string name="hint_android_auto">కారులో లేఅవుట్</string>

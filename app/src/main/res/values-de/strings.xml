@@ -146,10 +146,6 @@
     <string name="content_country">Standard-Inhaltsland</string>
     <string name="system_default">System-Standard</string>
     <string name="player_and_audio">Player und Audio</string>
-    <string name="audio_quality">Tonqualität</string>
-    <string name="audio_quality_auto">Automatisch</string>
-    <string name="audio_quality_high">Hoch</string>
-    <string name="audio_quality_low">Niedrig</string>
     <string name="persistent_queue">Dauerhafte Warteschlange</string>
     <string name="skip_silence">Stille überspringen</string>
     <string name="audio_normalization">Audio-Normalisierung</string>

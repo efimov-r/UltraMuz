@@ -113,9 +113,6 @@
     <string name="content_language">Forvalginnholdspråk</string>
     <string name="system_default">Systemforvalg</string>
     <string name="player_and_audio">Spiller og lyd</string>
-    <string name="audio_quality">Lydkvalitet</string>
-    <string name="audio_quality_auto">Automatisk</string>
-    <string name="audio_quality_high">Høy</string>
     <string name="queue">Kø</string>
     <string name="persistent_queue">Vedvarende kø</string>
     <string name="persistent_queue_desc">Gjenopprett køen din når programmet starter</string>
@@ -195,7 +192,6 @@
     <string name="squiggly">Snirklete</string>
     <string name="big">Stor</string>
     <string name="content_country">Forvalginnholdsland</string>
-    <string name="audio_quality_low">Lav</string>
     <string name="auto_skip_next_on_error">Hopp til neste sang automatisk når en feil oppstår</string>
     <string name="audio_normalization">Lydnormalisering</string>
     <string name="song_cache">Sanghurtiglagring</string>

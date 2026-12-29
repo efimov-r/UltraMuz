@@ -131,10 +131,6 @@
     <string name="content_country">ডিফল্ট কনটেন্ট দেশ</string>
     <string name="system_default">সিস্টেমের ডিফল্ট</string>
     <string name="player_and_audio">প্লেয়ার এবং অডিও</string>
-    <string name="audio_quality">অডিওর মান</string>
-    <string name="audio_quality_auto">স্বয়ংক্রিয়</string>
-    <string name="audio_quality_high">উচ্চ</string>
-    <string name="audio_quality_low">নিম্ন</string>
     <string name="persistent_queue">অবিরাম সারি</string>
     <string name="skip_silence">নীরবতা এড়িয়ে যান</string>
     <string name="audio_normalization">অডিও স্বাভাবিকীকরণ</string>

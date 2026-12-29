@@ -166,10 +166,6 @@
     <string name="content_country">ประเทศเริ่มต้นของเนื้อหา</string>
     <string name="system_default">ค่าเริ่มต้นของระบบ</string>
     <string name="player_and_audio">เครื่องเล่นและเสียง</string>
-    <string name="audio_quality">คุณภาพเสียง</string>
-    <string name="audio_quality_auto">อัตโนมัติ</string>
-    <string name="audio_quality_high">สูง</string>
-    <string name="audio_quality_low">ต่ำ</string>
     <string name="queue">คิวเพลง</string>
     <string name="persistent_queue">บันทึกคิวเพลงล่าสุด</string>
     <string name="persistent_queue_desc">กู้คืนคิวเพลงล่าสุดเมื่อเปิดแอป</string>

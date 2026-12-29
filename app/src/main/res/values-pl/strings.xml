@@ -162,10 +162,6 @@
     <string name="content_country">Domyślny kraj zawartości</string>
     <string name="system_default">Domyślny systemu</string>
     <string name="player_and_audio">Odtwarzacz i audio</string>
-    <string name="audio_quality">Jakość audio</string>
-    <string name="audio_quality_auto">Automatyczna</string>
-    <string name="audio_quality_high">Wysoka</string>
-    <string name="audio_quality_low">Niska</string>
     <string name="persistent_queue">Trwała kolejka</string>
     <string name="skip_silence">Pomiń ciszę</string>
     <string name="audio_normalization">Normalizacja audio</string>

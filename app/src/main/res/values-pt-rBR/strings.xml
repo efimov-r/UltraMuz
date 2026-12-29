@@ -154,10 +154,6 @@
     <string name="content_country">País padrão do conteúdo</string>
     <string name="system_default">Padrão do sistema</string>
     <string name="player_and_audio">Tocador e áudio</string>
-    <string name="audio_quality">Qualidade do áudio</string>
-    <string name="audio_quality_auto">Automática</string>
-    <string name="audio_quality_high">Alta</string>
-    <string name="audio_quality_low">Baixa</string>
     <string name="persistent_queue">Fila persistente</string>
     <string name="skip_silence">Pular silêncio</string>
     <string name="audio_normalization">Normalização de áudio</string>

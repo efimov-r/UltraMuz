@@ -639,8 +639,6 @@
     <string name="blocked_artists">Блокирани изпълнители</string>
     <string name="blocked_artists_desc">Изпълнители, които сте поискали да не чувате</string>
     <string name="blocked_artists_empty">Няма блокирани изпълнители. Изберете „Блокирай“ в менюто на изпълнител или песен, за да блокирате.</string>
-    <string name="save_data_on_mobile">Пести данни в мобилни мрежи</string>
-    <string name="save_data_on_mobile_desc">При качество на звука „Автоматично“ стриймва с 128 kbps през мобилни данни. Изключете за пълно качество навсякъде</string>
     <string name="download_wifi_only">Изтегляне само през Wi-Fi</string>
     <string name="download_wifi_only_desc">Изтеглянията изчакват Wi-Fi и продължават сами, щом се свържете</string>
     <string name="qs_tile_playback">Пусни или спри</string>
@@ -831,7 +829,7 @@
     <string name="show_home_search_bar">Показвай лентата за търсене в Начало</string>
     <string name="show_home_search_bar_desc">Все още можете да търсите от раздела „Търсене“</string>
     <string name="lyrics_sources_group">Източници и превод</string>
-    <string name="hint_player">Качество, плавен преход, таймер за заспиване, опашка</string>
+    <string name="hint_player">Плавен преход, таймер за заспиване, опашка</string>
     <string name="hint_content">Регион, нецензурно съдържание, видео песни</string>
     <string name="hint_lyrics">Източници на текстове и автоматичен превод</string>
     <string name="hint_android_auto">Оформление в колата</string>

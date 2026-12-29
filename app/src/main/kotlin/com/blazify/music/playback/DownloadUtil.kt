@@ -7,20 +7,17 @@
 package com.blazify.music.playback
 
 import android.content.Context
-import android.net.ConnectivityManager
-import androidx.core.content.getSystemService
-import androidx.core.net.toUri
 import androidx.media3.database.DatabaseProvider
+import androidx.media3.datasource.DataSpec
 import androidx.media3.datasource.ResolvingDataSource
 import androidx.media3.datasource.cache.Cache
 import androidx.media3.datasource.cache.CacheDataSource
+import androidx.media3.datasource.cache.ContentMetadata
 import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.offline.Download
 import androidx.media3.exoplayer.offline.DownloadManager
 import androidx.media3.exoplayer.offline.DownloadNotificationHelper
 import com.blazify.innertube.YouTube
-import com.blazify.music.constants.AudioQuality
-import com.blazify.music.constants.AudioQualityKey
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.FormatEntity
 import com.blazify.music.db.entities.SongEntity
@@ -30,7 +27,6 @@ import com.blazify.music.lyrics.LyricsHelper
 import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.utils.OfflineCovers
 import com.blazify.music.utils.YTPlayerUtils
-import com.blazify.music.utils.enumPreference
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.DelicateCoroutinesApi
@@ -70,8 +66,6 @@ constructor(
     private val lyricsHelper: LyricsHelper,
 ) {
     private val TAG = "DownloadUtil"
-    private val connectivityManager = context.getSystemService<ConnectivityManager>()!!
-    private val audioQuality by enumPreference(context, AudioQualityKey, AudioQuality.AUTO)
     // Read and written by up to three downloads at once, so a map made for that.
     private val songUrlCache = java.util.concurrent.ConcurrentHashMap<String, Pair<String, Long>>()
 
@@ -84,7 +78,7 @@ constructor(
             CacheDataSource
                 .Factory()
                 .setCache(playerCache)
-                // What the player already holds is read from here, but a download is not written
+                // A song the player already holds whole is read from here, but a download is not written
                 // into the player's cache as well: it is kept in the download cache. Writing both
                 // put every downloaded byte on the phone twice, and one long mix pushed out of the
                 // player's cache the songs that had been listened to.
@@ -107,29 +101,32 @@ constructor(
         ) { dataSpec ->
             val mediaId = dataSpec.key ?: error("No media id")
 
-            // Only a song already whole in the cache can be copied without an address. One played
-            // part of the way through is cached only that far, and the rest still has to come from
-            // YouTube — checking just its first byte sent those downloads out with no address for
-            // the rest, and they failed. That is most of a playlist someone has been listening to.
+            // A download that began online goes on from the same address, whatever the player has
+            // cached meanwhile.
+            songUrlCache[mediaId]?.takeIf { it.second > System.currentTimeMillis() }?.let {
+                return@Factory fromNetwork(dataSpec, it.first)
+            }
+
+            // The size of the file this download began with, when it is picked up part way.
+            val begunLength =
+                ContentMetadata.getContentLength(downloadCache.getContentMetadata(mediaId))
+                    .takeIf { dataSpec.position > 0 && it > 0 }
+
+            // Only a song already whole in the cache is copied from there. Of one played part of the
+            // way through nothing is taken: YouTube may offer another file now, and the download came
+            // out as halves of two files that broke where they met.
             val knownLength = runBlocking(Dispatchers.IO) { database.format(mediaId).first()?.contentLength }
             if (knownLength != null &&
                 knownLength > dataSpec.position &&
-                playerCache.isCached(mediaId, dataSpec.position, knownLength - dataSpec.position)
+                (begunLength == null || begunLength == knownLength) &&
+                playerCache.isCached(mediaId, 0, knownLength)
             ) {
-                return@Factory dataSpec
-            }
-
-            songUrlCache[mediaId]?.takeIf { it.second > System.currentTimeMillis() }?.let {
-                return@Factory dataSpec.withUri(it.first.toUri())
+                // Up to the end and no further: past it there is only the song's ID to ask for.
+                return@Factory if (dataSpec.length < 0) dataSpec.subrange(0, knownLength - dataSpec.position) else dataSpec
             }
 
             val playbackData = runBlocking(Dispatchers.IO) {
-                YTPlayerUtils.playerResponseForPlayback(
-                    mediaId,
-                    // A download is kept, so Auto means full quality even on mobile data.
-                    audioQuality = if (audioQuality == AudioQuality.AUTO) AudioQuality.HIGH else audioQuality,
-                    connectivityManager = connectivityManager,
-                )
+                YTPlayerUtils.playerResponseForPlayback(mediaId)
             }.getOrElse { error ->
                 // Only a song YouTube will not play at all is given up on. Anything else — a busy
                 // moment with a whole playlist asked for at once, a check that clears, a dropped
@@ -165,6 +162,12 @@ constructor(
                     response.header("Content-Length")?.toLongOrNull()
                 }
             }.getOrNull()
+
+            // The rest of another file does not fit what is saved already. The download waits and asks
+            // again, and if the same file never comes back it starts over at the next start of the app.
+            if (begunLength != null && actualContentLength != null && begunLength != actualContentLength) {
+                throw IOException("Only another file of $mediaId is offered now")
+            }
 
             database.query {
                 if (actualContentLength != null) {
@@ -213,8 +216,17 @@ constructor(
             val now = System.currentTimeMillis()
             songUrlCache.values.removeIf { it.second <= now }
             songUrlCache[mediaId] = streamUrl to (now + playbackData.streamExpiresInSeconds * 1000L)
-            dataSpec.withUri(streamUrl.toUri())
+            fromNetwork(dataSpec, streamUrl)
         }
+
+    /**
+     * Reads from [streamUrl] alone. The player's cache keeps songs under their IDs, so a read
+     * without one passes by whatever part of the song it holds.
+     */
+    private fun fromNetwork(
+        dataSpec: DataSpec,
+        streamUrl: String,
+    ): DataSpec = dataSpec.buildUpon().setUri(streamUrl).setKey(null).build()
 
     val downloadNotificationHelper =
         DownloadNotificationHelper(context, ExoDownloadService.CHANNEL_ID)
@@ -357,6 +369,8 @@ constructor(
                     val tries = retries.getInt(id, 0)
                     if (wanted && tries < MAX_RETRIES) {
                         retries.edit().putInt(id, tries + 1).apply()
+                        // From the beginning: the file its saved part belongs to may be gone.
+                        downloadCache.removeResource(id)
                         again += download
                     } else {
                         retries.edit().remove(id).apply()

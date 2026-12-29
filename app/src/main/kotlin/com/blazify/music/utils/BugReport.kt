@@ -19,7 +19,6 @@ import androidx.annotation.StringRes
 import androidx.core.content.getSystemService
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.floatPreferencesKey
-import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
@@ -146,7 +145,6 @@ object BugReport {
             parts += "crossfade ${b("crossfadeEnabled") ?: false}"
             parts += "skip silence ${b("skipSilence") ?: false}"
             parts += "loudness normalisation ${b("audioNormalization") ?: "default"}"
-            parts += "quality ${p[stringPreferencesKey("audioQuality")] ?: "default"}"
             parts += "volume slider ${p[floatPreferencesKey("playerVolume")] ?: 1f}"
         } else {
             parts += "settings not read yet"

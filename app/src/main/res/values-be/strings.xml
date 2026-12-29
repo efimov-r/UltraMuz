@@ -157,10 +157,6 @@
     <string name="content_country">Краіна змесціва</string>
     <string name="system_default">Прытрымлівацца сістэмнай</string>
     <string name="player_and_audio">Прайгравальнік ды аўдыя</string>
-    <string name="audio_quality">Якасць аўдыя</string>
-    <string name="audio_quality_auto">Аўта</string>
-    <string name="audio_quality_high">Высокая</string>
-    <string name="audio_quality_low">Нізкая</string>
     <string name="persistent_queue">Сталая чарга</string>
     <string name="skip_silence">Прапусціць цішыню</string>
     <string name="audio_normalization">Нармалізацыя аўдыя</string>

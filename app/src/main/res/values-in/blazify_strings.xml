@@ -660,8 +660,6 @@
     <string name="hidden_songs_desc">Lagu yang Anda minta agar tidak diputarkan</string>
     <string name="hidden_songs_empty">Tidak ada lagu tersembunyi. Pilih Jangan putar lagu ini di menu lagu untuk menyembunyikannya.</string>
     <string name="unhide">Tampilkan lagi</string>
-    <string name="save_data_on_mobile">Hemat data di jaringan seluler</string>
-    <string name="save_data_on_mobile_desc">Jika kualitas audio Otomatis, streaming 128 kbps saat memakai data seluler. Matikan untuk kualitas penuh di mana saja</string>
     <string name="download_wifi_only">Unduh hanya lewat Wi-Fi</string>
     <string name="download_wifi_only_desc">Unduhan menunggu Wi-Fi dan lanjut sendiri setelah Anda terhubung</string>
     <string name="qs_tile_playback">Putar atau jeda</string>
@@ -766,7 +764,7 @@
     <string name="show_home_search_bar">Tampilkan bilah pencarian di Beranda</string>
     <string name="show_home_search_bar_desc">Anda tetap bisa mencari dari tab Cari</string>
     <string name="lyrics_sources_group">Sumber &amp; terjemahan</string>
-    <string name="hint_player">Kualitas, transisi silang, waktu tidur, antrean</string>
+    <string name="hint_player">Transisi silang, waktu tidur, antrean</string>
     <string name="hint_content">Wilayah, eksplisit, video musik</string>
     <string name="hint_lyrics">Sumber lirik dan terjemahan otomatis</string>
     <string name="hint_android_auto">Tata letak di mobil</string>

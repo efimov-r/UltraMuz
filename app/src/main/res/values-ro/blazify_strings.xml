@@ -733,8 +733,6 @@
     <string name="blocked_artists">Artiști blocați</string>
     <string name="blocked_artists_desc">Artiștii pe care ai cerut să nu-i mai auzi</string>
     <string name="blocked_artists_empty">Niciun artist blocat. Alege Blochează din meniul unui artist sau al unei melodii pentru a bloca unul.</string>
-    <string name="save_data_on_mobile">Economisește date pe rețelele mobile</string>
-    <string name="save_data_on_mobile_desc">Cu calitatea audio pe Automată, redă la 128 kbps pe datele mobile. Dezactivează pentru calitate maximă peste tot</string>
     <string name="download_wifi_only">Descarcă doar prin Wi-Fi</string>
     <string name="download_wifi_only_desc">Descărcările așteaptă o rețea Wi-Fi și continuă singure după ce te conectezi</string>
     <string name="qs_tile_playback">Redă sau întrerupe</string>
@@ -848,7 +846,7 @@
     <string name="show_home_search_bar">Afișează bara de căutare pe ecranul Acasă</string>
     <string name="show_home_search_bar_desc">Poți căuta în continuare din fila Căutare</string>
     <string name="lyrics_sources_group">Surse și traducere</string>
-    <string name="hint_player">Calitate, tranziție lină, temporizator de somn, coadă</string>
+    <string name="hint_player">Tranziție lină, temporizator de somn, coadă</string>
     <string name="hint_content">Regiune, conținut explicit, videoclipuri</string>
     <string name="hint_lyrics">Surse de versuri și traducere automată</string>
     <string name="hint_android_auto">Aspect pentru mașină</string>

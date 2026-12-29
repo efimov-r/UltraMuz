@@ -75,14 +75,12 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
-import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.media3.common.Player
@@ -222,7 +220,6 @@ private fun NewMiniPlayer(
     val swipeSensitivity by rememberPreference(SwipeSensitivityKey, 0.73f)
     val swipeThumbnail by rememberPreference(SwipeThumbnailKey, true)
 
-    val layoutDirection = LocalLayoutDirection.current
     val coroutineScope = rememberCoroutineScope()
 
     val windowInfo = LocalWindowInfo.current
@@ -328,12 +325,10 @@ private fun NewMiniPlayer(
                                 onHorizontalDrag = { change, dragAmount ->
                                     // Claim the gesture so the parent sheet doesn't fight it mid-swipe.
                                     change.consume()
-                                    val adjustedDragAmount =
-                                        if (layoutDirection == LayoutDirection.Rtl) -dragAmount else dragAmount
                                     val canSkipPrevious = playerConnection.player.previousMediaItemIndex != -1
                                     val canSkipNext = playerConnection.player.nextMediaItemIndex != -1
-                                    val tryingToSwipeRight = adjustedDragAmount > 0
-                                    val tryingToSwipeLeft = adjustedDragAmount < 0
+                                    val tryingToSwipeRight = dragAmount > 0
+                                    val tryingToSwipeLeft = dragAmount < 0
                                     val allowLeft = tryingToSwipeLeft && canSkipNext
                                     val allowRight = tryingToSwipeRight && canSkipPrevious
 
@@ -342,9 +337,9 @@ private fun NewMiniPlayer(
                                             (tryingToSwipeLeft && !canSkipNext && offsetXAnimatable.value > 0)
 
                                     if (allowLeft || allowRight || canReturnToCenter) {
-                                        totalDragDistance += kotlin.math.abs(adjustedDragAmount)
+                                        totalDragDistance += kotlin.math.abs(dragAmount)
                                         coroutineScope.launch {
-                                            offsetXAnimatable.snapTo(offsetXAnimatable.value + adjustedDragAmount)
+                                            offsetXAnimatable.snapTo(offsetXAnimatable.value + dragAmount)
                                         }
                                     }
                                 },
@@ -696,7 +691,6 @@ private fun LegacyMiniPlayer(
     val swipeSensitivity by rememberPreference(SwipeSensitivityKey, 0.73f)
     val swipeThumbnail by rememberPreference(SwipeThumbnailKey, true)
 
-    val layoutDirection = LocalLayoutDirection.current
     val coroutineScope = rememberCoroutineScope()
 
     val windowInfo = LocalWindowInfo.current
@@ -757,12 +751,10 @@ private fun LegacyMiniPlayer(
                                 },
                                 onHorizontalDrag = { change, dragAmount ->
                                     change.consume()
-                                    val adjustedDragAmount =
-                                        if (layoutDirection == LayoutDirection.Rtl) -dragAmount else dragAmount
                                     val canSkipPrevious = playerConnection.player.previousMediaItemIndex != -1
                                     val canSkipNext = playerConnection.player.nextMediaItemIndex != -1
-                                    val tryingToSwipeRight = adjustedDragAmount > 0
-                                    val tryingToSwipeLeft = adjustedDragAmount < 0
+                                    val tryingToSwipeRight = dragAmount > 0
+                                    val tryingToSwipeLeft = dragAmount < 0
                                     val allowLeft = tryingToSwipeLeft && canSkipNext
                                     val allowRight = tryingToSwipeRight && canSkipPrevious
 
@@ -771,9 +763,9 @@ private fun LegacyMiniPlayer(
                                             (tryingToSwipeLeft && !canSkipNext && offsetXAnimatable.value > 0)
 
                                     if (allowLeft || allowRight || canReturnToCenter) {
-                                        totalDragDistance += kotlin.math.abs(adjustedDragAmount)
+                                        totalDragDistance += kotlin.math.abs(dragAmount)
                                         coroutineScope.launch {
-                                            offsetXAnimatable.snapTo(offsetXAnimatable.value + adjustedDragAmount)
+                                            offsetXAnimatable.snapTo(offsetXAnimatable.value + dragAmount)
                                         }
                                     }
                                 },

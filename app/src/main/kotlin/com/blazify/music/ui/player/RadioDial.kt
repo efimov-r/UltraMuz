@@ -49,7 +49,6 @@ import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -80,7 +79,6 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.semantics.ProgressBarRangeInfo
 import androidx.compose.ui.semantics.progressBarRangeInfo
 import androidx.compose.ui.semantics.semantics
@@ -91,7 +89,6 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
-import androidx.compose.ui.unit.LayoutDirection
 import androidx.core.graphics.ColorUtils
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
@@ -236,26 +233,24 @@ fun RadioDial(
     val latestSeek by rememberUpdatedState(onSeek)
     val latestScrub by rememberUpdatedState(onScrub)
 
-    // A radio's dial reads left to right in every language.
-    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-        BoxWithConstraints(modifier = modifier.aspectRatio(WHOLE_ASPECT)) {
-            val w = maxWidth
+    BoxWithConstraints(modifier = modifier.aspectRatio(WHOLE_ASPECT)) {
+        val w = maxWidth
 
-            // 0) The antenna standing on the cabinet's top right: drawn once.
-            Spacer(
-                Modifier
-                    .fillMaxWidth()
-                    .height(w * ANT_H)
-                    .graphicsLayer()
-                    .drawWithCache { buildAntennas() },
-            )
+        // 0) The antenna standing on the cabinet's top right: drawn once.
+        Spacer(
+            Modifier
+                .fillMaxWidth()
+                .height(w * ANT_H)
+                .graphicsLayer()
+                .drawWithCache { buildAntennas() },
+        )
 
-            Box(
-                Modifier
-                    .offset(y = w * ANT_H)
-                    .fillMaxWidth()
-                    .aspectRatio(RADIO_ASPECT),
-            ) {
+        Box(
+            Modifier
+                .offset(y = w * ANT_H)
+                .fillMaxWidth()
+                .aspectRatio(RADIO_ASPECT),
+        ) {
             // 1) Cabinet, grille, recesses, knob bodies, name plate: drawn once into its own layer.
             Spacer(
                 Modifier
@@ -401,7 +396,6 @@ fun RadioDial(
                             )
                         },
                 )
-            }
             }
         }
     }

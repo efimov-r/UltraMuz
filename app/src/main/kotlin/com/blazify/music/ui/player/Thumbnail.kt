@@ -54,13 +54,11 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
-import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.media3.common.C
@@ -201,7 +199,6 @@ fun Thumbnail(
 ) {
     val playerConnection = LocalPlayerConnection.current ?: return
     val context = LocalContext.current
-    val layoutDirection = LocalLayoutDirection.current
 
     // Collect states
     val mediaMetadata by playerConnection.mediaMetadata.collectAsState()
@@ -381,7 +378,6 @@ fun Thumbnail(
                                 hidePlayerThumbnail = hidePlayerThumbnail,
                                 cropAlbumArt = cropAlbumArt,
                                 textBackgroundColor = textBackgroundColor,
-                                layoutDirection = layoutDirection,
                                 seeker = playerSeeker,
                                 playerConnection = playerConnection,
                                 context = context,
@@ -450,7 +446,6 @@ private fun ThumbnailItem(
     hidePlayerThumbnail: Boolean,
     cropAlbumArt: Boolean,
     textBackgroundColor: Color,
-    layoutDirection: LayoutDirection,
     seeker: PlayerSeeker,
     playerConnection: com.blazify.music.playback.PlayerConnection,
     context: android.content.Context,
@@ -475,7 +470,7 @@ private fun ThumbnailItem(
                 // Render entire thumbnail item on separate hardware layer for smooth animations
                 compositingStrategy = CompositingStrategy.Offscreen
             }
-            .doubleTapToSeek(seeker, layoutDirection == LayoutDirection.Rtl),
+            .doubleTapToSeek(seeker),
         contentAlignment = Alignment.Center
     ) {
         Box(

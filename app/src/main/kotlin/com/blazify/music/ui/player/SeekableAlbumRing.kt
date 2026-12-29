@@ -72,7 +72,6 @@ fun SeekableAlbumRing(
     thumbColor: Color? = null,
     // Double-tap the artwork inside the ring to jump back or forward.
     onDoubleTapArt: ((forward: Boolean) -> Unit)? = null,
-    rtl: Boolean = false,
     // Shown in a gap cut into the top of the ring, e.g. the elapsed and total time. The ring
     // then runs from the gap's right edge round to its left edge.
     topLabel: (@Composable () -> Unit)? = null,
@@ -139,7 +138,7 @@ fun SeekableAlbumRing(
                             onDragCancel = { dragFraction = null },
                         )
                     }
-                    .pointerInput(onDoubleTapArt != null, rtl) {
+                    .pointerInput(onDoubleTapArt != null) {
                         // A tap on the ring jumps to that point. When double-tap seeking is
                         // on, taps on the artwork inside the ring are left for that instead.
                         val artRadius = minOf(size.width, size.height) / 2f - artPaddingDp.dp.toPx()
@@ -154,7 +153,7 @@ fun SeekableAlbumRing(
                             },
                             onDoubleTap = if (!artSeeks) null else { pos ->
                                 if (onArt(pos)) {
-                                    latestOnDoubleTapArt?.invoke((pos.x < size.width / 2f) == rtl)
+                                    latestOnDoubleTapArt?.invoke(pos.x >= size.width / 2f)
                                 } else {
                                     latestOnSeek(angleFraction(pos.x, pos.y, size.width, size.height, latestGap))
                                 }

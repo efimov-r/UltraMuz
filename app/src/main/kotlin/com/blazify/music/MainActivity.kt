@@ -465,6 +465,8 @@ class MainActivity : ComponentActivity() {
         if (savedInstanceState == null && isPlayLink(intent)) {
             MusicService.markOpenedForLink()
         }
+        // Swipes, sliders and icons only know left to right, so on a phone in Arabic, where the app
+        // is in English, the screens must not be mirrored either.
         window.decorView.layoutDirection = View.LAYOUT_DIRECTION_LTR
         WindowCompat.setDecorFitsSystemWindows(window, false)
 

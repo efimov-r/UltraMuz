@@ -9,8 +9,6 @@ package com.blazify.music.ui.player
 import com.blazify.music.ui.utils.ScrollsFor
 import com.blazify.music.utils.loadedBitmap
 import com.blazify.music.ui.utils.titleMarquee
-import androidx.compose.ui.platform.LocalLayoutDirection
-import androidx.compose.ui.unit.LayoutDirection
 import com.blazify.music.ui.component.PlayerBottomButton
 import androidx.activity.compose.BackHandler
 import android.content.ClipData
@@ -360,7 +358,6 @@ fun BottomSheetPlayer(
     val squigglySlider by rememberPreference(SquigglySliderKey, defaultValue = false)
 
     val playerSeeker = rememberPlayerSeeker(playerConnection)
-    val isRtlLayout = LocalLayoutDirection.current == LayoutDirection.Rtl
 
     val focusRequester = remember { FocusRequester() }
 
@@ -1290,7 +1287,6 @@ fun BottomSheetPlayer(
                     playerDesign = playerDesign,
                     mediaMetadata = mediaMetadata,
                     isLive = isLive,
-                    isRtlLayout = isRtlLayout,
                     isPlaying = isPlaying,
                     position = position,
                     sliderPosition = sliderPosition,
@@ -1397,7 +1393,6 @@ fun BottomSheetPlayer(
                         mediaMetadata = mediaMetadata,
                         playerConnection = playerConnection,
                         playerSeeker = playerSeeker,
-                        isRtlLayout = isRtlLayout,
                         textColor = TextBackgroundColor,
                         bottomPadding = bottomPadding,
                         controlsContent = controlsContent,
@@ -1457,7 +1452,6 @@ fun BottomSheetPlayer(
                             playerConnection.player.shuffleModeEnabled = !playerConnection.player.shuffleModeEnabled
                         },
                         seeker = playerSeeker,
-                        rtl = isRtlLayout,
                         modifier =
                             Modifier
                                 .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Horizontal)),
@@ -1574,7 +1568,7 @@ fun BottomSheetPlayer(
                             modifier = Modifier
                                 .weight(1f)
                                 .fillMaxWidth()
-                                .doubleTapToSeek(playerSeeker, isRtlLayout),
+                                .doubleTapToSeek(playerSeeker),
                         ) {
                             CassetteTape(
                                 isPlaying = isPlaying,
@@ -1644,7 +1638,7 @@ fun BottomSheetPlayer(
                             modifier = Modifier
                                 .weight(1f)
                                 .fillMaxWidth()
-                                .doubleTapToSeek(playerSeeker, isRtlLayout),
+                                .doubleTapToSeek(playerSeeker),
                         ) {
                             RadioDial(
                                 isPlaying = isPlaying,
@@ -1856,7 +1850,6 @@ private fun BoxScope.LandscapePlayer(
     playerDesign: PlayerDesign,
     mediaMetadata: MediaMetadata?,
     isLive: Boolean,
-    isRtlLayout: Boolean,
     isPlaying: Boolean,
     position: Long,
     sliderPosition: Long?,
@@ -1891,7 +1884,7 @@ private fun BoxScope.LandscapePlayer(
                     thumbnailUrl = mediaMetadata?.thumbnailUrl,
                     modifier = Modifier
                         .fillMaxSize()
-                        .doubleTapToSeek(playerSeeker, isRtlLayout),
+                        .doubleTapToSeek(playerSeeker),
                     horizontal = true,
                 )
             }
@@ -1946,7 +1939,6 @@ private fun BoxScope.LandscapePlayer(
                                     artPaddingDp = 18f,
                                     thumbColor = MaterialTheme.colorScheme.primary,
                                     onDoubleTapArt = { forward -> playerSeeker.seek(forward) },
-                                    rtl = isRtlLayout,
                                     topLabel = {
                                         if (isLive) {
                                             LiveBadge()
@@ -2007,7 +1999,7 @@ private fun BoxScope.LandscapePlayer(
                                 modifier = Modifier
                                     .fillMaxSize()
                                     .padding(horizontal = 16.dp)
-                                    .doubleTapToSeek(playerSeeker, isRtlLayout),
+                                    .doubleTapToSeek(playerSeeker),
                             ) {
                                 CassetteTape(
                                     isPlaying = isPlaying,
@@ -2026,7 +2018,7 @@ private fun BoxScope.LandscapePlayer(
                                 modifier = Modifier
                                     .fillMaxSize()
                                     .padding(16.dp)
-                                    .doubleTapToSeek(playerSeeker, isRtlLayout),
+                                    .doubleTapToSeek(playerSeeker),
                             ) {
                                 RadioDial(
                                     isPlaying = isPlaying,
@@ -2153,7 +2145,6 @@ private fun RingPlayerLayout(
     onToggleShuffle: () -> Unit,
     titleActions: @Composable RowScope.() -> Unit = {},
     seeker: PlayerSeeker? = null,
-    rtl: Boolean = false,
     modifier: Modifier = Modifier,
 ) {
     val progress = if (duration > 0) (position.toFloat() / duration).coerceIn(0f, 1f) else 0f
@@ -2214,7 +2205,6 @@ private fun RingPlayerLayout(
                     artPaddingDp = 18f,
                     thumbColor = MaterialTheme.colorScheme.primary,
                     onDoubleTapArt = seeker?.let { s -> { forward: Boolean -> s.seek(forward) } },
-                    rtl = rtl,
                     // The ring is this design's progress bar, so the times sit in a gap at its top.
                     topLabel = {
                         if (isLive) {
@@ -2526,7 +2516,6 @@ private fun FullArtPortrait(
     mediaMetadata: MediaMetadata?,
     playerConnection: PlayerConnection,
     playerSeeker: PlayerSeeker,
-    isRtlLayout: Boolean,
     textColor: Color,
     bottomPadding: Dp,
     controlsContent: @Composable ColumnScope.(MediaMetadata) -> Unit,
@@ -2536,7 +2525,7 @@ private fun FullArtPortrait(
             Modifier
                 .fillMaxSize()
                 .animateContentSize()
-                .doubleTapToSeek(playerSeeker, isRtlLayout),
+                .doubleTapToSeek(playerSeeker),
     ) {
         FullArtBackground(thumbnailUrl = mediaMetadata?.thumbnailUrl, modifier = Modifier.fillMaxSize())
         SeekMessage(playerSeeker, Modifier.align(Alignment.Center))

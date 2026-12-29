@@ -21,7 +21,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.unit.Dp
-import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -69,11 +68,8 @@ private fun DrawScope.drawTrack(
     activeTickColor: Color,
     trackHeight: Dp = 2.dp
 ) {
-    val isRtl = layoutDirection == LayoutDirection.Rtl
-    val sliderLeft = Offset(0f, center.y)
-    val sliderRight = Offset(size.width, center.y)
-    val sliderStart = if (isRtl) sliderRight else sliderLeft
-    val sliderEnd = if (isRtl) sliderLeft else sliderRight
+    val sliderStart = Offset(0f, center.y)
+    val sliderEnd = Offset(size.width, center.y)
     val tickSize = 2.0.dp.toPx()
     val trackStrokeWidth = trackHeight.toPx()
     drawLine(

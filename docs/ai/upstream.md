@@ -311,4 +311,10 @@ Last.fm и экран «Интеграции» удалены 2026-12-30 ([decis
 - В `whats_new_languages_title`, `whats_new_languages_desc` и `whats_new_report_language_desc` числа и список наши, при конфликте оставить их.
 - В `ContentSettings.kt` список «Языка приложения» берётся из `AppLanguageCodes`, а не из `LanguageCodeToName`.
 
+Код для зеркальной раскладки удалён 2026-12-30 ([decisions.md](decisions.md)):
+
+- У `doubleTapToSeek()`, `SeekableAlbumRing()`, `LandscapePlayer()`, `RingPlayerLayout()` и `FullArtPortrait()` нет параметров `rtl` и `isRtlLayout`: в вызовах автора их убрать. `adjustedDragAmount` в `MiniPlayer.kt` — это наш `dragAmount`.
+- `supportsRtl="false"` в манифесте и `LAYOUT_DIRECTION_LTR` в `MainActivity.kt` сохранить. Если автор включит зеркальную раскладку, решить с пользователем.
+- После слияния искать `isRtl`, `LayoutDirection.Rtl` и `autoMirrored` по `app/src/main`: в коде и иконках остаться ничего не должно.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

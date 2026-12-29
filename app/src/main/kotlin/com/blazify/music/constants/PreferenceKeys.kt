@@ -28,7 +28,6 @@ val LocalMusicFoldersKey = stringSetPreferencesKey("localMusicFolders")
 // their library, which is not a thing to do to them without being asked.
 val LocalMusicMinDurationKey = intPreferencesKey("localMusicMinDurationSeconds")
 val LocalMusicMinSizeKey = intPreferencesKey("localMusicMinSizeKb")
-val EnableHighRefreshRateKey = booleanPreferencesKey("enableHighRefreshRate")
 val DynamicThemeKey = booleanPreferencesKey("dynamicTheme")
 val SelectedThemeColorKey = intPreferencesKey("selectedThemeColor")
 val DarkModeKey = stringPreferencesKey("darkMode")

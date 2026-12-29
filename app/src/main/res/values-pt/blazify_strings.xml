@@ -486,8 +486,6 @@
     <string name="cd_system_mode">Modo do sistema</string>
     <string name="cd_palette_item">Paleta %1$s</string>
     <string name="play_all">Reproduzir tudo</string>
-    <string name="enable_high_refresh_rate">Ativar taxa de atualização elevada</string>
-    <string name="enable_high_refresh_rate_desc">Força o ecrã a funcionar com a taxa de atualização mais alta suportada (ex.: 120 Hz)</string>
     <string name="recognize_music">Reconhecer música</string>
     <string name="tap_to_recognize">Toque para reconhecer</string>
     <string name="listening">A ouvir…</string>

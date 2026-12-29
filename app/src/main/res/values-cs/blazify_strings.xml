@@ -288,12 +288,10 @@
     <string name="map_csv_columns">Namapovat sloupce CSV</string>
     <string name="column_label">Sloupec %d</string>
     <string name="recognition_error">Chyba rozpoznávání</string>
-    <string name="enable_high_refresh_rate_desc">Vynutit použití nejvyšší podporované obnovovací frekvence displeje (např. 120 Hz)</string>
     <string name="first_row_is_header">První řádek je hlavička</string>
     <string name="try_again">Zkusit znovu</string>
     <string name="tap_to_recognize">Klepněte pro rozpoznání</string>
     <string name="recognition_history">Historie rozpoznávání</string>
-    <string name="enable_high_refresh_rate">Povolit vysokou obnovovací frekvenci</string>
     <string name="song_title_column">Sloupec názvu skladby</string>
     <string name="recently_converted">Nedávno převedeno</string>
     <string name="importing_csv">Importuji CSV…</string>

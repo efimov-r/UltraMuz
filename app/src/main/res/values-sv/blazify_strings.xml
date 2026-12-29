@@ -482,8 +482,6 @@
     <string name="cd_system_mode">Systemläge</string>
     <string name="cd_palette_item">Palett %1$s</string>
     <string name="play_all">Spela alla</string>
-    <string name="enable_high_refresh_rate">Aktivera hög uppdateringsfrekvens</string>
-    <string name="enable_high_refresh_rate_desc">Tvingar skärmen att köra med högsta uppdateringsfrekvens som stöds (t.ex. 120 Hz)</string>
     <string name="recognize_music">Känn igen musik</string>
     <string name="tap_to_recognize">Tryck för att känna igen</string>
     <string name="listening">Lyssnar…</string>

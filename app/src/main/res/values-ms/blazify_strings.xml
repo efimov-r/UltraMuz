@@ -481,8 +481,6 @@
     <string name="cd_system_mode">Mod sistem</string>
     <string name="cd_palette_item">Palet %1$s</string>
     <string name="play_all">Mainkan semua</string>
-    <string name="enable_high_refresh_rate">Dayakan kadar segar semula tinggi</string>
-    <string name="enable_high_refresh_rate_desc">Memaksa paparan berjalan pada kadar segar semula tertinggi yang disokong (cth. 120Hz)</string>
     <string name="recognize_music">Kenal pasti muzik</string>
     <string name="tap_to_recognize">Ketik untuk mengenal pasti</string>
     <string name="listening">Mendengar…</string>

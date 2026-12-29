@@ -482,8 +482,6 @@
     <string name="cd_system_mode">Системен режим</string>
     <string name="cd_palette_item">Палитра %1$s</string>
     <string name="play_all">Пусни всички</string>
-    <string name="enable_high_refresh_rate">Висока честота на опресняване</string>
-    <string name="enable_high_refresh_rate_desc">Кара дисплея да работи с най-високата поддържана честота на опресняване (напр. 120Hz)</string>
     <string name="recognize_music">Разпознаване на музика</string>
     <string name="tap_to_recognize">Докоснете за разпознаване</string>
     <string name="listening">Слушане…</string>

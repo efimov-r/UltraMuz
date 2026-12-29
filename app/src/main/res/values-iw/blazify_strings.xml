@@ -340,8 +340,6 @@
     <string name="cd_system_mode">לפי מצב המערכת</string>
     <string name="cd_palette_item">פלטת %1$s</string>
     <string name="play_all">נגן הכל</string>
-    <string name="enable_high_refresh_rate">אפשר קצב ריענון גבוה</string>
-    <string name="enable_high_refresh_rate_desc">הכריח את התצוגה לפעול בקצב הרענון הגבוה ביותר הנתמך (למשל 120Hz)</string>
     <string name="recognize_music">זיהוי מוזיקה</string>
     <string name="tap_to_recognize">הקש כדי לזהות</string>
     <string name="listening">מקשיב…</string>

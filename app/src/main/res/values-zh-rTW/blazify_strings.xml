@@ -264,8 +264,6 @@
     <string name="listening">正在聽…</string>
     <string name="tap_to_recognize">點擊開始</string>
     <string name="recognize_music">辨識音樂</string>
-    <string name="enable_high_refresh_rate_desc">強制顯示器以最高支援的刷新率運作（例如 120Hz）</string>
-    <string name="enable_high_refresh_rate">啟用高更新率</string>
     <string name="play_all">全部播放</string>
     <string name="cd_system_mode">系統模式</string>
     <string name="cd_dark_mode">深色模式</string>

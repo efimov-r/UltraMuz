@@ -294,8 +294,6 @@
     <string name="cd_system_mode">Rendszer követő</string>
     <string name="cd_palette_item">%1$s paletta</string>
     <string name="play_all">Összes lejátszása</string>
-    <string name="enable_high_refresh_rate">Magas frissítési gyakoriság bekapcsolása</string>
-    <string name="enable_high_refresh_rate_desc">Kényszeríti az eszközt a legnagyobb támogatott frissítési gyakoriság használatára (pl: 120Hz)</string>
     <string name="recognize_music">Zene Felismerése</string>
     <string name="tap_to_recognize">Koppintson a felismeréshez</string>
     <string name="listening">Hallgatás…</string>

@@ -284,12 +284,10 @@
     <string name="map_csv_columns">映射 CSV 列</string>
     <string name="column_label">列 %d</string>
     <string name="recognition_error">识别错误</string>
-    <string name="enable_high_refresh_rate_desc">强制屏幕以其支持的最高刷新率运行（例如 120Hz）</string>
     <string name="first_row_is_header">首行是标题</string>
     <string name="try_again">重试</string>
     <string name="tap_to_recognize">点击识别</string>
     <string name="recognition_history">识别历史</string>
-    <string name="enable_high_refresh_rate">启用高刷新率</string>
     <string name="song_title_column">歌曲标题列</string>
     <string name="recently_converted">最近转换</string>
     <string name="importing_csv">正在导入 CSV…</string>

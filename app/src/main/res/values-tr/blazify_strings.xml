@@ -286,12 +286,10 @@
     <string name="map_csv_columns">CSV sütunlarını eşleştir</string>
     <string name="column_label">Sütun %d</string>
     <string name="recognition_error">Tanımlama hatası</string>
-    <string name="enable_high_refresh_rate_desc">Ekranı desteklenen en yüksek yenileme hızında çalışmaya zorlar (örn. 120Hz)</string>
     <string name="first_row_is_header">İlk satır başlıktır</string>
     <string name="try_again">Yeniden dene</string>
     <string name="tap_to_recognize">Tanımlamak için dokunun</string>
     <string name="recognition_history">Tanımlama geçmişi</string>
-    <string name="enable_high_refresh_rate">Yüksek yenileme hızını etkinleştir</string>
     <string name="song_title_column">Şarkı adı sütunu</string>
     <string name="recently_converted">Son dönüştürülenler</string>
     <string name="importing_csv">CSV içe aktarılıyor…</string>

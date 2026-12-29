@@ -293,10 +293,8 @@
     <string name="delete_from_history">Elimina dalla cronologia</string>
     <string name="clear_recognition_history">Cancella cronologia dei riconoscimenti</string>
     <string name="recognition_error">Errore di riconoscimento</string>
-    <string name="enable_high_refresh_rate_desc">Forza lo schermo a funzionare alla massima frequenza di aggiornamento supportata (ad esempio 120 Hz)</string>
     <string name="first_row_is_header">La prima riga è l\'intestazione</string>
     <string name="tap_to_recognize">Tocca per riconoscere</string>
-    <string name="enable_high_refresh_rate">Abilita frequenza di aggiornamento elevata</string>
     <string name="play_on_app">Riproduci su Blazify</string>
     <string name="listening">In ascolto…</string>
     <string name="continue_action">Continua</string>

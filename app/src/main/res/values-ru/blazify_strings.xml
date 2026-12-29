@@ -290,12 +290,10 @@
     <string name="map_csv_columns">Сопоставление столбцов CSV</string>
     <string name="column_label">Столбец %d</string>
     <string name="recognition_error">Ошибка распознавания</string>
-    <string name="enable_high_refresh_rate_desc">Принудительно использует максимальную поддерживаемую частоту обновления экрана (напр., 120 Гц)</string>
     <string name="first_row_is_header">Первая строка — заголовок</string>
     <string name="try_again">Попробовать снова</string>
     <string name="tap_to_recognize">Нажмите, чтобы распознать</string>
     <string name="recognition_history">История распознавания</string>
-    <string name="enable_high_refresh_rate">Включить высокую частоту обновления</string>
     <string name="song_title_column">Столбец названия трека</string>
     <string name="recently_converted">Недавно конвертированные</string>
     <string name="importing_csv">Импорт CSV…</string>

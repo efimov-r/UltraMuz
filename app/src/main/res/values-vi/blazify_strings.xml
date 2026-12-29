@@ -363,8 +363,6 @@
     <string name="cd_back">Mặt sau</string>
     <string name="cd_pure_black_mode">Chế độ đen tuyền</string>
     <string name="play_all">Phát tất cả</string>
-    <string name="enable_high_refresh_rate">Tốc độ làm mới cao</string>
-    <string name="enable_high_refresh_rate_desc">Buộc màn hình hoạt động ở tốc độ làm mới cao nhất được hỗ trợ (ví dụ: 120Hz)</string>
     <string name="recognize_music">Nhận dạng âm nhạc</string>
     <string name="tap_to_recognize">Ấn để nhận dạng</string>
     <string name="parsed_from_link">Được phân tích từ liên kết</string>

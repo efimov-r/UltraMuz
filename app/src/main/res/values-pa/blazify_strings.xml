@@ -473,8 +473,6 @@
     <string name="cd_system_mode">ਸਿਸਟਮ ਮੋਡ</string>
     <string name="cd_palette_item">%1$s ਪੈਲੇਟ</string>
     <string name="play_all">ਸਾਰੇ ਚਲਾਓ</string>
-    <string name="enable_high_refresh_rate">ਉੱਚ ਰਿਫ੍ਰੈਸ਼ ਰੇਟ ਚਾਲੂ ਕਰੋ</string>
-    <string name="enable_high_refresh_rate_desc">ਡਿਸਪਲੇ ਨੂੰ ਉਸਦੇ ਸਭ ਤੋਂ ਉੱਚੇ ਸਮਰਥਿਤ ਰਿਫ੍ਰੈਸ਼ ਰੇਟ (ਜਿਵੇਂ 120Hz) ’ਤੇ ਚਲਾਉਂਦਾ ਹੈ</string>
     <string name="recognize_music">ਸੰਗੀਤ ਪਛਾਣੋ</string>
     <string name="tap_to_recognize">ਪਛਾਣਨ ਲਈ ਟੈਪ ਕਰੋ</string>
     <string name="listening">ਸੁਣ ਰਿਹਾ ਹੈ…</string>

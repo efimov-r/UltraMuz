@@ -482,8 +482,6 @@
     <string name="cd_system_mode">حالت سیستم</string>
     <string name="cd_palette_item">پالت %1$s</string>
     <string name="play_all">پخش همه</string>
-    <string name="enable_high_refresh_rate">فعال کردن نرخ نوسازی بالا</string>
-    <string name="enable_high_refresh_rate_desc">صفحه را مجبور می‌کند با بالاترین نرخ نوسازی پشتیبانی‌شده کار کند (مثلاً 120Hz)</string>
     <string name="recognize_music">شناسایی موسیقی</string>
     <string name="tap_to_recognize">برای شناسایی ضربه بزنید</string>
     <string name="listening">در حال گوش دادن…</string>

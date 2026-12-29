@@ -286,12 +286,10 @@
     <string name="column_label">Spalte %d</string>
     <string name="palette_lime">Limette</string>
     <string name="recognition_error">Erkennungsfehler</string>
-    <string name="enable_high_refresh_rate_desc">Erzwingt die Anzeige mit der höchsten unterstützten Bildwiederholfrequenz (z. B. 120 Hz)</string>
     <string name="first_row_is_header">Die erste Zeile ist die Kopfzeile</string>
     <string name="try_again">Versuche es erneut</string>
     <string name="tap_to_recognize">Zum Erkennen antippen</string>
     <string name="recognition_history">Erkennungs-Verlauf</string>
-    <string name="enable_high_refresh_rate">Aktiviere eine hohe Bildwiederholrate</string>
     <string name="song_title_column">Spalte „Songtitel“</string>
     <string name="recently_converted">Kürzlich konvertiert</string>
     <string name="importing_csv">CSV importieren…</string>

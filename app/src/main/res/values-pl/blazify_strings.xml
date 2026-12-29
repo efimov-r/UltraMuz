@@ -339,8 +339,6 @@
     <string name="cd_system_mode">Tryb systemowy</string>
     <string name="cd_palette_item">paleta %1$s</string>
     <string name="play_all">Odtwórz wszystkie</string>
-    <string name="enable_high_refresh_rate">Włącz wysoką częstotliwość odświeżania</string>
-    <string name="enable_high_refresh_rate_desc">Wymuś działanie wyświetlacza z najwyższą obsługiwaną częstotliwością odświeżania (np. 120 Hz)</string>
     <string name="recognize_music">Rozpoznawanie Muzyki</string>
     <string name="tap_to_recognize">Dotknij, aby rozpoznać</string>
     <string name="listening">Słuchanie…</string>

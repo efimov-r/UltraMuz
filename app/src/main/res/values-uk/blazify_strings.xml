@@ -297,8 +297,6 @@
     <string name="cd_dark_mode">Темний режим</string>
     <string name="cd_system_mode">Системний режим</string>
     <string name="play_all">Відтворити все</string>
-    <string name="enable_high_refresh_rate">Увімкнути високу частоту оновлення</string>
-    <string name="enable_high_refresh_rate_desc">Використовувати максимальну частоту оновлення екрана (наприклад, 120 Гц)</string>
     <string name="recognize_music">Розпізнати музики</string>
     <string name="tap_to_recognize">Торкніться, щоб розпізнати</string>
     <string name="listening">Слухаю…</string>

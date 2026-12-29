@@ -442,8 +442,6 @@
     <string name="cd_system_mode">सिस्टम मोड</string>
     <string name="cd_palette_item">%1$s पैलेट</string>
     <string name="play_all">सभी चलाएँ</string>
-    <string name="enable_high_refresh_rate">हाई रिफ़्रेश रेट चालू करें</string>
-    <string name="enable_high_refresh_rate_desc">डिस्प्ले को उसके सबसे ज़्यादा सपोर्ट किए गए रिफ़्रेश रेट पर चलाता है (जैसे 120Hz)</string>
     <string name="recognize_music">संगीत पहचानें</string>
     <string name="tap_to_recognize">पहचानने के लिए टैप करें</string>
     <string name="listening">सुन रहे हैं…</string>

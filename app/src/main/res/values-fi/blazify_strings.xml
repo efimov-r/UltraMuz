@@ -473,8 +473,6 @@
     <string name="cd_system_mode">Järjestelmän tila</string>
     <string name="cd_palette_item">%1$s-paletti</string>
     <string name="play_all">Toista kaikki</string>
-    <string name="enable_high_refresh_rate">Ota korkea virkistystaajuus käyttöön</string>
-    <string name="enable_high_refresh_rate_desc">Pakottaa näytön toimimaan suurimmalla tuetulla virkistystaajuudella (esim. 120 Hz)</string>
     <string name="recognize_music">Tunnista musiikki</string>
     <string name="tap_to_recognize">Tunnista napauttamalla</string>
     <string name="listening">Kuunnellaan…</string>

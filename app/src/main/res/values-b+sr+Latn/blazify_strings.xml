@@ -483,8 +483,6 @@
     <string name="cd_system_mode">Sistemski režim</string>
     <string name="cd_palette_item">Paleta %1$s</string>
     <string name="play_all">Pusti sve</string>
-    <string name="enable_high_refresh_rate">Omogući visoku učestalost osvežavanja</string>
-    <string name="enable_high_refresh_rate_desc">Primorava ekran da radi na najvišoj podržanoj učestalosti osvežavanja (npr. 120Hz)</string>
     <string name="recognize_music">Prepoznaj muziku</string>
     <string name="tap_to_recognize">Dodirni za prepoznavanje</string>
     <string name="listening">Slušam…</string>

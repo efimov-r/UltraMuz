@@ -310,8 +310,6 @@
     <string name="cd_system_mode">시스템 설정 사용</string>
     <string name="cd_palette_item">%1$s 팔레트</string>
     <string name="play_all">전곡 재생</string>
-    <string name="enable_high_refresh_rate">고주사율 활성화</string>
-    <string name="enable_high_refresh_rate_desc">디스플레이가 지원하는 가장 높은 화면 재생률(예: 120Hz)로 작동하도록 강제합니다</string>
     <string name="recognize_music">노래 검색</string>
     <string name="tap_to_recognize">탭하여 노래 검색</string>
     <string name="listening">듣는 중…</string>

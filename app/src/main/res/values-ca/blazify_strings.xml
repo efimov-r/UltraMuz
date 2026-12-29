@@ -295,8 +295,6 @@
     <string name="ai_deepl_formality_default">Predeterminat</string>
     <string name="ai_deepl_formality_more">Més Formal</string>
     <string name="ai_deepl_formality_less">Menys Formal</string>
-    <string name="enable_high_refresh_rate">Habilita una alta freqüència d\'actualització</string>
-    <string name="enable_high_refresh_rate_desc">Força la pantalla a treballar a la màxima freqüència d\'actualització (p.e. 120Hz)</string>
     <string name="recognize_music">Identificar Música</string>
     <string name="tap_to_recognize">Toca per identificar</string>
     <string name="listening">Escoltant…</string>

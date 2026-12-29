@@ -473,8 +473,6 @@
     <string name="cd_system_mode">സിസ്റ്റം മോഡ്</string>
     <string name="cd_palette_item">%1$s പാലറ്റ്</string>
     <string name="play_all">എല്ലാം പ്ലേ ചെയ്യുക</string>
-    <string name="enable_high_refresh_rate">ഉയർന്ന റിഫ്രഷ് റേറ്റ് ഓണാക്കുക</string>
-    <string name="enable_high_refresh_rate_desc">ഡിസ്‌പ്ലേ പിന്തുണയ്ക്കുന്ന ഏറ്റവും ഉയർന്ന റിഫ്രഷ് റേറ്റിൽ (ഉദാ. 120Hz) പ്രവർത്തിപ്പിക്കുന്നു</string>
     <string name="recognize_music">സംഗീതം തിരിച്ചറിയുക</string>
     <string name="tap_to_recognize">തിരിച്ചറിയാൻ ടാപ്പ് ചെയ്യുക</string>
     <string name="listening">കേൾക്കുന്നു…</string>

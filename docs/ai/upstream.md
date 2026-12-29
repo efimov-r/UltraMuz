@@ -298,4 +298,10 @@ Last.fm и экран «Интеграции» удалены 2026-12-30 ([decis
 - Не возвращать `AutoplayKey` и `AutoSkipNextOnErrorKey` в `PreferenceKeys.kt`, два пункта в `PlayerSettings.kt`, строки `autoplay`, `autoplay_desc` и `auto_skip_next_on_error*`.
 - После слияния искать `AutoplayKey`, `cachedAutoplay` и `AutoSkipNext` по `app/src`: остаться должен только `baseline-prof.txt`.
 
+«Высокая частота обновления» удалена 2026-12-30 ([decisions.md](decisions.md)):
+
+- В `MainActivity.kt` не возвращать `LaunchedEffect(enableHighRefreshRate)`, в `PreferenceKeys.kt` — `EnableHighRefreshRateKey`, строки `enable_high_refresh_rate*`.
+- В `AppearanceSettings.kt` раздел «Тема» у нас целиком внутри `if (!isUsingCustomColor)`. Если автор добавил в него новый пункт, вернуть условие только для динамической темы.
+- После слияния искать `HighRefreshRate` по `app/src`: остаться должен только `baseline-prof.txt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

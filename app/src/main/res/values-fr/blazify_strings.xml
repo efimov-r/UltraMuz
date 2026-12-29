@@ -288,12 +288,10 @@
     <string name="map_csv_columns">Colonnes CSV de la carte</string>
     <string name="column_label">Colonne %d</string>
     <string name="recognition_error">Erreur de reconnaissance</string>
-    <string name="enable_high_refresh_rate_desc">Force l\'affichage à fonctionner à sa fréquence de rafraîchissement maximale prise en charge (par exemple, 120 Hz)</string>
     <string name="first_row_is_header">La première ligne est l\'en-tête</string>
     <string name="try_again">Réessayer</string>
     <string name="tap_to_recognize">Appuyez pour reconnaître</string>
     <string name="recognition_history">Historique de reconnaissance</string>
-    <string name="enable_high_refresh_rate">Activer le taux de rafraîchissement élevé</string>
     <string name="song_title_column">Colonne « Titre de la chanson »</string>
     <string name="recently_converted">Récemment converti</string>
     <string name="importing_csv">Importation du fichier CSV…</string>

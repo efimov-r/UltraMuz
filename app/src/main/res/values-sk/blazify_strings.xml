@@ -490,8 +490,6 @@
     <string name="cd_system_mode">Systémový režim</string>
     <string name="cd_palette_item">Paleta %1$s</string>
     <string name="play_all">Prehrať všetko</string>
-    <string name="enable_high_refresh_rate">Povoliť vysokú obnovovaciu frekvenciu</string>
-    <string name="enable_high_refresh_rate_desc">Vynúti, aby displej bežal na najvyššej podporovanej obnovovacej frekvencii (napr. 120 Hz)</string>
     <string name="recognize_music">Rozpoznať hudbu</string>
     <string name="tap_to_recognize">Klepnutím rozpoznáte</string>
     <string name="listening">Počúva sa…</string>

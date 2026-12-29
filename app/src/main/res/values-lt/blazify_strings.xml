@@ -490,8 +490,6 @@
     <string name="cd_system_mode">Sistemos režimas</string>
     <string name="cd_palette_item">Paletė: %1$s</string>
     <string name="play_all">Groti viską</string>
-    <string name="enable_high_refresh_rate">Įjungti didelį atnaujinimo dažnį</string>
-    <string name="enable_high_refresh_rate_desc">Priverčia ekraną veikti didžiausiu palaikomu atnaujinimo dažniu (pvz., 120 Hz)</string>
     <string name="recognize_music">Atpažinti muziką</string>
     <string name="tap_to_recognize">Palieskite, kad atpažintumėte</string>
     <string name="listening">Klausomasi…</string>

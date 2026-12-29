@@ -229,8 +229,6 @@
     <string name="error_playback_failed">Falha na reprodução</string>
     <string name="mute">Mutar</string>
     <string name="unmute">Desmutar</string>
-    <string name="enable_high_refresh_rate">Ativar alta taxa de atualização</string>
-    <string name="enable_high_refresh_rate_desc">Força a exibição a rodar na maior taxa de atualização suportada (ex: 120Hz)</string>
     <string name="listening">Escutando…</string>
     <string name="recognition_error">Erro no reconhecimento</string>
     <string name="try_again">Tente novamente</string>

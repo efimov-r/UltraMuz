@@ -482,8 +482,6 @@
     <string name="cd_system_mode">సిస్టమ్ మోడ్</string>
     <string name="cd_palette_item">%1$s పాలెట్</string>
     <string name="play_all">అన్నీ ప్లే చేయి</string>
-    <string name="enable_high_refresh_rate">అధిక రిఫ్రెష్ రేట్ ఆన్ చేయి</string>
-    <string name="enable_high_refresh_rate_desc">డిస్‌ప్లేను దాని గరిష్ఠ రిఫ్రెష్ రేట్‌లో (ఉదా. 120Hz) నడిచేలా చేస్తుంది</string>
     <string name="recognize_music">సంగీతాన్ని గుర్తించు</string>
     <string name="tap_to_recognize">గుర్తించడానికి ట్యాప్ చేయండి</string>
     <string name="listening">వింటోంది…</string>

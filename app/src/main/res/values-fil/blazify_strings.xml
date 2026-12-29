@@ -478,8 +478,6 @@
     <string name="cd_system_mode">Mode ng sistema</string>
     <string name="cd_palette_item">Palette na %1$s</string>
     <string name="play_all">Patugtugin lahat</string>
-    <string name="enable_high_refresh_rate">Paganahin ang mataas na refresh rate</string>
-    <string name="enable_high_refresh_rate_desc">Pinipilit ang display na tumakbo sa pinakamataas nitong refresh rate (hal. 120Hz)</string>
     <string name="recognize_music">Kilalanin ang musika</string>
     <string name="tap_to_recognize">I-tap para kilalanin</string>
     <string name="listening">Nakikinig…</string>

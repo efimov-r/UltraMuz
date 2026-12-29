@@ -275,8 +275,6 @@
     <string name="cd_system_mode">ตามค่าระบบ</string>
     <string name="cd_palette_item">ชุดสี %1$s</string>
     <string name="play_all">เล่นทั้งหมด</string>
-    <string name="enable_high_refresh_rate">เปิดใช้งานรีเฟรชเรตสูง</string>
-    <string name="enable_high_refresh_rate_desc">บังคับให้หน้าจอทำงานที่อัตรารีเฟรชสูงสุดที่รองรับ (เช่น 120Hz)</string>
     <string name="recognize_music">ค้นหาเพลงจากเสียง</string>
     <string name="tap_to_recognize">แตะเพื่อค้นหาเพลง</string>
     <string name="listening">กำลังฟัง…</string>

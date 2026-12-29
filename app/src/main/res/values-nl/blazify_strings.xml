@@ -173,7 +173,6 @@
     <string name="cd_dark_mode">Donkere modus</string>
     <string name="cd_system_mode">Systeem volgen</string>
     <string name="play_all">Speel alles</string>
-    <string name="enable_high_refresh_rate">Hoge verversingssnelheid aanzetten</string>
     <string name="recognize_music">Muziek herkennen</string>
     <string name="tap_to_recognize">Tik om te herkennen</string>
     <string name="listening">Luisteren…</string>
@@ -493,7 +492,6 @@
     <string name="palette_blue">Blauw</string>
     <string name="palette_sky_blue">Hemelsblauw</string>
     <string name="cd_palette_item">Palet %1$s</string>
-    <string name="enable_high_refresh_rate_desc">Laat het scherm draaien op de hoogste ondersteunde verversingssnelheid (bijv. 120Hz)</string>
     <string name="song_not_found">Nummer niet gevonden</string>
     <string name="song_not_found_hint">Houd je telefoon dichter bij de muziek, wacht op een stuk met zang of een duidelijke melodie en probeer het opnieuw.</string>
     <string name="finding_the_song">Nummer zoeken…</string>

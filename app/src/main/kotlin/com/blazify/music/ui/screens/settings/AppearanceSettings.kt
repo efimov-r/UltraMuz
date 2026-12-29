@@ -62,7 +62,6 @@ import com.blazify.music.R
 import com.blazify.music.constants.CropAlbumArtDefault
 import com.blazify.music.constants.CropAlbumArtKey
 import com.blazify.music.constants.DynamicThemeKey
-import com.blazify.music.constants.EnableHighRefreshRateKey
 import com.blazify.music.constants.HidePlayerThumbnailKey
 import com.blazify.music.constants.MiniPlayerBackgroundStyle
 import com.blazify.music.constants.MiniPlayerBackgroundStyleKey
@@ -115,11 +114,6 @@ fun AppearanceSettings(
     val (dynamicTheme, onDynamicThemeChange) =
         rememberPreference(
             DynamicThemeKey,
-            defaultValue = true,
-        )
-    val (enableHighRefreshRate, onEnableHighRefreshRateChange) =
-        rememberPreference(
-            EnableHighRefreshRateKey,
             defaultValue = true,
         )
     val (selectedThemeColorInt) =
@@ -262,24 +256,27 @@ fun AppearanceSettings(
             .verticalScroll(rememberScrollState())
             .padding(horizontal = 16.dp),
     ) {
-        Material3SettingsGroup(
-            title = stringResource(R.string.theme),
-            items =
-                buildList {
-                    add(
+        // Only show dynamic theme option when using the default/dynamic color
+        // When a custom color is selected, dynamic theme is automatically disabled
+        // It is the only item here, so the section goes with it instead of leaving a bare title.
+        if (!isUsingCustomColor) {
+            Material3SettingsGroup(
+                title = stringResource(R.string.theme),
+                items =
+                    listOf(
                         Material3SettingsItem(
-                            icon = painterResource(R.drawable.speed),
-                            title = { Text(stringResource(R.string.enable_high_refresh_rate)) },
-                            description = { Text(stringResource(R.string.enable_high_refresh_rate_desc)) },
+                            icon = painterResource(R.drawable.palette),
+                            title = { Text(stringResource(R.string.enable_dynamic_theme)) },
+                            description = { Text(stringResource(R.string.enable_dynamic_theme_desc)) },
                             trailingContent = {
                                 Switch(
-                                    checked = enableHighRefreshRate,
-                                    onCheckedChange = onEnableHighRefreshRateChange,
+                                    checked = dynamicTheme,
+                                    onCheckedChange = onDynamicThemeChange,
                                     thumbContent = {
                                         Icon(
                                             painter =
                                                 painterResource(
-                                                    id = if (enableHighRefreshRate) R.drawable.check else R.drawable.close,
+                                                    id = if (dynamicTheme) R.drawable.check else R.drawable.close,
                                                 ),
                                             contentDescription = null,
                                             modifier = Modifier.size(SwitchDefaults.IconSize),
@@ -287,41 +284,13 @@ fun AppearanceSettings(
                                     },
                                 )
                             },
-                            onClick = { onEnableHighRefreshRateChange(!enableHighRefreshRate) },
+                            onClick = { onDynamicThemeChange(!dynamicTheme) },
                         ),
-                    )
-                    // Only show dynamic theme option when using the default/dynamic color
-                    // When a custom color is selected, dynamic theme is automatically disabled
-                    if (!isUsingCustomColor) {
-                        add(
-                            Material3SettingsItem(
-                                icon = painterResource(R.drawable.palette),
-                                title = { Text(stringResource(R.string.enable_dynamic_theme)) },
-                                description = { Text(stringResource(R.string.enable_dynamic_theme_desc)) },
-                                trailingContent = {
-                                    Switch(
-                                        checked = dynamicTheme,
-                                        onCheckedChange = onDynamicThemeChange,
-                                        thumbContent = {
-                                            Icon(
-                                                painter =
-                                                    painterResource(
-                                                        id = if (dynamicTheme) R.drawable.check else R.drawable.close,
-                                                    ),
-                                                contentDescription = null,
-                                                modifier = Modifier.size(SwitchDefaults.IconSize),
-                                            )
-                                        },
-                                    )
-                                },
-                                onClick = { onDynamicThemeChange(!dynamicTheme) },
-                            ),
-                        )
-                    }
-                },
-        )
+                    ),
+            )
 
-        Spacer(modifier = Modifier.height(27.dp))
+            Spacer(modifier = Modifier.height(27.dp))
+        }
 
         var showSensitivityDialog by rememberSaveable { mutableStateOf(false) }
 

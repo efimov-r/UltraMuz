@@ -262,9 +262,7 @@
     <string name="cd_palette_item">%1$sパレット</string>
     <string name="clear">削除</string>
     <string name="crash_description">予期しないエラーが発生しました。問題の解決に役立てるため、クラッシュレポートを共有してください</string>
-    <string name="enable_high_refresh_rate_desc">ディスプレイを対応している中で最も高いリフレッシュレートで動作させます</string>
     <string name="not_set">未設定</string>
-    <string name="enable_high_refresh_rate">高リフレッシュレート</string>
     <string name="play_all">すべて再生</string>
     <string name="ai_lyrics_translation">AI歌詞翻訳</string>
     <string name="ai_provider">提供元</string>

@@ -434,8 +434,6 @@
     <string name="cd_system_mode">সিস্টেম মোড</string>
     <string name="cd_palette_item">%1$s প্যালেট</string>
     <string name="play_all">সবগুলো বাজান</string>
-    <string name="enable_high_refresh_rate">উচ্চ রিফ্রেশ রেট সক্রিয় করুন</string>
-    <string name="enable_high_refresh_rate_desc">ডিসপ্লেকে তার সর্বোচ্চ সমর্থিত রিফ্রেশ রেটে (যেমন ১২০ হার্টজ) চলতে বাধ্য করে</string>
     <string name="recognize_music">সঙ্গীত শনাক্তকরণ করুন</string>
     <string name="tap_to_recognize">শনাক্তকরণ করতে ট্যাপ করুন</string>
     <string name="listening">শুনছে…</string>

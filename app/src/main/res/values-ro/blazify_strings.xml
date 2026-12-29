@@ -288,12 +288,10 @@
     <string name="map_csv_columns">Mapează coloanele CSV</string>
     <string name="column_label">Coloana %d</string>
     <string name="recognition_error">Eroare la recunoaștere</string>
-    <string name="enable_high_refresh_rate_desc">Forțează afișajul să ruleze la cea mai ridicată rată de reîmprospătare acceptată a lui (de ex. 120Hz)</string>
     <string name="first_row_is_header">Prima linie este antetul</string>
     <string name="try_again">Încearcă din nou</string>
     <string name="tap_to_recognize">Atinge pentru a recunoaște</string>
     <string name="recognition_history">Istoricul recunoașterilor</string>
-    <string name="enable_high_refresh_rate">Activează rata de reîmprospătare ridicată</string>
     <string name="song_title_column">Coloana cu numele melodiei</string>
     <string name="recently_converted">Convertite recent</string>
     <string name="importing_csv">Se importă CSV-ul…</string>

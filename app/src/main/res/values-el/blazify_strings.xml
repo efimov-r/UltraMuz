@@ -228,8 +228,6 @@
     <string name="qs_tile_music_recognizer">Αναγνώριση Μουσικής</string>
     <string name="export_option_save">Αποθήκευση στα έγγραφα</string>
     <string name="parsed_from_link">Λήφθηκε από σύνδεσμο</string>
-    <string name="weekly_most_playlist_name">Τα πιο δημοφιλή της εβδομάδας</string>
-    <string name="monthly_most_playlist_name">Τα πιο δημοφιλή του μήνα</string>
     <string name="mixes">Μίξεις</string>
     <string name="and">και</string>
     <string name="seek_amount">Βήμα μετακίνησης</string>
@@ -289,8 +287,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="enable_song_cache">Ενεργοποίηση κρυφής μνήμης τραγουδιών</string>
     <string name="enable_song_cache_desc">Αυτόματη αποθήκευση τραγουδιών στην κρυφή μνήμη για ταχύτερη αναπαραγωγή στο μέλλον</string>
-    <string name="show_most_stats_playlists">Εμφάνιση λιστών «Τα πιο δημοφιλή» εβδομάδας και μήνα</string>
-    <string name="show_most_stats_playlists_desc">Δημιουργία και εμφάνιση λιστών «Τα πιο δημοφιλή» με βάση τα στατιστικά, στα Στατιστικά και στη Βιβλιοθήκη</string>
     <string name="prevent_duplicate_tracks_in_queue">Αποτροπή διπλότυπων τραγουδιών στην ουρά</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Όταν προσθέτετε ένα τραγούδι που είναι ήδη στην ουρά, θα μετακινηθεί από την προηγούμενη θέση του αντί να προστεθεί ξανά</string>
     <string name="sort_ascending">Αύξουσα ταξινόμηση</string>

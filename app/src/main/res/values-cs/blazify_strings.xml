@@ -415,8 +415,6 @@
     <string name="export_option_save">Uložit do Dokumentů</string>
     <string name="qs_tile_music_recognizer">Rozpoznat hudbu</string>
     <string name="ai_provider_mistral_help">Navštivte https://console.mistral.ai/api-keys</string>
-    <string name="weekly_most_playlist_name">Nejpřehrávanější za týden</string>
-    <string name="monthly_most_playlist_name">Nejpřehrávanější za měsíc</string>
     <string name="enable_song_cache">Povolit mezipaměť skladeb</string>
     <string name="enable_song_cache_desc">Automaticky přidávat skladby do mezipaměti pro rychlejší budoucí přehrání</string>
     <string name="sleep_timer_stop_after_current_song_title">Zastavit na konci aktuální skladby</string>
@@ -481,8 +479,6 @@
     <string name="loudness_level_balanced">Vyvážená (-14 dB)</string>
     <string name="loudness_level_quiet">Tichá (-19 dB)</string>
     <string name="mixes">Mixy</string>
-    <string name="show_most_stats_playlists">Zobrazit playlisty Nejpřehrávanější za týden a měsíc</string>
-    <string name="show_most_stats_playlists_desc">Vytvářet a zobrazovat playlisty Nejpřehrávanější založené na statistice v Statistikách a Knihovně</string>
     <string name="pin">Připnout</string>
     <string name="unpin">Odepnout</string>
     <string name="and">a</string>

@@ -412,8 +412,6 @@
     <string name="export_option_save">Salvar nos Documentos</string>
     <string name="qs_tile_music_recognizer">Reconhecer música</string>
     <string name="ai_provider_mistral_help">Visite https://console.mistral.ai/api-keys</string>
-    <string name="weekly_most_playlist_name">Top semanal</string>
-    <string name="monthly_most_playlist_name">Top Mensal</string>
     <string name="enable_song_cache">Ativar cache de músicas</string>
     <string name="enable_song_cache_desc">Armazenar músicas em cache automaticamente para reprodução futura mais rápida</string>
     <string name="sleep_timer_stop_after_current_song_title">Pare no final da música atual</string>
@@ -478,8 +476,6 @@
     <string name="loudness_level_balanced">Balanceado (-14 dB)</string>
     <string name="loudness_level_quiet">Quieto (-19 dB)</string>
     <string name="mixes">Coletâneas</string>
-    <string name="show_most_stats_playlists">Exibir playlists semanais e mensais</string>
-    <string name="show_most_stats_playlists_desc">Criar e mostrar playlists baseadas em estatísticas nas Estatísticas e Biblioteca</string>
     <string name="pin">Fixar</string>
     <string name="unpin">Desfixar</string>
     <string name="and">e</string>

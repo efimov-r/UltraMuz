@@ -409,8 +409,6 @@
     <string name="export_as_csv">CSV olarak dışa aktar</string>
     <string name="export_playlist">Oynatma listesini dışa aktar</string>
     <string name="ai_provider_mistral_help">https://console.mistral.ai/api-keys adresini ziyaret edin</string>
-    <string name="weekly_most_playlist_name">Haftalık En Çok Dinlenenler</string>
-    <string name="monthly_most_playlist_name">Aylık En Çok Dinlenenler</string>
     <string name="enable_song_cache">Şarkı önbelleğini etkinleştir</string>
     <string name="enable_song_cache_desc">Daha hızlı oynatma için şarkıları otomatik olarak önbelleğe alın</string>
     <string name="sleep_timer_stop_after_current_song_title">Mevcut şarkının sonunda dur</string>
@@ -475,8 +473,6 @@
     <string name="loudness_level_balanced">Dengeli (-14 dB)</string>
     <string name="loudness_level_quiet">Sessiz (-19 dB)</string>
     <string name="mixes">Mixler</string>
-    <string name="show_most_stats_playlists">Haftalık ve Aylık En Çok Dinlenenler listelerini göster</string>
-    <string name="show_most_stats_playlists_desc">En çok dinlenenlere dayalı listeleri İstatistikler ve Kitaplık\'ta oluştur ve göster</string>
     <string name="pin">Sabitle</string>
     <string name="unpin">Sabitlemeyi kaldır</string>
     <string name="and">ve</string>

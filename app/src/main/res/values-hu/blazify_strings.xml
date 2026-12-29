@@ -154,8 +154,6 @@
     <string name="share_desc">Elem hivatkozásának megosztása</string>
     <string name="delete_desc">Elem végleges eltávolítása</string>
     <string name="advanced_desc">Dal ütemének és hangszínének szabályozása</string>
-    <string name="weekly_most_playlist_name">Heti Top</string>
-    <string name="monthly_most_playlist_name">Havi Top</string>
     <string name="crop_album_art">Albumborító levágása</string>
     <string name="crop_album_art_desc">Videó előnézeti képek négyzet alakúra vágása</string>
     <string name="enable_lrclib_desc">Közösség alapú dalszöveg szinkronizálás adatbázis</string>
@@ -471,8 +469,6 @@
     <string name="more_options">További beállítások</string>
     <string name="mixes">Mixek</string>
     <string name="and">és</string>
-    <string name="show_most_stats_playlists">Heti és Havi Legtöbb lejátszási lista mutatása</string>
-    <string name="show_most_stats_playlists_desc">Statisztikákon alapuló Legtöbb lejátszási lista létrehozása és megjelenítése a Statisztikák és a Könyvtár menüpontban</string>
     <string name="auto_radio_queue">Automatikus rádió várólistája</string>
     <string name="auto_radio_queue_desc">Automatikusan rádió várolista létrehozása, amikor egy dalt a keresésből vagy a főmenüből játszol le</string>
     <string name="pin">Kitűz</string>

@@ -132,8 +132,6 @@
     <string name="resume_on_bluetooth_connect">블루투스 연결 시 재생 재개</string>
     <string name="keep_screen_on_when_player_is_expanded">플레이어 확장 시 화면 켜짐 유지</string>
     <string name="previous">이전</string>
-    <string name="weekly_most_playlist_name">주간 순위</string>
-    <string name="monthly_most_playlist_name">월간 순위</string>
     <string name="show_uploaded_playlist">업로드된 재생목록 표시</string>
     <string name="shuffle_playlist_first">재생목록이나 앨범 곡 우선 셔플</string>
     <string name="shuffle_playlist_first_desc">셔플 재생 시, 추천 곡으로 넘어가기 전에 현재 목록의 모든 곡을 먼저 재생합니다</string>
@@ -500,8 +498,6 @@
     <string name="custom_color">사용자 지정 색상</string>
     <string name="custom_color_hex">HEX</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="show_most_stats_playlists">주간·월간 많이 들은 곡 재생목록 표시</string>
-    <string name="show_most_stats_playlists_desc">통계와 보관함에 통계 기반 \'많이 들은 곡\' 재생목록을 만들어 표시</string>
     <string name="auto_radio_queue">자동 라디오 대기열</string>
     <string name="auto_radio_queue_desc">검색이나 홈에서 노래를 재생하면 라디오 대기열을 자동으로 만듭니다</string>
     <string name="developer_heading">개발자 소개</string>

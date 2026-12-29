@@ -62,8 +62,6 @@
     <string name="whats_new_core_player_designs_desc">Klasik, Cincin, Seni Penuh, Piring Hitam, Kaset dan Radio, diwarnakan mengikut lagu.</string>
     <string name="mixes">Campuran</string>
     <string name="parsed_from_link">Dihuraikan daripada pautan</string>
-    <string name="weekly_most_playlist_name">Teratas Mingguan</string>
-    <string name="monthly_most_playlist_name">Teratas Bulanan</string>
     <string name="and">dan</string>
     <string name="about_artist">Perihal</string>
     <string name="show_more">Tunjuk lagi</string>
@@ -144,8 +142,6 @@
     <string name="enable_song_cache">Dayakan cache lagu</string>
     <string name="enable_song_cache_desc">Simpan lagu dalam cache secara automatik supaya lebih pantas dimainkan kemudian</string>
     <string name="show_uploaded_playlist">Tunjukkan senarai main Dimuat naik</string>
-    <string name="show_most_stats_playlists">Tunjukkan senarai main Teratas Mingguan dan Bulanan</string>
-    <string name="show_most_stats_playlists_desc">Cipta dan tunjukkan senarai main Teratas berdasarkan statistik dalam Statistik dan Pustaka</string>
     <string name="shuffle_playlist_first">Kocok senarai main atau album dahulu</string>
     <string name="shuffle_playlist_first_desc">Semasa mengocok, mainkan semua lagu daripada senarai main atau album semasa sebelum beralih ke kandungan serupa</string>
     <string name="prevent_duplicate_tracks_in_queue">Elakkan lagu berganda dalam barisan</string>

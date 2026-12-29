@@ -69,8 +69,6 @@
     <string name="remote_history">Nga larg</string>
     <string name="charts">Tabelat</string>
     <string name="my_top">My Top</string>
-    <string name="weekly_most_playlist_name">Më të dëgjuar e javës</string>
-    <string name="monthly_most_playlist_name">Më të dëgjuar e mujit</string>
     <string name="cached_playlist">Të ruajtur në memorinë e përkohshme</string>
     <string name="uploaded_playlist">Të ngarkuara</string>
     <string name="filter_uploaded">Të ngarkuara</string>
@@ -125,8 +123,6 @@
     <string name="enable_song_cache">Aktivizo memorien e këngës</string>
     <string name="enable_song_cache_desc">Ruaj automatikisht këngët në memorien e përkohshme për luajtje më të shpejtë në të ardhmen</string>
     <string name="show_uploaded_playlist">Shfaq listën e luajtes Të Ngarkuara</string>
-    <string name="show_most_stats_playlists">Shfaq Weekly dhe Monthly Most playlists</string>
-    <string name="show_most_stats_playlists_desc">Krijo dhe shfaq Most e listave të dëgjimit bazuar në statistika në Statistikat dhe Biblioteka</string>
     <string name="shuffle_playlist_first">Përziej listën e luajtjes ose albumin fillimisht</string>
     <string name="shuffle_playlist_first_desc">Kur përzieni këngët, luani të gjitha këngët nga lista aktuale e këngëve ose albumi përpara se të kaloni në përmbajtje të ngjashme</string>
     <string name="prevent_duplicate_tracks_in_queue">Parandalo këngët e dyfishta në radhë</string>

@@ -268,8 +268,6 @@
     <string name="whats_new_core_player_designs_desc">Klasikinis, Žiedas, Visas viršelis, Plokštelė, Kasetė ir Radijas, dainos spalvomis.</string>
     <string name="mixes">Miksai</string>
     <string name="parsed_from_link">Nuskaityta iš nuorodos</string>
-    <string name="weekly_most_playlist_name">Savaitės dažniausios</string>
-    <string name="monthly_most_playlist_name">Mėnesio dažniausios</string>
     <string name="and">ir</string>
     <string name="seek_amount">Peršokimo dydis</string>
     <string name="seek_amount_description">Kiek peršoka dvigubas viršelio palietimas ar plokštelės pasukimas: %1$d s</string>
@@ -323,8 +321,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="enable_song_cache">Įjungti dainų talpyklą</string>
     <string name="enable_song_cache_desc">Automatiškai saugoti dainas talpykloje, kad vėliau grotų greičiau</string>
-    <string name="show_most_stats_playlists">Rodyti savaitės ir mėnesio dažniausių grojaraščius</string>
-    <string name="show_most_stats_playlists_desc">Kurti ir rodyti statistika paremtus dažniausių grojaraščius skiltyse Statistika ir Biblioteka</string>
     <string name="sort_ascending">Rikiuoti didėjančiai</string>
     <string name="sort_descending">Rikiuoti mažėjančiai</string>
     <string name="auto_radio_queue">Automatinė radijo eilė</string>

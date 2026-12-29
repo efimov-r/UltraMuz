@@ -405,8 +405,6 @@
     <string name="export_option_share">Bagikan</string>
     <string name="export_option_save">Simpan ke Dokumen</string>
     <string name="qs_tile_music_recognizer">Kenali musik</string>
-    <string name="weekly_most_playlist_name">Pekanan Terpopuler</string>
-    <string name="monthly_most_playlist_name">Bulanan Terpopuler</string>
     <string name="enable_song_cache">Aktifkan cache lagu</string>
     <string name="enable_song_cache_desc">Otomatis simpan cache lagu untuk diputar nanti</string>
     <string name="sleep_timer_stop_after_current_song_title">Berhenti di akhir lagu saat ini</string>
@@ -472,8 +470,6 @@
     <string name="loudness_level_balanced">Seimbang (-14 dB)</string>
     <string name="loudness_level_quiet">Hening (-19 dB)</string>
     <string name="mixes">Mix</string>
-    <string name="show_most_stats_playlists">Tampilkan playlist Terpopuler Mingguan dan Bulanan</string>
-    <string name="show_most_stats_playlists_desc">Buat dan tampilkan playlist berdasarkan statistik Paling Sering Diputar di bagian Statistik dan Pustaka</string>
     <string name="pin">Pin</string>
     <string name="unpin">Unpin</string>
     <string name="and">dan</string>

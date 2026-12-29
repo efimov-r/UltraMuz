@@ -19,12 +19,10 @@
     <string name="liked">Favoritas</string>
     <string name="back_button_desc">Voltar</string>
     <string name="mixes">Mesturas</string>
-    <string name="monthly_most_playlist_name">Máis populares do mes</string>
     <string name="charts">Listaxes</string>
     <string name="cached_playlist">Na caché</string>
     <string name="allows_for_sync_witch_youtube">OBSERVACIÓN: esta opción activa a sincronización con YouTube Music e NON pode cambiarse máis tarde</string>
     <string name="and">e</string>
-    <string name="weekly_most_playlist_name">Máis populares da semana</string>
     <string name="show_artist_description">Amosar descrición do artista</string>
     <string name="show_artist_subscriber_count">Amosar o número de subscritores</string>
     <string name="show_artist_monthly_listeners">Amosar oíntes mensuais</string>
@@ -72,7 +70,6 @@
     <string name="enable_song_cache">Activar caché na canción</string>
     <string name="enable_song_cache_desc">Gardar automáticamente na caché as cancións para unha reprodución máis rápida no futuro</string>
     <string name="show_uploaded_playlist">Amosar lista de reprodución de subidas</string>
-    <string name="show_most_stats_playlists">Amosar listas de reprodución do máis escoitado da semana e do mes</string>
     <string name="skip_silence_desc">Eliminar as partes silenciosas das cancións</string>
     <string name="advanced_login">Iniciar sesión cun token</string>
     <string name="token_hidden">Toca para amosar o token</string>
@@ -457,7 +454,6 @@
     <string name="show_liked_playlist">Amosar lista de reprodución que me gusta</string>
     <string name="show_downloaded_playlist">Amosar lista de reprodución de descargadas</string>
     <string name="show_top_playlist">Amosar lista de reprodución das mellores</string>
-    <string name="show_most_stats_playlists_desc">Crear e amosar as listas de reprodución máis escoitadas baseadas en estatísticas en Estatísticas e Biblioteca</string>
     <string name="shuffle_playlist_first">Mesturar primeiro a lista de reprodución ou álbum</string>
     <string name="shuffle_playlist_first_desc">Ao usar o modo aleatorio, reproduce todas as cancións da lista de reprodución ou álbum actual antes de pasar ao contido semellante</string>
     <string name="prevent_duplicate_tracks_in_queue">Evitar pistas duplicadas na cola</string>

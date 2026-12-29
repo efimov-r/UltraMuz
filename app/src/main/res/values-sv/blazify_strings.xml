@@ -113,8 +113,6 @@
     <string name="enable_better_lyrics">Slå på Better Lyrics</string>
     <string name="show_uploaded_playlist">Visa spellista \"Uppladdade\"</string>
     <string name="shuffle_playlist_first">Blanda spellistan/albumet först</string>
-    <string name="weekly_most_playlist_name">Veckans mest</string>
-    <string name="monthly_most_playlist_name">Månadens mest</string>
     <string name="crop_album_art_desc">Tvinga kvadratiskt bildformat genom att beskära videons minatyrbild</string>
     <string name="enable_lrclib_desc">Communitydriven synkroniserad databas för låttexter</string>
     <string name="enable_kugou_desc">Hämtar låttexter från KoGou, en populär Kinesisk musikplattform</string>
@@ -181,8 +179,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="enable_song_cache">Aktivera låtcache</string>
     <string name="enable_song_cache_desc">Cacha låtar automatiskt för snabbare uppspelning framöver</string>
-    <string name="show_most_stats_playlists">Visa spellistorna Veckans mest och Månadens mest</string>
-    <string name="show_most_stats_playlists_desc">Skapa och visa statistikbaserade Mest-spellistor i Statistik och Bibliotek</string>
     <string name="shuffle_playlist_first_desc">Vid blandning spelas alla låtar i den aktuella spellistan eller albumet innan liknande innehåll tar vid</string>
     <string name="prevent_duplicate_tracks_in_queue">Förhindra dubbletter i kön</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">När du lägger till ett spår som redan finns i kön flyttas det från sin tidigare plats i stället för att läggas till igen</string>

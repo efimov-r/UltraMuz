@@ -58,8 +58,6 @@
     <string name="swipe_song_to_add">গানটি সারিতে যোগ করতে বামে সোয়াইপ করুন, অথবা এরপরে বাজাতে ডানে সোয়াইপ করুন</string>
     <string name="swipe_song_to_remove">গানটি প্লেলিস্ট থেকে বাদ দিতে সোয়াইপ করুন</string>
     <string name="player_buttons_style">প্লেয়ার বাটনের রং</string>
-    <string name="weekly_most_playlist_name">সাপ্তাহিক শ্রেষ্ঠ</string>
-    <string name="monthly_most_playlist_name">মাসিক শ্রেষ্ঠ</string>
     <string name="enable_lrclib_desc">কমিউনিটি-চালিত সিঙ্ক্রোনাইজড লিরিক্স ডেটাবেজ</string>
     <string name="enable_kugou_desc">জনপ্রিয় চীনা সঙ্গীত প্ল্যাটফর্ম KuGou থেকে লিরিক্স সংগ্রহ করে</string>
     <string name="youtube_music_lyrics_note">নোট: অন্য কোনো উৎস উপলব্ধ না থাকলে ইউটিউব মিউজিকের লিরিক্স স্বয়ংক্রিয়ভাবে দেখানো হবে। এগুলি সাধারণত সিঙ্ক্রোনাইজড থাকে না</string>
@@ -470,8 +468,6 @@
     <string name="recently_converted">সম্প্রতি রূপান্তরিত</string>
     <string name="column_label">কলাম %d</string>
     <string name="mixes">মিক্সসমূহ</string>
-    <string name="show_most_stats_playlists">সাপ্তাহিক এবং মাসিক সর্বাধিক প্লেলিস্টগুলি দেখান</string>
-    <string name="show_most_stats_playlists_desc">স্ট্যাটস এবং লাইব্রেরিতে পরিসংখ্যান-ভিত্তিক সর্বাধিক শোনা প্লেলিস্ট তৈরি করুন এবং দেখান</string>
     <string name="pin">পিন করুন</string>
     <string name="unpin">আনপিন করুন</string>
     <string name="loudness_level">লাউডনেস লেভেল</string>

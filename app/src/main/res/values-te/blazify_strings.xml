@@ -53,8 +53,6 @@
     <string name="whats_new_core_player_designs_desc">క్లాసిక్, రింగ్, ఫుల్ ఆర్ట్, రికార్డ్, క్యాసెట్ మరియు రేడియో, పాట రంగుల్లో.</string>
     <string name="mixes">మిక్స్‌లు</string>
     <string name="parsed_from_link">లింక్ నుండి తీసుకోబడింది</string>
-    <string name="weekly_most_playlist_name">వారంలో ఎక్కువగా</string>
-    <string name="monthly_most_playlist_name">నెలలో ఎక్కువగా</string>
     <string name="uploaded_playlist">అప్‌లోడ్ చేసినవి</string>
     <string name="filter_uploaded">అప్‌లోడ్ చేసినవి</string>
     <string name="and">మరియు</string>
@@ -145,8 +143,6 @@
     <string name="enable_song_cache">పాటల కాష్ ఆన్ చేయి</string>
     <string name="enable_song_cache_desc">తర్వాత వేగంగా ప్లే చేయడానికి పాటలను ఆటోమేటిక్‌గా కాష్ చేయి</string>
     <string name="show_uploaded_playlist">అప్‌లోడ్ చేసినవి ప్లేలిస్ట్ చూపు</string>
-    <string name="show_most_stats_playlists">వారంలో మరియు నెలలో ఎక్కువగా ప్లేలిస్ట్‌లను చూపు</string>
-    <string name="show_most_stats_playlists_desc">గణాంకాల ఆధారిత ఎక్కువగా ప్లేలిస్ట్‌లను సృష్టించి గణాంకాలు మరియు లైబ్రరీలో చూపు</string>
     <string name="shuffle_playlist_first">ముందుగా ప్లేలిస్ట్ లేదా ఆల్బమ్‌ను షఫుల్ చేయి</string>
     <string name="shuffle_playlist_first_desc">షఫుల్ చేసేటప్పుడు, ఇలాంటి కంటెంట్‌కు వెళ్లే ముందు ప్రస్తుత ప్లేలిస్ట్ లేదా ఆల్బమ్‌లోని అన్ని పాటలను ప్లే చేయి</string>
     <string name="prevent_duplicate_tracks_in_queue">క్యూలో నకిలీ పాటలను నివారించు</string>

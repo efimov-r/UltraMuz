@@ -28,8 +28,6 @@
     <string name="whats_new_core_player_designs_desc">கிளாசிக், ரிங், ஃபுல் ஆர்ட், ரெக்கார்டு, கேசட் மற்றும் வானொலி, பாடலின் நிறங்களில்.</string>
     <string name="mixes">மிக்ஸ்கள்</string>
     <string name="parsed_from_link">இணைப்பிலிருந்து பெறப்பட்டது</string>
-    <string name="weekly_most_playlist_name">வாரத்தின் டாப்</string>
-    <string name="monthly_most_playlist_name">மாதத்தின் டாப்</string>
     <string name="and">மற்றும்</string>
     <string name="remove_from_cache">கேச்சிலிருந்து அகற்று</string>
     <string name="about_artist">பற்றி</string>
@@ -141,8 +139,6 @@
     <string name="enable_song_cache">பாடல் கேச்சை இயக்கு</string>
     <string name="enable_song_cache_desc">பின்னர் வேகமாக இயக்க பாடல்களைத் தானாக கேச் செய்</string>
     <string name="show_uploaded_playlist">பதிவேற்றியவை பிளேலிஸ்ட்டைக் காட்டு</string>
-    <string name="show_most_stats_playlists">வார மற்றும் மாத டாப் பிளேலிஸ்ட்களைக் காட்டு</string>
-    <string name="show_most_stats_playlists_desc">புள்ளிவிவரங்கள் மற்றும் நூலகத்தில் புள்ளிவிவர அடிப்படையிலான டாப் பிளேலிஸ்ட்களை உருவாக்கிக் காட்டு</string>
     <string name="shuffle_playlist_first">முதலில் பிளேலிஸ்ட் அல்லது ஆல்பத்தைக் கலக்கு</string>
     <string name="shuffle_playlist_first_desc">கலக்கும்போது, ஒத்த உள்ளடக்கத்திற்குச் செல்வதற்கு முன் தற்போதைய பிளேலிஸ்ட் அல்லது ஆல்பத்தின் எல்லா பாடல்களையும் இயக்கு</string>
     <string name="prevent_duplicate_tracks_in_queue">வரிசையில் நகல் பாடல்களைத் தடு</string>

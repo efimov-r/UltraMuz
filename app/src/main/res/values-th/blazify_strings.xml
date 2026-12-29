@@ -399,14 +399,10 @@
     <string name="deleting">กำลังลบ…</string>
     <string name="mixes">มิกซ์</string>
     <string name="parsed_from_link">ดึงข้อมูลจากลิงก์</string>
-    <string name="weekly_most_playlist_name">ฟังบ่อยประจำสัปดาห์</string>
-    <string name="monthly_most_playlist_name">ฟังบ่อยประจำเดือน</string>
     <string name="enable_paxsenix">เปิดใช้งาน Paxsenix</string>
     <string name="enable_paxsenix_desc">เนื้อเพลงแบบซิงค์คุณภาพสูงจาก Paxsenix API</string>
     <string name="enable_song_cache">เปิดใช้งานแคชเพลง</string>
     <string name="enable_song_cache_desc">บันทึกเพลงลงแคชโดยอัตโนมัติ เพื่อให้เล่นได้เร็วขึ้นในครั้งถัดไป</string>
-    <string name="show_most_stats_playlists">แสดงเพลย์ลิสต์ฟังบ่อยรายสัปดาห์และรายเดือน</string>
-    <string name="show_most_stats_playlists_desc">สร้างและแสดงเพลย์ลิสต์ฟังบ่อยตามสถิติในหน้า สถิติ และ คลังเพลง</string>
     <string name="sort_ascending">เรียงลำดับจากน้อยไปมาก</string>
     <string name="sort_descending">เรียงลำดับจากมากไปน้อย</string>
     <string name="export_playlist">ส่งออกเพลย์ลิสต์</string>

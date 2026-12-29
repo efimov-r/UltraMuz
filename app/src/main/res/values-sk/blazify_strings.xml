@@ -222,8 +222,6 @@
     <string name="whats_new_core_player_designs_desc">Klasický, Prstenec, Celý obal, Platňa, Kazeta a Rádio, zafarbené podľa skladby.</string>
     <string name="mixes">Mixy</string>
     <string name="parsed_from_link">Načítané z odkazu</string>
-    <string name="weekly_most_playlist_name">Najviac za týždeň</string>
-    <string name="monthly_most_playlist_name">Najviac za mesiac</string>
     <string name="and">a</string>
     <string name="seek_amount">Dĺžka skoku</string>
     <string name="seek_amount_description">O koľko sa posunie dvojité klepnutie na obal alebo otočenie platne: %1$d s</string>
@@ -282,8 +280,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="enable_song_cache">Povoliť vyrovnávaciu pamäť skladieb</string>
     <string name="enable_song_cache_desc">Automaticky ukladať skladby do vyrovnávacej pamäte pre rýchlejšie prehrávanie</string>
-    <string name="show_most_stats_playlists">Zobraziť playlisty Najviac za týždeň a za mesiac</string>
-    <string name="show_most_stats_playlists_desc">Vytvárať a zobrazovať playlisty Najviac podľa štatistík v Štatistikách a Knižnici</string>
     <string name="sort_ascending">Zoradiť vzostupne</string>
     <string name="sort_descending">Zoradiť zostupne</string>
     <string name="lyrics_provider_priority">Priorita poskytovateľov textov</string>

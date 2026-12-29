@@ -415,8 +415,6 @@
     <string name="export_option_save">Сохранить в «Документы»</string>
     <string name="qs_tile_music_recognizer">Распознать музыку</string>
     <string name="ai_provider_mistral_help">Откройте https://console.mistral.ai/api-keys</string>
-    <string name="weekly_most_playlist_name">Самые прослушиваемые за неделю</string>
-    <string name="monthly_most_playlist_name">Самые прослушиваемые за месяц</string>
     <string name="enable_song_cache">Включить кэширование аудио</string>
     <string name="enable_song_cache_desc">Автоматически кэшировать аудио для более быстрого последующего воспроизведения</string>
     <string name="sleep_timer_stop_after_current_song_title">Остановить в конце текущего трека</string>
@@ -481,8 +479,6 @@
     <string name="loudness_level_balanced">Сбалансированный (-14 дБ)</string>
     <string name="loudness_level_quiet">Тихий (-19 дБ)</string>
     <string name="mixes">Миксы</string>
-    <string name="show_most_stats_playlists">Еженедельные и ежемесячные выпуски плейлистов</string>
-    <string name="show_most_stats_playlists_desc">Создавать и показывать плейлисты «Самые прослушиваемые» на основе статистики в разделах «Статистика» и «Библиотека»</string>
     <string name="pin">Закрепить</string>
     <string name="unpin">Открепить</string>
     <string name="and">и</string>

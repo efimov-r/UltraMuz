@@ -311,8 +311,6 @@
     <string name="import_error_title">Lỗi khi nhập</string>
     <string name="error_title">Lỗi</string>
     <string name="error_eq_apply_failed">Không thể áp dụng cấu hình bộ cân bằng âm thanh: %1$s</string>
-    <string name="weekly_most_playlist_name">Top Tuần</string>
-    <string name="monthly_most_playlist_name">Top Tháng</string>
     <string name="enable_song_cache">Bật bộ nhớ đệm bài hát</string>
     <string name="enable_song_cache_desc">Tự động lưu vào bộ nhớ đệm các bài hát để phát lại nhanh hơn trong tương lai</string>
     <string name="sleep_timer_stop_after_current_song_title">Dừng phát khi kết thúc bài hát hiện tại</string>
@@ -472,8 +470,6 @@
     <string name="loudness_level_balanced">Cân bằng (-14 dB)</string>
     <string name="loudness_level_quiet">Nhỏ (-19 dB)</string>
     <string name="mixes">Danh sách phát YouTube của bạn</string>
-    <string name="show_most_stats_playlists">Hiển thị danh sách phát phổ biến theo tuần và tháng</string>
-    <string name="show_most_stats_playlists_desc">Tạo và hiển thị danh sách phát phổ biến nhất trong mục Thống kê và Thư viện</string>
     <string name="pin">Ghim</string>
     <string name="unpin">Bỏ ghim</string>
     <string name="auto_radio_queue_desc">Tự động tạo danh sách phát radio khi phát bài hát từ tìm kiếm hoặc từ trang chủ</string>

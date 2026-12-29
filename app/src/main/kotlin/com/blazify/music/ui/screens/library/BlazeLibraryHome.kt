@@ -111,11 +111,6 @@ fun BlazeLibraryHome(
     val resources = androidx.compose.ui.platform.LocalContext.current.resources
     fun songs(count: Int) = resources.getQuantityString(R.plurals.n_song, count, count)
 
-    // Featured user playlists surfaced as system-style cards (by name).
-    val weeklyMost = playlists.firstOrNull { it.title.contains("weekly most", ignoreCase = true) }
-    val monthlyMost = playlists.firstOrNull { it.title.contains("monthly most", ignoreCase = true) }
-    val userPlaylists = playlists.filter { it !== weeklyMost && it !== monthlyMost }
-
     if (showAudioPermission) {
         AudioPermissionDialog(onDismiss = { showAudioPermission = false })
     }
@@ -140,43 +135,6 @@ fun BlazeLibraryHome(
                     iconRes = R.drawable.favorite,
                     onClick = { navController.navigate("auto_playlist/liked") },
                 )
-            }
-        }
-        if (weeklyMost != null || monthlyMost != null) {
-            item("weekly_monthly") {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 16.dp, vertical = 6.dp),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp),
-                ) {
-                    if (weeklyMost != null) {
-                        BlazePlaylistCard(
-                            title = weeklyMost.title,
-                            subtitle = songs(weeklyMost.songCount),
-                            thumbnails = weeklyMost.thumbnails.take(4),
-                            seedColor = Color(0xFFC2185B),
-                            aspectRatio = BOX_RATIO,
-                            onClick = { navController.navigate("local_playlist/${weeklyMost.id}") },
-                            modifier = Modifier.weight(1f),
-                        )
-                    } else {
-                        Spacer(Modifier.weight(1f))
-                    }
-                    if (monthlyMost != null) {
-                        BlazePlaylistCard(
-                            title = monthlyMost.title,
-                            subtitle = songs(monthlyMost.songCount),
-                            thumbnails = monthlyMost.thumbnails.take(4),
-                            seedColor = Color(0xFF512DA8),
-                            aspectRatio = BOX_RATIO,
-                            onClick = { navController.navigate("local_playlist/${monthlyMost.id}") },
-                            modifier = Modifier.weight(1f),
-                        )
-                    } else {
-                        Spacer(Modifier.weight(1f))
-                    }
-                }
             }
         }
         if (showTop) item("top") {
@@ -317,21 +275,21 @@ fun BlazeLibraryHome(
         }
 
         // ---- Created by you ----
-        if (userPlaylists.isNotEmpty()) {
+        if (playlists.isNotEmpty()) {
             item("cby_head") {
                 Spacer(Modifier.height(8.dp))
                 // With a handful of playlists the grid is enough; past that,
                 // See More opens the full list with sort and search.
                 BlazeSectionHeader(
                     title = stringResource(R.string.created_by_you),
-                    onSeeMore = if (userPlaylists.size >= 4) {
+                    onSeeMore = if (playlists.size >= 4) {
                         { navController.navigate("library/playlists") }
                     } else {
                         null
                     },
                 )
             }
-            itemsIndexed(userPlaylists.chunked(2), key = { _, row -> "cby_${row.first().id}" }) { rowIndex, rowItems ->
+            itemsIndexed(playlists.chunked(2), key = { _, row -> "cby_${row.first().id}" }) { rowIndex, rowItems ->
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()

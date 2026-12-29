@@ -16,8 +16,6 @@
     <string name="liked">Tykätyt</string>
     <string name="offline">Ladatut</string>
     <string name="my_top">Omat suosikit</string>
-    <string name="weekly_most_playlist_name">Viikon eniten soitetut</string>
-    <string name="monthly_most_playlist_name">Kuukauden eniten soitetut</string>
     <string name="cached_playlist">Välimuistissa</string>
     <string name="uploaded_playlist">Lähetetyt</string>
     <string name="filter_uploaded">Lähetetyt</string>
@@ -136,8 +134,6 @@
     <string name="enable_song_cache">Ota kappalevälimuisti käyttöön</string>
     <string name="enable_song_cache_desc">Tallenna kappaleet automaattisesti välimuistiin, jotta ne toistuvat jatkossa nopeammin</string>
     <string name="show_uploaded_playlist">Näytä Lähetetyt-soittolista</string>
-    <string name="show_most_stats_playlists">Näytä viikon ja kuukauden eniten soitetut -soittolistat</string>
-    <string name="show_most_stats_playlists_desc">Luo tilastoihin perustuvat eniten soitetut -soittolistat ja näytä ne Tilastoissa ja Kirjastossa</string>
     <string name="shuffle_playlist_first">Sekoita ensin soittolista tai albumi</string>
     <string name="shuffle_playlist_first_desc">Sekoitettaessa toistetaan ensin kaikki nykyisen soittolistan tai albumin kappaleet ennen samankaltaiseen sisältöön siirtymistä</string>
     <string name="prevent_duplicate_tracks_in_queue">Estä kaksoiskappaleet jonossa</string>

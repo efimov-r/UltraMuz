@@ -406,8 +406,6 @@
     <string name="export_option_save">ドキュメントに保存</string>
     <string name="qs_tile_music_recognizer">楽曲を認識</string>
     <string name="ai_provider_mistral_help">https://console.mistral.ai/api-keys</string>
-    <string name="weekly_most_playlist_name">今週の人気</string>
-    <string name="monthly_most_playlist_name">今月の人気</string>
     <string name="enable_song_cache">曲をキャッシュする</string>
     <string name="enable_song_cache_desc">今後の再生を高速化するために曲を自動でキャッシュします</string>
     <string name="sleep_timer_stop_after_current_song_title">この曲の終了後に停止</string>
@@ -467,8 +465,6 @@
     <string name="wizard_save_profiles">プロファイルを保存</string>
     <string name="eq_wizard">AutoEQウィザード</string>
     <string name="mixes">ミックス</string>
-    <string name="show_most_stats_playlists">今週・今月の人気プレイリストを表示</string>
-    <string name="show_most_stats_playlists_desc">統計に基づいた人気のプレイリストを、統計とライブラリに表示します</string>
     <string name="pin">ピン留め</string>
     <string name="unpin">ピン留めを解除</string>
     <string name="loudness_level">ラウドネスレベル</string>

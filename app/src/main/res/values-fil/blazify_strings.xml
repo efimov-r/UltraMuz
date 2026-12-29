@@ -54,8 +54,6 @@
     <string name="whats_new_core_player_designs_desc">Classic, Ring, Full Art, Record, Cassette at Radyo, kulay ayon sa kanta.</string>
     <string name="mixes">Mga mix</string>
     <string name="parsed_from_link">Kinuha mula sa link</string>
-    <string name="weekly_most_playlist_name">Pinakamadalas ngayong linggo</string>
-    <string name="monthly_most_playlist_name">Pinakamadalas ngayong buwan</string>
     <string name="sync_disabled">Naka-off ang sync</string>
     <string name="and">at</string>
     <string name="about_artist">Tungkol sa</string>
@@ -141,8 +139,6 @@
     <string name="enable_song_cache">Paganahin ang cache ng kanta</string>
     <string name="enable_song_cache_desc">Awtomatikong i-cache ang mga kanta para mas mabilis tumugtog sa susunod</string>
     <string name="show_uploaded_playlist">Ipakita ang playlist ng Na-upload</string>
-    <string name="show_most_stats_playlists">Ipakita ang mga playlist na Pinakamadalas ngayong linggo at buwan</string>
-    <string name="show_most_stats_playlists_desc">Gumawa at ipakita ang mga playlist na batay sa istatistika sa Mga istatistika at Aklatan</string>
     <string name="shuffle_playlist_first">Balasahin muna ang playlist o album</string>
     <string name="shuffle_playlist_first_desc">Kapag nagbabalasa, patugtugin muna ang lahat ng kanta sa kasalukuyang playlist o album bago lumipat sa katulad na nilalaman</string>
     <string name="prevent_duplicate_tracks_in_queue">Iwasan ang dobleng kanta sa pila</string>

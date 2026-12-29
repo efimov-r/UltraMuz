@@ -422,14 +422,10 @@
     <string name="deleting">جارٍ الحذف…</string>
     <string name="mixes">ميكسات</string>
     <string name="parsed_from_link">تم استخراجه من الرابط</string>
-    <string name="weekly_most_playlist_name">الأكثر استماعًا أسبوعيًا</string>
-    <string name="monthly_most_playlist_name">الأكثر استماعًا شهريًا</string>
     <string name="enable_paxsenix">تفعيل Paxsenix</string>
     <string name="enable_paxsenix_desc">كلمات متزامنة عالية الجودة من واجهة برمجة Paxsenix</string>
     <string name="enable_song_cache">تفعيل التخزين المؤقت للأغاني</string>
     <string name="enable_song_cache_desc">تخزين الأغاني مؤقتًا تلقائيًا لتشغيلها بشكل أسرع مستقبلاً</string>
-    <string name="show_most_stats_playlists">إظهار قوائم الأكثر استماعًا أسبوعيًا وشهريًا</string>
-    <string name="show_most_stats_playlists_desc">إنشاء وإظهار قوائم الأكثر استماعًا المبنية على الإحصائيات في قسمي الإحصائيات والمكتبة</string>
     <string name="sort_ascending">فرز تصاعدي</string>
     <string name="sort_descending">فرز تنازلي</string>
     <string name="and">و</string>

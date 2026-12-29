@@ -74,8 +74,6 @@
     <string name="whats_new_core_player_designs_desc">Klasični, Prsten, Ceo omot, Ploča, Kaseta i Radio, u bojama pesme.</string>
     <string name="mixes">Miksevi</string>
     <string name="parsed_from_link">Preuzeto iz linka</string>
-    <string name="weekly_most_playlist_name">Najslušanije ove nedelje</string>
-    <string name="monthly_most_playlist_name">Najslušanije ovog meseca</string>
     <string name="and">i</string>
     <string name="hide_player_thumbnail_desc">Zameni omot albuma logotipom aplikacije u plejeru</string>
     <string name="crop_album_art_desc">Nametni kvadratni format isecanjem sličica videa</string>
@@ -147,8 +145,6 @@
     <string name="enable_song_cache">Omogući keš pesama</string>
     <string name="enable_song_cache_desc">Automatski keširaj pesme za brže kasnije puštanje</string>
     <string name="show_uploaded_playlist">Prikaži plejlistu Otpremljeno</string>
-    <string name="show_most_stats_playlists">Prikaži nedeljne i mesečne plejliste najslušanijeg</string>
-    <string name="show_most_stats_playlists_desc">Pravi i prikazuj plejliste najslušanijeg na osnovu statistike u Statistici i Biblioteci</string>
     <string name="shuffle_playlist_first">Prvo promešaj plejlistu ili album</string>
     <string name="shuffle_playlist_first_desc">Pri mešanju, pusti sve pesme iz trenutne plejliste ili albuma pre prelaska na sličan sadržaj</string>
     <string name="prevent_duplicate_tracks_in_queue">Spreči duplikate u redu</string>

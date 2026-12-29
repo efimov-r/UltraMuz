@@ -110,8 +110,6 @@
     <string name="whats_new_core_player_designs_desc">Klasični, Prsten, Cijela naslovnica, Ploča, Kaseta i Radio, u bojama pjesme.</string>
     <string name="mixes">Mixevi</string>
     <string name="parsed_from_link">Preuzeto iz veze</string>
-    <string name="weekly_most_playlist_name">Najviše ovaj tjedan</string>
-    <string name="monthly_most_playlist_name">Najviše ovaj mjesec</string>
     <string name="uploaded_playlist">Preneseno</string>
     <string name="filter_uploaded">Preneseno</string>
     <string name="and">i</string>
@@ -193,8 +191,6 @@
     <string name="enable_song_cache">Uključi predmemoriju pjesama</string>
     <string name="enable_song_cache_desc">Automatski spremaj pjesme u predmemoriju za bržu reprodukciju kasnije</string>
     <string name="show_uploaded_playlist">Prikaži playlistu Preneseno</string>
-    <string name="show_most_stats_playlists">Prikaži playliste Najviše ovaj tjedan i ovaj mjesec</string>
-    <string name="show_most_stats_playlists_desc">Stvara i prikazuje playliste najslušanijeg u Statistikama i Zbirci</string>
     <string name="shuffle_playlist_first">Najprije promiješaj playlistu ili album</string>
     <string name="shuffle_playlist_first_desc">Pri miješanju najprije reproduciraj sve pjesme iz trenutne playliste ili albuma, a zatim prijeđi na sličan sadržaj</string>
     <string name="prevent_duplicate_tracks_in_queue">Spriječi duplikate u redu</string>

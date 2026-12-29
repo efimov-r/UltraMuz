@@ -406,8 +406,6 @@
     <string name="export_option_save">保存到文档</string>
     <string name="qs_tile_music_recognizer">识别音乐</string>
     <string name="ai_provider_mistral_help">访问 https://console.mistral.ai/api-keys</string>
-    <string name="weekly_most_playlist_name">本周最常播放</string>
-    <string name="monthly_most_playlist_name">本月最常播放</string>
     <string name="enable_song_cache">启用歌曲缓存</string>
     <string name="enable_song_cache_desc">自动缓存歌曲，以便将来更快播放</string>
     <string name="sleep_timer_stop_after_current_song_title">播放完当前歌曲就停止</string>
@@ -472,8 +470,6 @@
     <string name="loudness_level_balanced">均衡（-14 分贝）</string>
     <string name="loudness_level_quiet">轻柔（-19 分贝）</string>
     <string name="mixes">合辑</string>
-    <string name="show_most_stats_playlists">显示每周和每月最热门播放列表</string>
-    <string name="show_most_stats_playlists_desc">在统计和媒体库中创建并显示基于统计数据的热门播放列表</string>
     <string name="pin">固定</string>
     <string name="unpin">取消固定</string>
     <string name="and">和</string>

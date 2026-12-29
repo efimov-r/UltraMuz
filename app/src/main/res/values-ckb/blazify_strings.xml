@@ -13,8 +13,6 @@
     <string name="liked">پەسەندکراوەکان</string>
     <string name="offline">داگیراوەکان</string>
     <string name="my_top">باشترینەکانم</string>
-    <string name="weekly_most_playlist_name">زۆرترینەکانی هەفتە</string>
-    <string name="monthly_most_playlist_name">زۆرترینەکانی مانگ</string>
     <string name="cached_playlist">کاشکراو</string>
     <string name="sync_playlist">هاوکاتکردنی لیستی لێدان</string>
     <string name="sync_disabled">هاوکاتکردن ناچالاک کراوە</string>

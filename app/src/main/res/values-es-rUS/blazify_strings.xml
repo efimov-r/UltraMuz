@@ -332,8 +332,6 @@
     <string name="deleting">Borrando…</string>
     <string name="enable_lrclib_desc">Base de datos de letras sincronizada impulsada por la comunidad</string>
     <string name="youtube_music_lyrics_note">NOTA: Las letras de YouTube Music se mostrarán automáticamente cuando no haya otra fuente disponible. Por lo general, no están sincronizadas</string>
-    <string name="weekly_most_playlist_name">Lo más escuchado de la semana</string>
-    <string name="monthly_most_playlist_name">Lo más escuchado del mes</string>
     <string name="enable_kugou_desc">Obtiene las letras de KuGou, una popular plataforma de música china</string>
     <string name="enable_paxsenix">Activar Paxsenix</string>
     <string name="enable_paxsenix_desc">Letras sincronizadas de alta calidad desde la API de Paxsenix</string>
@@ -473,8 +471,6 @@
     <string name="switch_to_grid_view">Cambiar a vista de cuadrícula</string>
     <string name="more_options">Más opciones</string>
     <string name="mixes">Mezclas</string>
-    <string name="show_most_stats_playlists">Mostrar listas de reproducción \"Lo más escuchado\" semanal y mensual</string>
-    <string name="show_most_stats_playlists_desc">Crear y mostrar listas de reproducción \"Lo más escuchado\" basadas en estadísticas en las secciones de Estadísticas y Biblioteca</string>
     <string name="pin">Anclar</string>
     <string name="unpin">Desanclar</string>
     <string name="loudness_level">Niveles de sonoridad</string>

@@ -417,8 +417,6 @@
     <string name="sleep_timer_stop_after_current_song_title">Interrompi alla fine del brano corrente</string>
     <string name="enable_song_cache_desc">Memorizza automaticamente nella cache i brani per una riproduzione più rapida futura</string>
     <string name="enable_song_cache">Abilita la cache del brano</string>
-    <string name="monthly_most_playlist_name">Il meglio del mese</string>
-    <string name="weekly_most_playlist_name">Il meglio della settimana</string>
     <string name="ai_provider_mistral_help">Visita https://console.mistral.ai/api-keys</string>
     <string name="sort_ascending">Ordine crescente</string>
     <string name="sort_descending">Ordine decrescente</string>
@@ -478,8 +476,6 @@
     <string name="loudness_level_loud">Forte (-11 dB)</string>
     <string name="loudness_level">Intensità Sonora</string>
     <string name="mixes">Compilation</string>
-    <string name="show_most_stats_playlists">Mostra la maggioranza delle playlist Settimanali e Mensili</string>
-    <string name="show_most_stats_playlists_desc">Crea e mostra le playlist basate maggiormente sulle Statistiche e Libreria</string>
     <string name="pin">Fissa</string>
     <string name="unpin">Sblocca</string>
     <string name="and">e</string>

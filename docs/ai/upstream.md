@@ -285,4 +285,11 @@ Last.fm и экран «Интеграции» удалены 2026-12-30 ([decis
 - Не возвращать строки `enable_lyricsplus` и `enable_lyricsplus_desc`.
 - После слияния искать `lyricsplus` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
+Плейлисты «за неделю» и «за месяц» удалены 2026-12-30 ([decisions.md](decisions.md)):
+
+- В `StatsViewModel.kt` не возвращать `weeklyMostPlaylist`, `monthlyMostPlaylist` и функции от `syncMostPlaylistsIfNeeded()` до `syncMostPlaylist()`, в `transferSongStats()` — вызов пересборки. В `StatsScreen.kt` ряд плейлистов остался только для итогов с YouTube: `visibleStatsPlaylists` автора — это наш `visibleRecapPlaylists`.
+- В `BlazeLibraryHome.kt` не возвращать `weeklyMost`, `monthlyMost` и их карточки. `userPlaylists` автора у нас — просто `playlists`.
+- Не возвращать ключи `ShowMostStatsPlaylistsKey`, `LastWeeklyMostPlaylistSyncKey` и `LastMonthlyMostPlaylistSyncKey`, `WEEKLY_MOST_PLAYLIST_ID` и `MONTHLY_MOST_PLAYLIST_ID` в `PlaylistEntity.kt`, строки `weekly_most_playlist_name`, `monthly_most_playlist_name` и `show_most_stats_playlists*`. `stats.xml` оставить удалённым; вернуть, если автор начал использовать иконку в другом месте.
+- После слияния искать `MostPlaylist`, `weekly_most` и `most_stats` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

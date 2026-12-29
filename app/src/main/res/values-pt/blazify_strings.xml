@@ -228,8 +228,6 @@
     <string name="skip_silence_desc">Cortar as partes silenciosas das músicas</string>
     <string name="prevent_duplicate_tracks_in_queue">Impedir faixas duplicadas em fila</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Ao adicionar uma faixa à fila, remova-a da sua posição anterior se já estiver presente</string>
-    <string name="weekly_most_playlist_name">Mais populares da semana</string>
-    <string name="monthly_most_playlist_name">Mais populares do mês</string>
     <string name="enable_lrclib_desc">Base de dados de letras sincronizadas e impulsionadas pela comunidade</string>
     <string name="enable_kugou_desc">Extrai letras de músicas do KuGou, uma plataforma popular de música chinesa</string>
     <string name="youtube_music_lyrics_note">NOTA: As letras das músicas no YouTube serão automaticamente apresentadas quando não estiver disponível qualquer outra fonte. Geralmente, não são sincronizadas</string>
@@ -320,8 +318,6 @@
     <string name="custom_color">Cor personalizada</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="show_most_stats_playlists">Mostrar listas Mais ouvidas da semana e do mês</string>
-    <string name="show_most_stats_playlists_desc">Criar e mostrar listas Mais ouvidas baseadas nas estatísticas, em Estatísticas e na Biblioteca</string>
     <string name="auto_radio_queue">Fila de rádio automática</string>
     <string name="auto_radio_queue_desc">Criar automaticamente uma fila de rádio ao reproduzir uma música da pesquisa ou do início</string>
     <string name="import_spotify">Importar do Spotify</string>

@@ -131,8 +131,6 @@
     <string name="add_to_library_desc">Запази в Библиотеката ви</string>
     <string name="download_desc">Направете достъпно за офлайн възпроизвеждане</string>
     <string name="share_desc">Сподели линк за това</string>
-    <string name="weekly_most_playlist_name">Най-слушани тази седмица</string>
-    <string name="monthly_most_playlist_name">Най-слушани този месец</string>
     <string name="about_artist">За изпълнителя</string>
     <string name="show_more">Покажи още</string>
     <string name="show_less">Покажи по-малко</string>
@@ -261,10 +259,8 @@
     <string name="copy">Копирай</string>
     <string name="copied_to_clipboard">Копирано в буферната памет</string>
     <string name="not_set">Не е настроено</string>
-    <string name="show_most_stats_playlists">Покажи седмичния и месечния плейлист</string>
     <string name="enable_paxsenix">Включи Paxsenix</string>
     <string name="enable_paxsenix_desc">Високо качество синхронизирани текстове от Paxsenix API</string>
-    <string name="show_most_stats_playlists_desc">Създай и покажи базирани на статистики Най-много плейлисти в Статистики и Библиотека</string>
     <string name="auto_radio_queue">Автоматична радио опашка</string>
     <string name="auto_radio_queue_desc">­Автоматично създава радио опашка когато пуснете песен от търсене или главното меню</string>
     <string name="pause_music_when_media_is_muted">Паузира музиката когато медията се заглуши</string>

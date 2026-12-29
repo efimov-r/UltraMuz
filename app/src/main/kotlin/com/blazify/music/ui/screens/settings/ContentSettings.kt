@@ -37,7 +37,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateListOf
@@ -53,7 +52,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
 import androidx.navigation.NavController
-import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.R
 import com.blazify.music.constants.AddToPlaylistAtTopKey
@@ -78,7 +76,6 @@ import com.blazify.music.constants.QuickPicksKey
 import com.blazify.music.constants.RandomizeHomeOrderKey
 import com.blazify.music.constants.SYSTEM_DEFAULT
 import com.blazify.music.constants.ShowArtistDescriptionKey
-import com.blazify.music.constants.ShowMostStatsPlaylistsKey
 import com.blazify.music.constants.ShowArtistSubscriberCountKey
 import com.blazify.music.constants.ShowMonthlyListenersKey
 import com.blazify.music.constants.ShowWrappedCardKey
@@ -100,7 +97,6 @@ fun ContentSettings(
     navController: NavController
 ) {
     val context = LocalContext.current
-    val database = LocalDatabase.current
     // Used only before Android 13
     val (appLanguage, onAppLanguageChange) = rememberPreference(key = AppLanguageKey, defaultValue = SYSTEM_DEFAULT)
 
@@ -124,8 +120,6 @@ fun ContentSettings(
         if (!on) onWrappedHiddenYearChange(com.blazify.music.ui.screens.wrapped.WrappedConstants.year())
     }
     val (addToPlaylistAtTop, onAddToPlaylistAtTopChange) = rememberPreference(key = AddToPlaylistAtTopKey, defaultValue = true)
-    val (showMostStatsPlaylists, onShowMostStatsPlaylistsChange) =
-        rememberPreference(key = ShowMostStatsPlaylistsKey, defaultValue = true)
     val (offlineHomeCached, onOfflineHomeCachedChange) = rememberPreference(key = OfflineHomeCachedKey, defaultValue = true)
     val (offlineHomeDownloaded, onOfflineHomeDownloadedChange) =
         rememberPreference(key = OfflineHomeDownloadedKey, defaultValue = true)
@@ -134,28 +128,6 @@ fun ContentSettings(
         RandomizeHomeOrderKey,
         defaultValue = true
     )
-
-    LaunchedEffect(showMostStatsPlaylists) {
-        if (!showMostStatsPlaylists) {
-            database.withTransaction {
-                clearPlaylist(com.blazify.music.db.entities.PlaylistEntity.WEEKLY_MOST_PLAYLIST_ID)
-                clearPlaylist(com.blazify.music.db.entities.PlaylistEntity.MONTHLY_MOST_PLAYLIST_ID)
-                delete(
-                    com.blazify.music.db.entities.PlaylistEntity(
-                        id = com.blazify.music.db.entities.PlaylistEntity.WEEKLY_MOST_PLAYLIST_ID,
-                        name = "",
-                    ),
-                )
-                delete(
-                    com.blazify.music.db.entities.PlaylistEntity(
-                        id = com.blazify.music.db.entities.PlaylistEntity.MONTHLY_MOST_PLAYLIST_ID,
-                        name = "",
-                    ),
-                )
-            }
-        }
-    }
-
 
     var showContentLanguageDialog by rememberSaveable {
         mutableStateOf(false)
@@ -532,27 +504,6 @@ fun ContentSettings(
         Material3SettingsGroup(
             title = stringResource(R.string.wrapped_group_title),
             items = listOf(
-                Material3SettingsItem(
-                    icon = painterResource(R.drawable.stats),
-                    title = { Text(stringResource(R.string.show_most_stats_playlists)) },
-                    description = { Text(stringResource(R.string.show_most_stats_playlists_desc)) },
-                    trailingContent = {
-                        Switch(
-                            checked = showMostStatsPlaylists,
-                            onCheckedChange = onShowMostStatsPlaylistsChange,
-                            thumbContent = {
-                                Icon(
-                                    painter = painterResource(
-                                        id = if (showMostStatsPlaylists) R.drawable.check else R.drawable.close
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(SwitchDefaults.IconSize)
-                                )
-                            }
-                        )
-                    },
-                    onClick = { onShowMostStatsPlaylistsChange(!showMostStatsPlaylists) }
-                ),
                 Material3SettingsItem(
                     icon = painterResource(R.drawable.trending_up),
                     title = { Text(stringResource(R.string.show_wrapped_card)) },

@@ -16,8 +16,6 @@
     <string name="liked">ഇഷ്ടപ്പെട്ടവ</string>
     <string name="offline">ഡൗൺലോഡ് ചെയ്തവ</string>
     <string name="my_top">എന്റെ ടോപ്പ്</string>
-    <string name="weekly_most_playlist_name">ഈ ആഴ്ചയിലെ ടോപ്പ്</string>
-    <string name="monthly_most_playlist_name">ഈ മാസത്തെ ടോപ്പ്</string>
     <string name="cached_playlist">കാഷ് ചെയ്തവ</string>
     <string name="uploaded_playlist">അപ്‌ലോഡ് ചെയ്തവ</string>
     <string name="filter_uploaded">അപ്‌ലോഡ് ചെയ്തവ</string>
@@ -136,8 +134,6 @@
     <string name="enable_song_cache">പാട്ട് കാഷ് ഓണാക്കുക</string>
     <string name="enable_song_cache_desc">പിന്നീട് വേഗത്തിൽ പ്ലേ ചെയ്യാൻ പാട്ടുകൾ സ്വയം കാഷ് ചെയ്യുക</string>
     <string name="show_uploaded_playlist">അപ്‌ലോഡ് ചെയ്തവ പ്ലേലിസ്റ്റ് കാണിക്കുക</string>
-    <string name="show_most_stats_playlists">ആഴ്ചയിലെയും മാസത്തിലെയും ടോപ്പ് പ്ലേലിസ്റ്റുകൾ കാണിക്കുക</string>
-    <string name="show_most_stats_playlists_desc">സ്റ്റാറ്റ്‌സിലും ലൈബ്രറിയിലും സ്റ്റാറ്റ്‌സ് അടിസ്ഥാനമാക്കിയുള്ള ടോപ്പ് പ്ലേലിസ്റ്റുകൾ സൃഷ്ടിച്ച് കാണിക്കുക</string>
     <string name="shuffle_playlist_first">ആദ്യം പ്ലേലിസ്റ്റോ ആൽബമോ ഷഫിൾ ചെയ്യുക</string>
     <string name="shuffle_playlist_first_desc">ഷഫിൾ ചെയ്യുമ്പോൾ, സമാന ഉള്ളടക്കത്തിലേക്ക് പോകുന്നതിന് മുമ്പ് നിലവിലെ പ്ലേലിസ്റ്റിലെയോ ആൽബത്തിലെയോ എല്ലാ പാട്ടുകളും പ്ലേ ചെയ്യുക</string>
     <string name="prevent_duplicate_tracks_in_queue">ക്യൂവിൽ ഒരേ പാട്ട് ആവർത്തിക്കുന്നത് തടയുക</string>

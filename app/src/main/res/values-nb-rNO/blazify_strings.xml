@@ -91,7 +91,6 @@
     <string name="shuffle_playlist_first_desc">Når du shuffler, spill alle sanger fra den originale spillelisten/albumet først, så lignende innhold</string>
     <string name="show_wrapped_card">Vis Wrapped-kort</string>
     <string name="skip_silence_desc">Hopp forbi stille deler av sanger</string>
-    <string name="monthly_most_playlist_name">Månedlig mest</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title">En <annotation type="accent">gammeldags radio</annotation> spiller sangene dine</string>
     <string name="whats_new_radio_player_desc">Et nytt spillerdesign: omslaget i et vindu, en skalanål som følger sangen, én knott for avspilling og pause og én for lydstyrken.</string>
@@ -99,7 +98,6 @@
     <string name="whats_new_core_player_designs_desc">Klassisk, Ring, Fullt omslag, Plate, Kassett og Radio, farget etter sangen.</string>
     <string name="mixes">Mikser</string>
     <string name="parsed_from_link">Hentet fra lenke</string>
-    <string name="weekly_most_playlist_name">Ukens mest</string>
     <string name="and">og</string>
     <string name="seek_amount">Spolelengde</string>
     <string name="seek_amount_description">Hvor langt et dobbelttrykk på omslaget, eller en vridning av platen, hopper: %1$d sekunder</string>
@@ -158,8 +156,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="enable_song_cache">Slå på sanghurtiglager</string>
     <string name="enable_song_cache_desc">Hurtiglagre sanger automatisk for raskere avspilling senere</string>
-    <string name="show_most_stats_playlists">Vis spillelistene Ukens mest og Månedlig mest</string>
-    <string name="show_most_stats_playlists_desc">Lag og vis statistikkbaserte Mest-spillelister i Statistikk og Bibliotek</string>
     <string name="prevent_duplicate_tracks_in_queue">Unngå duplikater i køen</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Når du legger til et spor som allerede er i køen, flyttes det fra den forrige plasseringen i stedet for å legges til på nytt</string>
     <string name="yt_sync">Synkroniser automatisk med kontoen</string>

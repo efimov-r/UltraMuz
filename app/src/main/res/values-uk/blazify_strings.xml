@@ -231,8 +231,6 @@
     <string name="keep_screen_on_when_player_is_expanded">Залишати екран увімкненим, коли програвач розгорнуто</string>
     <string name="mixes">Мікси</string>
     <string name="parsed_from_link">Отримано з посилання</string>
-    <string name="weekly_most_playlist_name">Найпопулярніше за тиждень</string>
-    <string name="monthly_most_playlist_name">Найпопулярніше за місяць</string>
     <string name="enable_lrclib_desc">База синхронізованих текстів пісень, яку підтримує спільнота</string>
     <string name="enable_kugou_desc">Завантажує тексти пісень з KuGou, популярної китайської музичної платформи</string>
     <string name="youtube_music_lyrics_note">ПРИМІТКА: Тексти пісень з YouTube Music відображатимуться автоматично, якщо інших джерел немає. Зазвичай вони не синхронізуються</string>
@@ -314,7 +312,6 @@
     <string name="play_on_app">Відтворити в Blazify</string>
     <string name="importing_playlist">Імпорт списку відтворення…</string>
     <string name="android_auto_target_playlist_not_set">Список відтворення не вибрано. Виберіть його в налаштуваннях Android Auto</string>
-    <string name="show_most_stats_playlists">Показувати списки відтворення «Топ тижня» та «Топ місяця»</string>
     <string name="plays">відтворень</string>
     <string name="error_episode_save">Не вдалося зберегти епізод</string>
     <string name="error_episode_remove">Не вдалося видалити епізод</string>
@@ -345,7 +342,6 @@
     <string name="ai_deepl_formality_default">За замовчуванням</string>
     <string name="ai_system_prompt_default">За замовчуванням</string>
     <string name="and">і</string>
-    <string name="show_most_stats_playlists_desc">Створювати та показувати списки відтворення найбільш прослуховуваних пісень у розділах Статистика та Бібліотека</string>
     <string name="seek_amount">Крок перемотування</string>
     <string name="seek_amount_description">На скільки перемотує подвійний дотик до обкладинки або поворот платівки: %1$d с</string>
     <string name="seek_amount_seconds">%1$d с</string>

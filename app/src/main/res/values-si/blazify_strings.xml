@@ -15,8 +15,6 @@
     <string name="liked">කැමති වුනු</string>
     <string name="offline">ඩවුන්ලෝඩ් කරන ලද</string>
     <string name="my_top">මගේ ඉහළම</string>
-    <string name="weekly_most_playlist_name">සතියේ වැඩිම</string>
-    <string name="monthly_most_playlist_name">මාසයේ වැඩිම</string>
     <string name="cached_playlist">නිහිත කරන ලද</string>
     <string name="uploaded_playlist">අප්ලෝඩ් කරන ලද</string>
     <string name="filter_uploaded">අප්ලෝඩ් කරන ලද</string>

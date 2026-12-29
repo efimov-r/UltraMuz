@@ -123,8 +123,6 @@
     <string name="download_in_progress_desc">Deskarga bat martxan dago</string>
     <string name="crop_album_art">Album azala moztu</string>
     <string name="parsed_from_link">Estekatik erauzita</string>
-    <string name="weekly_most_playlist_name">Nire Asteko Onenak</string>
-    <string name="monthly_most_playlist_name">Nire Hilabeteko Onenak</string>
     <string name="uploaded_playlist">Igotakoak</string>
     <string name="filter_uploaded">Igotakoak</string>
     <string name="primary_color_style">Kolore nagusia</string>

@@ -184,8 +184,6 @@
     <string name="play_on_app">Speel af op Blazify</string>
     <string name="mixes">Mixen</string>
     <string name="parsed_from_link">verwerkt vanuit link</string>
-    <string name="weekly_most_playlist_name">meest gespeeld deze week</string>
-    <string name="monthly_most_playlist_name">meest gespeeld deze maand</string>
     <string name="and">en</string>
     <string name="seek_amount">Spoelafstand</string>
     <string name="seek_amount_description">Hoe ver dubbeltikken op de hoes of een draai aan de plaat springt: %1$d seconden</string>
@@ -244,8 +242,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="enable_song_cache">Nummercache inschakelen</string>
     <string name="enable_song_cache_desc">Nummers automatisch cachen zodat ze later sneller afspelen</string>
-    <string name="show_most_stats_playlists">Meest beluisterd per week en maand tonen</string>
-    <string name="show_most_stats_playlists_desc">Maak afspeellijsten op basis van statistieken en toon ze in Statistieken en Bibliotheek</string>
     <string name="shuffle_playlist_first">Eerst afspeellijst of album shufflen</string>
     <string name="shuffle_playlist_first_desc">Bij shufflen eerst alle nummers van de huidige afspeellijst of het album afspelen voordat er vergelijkbare muziek volgt</string>
     <string name="prevent_duplicate_tracks_in_queue">Dubbele nummers in de wachtrij voorkomen</string>

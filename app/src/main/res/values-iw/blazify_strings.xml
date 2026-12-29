@@ -75,8 +75,6 @@
     <string name="filter_uploaded">הועלו</string>
     <string name="remove_from_cache">הסרה מהמטמון</string>
     <string name="about_artist">אודות</string>
-    <string name="weekly_most_playlist_name">הכי שבועי</string>
-    <string name="monthly_most_playlist_name">הכי חודשי</string>
     <string name="show_more">הצג עוד</string>
     <string name="show_less">הצג פחות</string>
     <string name="artist_page_settings">דף האומן</string>
@@ -426,8 +424,6 @@
     <string name="custom_color">צבע מותאם אישית</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="show_most_stats_playlists">הצג פלייליסטים של המושמעים השבועיים והחודשיים</string>
-    <string name="show_most_stats_playlists_desc">צור והצג פלייליסטים של המושמעים ביותר לפי הסטטיסטיקות, בסטטיסטיקות ובספרייה</string>
     <string name="auto_radio_queue">תור רדיו אוטומטי</string>
     <string name="auto_radio_queue_desc">צור תור רדיו אוטומטית כשמנגנים שיר מהחיפוש או ממסך הבית</string>
     <string name="import_spotify">ייבוא מ-Spotify</string>

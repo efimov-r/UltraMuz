@@ -16,8 +16,6 @@
     <string name="liked">ਪਸੰਦ ਕੀਤੇ</string>
     <string name="offline">ਡਾਊਨਲੋਡ ਕੀਤੇ</string>
     <string name="my_top">ਮੇਰੇ ਟੌਪ</string>
-    <string name="weekly_most_playlist_name">ਹਫ਼ਤੇ ਦੇ ਵੱਧ ਸੁਣੇ</string>
-    <string name="monthly_most_playlist_name">ਮਹੀਨੇ ਦੇ ਵੱਧ ਸੁਣੇ</string>
     <string name="cached_playlist">ਕੈਸ਼ ਕੀਤੇ</string>
     <string name="uploaded_playlist">ਅੱਪਲੋਡ ਕੀਤੇ</string>
     <string name="filter_uploaded">ਅੱਪਲੋਡ ਕੀਤੇ</string>
@@ -136,8 +134,6 @@
     <string name="enable_song_cache">ਗੀਤ ਕੈਸ਼ੇ ਚਾਲੂ ਕਰੋ</string>
     <string name="enable_song_cache_desc">ਅੱਗੇ ਤੋਂ ਤੇਜ਼ ਚਲਾਉਣ ਲਈ ਗੀਤ ਆਪਣੇ-ਆਪ ਕੈਸ਼ ਕਰੋ</string>
     <string name="show_uploaded_playlist">ਅੱਪਲੋਡ ਕੀਤੇ ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>
-    <string name="show_most_stats_playlists">ਹਫ਼ਤੇ ਅਤੇ ਮਹੀਨੇ ਦੇ ਵੱਧ ਸੁਣੇ ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>
-    <string name="show_most_stats_playlists_desc">ਅੰਕੜਿਆਂ ’ਤੇ ਅਧਾਰਿਤ ਵੱਧ ਸੁਣੇ ਪਲੇਲਿਸਟ ਅੰਕੜੇ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਬਣਾਓ ਅਤੇ ਦਿਖਾਓ</string>
     <string name="shuffle_playlist_first">ਪਹਿਲਾਂ ਪਲੇਲਿਸਟ ਜਾਂ ਐਲਬਮ ਸ਼ਫਲ ਕਰੋ</string>
     <string name="shuffle_playlist_first_desc">ਸ਼ਫਲ ਕਰਨ ਵੇਲੇ, ਮਿਲਦੀ-ਜੁਲਦੀ ਸਮੱਗਰੀ ’ਤੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਮੌਜੂਦਾ ਪਲੇਲਿਸਟ ਜਾਂ ਐਲਬਮ ਦੇ ਸਾਰੇ ਗੀਤ ਚਲਾਓ</string>
     <string name="prevent_duplicate_tracks_in_queue">ਕਤਾਰ ਵਿੱਚ ਦੁਹਰਾਏ ਗੀਤ ਰੋਕੋ</string>

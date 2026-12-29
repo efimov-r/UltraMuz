@@ -12,8 +12,6 @@
     <string name="liked">पसंदीदा</string>
     <string name="offline">डाउनलोड</string>
     <string name="my_top">मेरा सर्वोच्च</string>
-    <string name="weekly_most_playlist_name">साप्ताहिक सर्वाधिक</string>
-    <string name="monthly_most_playlist_name">मासिक सर्वाधिक</string>
     <string name="cached_playlist">कैश्ड</string>
     <string name="uploaded_playlist">अपलोड किए गए</string>
     <string name="filter_uploaded">अपलोड किए गए</string>
@@ -140,8 +138,6 @@
     <string name="enable_song_cache">गानों का कैश चालू करें</string>
     <string name="enable_song_cache_desc">बाद में जल्दी चलाने के लिए गाने अपने आप कैश करें</string>
     <string name="show_uploaded_playlist">अपलोड की गई प्लेलिस्ट दिखाएँ</string>
-    <string name="show_most_stats_playlists">साप्ताहिक और मासिक सबसे ज़्यादा सुने गए प्लेलिस्ट दिखाएँ</string>
-    <string name="show_most_stats_playlists_desc">आँकड़ों और लाइब्रेरी में आँकड़ों पर आधारित सबसे ज़्यादा सुनी गई प्लेलिस्ट बनाएँ और दिखाएँ</string>
     <string name="shuffle_playlist_first">पहले प्लेलिस्ट या एल्बम शफ़ल करें</string>
     <string name="shuffle_playlist_first_desc">शफ़ल करते समय मिलते-जुलते कॉन्टेंट पर जाने से पहले मौजूदा प्लेलिस्ट या एल्बम के सारे गाने चलाएँ</string>
     <string name="prevent_duplicate_tracks_in_queue">कतार में एक ही गाना दोबारा न जोड़ें</string>

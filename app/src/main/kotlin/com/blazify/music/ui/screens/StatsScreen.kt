@@ -167,8 +167,6 @@ fun StatsScreen(
     val mostPlayedAlbums by viewModel.filteredAlbums.collectAsStateWithLifecycle()
     val allArtists by viewModel.mostPlayedArtists.collectAsStateWithLifecycle()
     val firstEvent by viewModel.firstEvent.collectAsStateWithLifecycle()
-    val weeklyMostPlaylist by viewModel.weeklyMostPlaylist.collectAsStateWithLifecycle()
-    val monthlyMostPlaylist by viewModel.monthlyMostPlaylist.collectAsStateWithLifecycle()
     val recapPlaylists by viewModel.recapPlaylists.collectAsStateWithLifecycle()
     val currentDate = LocalDateTime.now()
     val orderedMostPlayedSongs =
@@ -176,20 +174,12 @@ fun StatsScreen(
             val songsById = mostPlayedSongs.associateBy { it.song.id }
             mostPlayedSongsStats.mapNotNull { statsSong -> songsById[statsSong.id] }
         }
-    val mostPeriodPlaylists = listOfNotNull(weeklyMostPlaylist, monthlyMostPlaylist)
     val (innerTubeCookie) = rememberPreference(InnerTubeCookieKey, "")
     val isLoggedIn =
         remember(innerTubeCookie) {
             "SAPISID" in parseCookieString(innerTubeCookie)
         }
-    val visibleStatsPlaylists =
-        remember(mostPeriodPlaylists, recapPlaylists, isLoggedIn) {
-            if (isLoggedIn) {
-                (mostPeriodPlaylists + recapPlaylists).distinctBy { it.id }
-            } else {
-                mostPeriodPlaylists
-            }
-        }
+    val visibleRecapPlaylists = if (isLoggedIn) recapPlaylists else emptyList()
 
     val coroutineScope = rememberCoroutineScope()
     val lazyListState = rememberLazyListState()
@@ -220,10 +210,6 @@ fun StatsScreen(
                 prevIndexChips = null
             },
         )
-    }
-
-    LaunchedEffect(Unit) {
-        viewModel.syncMostPlaylistsIfNeeded()
     }
 
     val weeklyDates =
@@ -394,26 +380,26 @@ fun StatsScreen(
                 )
             }
 
-            if (visibleStatsPlaylists.isNotEmpty() && !isSearching && sArtists.isEmpty()) {
-                item(key = "mostPeriodPlaylistsTitle") {
+            if (visibleRecapPlaylists.isNotEmpty() && !isSearching && sArtists.isEmpty()) {
+                item(key = "recapPlaylistsTitle") {
                     NavigationTitle(
                         title =
                             pluralStringResource(
                                 R.plurals.n_playlist,
-                                visibleStatsPlaylists.size,
-                                visibleStatsPlaylists.size,
+                                visibleRecapPlaylists.size,
+                                visibleRecapPlaylists.size,
                             ),
                         modifier = Modifier.animateItem(),
                     )
                 }
 
-                item(key = "mostPeriodPlaylists") {
+                item(key = "recapPlaylists") {
                     LazyRow(
                         contentPadding = PaddingValues(horizontal = 4.dp),
                         modifier = Modifier.heightIn(min = gridRowHeight(subtitleLines = 1)).animateItem(),
                     ) {
                         itemsIndexed(
-                            items = visibleStatsPlaylists,
+                            items = visibleRecapPlaylists,
                             key = { _, playlist -> playlist.id },
                         ) { _, playlist ->
                             PlaylistGridItem(

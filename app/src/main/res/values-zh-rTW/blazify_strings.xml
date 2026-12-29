@@ -198,8 +198,6 @@
     <string name="view_changelog">查看更新日誌</string>
     <string name="resume_on_bluetooth_connect">藍牙連線時恢復</string>
     <string name="keep_screen_on_when_player_is_expanded">播放器最大化時保持螢幕常亮</string>
-    <string name="weekly_most_playlist_name">本週最常播放</string>
-    <string name="monthly_most_playlist_name">本月最常播放</string>
     <string name="lyrics_provider_selection">選擇歌詞提供者</string>
     <string name="lyrics_provider_selection_desc">選擇要啟用的歌詞提供者</string>
     <string name="enable_song_cache">啟用歌曲快取</string>
@@ -466,8 +464,6 @@
     <string name="clear_search">清除搜尋</string>
     <string name="switch_to_list_view">切換到列表檢視</string>
     <string name="switch_to_grid_view">切換到網格視圖</string>
-    <string name="show_most_stats_playlists">每周和每月撥放最多的播放列表</string>
-    <string name="show_most_stats_playlists_desc">在「統計資料和庫」中建立並顯示基於統計資料的「最受歡迎播放清單」</string>
     <string name="unpin">取消固定</string>
     <string name="pin">固定</string>
     <string name="loudness_level_aggressive">激進（-7 分貝）</string>

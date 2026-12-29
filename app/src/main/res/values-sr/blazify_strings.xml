@@ -16,8 +16,6 @@
     <string name="liked">Лајковано</string>
     <string name="offline">Преузето</string>
     <string name="my_top">Моје најбоље</string>
-    <string name="weekly_most_playlist_name">Најслушаније ове недеље</string>
-    <string name="monthly_most_playlist_name">Најслушаније овог месеца</string>
     <string name="cached_playlist">Кеширано</string>
     <string name="uploaded_playlist">Отпремљено</string>
     <string name="filter_uploaded">Отпремљено</string>
@@ -136,8 +134,6 @@
     <string name="enable_song_cache">Омогући кеш песама</string>
     <string name="enable_song_cache_desc">Аутоматски кеширај песме за брже касније пуштање</string>
     <string name="show_uploaded_playlist">Прикажи плејлисту Отпремљено</string>
-    <string name="show_most_stats_playlists">Прикажи недељне и месечне плејлисте најслушанијег</string>
-    <string name="show_most_stats_playlists_desc">Прави и приказуј плејлисте најслушанијег на основу статистике у Статистици и Библиотеци</string>
     <string name="shuffle_playlist_first">Прво промешај плејлисту или албум</string>
     <string name="shuffle_playlist_first_desc">При мешању, пусти све песме из тренутне плејлисте или албума пре преласка на сличан садржај</string>
     <string name="prevent_duplicate_tracks_in_queue">Спречи дупликате у реду</string>

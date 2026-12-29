@@ -110,8 +110,6 @@
     <string name="whats_new_core_player_designs_desc">کلاسیک، حلقه، کاور کامل، صفحه گرامافون، کاست و رادیو، با رنگ‌های آهنگ.</string>
     <string name="mixes">میکس‌ها</string>
     <string name="parsed_from_link">برگرفته از پیوند</string>
-    <string name="weekly_most_playlist_name">پرشنونده‌های هفته</string>
-    <string name="monthly_most_playlist_name">پرشنونده‌های ماه</string>
     <string name="uploaded_playlist">بارگذاری‌شده</string>
     <string name="filter_uploaded">بارگذاری‌شده</string>
     <string name="and">و</string>
@@ -174,8 +172,6 @@
     <string name="enable_song_cache">فعال کردن حافظه نهان آهنگ</string>
     <string name="enable_song_cache_desc">ذخیره خودکار آهنگ‌ها برای پخش سریع‌تر در دفعات بعد</string>
     <string name="show_uploaded_playlist">نمایش فهرست پخش بارگذاری‌شده‌ها</string>
-    <string name="show_most_stats_playlists">نمایش فهرست‌های پرشنونده‌های هفته و ماه</string>
-    <string name="show_most_stats_playlists_desc">ساخت و نمایش فهرست‌های پرشنونده بر اساس آمار در بخش آمار و کتابخانه</string>
     <string name="shuffle_playlist_first">اول فهرست پخش یا آلبوم درهم پخش شود</string>
     <string name="shuffle_playlist_first_desc">هنگام پخش درهم، اول همه آهنگ‌های فهرست پخش یا آلبوم فعلی پخش شوند و بعد محتوای مشابه</string>
     <string name="prevent_duplicate_tracks_in_queue">جلوگیری از آهنگ تکراری در صف</string>

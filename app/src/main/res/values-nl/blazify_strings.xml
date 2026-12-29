@@ -256,7 +256,6 @@
     <string name="persistent_shuffle_title">Shuffle blijft aan</string>
     <string name="persistent_shuffle_desc">Laat shuffle aan staan bij het starten van nieuwe nummers of afspeellijsten</string>
     <string name="import_spotify">Importeren uit Spotify</string>
-    <string name="sponsorblock">Sla de stukken over die niet bij het nummer horen</string>
     <string name="repeat_times">Een paar keer afspelen</string>
     <string name="repeat_times_hint">Herhaal het nummer een bepaald aantal keer en ga dan verder</string>
     <string name="repeat_times_left">Nog %1$d te gaan</string>
@@ -266,13 +265,6 @@
         <item quantity="one">%1$d keer</item>
         <item quantity="other">%1$d keer</item>
     </plurals>
-    <string name="sponsorblock_desc">Gebruikt de markeringen van de SponsorBlock-community om praatstukken, aftiteling en sponsorblokken in muziekvideo\'s over te slaan. Blazify vraagt met een paar tekens van een code, zodat de server nooit weet wat je afspeelt.</string>
-    <string name="sponsorblock_categories">Wat overslaan</string>
-    <string name="sponsorblock_non_music">Alles wat geen muziek is</string>
-    <string name="sponsorblock_sponsor">Sponsorblokken</string>
-    <string name="sponsorblock_self_promotion">Zelfpromotie</string>
-    <string name="sponsorblock_intro">Intro\'s</string>
-    <string name="sponsorblock_outro">Outro\'s en aftiteling</string>
     <string name="import_action">Importeren</string>
     <string name="open_playlist">Afspeellijst openen</string>
     <string name="import_spotify_reading">Afspeellijst lezen…</string>

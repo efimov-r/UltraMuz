@@ -516,7 +516,6 @@
     <string name="auto_radio_queue">Automatyczna kolejka radia</string>
     <string name="auto_radio_queue_desc">Automatycznie twórz kolejkę radia po odtworzeniu utworu z wyszukiwania lub strony głównej</string>
     <string name="import_spotify">Importuj ze Spotify</string>
-    <string name="sponsorblock">Pomijaj fragmenty, które nie są utworem</string>
     <string name="repeat_times">Odtwórz kilka razy</string>
     <string name="repeat_times_hint">Powtórz utwór określoną liczbę razy, a potem graj dalej</string>
     <string name="repeat_times_left">Jeszcze %1$d</string>
@@ -528,13 +527,6 @@
         <item quantity="many">%1$d razy</item>
         <item quantity="other">%1$d razy</item>
     </plurals>
-    <string name="sponsorblock_desc">Korzysta ze znaczników społeczności SponsorBlock, aby przeskakiwać gadanie, napisy końcowe i przerwy sponsorskie w teledyskach. Blazify pyta tylko o kilka znaków kodu, więc serwer nigdy nie wie, czego słuchasz.</string>
-    <string name="sponsorblock_categories">Co pomijać</string>
-    <string name="sponsorblock_non_music">Wszystko, co nie jest muzyką</string>
-    <string name="sponsorblock_sponsor">Przerwy sponsorskie</string>
-    <string name="sponsorblock_self_promotion">Autopromocja</string>
-    <string name="sponsorblock_intro">Intra</string>
-    <string name="sponsorblock_outro">Outra i napisy końcowe</string>
     <string name="import_action">Importuj</string>
     <string name="open_playlist">Otwórz playlistę</string>
     <string name="import_spotify_reading">Odczytywanie playlisty…</string>

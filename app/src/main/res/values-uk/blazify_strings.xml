@@ -391,7 +391,6 @@
     <string name="auto_radio_queue">Автоматична радіочерга</string>
     <string name="auto_radio_queue_desc">Автоматично створювати радіочергу, коли пісню запущено з пошуку чи головної</string>
     <string name="import_spotify">Імпорт зі Spotify</string>
-    <string name="sponsorblock">Пропускати частини, що не є піснею</string>
     <string name="repeat_times">Повторити кілька разів</string>
     <string name="repeat_times_hint">Повторити пісню задану кількість разів, а потім грати далі</string>
     <string name="repeat_times_left">Ще %1$d</string>
@@ -403,13 +402,6 @@
         <item quantity="many">%1$d разів</item>
         <item quantity="other">%1$d раза</item>
     </plurals>
-    <string name="sponsorblock_desc">Використовує позначки спільноти SponsorBlock, щоб пропускати розмови, титри та рекламні вставки в кліпах. Blazify запитує лише за кількома символами коду, тож сервер ніколи не дізнається, що ви слухаєте.</string>
-    <string name="sponsorblock_categories">Що пропускати</string>
-    <string name="sponsorblock_non_music">Усе, що не є музикою</string>
-    <string name="sponsorblock_sponsor">Рекламні вставки</string>
-    <string name="sponsorblock_self_promotion">Самореклама</string>
-    <string name="sponsorblock_intro">Вступи</string>
-    <string name="sponsorblock_outro">Кінцівки й титри</string>
     <string name="import_action">Імпортувати</string>
     <string name="open_playlist">Відкрити плейлист</string>
     <string name="import_spotify_reading">Читання плейлиста…</string>

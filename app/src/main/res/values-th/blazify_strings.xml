@@ -525,7 +525,6 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="import_spotify">นำเข้าจาก Spotify</string>
-    <string name="sponsorblock">ข้ามช่วงที่ไม่ใช่เพลง</string>
     <string name="repeat_times">เล่นซ้ำหลายรอบ</string>
     <string name="repeat_times_hint">เล่นเพลงซ้ำตามจำนวนครั้งที่กำหนด แล้วเล่นต่อตามปกติ</string>
     <string name="repeat_times_left">เหลืออีก %1$d ครั้ง</string>
@@ -534,13 +533,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d ครั้ง</item>
     </plurals>
-    <string name="sponsorblock_desc">ใช้การทำเครื่องหมายจากชุมชนของ SponsorBlock เพื่อข้ามช่วงพูดคุย เครดิต และช่วงสปอนเซอร์ในมิวสิกวิดีโอ Blazify ส่งคำขอด้วยรหัสเพียงไม่กี่ตัวอักษร เซิร์ฟเวอร์จึงไม่รู้ว่าคุณกำลังเล่นอะไรอยู่</string>
-    <string name="sponsorblock_categories">สิ่งที่จะข้าม</string>
-    <string name="sponsorblock_non_music">ทุกอย่างที่ไม่ใช่เพลง</string>
-    <string name="sponsorblock_sponsor">ช่วงสปอนเซอร์</string>
-    <string name="sponsorblock_self_promotion">การโปรโมตตัวเอง</string>
-    <string name="sponsorblock_intro">ช่วงอินโทร</string>
-    <string name="sponsorblock_outro">ช่วงท้ายและเครดิต</string>
     <string name="import_action">นำเข้า</string>
     <string name="open_playlist">เปิดเพลย์ลิสต์</string>
     <string name="import_spotify_reading">กำลังอ่านเพลย์ลิสต์…</string>

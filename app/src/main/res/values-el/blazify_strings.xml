@@ -296,7 +296,6 @@
     <string name="auto_radio_queue">Αυτόματη ουρά ραδιοφώνου</string>
     <string name="auto_radio_queue_desc">Αυτόματη δημιουργία ουράς ραδιοφώνου όταν παίζετε ένα τραγούδι από την αναζήτηση ή την αρχική</string>
     <string name="import_spotify">Εισαγωγή από Spotify</string>
-    <string name="sponsorblock">Παράλειψη των τμημάτων που δεν είναι το τραγούδι</string>
     <string name="repeat_times">Αναπαραγωγή μερικές φορές</string>
     <string name="repeat_times_hint">Επανάληψη του τραγουδιού ορισμένες φορές και μετά συνέχεια</string>
     <string name="repeat_times_left">Απομένουν %1$d ακόμη</string>
@@ -306,13 +305,6 @@
         <item quantity="one">%1$d φορά</item>
         <item quantity="other">%1$d φορές</item>
     </plurals>
-    <string name="sponsorblock_desc">Χρησιμοποιεί τις σημάνσεις της κοινότητας του SponsorBlock για να παραλείπει ομιλίες, τίτλους τέλους και διαφημιστικά διαλείμματα στα μουσικά βίντεο. Το Blazify ρωτά με λίγους μόνο χαρακτήρες ενός κωδικού, έτσι ο διακομιστής δεν μαθαίνει ποτέ τι ακούτε.</string>
-    <string name="sponsorblock_categories">Τι να παραλείπεται</string>
-    <string name="sponsorblock_non_music">Οτιδήποτε δεν είναι μουσική</string>
-    <string name="sponsorblock_sponsor">Διαφημιστικά διαλείμματα</string>
-    <string name="sponsorblock_self_promotion">Αυτοπροβολή</string>
-    <string name="sponsorblock_intro">Εισαγωγές</string>
-    <string name="sponsorblock_outro">Κλεισίματα και τίτλοι τέλους</string>
     <string name="import_action">Εισαγωγή</string>
     <string name="open_playlist">Άνοιγμα λίστας</string>
     <string name="import_spotify_reading">Ανάγνωση της λίστας…</string>

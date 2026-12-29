@@ -735,7 +735,6 @@
     <string name="home_search_hint">Искать песни, альбомы, исполнителей…</string>
     <string name="no_recognition_history">Истории распознавания нет</string>
     <string name="import_spotify">Импорт из Spotify</string>
-    <string name="sponsorblock">Пропускать всё, что не песня</string>
     <string name="repeat_times">Повторить несколько раз</string>
     <string name="repeat_times_hint">Повторить песню заданное число раз, а затем продолжить</string>
     <string name="repeat_times_left">Осталось: %1$d</string>
@@ -747,13 +746,6 @@
         <item quantity="many">%1$d раз</item>
         <item quantity="other">%1$d раза</item>
     </plurals>
-    <string name="sponsorblock_desc">Использует отметки сообщества SponsorBlock, чтобы пропускать разговоры, титры и рекламные вставки в клипах. Blazify запрашивает данные лишь по нескольким символам кода, поэтому сервер никогда не узнаёт, что вы слушаете.</string>
-    <string name="sponsorblock_categories">Что пропускать</string>
-    <string name="sponsorblock_non_music">Всё, что не музыка</string>
-    <string name="sponsorblock_sponsor">Спонсорская реклама</string>
-    <string name="sponsorblock_self_promotion">Самореклама</string>
-    <string name="sponsorblock_intro">Вступления</string>
-    <string name="sponsorblock_outro">Концовки и титры</string>
     <string name="import_action">Импортировать</string>
     <string name="open_playlist">Открыть плейлист</string>
     <string name="import_spotify_reading">Чтение плейлиста…</string>

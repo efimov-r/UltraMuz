@@ -523,7 +523,6 @@
     <string name="auto_radio_queue">অটো রেডিও কিউ</string>
     <string name="auto_radio_queue_desc">সার্চ বা হোম থেকে গান চালালে নিজে থেকেই একটি রেডিও কিউ তৈরি করুন</string>
     <string name="import_spotify">Spotify থেকে ইমপোর্ট করুন</string>
-    <string name="sponsorblock">গানের বাইরের অংশগুলো স্কিপ করুন</string>
     <string name="repeat_times">এটি কয়েকবার চালান</string>
     <string name="repeat_times_hint">গানটি নির্দিষ্ট সংখ্যক বার রিপিট করুন, তারপর পরের গানে যান</string>
     <string name="repeat_times_left">আরও %1$d বার বাকি</string>
@@ -533,13 +532,6 @@
         <item quantity="one">%1$d বার</item>
         <item quantity="other">%1$d বার</item>
     </plurals>
-    <string name="sponsorblock_desc">মিউজিক ভিডিওতে কথা, ক্রেডিট আর স্পনসর ব্রেক পার হয়ে যেতে SponsorBlock-এর কমিউনিটি মার্ক ব্যবহার করে। Blazify একটি কোডের মাত্র কয়েকটি অক্ষর দিয়ে জিজ্ঞেস করে, তাই আপনি কী শুনছেন তা সার্ভার কখনো জানতে পারে না।</string>
-    <string name="sponsorblock_categories">কী স্কিপ করবেন</string>
-    <string name="sponsorblock_non_music">গান নয় এমন সবকিছু</string>
-    <string name="sponsorblock_sponsor">স্পনসর ব্রেক</string>
-    <string name="sponsorblock_self_promotion">নিজের প্রচার</string>
-    <string name="sponsorblock_intro">ইন্ট্রো</string>
-    <string name="sponsorblock_outro">আউট্রো ও ক্রেডিট</string>
     <string name="import_action">ইমপোর্ট</string>
     <string name="open_playlist">প্লেলিস্ট খুলুন</string>
     <string name="import_spotify_reading">প্লেলিস্ট পড়া হচ্ছে…</string>

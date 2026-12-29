@@ -725,7 +725,6 @@
     <string name="home_search_hint">गाने, एल्बम, कलाकार खोजें…</string>
     <string name="no_recognition_history">पहचान का कोई इतिहास नहीं</string>
     <string name="import_spotify">Spotify से इंपोर्ट करें</string>
-    <string name="sponsorblock">गाने के अलावा वाले हिस्से छोड़ें</string>
     <string name="repeat_times">इसे कुछ बार चलाएँ</string>
     <string name="repeat_times_hint">गाने को चुनी गई बार दोहराएँ, फिर आगे बढ़ें</string>
     <string name="repeat_times_left">%1$d बार और</string>
@@ -735,13 +734,6 @@
         <item quantity="one">%1$d बार</item>
         <item quantity="other">%1$d बार</item>
     </plurals>
-    <string name="sponsorblock_desc">म्यूज़िक वीडियो में बातचीत, क्रेडिट और स्पॉन्सर वाले हिस्से छोड़ने के लिए SponsorBlock समुदाय के निशानों का इस्तेमाल करता है। Blazify एक कोड के बस कुछ अक्षरों से पूछता है, इसलिए सर्वर को कभी पता नहीं चलता कि आप क्या सुन रहे हैं।</string>
-    <string name="sponsorblock_categories">क्या छोड़ना है</string>
-    <string name="sponsorblock_non_music">जो कुछ भी संगीत नहीं है</string>
-    <string name="sponsorblock_sponsor">स्पॉन्सर वाले हिस्से</string>
-    <string name="sponsorblock_self_promotion">ख़ुद का प्रचार</string>
-    <string name="sponsorblock_intro">इंट्रो</string>
-    <string name="sponsorblock_outro">आउट्रो और क्रेडिट</string>
     <string name="import_action">इंपोर्ट करें</string>
     <string name="open_playlist">प्लेलिस्ट खोलें</string>
     <string name="import_spotify_reading">प्लेलिस्ट पढ़ी जा रही है…</string>

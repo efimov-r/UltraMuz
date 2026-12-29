@@ -529,7 +529,6 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="import_spotify">Importa da Spotify</string>
-    <string name="sponsorblock">Salta le parti che non sono il brano</string>
     <string name="repeat_times">Riproduci qualche volta</string>
     <string name="repeat_times_hint">Ripeti il brano un numero di volte, poi continua</string>
     <string name="repeat_times_left">Ancora %1$d</string>
@@ -539,13 +538,6 @@
         <item quantity="one">%1$d volta</item>
         <item quantity="other">%1$d volte</item>
     </plurals>
-    <string name="sponsorblock_desc">Usa i segni della comunità di SponsorBlock per saltare parlato, titoli di coda e sponsor nei video musicali. Blazify chiede solo pochi caratteri di un codice, così il server non sa mai cosa stai ascoltando.</string>
-    <string name="sponsorblock_categories">Cosa saltare</string>
-    <string name="sponsorblock_non_music">Tutto ciò che non è musica</string>
-    <string name="sponsorblock_sponsor">Sponsor</string>
-    <string name="sponsorblock_self_promotion">Autopromozione</string>
-    <string name="sponsorblock_intro">Intro</string>
-    <string name="sponsorblock_outro">Finali e titoli di coda</string>
     <string name="import_action">Importa</string>
     <string name="open_playlist">Apri playlist</string>
     <string name="import_spotify_reading">Lettura della playlist…</string>

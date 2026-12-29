@@ -523,7 +523,6 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="import_spotify">Importálás Spotifyból</string>
-    <string name="sponsorblock">A nem zenei részek átugrása</string>
     <string name="repeat_times">Lejátszás többször</string>
     <string name="repeat_times_hint">A dal ismétlése adott számú alkalommal, utána folytatás</string>
     <string name="repeat_times_left">Még %1$d van hátra</string>
@@ -533,13 +532,6 @@
         <item quantity="one">%1$d alkalom</item>
         <item quantity="other">%1$d alkalom</item>
     </plurals>
-    <string name="sponsorblock_desc">A SponsorBlock közösségi jelöléseivel átugorja a beszédet, a stáblistát és a szponzorált részeket a zenei videókban. A Blazify csak egy kód első néhány karakterével kérdez, így a szerver sosem tudja meg, mit hallgatsz.</string>
-    <string name="sponsorblock_categories">Mit ugorjon át</string>
-    <string name="sponsorblock_non_music">Bármi, ami nem zene</string>
-    <string name="sponsorblock_sponsor">Szponzorált részek</string>
-    <string name="sponsorblock_self_promotion">Önreklám</string>
-    <string name="sponsorblock_intro">Bevezetők</string>
-    <string name="sponsorblock_outro">Lezárások és stáblista</string>
     <string name="import_action">Importálás</string>
     <string name="open_playlist">Lejátszási lista megnyitása</string>
     <string name="import_spotify_reading">Lejátszási lista beolvasása…</string>

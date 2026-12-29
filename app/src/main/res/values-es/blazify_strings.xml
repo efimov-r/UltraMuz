@@ -730,7 +730,6 @@
     <string name="home_search_hint">Busca canciones, álbumes, artistas…</string>
     <string name="no_recognition_history">No hay historial de reconocimiento</string>
     <string name="import_spotify">Importar desde Spotify</string>
-    <string name="sponsorblock">Saltar lo que no es la canción</string>
     <string name="repeat_times">Reproducir varias veces</string>
     <string name="repeat_times_hint">Repite la canción un número de veces y luego sigue</string>
     <string name="repeat_times_left">Faltan %1$d</string>
@@ -741,13 +740,6 @@
         <item quantity="many">%1$d veces</item>
         <item quantity="other">%1$d veces</item>
     </plurals>
-    <string name="sponsorblock_desc">Usa las marcas de la comunidad de SponsorBlock para saltar charlas, créditos y patrocinios en los videos musicales. Blazify pregunta con unos pocos caracteres de un código, así que el servidor nunca sabe qué estás escuchando.</string>
-    <string name="sponsorblock_categories">Qué saltar</string>
-    <string name="sponsorblock_non_music">Todo lo que no sea música</string>
-    <string name="sponsorblock_sponsor">Patrocinios</string>
-    <string name="sponsorblock_self_promotion">Autopromoción</string>
-    <string name="sponsorblock_intro">Intros</string>
-    <string name="sponsorblock_outro">Finales y créditos</string>
     <string name="import_action">Importar</string>
     <string name="open_playlist">Abrir lista</string>
     <string name="import_spotify_reading">Leyendo la lista…</string>

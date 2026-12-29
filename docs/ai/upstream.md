@@ -317,4 +317,11 @@ Last.fm и экран «Интеграции» удалены 2026-12-30 ([decis
 - `supportsRtl="false"` в манифесте и `LAYOUT_DIRECTION_LTR` в `MainActivity.kt` сохранить. Если автор включит зеркальную раскладку, решить с пользователем.
 - После слияния искать `isRtl`, `LayoutDirection.Rtl` и `autoMirrored` по `app/src/main`: в коде и иконках остаться ничего не должно.
 
+SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
+
+- `SponsorBlock.kt` и `SponsorBlockTest.kt` оставить удалёнными.
+- В `MusicService.kt` не возвращать `sponsorSegments`, `sponsorFetchJob`, `refreshSponsorSegments()`, `skipSponsorSegmentIfInside()` и цикл с `delay(300)`, в `PlayerSettings.kt` — два пункта и `SponsorCategoryDialog()`, в `PreferenceKeys.kt` — `SponsorBlockEnabledKey` и `SponsorBlockCategoriesKey`.
+- Не возвращать строки `sponsorblock*`.
+- После слияния искать `sponsor` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

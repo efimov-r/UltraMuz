@@ -720,7 +720,6 @@
     <string name="home_search_hint">노래, 앨범, 아티스트 검색…</string>
     <string name="no_recognition_history">인식 기록이 없습니다</string>
     <string name="import_spotify">Spotify에서 가져오기</string>
-    <string name="sponsorblock">노래가 아닌 부분 건너뛰기</string>
     <string name="repeat_times">여러 번 반복 재생</string>
     <string name="repeat_times_hint">정해진 횟수만큼 노래를 반복한 뒤 이어서 재생합니다</string>
     <string name="repeat_times_left">%1$d회 남음</string>
@@ -729,13 +728,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d회</item>
     </plurals>
-    <string name="sponsorblock_desc">SponsorBlock 커뮤니티의 표시를 이용해 뮤직비디오의 대화, 크레딧, 광고 구간을 건너뜁니다. Blazify는 코드의 앞 몇 글자만으로 요청하므로 서버는 무엇을 재생 중인지 알 수 없습니다.</string>
-    <string name="sponsorblock_categories">건너뛸 항목</string>
-    <string name="sponsorblock_non_music">음악이 아닌 모든 부분</string>
-    <string name="sponsorblock_sponsor">스폰서 광고</string>
-    <string name="sponsorblock_self_promotion">자기 홍보</string>
-    <string name="sponsorblock_intro">인트로</string>
-    <string name="sponsorblock_outro">아웃트로 및 크레딧</string>
     <string name="import_action">가져오기</string>
     <string name="open_playlist">재생목록 열기</string>
     <string name="import_spotify_reading">재생목록 읽는 중…</string>

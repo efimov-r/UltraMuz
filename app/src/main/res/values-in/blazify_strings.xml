@@ -720,7 +720,6 @@
     <string name="home_search_hint">Cari lagu, album, artis…</string>
     <string name="no_recognition_history">Belum ada riwayat pengenalan</string>
     <string name="import_spotify">Impor dari Spotify</string>
-    <string name="sponsorblock">Lewati bagian yang bukan lagu</string>
     <string name="repeat_times">Putar beberapa kali</string>
     <string name="repeat_times_hint">Ulangi lagu sebanyak yang dipilih, lalu lanjutkan</string>
     <string name="repeat_times_left">%1$d kali lagi</string>
@@ -729,13 +728,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d kali</item>
     </plurals>
-    <string name="sponsorblock_desc">Memakai tanda komunitas SponsorBlock untuk melompati obrolan, kredit, dan jeda sponsor di video musik. Blazify hanya bertanya dengan beberapa karakter sebuah kode, jadi server tidak pernah tahu apa yang Anda putar.</string>
-    <string name="sponsorblock_categories">Yang dilewati</string>
-    <string name="sponsorblock_non_music">Apa pun yang bukan musik</string>
-    <string name="sponsorblock_sponsor">Jeda sponsor</string>
-    <string name="sponsorblock_self_promotion">Promosi diri</string>
-    <string name="sponsorblock_intro">Intro</string>
-    <string name="sponsorblock_outro">Outro dan kredit</string>
     <string name="import_action">Impor</string>
     <string name="open_playlist">Buka playlist</string>
     <string name="import_spotify_reading">Membaca playlist…</string>

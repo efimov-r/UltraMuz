@@ -720,7 +720,6 @@
     <string name="home_search_hint">曲、アルバム、アーティストを検索…</string>
     <string name="no_recognition_history">認識履歴はありません</string>
     <string name="import_spotify">Spotifyからインポート</string>
-    <string name="sponsorblock">曲以外の部分をスキップ</string>
     <string name="repeat_times">回数を指定してリピート</string>
     <string name="repeat_times_hint">指定した回数だけ曲をリピートしてから、次へ進みます</string>
     <string name="repeat_times_left">あと%1$d回</string>
@@ -729,13 +728,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d回</item>
     </plurals>
-    <string name="sponsorblock_desc">SponsorBlockのコミュニティによるマークを使って、ミュージックビデオのトーク、クレジット、スポンサー部分をスキップします。Blazifyはコードの先頭数文字だけで問い合わせるため、何を再生しているかがサーバーに伝わることはありません。</string>
-    <string name="sponsorblock_categories">スキップする内容</string>
-    <string name="sponsorblock_non_music">音楽以外のすべて</string>
-    <string name="sponsorblock_sponsor">スポンサー</string>
-    <string name="sponsorblock_self_promotion">自己宣伝</string>
-    <string name="sponsorblock_intro">イントロ</string>
-    <string name="sponsorblock_outro">エンディングとクレジット</string>
     <string name="import_action">インポート</string>
     <string name="open_playlist">プレイリストを開く</string>
     <string name="import_spotify_reading">プレイリストを読み込み中…</string>

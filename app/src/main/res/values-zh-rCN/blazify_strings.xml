@@ -720,7 +720,6 @@
     <string name="home_search_hint">搜索歌曲、专辑、艺人…</string>
     <string name="no_recognition_history">没有识别记录</string>
     <string name="import_spotify">从 Spotify 导入</string>
-    <string name="sponsorblock">跳过非歌曲部分</string>
     <string name="repeat_times">指定次数循环</string>
     <string name="repeat_times_hint">将歌曲循环播放指定次数，然后继续往下播放</string>
     <string name="repeat_times_left">还剩 %1$d 次</string>
@@ -729,13 +728,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d 次</item>
     </plurals>
-    <string name="sponsorblock_desc">使用 SponsorBlock 社区的标记，跳过音乐视频中的谈话、片尾字幕和赞助广告。Blazify 只用代码的前几个字符进行查询，因此服务器永远不会知道你在播放什么。</string>
-    <string name="sponsorblock_categories">要跳过的内容</string>
-    <string name="sponsorblock_non_music">所有非音乐内容</string>
-    <string name="sponsorblock_sponsor">赞助广告</string>
-    <string name="sponsorblock_self_promotion">自我推广</string>
-    <string name="sponsorblock_intro">片头</string>
-    <string name="sponsorblock_outro">片尾和演职员表</string>
     <string name="import_action">导入</string>
     <string name="open_playlist">打开播放列表</string>
     <string name="import_spotify_reading">正在读取播放列表…</string>

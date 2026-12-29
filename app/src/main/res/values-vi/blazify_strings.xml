@@ -720,7 +720,6 @@
     <string name="home_search_hint">Tìm bài hát, album, nghệ sĩ…</string>
     <string name="no_recognition_history">Chưa có lịch sử nhận dạng</string>
     <string name="import_spotify">Nhập từ Spotify</string>
-    <string name="sponsorblock">Bỏ qua phần không phải bài hát</string>
     <string name="repeat_times">Phát lại vài lần</string>
     <string name="repeat_times_hint">Lặp lại bài hát theo số lần đã chọn, rồi phát tiếp</string>
     <string name="repeat_times_left">Còn %1$d lần nữa</string>
@@ -729,13 +728,6 @@
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d lần</item>
     </plurals>
-    <string name="sponsorblock_desc">Dùng các đánh dấu từ cộng đồng SponsorBlock để bỏ qua đoạn nói chuyện, phần danh đề và quảng cáo tài trợ trong video ca nhạc. Blazify chỉ hỏi bằng vài ký tự đầu của một mã, nên máy chủ không bao giờ biết bạn đang phát gì.</string>
-    <string name="sponsorblock_categories">Những gì cần bỏ qua</string>
-    <string name="sponsorblock_non_music">Mọi thứ không phải âm nhạc</string>
-    <string name="sponsorblock_sponsor">Quảng cáo tài trợ</string>
-    <string name="sponsorblock_self_promotion">Tự quảng bá</string>
-    <string name="sponsorblock_intro">Đoạn mở đầu</string>
-    <string name="sponsorblock_outro">Đoạn kết và danh đề</string>
     <string name="import_action">Nhập</string>
     <string name="open_playlist">Mở danh sách phát</string>
     <string name="import_spotify_reading">Đang đọc danh sách phát…</string>

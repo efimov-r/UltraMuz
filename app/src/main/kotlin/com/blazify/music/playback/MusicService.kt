@@ -139,9 +139,6 @@ import com.blazify.music.constants.ResumeOnBluetoothConnectKey
 import com.blazify.music.constants.ShuffleModeKey
 import com.blazify.music.constants.ShufflePlaylistFirstKey
 import com.blazify.music.constants.SimilarContent
-import com.blazify.music.constants.SponsorBlockCategoriesKey
-import com.blazify.music.constants.SponsorBlockEnabledKey
-import com.blazify.music.utils.SponsorBlock
 import com.blazify.music.constants.SkipSilenceKey
 import com.blazify.music.constants.StopMusicOnTaskClearKey
 import com.blazify.music.db.MusicDatabase
@@ -462,10 +459,6 @@ class MusicService :
     // and necessary — to explicitly resume playback once connectivity returns, rather than
     // leaving the player "prepared but paused" forever.
     private var pausedDueToNetworkError = false
-
-    // What SponsorBlock says is not music in whatever is playing, and the job that fetches it.
-    private var sponsorSegments = emptyList<SponsorBlock.Segment>()
-    private var sponsorFetchJob: Job? = null
 
     /**
      * How many more times the song playing now should come round again.
@@ -980,18 +973,6 @@ class MusicService :
             normalizationEnabledCached = normalizeAudio
             loudnessLevelCached = loudnessLevel
             setupAudioNormalization()
-        }
-
-        // Watch the clock against whatever SponsorBlock marked, so a talking intro or a set of
-        // end credits is jumped the moment playback reaches it. Runs on the player's own thread,
-        // and does nothing at all while there is nothing marked.
-        scope.launch {
-            while (isActive) {
-                delay(300)
-                if (sponsorSegments.isNotEmpty() && player.isPlaying) {
-                    skipSponsorSegmentIfInside()
-                }
-            }
         }
 
         // Observe and cache common preferences to avoid runBlocking reads in playback callbacks
@@ -2902,40 +2883,6 @@ class MusicService :
         }
     }
 
-    private fun refreshSponsorSegments(mediaItem: MediaItem?) {
-        sponsorFetchJob?.cancel()
-        sponsorSegments = emptyList()
-        val mediaId = mediaItem?.mediaId ?: return
-        if (LocalMusic.isLocal(mediaId) || mediaId in liveBroadcasts.value) return
-
-        sponsorFetchJob =
-            scope.launch(Dispatchers.IO) {
-                val prefs = dataStore.data.first()
-                if (prefs[SponsorBlockEnabledKey] != true) return@launch
-                val chosen =
-                    prefs[SponsorBlockCategoriesKey]
-                        ?.mapNotNull { SponsorBlock.Category.byId(it) }
-                        ?.toSet()
-                        ?: setOf(SponsorBlock.Category.NON_MUSIC)
-                val found = SponsorBlock.segments(mediaId, chosen)
-                if (found.isNotEmpty()) {
-                    Timber.tag(TAG).i("SponsorBlock: ${found.size} segment(s) to skip in this one")
-                }
-                withContext(Dispatchers.Main) {
-                    // Still the same song by the time the answer arrives?
-                    if (player.currentMediaItem?.mediaId == mediaId) sponsorSegments = found
-                }
-            }
-    }
-
-    /** Jump past a marked stretch the moment playback reaches it. */
-    private fun skipSponsorSegmentIfInside() {
-        if (sponsorSegments.isEmpty()) return
-        val segment = SponsorBlock.segmentAt(sponsorSegments, player.currentPosition) ?: return
-        Timber.tag(TAG).i("SponsorBlock: skipping ${segment.category.id} to ${segment.endMs}ms")
-        player.seekTo(segment.endMs)
-    }
-
     override fun onMediaItemTransition(
         mediaItem: MediaItem?,
         reason: Int,
@@ -2947,7 +2894,6 @@ class MusicService :
             // Moved on by hand: the count belonged to the song that was playing.
             repeatCurrentSong(0)
         }
-        refreshSponsorSegments(mediaItem)
         // Moved to another song while stopped on an error — offline, say. The player stays in its
         // error until it is told to prepare again, so a Next pressed then changed the title and
         // played nothing, even when the song it moved to was on the phone.

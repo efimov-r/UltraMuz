@@ -166,7 +166,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 | Для чего | Что |
 |---|---|
-| музыка | YouTube / InnerTube, Return YouTube Dislike, SponsorBlock |
+| музыка | YouTube / InnerTube, Return YouTube Dislike |
 | тексты | LRCLIB, KuGou, Better Lyrics, Paxsenix |
 | перевод текстов | DeepL, OpenRouter, Mistral |
 | импорт плейлистов | Spotify, Deezer, JioSaavn, Gaana и другие (`utils/PlaylistSources`, `Spotify*`) |

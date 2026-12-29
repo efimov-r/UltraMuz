@@ -725,7 +725,6 @@
     <string name="home_search_hint">Şarkı, albüm, sanatçı arayın…</string>
     <string name="no_recognition_history">Tanıma geçmişi yok</string>
     <string name="import_spotify">Spotify\'dan içe aktar</string>
-    <string name="sponsorblock">Şarkı olmayan kısımları atla</string>
     <string name="repeat_times">Birkaç kez çal</string>
     <string name="repeat_times_hint">Şarkıyı belirlenen sayıda tekrarlar, ardından devam eder</string>
     <string name="repeat_times_left">%1$d kez daha</string>
@@ -735,13 +734,6 @@
         <item quantity="one">%1$d kez</item>
         <item quantity="other">%1$d kez</item>
     </plurals>
-    <string name="sponsorblock_desc">Müzik videolarındaki konuşmaları, jenerikleri ve sponsor aralarını atlamak için SponsorBlock topluluğunun işaretlerini kullanır. Blazify yalnızca bir kodun birkaç karakteriyle sorgu yapar, böylece sunucu ne dinlediğinizi asla öğrenmez.</string>
-    <string name="sponsorblock_categories">Neler atlansın</string>
-    <string name="sponsorblock_non_music">Müzik olmayan her şey</string>
-    <string name="sponsorblock_sponsor">Sponsor araları</string>
-    <string name="sponsorblock_self_promotion">Kendi tanıtımı</string>
-    <string name="sponsorblock_intro">Girişler</string>
-    <string name="sponsorblock_outro">Kapanışlar ve jenerik</string>
     <string name="import_action">İçe aktar</string>
     <string name="open_playlist">Çalma listesini aç</string>
     <string name="import_spotify_reading">Çalma listesi okunuyor…</string>

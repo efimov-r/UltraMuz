@@ -531,7 +531,6 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">N %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="import_spotify">Importă din Spotify</string>
-    <string name="sponsorblock">Omite părțile care nu fac parte din melodie</string>
     <string name="repeat_times">Redă de câteva ori</string>
     <string name="repeat_times_hint">Repetă melodia de un anumit număr de ori, apoi continuă</string>
     <string name="repeat_times_left">Mai rămân %1$d</string>
@@ -542,13 +541,6 @@
         <item quantity="few">%1$d ori</item>
         <item quantity="other">%1$d de ori</item>
     </plurals>
-    <string name="sponsorblock_desc">Folosește marcajele comunității SponsorBlock pentru a sări peste discuții, generice și pauzele cu sponsori din videoclipurile muzicale. Blazify întreabă doar după câteva caractere dintr-un cod, așa că serverul nu află niciodată ce asculți.</string>
-    <string name="sponsorblock_categories">Ce să fie omis</string>
-    <string name="sponsorblock_non_music">Tot ce nu este muzică</string>
-    <string name="sponsorblock_sponsor">Pauze cu sponsori</string>
-    <string name="sponsorblock_self_promotion">Autopromovare</string>
-    <string name="sponsorblock_intro">Introduceri</string>
-    <string name="sponsorblock_outro">Finaluri și generice</string>
     <string name="import_action">Importă</string>
     <string name="open_playlist">Deschide playlistul</string>
     <string name="import_spotify_reading">Se citește playlistul…</string>

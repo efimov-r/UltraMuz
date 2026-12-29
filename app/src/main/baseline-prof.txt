@@ -60265,7 +60265,6 @@ PLcom/blazify/music/constants/PreferenceKeysKt;->getShowLikedPlaylistKey()Landro
 PLcom/blazify/music/constants/PreferenceKeysKt;->getShowTopPlaylistKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getShowUploadedPlaylistKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getSleepTimerEnabledKey()Landroidx/datastore/preferences/core/Preferences$Key;
-PLcom/blazify/music/constants/PreferenceKeysKt;->getSponsorBlockEnabledKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getStopMusicOnTaskClearKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getSwipeSensitivityKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getSwipeToSongKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -60833,9 +60832,6 @@ PLcom/blazify/music/playback/MusicService$recoverSong$mediaMetadata$1;->invokeSu
 PLcom/blazify/music/playback/MusicService$recoverSongDeduped$1;-><init>(Lcom/blazify/music/playback/MusicService;Ljava/lang/String;Lcom/blazify/music/utils/YTPlayerUtils$PlaybackData;Lkotlin/coroutines/Continuation;)V
 PLcom/blazify/music/playback/MusicService$recoverSongDeduped$1;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
 PLcom/blazify/music/playback/MusicService$recoverSongDeduped$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-PLcom/blazify/music/playback/MusicService$refreshSponsorSegments$1;-><init>(Lcom/blazify/music/playback/MusicService;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
-PLcom/blazify/music/playback/MusicService$refreshSponsorSegments$1;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
-PLcom/blazify/music/playback/MusicService$refreshSponsorSegments$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 PLcom/blazify/music/playback/MusicService$restartSaveAhead$1$1;-><init>(Lcom/blazify/music/playback/MusicService;Lkotlin/coroutines/Continuation;)V
 PLcom/blazify/music/playback/MusicService$restartSaveAhead$1$1;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
 PLcom/blazify/music/playback/MusicService$restartSaveAhead$1$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
@@ -60914,7 +60910,6 @@ PLcom/blazify/music/playback/MusicService;->podcastShowId(Lcom/blazify/music/mod
 PLcom/blazify/music/playback/MusicService;->recoverSong$lambda$2(Lcom/blazify/music/db/entities/Song;Lcom/blazify/music/models/MediaMetadata;ILcom/blazify/music/db/MusicDatabase;)Lkotlin/Unit;
 PLcom/blazify/music/playback/MusicService;->recoverSongDeduped$default(Lcom/blazify/music/playback/MusicService;Ljava/lang/String;Lcom/blazify/music/utils/YTPlayerUtils$PlaybackData;ILjava/lang/Object;)V
 PLcom/blazify/music/playback/MusicService;->recoverSongDeduped(Ljava/lang/String;Lcom/blazify/music/utils/YTPlayerUtils$PlaybackData;)V
-PLcom/blazify/music/playback/MusicService;->refreshSponsorSegments(Landroidx/media3/common/MediaItem;)V
 PLcom/blazify/music/playback/MusicService;->repeatCurrentSong(I)V
 PLcom/blazify/music/playback/MusicService;->requestAudioFocus()Z
 PLcom/blazify/music/playback/MusicService;->resetRetryCount(Ljava/lang/String;)V
@@ -73816,7 +73811,6 @@ SPLcom/blazify/music/playback/MusicService;->access$getPlayerNormalizationProces
 SPLcom/blazify/music/playback/MusicService;->access$getPlayerSilenceProcessors$p(Lcom/blazify/music/playback/MusicService;)Ljava/util/HashMap;
 SPLcom/blazify/music/playback/MusicService;->access$getSecondaryPlayer$p(Lcom/blazify/music/playback/MusicService;)Landroidx/media3/exoplayer/ExoPlayer;
 SPLcom/blazify/music/playback/MusicService;->access$getSilenceSkipJob$p(Lcom/blazify/music/playback/MusicService;)Lkotlinx/coroutines/Job;
-SPLcom/blazify/music/playback/MusicService;->access$getSponsorSegments$p(Lcom/blazify/music/playback/MusicService;)Ljava/util/List;
 SPLcom/blazify/music/playback/MusicService;->access$isCrossfading$p(Lcom/blazify/music/playback/MusicService;)Z
 SPLcom/blazify/music/playback/MusicService;->access$isNetworkConnected$p(Lcom/blazify/music/playback/MusicService;)Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/playback/MusicService;->access$isRunning$cp()Z
@@ -73877,7 +73871,6 @@ SPLcom/blazify/music/playback/MusicService;->getPlayerVolume()Lkotlinx/coroutine
 SPLcom/blazify/music/playback/MusicService;->getQueueTitle()Ljava/lang/String;
 SPLcom/blazify/music/playback/MusicService;->getRepeatTimesLeft()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/playback/MusicService;->getSleepTimer()Lcom/blazify/music/playback/SleepTimer;
-SPLcom/blazify/music/playback/MusicService;->getSponsorSkippedMs()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/playback/MusicService;->getWaitingForNetworkConnection()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/playback/MusicService;->initializeCast()V
 SPLcom/blazify/music/playback/MusicService;->isMuted()Lkotlinx/coroutines/flow/MutableStateFlow;

@@ -228,9 +228,7 @@
     <string name="show_artist_description">Künstlerbeschreibung anzeigen</string>
     <string name="show_artist_subscriber_count">Abonnentenzahl anzeigen</string>
     <string name="show_artist_monthly_listeners">Monatliche Hörer anzeigen</string>
-    <string name="skip_silence_instant">Stille sofort überspringen</string>
-    <string name="skip_silence_instant_desc">Springe in stillen Momenten vorwärts, anstatt die Wiedergabe zu beschleunigen</string>
-    <string name="skip_silence_desc">Stille Teile von Songs vorspulen</string>
+    <string name="skip_silence_desc">Stille Teile aus Songs herausschneiden</string>
     <string name="crop_album_art">Albumcover zuschneiden</string>
     <string name="crop_album_art_desc">Quadratisches Seitenverhältnis durch Zuschneiden der Video-Thumnails erzwingen</string>
     <string name="persistent_shuffle_desc">Shuffle beim Starten neuer Songs oder Playlisten aktiviert lassen</string>

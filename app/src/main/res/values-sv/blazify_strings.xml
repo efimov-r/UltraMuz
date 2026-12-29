@@ -193,9 +193,7 @@
     <string name="prevent_duplicate_tracks_in_queue">Förhindra dubbletter i kön</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">När du lägger till ett spår som redan finns i kön flyttas det från sin tidigare plats i stället för att läggas till igen</string>
     <string name="show_wrapped_card">Visa Wrapped-kortet</string>
-    <string name="skip_silence_desc">Snabbspola genom tysta partier i låtar</string>
-    <string name="skip_silence_instant">Hoppa över tystnad direkt</string>
-    <string name="skip_silence_instant_desc">Hoppa fram vid tysta partier i stället för att snabba upp uppspelningen</string>
+    <string name="skip_silence_desc">Klipp bort tysta partier ur låtar</string>
     <string name="yt_sync">Synka automatiskt med kontot</string>
     <string name="more_content">Mer innehåll</string>
     <string name="sort_ascending">Sortera stigande</string>

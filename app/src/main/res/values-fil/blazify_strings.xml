@@ -154,9 +154,7 @@
     <string name="prevent_duplicate_tracks_in_queue">Iwasan ang dobleng kanta sa pila</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Kapag nagdagdag ng kantang nasa pila na, ililipat ito mula sa dati nitong puwesto sa halip na idagdag ulit</string>
     <string name="show_wrapped_card">Ipakita ang Wrapped card</string>
-    <string name="skip_silence_desc">Bilisan ang mga tahimik na bahagi ng mga kanta</string>
-    <string name="skip_silence_instant">Laktawan agad ang katahimikan</string>
-    <string name="skip_silence_instant_desc">Tumalon sa mga tahimik na sandali sa halip na bilisan ang pagtugtog</string>
+    <string name="skip_silence_desc">Alisin ang mga tahimik na bahagi ng mga kanta</string>
     <string name="advanced_login">Mag-log in gamit ang token</string>
     <string name="token_hidden">I-tap para ipakita ang token</string>
     <string name="token_shown">I-tap ulit para kopyahin o baguhin</string>

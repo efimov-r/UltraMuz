@@ -182,9 +182,7 @@
     <string name="cd_palette_item">%1$s bảng màu</string>
     <string name="crop_album_art">Cắt ảnh bìa album</string>
     <string name="crop_album_art_desc">Cắt ảnh thu nhỏ video về tỷ lệ vuông</string>
-    <string name="skip_silence_desc">Tự động tua nhanh qua các đoạn không có nhạc trong bài hát</string>
-    <string name="skip_silence_instant">Bỏ qua đoạn im lặng tức thì</string>
-    <string name="skip_silence_instant_desc">Tua nhanh qua các đoạn im lặng thay vì tăng tốc độ phát</string>
+    <string name="skip_silence_desc">Tự động cắt bỏ các đoạn không có nhạc trong bài hát</string>
     <string name="persistent_shuffle_title">Giữ chế độ phát ngẫu nhiên</string>
     <string name="persistent_shuffle_desc">Giữ chế độ ngẫu nhiên khi phát bài/playlist mới</string>
     <string name="remember_shuffle_and_repeat">Nhớ trạng thái ngẫu nhiên và lặp</string>

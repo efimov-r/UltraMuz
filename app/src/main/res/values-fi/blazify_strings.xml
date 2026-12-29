@@ -149,9 +149,7 @@
     <string name="prevent_duplicate_tracks_in_queue">Estä kaksoiskappaleet jonossa</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Kun lisäät kappaleen, joka on jo jonossa, se siirretään aiemmalta paikaltaan sen sijaan, että se lisättäisiin uudelleen</string>
     <string name="show_wrapped_card">Näytä Wrapped-kortti</string>
-    <string name="skip_silence_desc">Kelaa kappaleiden hiljaisten kohtien yli</string>
-    <string name="skip_silence_instant">Ohita hiljaisuus heti</string>
-    <string name="skip_silence_instant_desc">Hyppää hiljaisten kohtien yli toiston nopeuttamisen sijaan</string>
+    <string name="skip_silence_desc">Leikkaa hiljaiset kohdat pois kappaleista</string>
     <string name="advanced_login">Kirjaudu tokenilla</string>
     <string name="token_hidden">Näytä token napauttamalla</string>
     <string name="token_shown">Kopioi tai muokkaa napauttamalla uudelleen</string>

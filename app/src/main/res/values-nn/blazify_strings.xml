@@ -132,8 +132,6 @@
     <string name="show_artist_monthly_listeners">Syn månadlege lydarar</string>
     <string name="wavy">Snirklete</string>
     <string name="skip_silence_desc">Hoppa fram gjennom ljodlause luter av songar</string>
-    <string name="skip_silence_instant">Hoppa over togn momentant</string>
-    <string name="skip_silence_instant_desc">Hoppa fram under togn i songen i staden for å auka avspelingsfarta</string>
     <string name="remember_shuffle_and_repeat">Hugs blanding og tvitaking</string>
     <string name="remember_shuffle_and_repeat_desc">Hugs blandings- og tvitakingsmodus når appen vert omstarta</string>
     <string name="pause_music_when_media_is_muted">Pausa musikk når medium er dempa</string>

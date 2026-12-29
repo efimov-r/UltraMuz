@@ -225,9 +225,7 @@
     <string name="show_artist_description">显示音乐人简介</string>
     <string name="show_artist_subscriber_count">显示订阅者数量</string>
     <string name="show_artist_monthly_listeners">每月听众人数</string>
-    <string name="skip_silence_desc">快进歌曲的静音部分</string>
-    <string name="skip_silence_instant">立即跳过静音</string>
-    <string name="skip_silence_instant_desc">在静音片段快进而非加速播放</string>
+    <string name="skip_silence_desc">剪掉歌曲中的静音部分</string>
     <string name="remember_shuffle_and_repeat">记住随机播放和循环设置</string>
     <string name="remember_shuffle_and_repeat_desc">重启应用时，记住随机播放和循环设置</string>
     <string name="persistent_shuffle_title">持续随机播放</string>

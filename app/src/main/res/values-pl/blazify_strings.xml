@@ -228,10 +228,8 @@
     <string name="crop_album_art">Przytnij okładkę albumu</string>
     <string name="crop_album_art_desc">Wymuś kwadratowe miniatury wideo</string>
     <string name="skip_silence_desc">Pomijaj ciszę w utworach</string>
-    <string name="skip_silence_instant">Natychmiast pomijaj ciszę</string>
     <string name="like">Polub</string>
     <string name="system_equalizer">Korektor systemowy</string>
-    <string name="skip_silence_instant_desc">Pomijaj ciszę bez zmiany tempa odtwarzania</string>
     <string name="persistent_shuffle_title">Trwałe mieszanie utworów</string>
     <string name="persistent_shuffle_desc">Zachowaj tryb mieszania po zmianie utworu lub playlisty</string>
     <string name="remember_shuffle_and_repeat">Zapamiętaj mieszanie i powtarzanie</string>

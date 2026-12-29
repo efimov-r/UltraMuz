@@ -153,8 +153,6 @@
     <string name="show_artist_monthly_listeners">Havi hallgatók megjelenítése</string>
     <string name="wavy">Hullámzó</string>
     <string name="skip_silence_desc">Dalok csendes részeinek átugrása</string>
-    <string name="skip_silence_instant">Csend azonnali átugrása</string>
-    <string name="skip_silence_instant_desc">A lejátszás felgyorsítása helyett ugorja át a csendes részeket</string>
     <string name="remember_shuffle_and_repeat">Keverés és ismétlés megjegyzése</string>
     <string name="remember_shuffle_and_repeat_desc">Keverés és ismétlés megjegyzése az app újraindításakor</string>
     <string name="pause_music_when_media_is_muted">Média némításakor lejátszás szüneteltetése</string>

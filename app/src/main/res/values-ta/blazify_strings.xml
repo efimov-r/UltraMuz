@@ -154,9 +154,7 @@
     <string name="prevent_duplicate_tracks_in_queue">வரிசையில் நகல் பாடல்களைத் தடு</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">வரிசையில் ஏற்கனவே உள்ள பாடலைச் சேர்க்கும்போது, அது மீண்டும் சேர்க்கப்படாமல் முந்தைய இடத்திலிருந்து நகர்த்தப்படும்</string>
     <string name="show_wrapped_card">Wrapped அட்டையைக் காட்டு</string>
-    <string name="skip_silence_desc">பாடல்களின் அமைதியான பகுதிகளை வேகமாகக் கடந்து செல்</string>
-    <string name="skip_silence_instant">அமைதியை உடனே தவிர்</string>
-    <string name="skip_silence_instant_desc">இயக்கத்தை வேகப்படுத்தாமல் அமைதியான தருணங்களில் முன்னே தாவு</string>
+    <string name="skip_silence_desc">பாடல்களின் அமைதியான பகுதிகளை நீக்கு</string>
     <string name="advanced_login">டோக்கன் மூலம் உள்நுழை</string>
     <string name="token_hidden">டோக்கனைக் காட்ட தட்டவும்</string>
     <string name="token_shown">நகலெடுக்க அல்லது திருத்த மீண்டும் தட்டவும்</string>

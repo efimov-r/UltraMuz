@@ -162,9 +162,7 @@
     <string name="show_artist_description">Mostrar descripción del artista</string>
     <string name="show_artist_monthly_listeners">Mostrar oyentes mensuales</string>
     <string name="show_artist_subscriber_count">Mostrar cantidad de suscriptores</string>
-    <string name="skip_silence_desc">Avanzar rápidamente durante las partes silenciosas de las canciones</string>
-    <string name="skip_silence_instant">Saltar silencio de forma instantánea</string>
-    <string name="skip_silence_instant_desc">Saltar hacia adelante durante los momentos silenciosos en lugar de acelerar la reproducción</string>
+    <string name="skip_silence_desc">Eliminar las partes silenciosas de las canciones</string>
     <string name="persistent_shuffle_title">Aleatorio persistente</string>
     <string name="persistent_shuffle_desc">Mantener el modo aleatorio activado al iniciar nuevas canciones o listas de reproducción</string>
     <string name="add_to_playlist_desc">Añadir a una de tus listas de reproducción</string>

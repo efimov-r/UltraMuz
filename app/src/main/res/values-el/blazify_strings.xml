@@ -150,9 +150,7 @@
     <string name="shuffle_playlist_first">Τυχαία λίστα αναπαραγωγής/άλμπουμ πρώτα</string>
     <string name="shuffle_playlist_first_desc">Κατά την τυχαία αναπαραγωγή, παίξτε πρώτα όλα τα τραγούδια από την αρχική λίστα αναπαραγωγής/άλμπουμ και μετά παρόμοιο περιεχόμενο</string>
     <string name="show_wrapped_card">Εμφάνιση κάρτας Wrapped</string>
-    <string name="skip_silence_desc">Γρήγορη προώθηση στα σιωπηλά μέρη τραγουδιών</string>
-    <string name="skip_silence_instant">Άμεση παράλειψη σιωπής</string>
-    <string name="skip_silence_instant_desc">Μετάβαση μπροστά κατά τη διάρκεια των σιωπηλών στιγμών αντί να επιταχύνετε την αναπαραγωγή</string>
+    <string name="skip_silence_desc">Αφαίρεση των σιωπηλών μερών από τα τραγούδια</string>
     <string name="persistent_shuffle_title">Διατήρηση τυχαίας αναπαραγωγής</string>
     <string name="persistent_shuffle_desc">Διατήρηση της τυχαίας αναπαραγωγής κατά την έναρξη νέων τραγουδιών ή λιστών αναπαραγωγής</string>
     <string name="remember_shuffle_and_repeat">Απομνημόνευση τυχαίας αναπαραγωγής και επανάληψης</string>

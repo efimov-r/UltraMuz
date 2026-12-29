@@ -175,9 +175,7 @@
     <string name="prevent_duplicate_tracks_in_queue">Премахване на дубликати в опашката</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Ако песента вече е в опашката, тя ще бъде преместена, а не добавена отново</string>
     <string name="show_wrapped_card">Покажи „Wrapped“ карта</string>
-    <string name="skip_silence_desc">Ускорете възпроизвеждането на тихи части от песните</string>
-    <string name="skip_silence_instant">Незабавно пропускане на тишината</string>
-    <string name="skip_silence_instant_desc">Прескачайте напред по време на тихи моменти, вместо да ускорявате възпроизвеждането</string>
+    <string name="skip_silence_desc">Изрязва тихите части от песните</string>
     <string name="sort_ascending">Сортиране във възходящ ред</string>
     <string name="sort_descending">Сортиране по низходящ ред</string>
     <string name="lyrics_provider_priority">Приоритет на доставчика на текстове на песни</string>

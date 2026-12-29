@@ -91,7 +91,6 @@
     <string name="shuffle_playlist_first_desc">Når du shuffler, spill alle sanger fra den originale spillelisten/albumet først, så lignende innhold</string>
     <string name="show_wrapped_card">Vis Wrapped-kort</string>
     <string name="skip_silence_desc">Hopp forbi stille deler av sanger</string>
-    <string name="skip_silence_instant">Hopp over stillhet øyeblikkelig</string>
     <string name="monthly_most_playlist_name">Månedlig mest</string>
     <string name="restart">Restart</string>
     <string name="player_design_radio">Radio</string>
@@ -169,7 +168,6 @@
     <string name="show_most_stats_playlists_desc">Lag og vis statistikkbaserte Mest-spillelister i Statistikk og Bibliotek</string>
     <string name="prevent_duplicate_tracks_in_queue">Unngå duplikater i køen</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Når du legger til et spor som allerede er i køen, flyttes det fra den forrige plasseringen i stedet for å legges til på nytt</string>
-    <string name="skip_silence_instant_desc">Hopp fremover i stille øyeblikk i stedet for å øke avspillingshastigheten</string>
     <string name="yt_sync">Synkroniser automatisk med kontoen</string>
     <string name="more_content">Mer innhold</string>
     <string name="sort_ascending">Sorter stigende</string>

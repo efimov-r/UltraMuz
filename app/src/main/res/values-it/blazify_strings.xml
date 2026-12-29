@@ -231,9 +231,7 @@
     <string name="show_artist_description">Mostra la descrizione dell\'artista</string>
     <string name="show_artist_subscriber_count">Mostra il numero di iscritti</string>
     <string name="show_artist_monthly_listeners">Mostra gli ascolti mensili</string>
-    <string name="skip_silence_desc">Avanza rapidamente attraverso i silenzi dei brani</string>
-    <string name="skip_silence_instant">Salta immediatamente il silenzio</string>
-    <string name="skip_silence_instant_desc">Salta in avanti durante i momenti di silenzio invece di accelerare la riproduzione</string>
+    <string name="skip_silence_desc">Taglia i silenzi dai brani</string>
     <string name="persistent_shuffle_title">Riproduzione casuale persistente</string>
     <string name="persistent_shuffle_desc">Mantieni la riproduzione casuale attiva quando riproduci nuovi brani o playlist</string>
     <string name="error_title">Errore</string>

@@ -193,9 +193,7 @@
     <string name="shuffle_playlist_first">Pirma maišyti grojaraštį/albumą</string>
     <string name="shuffle_playlist_first_desc">Maišant, pirma groti visas dainas iš grojaraščio/albumo, ir tik tada panašų turinį</string>
     <string name="show_wrapped_card">Rodyti Wrapped kortelę</string>
-    <string name="skip_silence_desc">Greitasis perėjimas per tyliąsias dainos vietas</string>
-    <string name="skip_silence_instant">Staigiai praleiskite tylą</string>
-    <string name="skip_silence_instant_desc">Peršokite per tylias vietas, vietoj pagreitinant atkūrimą</string>
+    <string name="skip_silence_desc">Iškirpti tyliąsias dainų vietas</string>
     <string name="token_adv_login_description">Tai PAŽANGUS prisijungimo būdas. Kaip alternatyvą žiniatinklio portalui, galite tiesiogiai įvesti arba atnaujinti savo prisijungimo raktą čia. Pavyzdžiui, tai gali pagreitinti prisijungimą keliuose įrenginiuose. Atminkite, kad bet kokie neteisingi rakto formatai, kurių programa nesugeba išanalizuoti, nebus priimti</string>
     <string name="yt_sync">Automatiškai sinchronizuoti su paskyra</string>
     <string name="more_content">Daugiau turinio</string>

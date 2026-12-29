@@ -77,9 +77,7 @@
     <string name="enable_song_cache_desc">Gardar automáticamente na caché as cancións para unha reprodución máis rápida no futuro</string>
     <string name="show_uploaded_playlist">Amosar lista de reprodución de subidas</string>
     <string name="show_most_stats_playlists">Amosar listas de reprodución do máis escoitado da semana e do mes</string>
-    <string name="skip_silence_desc">Avanzar rapidamente nas partes silenciosas das cancións</string>
-    <string name="skip_silence_instant">Saltar o silencio instantaneamente</string>
-    <string name="skip_silence_instant_desc">Saltar as partes silenciosas en vez de aumentar a velocidade de reprodución</string>
+    <string name="skip_silence_desc">Eliminar as partes silenciosas das cancións</string>
     <string name="advanced_login">Iniciar sesión cun token</string>
     <string name="token_hidden">Toca para amosar o token</string>
     <string name="token_shown">Toca de novo para copiar ou editar</string>

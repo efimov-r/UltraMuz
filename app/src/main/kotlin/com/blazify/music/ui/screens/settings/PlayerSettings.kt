@@ -66,7 +66,6 @@ import com.blazify.music.constants.SeekAmountSecondsKey
 import com.blazify.music.constants.SeekExtraSeconds
 import com.blazify.music.constants.ShufflePlaylistFirstKey
 import com.blazify.music.constants.SimilarContent
-import com.blazify.music.constants.SkipSilenceInstantKey
 import com.blazify.music.constants.SponsorBlockCategoriesKey
 import com.blazify.music.constants.SponsorBlockEnabledKey
 import com.blazify.music.utils.SponsorBlock
@@ -123,10 +122,6 @@ fun PlayerSettings(
         )
     }
 
-    val (skipSilenceInstant, onSkipSilenceInstantChange) = rememberPreference(
-        SkipSilenceInstantKey,
-        defaultValue = false
-    )
     val (audioNormalization, onAudioNormalizationChange) = rememberPreference(
         AudioNormalizationKey,
         defaultValue = true
@@ -305,28 +300,6 @@ fun PlayerSettings(
                         )
                     },
                     onClick = { onSkipSilenceChange(!skipSilence) }
-                ))
-                add(Material3SettingsItem(
-                    icon = painterResource(R.drawable.skip_next),
-                    title = { Text(stringResource(R.string.skip_silence_instant)) },
-                    description = { Text(stringResource(R.string.skip_silence_instant_desc)) },
-                    trailingContent = {
-                        Switch(
-                            checked = skipSilenceInstant,
-                            onCheckedChange = { onSkipSilenceInstantChange(it) },
-                            enabled = skipSilence,
-                            thumbContent = {
-                                Icon(
-                                    painter = painterResource(
-                                        id = if (skipSilenceInstant) R.drawable.check else R.drawable.close
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(SwitchDefaults.IconSize)
-                                )
-                            }
-                        )
-                    },
-                    onClick = { if (skipSilence) onSkipSilenceInstantChange(!skipSilenceInstant) }
                 ))
                 add(Material3SettingsItem(
                     icon = painterResource(R.drawable.fast_forward),

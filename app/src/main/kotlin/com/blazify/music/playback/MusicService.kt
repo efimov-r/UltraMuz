@@ -147,7 +147,6 @@ import com.blazify.music.constants.ScrobbleMinSongDurationKey
 import com.blazify.music.constants.ShuffleModeKey
 import com.blazify.music.constants.ShufflePlaylistFirstKey
 import com.blazify.music.constants.SimilarContent
-import com.blazify.music.constants.SkipSilenceInstantKey
 import com.blazify.music.constants.SponsorBlockCategoriesKey
 import com.blazify.music.constants.SponsorBlockEnabledKey
 import com.blazify.music.utils.SponsorBlock
@@ -184,7 +183,6 @@ import com.blazify.music.models.QueueType
 import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.playback.alarm.MusicAlarmScheduler
 import com.blazify.music.playback.alarm.MusicAlarmStore
-import com.blazify.music.playback.audio.SilenceDetectorAudioProcessor
 import com.blazify.music.playback.audio.songAudioProcessorChain
 import com.blazify.music.playback.queues.EmptyQueue
 import com.blazify.music.playback.queues.ListQueue
@@ -221,7 +219,6 @@ import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.CancellationException
-import kotlin.coroutines.coroutineContext
 import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -261,9 +258,6 @@ import kotlin.random.Random
 import java.util.Collections
 import java.util.Locale
 import kotlinx.coroutines.CoroutineExceptionHandler
-
-private const val INSTANT_SILENCE_SKIP_STEP_MS = 15_000L
-private const val INSTANT_SILENCE_SKIP_SETTLE_MS = 350L
 
 @OptIn(ExperimentalCoroutinesApi::class, FlowPreview::class)
 @androidx.annotation.OptIn(UnstableApi::class)
@@ -419,10 +413,6 @@ class MusicService :
     private val _playerFlow = MutableStateFlow<ExoPlayer?>(null)
     val playerFlow = _playerFlow.asStateFlow()
 
-    private val silenceProcessor = SilenceDetectorAudioProcessor { handleLongSilenceDetected() }
-
-    private val instantSilenceSkipEnabled = MutableStateFlow(false)
-
     private var isAudioEffectSessionOpened = false
     private var openedAudioEffectSessionId: Int = C.AUDIO_SESSION_ID_UNSET
     private val normalizationProcessor = VolumeNormalizationAudioProcessor()
@@ -486,7 +476,6 @@ class MusicService :
     // and necessary — to explicitly resume playback once connectivity returns, rather than
     // leaving the player "prepared but paused" forever.
     private var pausedDueToNetworkError = false
-    private var silenceSkipJob: Job? = null
 
     // What SponsorBlock says is not music in whatever is playing, and the job that fetches it.
     private var sponsorSegments = emptyList<SponsorBlock.Segment>()
@@ -987,19 +976,10 @@ class MusicService :
             }
 
         dataStore.data
-            .map { (it[SkipSilenceKey] ?: false) to (it[SkipSilenceInstantKey] ?: false) }
+            .map { it[SkipSilenceKey] ?: false }
             .distinctUntilChanged()
-            .collectLatest(scope) { (skipSilence, instantSkip) ->
+            .collectLatest(scope) { skipSilence ->
                 player.skipSilenceEnabled = skipSilence
-
-                val enableInstant = skipSilence && instantSkip
-                instantSilenceSkipEnabled.value = enableInstant
-
-                silenceProcessor.instantModeEnabled = enableInstant
-                if (!enableInstant) {
-                    silenceProcessor.resetTracking()
-                    silenceSkipJob?.cancel()
-                }
             }
 
         combine(
@@ -1267,9 +1247,6 @@ class MusicService :
     private fun createExoPlayer(prefs: Preferences): ExoPlayer {
         equalizerService.addAudioProcessor(eqProcessor)
 
-        val skipSilence = prefs[SkipSilenceKey] ?: false
-        silenceProcessor.instantModeEnabled = skipSilence && (prefs[SkipSilenceInstantKey] ?: false)
-
         val player =
             ExoPlayer
                 .Builder(this)
@@ -1301,7 +1278,7 @@ class MusicService :
         player.trackSelectionParameters =
             player.trackSelectionParameters.buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true).build()
 
-        player.skipSilenceEnabled = skipSilence
+        player.skipSilenceEnabled = prefs[SkipSilenceKey] ?: false
         player.addAnalyticsListener(PlaybackStatsListener(false, this@MusicService))
         player.addAnalyticsListener(BugReport.SoundListener)
         BugReport.playerState = ::problemSnapshot
@@ -3272,8 +3249,8 @@ class MusicService :
             }
         }
 
-        // Save state when playback state changes (but not during silence skipping)
-        if (cachedPersistentQueue && !isSilenceSkipping) {
+        // Save state when playback state changes
+        if (cachedPersistentQueue) {
             saveQueueToDisk()
         }
 
@@ -4209,52 +4186,6 @@ class MusicService :
             ).setCacheWriteDataSinkFactory(null)
             .setFlags(FLAG_IGNORE_CACHE_ON_ERROR)
 
-    private var isSilenceSkipping = false
-
-    private fun handleLongSilenceDetected() {
-        if (!instantSilenceSkipEnabled.value) return
-        if (silenceSkipJob?.isActive == true) return
-
-        silenceSkipJob =
-            scope.launch {
-                // Debounce so short fades or transitions do not trigger a jump.
-                delay(200)
-                performInstantSilenceSkip()
-            }
-    }
-
-    private suspend fun performInstantSilenceSkip() {
-        // There is nothing ahead in a broadcast to jump to: it is only ever at now.
-        if (player.currentMediaItem?.mediaId in liveBroadcasts.value) return
-        val duration = player.duration.takeIf { it != C.TIME_UNSET && it > 0 } ?: return
-        if (duration <= INSTANT_SILENCE_SKIP_STEP_MS) return
-
-        isSilenceSkipping = true
-        try {
-            var hops = 0
-            while (coroutineContext.isActive && instantSilenceSkipEnabled.value && silenceProcessor.isCurrentlySilent()) {
-                val current = player.currentPosition
-                val target = (current + INSTANT_SILENCE_SKIP_STEP_MS).coerceAtMost(duration - 500)
-
-                if (target <= current) break
-
-                // Reset silence tracking before seeking to prevent immediate re-trigger
-                silenceProcessor.resetTracking()
-                player.seekTo(target)
-                hops++
-
-                if (hops >= 80 || target >= duration - 500) break
-
-                delay(INSTANT_SILENCE_SKIP_SETTLE_MS)
-            }
-            if (hops > 0) {
-                Timber.tag(TAG).d("Silence skip: jumped $hops times")
-            }
-        } finally {
-            isSilenceSkipping = false
-        }
-    }
-
     /**
      * Resolve the next song's address while this one is still playing.
      *
@@ -5027,7 +4958,7 @@ class MusicService :
         ) = DefaultAudioSink
             .Builder(this@MusicService)
             .setEnableFloatOutput(enableFloatOutput)
-            .setAudioProcessorChain(songAudioProcessorChain(normalizationProcessor, eqProcessor, silenceProcessor))
+            .setAudioProcessorChain(songAudioProcessorChain(normalizationProcessor, eqProcessor))
             .build()
     }
 

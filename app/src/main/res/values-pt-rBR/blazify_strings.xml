@@ -231,9 +231,7 @@
     <string name="show_artist_description">Mostrar descrição do artista</string>
     <string name="show_artist_subscriber_count">Mostrar quantidade de inscritos</string>
     <string name="show_artist_monthly_listeners">Mostrar ouvintes mensais</string>
-    <string name="skip_silence_desc">Avançar rapidamente a partes silenciosas das músicas</string>
-    <string name="skip_silence_instant">Pular silêncio automaticamente</string>
-    <string name="skip_silence_instant_desc">Pular trechos silenciosos em vez de acelerar a reprodução</string>
+    <string name="skip_silence_desc">Cortar as partes silenciosas das músicas</string>
     <string name="persistent_shuffle_title">Modo aleatório persistente</string>
     <string name="persistent_shuffle_desc">Manter o modo aleatório ativado quando começar novas músicas ou playlists</string>
     <string name="crop_album_art">Cortar capa do álbum</string>

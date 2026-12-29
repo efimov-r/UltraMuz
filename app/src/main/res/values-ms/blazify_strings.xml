@@ -157,9 +157,7 @@
     <string name="prevent_duplicate_tracks_in_queue">Elakkan lagu berganda dalam barisan</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Apabila menambah lagu yang sudah ada dalam barisan, ia akan dialihkan dari kedudukan asalnya dan bukan ditambah sekali lagi</string>
     <string name="show_wrapped_card">Tunjukkan kad Wrapped</string>
-    <string name="skip_silence_desc">Mara laju melalui bahagian senyap dalam lagu</string>
-    <string name="skip_silence_instant">Langkau senyap serta-merta</string>
-    <string name="skip_silence_instant_desc">Lompat ke hadapan semasa senyap dan bukan mempercepatkan main balik</string>
+    <string name="skip_silence_desc">Buang bahagian senyap dalam lagu</string>
     <string name="advanced_login">Log masuk dengan token</string>
     <string name="token_hidden">Ketik untuk menunjukkan token</string>
     <string name="token_shown">Ketik sekali lagi untuk menyalin atau mengedit</string>

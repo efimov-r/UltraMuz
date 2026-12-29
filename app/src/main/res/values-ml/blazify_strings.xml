@@ -149,9 +149,7 @@
     <string name="prevent_duplicate_tracks_in_queue">ക്യൂവിൽ ഒരേ പാട്ട് ആവർത്തിക്കുന്നത് തടയുക</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">ക്യൂവിൽ ഇതിനകം ഉള്ള ഒരു പാട്ട് ചേർക്കുമ്പോൾ, വീണ്ടും ചേർക്കുന്നതിന് പകരം അത് പഴയ സ്ഥാനത്ത് നിന്ന് മാറ്റും</string>
     <string name="show_wrapped_card">Wrapped കാർഡ് കാണിക്കുക</string>
-    <string name="skip_silence_desc">പാട്ടുകളിലെ നിശബ്ദ ഭാഗങ്ങൾ വേഗത്തിൽ കടന്നുപോകുക</string>
-    <string name="skip_silence_instant">നിശബ്ദത ഉടൻ ഒഴിവാക്കുക</string>
-    <string name="skip_silence_instant_desc">പ്ലേബാക്ക് വേഗത്തിലാക്കുന്നതിന് പകരം നിശബ്ദ നിമിഷങ്ങളിൽ മുന്നോട്ട് ചാടുക</string>
+    <string name="skip_silence_desc">പാട്ടുകളിലെ നിശബ്ദ ഭാഗങ്ങൾ ഒഴിവാക്കുക</string>
     <string name="advanced_login">ടോക്കൺ ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക</string>
     <string name="token_hidden">ടോക്കൺ കാണാൻ ടാപ്പ് ചെയ്യുക</string>
     <string name="token_shown">പകർത്താനോ എഡിറ്റ് ചെയ്യാനോ വീണ്ടും ടാപ്പ് ചെയ്യുക</string>

@@ -153,9 +153,7 @@
     <string name="prevent_duplicate_tracks_in_queue">कतार में एक ही गाना दोबारा न जोड़ें</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">कतार में पहले से मौजूद गाना जोड़ने पर वह दोबारा नहीं जुड़ेगा, बल्कि अपनी पुरानी जगह से हट जाएगा</string>
     <string name="show_wrapped_card">Wrapped कार्ड दिखाएँ</string>
-    <string name="skip_silence_desc">गानों के चुप वाले हिस्से तेज़ी से पार करें</string>
-    <string name="skip_silence_instant">चुप्पी तुरंत छोड़ें</string>
-    <string name="skip_silence_instant_desc">प्लेबैक तेज़ करने की जगह चुप वाले हिस्से पर सीधे आगे बढ़ें</string>
+    <string name="skip_silence_desc">गानों के चुप वाले हिस्से हटाएँ</string>
     <string name="advanced_login">टोकन से लॉग इन करें</string>
     <string name="token_hidden">टोकन देखने के लिए टैप करें</string>
     <string name="token_shown">कॉपी या बदलने के लिए फिर से टैप करें</string>

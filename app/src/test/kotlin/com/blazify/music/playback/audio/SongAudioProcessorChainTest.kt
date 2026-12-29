@@ -35,7 +35,6 @@ class SongAudioProcessorChainTest {
             songAudioProcessorChain(
                 VolumeNormalizationAudioProcessor(),
                 CustomEqualizerAudioProcessor(),
-                SilenceDetectorAudioProcessor {},
             )
         private val pipeline = AudioProcessingPipeline(ImmutableList.copyOf(chain.audioProcessors))
         private var phase = 0.0

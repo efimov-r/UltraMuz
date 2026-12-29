@@ -149,9 +149,7 @@
     <string name="prevent_duplicate_tracks_in_queue">ਕਤਾਰ ਵਿੱਚ ਦੁਹਰਾਏ ਗੀਤ ਰੋਕੋ</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">ਜਦੋਂ ਕੋਈ ਗੀਤ ਜੋੜਿਆ ਜਾਵੇ ਜੋ ਪਹਿਲਾਂ ਹੀ ਕਤਾਰ ਵਿੱਚ ਹੈ, ਤਾਂ ਉਹ ਦੁਬਾਰਾ ਜੋੜਨ ਦੀ ਥਾਂ ਆਪਣੀ ਪਿਛਲੀ ਥਾਂ ਤੋਂ ਹਿਲਾ ਦਿੱਤਾ ਜਾਵੇਗਾ</string>
     <string name="show_wrapped_card">Wrapped ਕਾਰਡ ਦਿਖਾਓ</string>
-    <string name="skip_silence_desc">ਗੀਤਾਂ ਦੇ ਚੁੱਪ ਵਾਲੇ ਹਿੱਸਿਆਂ ਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਲੰਘਾਓ</string>
-    <string name="skip_silence_instant">ਚੁੱਪ ਤੁਰੰਤ ਛੱਡੋ</string>
-    <string name="skip_silence_instant_desc">ਚੁੱਪ ਵਾਲੇ ਪਲਾਂ ਵਿੱਚ ਚਲਾਉਣ ਦੀ ਰਫ਼ਤਾਰ ਵਧਾਉਣ ਦੀ ਥਾਂ ਸਿੱਧਾ ਅੱਗੇ ਜਾਓ</string>
+    <string name="skip_silence_desc">ਗੀਤਾਂ ਦੇ ਚੁੱਪ ਵਾਲੇ ਹਿੱਸੇ ਹਟਾਓ</string>
     <string name="advanced_login">ਟੋਕਨ ਨਾਲ ਲਾਗ-ਇਨ ਕਰੋ</string>
     <string name="token_hidden">ਟੋਕਨ ਦਿਖਾਉਣ ਲਈ ਟੈਪ ਕਰੋ</string>
     <string name="token_shown">ਕਾਪੀ ਜਾਂ ਸੰਪਾਦਿਤ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਟੈਪ ਕਰੋ</string>

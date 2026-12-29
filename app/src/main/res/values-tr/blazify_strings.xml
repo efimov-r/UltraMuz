@@ -222,9 +222,7 @@
     <string name="play_pause">Oynat/Duraklat</string>
     <string name="next">Sonraki</string>
     <string name="like">Beğen</string>
-    <string name="skip_silence_desc">Şarkıların sessiz kısımlarını hızlıca atla</string>
-    <string name="skip_silence_instant">Sessizliği anında atla</string>
-    <string name="skip_silence_instant_desc">Sessiz anlarda oynatmayı hızlandırmak yerine doğrudan ileri atlar</string>
+    <string name="skip_silence_desc">Şarkıların sessiz kısımlarını atla</string>
     <string name="about_artist">Hakkında</string>
     <string name="show_more">Daha fazla göster</string>
     <string name="show_less">Daha az göster</string>

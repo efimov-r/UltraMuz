@@ -176,9 +176,7 @@
     <string name="prevent_duplicate_tracks_in_queue">Ilaran errepikatutako abestiak saihestu</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Dagoeneko ilaran dagoen abesti bat gehitzean, bere jatorrizko posiziotik mugituko da berriz gehitu ordez</string>
     <string name="crop_album_art_desc">Behartu itxura-ratio karratua izatera bideoen miniaturak moztuz</string>
-    <string name="skip_silence_desc">Abestien isiluneak azkar pasatu</string>
-    <string name="skip_silence_instant">Berehala saltatu isiluneak</string>
-    <string name="skip_silence_instant_desc">Aurrera salto egin isiluneetan musikaren abiadura handitu beharrean</string>
+    <string name="skip_silence_desc">Kendu abestien isiluneak</string>
     <string name="sort_ascending">Goranzko ordena</string>
     <string name="sort_descending">Beheranzko ordena</string>
     <string name="lyrics_provider_priority">Hitzen hornitzailearen lehentasuna</string>

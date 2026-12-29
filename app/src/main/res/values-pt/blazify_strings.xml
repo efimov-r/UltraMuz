@@ -226,7 +226,6 @@
     <string name="show_artist_monthly_listeners">Mostrar ouvintes mensais</string>
     <string name="crop_album_art">Cortar capa do álbum</string>
     <string name="crop_album_art_desc">Forçar uma proporção quadrada cortando as miniaturas de vídeos</string>
-    <string name="skip_silence_instant">Saltar instantâneamente silêncio</string>
     <string name="persistent_shuffle_title">Modo aleatório persistente</string>
     <string name="persistent_shuffle_desc">Manter o modo aleatório ligado quando começarem novas músicas ou listas de reprodução</string>
     <string name="remember_shuffle_and_repeat">Lembrar modo aleatório e repetir</string>
@@ -239,8 +238,7 @@
     <string name="play_pause">Reproduzir/Pausar</string>
     <string name="next">Próximo</string>
     <string name="like">Gosto</string>
-    <string name="skip_silence_instant_desc">Saltar as partes silenciosas das músicas em vez de aumentar a velocidade</string>
-    <string name="skip_silence_desc">Avançar durante as partes silenciosas das músicas</string>
+    <string name="skip_silence_desc">Cortar as partes silenciosas das músicas</string>
     <string name="prevent_duplicate_tracks_in_queue">Impedir faixas duplicadas em fila</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Ao adicionar uma faixa à fila, remova-a da sua posição anterior se já estiver presente</string>
     <string name="weekly_most_playlist_name">Mais populares da semana</string>

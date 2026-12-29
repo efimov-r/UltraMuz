@@ -172,9 +172,7 @@
     <string name="delete_profile_desc">刪除設定檔</string>
     <string name="delete_profile_confirmation">確定要刪除 %1$s 嗎？刪除後將無法恢復</string>
     <string name="wavy">波浪</string>
-    <string name="skip_silence_instant">跳過靜音片段</string>
-    <string name="skip_silence_desc">快轉歌曲中的靜音片段</string>
-    <string name="skip_silence_instant_desc">在靜音片段時直接跳轉，而非加速快轉</string>
+    <string name="skip_silence_desc">剪掉歌曲中的靜音片段</string>
     <string name="equalizer_desc">開啓等化器</string>
     <string name="error_file_open">開啟檔案時發生錯誤：%1$s</string>
     <string name="progress_percent">進度 %s%%</string>

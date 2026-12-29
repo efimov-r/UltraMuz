@@ -187,9 +187,7 @@
     <string name="prevent_duplicate_tracks_in_queue">جلوگیری از آهنگ تکراری در صف</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">اگر آهنگی که در صف هست دوباره اضافه شود، به‌جای افزودن مجدد، از جای قبلی‌اش جابه‌جا می‌شود</string>
     <string name="show_wrapped_card">نمایش کارت Wrapped</string>
-    <string name="skip_silence_desc">رد شدن سریع از بخش‌های بی‌صدای آهنگ‌ها</string>
-    <string name="skip_silence_instant">رد کردن فوری سکوت</string>
-    <string name="skip_silence_instant_desc">در لحظه‌های سکوت به جلو بپرد به‌جای اینکه پخش را تند کند</string>
+    <string name="skip_silence_desc">حذف بخش‌های بی‌صدای آهنگ‌ها</string>
     <string name="token_adv_login_description">این یک روش ورود پیشرفته است. به‌جای صفحه وب، می‌توانید توکن ورود خود را مستقیماً وارد یا به‌روز کنید. این برای ورود سریع در چند دستگاه مفید است. توکن‌هایی با قالب ناشناخته پذیرفته نمی‌شوند</string>
     <string name="yt_sync">همگام‌سازی خودکار با حساب</string>
     <string name="more_content">محتوای بیشتر</string>

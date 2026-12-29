@@ -162,9 +162,7 @@
     <string name="prevent_duplicate_tracks_in_queue">Növbədə təkrar mahnılara yol vermə</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Növbədə artıq olan mahnı əlavə edildikdə, yenidən əlavə olunmaq əvəzinə köhnə yerindən köçürülür</string>
     <string name="show_wrapped_card">Wrapped kartını göstər</string>
-    <string name="skip_silence_desc">Mahnıların səssiz hissələrini sürətlə keç</string>
-    <string name="skip_silence_instant">Səssizliyi dərhal ötür</string>
-    <string name="skip_silence_instant_desc">Səssiz anlarda oxutmanı sürətləndirmək əvəzinə irəli keç</string>
+    <string name="skip_silence_desc">Mahnıların səssiz hissələrini kəs</string>
     <string name="advanced_login">Token ilə daxil ol</string>
     <string name="token_hidden">Tokeni göstərmək üçün toxunun</string>
     <string name="token_shown">Kopyalamaq və ya dəyişmək üçün yenidən toxunun</string>

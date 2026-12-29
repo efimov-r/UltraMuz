@@ -207,9 +207,7 @@
     <string name="prevent_duplicate_tracks_in_queue">Spriječi duplikate u redu</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Kada dodate pjesmu koja je već u redu, ona se premješta s prethodnog mjesta umjesto da se doda ponovo</string>
     <string name="show_wrapped_card">Prikaži karticu Wrapped</string>
-    <string name="skip_silence_desc">Ubrzaj kroz tihe dijelove pjesama</string>
-    <string name="skip_silence_instant">Odmah preskoči tišinu</string>
-    <string name="skip_silence_instant_desc">Skoči naprijed tijekom tihih trenutaka umjesto ubrzavanja reprodukcije</string>
+    <string name="skip_silence_desc">Izreži tihe dijelove iz pjesama</string>
     <string name="sort_ascending">Uzlazno</string>
     <string name="sort_descending">Silazno</string>
     <string name="edit_playlist_cover">Uredi naslovnicu playliste</string>

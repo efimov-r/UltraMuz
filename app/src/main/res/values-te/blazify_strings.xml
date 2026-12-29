@@ -158,9 +158,7 @@
     <string name="prevent_duplicate_tracks_in_queue">క్యూలో నకిలీ పాటలను నివారించు</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">ఇప్పటికే క్యూలో ఉన్న పాటను జోడిస్తే, మళ్లీ జోడించకుండా దాని పాత స్థానం నుండి జరపబడుతుంది</string>
     <string name="show_wrapped_card">Wrapped కార్డ్ చూపు</string>
-    <string name="skip_silence_desc">పాటల్లో నిశ్శబ్ద భాగాలను వేగంగా దాటించు</string>
-    <string name="skip_silence_instant">నిశ్శబ్దాన్ని వెంటనే దాటవేయి</string>
-    <string name="skip_silence_instant_desc">ప్లేబ్యాక్ వేగం పెంచకుండా నిశ్శబ్ద క్షణాలను నేరుగా దాటవేయి</string>
+    <string name="skip_silence_desc">పాటల్లో నిశ్శబ్ద భాగాలను తొలగించు</string>
     <string name="advanced_login">టోకెన్‌తో లాగిన్ చేయి</string>
     <string name="token_hidden">టోకెన్ చూడటానికి ట్యాప్ చేయండి</string>
     <string name="token_shown">కాపీ లేదా సవరించడానికి మళ్లీ ట్యాప్ చేయండి</string>

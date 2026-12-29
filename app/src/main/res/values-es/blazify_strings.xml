@@ -209,9 +209,7 @@
     <string name="show_less">Mostrar menos</string>
     <string name="artist_page_settings">Página del Artista</string>
     <string name="wavy">Ondulado</string>
-    <string name="skip_silence_desc">Avanzar rápidamente por las partes silenciosas de las canciones</string>
-    <string name="skip_silence_instant">Saltar el silencio al instante</string>
-    <string name="skip_silence_instant_desc">Salta hacia adelante durante los momentos de silencio en lugar de acelerar la reproducción</string>
+    <string name="skip_silence_desc">Eliminar las partes silenciosas de las canciones</string>
     <string name="remember_shuffle_and_repeat">Recuerda mezclar y repetir</string>
     <string name="remember_shuffle_and_repeat_desc">Recordar los ajustes de modo aleatorio y repetición al reiniciar la aplicación</string>
     <string name="pause_music_when_media_is_muted">Pausar la música cuando se silencia el medio</string>

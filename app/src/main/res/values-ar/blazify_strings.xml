@@ -231,8 +231,6 @@
     <string name="show_artist_subscriber_count">عرض عدد المشتركين</string>
     <string name="show_artist_monthly_listeners">عدد المستمعين الشهريين</string>
     <string name="skip_silence_desc">تخطي الأجزاء الصامتة في الأغاني</string>
-    <string name="skip_silence_instant">تجاوز الصمت فوراً</string>
-    <string name="skip_silence_instant_desc">قم بتخطي اللحظات الصامتة بدلاً من تسريع التشغيل</string>
     <string name="remember_shuffle_and_repeat">تذكر خلط الاغاني و تكرار الأغنية</string>
     <string name="remember_shuffle_and_repeat_desc">تذكر وضع خلط الأغاني و تكرار الأغنية بعد إعادة تشغيل التطبيق</string>
     <string name="system_equalizer">معادل النظام</string>

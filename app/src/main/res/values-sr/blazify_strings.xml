@@ -149,9 +149,7 @@
     <string name="prevent_duplicate_tracks_in_queue">Спречи дупликате у реду</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Када додаш песму која је већ у реду, она ће бити премештена са претходног места уместо да се дода поново</string>
     <string name="show_wrapped_card">Прикажи Wrapped картицу</string>
-    <string name="skip_silence_desc">Убрзај кроз тихе делове песама</string>
-    <string name="skip_silence_instant">Тренутно прескочи тишину</string>
-    <string name="skip_silence_instant_desc">Скочи унапред током тихих тренутака уместо убрзавања репродукције</string>
+    <string name="skip_silence_desc">Исеци тихе делове из песама</string>
     <string name="advanced_login">Пријави се токеном</string>
     <string name="token_hidden">Додирни да прикажеш токен</string>
     <string name="token_shown">Додирни поново да копираш или измениш</string>

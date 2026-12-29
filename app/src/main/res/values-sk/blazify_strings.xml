@@ -201,9 +201,7 @@
     <string name="about_artist">O umelcovi</string>
     <string name="prevent_duplicate_tracks_in_queue">Zabráňte duplicitným skladbám vo fronte</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Pri pridávaní skladby do frontu ju odstrániť z jej predchádzajúcej pozície, ak už existuje</string>
-    <string name="skip_silence_desc">Rýchly posun vpred cez tiché časti skladieb</string>
-    <string name="skip_silence_instant">Okamžite preskočte ticho</string>
-    <string name="skip_silence_instant_desc">Preskočte vpred počas tichých chvíľ namiesto zrýchlenia prehrávania</string>
+    <string name="skip_silence_desc">Vystrihnúť tiché časti zo skladieb</string>
     <string name="persistent_shuffle_title">Trvalé náhodné prehrávanie</string>
     <string name="persistent_shuffle_desc">Pri spustení nových skladieb alebo zoznamov skladieb nechajte zapnuté náhodné prehrávanie</string>
     <string name="remember_shuffle_and_repeat">Zapamätajte si náhodné prehrávanie a opakovanie</string>

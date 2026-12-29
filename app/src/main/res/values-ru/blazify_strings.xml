@@ -226,9 +226,7 @@
     <string name="system_equalizer">Системный эквалайзер</string>
     <string name="remember_shuffle_and_repeat">Запоминать перемешивание и повтор</string>
     <string name="remember_shuffle_and_repeat_desc">Запоминать режимы перемешивания и повтора после перезапуска</string>
-    <string name="skip_silence_desc">Ускорять воспроизведение тихих участков треков</string>
-    <string name="skip_silence_instant">Мгновенно пропускать тишину</string>
-    <string name="skip_silence_instant_desc">Пропускать тихие фрагменты сразу вместо их ускорения</string>
+    <string name="skip_silence_desc">Вырезать участки тишины из треков</string>
     <string name="about_artist">О исполнителе</string>
     <string name="show_more">Показать больше</string>
     <string name="show_less">Показать меньше</string>

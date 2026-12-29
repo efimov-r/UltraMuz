@@ -233,9 +233,7 @@
     <string name="show_artist_description">Zobrazit popis umělce</string>
     <string name="show_artist_subscriber_count">Zobrazit počet odběratelů</string>
     <string name="show_artist_monthly_listeners">Zobrazit počet měsíčních posluchačů</string>
-    <string name="skip_silence_desc">Zrychlit tichá místa skladeb</string>
-    <string name="skip_silence_instant">Okamžitě přeskočit ticho</string>
-    <string name="skip_silence_instant_desc">Přeskočit vpřed během tichých momentů namísto zrychlení přehrávání</string>
+    <string name="skip_silence_desc">Vystřihnout tichá místa ze skladeb</string>
     <string name="persistent_shuffle_title">Perzistentní náhodné přehrávání</string>
     <string name="persistent_shuffle_desc">Ponechat náhodné přehrávání povolené po spuštění nové skladby nebo playlistu</string>
     <string name="error_playback_failed">Přehrávání selhalo</string>

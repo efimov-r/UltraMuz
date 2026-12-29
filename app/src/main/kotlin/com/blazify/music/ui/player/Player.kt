@@ -163,7 +163,6 @@ import com.blazify.music.constants.PlayerButtonsStyle
 import com.blazify.music.constants.PlayerButtonsStyleKey
 import com.blazify.music.constants.PlayerHorizontalPadding
 import com.blazify.music.constants.QueuePeekHeight
-import com.blazify.music.constants.SleepTimerDefaultKey
 import com.blazify.music.constants.SleepTimerFadeOutKey
 import com.blazify.music.constants.SleepTimerStopAfterCurrentSongKey
 import com.blazify.music.constants.SliderStyle
@@ -203,7 +202,6 @@ import kotlinx.coroutines.isActive
 import kotlinx.coroutines.withContext
 import kotlin.math.max
 import com.blazify.music.ui.component.Icon as MIcon
-import com.blazify.music.constants.SleepTimerDefaultKey
 import com.blazify.music.constants.SleepTimerFadeOutKey
 import com.blazify.music.constants.SleepTimerStopAfterCurrentSongKey
 
@@ -554,7 +552,6 @@ fun BottomSheetPlayer(
         mutableStateOf(false)
     }
 
-    val sleepTimerDefault by rememberPreference(SleepTimerDefaultKey, 30f)
     val sleepTimerStopAfterCurrentSong by rememberPreference(SleepTimerStopAfterCurrentSongKey, false)
     val sleepTimerFadeOut by rememberPreference(SleepTimerFadeOutKey, false)
 
@@ -565,7 +562,6 @@ fun BottomSheetPlayer(
             sleepTimerTimeLeft = sleepTimerTimeLeft,
             pauseWhenSongEnd = playerConnection.service.sleepTimer?.pauseWhenSongEnd == true,
             sleepTimerSongsLeft = playerConnection.service.sleepTimer?.songsLeft ?: 0,
-            initialMinutes = sleepTimerDefault,
             onDismiss = { showSleepTimerDialog = false },
             onStart = { minutes ->
                 showSleepTimerDialog = false

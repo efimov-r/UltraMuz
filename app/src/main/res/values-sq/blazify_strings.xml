@@ -105,13 +105,6 @@
     <string name="swipe_song_to_remove">Rrëshqit për të hequr këngën nga lista e këngëve</string>
     <string name="subscribe">Abonohu</string>
     <string name="subscribed">Abonuar</string>
-    <string name="sleep_timer_friday">E premte</string>
-    <string name="sleep_timer_saturday">E shtunë</string>
-    <string name="sleep_timer_sunday">E diele</string>
-    <string name="sleep_timer_monday">E hënë</string>
-    <string name="sleep_timer_tuesday">E martë</string>
-    <string name="sleep_timer_wednesday">E mërkurë</string>
-    <string name="sleep_timer_thursday">E enjte</string>
     <string name="enable_lrclib_desc">Baza e të dhënave të teksteve të sinkronizuara të këngëve të drejtuara nga komuniteti</string>
     <string name="enable_kugou_desc">Merr tekste nga KuGou, një platformë muzikore kineze</string>
     <string name="youtube_music_lyrics_note">SHËNIM: Tekstet e këngëve të YouTube Music do të shfaqen automatikisht kur nuk ka asnjë burim tjetër të disponueshëm. Ato zakonisht nuk janë të sinkronizuara</string>

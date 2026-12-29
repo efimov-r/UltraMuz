@@ -230,4 +230,12 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 - Не возвращать `AudioTrackPlaybackParamsKey` и строки `audio_track_playback_params*`.
 - После слияния искать `AudioTrackPlaybackParams` по `app/src` без учёта регистра: остаться должны параметр `enableAudioTrackPlaybackParams` у `buildAudioSink()` (`MusicService.kt`, `WrappedAudioService.kt`) и `baseline-prof.txt`.
 
+Автоматический таймер сна удалён 2026-12-30 ([decisions.md](decisions.md)):
+
+- `SettingsSleepTimerDialog.kt`, `time_auto.xml` и `baseline_event_repeat_24.xml` оставить удалёнными. Иконку вернуть, если автор начал использовать её в другом месте.
+- В `PlayerConnection.kt` не возвращать `checkAndStartAutomaticSleepTimer()` и `parseDayTimes()`, в `PreferenceKeys.kt` — ключи `SleepTimer*`, кроме `SleepTimerStopAfterCurrentSongKey` и `SleepTimerFadeOutKey`. У `BlazeSleepTimerDialog()` нет параметра `initialMinutes`: в вызовах автора его убрать.
+- Правки автора в `SleepTimer.kt` и `BlazeSleepTimerDialog.kt` брать: это обычный таймер.
+- Не возвращать строки `enable_automatic_sleeptimer`, `sleeptimer_description`, `sleep_timer_repeat*`, `sleep_timer_daily`, `sleep_timer_week*`, `sleep_timer_custom`, `sleep_timer_start_time`, `sleep_timer_end_time` и дни недели `sleep_timer_*day`. `sleep_timer_start` и `sleep_timer_end` — кнопки обычного таймера, они нужны.
+- После слияния искать `AutomaticSleepTimer`, `DayTimes` и `sleeptimer_` по `app/src`: остаться должен только `baseline-prof.txt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

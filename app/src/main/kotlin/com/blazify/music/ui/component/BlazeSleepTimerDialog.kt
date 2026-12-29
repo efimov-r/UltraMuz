@@ -55,6 +55,9 @@ import com.blazify.music.R
 import com.blazify.music.utils.makeTimeString
 import kotlin.math.roundToInt
 
+/** The minutes the slider stands at when the sheet opens, and after a reset. */
+private const val DEFAULT_MINUTES = 30f
+
 /**
  * Blazify-style sleep timer dialog: big time readout, 15/30/45/60m preset chips,
  * amber CANCEL/START pill buttons, an end-of-song option, and a live countdown with
@@ -67,14 +70,13 @@ fun BlazeSleepTimerDialog(
     sleepTimerTimeLeft: Long,
     pauseWhenSongEnd: Boolean,
     sleepTimerSongsLeft: Int = 0,
-    initialMinutes: Float,
     onDismiss: () -> Unit,
     onStart: (Int) -> Unit,
     onStartEndOfSong: () -> Unit,
     onStartAfterSongs: (Int) -> Unit = {},
     onClear: () -> Unit,
 ) {
-    var sleepTimerValue by remember { mutableFloatStateOf(initialMinutes) }
+    var sleepTimerValue by remember { mutableFloatStateOf(DEFAULT_MINUTES) }
     var songCount by remember { mutableIntStateOf(1) }
     // Which mode START applies: false = minutes timer, true = after N songs.
     // Touching the stepper selects songs; touching the slider/chips selects minutes.
@@ -341,7 +343,7 @@ fun BlazeSleepTimerDialog(
                             onClick = {
                                 // Reset: cancel the running timer and return to the picker
                                 onClear()
-                                sleepTimerValue = initialMinutes
+                                sleepTimerValue = DEFAULT_MINUTES
                             },
                             shape = RoundedCornerShape(28.dp),
                             colors = ButtonDefaults.buttonColors(

@@ -126,7 +126,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import sh.calvin.reorderable.ReorderableItem
 import sh.calvin.reorderable.rememberReorderableLazyListState
-import com.blazify.music.constants.SleepTimerDefaultKey
 import android.widget.Toast
 import com.blazify.music.constants.SleepTimerFadeOutKey
 import com.blazify.music.constants.SleepTimerStopAfterCurrentSongKey
@@ -186,7 +185,6 @@ fun Queue(
     var dismissJob: Job? by remember { mutableStateOf(null) }
 
     var showSleepTimerDialog by remember { mutableStateOf(false) }
-    val sleepTimerDefault by rememberPreference(SleepTimerDefaultKey, 30f)
     val sleepTimerStopAfterCurrentSong by rememberPreference(SleepTimerStopAfterCurrentSongKey, false)
     val sleepTimerFadeOut by rememberPreference(SleepTimerFadeOutKey, false)
     val sleepTimerEnabled = remember(
@@ -280,7 +278,6 @@ fun Queue(
                     sleepTimerTimeLeft = sleepTimerTimeLeft,
                     pauseWhenSongEnd = playerConnection.service.sleepTimer?.pauseWhenSongEnd == true,
                     sleepTimerSongsLeft = playerConnection.service.sleepTimer?.songsLeft ?: 0,
-                    initialMinutes = sleepTimerDefault,
                     onDismiss = { showSleepTimerDialog = false },
                     onStart = { minutes ->
                         showSleepTimerDialog = false

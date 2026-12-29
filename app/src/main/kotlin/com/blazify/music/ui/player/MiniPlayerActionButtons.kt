@@ -47,7 +47,6 @@ import com.blazify.music.LocalDownloadUtil
 import com.blazify.music.LocalNavController
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
-import com.blazify.music.constants.SleepTimerDefaultKey
 import com.blazify.music.constants.SleepTimerFadeOutKey
 import com.blazify.music.constants.SleepTimerStopAfterCurrentSongKey
 import com.blazify.music.extensions.toggleRepeatMode
@@ -342,7 +341,6 @@ private fun MiniPlayerActionButton(
 private fun MiniSleepTimerDialog(onDismiss: () -> Unit) {
     val playerConnection = LocalPlayerConnection.current ?: return
     val sleepTimer = playerConnection.service.sleepTimer
-    val sleepTimerDefault by rememberPreference(SleepTimerDefaultKey, 30f)
     val stopAfterCurrentSong by rememberPreference(SleepTimerStopAfterCurrentSongKey, false)
     val fadeOut by rememberPreference(SleepTimerFadeOutKey, false)
     var timeLeft by remember { mutableLongStateOf(0L) }
@@ -363,7 +361,6 @@ private fun MiniSleepTimerDialog(onDismiss: () -> Unit) {
         sleepTimerTimeLeft = timeLeft,
         pauseWhenSongEnd = sleepTimer?.pauseWhenSongEnd == true,
         sleepTimerSongsLeft = sleepTimer?.songsLeft ?: 0,
-        initialMinutes = sleepTimerDefault,
         onDismiss = onDismiss,
         onStart = { minutes ->
             onDismiss()

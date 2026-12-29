@@ -317,8 +317,6 @@
     <string name="enable_lrclib_desc">ฐานข้อมูลเนื้อเพลงแบบซิงค์ที่ขับเคลื่อนโดยชุมชนผู้ใช้</string>
     <string name="enable_kugou_desc">ดึงเนื้อเพลงจาก KuGou แพลตฟอร์มเพลงยอดนิยมของจีน</string>
     <string name="youtube_music_lyrics_note">หมายเหตุ: เนื้อเพลงจาก YouTube Music จะแสดงโดยอัตโนมัติเมื่อไม่มีแหล่งเนื้อเพลงอื่นให้ใช้งาน โดยทั่วไปเนื้อเพลงเหล่านี้มักไม่ซิงค์กับจังหวะเพลง</string>
-    <string name="enable_lyricsplus">เปิดใช้งาน LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">เนื้อเพลงแบบซิงค์จากหลายแหล่ง</string>
     <string name="lyrics_provider_selection">การเลือกผู้ให้บริการเนื้อเพลง</string>
     <string name="lyrics_provider_selection_desc">เลือกแหล่งที่มาของเนื้อเพลงที่ต้องการเปิดใช้งาน</string>
     <string name="lyrics_provider_priority">ลำดับความสำคัญของแหล่งเนื้อเพลง</string>

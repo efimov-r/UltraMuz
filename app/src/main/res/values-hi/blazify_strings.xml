@@ -83,8 +83,6 @@
     <string name="enable_better_lyrics">Better Lyrics चालू करें</string>
     <string name="enable_paxsenix">Paxsenix चालू करें</string>
     <string name="enable_paxsenix_desc">Paxsenix API से अच्छी क्वालिटी के सिंक बोल</string>
-    <string name="enable_lyricsplus">LyricsPlus चालू करें</string>
-    <string name="enable_lyricsplus_desc">कई स्रोतों से सिंक बोल</string>
     <string name="lyrics_provider_selection">स्रोत चुनें</string>
     <string name="lyrics_provider_selection_desc">चुनें कि कौन-से बोल स्रोत चालू रहें</string>
     <string name="slim">पतला</string>

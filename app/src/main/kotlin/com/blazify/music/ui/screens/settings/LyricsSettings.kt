@@ -46,7 +46,6 @@ import com.blazify.music.R
 import com.blazify.music.constants.EnableBetterLyricsKey
 import com.blazify.music.constants.EnableKugouKey
 import com.blazify.music.constants.EnableLrcLibKey
-import com.blazify.music.constants.EnableLyricsPlus
 import com.blazify.music.constants.EnablePaxsenixKey
 import com.blazify.music.constants.LyricsProviderOrderKey
 import com.blazify.music.lyrics.LyricsProviderRegistry
@@ -66,7 +65,6 @@ fun LyricsSettings(navController: NavController) {
     val (enableLrclib, onEnableLrclibChange) = rememberPreference(EnableLrcLibKey, defaultValue = true)
     val (enableBetterLyrics, onEnableBetterLyricsChange) = rememberPreference(EnableBetterLyricsKey, defaultValue = true)
     val (enablePaxsenix, onEnablePaxsenixChange) = rememberPreference(EnablePaxsenixKey, defaultValue = true)
-    val (enableLyricsPlus, onEnableLyricsPlusChange) = rememberPreference(EnableLyricsPlus, defaultValue = true)
     val (lyricsProviderOrder, onLyricsProviderOrderChange) = rememberPreference(
         LyricsProviderOrderKey,
         defaultValue = LyricsProviderRegistry.serializeProviderOrder(LyricsProviderRegistry.getDefaultProviderOrder()),
@@ -76,7 +74,6 @@ fun LyricsSettings(navController: NavController) {
         "Paxsenix" to "Paxsenix",
         "LrcLib" to "LrcLib",
         "KuGou" to "KuGou",
-        "LyricsPlus" to "LyricsPlus",
         "YouTubeSubtitle" to "YouTube Subtitles",
         "YouTube" to "YouTube",
     )
@@ -133,7 +130,6 @@ fun LyricsSettings(navController: NavController) {
                     providerSwitchRow(stringResource(R.string.enable_kugou), stringResource(R.string.enable_kugou_desc), enableKugou, onEnableKugouChange)
                     providerSwitchRow(stringResource(R.string.enable_better_lyrics), stringResource(R.string.better_lyrics_desc), enableBetterLyrics, onEnableBetterLyricsChange)
                     providerSwitchRow(stringResource(R.string.enable_paxsenix), stringResource(R.string.enable_paxsenix_desc), enablePaxsenix, onEnablePaxsenixChange)
-                    providerSwitchRow(stringResource(R.string.enable_lyricsplus), stringResource(R.string.enable_lyricsplus_desc), enableLyricsPlus, onEnableLyricsPlusChange)
                     Text(
                         text = stringResource(R.string.youtube_music_lyrics_note),
                         style = MaterialTheme.typography.bodySmall,
@@ -157,11 +153,10 @@ fun LyricsSettings(navController: NavController) {
             "KuGou".takeIf { enableKugou },
             "BetterLyrics".takeIf { enableBetterLyrics },
             "Paxsenix".takeIf { enablePaxsenix },
-            "LyricsPlus".takeIf { enableLyricsPlus },
         ).filterNotNull().toSet()
         val lyricsIcon = painterResource(R.drawable.lyrics)
         val draggableItems = remember { mutableStateListOf<DraggableLyricsProviderItem>() }
-        LaunchedEffect(normalizedOrder, enableLrclib, enableKugou, enableBetterLyrics, enablePaxsenix, enableLyricsPlus) {
+        LaunchedEffect(normalizedOrder, enableLrclib, enableKugou, enableBetterLyrics, enablePaxsenix) {
             val orderedEnabledProviders = normalizedOrder.filter { it in enabledProviders }
             draggableItems.clear()
             draggableItems.addAll(

@@ -321,8 +321,6 @@
     <string name="enable_lrclib_desc">Bază de date pentru versuri sincronizate condusă de comunitate</string>
     <string name="enable_kugou_desc">Preia versurile de pe KuGou, o platformă populară chinezească de muzică</string>
     <string name="youtube_music_lyrics_note">NOTĂ: Versurile de pe YouTube Music vor fi afișate automat atunci când alte versuri nu sunt disponibile. Acestea nu sunt de obicei sincronizate</string>
-    <string name="enable_lyricsplus">Activează LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Versuri sincronizate din mai multe surse</string>
     <string name="lyrics_provider_selection">Selecția de furnizori</string>
     <string name="lyrics_provider_selection_desc">Alege ce furnizori de versuri sunt activați</string>
     <string name="lyrics_provider_priority">Prioritatea furnizorilor de versuri</string>

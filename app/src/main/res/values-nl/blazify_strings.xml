@@ -195,8 +195,6 @@
     <string name="youtube_music_lyrics_note">LET OP: songteksten van YouTube Music worden automatisch getoond als er geen andere bron is. Ze zijn meestal niet gesynchroniseerd</string>
     <string name="enable_paxsenix">Paxsenix inschakelen</string>
     <string name="enable_paxsenix_desc">Gesynchroniseerde songteksten van hoge kwaliteit via de Paxsenix API</string>
-    <string name="enable_lyricsplus">LyricsPlus inschakelen</string>
-    <string name="enable_lyricsplus_desc">Gesynchroniseerde songteksten uit meerdere bronnen</string>
     <string name="lyrics_provider_selection">Bronnen kiezen</string>
     <string name="lyrics_provider_selection_desc">Kies welke songtekstbronnen aan staan</string>
     <string name="slider_style_capsule">Capsule</string>

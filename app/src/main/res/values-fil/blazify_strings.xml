@@ -84,8 +84,6 @@
     <string name="enable_better_lyrics">Paganahin ang Better Lyrics</string>
     <string name="enable_paxsenix">Paganahin ang Paxsenix</string>
     <string name="enable_paxsenix_desc">Mataas na kalidad na naka-sync na liriko mula sa Paxsenix API</string>
-    <string name="enable_lyricsplus">Paganahin ang LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Naka-sync na liriko mula sa maraming mapagkukunan</string>
     <string name="lyrics_provider_selection">Pagpili ng provider</string>
     <string name="lyrics_provider_selection_desc">Piliin kung aling mga lyrics provider ang naka-on</string>
     <string name="slim">Manipis</string>

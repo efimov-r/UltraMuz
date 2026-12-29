@@ -66,8 +66,6 @@
     <string name="default_style">Predeterminado</string>
     <string name="primary_color_style">Cor primaria</string>
     <string name="tertiary_color_style">Cor terciaria</string>
-    <string name="enable_lyricsplus">Activar LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Letras sincronizadas desde múltiples fontes</string>
     <string name="lyrics_provider_selection">Selección de provedor</string>
     <string name="lyrics_provider_selection_desc">Escolle que provedores de letras están activados</string>
     <string name="show_cached_playlist">Amosar lista de reprodución na caché</string>

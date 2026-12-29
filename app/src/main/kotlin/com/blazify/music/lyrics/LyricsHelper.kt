@@ -169,7 +169,7 @@ constructor(
                 //     SEARCH sources (Paxsenix/LrcLib match by title+artist) can grab a
                 //     wrong same-named track — that's how "Tu Meri" got the wrong lyrics.
                 //     So an exact-id synced result beats a search synced one.
-                //  2. SYNCED over plain; TRUSTED over FUZZY (KuGou/LyricsPlus keyword).
+                //  2. SYNCED over plain; TRUSTED over FUZZY (KuGou keyword).
                 //  3. Best TIMELINE FIT within a bucket (Apple's full edit vs a shorter
                 //     YouTube cut) — keep the closest match to the edition playing.
                 val lastExactIdIndex = enabledProviders.indexOfLast { it.name in EXACT_ID_PROVIDERS }
@@ -276,12 +276,9 @@ constructor(
                 .first()
             val enabledProviders = allProviders.filter { it.isEnabled(context) }
 
-            val otherProviders = enabledProviders.filter { it.name != "LyricsPlus" }
-            val lyricsPlusProvider = enabledProviders.find { it.name == "LyricsPlus" }
-
             val callbackMutex = Any()
 
-            val otherJobs = otherProviders.map { provider ->
+            val jobs = enabledProviders.map { provider ->
                 launch {
                     try {
                         provider.getAllLyrics(context, mediaId, cleanedTitle, songArtists, duration, album) { lyrics ->
@@ -299,27 +296,7 @@ constructor(
                     }
                 }
             }
-            otherJobs.forEach { it.join() }
-
-            val otherLyricsCount = allResult.count { it.providerName != "LyricsPlus" }
-            if (lyricsPlusProvider != null && otherLyricsCount <= 2) {
-                launch {
-                    try {
-                        lyricsPlusProvider.getAllLyrics(context, mediaId, cleanedTitle, songArtists, duration, album) { lyrics ->
-                            val filteredLyrics = LyricsUtils.filterLyricsCreditLines(lyrics)
-                            val result = LyricsResult(lyricsPlusProvider.name, filteredLyrics)
-                            synchronized(callbackMutex) {
-                                allResult += result
-                                callback(result)
-                            }
-                        }
-                    } catch (e: CancellationException) {
-                        throw e
-                    } catch (e: Exception) {
-                        reportException(e)
-                    }
-                }.join()
-            }
+            jobs.forEach { it.join() }
 
             cache.put(cacheKey, allResult)
         }
@@ -393,7 +370,7 @@ constructor(
         // Sources that identify the song exactly (video id) or verify candidates
         // by duration AND title before accepting (Paxsenix scores Apple Music
         // results; LrcLib matches duration strictly). Everything else is fuzzy
-        // keyword search and can return wrong-song lyrics (KuGou, LyricsPlus).
+        // keyword search and can return wrong-song lyrics (KuGou).
         private val TRUSTED_PROVIDERS = setOf("Paxsenix", "LrcLib", "BetterLyrics", "YouTube", "YouTubeSubtitle")
 
         // Trusted sources that look the song up by the exact YouTube video id that's

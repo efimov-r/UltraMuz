@@ -88,8 +88,6 @@
     <string name="enable_better_lyrics">Better Lyrics ఆన్ చేయి</string>
     <string name="enable_paxsenix">Paxsenix ఆన్ చేయి</string>
     <string name="enable_paxsenix_desc">Paxsenix API నుండి అధిక నాణ్యత సింక్ అయిన సాహిత్యం</string>
-    <string name="enable_lyricsplus">LyricsPlus ఆన్ చేయి</string>
-    <string name="enable_lyricsplus_desc">అనేక మూలాల నుండి సింక్ అయిన సాహిత్యం</string>
     <string name="lyrics_provider_selection">ప్రొవైడర్ ఎంపిక</string>
     <string name="lyrics_provider_selection_desc">ఏ సాహిత్య ప్రొవైడర్లు ఆన్‌లో ఉండాలో ఎంచుకోండి</string>
     <string name="slim">సన్నని</string>

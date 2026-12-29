@@ -211,8 +211,6 @@
     <string name="enable_lrclib_desc">Cơ sở dữ liệu lời bài hát khớp thời gian do cộng đồng đóng góp</string>
     <string name="enable_kugou_desc">Lời bài hát được lấy từ KuGou, một nền tảng âm nhạc phổ biến của Trung Quốc</string>
     <string name="youtube_music_lyrics_note">LƯU Ý: Lời bài hát từ YouTube Music sẽ được hiển thị tự động khi không có nguồn nào khác. Lời bài hát của chúng thường không được đồng bộ với nhau</string>
-    <string name="enable_lyricsplus">Bật nhà cung cấp lời bài hát LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Đồng bộ lời bài hát từ nhiều nguồn</string>
     <string name="lyrics_provider_selection">Chọn bên cung cấp</string>
     <string name="lyrics_provider_selection_desc">Chọn các nguồn cung cấp lời bài hát được kích hoạt</string>
     <string name="prevent_duplicate_tracks_in_queue">Tránh lặp lại bài hát trong hàng</string>

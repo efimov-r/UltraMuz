@@ -109,8 +109,6 @@
     <string name="youtube_music_lyrics_note">MERK: Sangtekster fra YouTube Music vises automatisk når ingen annen kilde er tilgjengelig. De er vanligvis ikke synkroniserte</string>
     <string name="enable_paxsenix">Slå på Paxsenix</string>
     <string name="enable_paxsenix_desc">Synkroniserte sangtekster av høy kvalitet fra Paxsenix API</string>
-    <string name="enable_lyricsplus">Slå på LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Synkroniserte sangtekster fra flere kilder</string>
     <string name="lyrics_provider_selection">Valg av leverandør</string>
     <string name="lyrics_provider_selection_desc">Velg hvilke sangtekstleverandører som er slått på</string>
     <string name="slider_style_capsule">Kapsel</string>

@@ -79,8 +79,6 @@
     <string name="enable_better_lyrics">Better Lyrics ഓണാക്കുക</string>
     <string name="enable_paxsenix">Paxsenix ഓണാക്കുക</string>
     <string name="enable_paxsenix_desc">Paxsenix API-ൽ നിന്നുള്ള ഉയർന്ന നിലവാരമുള്ള സിങ്ക് ചെയ്ത വരികൾ</string>
-    <string name="enable_lyricsplus">LyricsPlus ഓണാക്കുക</string>
-    <string name="enable_lyricsplus_desc">പല ഉറവിടങ്ങളിൽ നിന്നുള്ള സിങ്ക് ചെയ്ത വരികൾ</string>
     <string name="lyrics_provider_selection">ദാതാവിനെ തിരഞ്ഞെടുക്കൽ</string>
     <string name="lyrics_provider_selection_desc">ഏതൊക്കെ വരി ദാതാക്കൾ ഓണായിരിക്കണമെന്ന് തിരഞ്ഞെടുക്കുക</string>
     <string name="slim">സ്ലിം</string>

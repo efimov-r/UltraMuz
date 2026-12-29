@@ -319,8 +319,6 @@
     <string name="enable_lrclib_desc">Topluluk odaklı senkronize şarkı sözü veritabanı</string>
     <string name="enable_kugou_desc">Şarkı sözlerini popüler Çin müzik platformu KuGou\'dan çeker</string>
     <string name="youtube_music_lyrics_note">NOT: Başka kaynak bulunmadığında YouTube Music sözleri otomatik gösterilir. Genellikle senkronize değildir</string>
-    <string name="enable_lyricsplus">LyricsPlus\'ı Etkinleştir</string>
-    <string name="enable_lyricsplus_desc">Birden fazla kaynaktan senkronize edilmiş şarkı sözleri</string>
     <string name="lyrics_provider_selection">Sağlayıcı seçimi</string>
     <string name="lyrics_provider_selection_desc">Hangi şarkı sözü sağlayıcılarının etkin olacağını seçin</string>
     <string name="lyrics_provider_priority">Şarkı sözü sağlayıcı önceliği</string>

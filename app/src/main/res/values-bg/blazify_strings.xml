@@ -147,8 +147,6 @@
     <string name="enable_lrclib_desc">База данни със синхронизирани текстове на песни, управлявана от общността</string>
     <string name="enable_kugou_desc">Изтегля текстове на песни от KuGou, популярна китайска музикална платформа</string>
     <string name="youtube_music_lyrics_note">ЗАБЕЛЕЖКА: Текстовете на песни от YouTube Music ще се показват автоматично, ако няма други източници. Обикновено не са синхронизирани</string>
-    <string name="enable_lyricsplus">Активиране на LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Синхронизирани текстове на песни от множество източници</string>
     <string name="lyrics_provider_selection">Избор на доставчик</string>
     <string name="lyrics_provider_selection_desc">Изберете кои доставчици на текстове да са активирани</string>
     <string name="enable_song_cache">Активиране на кеша на песни</string>

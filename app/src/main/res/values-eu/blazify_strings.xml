@@ -132,8 +132,6 @@
     <string name="swipe_song_to_remove">Irristatu abestia erreprodukzio-zerrendatik kentzeko</string>
     <string name="enable_better_lyrics">Better Lyrics gaitu</string>
     <string name="enable_paxsenix">Paxsenix gaitu</string>
-    <string name="enable_lyricsplus">LyricsPlus gaitu</string>
-    <string name="enable_lyricsplus_desc">Iturri ezberdinetako hitz sinkronizatuak</string>
     <string name="loudness_level_quiet">Isila (-19 dB)</string>
     <string name="deleting">Ezabatzen…</string>
     <string name="android_auto">Android Auto</string>

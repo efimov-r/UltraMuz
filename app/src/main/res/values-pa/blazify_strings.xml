@@ -79,8 +79,6 @@
     <string name="enable_better_lyrics">Better Lyrics ਚਾਲੂ ਕਰੋ</string>
     <string name="enable_paxsenix">Paxsenix ਚਾਲੂ ਕਰੋ</string>
     <string name="enable_paxsenix_desc">Paxsenix API ਤੋਂ ਉੱਚ-ਗੁਣਵੱਤਾ ਵਾਲੇ ਸਿੰਕ ਕੀਤੇ ਬੋਲ</string>
-    <string name="enable_lyricsplus">LyricsPlus ਚਾਲੂ ਕਰੋ</string>
-    <string name="enable_lyricsplus_desc">ਕਈ ਸਰੋਤਾਂ ਤੋਂ ਸਿੰਕ ਕੀਤੇ ਬੋਲ</string>
     <string name="lyrics_provider_selection">ਪ੍ਰਦਾਤਾ ਦੀ ਚੋਣ</string>
     <string name="lyrics_provider_selection_desc">ਚੁਣੋ ਕਿ ਕਿਹੜੇ ਬੋਲ ਪ੍ਰਦਾਤਾ ਚਾਲੂ ਹਨ</string>
     <string name="slim">ਪਤਲਾ</string>

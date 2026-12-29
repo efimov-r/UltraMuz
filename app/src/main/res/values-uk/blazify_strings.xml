@@ -238,8 +238,6 @@
     <string name="youtube_music_lyrics_note">ПРИМІТКА: Тексти пісень з YouTube Music відображатимуться автоматично, якщо інших джерел немає. Зазвичай вони не синхронізуються</string>
     <string name="enable_paxsenix">Увімкнути Paxsenix</string>
     <string name="enable_paxsenix_desc">Високоякісні синхронізовані тексти від API Paxsenix</string>
-    <string name="enable_lyricsplus">Увімкнути LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Синхронізує тексти пісень з різних джерел</string>
     <string name="lyrics_provider_selection">Вибір постачальника</string>
     <string name="lyrics_provider_selection_desc">Виберіть сервіси, з яких завантажуватимуться тексти пісень</string>
     <string name="enable_song_cache">Увімкнути кешування пісень</string>

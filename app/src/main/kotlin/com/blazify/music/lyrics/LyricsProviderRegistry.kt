@@ -12,7 +12,6 @@ object LyricsProviderRegistry {
         "Paxsenix" to PaxsenixLyricsProvider,
         "LrcLib" to LrcLibLyricsProvider,
         "KuGou" to KuGouLyricsProvider,
-        "LyricsPlus" to LyricsPlusProvider,
         "YouTubeSubtitle" to YouTubeSubtitleLyricsProvider,
         "YouTube" to YouTubeLyricsProvider,
     )
@@ -38,7 +37,7 @@ object LyricsProviderRegistry {
     // - LrcLib: strict duration match, often timed to the exact video edit
     // - BetterLyrics aggregator (Musixmatch et al., exact video id)
     // - YouTube sources: exact video, subtitles synced / lyrics plain
-    // - KuGou (title-verified) and LyricsPlus last
+    // - KuGou (title-verified) last
     fun getDefaultProviderOrder(): List<String> = listOf(
         "Paxsenix",
         "LrcLib",
@@ -46,7 +45,6 @@ object LyricsProviderRegistry {
         "YouTubeSubtitle",
         "YouTube",
         "KuGou",
-        "LyricsPlus",
     )
 
     fun getOrderedProviders(orderString: String): List<LyricsProvider> {

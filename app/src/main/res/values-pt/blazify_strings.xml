@@ -233,8 +233,6 @@
     <string name="enable_lrclib_desc">Base de dados de letras sincronizadas e impulsionadas pela comunidade</string>
     <string name="enable_kugou_desc">Extrai letras de músicas do KuGou, uma plataforma popular de música chinesa</string>
     <string name="youtube_music_lyrics_note">NOTA: As letras das músicas no YouTube serão automaticamente apresentadas quando não estiver disponível qualquer outra fonte. Geralmente, não são sincronizadas</string>
-    <string name="enable_lyricsplus">Ativar LyricPlus</string>
-    <string name="enable_lyricsplus_desc">Letras sincronizadas de múltiplas fontes</string>
     <string name="lyrics_provider_selection">Seleção de fornecedor</string>
     <string name="lyrics_provider_selection_desc">Selecione quais os fornecedores de letras que estão ativados</string>
     <string name="enable_song_cache">Ativar cache de música</string>

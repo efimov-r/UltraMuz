@@ -321,8 +321,6 @@
     <string name="enable_lrclib_desc">Database di testi sincronizzati gestito dalla comunità</string>
     <string name="enable_kugou_desc">Ottiene i testi da KuGou, una piattaforma cinese popolare di musica</string>
     <string name="youtube_music_lyrics_note">NOTA: i testi tratti da YouTube Music saranno mostrati automaticamente quando nessun\'altra fonte è disponibile. Solitamente non sono sincronizzati</string>
-    <string name="enable_lyricsplus">Attiva LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Testi sincronizzati da più fonti</string>
     <string name="lyrics_provider_selection">Selezione del fornitore</string>
     <string name="lyrics_provider_selection_desc">Scegli quali fornitori di testi utilizzare</string>
     <string name="lyrics_provider_priority">Priorità dei fornitori di testi</string>

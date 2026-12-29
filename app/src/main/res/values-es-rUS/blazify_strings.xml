@@ -337,8 +337,6 @@
     <string name="enable_kugou_desc">Obtiene las letras de KuGou, una popular plataforma de música china</string>
     <string name="enable_paxsenix">Activar Paxsenix</string>
     <string name="enable_paxsenix_desc">Letras sincronizadas de alta calidad desde la API de Paxsenix</string>
-    <string name="enable_lyricsplus">Activar LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Letras sincronizadas de múltiples fuentes</string>
     <string name="lyrics_provider_selection">Selección de proveedor</string>
     <string name="lyrics_provider_selection_desc">Elige qué proveedores de letras están habilitados</string>
     <string name="enable_song_cache">Activar caché de canciones</string>

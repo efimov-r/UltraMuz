@@ -23,7 +23,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 |---|---|---|
 | `app` | `com.blazify.music` | само приложение |
 | `innertube` | `com.blazify.innertube` | внутренний API YouTube Music |
-| `betterlyrics` | `com.blazify.music.betterlyrics` | только разбор TTML, нужен `LyricsPlusProvider`; сам клиент Better Lyrics — в `app`, `BetterLyricsClient.kt` |
+| `betterlyrics` | `com.blazify.music.betterlyrics` | только разбор TTML, нужен модулю `paxsenix`; сам клиент Better Lyrics — в `app`, `BetterLyricsClient.kt` |
 | `kugou` | `com.blazify.kugou` | тексты KuGou |
 | `lrclib` | `com.blazify.lrclib` | тексты LRCLIB |
 | `paxsenix` | `com.blazify.paxsenix` | тексты Paxsenix (Apple Music) |
@@ -153,7 +153,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 ## Тексты песен
 
-`LyricsProviderRegistry` хранит источники и порядок. По умолчанию: Paxsenix → LrcLib → BetterLyrics → YouTubeSubtitle → YouTube → KuGou → LyricsPlus. Порядок обоснован комментарием в файле; пользователь может его менять.
+`LyricsProviderRegistry` хранит источники и порядок. По умолчанию: Paxsenix → LrcLib → BetterLyrics → YouTubeSubtitle → YouTube → KuGou. Порядок обоснован комментарием в файле; пользователь может его менять.
 
 - Окно — `LyricsDialog.kt`, открывает его `lyricsSong` в `Player.kt`. Метки времени убирает `plainLyrics()` в `LyricsFormat.kt`, список источников — `LyricsSourceDialog` в `LyricsComponents.kt`.
 - Ищет и сохраняет текст `LyricsHelper.saveLyrics()`. Вызывают его `MusicService` — когда песня заиграла (заодно для следующей в очереди) и когда появилась новая сеть (`reconnections`), и `DownloadUtil` — когда песня скачалась. «Не найдено» не сохраняется.
@@ -167,7 +167,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 | Для чего | Что |
 |---|---|
 | музыка | YouTube / InnerTube, Return YouTube Dislike, SponsorBlock |
-| тексты | LRCLIB, KuGou, Better Lyrics, LyricsPlus, Paxsenix |
+| тексты | LRCLIB, KuGou, Better Lyrics, Paxsenix |
 | перевод текстов | DeepL, OpenRouter, Mistral |
 | импорт плейлистов | Spotify, Deezer, JioSaavn, Gaana и другие (`utils/PlaylistSources`, `Spotify*`) |
 | звук | AutoEQ (данные с GitHub) |

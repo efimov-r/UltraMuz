@@ -107,8 +107,6 @@
     <string name="enable_better_lyrics">Aktivizo Better Lyrics</string>
     <string name="enable_paxsenix">Aktivizo Paxsenix</string>
     <string name="enable_paxsenix_desc">Tekste këngësh të sinkronizuara me cilësi të lartë nga Paxsenix API</string>
-    <string name="enable_lyricsplus">Aktivizo LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Tekste të sinkronizuara nga burime të shumta</string>
     <string name="lyrics_provider_selection">Zgjedhja e ofruesit</string>
     <string name="lyrics_provider_selection_desc">Zgjidh se cilët ofrues të teksteve të këngëve janë të aktivizuar</string>
     <string name="slim">E hollë</string>

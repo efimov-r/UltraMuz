@@ -340,8 +340,6 @@
     <string name="enable_lrclib_desc">قاعدة بيانات لكلمات الأغاني المتزامنة تعتمد على مساهمات المجتمع</string>
     <string name="enable_kugou_desc">جلب كلمات الأغاني من KuGou، وهي منصة موسيقى صينية شهيرة</string>
     <string name="youtube_music_lyrics_note">ملاحظة: سيتم عرض كلمات الأغاني من YouTube Music تلقائيًا عند عدم توفر مصادر أخرى. وغالبًا ما تكون غير متزامنة.</string>
-    <string name="enable_lyricsplus">تفعيل LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">كلمات متزامنة من مصادر متعددة</string>
     <string name="lyrics_provider_selection">اختيار الموفر</string>
     <string name="lyrics_provider_selection_desc">اختر مزودي كلمات الأغاني المفعلين</string>
     <string name="lyrics_provider_priority">أولوية مزوّد كلمات الأغاني</string>

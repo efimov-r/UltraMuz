@@ -79,8 +79,6 @@
     <string name="enable_better_lyrics">Ota Better Lyrics käyttöön</string>
     <string name="enable_paxsenix">Ota Paxsenix käyttöön</string>
     <string name="enable_paxsenix_desc">Laadukkaat synkronoidut sanoitukset Paxsenix API:sta</string>
-    <string name="enable_lyricsplus">Ota LyricsPlus käyttöön</string>
-    <string name="enable_lyricsplus_desc">Synkronoidut sanoitukset useista lähteistä</string>
     <string name="lyrics_provider_selection">Palvelujen valinta</string>
     <string name="lyrics_provider_selection_desc">Valitse, mitkä sanoituspalvelut ovat käytössä</string>
     <string name="slim">Ohut</string>

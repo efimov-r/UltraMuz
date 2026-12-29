@@ -278,4 +278,11 @@ Last.fm и экран «Интеграции» удалены 2026-12-30 ([decis
 - Не возвращать строки `lastfm_*`, `last_fm_*`, `scrobbl*`, `enable_scrobbling`, `integrations`, `hint_integrations`. Строки `username`, `password`, `logging_in`, `options`, `not_logged_in` и `action_login` вернуть, если автор начал использовать их в другом месте.
 - После слияния искать `lastfm` и `scrobbl` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
+Источник текстов LyricsPlus удалён 2026-12-30 ([decisions.md](decisions.md)):
+
+- `LyricsPlusProvider.kt` оставить удалённым. Не возвращать `"LyricsPlus"` в `LyricsProviderRegistry.kt` и `LyricsSettings.kt`, ключ `EnableLyricsPlus` в `PreferenceKeys.kt`, в `getAllLyrics()` в `LyricsHelper.kt` — `otherProviders` и `lyricsPlusProvider`: у нас один список `jobs`.
+- В `app/build.gradle.kts` не возвращать `project(":betterlyrics")` и `ktor.client.content.negotiation`, если автор не начал использовать их в другом месте. Правки автора в модуле `betterlyrics/` брать: он нужен `paxsenix`.
+- Не возвращать строки `enable_lyricsplus` и `enable_lyricsplus_desc`.
+- После слияния искать `lyricsplus` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

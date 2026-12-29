@@ -200,8 +200,6 @@
     <string name="keep_screen_on_when_player_is_expanded">播放器最大化時保持螢幕常亮</string>
     <string name="weekly_most_playlist_name">本週最常播放</string>
     <string name="monthly_most_playlist_name">本月最常播放</string>
-    <string name="enable_lyricsplus">啟用 LyricsPlus 提供歌詞</string>
-    <string name="enable_lyricsplus_desc">來自多個來源的同步歌詞</string>
     <string name="lyrics_provider_selection">選擇歌詞提供者</string>
     <string name="lyrics_provider_selection_desc">選擇要啟用的歌詞提供者</string>
     <string name="enable_song_cache">啟用歌曲快取</string>

@@ -132,8 +132,6 @@
     <string name="seek_amount_seconds">%1$d sekunder</string>
     <string name="enable_paxsenix">Aktivera Paxsenix</string>
     <string name="enable_paxsenix_desc">Synkroniserade låttexter i hög kvalitet från Paxsenix API</string>
-    <string name="enable_lyricsplus">Aktivera LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Synkroniserade låttexter från flera källor</string>
     <string name="lyrics_provider_selection">Val av källor</string>
     <string name="lyrics_provider_selection_desc">Välj vilka låttextkällor som är aktiverade</string>
     <string name="slider_style_capsule">Kapsel</string>

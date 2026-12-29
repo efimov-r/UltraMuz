@@ -240,8 +240,6 @@
     <string name="youtube_music_lyrics_note">ΣΗΜΕΙΩΣΗ: Οι στίχοι του YouTube Music εμφανίζονται αυτόματα όταν δεν υπάρχει άλλη πηγή. Συνήθως δεν είναι συγχρονισμένοι</string>
     <string name="enable_paxsenix">Ενεργοποίηση Paxsenix</string>
     <string name="enable_paxsenix_desc">Συγχρονισμένοι στίχοι υψηλής ποιότητας από το Paxsenix API</string>
-    <string name="enable_lyricsplus">Ενεργοποίηση LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Συγχρονισμένοι στίχοι από πολλές πηγές</string>
     <string name="lyrics_provider_selection">Επιλογή παρόχων</string>
     <string name="lyrics_provider_selection_desc">Επιλέξτε ποιοι πάροχοι στίχων είναι ενεργοί</string>
     <string name="slider_style_capsule">Κάψουλα</string>

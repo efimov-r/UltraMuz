@@ -123,8 +123,6 @@
     <string name="youtube_music_lyrics_note">توجه: وقتی منبع دیگری در دسترس نباشد، متن آهنگ YouTube Music خودکار نمایش داده می‌شود. این متن‌ها معمولاً همگام نیستند</string>
     <string name="enable_paxsenix">فعال کردن Paxsenix</string>
     <string name="enable_paxsenix_desc">متن آهنگ همگام‌شده با کیفیت بالا از API Paxsenix</string>
-    <string name="enable_lyricsplus">فعال کردن LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">متن آهنگ همگام‌شده از چند منبع</string>
     <string name="lyrics_provider_selection">انتخاب منبع</string>
     <string name="lyrics_provider_selection_desc">انتخاب کنید کدام منابع متن آهنگ فعال باشند</string>
     <string name="slider_style_capsule">کپسولی</string>

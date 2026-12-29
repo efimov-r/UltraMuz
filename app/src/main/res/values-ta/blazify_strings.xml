@@ -84,8 +84,6 @@
     <string name="enable_better_lyrics">Better Lyrics ஐ இயக்கு</string>
     <string name="enable_paxsenix">Paxsenix ஐ இயக்கு</string>
     <string name="enable_paxsenix_desc">Paxsenix API இலிருந்து உயர்தர ஒத்திசைந்த பாடல் வரிகள்</string>
-    <string name="enable_lyricsplus">LyricsPlus ஐ இயக்கு</string>
-    <string name="enable_lyricsplus_desc">பல மூலங்களிலிருந்து ஒத்திசைந்த பாடல் வரிகள்</string>
     <string name="lyrics_provider_selection">வழங்குநர் தேர்வு</string>
     <string name="lyrics_provider_selection_desc">எந்த பாடல் வரி வழங்குநர்கள் இயக்கப்பட வேண்டும் என்பதைத் தேர்வுசெய்க</string>
     <string name="slim">மெலிதான</string>

@@ -50137,9 +50137,6 @@ Lcom/blazify/music/lyrics/LyricsHelper$special$$inlined$map$1$2$1;
 Lcom/blazify/music/lyrics/LyricsHelper$special$$inlined$map$1$2;
 Lcom/blazify/music/lyrics/LyricsHelper$special$$inlined$map$1;
 Lcom/blazify/music/lyrics/LyricsHelper;
-Lcom/blazify/music/lyrics/LyricsPlusProvider$$ExternalSyntheticLambda4;
-Lcom/blazify/music/lyrics/LyricsPlusProvider$$ExternalSyntheticLambda5;
-Lcom/blazify/music/lyrics/LyricsPlusProvider;
 Lcom/blazify/music/lyrics/LyricsProvider;
 Lcom/blazify/music/lyrics/LyricsProviderRegistry;
 Lcom/blazify/music/lyrics/PaxsenixLyricsProvider;
@@ -60248,7 +60245,6 @@ PLcom/blazify/music/constants/PreferenceKeysKt;->getBrowseArtSavedAtKey()Landroi
 PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableBetterLyricsKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableKugouKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableLrcLibKey()Landroidx/datastore/preferences/core/Preferences$Key;
-PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableLyricsPlus()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getEnablePaxsenixKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableSongCacheKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getGenreTasteArtistsKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -60681,7 +60677,6 @@ PLcom/blazify/music/lyrics/LyricsHelper;->getLyrics(Lcom/blazify/music/models/Me
 PLcom/blazify/music/lyrics/LyricsHelper;->isPlausible(Ljava/lang/String;I)Z
 PLcom/blazify/music/lyrics/LyricsHelper;->isSynced(Ljava/lang/String;)Z
 PLcom/blazify/music/lyrics/LyricsHelper;->timelineMisfit(Ljava/lang/String;I)F
-PLcom/blazify/music/lyrics/LyricsPlusProvider;->isEnabled(Landroid/content/Context;)Z
 PLcom/blazify/music/lyrics/LyricsUtils$$ExternalSyntheticLambda0;-><init>(Lkotlin/jvm/internal/Ref$ObjectRef;Ljava/util/List;Ljava/lang/String;Z)V
 PLcom/blazify/music/lyrics/LyricsUtils$$ExternalSyntheticLambda0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 PLcom/blazify/music/lyrics/LyricsUtils;-><clinit>()V
@@ -73285,10 +73280,6 @@ SPLcom/blazify/music/lyrics/LyricsHelper;-><init>(Landroid/content/Context;Lcom/
 SPLcom/blazify/music/lyrics/LyricsHelper;->access$resolveLyricsProviders(Lcom/blazify/music/lyrics/LyricsHelper;Landroidx/datastore/preferences/core/Preferences;)Ljava/util/List;
 SPLcom/blazify/music/lyrics/LyricsHelper;->getPreferred()Lkotlinx/coroutines/flow/Flow;
 SPLcom/blazify/music/lyrics/LyricsHelper;->resolveLyricsProviders(Landroidx/datastore/preferences/core/Preferences;)Ljava/util/List;
-SPLcom/blazify/music/lyrics/LyricsPlusProvider$$ExternalSyntheticLambda4;-><init>()V
-SPLcom/blazify/music/lyrics/LyricsPlusProvider$$ExternalSyntheticLambda5;-><init>()V
-SPLcom/blazify/music/lyrics/LyricsPlusProvider;-><clinit>()V
-SPLcom/blazify/music/lyrics/LyricsPlusProvider;-><init>()V
 SPLcom/blazify/music/lyrics/LyricsProviderRegistry;-><clinit>()V
 SPLcom/blazify/music/lyrics/LyricsProviderRegistry;-><init>()V
 SPLcom/blazify/music/lyrics/LyricsProviderRegistry;->getDefaultProviderOrder()Ljava/util/List;

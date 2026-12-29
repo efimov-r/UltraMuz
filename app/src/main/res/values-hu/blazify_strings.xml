@@ -161,8 +161,6 @@
     <string name="enable_lrclib_desc">Közösség alapú dalszöveg szinkronizálás adatbázis</string>
     <string name="enable_kugou_desc">A közkedvelt KuGou kínai dalszöveg platformról való letöltés</string>
     <string name="youtube_music_lyrics_note">MEGJEGYZÉS: Ha nem áll rendelkezésre más forrás, a Youtube Music dalszöveg jelenik meg. Utóbbi általában nincs összhangban a zenével</string>
-    <string name="enable_lyricsplus">LyricsPlus engedélyezése</string>
-    <string name="enable_lyricsplus_desc">Összehangolt dalszövegek több forrásból</string>
     <string name="lyrics_provider_selection">Szolgáltató kiválasztása</string>
     <string name="lyrics_provider_selection_desc">Válassza ki mely dalszöveg szolgáltatót akarja engedélyezni</string>
     <string name="enable_song_cache">Zene cache-elés engedélyezése</string>

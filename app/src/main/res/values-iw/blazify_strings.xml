@@ -90,8 +90,6 @@
     <string name="enable_lrclib_desc">מסד נתונים מסונכרן מונע-מקהילה</string>
     <string name="enable_kugou_desc">לקיחת מילות שיר מקוגו, אסדת מוזיקה סינית אהודה</string>
     <string name="youtube_music_lyrics_note">הערה: שירים מיוטיוב מיוזיק יוצגו באופן ממוכן כשמילות שיר אחרות לא זמינות. מילות שיר מיוטיוב מיוזיק בדר\"כ אינן מסונכרנות.</string>
-    <string name="enable_lyricsplus">הפעל לירקספלוס</string>
-    <string name="enable_lyricsplus_desc">סנכרן מילות שיר ממקורות מרובים</string>
     <string name="lyrics_provider_selection">בחירת ספק</string>
     <string name="lyrics_provider_selection_desc">בחר איזה ספק מילות שיר מופעל</string>
     <string name="enable_song_cache">הפעלת מטמון שירים</string>

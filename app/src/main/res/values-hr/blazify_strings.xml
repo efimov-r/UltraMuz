@@ -143,8 +143,6 @@
     <string name="enable_better_lyrics">Uključi Better Lyrics</string>
     <string name="enable_paxsenix">Uključi Paxsenix</string>
     <string name="enable_paxsenix_desc">Visokokvalitetni sinkronizirani tekstovi s Paxsenix API-ja</string>
-    <string name="enable_lyricsplus">Uključi LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Sinkronizirani tekstovi iz više izvora</string>
     <string name="lyrics_provider_selection">Odabir izvora</string>
     <string name="lyrics_provider_selection_desc">Odaberite koji su izvori tekstova uključeni</string>
     <string name="slider_style_capsule">Kapsula</string>

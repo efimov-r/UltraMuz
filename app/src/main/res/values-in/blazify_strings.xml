@@ -317,8 +317,6 @@
     <string name="enable_lrclib_desc">Database lirik sinkron dari komunitas</string>
     <string name="enable_kugou_desc">Mengambil lirik dari KuGou, platform musik populer asal Cina</string>
     <string name="youtube_music_lyrics_note">CATATAN: Lirik dari YouTube Music akan otomatis ditampilkan jika lirik lain tidak tersedia. Biasanya lirik tidak sinkron.</string>
-    <string name="enable_lyricsplus">Aktifkan LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Lirik sinkron dari berbagai sumber</string>
     <string name="lyrics_provider_selection">Pilih Penyedia</string>
     <string name="lyrics_provider_selection_desc">Pilih penyedia lirik yang ingin diaktifkan</string>
     <string name="lyrics_provider_priority">Prioritas penyedia lirik</string>

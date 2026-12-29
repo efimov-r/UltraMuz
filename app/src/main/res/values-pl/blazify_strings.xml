@@ -235,8 +235,6 @@
     <string name="filter_channels">Kanały</string>
     <string name="auto_playlist">Automatyczna playlista</string>
     <string name="restore_confirm_title">Przywrócić kopię?</string>
-    <string name="enable_lyricsplus">Włącz LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Synchronizuje teksty piosenek z różnych zródeł</string>
     <string name="lyrics_provider_selection">Wybór dostawcy tekstów utworów</string>
     <string name="lyrics_provider_selection_desc">Wybierz, których dostawców tekstów utworów chcesz używać</string>
     <string name="prevent_duplicate_tracks_in_queue">Zapobiegaj duplikatom utworów w kolejce</string>

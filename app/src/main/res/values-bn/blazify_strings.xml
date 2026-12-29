@@ -66,8 +66,6 @@
     <string name="enable_better_lyrics">Better Lyrics চালু করুন</string>
     <string name="enable_paxsenix">Paxsenix চালু করুন</string>
     <string name="enable_paxsenix_desc">Paxsenix API থেকে উচ্চ-মানের সিঙ্ক্রোনাইজড লিরিক্স</string>
-    <string name="enable_lyricsplus">LyricsPlus চালু করুন</string>
-    <string name="enable_lyricsplus_desc">একাধিক উৎস থেকে সংগৃহীত সমন্বিত লিরিক্স</string>
     <string name="lyrics_provider_selection">প্রোভাইডার নির্বাচন</string>
     <string name="lyrics_provider_selection_desc">কোন কোন লিরিক্স প্রদানকারী সক্রিয় থাকবে তা বেছে নিন</string>
     <string name="slim">স্লিম</string>

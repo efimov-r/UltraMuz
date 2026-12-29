@@ -385,8 +385,6 @@
     <string name="error_episode_save">Nepodařilo se uložit epizodu</string>
     <string name="error_episode_remove">Nepodařilo se odebrat epizodu</string>
     <string name="youtube_music_lyrics_note">UPOZORNĚNÍ: Texty YouTube Music budou zobrazeny automaticky, když není dostupný jiný zdroj. Obvykle nejsou synchronizované</string>
-    <string name="enable_lyricsplus">Povolit LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Synchronizované texty z několika zdrojů</string>
     <string name="lyrics_provider_selection">Výběr poskytovatele</string>
     <string name="lyrics_provider_selection_desc">Vyberte, kteří poskytovatelé textů jsou povoleni</string>
     <string name="lyrics_provider_priority">Priorita poskytovatelů textů</string>

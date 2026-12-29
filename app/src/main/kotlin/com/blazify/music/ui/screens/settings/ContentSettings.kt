@@ -65,7 +65,6 @@ import com.blazify.music.constants.EnableBetterLyricsKey
 import com.blazify.music.constants.EnableKugouKey
 import com.blazify.music.constants.EnableLrcLibKey
 import com.blazify.music.constants.EnablePaxsenixKey
-import com.blazify.music.constants.EnableLyricsPlus
 import com.blazify.music.constants.HideExplicitKey
 import com.blazify.music.constants.OfflineHomeCachedKey
 import com.blazify.music.constants.OfflineHomeDeviceKey

@@ -334,8 +334,6 @@
     <string name="enable_lrclib_desc">Base de datos de letras sincronizadas impulsada por la comunidad</string>
     <string name="enable_kugou_desc">Obtiene las letras de KuGou, una popular plataforma de música china</string>
     <string name="youtube_music_lyrics_note">NOTA: Las letras de YouTube Music se mostrarán automáticamente cuando no haya otras letras disponibles. Las letras de YTM no suelen estar sincronizadas</string>
-    <string name="enable_lyricsplus">Activar LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Letras sincronizadas de múltiples fuentes</string>
     <string name="lyrics_provider_selection">Selección de proveedor</string>
     <string name="lyrics_provider_selection_desc">Elige qué proveedores de letras están activados</string>
     <string name="lyrics_provider_priority">Prioridad de proveedores de letras</string>

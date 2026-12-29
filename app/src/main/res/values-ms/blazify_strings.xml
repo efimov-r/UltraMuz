@@ -87,8 +87,6 @@
     <string name="enable_better_lyrics">Dayakan Better Lyrics</string>
     <string name="enable_paxsenix">Dayakan Paxsenix</string>
     <string name="enable_paxsenix_desc">Lirik segerak berkualiti tinggi daripada API Paxsenix</string>
-    <string name="enable_lyricsplus">Dayakan LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Lirik segerak daripada pelbagai sumber</string>
     <string name="lyrics_provider_selection">Pilihan penyedia</string>
     <string name="lyrics_provider_selection_desc">Pilih penyedia lirik yang didayakan</string>
     <string name="slim">Nipis</string>

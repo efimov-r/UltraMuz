@@ -105,8 +105,6 @@
     <string name="enable_better_lyrics">Better Lyrics 활성화</string>
     <string name="enable_paxsenix">Paxsenix 활성화</string>
     <string name="enable_paxsenix_desc">Paxsenix API 기반 고품질 동기화 가사</string>
-    <string name="enable_lyricsplus">LyricsPlus 활성화</string>
-    <string name="enable_lyricsplus_desc">여러 출처의 동기화 가사 불러오기</string>
     <string name="lyrics_provider_selection">가사 제공자 선택</string>
     <string name="lyrics_provider_selection_desc">사용할 가사 제공자를 선택하여 활성화</string>
     <string name="show_liked_playlist">\'좋아요\' 표시된 재생목록 표시</string>

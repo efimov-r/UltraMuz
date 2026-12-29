@@ -334,8 +334,6 @@
     <string name="enable_lrclib_desc">Base de dades de lletres sincronitzada impulsat per la comunitat</string>
     <string name="enable_kugou_desc">Pren les lletres de KuGou, una coneguda plataforma de música Xinesa</string>
     <string name="youtube_music_lyrics_note">NOTA: Les lletres provinents de YouTube Music es mostraran automàticament quan no haja cap altra lletra disponible. Les lletres de YTM no solen estar sincronitzades</string>
-    <string name="enable_lyricsplus">Habilita LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Lletra sincronitzada de diverses fonts</string>
     <string name="lyrics_provider_selection">Selecció de proveïdor</string>
     <string name="lyrics_provider_selection_desc">Tria quins proveïdors de lletres estan permesos</string>
     <string name="lyrics_provider_priority">Prioritat de proveïdors de lletres</string>

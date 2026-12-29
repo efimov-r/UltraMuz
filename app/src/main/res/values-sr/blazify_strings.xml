@@ -79,8 +79,6 @@
     <string name="enable_better_lyrics">Омогући Better Lyrics</string>
     <string name="enable_paxsenix">Омогући Paxsenix</string>
     <string name="enable_paxsenix_desc">Квалитетни синхронизовани текстови са Paxsenix API-ја</string>
-    <string name="enable_lyricsplus">Омогући LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Синхронизовани текстови из више извора</string>
     <string name="lyrics_provider_selection">Избор извора</string>
     <string name="lyrics_provider_selection_desc">Изабери који извори текстова су омогућени</string>
     <string name="slim">Танко</string>

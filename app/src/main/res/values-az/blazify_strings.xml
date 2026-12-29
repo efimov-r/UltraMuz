@@ -68,8 +68,6 @@
     <string name="enable_kugou_desc">Populyar çinli mahnı platforması, KuGou-dan liriklər götürür</string>
     <string name="youtube_music_lyrics_note">QEYD: Başqa platformalarda liriklər tapılmasa avtomatik YouTube Music-dən götürür. Adətən belə götürülmüş liriklər avtomatik sinxron olmur.</string>
     <string name="enable_better_lyrics">Better Lyrics yandır</string>
-    <string name="enable_lyricsplus">LyricsPlus yandır</string>
-    <string name="enable_lyricsplus_desc">Bir neçə mövqedən alınmış liriklər</string>
     <string name="lyrics_provider_selection">Provayder seçimi</string>
     <string name="lyrics_provider_selection_desc">Hansı lirik provayderin seçilmiş olduğunu dəyiş</string>
     <string name="slim">Incə</string>

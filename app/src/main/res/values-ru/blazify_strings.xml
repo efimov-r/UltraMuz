@@ -323,8 +323,6 @@
     <string name="enable_lrclib_desc">База синхронизированных текстов песен, поддерживаемая сообществом</string>
     <string name="enable_kugou_desc">Загружает тексты песен из KuGou, популярной китайской музыкальной платформы</string>
     <string name="youtube_music_lyrics_note">ПРИМЕЧАНИЕ: Тексты из YouTube Music будут показываться автоматически, если нет других источников. Обычно они не синхронизированы</string>
-    <string name="enable_lyricsplus">Включить LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Синхронизированные тексты из нескольких источников</string>
     <string name="lyrics_provider_selection">Выбор поставщиков</string>
     <string name="lyrics_provider_selection_desc">Выберите, какие поставщики текстов будут включены</string>
     <string name="lyrics_provider_priority">Приоритет поставщиков текстов</string>

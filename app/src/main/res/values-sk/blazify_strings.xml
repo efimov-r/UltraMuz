@@ -233,8 +233,6 @@
     <string name="youtube_music_lyrics_note">POZNÁMKA: Texty z YouTube Music sa zobrazia automaticky, keď nie je dostupný iný zdroj. Zvyčajne nie sú synchronizované</string>
     <string name="enable_paxsenix">Povoliť Paxsenix</string>
     <string name="enable_paxsenix_desc">Kvalitné synchronizované texty z rozhrania Paxsenix API</string>
-    <string name="enable_lyricsplus">Povoliť LyricsPlus</string>
-    <string name="enable_lyricsplus_desc">Synchronizované texty z viacerých zdrojov</string>
     <string name="lyrics_provider_selection">Výber poskytovateľov</string>
     <string name="lyrics_provider_selection_desc">Vyberte, ktorí poskytovatelia textov sú povolení</string>
     <string name="slider_style_capsule">Kapsula</string>

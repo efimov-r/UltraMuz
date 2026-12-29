@@ -359,8 +359,6 @@
     <string name="speed">Bilis ng Pagtugtog</string>
     <string name="varispeed">Paganahin ang varispeed</string>
     <string name="varispeed_description">Iugnay ang tono sa bilis ng pagtugtog, para sa epektong parang bumibilis at bumabagal na tape</string>
-    <string name="audio_track_playback_params">Gumamit ng hardware audio processing</string>
-    <string name="audio_track_playback_params_description">Gamitin ang AudioTrack ng Android para sa pagbabago ng bilis/tono sa halip na software processing. Mas maaasahan sa matinding tono</string>
     <string name="integrations">Mga integration</string>
     <string name="username">Username</string>
     <string name="password">Password</string>

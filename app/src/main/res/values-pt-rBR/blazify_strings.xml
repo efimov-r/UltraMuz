@@ -559,8 +559,6 @@
     <string name="and">e</string>
     <string name="auto_radio_queue">Fila do rádio automática</string>
     <string name="auto_radio_queue_desc">Automaticamente cria uma fila do rádio quando reproduz uma música da pesquisa ou menu</string>
-    <string name="audio_track_playback_params">Usar processamento de áudio por hardware</string>
-    <string name="audio_track_playback_params_description">Utilize o AudioTrack do Android para mudanças de velocidade/tom em vez do processamento por software. Mais confiável para valores de tom extremos</string>
     <string name="seek_amount">Tamanho do salto</string>
     <string name="seek_amount_description">Quanto um toque duplo na capa, ou um giro do disco, avança: %1$d segundos</string>
     <string name="seek_amount_seconds">%1$d segundos</string>

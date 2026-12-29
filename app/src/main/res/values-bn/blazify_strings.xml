@@ -665,8 +665,6 @@
     <string name="update_open_downloads">Downloads খুলুন</string>
     <string name="update_no_download">এই রিলিজের সাথে ডাউনলোড করার মতো কোনো বিল্ড নেই।</string>
     <string name="update_up_to_date">আপনি সর্বশেষ ভার্সনে আছেন</string>
-    <string name="audio_track_playback_params">হার্ডওয়্যার অডিও প্রসেসিং ব্যবহার করুন</string>
-    <string name="audio_track_playback_params_description">স্পিড/পিচ পরিবর্তনের জন্য সফটওয়্যার প্রসেসিংয়ের বদলে Android-এর AudioTrack ব্যবহার করুন। খুব বেশি পিচ মানের ক্ষেত্রে বেশি নির্ভরযোগ্য</string>
     <string name="lastfm_own_key">আপনার Last.fm API কী</string>
     <string name="lastfm_own_key_set">যোগ করা হয়েছে</string>
     <string name="lastfm_own_key_missing">লগ ইন করার আগে প্রয়োজন</string>

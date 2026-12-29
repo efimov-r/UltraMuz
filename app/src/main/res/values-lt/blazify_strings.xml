@@ -460,8 +460,6 @@
     <string name="speed">Atkūrimo greitis</string>
     <string name="varispeed">Įjungti varispeed</string>
     <string name="varispeed_description">Susieti tonų aukštį su atkūrimo greičiu, kad greitėjimas ir lėtėjimas skambėtų kaip juostoje</string>
-    <string name="audio_track_playback_params">Naudoti aparatinį garso apdorojimą</string>
-    <string name="audio_track_playback_params_description">Greičio ir tono keitimui naudoti Android AudioTrack vietoj programinio apdorojimo. Patikimiau esant kraštutinėms tono reikšmėms</string>
     <string name="lastfm_own_key">Jūsų Last.fm API raktas</string>
     <string name="lastfm_own_key_set">Pridėtas</string>
     <string name="lastfm_own_key_missing">Reikalingas prieš prisijungiant</string>

@@ -548,8 +548,6 @@
     <string name="show_most_stats_playlists_desc">Statisztikákon alapuló Legtöbb lejátszási lista létrehozása és megjelenítése a Statisztikák és a Könyvtár menüpontban</string>
     <string name="auto_radio_queue">Automatikus rádió várólistája</string>
     <string name="auto_radio_queue_desc">Automatikusan rádió várolista létrehozása, amikor egy dalt a keresésből vagy a főmenüből játszol le</string>
-    <string name="audio_track_playback_params">Hardveres hangfeldolgozás használata</string>
-    <string name="audio_track_playback_params_description">Használja az Android AudioTrack funkcióját a sebesség/hangmagasság-változásokhoz a szoftveres feldolgozás helyett. Megbízhatóbb extrém hangmagasság-értékek esetén.</string>
     <string name="pin">Kitűz</string>
     <string name="unpin">Kitűzés feloldása</string>
     <string name="loudness_level">Hangossági szint</string>

@@ -223,4 +223,11 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 - Не возвращать ключи `Crossfade*` в `PreferenceKeys.kt`, строки `crossfade*` и `audio_offload_disabled_by_crossfade`, plurals `seconds`, иконку `linear_scale.xml`; в `hint_player` нет слова «кроссфейд».
 - После слияния искать `crossfad` по `app/src` без учёта регистра: остаться должны картинки и анимация (`App.kt`, `MainActivity.kt`, `HomeScreen.kt`, `LookAndFeelScreen.kt`), музыка итогов года (`WrappedAudioService.kt`) и `baseline-prof.txt`.
 
+«Аппаратная обработка аудио» и пересоздание плеера на ходу удалены 2026-12-30 ([decisions.md](decisions.md)):
+
+- В `MusicService.kt` не возвращать блок с `isFirstAudioTrackParamsEmit` и `newPlayer`, вызов `setEnableAudioTrackPlaybackParams()` и `prefs == null` в `createExoPlayer()`: плеер создаётся один раз. `playerNormalizationProcessors`, `playerSilenceProcessors` и `playerEqProcessors` автора — это наши `normalizationProcessor`, `silenceProcessor` и `eqProcessor`: `….values.forEach { it… }` в его правках заменить на прямое обращение.
+- Цепочку обработки звука собирает `songAudioProcessorChain()` в `OneEndOfStreamAudioProcessor.kt`. Правки автора в списке обработчиков переносить туда или в её вызов, а `SonicAudioProcessor` без обёртки не ставить: плеер зависнет при снижении тона ([gotchas.md](gotchas.md)).
+- Не возвращать `AudioTrackPlaybackParamsKey` и строки `audio_track_playback_params*`.
+- После слияния искать `AudioTrackPlaybackParams` по `app/src` без учёта регистра: остаться должны параметр `enableAudioTrackPlaybackParams` у `buildAudioSink()` (`MusicService.kt`, `WrappedAudioService.kt`) и `baseline-prof.txt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

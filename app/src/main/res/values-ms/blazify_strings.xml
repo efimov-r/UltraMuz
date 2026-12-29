@@ -362,8 +362,6 @@
     <string name="speed">Kelajuan Main Balik</string>
     <string name="varispeed">Dayakan varispeed</string>
     <string name="varispeed_description">Kaitkan nada dengan kelajuan main balik, menghasilkan kesan laju dan perlahan seperti pita</string>
-    <string name="audio_track_playback_params">Gunakan pemprosesan audio perkakasan</string>
-    <string name="audio_track_playback_params_description">Gunakan AudioTrack Android untuk perubahan kelajuan/nada dan bukan pemprosesan perisian. Lebih boleh dipercayai untuk nilai nada yang ekstrem</string>
     <string name="integrations">Integrasi</string>
     <string name="username">Nama pengguna</string>
     <string name="password">Kata laluan</string>

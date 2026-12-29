@@ -562,8 +562,6 @@
     <string name="speed">מהירות ניגון</string>
     <string name="varispeed">הפעל Varispeed</string>
     <string name="varispeed_description">קשר את גובה הצליל למהירות הניגון, ליצירת האצה והאטה בסגנון קלטת</string>
-    <string name="audio_track_playback_params">השתמש בעיבוד שמע בחומרה</string>
-    <string name="audio_track_playback_params_description">השתמש ב-AudioTrack של Android לשינויי מהירות וגובה צליל במקום עיבוד בתוכנה. אמין יותר בערכי גובה קיצוניים</string>
     <string name="enable_scrobbling">הפעל סקרובלינג</string>
     <string name="lastfm_own_key">מפתח ה-API שלך ב-Last.fm</string>
     <string name="lastfm_own_key_set">נוסף</string>

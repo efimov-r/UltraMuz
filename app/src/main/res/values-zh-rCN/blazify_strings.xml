@@ -551,8 +551,6 @@
     <string name="and">和</string>
     <string name="auto_radio_queue">自动创建电台待播列表</string>
     <string name="auto_radio_queue_desc">从搜索或首页播放歌曲时自动创建电台待播列表</string>
-    <string name="audio_track_playback_params">使用硬件音频处理</string>
-    <string name="audio_track_playback_params_description">使用 Android 的 AudioTrack 进行速度/音高调整，而非软件处理。对极端音高值更可靠</string>
     <string name="restore_database_incompatible">无法恢复备份：数据库版本不兼容。您的当前数据已保留。</string>
     <string name="stream_client">流媒体客户端</string>
     <string name="format_player_hash">播放器哈希</string>

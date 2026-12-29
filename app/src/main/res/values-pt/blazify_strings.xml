@@ -460,8 +460,6 @@
     <string name="update_up_to_date">Tem a versão mais recente</string>
     <string name="varispeed">Ativar varispeed</string>
     <string name="varispeed_description">Liga o tom à velocidade de reprodução, criando efeitos de aceleração e abrandamento ao estilo de fita</string>
-    <string name="audio_track_playback_params">Usar processamento de áudio por hardware</string>
-    <string name="audio_track_playback_params_description">Usa o AudioTrack do Android para alterar velocidade e tom em vez do processamento por software. Mais fiável para valores de tom extremos</string>
     <string name="lastfm_own_key">A sua chave de API do Last.fm</string>
     <string name="lastfm_own_key_set">Adicionada</string>
     <string name="lastfm_own_key_missing">Necessária antes de iniciar sessão</string>

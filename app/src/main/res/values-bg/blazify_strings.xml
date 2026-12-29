@@ -265,8 +265,6 @@
     <string name="speed">Скорост на произвеждане</string>
     <string name="varispeed">Свързване на височината на тона със скоростта</string>
     <string name="varispeed_description">Свързва височината на тона със скоростта на възпроизвеждане, създавайки ефект на забързване и забавяня за подобен ефект като при касетофон</string>
-    <string name="audio_track_playback_params">Използване на хардуерна аудио обработка</string>
-    <string name="audio_track_playback_params_description">Използване на Android AudioTrack за промяна на скоростта и височината на тона вместо софтуерна обработка. По-надеждно при екстремни стойности на височината</string>
     <string name="start_radio_desc">Стартирай радио базирано на това</string>
     <string name="play_next_desc">Пусни следващата песен в опашката</string>
     <string name="add_to_queue_desc">Добави в края на опашката</string>

@@ -354,8 +354,6 @@
     <string name="speed">പ്ലേബാക്ക് വേഗത</string>
     <string name="varispeed">വേരിസ്പീഡ് ഓണാക്കുക</string>
     <string name="varispeed_description">പിച്ച് പ്ലേബാക്ക് വേഗതയുമായി ബന്ധിപ്പിക്കുക, ടേപ്പ് പോലെ വേഗം കൂട്ടുകയും കുറയ്ക്കുകയും ചെയ്യുന്ന ഇഫക്റ്റ് ലഭിക്കും</string>
-    <string name="audio_track_playback_params">ഹാർഡ്‌വെയർ ഓഡിയോ പ്രോസസ്സിംഗ് ഉപയോഗിക്കുക</string>
-    <string name="audio_track_playback_params_description">വേഗത/പിച്ച് മാറ്റങ്ങൾക്ക് സോഫ്റ്റ്‌വെയർ പ്രോസസ്സിംഗിന് പകരം Android-ന്റെ AudioTrack ഉപയോഗിക്കുക. വളരെ ഉയർന്നതോ താഴ്ന്നതോ ആയ പിച്ചിന് കൂടുതൽ വിശ്വസനീയം</string>
     <string name="integrations">ഇന്റഗ്രേഷനുകൾ</string>
     <string name="username">ഉപയോക്തൃനാമം</string>
     <string name="password">പാസ്‌വേഡ്</string>

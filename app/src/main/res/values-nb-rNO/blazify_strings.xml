@@ -363,8 +363,6 @@
     <string name="speed">Avspillingshastighet</string>
     <string name="varispeed">Slå på varispeed</string>
     <string name="varispeed_description">Knytt tonehøyden til avspillingshastigheten, slik at du får kassettlignende effekter når farten økes eller senkes</string>
-    <string name="audio_track_playback_params">Bruk maskinvarebasert lydbehandling</string>
-    <string name="audio_track_playback_params_description">Bruk AudioTrack i Android til endringer i hastighet og tonehøyde i stedet for programvarebehandling. Mer pålitelig ved ekstreme tonehøyder</string>
     <string name="integrations">Integrasjoner</string>
     <string name="username">Brukernavn</string>
     <string name="password">Passord</string>

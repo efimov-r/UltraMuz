@@ -559,8 +559,6 @@
     <string name="and">y</string>
     <string name="auto_radio_queue">Cola de la radio del coche</string>
     <string name="auto_radio_queue_desc">Crear automáticamente una cola de radio al reproducir una canción desde la búsqueda o el inicio</string>
-    <string name="audio_track_playback_params">Usar procesamiento de audio por hardware</string>
-    <string name="audio_track_playback_params_description">Usar AudioTrack de Android para los cambios de velocidad/tono en lugar del procesamiento por software. Más fiable para valores de tono extremos</string>
     <string name="restore_database_incompatible">No se puede restaurar la copia de seguridad: la versión de la base de datos es incompatible. Tus datos actuales se han conservado.</string>
     <string name="stream_client">Cliente de streaming</string>
     <string name="format_player_hash">Hash del reproductor</string>

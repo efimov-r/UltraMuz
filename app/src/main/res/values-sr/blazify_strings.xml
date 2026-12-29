@@ -354,8 +354,6 @@
     <string name="speed">Брзина репродукције</string>
     <string name="varispeed">Омогући varispeed</string>
     <string name="varispeed_description">Повежи висину тона са брзином репродукције, за ефекат убрзавања и успоравања као код траке</string>
-    <string name="audio_track_playback_params">Користи хардверску обраду звука</string>
-    <string name="audio_track_playback_params_description">Користи Android AudioTrack за промене брзине и висине тона уместо софтверске обраде. Поузданије за екстремне вредности висине тона</string>
     <string name="integrations">Интеграције</string>
     <string name="username">Корисничко име</string>
     <string name="password">Лозинка</string>

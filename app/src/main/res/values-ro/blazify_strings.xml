@@ -559,8 +559,6 @@
     <string name="and">și</string>
     <string name="auto_radio_queue">Coadă radio automată</string>
     <string name="auto_radio_queue_desc">Creează automat o coadă radio atunci când redai o melodie din secțiunea Caută sau Acasă</string>
-    <string name="audio_track_playback_params">Folosește procesare audio hardware</string>
-    <string name="audio_track_playback_params_description">Folosește AudioTrack din Android pentru modificarea vitezei/înălțimii în loc de procesarea software. Mai fiabil pentru valorile extreme ale înălțimii</string>
     <string name="restore_database_incompatible">Nu se poate restaura backupul: versiunea bazei de date este incompatibilă. Datele tale curente au fost păstrate.</string>
     <string name="stream_client">Client pentru flux</string>
     <string name="format_player_hash">Hash-ul player-ului</string>

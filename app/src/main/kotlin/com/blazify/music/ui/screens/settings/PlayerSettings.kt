@@ -47,7 +47,6 @@ import com.blazify.music.R
 import com.blazify.music.constants.AudioNormalizationKey
 import com.blazify.music.constants.AudioOffload
 import com.blazify.music.constants.IgnoreAudioFocusKey
-import com.blazify.music.constants.AudioTrackPlaybackParamsKey
 import com.blazify.music.constants.AutoDownloadOnLikeKey
 import com.blazify.music.constants.DownloadOnWifiOnlyKey
 import com.blazify.music.constants.AutoLoadMoreKey
@@ -158,11 +157,6 @@ fun PlayerSettings(
     val (ignoreAudioFocus, onIgnoreAudioFocusChange) = rememberPreference(
         key = IgnoreAudioFocusKey,
         defaultValue = false
-    )
-
-    val (audioTrackPlaybackParams, onAudioTrackPlaybackParamsChange) = rememberPreference(
-        key = AudioTrackPlaybackParamsKey,
-        defaultValue = true
     )
 
     val (varispeed, onVarispeedChange) = rememberPreference(
@@ -484,29 +478,6 @@ fun PlayerSettings(
                         )
                     },
                     onClick = { onVarispeedChange(!varispeed) }
-                ))
-                add(Material3SettingsItem(
-                    icon = painterResource(R.drawable.speed),
-                    title = { Text(stringResource(R.string.audio_track_playback_params)) },
-                    description = {
-                        Text(stringResource(R.string.audio_track_playback_params_description))
-                    },
-                    trailingContent = {
-                        Switch(
-                            checked = audioTrackPlaybackParams,
-                            onCheckedChange = onAudioTrackPlaybackParamsChange,
-                            thumbContent = {
-                                Icon(
-                                    painter = painterResource(
-                                        id = if (audioTrackPlaybackParams) R.drawable.check else R.drawable.close
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(SwitchDefaults.IconSize)
-                                )
-                            }
-                        )
-                    },
-                    onClick = { onAudioTrackPlaybackParamsChange(!audioTrackPlaybackParams) }
                 ))
                 add(Material3SettingsItem(
                     icon = painterResource(R.drawable.fast_forward),

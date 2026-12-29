@@ -549,8 +549,6 @@
     <string name="pin">Ghim</string>
     <string name="unpin">Bỏ ghim</string>
     <string name="auto_radio_queue_desc">Tự động tạo danh sách phát radio khi phát bài hát từ tìm kiếm hoặc từ trang chủ</string>
-    <string name="audio_track_playback_params">Xử lý âm thanh bằng phần cứng</string>
-    <string name="audio_track_playback_params_description">Sử dụng AudioTrack của Android để thay đổi tốc độ/cao độ thay vì xử lý bằng phần mềm. Hoạt động ổn định hơn khi điều chỉnh cao độ ở mức cực hạn</string>
     <string name="auto_radio_queue">Tự động thêm vào hàng chờ</string>
     <string name="and">và</string>
     <string name="restore_database_incompatible">Không thể khôi phục bản sao lưu: phiên bản cơ sở dữ liệu không tương thích. Dữ liệu hiện tại của bạn đã được giữ nguyên.</string>

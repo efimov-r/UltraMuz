@@ -563,8 +563,6 @@
     <string name="and">и</string>
     <string name="auto_radio_queue">Автоочередь радио</string>
     <string name="auto_radio_queue_desc">Автоматически создавать очередь радио при воспроизведении трека из поиска или с главного экрана</string>
-    <string name="audio_track_playback_params">Использовать аппаратную обработку аудио</string>
-    <string name="audio_track_playback_params_description">Использовать Android AudioTrack для изменения скорости/тона вместо программной обработки. Более надёжно при экстремальных значениях тона</string>
     <string name="restore_database_incompatible">Не удалось восстановить резервную копию: несовместимая версия базы данных. Ваши текущие данные сохранены.</string>
     <string name="stream_client">Клиент потока</string>
     <string name="format_player_hash">Хеш плеера</string>

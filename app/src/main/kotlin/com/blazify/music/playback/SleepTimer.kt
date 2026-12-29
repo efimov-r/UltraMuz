@@ -22,7 +22,7 @@ import kotlin.time.Duration.Companion.minutes
 
 class SleepTimer(
     private val scope: CoroutineScope,
-    var player: Player,
+    private val player: Player,
     private val onVolumeMultiplierChanged: (Float) -> Unit = {},
 ) : Player.Listener {
     private companion object {

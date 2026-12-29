@@ -554,8 +554,6 @@
     <string name="mixes">Mixe</string>
     <string name="and">und</string>
     <string name="auto_radio_queue_desc">Beim Abspielen eines Titels aus der Suche oder der Startseite automatisch eine Radio-Warteschlange erstellen</string>
-    <string name="audio_track_playback_params">Hardware-Audioverarbeitung verwenden</string>
-    <string name="audio_track_playback_params_description">Verwenden Sie für Geschwindigkeits- und Tonhöhenänderungen die Android-Funktion „AudioTrack“ anstelle einer softwarebasierten Verarbeitung. Dies ist bei extremen Tonhöhenwerten zuverlässiger.</string>
     <string name="auto_radio_queue">Automatisch Radio-Warteschlange</string>
     <string name="restore_database_incompatible">Die Sicherung kann nicht wiederhergestellt werden: Die Datenbankversion ist nicht kompatibel. Ihre aktuellen Daten wurden beibehalten.</string>
     <string name="stream_client">Streaming-Client</string>

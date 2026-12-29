@@ -559,8 +559,6 @@
     <string name="and">et</string>
     <string name="auto_radio_queue_desc">Créer automatiquement une file d\'attente radio lors de la lecture d\'un morceau issu de la recherche ou de la page d\'accueil</string>
     <string name="auto_radio_queue">File d\'attente radio automatique</string>
-    <string name="audio_track_playback_params">Utiliser le traitement audio matériel</string>
-    <string name="audio_track_playback_params_description">Utilisez la fonction AudioTrack d\'Android pour modifier la vitesse ou la hauteur tonale, plutôt que de recourir à un traitement logiciel. Cette méthode est plus fiable pour les valeurs de hauteur tonale extrêmes</string>
     <string name="restore_database_incompatible">Impossible de restaurer la sauvegarde : version de la base de données incompatible. Vos données actuelles ont été conservées.</string>
     <string name="stream_client">Client de streaming</string>
     <string name="format_player_hash">Hachage du lecteur</string>

@@ -459,8 +459,6 @@
     <string name="speed">Ταχύτητα αναπαραγωγής</string>
     <string name="varispeed">Ενεργοποίηση varispeed</string>
     <string name="varispeed_description">Σύνδεση του τόνου με την ταχύτητα αναπαραγωγής, για εφέ επιτάχυνσης και επιβράδυνσης σαν κασέτα</string>
-    <string name="audio_track_playback_params">Χρήση επεξεργασίας ήχου υλικού</string>
-    <string name="audio_track_playback_params_description">Χρήση του AudioTrack του Android για αλλαγές ταχύτητας/τόνου αντί για επεξεργασία λογισμικού. Πιο αξιόπιστο για ακραίες τιμές τόνου</string>
     <string name="lastfm_own_key">Το κλειδί σας Last.fm API</string>
     <string name="lastfm_own_key_set">Προστέθηκε</string>
     <string name="lastfm_own_key_missing">Απαιτείται πριν από τη σύνδεση</string>

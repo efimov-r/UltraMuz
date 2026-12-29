@@ -363,8 +363,6 @@
     <string name="speed">سرعت پخش</string>
     <string name="varispeed">فعال کردن Varispeed</string>
     <string name="varispeed_description">گام صدا به سرعت پخش وابسته می‌شود و جلوه تند و کند شدن مثل نوار کاست ایجاد می‌کند</string>
-    <string name="audio_track_playback_params">استفاده از پردازش سخت‌افزاری صدا</string>
-    <string name="audio_track_playback_params_description">به‌جای پردازش نرم‌افزاری، از AudioTrack اندروید برای تغییر سرعت و گام استفاده می‌کند. برای مقادیر گام خیلی زیاد یا کم مطمئن‌تر است</string>
     <string name="integrations">یکپارچه‌سازی‌ها</string>
     <string name="username">نام کاربری</string>
     <string name="password">رمز عبور</string>

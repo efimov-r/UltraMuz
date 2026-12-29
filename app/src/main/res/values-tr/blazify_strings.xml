@@ -555,8 +555,6 @@
     <string name="and">ve</string>
     <string name="auto_radio_queue">otomatik radyo sırası</string>
     <string name="auto_radio_queue_desc">aramadan veya ana ekrandan şarkı başlatıldığında otomatik olarak şarkı sırası oluştur</string>
-    <string name="audio_track_playback_params">Donanım ses işlemeyi kullan</string>
-    <string name="audio_track_playback_params_description">Yazılımsal işleme yerine hız/perde (speed/pitch) değişiklikleri için Android\'in AudioTrack altyapısını kullanır. Aşırı perde değerlerinde daha güvenilirdir</string>
     <string name="restore_database_incompatible">Yedek geri yüklenemiyor: veritabanı sürümü uyumsuz. Mevcut verileriniz korundu.</string>
     <string name="stream_client">Akış istemcisi</string>
     <string name="format_player_hash">Oynatıcı hash\'i</string>

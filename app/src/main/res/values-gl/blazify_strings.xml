@@ -457,8 +457,6 @@
     <string name="check_for_updates">Procurar actualizacións automaticamente</string>
     <string name="update_notifications">Activar notificacións de actualización</string>
     <string name="varispeed_description">Vincular o ton á velocidade de reprodución, creando un efecto de aceleración e desaceleración ao estilo dun casete</string>
-    <string name="audio_track_playback_params">Usar procesamento de audio por soporte físico</string>
-    <string name="audio_track_playback_params_description">Usar o AudioTrack de Android para os cambios de velocidade/ton en lugar do procesamento por soporte lóxico. Máis fiable para valores extremos de ton</string>
     <string name="integrations">Integracións</string>
     <string name="username">Nome de usuario</string>
     <string name="mute">Silenciar</string>

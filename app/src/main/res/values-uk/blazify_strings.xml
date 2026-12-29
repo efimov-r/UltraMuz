@@ -535,8 +535,6 @@
     <string name="update_up_to_date">У вас найновіша версія</string>
     <string name="varispeed">Увімкнути варіошвидкість</string>
     <string name="varispeed_description">Пов’язати висоту тону зі швидкістю відтворення, як на магнітній стрічці</string>
-    <string name="audio_track_playback_params">Апаратна обробка звуку</string>
-    <string name="audio_track_playback_params_description">Використовувати AudioTrack з Android для зміни швидкості й тону замість програмної обробки. Надійніше для крайніх значень тону</string>
     <string name="lastfm_own_key">Ваш API-ключ Last.fm</string>
     <string name="lastfm_own_key_set">Додано</string>
     <string name="lastfm_own_key_missing">Потрібен перед входом</string>

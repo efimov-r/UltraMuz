@@ -551,8 +551,6 @@
     <string name="and">และ</string>
     <string name="auto_radio_queue">คิววิทยุอัตโนมัติ</string>
     <string name="auto_radio_queue_desc">สร้างคิววิทยุอัตโนมัติเมื่อเล่นเพลงจากหน้าค้นหาหรือหน้าแรก</string>
-    <string name="audio_track_playback_params">ใช้การประมวลผลเสียงด้วยฮาร์ดแวร์</string>
-    <string name="audio_track_playback_params_description">ใช้ AudioTrack ของ Android สำหรับการปรับความเร็ว/ระดับเสียง (Pitch) แทนการประมวลผลด้วยซอฟต์แวร์ ให้ความเสถียรมากกว่าสำหรับการปรับ Pitch ในระดับที่สูงหรือต่ำมาก</string>
     <string name="restore_database_incompatible">ไม่สามารถกู้คืนข้อมูลสำรองได้: เวอร์ชันฐานข้อมูลไม่เข้ากัน ข้อมูลปัจจุบันของคุณยังคงถูกเก็บรักษาไว้</string>
     <string name="stream_client">สตรีมไคลเอ็นต์</string>
     <string name="format_player_hash">แฮชของเพลเยอร์</string>

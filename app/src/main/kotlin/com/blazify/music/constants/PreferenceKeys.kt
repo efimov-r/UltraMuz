@@ -132,7 +132,6 @@ val PodcastSpeedsKey = stringPreferencesKey("podcastSpeeds")
 
 val AudioOffload = booleanPreferencesKey("enableOffload")
 val IgnoreAudioFocusKey = booleanPreferencesKey("ignoreAudioFocus")
-val AudioTrackPlaybackParamsKey = booleanPreferencesKey("audioTrackPlaybackParams")
 
 val VarispeedKey = booleanPreferencesKey("varispeed")
 

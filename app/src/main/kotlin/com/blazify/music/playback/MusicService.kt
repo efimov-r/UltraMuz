@@ -60,7 +60,6 @@ import androidx.media3.common.Player.REPEAT_MODE_OFF
 import androidx.media3.common.Player.REPEAT_MODE_ONE
 import androidx.media3.common.Player.STATE_IDLE
 import androidx.media3.common.Timeline
-import androidx.media3.common.audio.SonicAudioProcessor
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DataSource
 import androidx.media3.datasource.DefaultDataSource
@@ -83,7 +82,6 @@ import androidx.media3.exoplayer.audio.DefaultAudioSink
 import androidx.media3.exoplayer.audio.AudioRendererEventListener
 import androidx.media3.exoplayer.audio.AudioSink
 import androidx.media3.exoplayer.audio.MediaCodecAudioRenderer
-import androidx.media3.exoplayer.audio.SilenceSkippingAudioProcessor
 import androidx.media3.exoplayer.mediacodec.MediaCodecSelector
 import androidx.media3.exoplayer.drm.DrmSessionManagerProvider
 import androidx.media3.exoplayer.hls.HlsMediaSource
@@ -113,7 +111,6 @@ import com.blazify.music.R
 import com.blazify.music.constants.AndroidAutoTargetPlaylistKey
 import com.blazify.music.constants.AudioNormalizationKey
 import com.blazify.music.constants.AudioOffload
-import com.blazify.music.constants.AudioTrackPlaybackParamsKey
 import com.blazify.music.constants.AutoDownloadOnLikeKey
 import com.blazify.music.constants.AutoLoadMoreKey
 import com.blazify.music.constants.AutoSkipNextOnErrorKey
@@ -191,6 +188,7 @@ import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.playback.alarm.MusicAlarmScheduler
 import com.blazify.music.playback.alarm.MusicAlarmStore
 import com.blazify.music.playback.audio.SilenceDetectorAudioProcessor
+import com.blazify.music.playback.audio.songAudioProcessorChain
 import com.blazify.music.playback.queues.EmptyQueue
 import com.blazify.music.playback.queues.ListQueue
 import com.blazify.music.playback.queues.Queue
@@ -427,13 +425,13 @@ class MusicService :
     private val _playerFlow = MutableStateFlow<ExoPlayer?>(null)
     val playerFlow = _playerFlow.asStateFlow()
 
-    private val playerSilenceProcessors = HashMap<Player, SilenceDetectorAudioProcessor>()
+    private val silenceProcessor = SilenceDetectorAudioProcessor { handleLongSilenceDetected() }
 
     private val instantSilenceSkipEnabled = MutableStateFlow(false)
 
     private var isAudioEffectSessionOpened = false
     private var openedAudioEffectSessionId: Int = C.AUDIO_SESSION_ID_UNSET
-    private val playerNormalizationProcessors = HashMap<Player, VolumeNormalizationAudioProcessor>()
+    private val normalizationProcessor = VolumeNormalizationAudioProcessor()
 
     private var loudnessSetupJob: Job? = null
     private var loudnessSetupGeneration: Long = 0L
@@ -447,8 +445,8 @@ class MusicService :
     private var cachedNormalizationGainMb: Int? = null
     private var cachedNormalizationEnabled: Boolean = false
 
-    // Each player's equalizer step, so the equalizer stops tuning (and holding) a player once it is gone.
-    private val playerEqProcessors = HashMap<Player, CustomEqualizerAudioProcessor>()
+    // The player's equalizer step, so the equalizer stops tuning (and holding) it once the player is gone.
+    private val eqProcessor = CustomEqualizerAudioProcessor()
 
     @Volatile
     private var latestMediaNotification: Notification? = null
@@ -1011,14 +1009,9 @@ class MusicService :
                 val enableInstant = skipSilence && instantSkip
                 instantSilenceSkipEnabled.value = enableInstant
 
-                playerSilenceProcessors.values.forEach { processor ->
-                    processor.instantModeEnabled = enableInstant
-                    if (!enableInstant) {
-                        processor.resetTracking()
-                    }
-                }
-
+                silenceProcessor.instantModeEnabled = enableInstant
                 if (!enableInstant) {
+                    silenceProcessor.resetTracking()
                     silenceSkipJob?.cancel()
                 }
             }
@@ -1058,65 +1051,6 @@ class MusicService :
         }.distinctUntilChanged()
             .collectLatest(scope) { useOffload ->
                 player.setOffloadEnabled(useOffload)
-            }
-
-        var isFirstAudioTrackParamsEmit = true
-        dataStore.data
-            .map { it[AudioTrackPlaybackParamsKey] ?: true }
-            .distinctUntilChanged()
-            .collectLatest(scope) { useAudioTrackParams ->
-                if (isFirstAudioTrackParamsEmit) {
-                    isFirstAudioTrackParamsEmit = false
-                    return@collectLatest
-                }
-
-                Timber.tag("MusicService").i("AudioTrackPlaybackParams changed to: $useAudioTrackParams")
-
-                val currentIndex = player.currentMediaItemIndex
-                val currentPosition = player.currentPosition
-                val playWhenReady = player.playWhenReady
-                val repeatMode = player.repeatMode
-                val shuffleModeEnabled = player.shuffleModeEnabled
-                val playbackParameters = player.playbackParameters
-                val volume = player.volume
-                // The order shuffle chose, so the rebuilt player plays the rest of it rather than a new one.
-                val shuffleOrder = player.shuffleOrder
-                val mediaItems = List(player.mediaItemCount) { index ->
-                    player.getMediaItemAt(index)
-                }
-
-                player.removeListener(this)
-                sleepTimer?.let { player.removeListener(it) }
-                playerNormalizationProcessors.remove(player)
-                playerSilenceProcessors.remove(player)
-                playerEqProcessors.remove(player)?.let { equalizerService.removeAudioProcessor(it) }
-                player.release()
-
-                val newPlayer = createExoPlayer()
-                newPlayer.addListener(this@MusicService)
-                sleepTimer?.let { newPlayer.addListener(it) }
-
-                sleepTimer?.player = newPlayer
-
-                try {
-                    mediaSession?.let { (it as MediaSession).player = newPlayer }
-                } catch (e: Exception) {
-                    Timber.tag(TAG).e(e, "Failed to swap player in MediaSession")
-                }
-
-                newPlayer.setMediaItems(mediaItems, currentIndex, currentPosition)
-                newPlayer.repeatMode = repeatMode
-                newPlayer.shuffleModeEnabled = shuffleModeEnabled
-                newPlayer.setShuffleOrder(shuffleOrder)
-                newPlayer.playbackParameters = playbackParameters
-                newPlayer.volume = volume
-                newPlayer.playWhenReady = playWhenReady
-                newPlayer.prepare()
-
-                player = newPlayer
-                _playerFlow.value = newPlayer
-
-                Timber.tag("MusicService").i("Player recreated with AudioTrackPlaybackParams: $useAudioTrackParams")
             }
 
         // Watch the clock against whatever SponsorBlock marked, so a talking intro or a set of
@@ -1367,36 +1301,18 @@ class MusicService :
         }
     }
 
-    private fun createExoPlayer(prefs: Preferences? = null): ExoPlayer {
-        val normalizationProcessor = VolumeNormalizationAudioProcessor().also {
-            it.enabled = cachedNormalizationEnabled
-            cachedNormalizationGainMb?.let { gain -> it.setTargetGain(gain) }
-        }
-        val eqProcessor = CustomEqualizerAudioProcessor()
+    /** The one player of the service, made as it starts and released with it. */
+    private fun createExoPlayer(prefs: Preferences): ExoPlayer {
         equalizerService.addAudioProcessor(eqProcessor)
 
-        val silenceProcessor = SilenceDetectorAudioProcessor { handleLongSilenceDetected() }
-
-        // Set initial state — use pre-read prefs when available, otherwise fall back to DataStore
-        val useAudioTrackPlaybackParams = if (prefs != null) {
-            val skipSilence = prefs[SkipSilenceKey] ?: false
-            val instantSkip = prefs[SkipSilenceInstantKey] ?: false
-            silenceProcessor.instantModeEnabled = skipSilence && instantSkip
-            prefs[AudioTrackPlaybackParamsKey] ?: true
-        } else {
-            runBlocking {
-                val skipSilence = dataStore.get(SkipSilenceKey, false)
-                val instantSkip = dataStore.get(SkipSilenceInstantKey, false)
-                silenceProcessor.instantModeEnabled = skipSilence && instantSkip
-                dataStore.get(AudioTrackPlaybackParamsKey, true)
-            }
-        }
+        val skipSilence = prefs[SkipSilenceKey] ?: false
+        silenceProcessor.instantModeEnabled = skipSilence && (prefs[SkipSilenceInstantKey] ?: false)
 
         val player =
             ExoPlayer
                 .Builder(this)
                 .setMediaSourceFactory(createMediaSourceFactory())
-                .setRenderersFactory(createRenderersFactory(normalizationProcessor, eqProcessor, silenceProcessor, useAudioTrackPlaybackParams))
+                .setRenderersFactory(createRenderersFactory())
                 .setLoadControl(
                     // Minutes of the song are fetched ahead on a connection that costs nothing, so
                     // a lift, a tunnel or a bad room passes without the music stopping; on mobile
@@ -1423,28 +1339,13 @@ class MusicService :
         player.trackSelectionParameters =
             player.trackSelectionParameters.buildUpon().setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, true).build()
 
-        playerNormalizationProcessors[player] = normalizationProcessor
-        playerSilenceProcessors[player] = silenceProcessor
-        playerEqProcessors[player] = eqProcessor
-
         val inCallMode =
             audioModeFlow.value == AudioManager.MODE_IN_COMMUNICATION ||
                 audioModeFlow.value == AudioManager.MODE_IN_CALL
-        if (prefs != null) {
-            val offload = prefs[AudioOffload] ?: false
-            val ignoreFocus = prefs[IgnoreAudioFocusKey] ?: false
-            player.setOffloadEnabled(if (ignoreFocus || inCallMode) false else offload)
-            player.skipSilenceEnabled = prefs[SkipSilenceKey] ?: false
-        } else {
-            player.apply {
-                runBlocking {
-                    val offload = dataStore.get(AudioOffload, false)
-                    val ignoreFocus = dataStore.get(IgnoreAudioFocusKey, false)
-                    setOffloadEnabled(if (ignoreFocus || inCallMode) false else offload)
-                    skipSilenceEnabled = dataStore.get(SkipSilenceKey, false)
-                }
-            }
-        }
+        val offload = prefs[AudioOffload] ?: false
+        val ignoreFocus = prefs[IgnoreAudioFocusKey] ?: false
+        player.setOffloadEnabled(if (ignoreFocus || inCallMode) false else offload)
+        player.skipSilenceEnabled = skipSilence
         player.addAnalyticsListener(PlaybackStatsListener(false, this@MusicService))
         player.addAnalyticsListener(BugReport.SoundListener)
         BugReport.playerState = ::problemSnapshot
@@ -2875,16 +2776,14 @@ class MusicService :
         try {
             val gain = cachedNormalizationGainMb
             if (cachedNormalizationEnabled && gain != null) {
-                playerNormalizationProcessors.values.forEach {
-                    it.setTargetGain(gain)
-                    it.enabled = true
-                }
+                normalizationProcessor.setTargetGain(gain)
+                normalizationProcessor.enabled = true
             } else {
-                playerNormalizationProcessors.values.forEach { it.enabled = false }
+                normalizationProcessor.enabled = false
             }
         } catch (e: Exception) {
             reportException(e)
-            playerNormalizationProcessors.values.forEach { it.enabled = false }
+            normalizationProcessor.enabled = false
         }
     }
 
@@ -2924,10 +2823,8 @@ class MusicService :
 
                                 cachedNormalizationGainMb = clampedGain
                                 cachedNormalizationEnabled = true
-                                playerNormalizationProcessors.values.forEach {
-                                    it.setTargetGain(clampedGain)
-                                    it.enabled = true
-                                }
+                                normalizationProcessor.setTargetGain(clampedGain)
+                                normalizationProcessor.enabled = true
                             }
                             format == null -> {
                                 Timber.tag(TAG).d("Loudness row not ready yet; keeping cached normalization state")
@@ -2935,10 +2832,8 @@ class MusicService :
                             else -> {
                                 cachedNormalizationGainMb = 0
                                 cachedNormalizationEnabled = false
-                                playerNormalizationProcessors.values.forEach {
-                                    it.setTargetGain(0)
-                                    it.enabled = false
-                                }
+                                normalizationProcessor.setTargetGain(0)
+                                normalizationProcessor.enabled = false
                             }
                         }
                     }
@@ -2947,14 +2842,14 @@ class MusicService :
                         if (!isActive || requestGeneration != loudnessSetupGeneration) return@withContext
                         cachedNormalizationGainMb = null
                         cachedNormalizationEnabled = false
-                        playerNormalizationProcessors.values.forEach { it.enabled = false }
+                        normalizationProcessor.enabled = false
                     }
                 }
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
                 reportException(e)
-                playerNormalizationProcessors.values.forEach { it.enabled = false }
+                normalizationProcessor.enabled = false
             }
         }
     }
@@ -4392,7 +4287,6 @@ class MusicService :
         isSilenceSkipping = true
         try {
             var hops = 0
-            val silenceProcessor = playerSilenceProcessors[player] ?: return
             while (coroutineContext.isActive && instantSilenceSkipEnabled.value && silenceProcessor.isCurrentlySilent()) {
                 val current = player.currentPosition
                 val target = (current + INSTANT_SILENCE_SKIP_STEP_MS).coerceAtMost(duration - 500)
@@ -5133,12 +5027,7 @@ class MusicService :
         }
     }
 
-    private fun createRenderersFactory(
-        normalizationProcessor: VolumeNormalizationAudioProcessor,
-        eqProcessor: CustomEqualizerAudioProcessor,
-        silenceProcessor: SilenceDetectorAudioProcessor,
-        useAudioTrackPlaybackParams: Boolean,
-    ) = object : DefaultRenderersFactory(this) {
+    private fun createRenderersFactory() = object : DefaultRenderersFactory(this) {
         override fun buildAudioRenderers(
             context: Context,
             extensionRendererMode: Int,
@@ -5183,6 +5072,9 @@ class MusicService :
                 }
         }
 
+        // Speed and pitch are left to the player, not handed to Android's AudioTrack: how that works depends on
+        // the phone, and for it Media3 keeps 2 to 6 seconds of finished sound instead of under one, at any speed,
+        // so the equalizer and the volume of the next song were heard that much too late.
         override fun buildAudioSink(
             context: Context,
             enableFloatOutput: Boolean,
@@ -5190,18 +5082,8 @@ class MusicService :
         ) = DefaultAudioSink
             .Builder(this@MusicService)
             .setEnableFloatOutput(enableFloatOutput)
-            .setEnableAudioTrackPlaybackParams(useAudioTrackPlaybackParams)
-            .setAudioProcessorChain(
-                DefaultAudioSink.DefaultAudioProcessorChain(
-                    arrayOf(
-                        normalizationProcessor,
-                        eqProcessor,
-                        silenceProcessor,
-                    ),
-                    SilenceSkippingAudioProcessor(2_000_000, 20_000, 256),
-                    SonicAudioProcessor(),
-                ),
-            ).build()
+            .setAudioProcessorChain(songAudioProcessorChain(normalizationProcessor, eqProcessor, silenceProcessor))
+            .build()
     }
 
     override fun onPlaybackStatsReady(
@@ -5511,9 +5393,7 @@ class MusicService :
         mediaSession?.release()
         player.removeListener(this)
         sleepTimer?.let { player.removeListener(it) }
-        playerNormalizationProcessors.remove(player)
-        playerSilenceProcessors.remove(player)
-        playerEqProcessors.remove(player)?.let { equalizerService.removeAudioProcessor(it) }
+        equalizerService.removeAudioProcessor(eqProcessor)
         controllerFuture?.let { MediaController.releaseFuture(it) }
         controllerFuture = null
         player.release()

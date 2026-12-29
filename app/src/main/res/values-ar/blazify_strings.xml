@@ -587,8 +587,6 @@
     <string name="update_no_download">لا يتضمن هذا الإصدار ملفًا قابلًا للتنزيل.</string>
     <string name="update_up_to_date">أنت تستخدم أحدث إصدار</string>
     <string name="varispeed_description">ربط طبقة الصوت بسرعة التشغيل، ليصبح التسريع والإبطاء بأسلوب الشريط</string>
-    <string name="audio_track_playback_params">استخدام معالجة الصوت بالعتاد</string>
-    <string name="audio_track_playback_params_description">استخدام AudioTrack في Android لتغيير السرعة وطبقة الصوت بدلًا من المعالجة البرمجية. أكثر موثوقية مع قيم الطبقة المتطرفة</string>
     <string name="system_equalizer_desc">فتح المعادِل المدمج في Android</string>
     <string name="eq_wizard">معالج AutoEQ</string>
     <string name="eq_download_db">تنزيل قاعدة بيانات AutoEQ ‏(17 ميغابايت)</string>

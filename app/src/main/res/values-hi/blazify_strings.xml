@@ -329,8 +329,6 @@
     <string name="speed">प्लेबैक स्पीड</string>
     <string name="varispeed">वेरीस्पीड चालू करें</string>
     <string name="varispeed_description">पिच को प्लेबैक स्पीड से जोड़ें, जिससे टेप जैसा तेज़ और धीमा होने का असर आता है</string>
-    <string name="audio_track_playback_params">हार्डवेयर ऑडियो प्रोसेसिंग इस्तेमाल करें</string>
-    <string name="audio_track_playback_params_description">स्पीड/पिच बदलने के लिए सॉफ़्टवेयर प्रोसेसिंग की जगह Android का AudioTrack इस्तेमाल करें। बहुत ज़्यादा पिच पर ज़्यादा भरोसेमंद</string>
     <string name="integrations">इंटीग्रेशन</string>
     <string name="username">यूज़रनेम</string>
     <string name="password">पासवर्ड</string>

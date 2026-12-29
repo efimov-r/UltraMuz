@@ -632,8 +632,6 @@
     <string name="update_open_downloads">Abrir Descargas</string>
     <string name="update_no_download">Esta versión no incluye ninguna compilación descargable.</string>
     <string name="update_up_to_date">Tienes la última versión</string>
-    <string name="audio_track_playback_params">Usar procesamiento de audio por hardware</string>
-    <string name="audio_track_playback_params_description">Usar AudioTrack de Android para los cambios de velocidad/tono en lugar del procesamiento por software. Más fiable para valores de tono extremos</string>
     <string name="error_age_restricted">Esta canción tiene restricción de edad y Blazify aún no puede reproducir canciones con restricción de edad.</string>
     <string name="error_job_cancelled">El video no está disponible para reproducirse. Vuelve a intentarlo o pasa a la siguiente canción.</string>
     <string name="copy_details">Copiar detalles</string>

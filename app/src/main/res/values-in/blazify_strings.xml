@@ -551,8 +551,6 @@
     <string name="and">dan</string>
     <string name="auto_radio_queue">Antrean radio otomatis</string>
     <string name="auto_radio_queue_desc">Otomatis buat antrean radio saat memutar lagu dari pencarian atau beranda</string>
-    <string name="audio_track_playback_params">Gunakan pemrosesan audio perangkat keras</string>
-    <string name="audio_track_playback_params_description">Gunakan AudioTrack Android untuk mengubah kecepatan/nada, bukan pemrosesan perangkat lunak. Lebih andal untuk nilai nada yang ekstrem</string>
     <string name="restore_database_incompatible">Tidak dapat memulihkan cadangan: versi database tidak kompatibel. Data Anda saat ini tetap dipertahankan.</string>
     <string name="stream_client">Klien stream</string>
     <string name="format_player_hash">Hash pemutar</string>

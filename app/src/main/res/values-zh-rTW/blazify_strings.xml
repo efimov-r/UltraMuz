@@ -624,8 +624,6 @@
     <string name="update_open_downloads">開啟「下載」</string>
     <string name="update_no_download">此版本沒有附上可下載的安裝檔。</string>
     <string name="update_up_to_date">你已在使用最新版本</string>
-    <string name="audio_track_playback_params">使用硬體音訊處理</string>
-    <string name="audio_track_playback_params_description">使用 Android 的 AudioTrack 調整速度和音高，而非軟體處理。對極端的音高值更可靠</string>
     <string name="error_age_restricted">這首歌有年齡限制，Blazify 目前還無法播放有年齡限制的歌曲。</string>
     <string name="error_job_cancelled">此影片無法播放。請重試或跳到下一首。</string>
     <string name="copy_details">複製詳細資料</string>

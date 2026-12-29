@@ -559,8 +559,6 @@
     <string name="and">e</string>
     <string name="auto_radio_queue">Coda radio automatica</string>
     <string name="auto_radio_queue_desc">Crea automaticamente una coda radio durante la riproduzione di un brano dalla ricerca o dalla home</string>
-    <string name="audio_track_playback_params">Utilizza l\'elaborazione audio hardware</string>
-    <string name="audio_track_playback_params_description">Utilizza AudioTrack di Android per modifiche di velocità/tono invece dell\'elaborazione software. Più affidabile per valori di pitch estremi</string>
     <string name="mini_player_buttons">Pulsanti</string>
     <string name="mini_player_buttons_desc">Tre pulsanti, da sinistra a destra. Tocca un posto, poi cosa metterci; se scegli un pulsante già in uso, i due si scambiano.</string>
     <string name="mini_player_buttons_reset">Ripristina</string>

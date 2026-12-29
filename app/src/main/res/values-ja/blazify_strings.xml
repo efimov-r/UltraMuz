@@ -624,8 +624,6 @@
     <string name="update_open_downloads">「ダウンロード」を開く</string>
     <string name="update_no_download">このリリースにはダウンロードできるビルドが添付されていません。</string>
     <string name="update_up_to_date">最新バージョンを使用しています</string>
-    <string name="audio_track_playback_params">ハードウェアの音声処理を使う</string>
-    <string name="audio_track_playback_params_description">速度やピッチの変更にソフトウェア処理ではなく Android の AudioTrack を使います。極端なピッチでも安定します</string>
     <string name="error_age_restricted">この曲には年齢制限があり、Blazify はまだ年齢制限のある曲を再生できません。</string>
     <string name="error_job_cancelled">この動画は再生できません。もう一度試すか、次の曲にスキップしてください。</string>
     <string name="copy_details">詳細をコピー</string>

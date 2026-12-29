@@ -870,8 +870,8 @@
     <string name="whats_new_android_auto_desc">Android Auto Sizin için bölümünde açılır, şarkılarını, albümlerini ve sanatçılarını kapaklarıyla gösterir ve hemen yüklenir. Bazı telefonlarda artık sonsuza dek yüklenmiyor.</string>
     <string name="whats_new_wrapped_title">Senin yılın, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">En sevdiğin şarkılar tek bir akıcı miks olarak çalar ve her sayfa ritimle hareket eder. Ana Sayfa\'daki karttan aç.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 yeni dil</annotation></string>
-    <string name="whats_new_languages_desc">Her ekran artık İsveççe, Fince, Norveççe, Tamilce, Telugu, Malayalam, Pencapça, Farsça, Malayca ve daha fazlasında.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 yeni dil</annotation></string>
+    <string name="whats_new_languages_desc">Her ekran artık İsveççe, Fince, Norveççe, Tamilce, Telugu, Malayalam, Pencapça, Malayca ve daha fazlasında.</string>
     <string name="whats_new_report_title"><annotation type="accent">Kendini anlatan</annotation> raporlar</string>
     <string name="whats_new_report_desc">Tek dokunuş neyin ters gittiğini söyler, rapor da düzeltmek için gerekeni taşır, özel hiçbir şey yok.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Daha az durma</annotation>, daha çok müzik</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> bir dokunuş uzağında</string>
     <string name="whats_new_wrapped_button_desc">Karşılama kartındaki Wrapped düğmesi yılını açar, Wrapped kartını kapatırken de artık önce sorulur.</string>
     <string name="whats_new_report_language_title">Sorunu <annotation type="accent">kendi dilinde</annotation> bildir</string>
-    <string name="whats_new_report_language_desc">Neyin yanlış gittiği ve neyin gönderildiği artık 59 dilde.</string>
+    <string name="whats_new_report_language_desc">Neyin yanlış gittiği ve neyin gönderildiği artık 40 dilde.</string>
     <string name="whats_new_long_words_title">Kütüphanede <annotation type="accent">uzun kelimelere</annotation> yer var</string>
     <string name="whats_new_long_words_desc">Rusça ve uzun kelimeli diğer dillerde İçe aktar düğmesi sığmak için kısalır ve başlıklar artık kelimenin ortasında bölünmez.</string>
     <string name="artist_follow">Takip et</string>

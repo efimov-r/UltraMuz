@@ -884,8 +884,8 @@
     <string name="whats_new_android_auto_desc">Android Auto открывается на разделе «Для вас», показывает ваши песни, альбомы и исполнителей с обложками и загружается сразу. На некоторых телефонах больше не грузится бесконечно.</string>
     <string name="whats_new_wrapped_title">Ваш год, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Ваши любимые песни звучат одним плавным миксом, а каждая страница движется в ритм. Откройте его с карточки на Главной.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">Ещё 18 языков</annotation></string>
-    <string name="whats_new_languages_desc">Все экраны теперь на шведском, финском, норвежском, тамильском, телугу, малаялам, панджаби, персидском, малайском и других языках.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">Ещё 17 языков</annotation></string>
+    <string name="whats_new_languages_desc">Все экраны теперь на шведском, финском, норвежском, тамильском, телугу, малаялам, панджаби, малайском и других языках.</string>
     <string name="whats_new_report_title">Отчёты, которые <annotation type="accent">говорят сами за себя</annotation></string>
     <string name="whats_new_report_desc">Одно нажатие сообщает, что пошло не так, а в отчёте есть всё нужное для исправления и ничего личного.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Меньше остановок</annotation>, больше музыки</string>
@@ -976,7 +976,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> — в одно касание</string>
     <string name="whats_new_wrapped_button_desc">Кнопка Wrapped на карточке приветствия открывает ваш год, а при закрытии карточки Wrapped теперь сначала появляется вопрос.</string>
     <string name="whats_new_report_language_title">Сообщить о проблеме <annotation type="accent">на вашем языке</annotation></string>
-    <string name="whats_new_report_language_desc">Что пошло не так и что отправляется — теперь на 59 языках.</string>
+    <string name="whats_new_report_language_desc">Что пошло не так и что отправляется — теперь на 40 языках.</string>
     <string name="whats_new_long_words_title">В библиотеке хватает места <annotation type="accent">длинным словам</annotation></string>
     <string name="whats_new_long_words_desc">В русском и других языках с длинными словами кнопка «Импортировать» сокращается, чтобы поместиться, а названия больше не разрываются посреди слова.</string>
     <string name="artist_follow">Подписаться</string>

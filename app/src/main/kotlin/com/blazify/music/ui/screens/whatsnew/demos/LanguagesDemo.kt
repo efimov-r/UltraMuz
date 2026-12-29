@@ -22,7 +22,7 @@ import com.blazify.music.R
 import java.util.Locale
 
 /** A few of the new languages, in different scripts. */
-private val TAGS = listOf("sv", "ta", "fa", "ml", "fi", "pa")
+private val TAGS = listOf("sv", "ta", "te", "ml", "fi", "pa")
 
 /** The ones the finger picks, as places in [TAGS]. */
 private val PICKS = listOf(1, 2, 3)
@@ -37,7 +37,7 @@ private class Sample(
 )
 
 /**
- * App language: the list of languages in their own names, a finger picks Tamil, then Persian,
+ * App language: the list of languages in their own names, a finger picks Tamil, then Telugu,
  * then Malayalam, and the little Home beside it switches to each, with the app's real words.
  */
 @Composable

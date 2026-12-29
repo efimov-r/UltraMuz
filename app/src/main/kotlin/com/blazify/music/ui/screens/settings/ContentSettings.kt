@@ -55,6 +55,7 @@ import androidx.navigation.NavController
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.R
 import com.blazify.music.constants.AddToPlaylistAtTopKey
+import com.blazify.music.constants.AppLanguageCodes
 import com.blazify.music.constants.AppLanguageKey
 import com.blazify.music.constants.ContentCountryKey
 import com.blazify.music.constants.ContentLanguageKey
@@ -182,7 +183,7 @@ fun ContentSettings(
             },
             title = stringResource(R.string.app_language),
             current = appLanguage,
-            values = (listOf(SYSTEM_DEFAULT) + LanguageCodeToName.keys.toList()),
+            values = listOf(SYSTEM_DEFAULT) + AppLanguageCodes,
             valueText = {
                 LanguageCodeToName.getOrElse(it) { stringResource(R.string.system_default) }
             }

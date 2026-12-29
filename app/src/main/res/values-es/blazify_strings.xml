@@ -876,8 +876,8 @@
     <string name="whats_new_android_auto_desc">Android Auto se abre en Para ti, muestra tus canciones, álbumes y artistas con portadas y carga al instante. Ya no se queda cargando en algunos teléfonos.</string>
     <string name="whats_new_wrapped_title">Tu año, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Tus canciones favoritas suenan como una sola mezcla fluida y cada página se mueve al ritmo. Ábrelo desde la tarjeta de Inicio.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 idiomas más</annotation></string>
-    <string name="whats_new_languages_desc">Todas las pantallas ahora en sueco, finés, noruego, tamil, telugu, malayalam, panyabí, persa, malayo y más.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 idiomas más</annotation></string>
+    <string name="whats_new_languages_desc">Todas las pantallas ahora en sueco, finés, noruego, tamil, telugu, malayalam, panyabí, malayo y más.</string>
     <string name="whats_new_report_title">Informes que <annotation type="accent">se explican solos</annotation></string>
     <string name="whats_new_report_desc">Un toque dice qué falló, y el informe lleva lo necesario para arreglarlo, nada privado.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Menos cortes</annotation>, más música</string>
@@ -968,7 +968,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> a un toque</string>
     <string name="whats_new_wrapped_button_desc">El botón Wrapped de la tarjeta de saludo abre tu año, y cerrar la tarjeta de Wrapped ahora pide confirmación.</string>
     <string name="whats_new_report_language_title">Informa de un problema <annotation type="accent">en tu idioma</annotation></string>
-    <string name="whats_new_report_language_desc">Qué ha fallado y qué se envía ya está en 59 idiomas.</string>
+    <string name="whats_new_report_language_desc">Qué ha fallado y qué se envía ya está en 40 idiomas.</string>
     <string name="whats_new_long_words_title">La biblioteca admite <annotation type="accent">palabras largas</annotation></string>
     <string name="whats_new_long_words_desc">En ruso y otros idiomas con palabras largas, el botón Importar se acorta para caber y los títulos ya no se parten a mitad de palabra.</string>
     <string name="artist_follow">Seguir</string>

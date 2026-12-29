@@ -958,8 +958,8 @@
     <string name="report_problem_paste_in_issue">Le rapport a été copié. Collez-le dans la zone de description.</string>
     <string name="whats_new_wrapped_title">Votre année, <annotation type="accent">Rétrospective</annotation></string>
     <string name="whats_new_wrapped_desc">Vos morceaux préférés s\'enchaînent en un mix fluide et chaque page vibre au rythme de la musique. Accédez-y depuis la carte de la page d\'accueil.</string>
-    <string name="whats_new_languages_desc">Tous les écrans sont désormais disponibles en suédois, finnois, norvégien, tamoul, télougou, malayalam, pendjabi, persan, malais et bien d\'autres langues encore.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 langues supplémentaires</annotation></string>
+    <string name="whats_new_languages_desc">Tous les écrans sont désormais disponibles en suédois, finnois, norvégien, tamoul, télougou, malayalam, pendjabi, malais et bien d\'autres langues encore.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 langues supplémentaires</annotation></string>
     <string name="whats_new_report_title">Rapports qui <annotation type="accent">s\'expliquent</annotation></string>
     <string name="whats_new_report_desc">Un simple clic permet de savoir ce qui n\'a pas fonctionné, et le rapport contient les informations nécessaires pour y remédier, sans aucune donnée confidentielle.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Moins d\'arrêts</annotation>, plus de musique</string>
@@ -972,7 +972,7 @@
     <string name="whats_new_wrapped_button_title">La <annotation type="accent">Rétrospective</annotation> en un geste</string>
     <string name="whats_new_wrapped_button_desc">Le bouton Rétrospective de la carte d\'accueil ouvre votre année, et fermer la carte Rétrospective demande désormais confirmation.</string>
     <string name="whats_new_report_language_title">Signaler un problème <annotation type="accent">dans votre langue</annotation></string>
-    <string name="whats_new_report_language_desc">Ce qui ne va pas et ce qui est envoyé sont désormais disponibles en 59 langues.</string>
+    <string name="whats_new_report_language_desc">Ce qui ne va pas et ce qui est envoyé sont désormais disponibles en 40 langues.</string>
     <string name="whats_new_long_words_title">La bibliothèque gère <annotation type="accent">les mots longs</annotation></string>
     <string name="whats_new_long_words_desc">En russe et dans d\'autres langues aux mots longs, le bouton Importer se raccourcit pour tenir, et les titres ne se coupent plus au milieu d\'un mot.</string>
     <string name="artist_follow">Suivre</string>

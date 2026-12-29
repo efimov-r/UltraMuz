@@ -1023,15 +1023,15 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> is one tap away</string>
     <string name="whats_new_wrapped_button_desc">The Wrapped button on the greeting card opens your year, and closing the Wrapped card now asks first.</string>
     <string name="whats_new_report_language_title">Report a problem <annotation type="accent">in your language</annotation></string>
-    <string name="whats_new_report_language_desc">What went wrong and what gets sent are now in 59 languages.</string>
+    <string name="whats_new_report_language_desc">What went wrong and what gets sent are now in 40 languages.</string>
     <string name="whats_new_long_words_title">Library fits <annotation type="accent">long words</annotation></string>
     <string name="whats_new_long_words_desc">In Russian and other long languages, the Import button shortens to fit and titles no longer break in the middle of a word.</string>
     <string name="whats_new_android_auto_title">Better in the <annotation type="accent">car</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto opens on For you, shows your songs, albums and artists as covers and loads at once. It no longer keeps loading on some phones.</string>
     <string name="whats_new_wrapped_title">Your year, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Your top songs play as one flowing mix and every page moves with the beat. Open it from the card on Home.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 more languages</annotation></string>
-    <string name="whats_new_languages_desc">Every screen now in Swedish, Finnish, Norwegian, Tamil, Telugu, Malayalam, Punjabi, Persian, Malay and more.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 more languages</annotation></string>
+    <string name="whats_new_languages_desc">Every screen now in Swedish, Finnish, Norwegian, Tamil, Telugu, Malayalam, Punjabi, Malay and more.</string>
     <string name="whats_new_report_title">Reports that <annotation type="accent">explain themselves</annotation></string>
     <string name="whats_new_report_desc">One tap says what went wrong, and the report carries what is needed to fix it, nothing private.</string>
     <string name="whats_new_import_title">Bring playlists from <annotation type="accent">any app</annotation></string>

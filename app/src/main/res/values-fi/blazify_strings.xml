@@ -844,8 +844,8 @@
     <string name="whats_new_android_auto_desc">Android Auto avautuu Sinulle-näkymään, näyttää kappaleesi, albumisi ja artistisi kansikuvina ja latautuu heti. Joillain puhelimilla se ei enää jää lataamaan loputtomiin.</string>
     <string name="whats_new_wrapped_title">Vuotesi, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Suosikkikappaleesi soivat yhtenä sulavana miksauksena ja jokainen sivu liikkuu tahdissa. Avaa se etusivun kortista.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 uutta kieltä</annotation></string>
-    <string name="whats_new_languages_desc">Jokainen näkymä nyt ruotsiksi, suomeksi, norjaksi, tamiliksi, teluguksi, malajalamiksi, punjabiksi, persiaksi, malaijiksi ja muilla kielillä.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 uutta kieltä</annotation></string>
+    <string name="whats_new_languages_desc">Jokainen näkymä nyt ruotsiksi, suomeksi, norjaksi, tamiliksi, teluguksi, malajalamiksi, punjabiksi, malaijiksi ja muilla kielillä.</string>
     <string name="whats_new_report_title">Raportit, jotka <annotation type="accent">selittävät itsensä</annotation></string>
     <string name="whats_new_report_desc">Yksi napautus kertoo, mikä meni vikaan, ja raportissa on korjaukseen tarvittava, ei mitään yksityistä.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Vähemmän katkoja</annotation>, enemmän musiikkia</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> yhden napautuksen päässä</string>
     <string name="whats_new_wrapped_button_desc">Tervehdyskortin Wrapped-painike avaa vuotesi, ja Wrapped-kortin sulkeminen kysyy nyt ensin.</string>
     <string name="whats_new_report_language_title">Ilmoita ongelmasta <annotation type="accent">omalla kielelläsi</annotation></string>
-    <string name="whats_new_report_language_desc">Mikä meni vikaan ja mitä lähetetään on nyt 59 kielellä.</string>
+    <string name="whats_new_report_language_desc">Mikä meni vikaan ja mitä lähetetään on nyt 40 kielellä.</string>
     <string name="whats_new_long_words_title">Kirjasto mahduttaa <annotation type="accent">pitkät sanat</annotation></string>
     <string name="whats_new_long_words_desc">Venäjässä ja muissa pitkien sanojen kielissä Tuo-painike lyhenee mahtuakseen, eivätkä otsikot enää katkea keskeltä sanaa.</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->

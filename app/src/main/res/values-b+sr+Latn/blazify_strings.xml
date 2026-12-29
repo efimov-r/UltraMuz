@@ -853,8 +853,8 @@
     <string name="whats_new_android_auto_desc">Android Auto se otvara na „Za tebe“, prikazuje tvoje pesme, albume i izvođače kao omote i učitava se odmah. Na nekim telefonima više ne učitava bez kraja.</string>
     <string name="whats_new_wrapped_title">Tvoja godina, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Tvoje omiljene pesme sviraju kao jedan tečan miks, a svaka stranica se kreće u ritmu. Otvori ga sa kartice na Početnoj.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">Još 18 jezika</annotation></string>
-    <string name="whats_new_languages_desc">Svaki ekran sada i na švedskom, finskom, norveškom, tamilskom, teluguu, malajalamu, pandžapskom, persijskom, malajskom i drugim jezicima.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">Još 17 jezika</annotation></string>
+    <string name="whats_new_languages_desc">Svaki ekran sada i na švedskom, finskom, norveškom, tamilskom, teluguu, malajalamu, pandžapskom, malajskom i drugim jezicima.</string>
     <string name="whats_new_report_title">Prijave koje <annotation type="accent">same objašnjavaju</annotation></string>
     <string name="whats_new_report_desc">Jedan dodir kaže šta je pošlo naopako, a prijava nosi ono što je potrebno za popravku, ništa privatno.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Manje prekida</annotation>, više muzike</string>
@@ -969,7 +969,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> je na jedan dodir</string>
     <string name="whats_new_wrapped_button_desc">Dugme Wrapped na kartici sa pozdravom otvara tvoju godinu, a zatvaranje kartice Wrapped sada prvo traži potvrdu.</string>
     <string name="whats_new_report_language_title">Prijavi problem <annotation type="accent">na svom jeziku</annotation></string>
-    <string name="whats_new_report_language_desc">Šta nije u redu i šta se šalje sada je na 59 jezika.</string>
+    <string name="whats_new_report_language_desc">Šta nije u redu i šta se šalje sada je na 40 jezika.</string>
     <string name="whats_new_long_words_title">Biblioteka prima <annotation type="accent">duge reči</annotation></string>
     <string name="whats_new_long_words_desc">Na ruskom i drugim jezicima sa dugim rečima, dugme Uvezi se skraćuje da stane, a naslovi se više ne lome usred reči.</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->

@@ -873,8 +873,8 @@
     <string name="whats_new_android_auto_desc">Android Auto si apre su Per te, mostra brani, album e artisti con le copertine e si carica subito. Su alcuni telefoni non resta più a caricare all\'infinito.</string>
     <string name="whats_new_wrapped_title">Il tuo anno, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">I tuoi brani preferiti suonano come un unico mix fluido e ogni pagina si muove a tempo. Aprilo dalla scheda nella Home.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 lingue in più</annotation></string>
-    <string name="whats_new_languages_desc">Ogni schermata ora in svedese, finlandese, norvegese, tamil, telugu, malayalam, punjabi, persiano, malese e altre.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 lingue in più</annotation></string>
+    <string name="whats_new_languages_desc">Ogni schermata ora in svedese, finlandese, norvegese, tamil, telugu, malayalam, punjabi, malese e altre.</string>
     <string name="whats_new_report_title">Segnalazioni che <annotation type="accent">si spiegano da sole</annotation></string>
     <string name="whats_new_report_desc">Un tocco dice cosa è andato storto, e la segnalazione porta ciò che serve per risolverlo, niente di privato.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Meno interruzioni</annotation>, più musica</string>
@@ -965,7 +965,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> è a un tocco</string>
     <string name="whats_new_wrapped_button_desc">Il pulsante Wrapped sulla scheda di benvenuto apre il tuo anno, e chiudere la scheda Wrapped ora chiede prima conferma.</string>
     <string name="whats_new_report_language_title">Segnala un problema <annotation type="accent">nella tua lingua</annotation></string>
-    <string name="whats_new_report_language_desc">Cosa è andato storto e cosa viene inviato ora sono in 59 lingue.</string>
+    <string name="whats_new_report_language_desc">Cosa è andato storto e cosa viene inviato ora sono in 40 lingue.</string>
     <string name="whats_new_long_words_title">La libreria accoglie <annotation type="accent">le parole lunghe</annotation></string>
     <string name="whats_new_long_words_desc">In russo e in altre lingue con parole lunghe, il pulsante Importa si accorcia per starci e i titoli non vanno più a capo a metà parola.</string>
     <string name="artist_follow">Segui</string>

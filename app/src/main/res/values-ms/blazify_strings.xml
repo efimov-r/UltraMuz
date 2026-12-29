@@ -851,8 +851,8 @@
     <string name="whats_new_android_auto_desc">Android Auto dibuka pada Untuk anda, menunjukkan lagu, album dan artis anda sebagai kulit dan dimuatkan serta-merta. Ia tidak lagi terus memuatkan pada sesetengah telefon.</string>
     <string name="whats_new_wrapped_title">Tahun anda, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Lagu teratas anda dimainkan sebagai satu campuran yang lancar dan setiap halaman bergerak mengikut rentak. Bukanya dari kad di Utama.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 bahasa baharu</annotation></string>
-    <string name="whats_new_languages_desc">Setiap skrin kini dalam bahasa Sweden, Finland, Norway, Tamil, Telugu, Malayalam, Punjabi, Parsi, Melayu dan banyak lagi.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 bahasa baharu</annotation></string>
+    <string name="whats_new_languages_desc">Setiap skrin kini dalam bahasa Sweden, Finland, Norway, Tamil, Telugu, Malayalam, Punjabi, Melayu dan banyak lagi.</string>
     <string name="whats_new_report_title">Laporan yang <annotation type="accent">menerangkan sendiri</annotation></string>
     <string name="whats_new_report_desc">Satu ketikan memberitahu apa yang tidak kena, dan laporan membawa apa yang perlu untuk membaikinya, tiada yang peribadi.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Kurang terhenti</annotation>, lebih banyak muzik</string>
@@ -955,7 +955,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> hanya satu ketikan</string>
     <string name="whats_new_wrapped_button_desc">Butang Wrapped pada kad ucapan membuka tahun anda, dan menutup kad Wrapped kini bertanya dahulu.</string>
     <string name="whats_new_report_language_title">Laporkan masalah <annotation type="accent">dalam bahasa anda</annotation></string>
-    <string name="whats_new_report_language_desc">Apa yang tidak kena dan apa yang dihantar kini tersedia dalam 59 bahasa.</string>
+    <string name="whats_new_report_language_desc">Apa yang tidak kena dan apa yang dihantar kini tersedia dalam 40 bahasa.</string>
     <string name="whats_new_long_words_title">Pustaka kini memuatkan <annotation type="accent">perkataan panjang</annotation></string>
     <string name="whats_new_long_words_desc">Dalam bahasa Rusia dan bahasa lain yang perkataannya panjang, butang Import memendek supaya muat dan tajuk tidak lagi terputus di tengah perkataan.</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->

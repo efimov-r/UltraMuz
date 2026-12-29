@@ -852,8 +852,8 @@
     <string name="whats_new_android_auto_desc">Android Auto öppnas på För dig, visar dina låtar, album och artister som omslag och laddar direkt. Den fastnar inte längre i laddning på vissa telefoner.</string>
     <string name="whats_new_wrapped_title">Ditt år, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Dina topplåtar spelas som en enda flytande mix och varje sida rör sig i takt. Öppna den från kortet på Hem.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 nya språk</annotation></string>
-    <string name="whats_new_languages_desc">Varje skärm nu på svenska, finska, norska, tamil, telugu, malayalam, punjabi, persiska, malajiska och fler.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 nya språk</annotation></string>
+    <string name="whats_new_languages_desc">Varje skärm nu på svenska, finska, norska, tamil, telugu, malayalam, punjabi, malajiska och fler.</string>
     <string name="whats_new_report_title">Rapporter som <annotation type="accent">förklarar sig själva</annotation></string>
     <string name="whats_new_report_desc">Ett tryck säger vad som gick fel, och rapporten har det som behövs för att rätta det, inget privat.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Färre stopp</annotation>, mer musik</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> är ett tryck bort</string>
     <string name="whats_new_wrapped_button_desc">Wrapped-knappen på hälsningskortet öppnar ditt år, och när du stänger Wrapped-kortet frågar appen nu först.</string>
     <string name="whats_new_report_language_title">Rapportera ett problem <annotation type="accent">på ditt språk</annotation></string>
-    <string name="whats_new_report_language_desc">Vad som gick fel och vad som skickas finns nu på 59 språk.</string>
+    <string name="whats_new_report_language_desc">Vad som gick fel och vad som skickas finns nu på 40 språk.</string>
     <string name="whats_new_long_words_title">Biblioteket rymmer <annotation type="accent">långa ord</annotation></string>
     <string name="whats_new_long_words_desc">På ryska och andra språk med långa ord kortas Importera-knappen så att den får plats, och titlar bryts inte längre mitt i ett ord.</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->

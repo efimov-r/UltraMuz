@@ -877,8 +877,8 @@
     <string name="whats_new_android_auto_desc">Android Auto se deschide pe Pentru tine, arată melodiile, albumele și artiștii tăi cu coperte și se încarcă imediat. Pe unele telefoane nu mai rămâne blocat la încărcare.</string>
     <string name="whats_new_wrapped_title">Anul tău, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Melodiile tale de top cântă ca un singur mix fluid și fiecare pagină se mișcă pe ritm. Deschide-l din cardul de pe ecranul Acasă.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">Încă 18 limbi</annotation></string>
-    <string name="whats_new_languages_desc">Fiecare ecran acum în suedeză, finlandeză, norvegiană, tamilă, telugu, malayalam, punjabi, persană, malaeză și altele.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">Încă 17 limbi</annotation></string>
+    <string name="whats_new_languages_desc">Fiecare ecran acum în suedeză, finlandeză, norvegiană, tamilă, telugu, malayalam, punjabi, malaeză și altele.</string>
     <string name="whats_new_report_title">Rapoarte care <annotation type="accent">se explică singure</annotation></string>
     <string name="whats_new_report_desc">O atingere spune ce nu a mers, iar raportul conține ce trebuie pentru reparare, nimic privat.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Mai puține opriri</annotation>, mai multă muzică</string>
@@ -969,7 +969,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> e la o atingere distanță</string>
     <string name="whats_new_wrapped_button_desc">Butonul Wrapped de pe cardul de salut îți deschide anul, iar închiderea cardului Wrapped cere acum mai întâi confirmarea.</string>
     <string name="whats_new_report_language_title">Raportează o problemă <annotation type="accent">în limba ta</annotation></string>
-    <string name="whats_new_report_language_desc">Ce nu a mers și ce se trimite sunt acum în 59 de limbi.</string>
+    <string name="whats_new_report_language_desc">Ce nu a mers și ce se trimite sunt acum în 40 de limbi.</string>
     <string name="whats_new_long_words_title">Biblioteca are loc pentru <annotation type="accent">cuvinte lungi</annotation></string>
     <string name="whats_new_long_words_desc">În rusă și în alte limbi cu cuvinte lungi, butonul Importă se scurtează ca să încapă, iar titlurile nu se mai rup în mijlocul unui cuvânt.</string>
     <string name="artist_follow">Urmărește</string>

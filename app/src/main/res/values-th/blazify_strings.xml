@@ -863,8 +863,8 @@
     <string name="whats_new_android_auto_desc">Android Auto เปิดที่หน้าสำหรับคุณ แสดงเพลง อัลบั้ม และศิลปินของคุณเป็นปก และโหลดทันที ไม่ค้างโหลดในโทรศัพท์บางรุ่นอีกต่อไป</string>
     <string name="whats_new_wrapped_title">ปีของคุณใน<annotation type="accent">สรุปการฟัง</annotation></string>
     <string name="whats_new_wrapped_desc">เพลงยอดนิยมของคุณเล่นต่อกันเป็นมิกซ์เดียว และทุกหน้าขยับตามจังหวะ เปิดได้จากการ์ดบนหน้าแรก</string>
-    <string name="whats_new_languages_title"><annotation type="accent">เพิ่มอีก 18 ภาษา</annotation></string>
-    <string name="whats_new_languages_desc">ทุกหน้าจอมีภาษาสวีเดน ฟินแลนด์ นอร์เวย์ ทมิฬ เตลูกู มาลายาลัม ปัญจาบี เปอร์เซีย มาเลย์ และอื่น ๆ แล้ว</string>
+    <string name="whats_new_languages_title"><annotation type="accent">เพิ่มอีก 17 ภาษา</annotation></string>
+    <string name="whats_new_languages_desc">ทุกหน้าจอมีภาษาสวีเดน ฟินแลนด์ นอร์เวย์ ทมิฬ เตลูกู มาลายาลัม ปัญจาบี มาเลย์ และอื่น ๆ แล้ว</string>
     <string name="whats_new_report_title">รายงานที่<annotation type="accent">อธิบายตัวเองได้</annotation></string>
     <string name="whats_new_report_desc">แตะครั้งเดียวก็บอกได้ว่าเกิดอะไรขึ้น และรายงานมีสิ่งที่จำเป็นต่อการแก้ไข โดยไม่มีข้อมูลส่วนตัว</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">สะดุดน้อยลง</annotation> ฟังเพลงได้มากขึ้น</string>
@@ -955,7 +955,7 @@
     <string name="whats_new_wrapped_button_title">เปิด<annotation type="accent">สรุปการฟัง</annotation>ได้ในแตะเดียว</string>
     <string name="whats_new_wrapped_button_desc">ปุ่มสรุปการฟังบนการ์ดทักทายจะเปิดปีของคุณ และตอนนี้การปิดการ์ดสรุปการฟังจะถามก่อน</string>
     <string name="whats_new_report_language_title">รายงานปัญหา<annotation type="accent">เป็นภาษาของคุณ</annotation></string>
-    <string name="whats_new_report_language_desc">สิ่งที่ผิดพลาดและสิ่งที่จะถูกส่ง ตอนนี้มีให้ใน 59 ภาษาแล้ว</string>
+    <string name="whats_new_report_language_desc">สิ่งที่ผิดพลาดและสิ่งที่จะถูกส่ง ตอนนี้มีให้ใน 40 ภาษาแล้ว</string>
     <string name="whats_new_long_words_title">คลังเพลงรองรับ<annotation type="accent">คำยาว</annotation></string>
     <string name="whats_new_long_words_desc">ในภาษารัสเซียและภาษาอื่นที่มีคำยาว ปุ่มนำเข้าจะย่อให้พอดี และชื่อจะไม่ถูกตัดกลางคำอีกต่อไป</string>
     <string name="artist_follow">ติดตาม</string>

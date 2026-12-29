@@ -844,8 +844,8 @@
     <string name="whats_new_android_auto_desc">Android Auto “നിങ്ങൾക്കായി” എന്നതിൽ തുറക്കുന്നു, നിങ്ങളുടെ പാട്ടുകളും ആൽബങ്ങളും ആർട്ടിസ്റ്റുകളും കവറുകളായി കാണിക്കുന്നു, ഉടൻ ലോഡ് ആകുന്നു. ചില ഫോണുകളിൽ ഇനി ലോഡിങ്ങിൽ കുടുങ്ങില്ല.</string>
     <string name="whats_new_wrapped_title">നിങ്ങളുടെ വർഷം, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">നിങ്ങളുടെ മികച്ച പാട്ടുകൾ ഒഴുകുന്ന ഒരൊറ്റ മിക്സായി പ്ലേ ചെയ്യുന്നു, ഓരോ പേജും താളത്തിനൊത്ത് നീങ്ങുന്നു. ഹോമിലെ കാർഡിൽ നിന്ന് തുറക്കുക.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 പുതിയ ഭാഷകൾ</annotation></string>
-    <string name="whats_new_languages_desc">എല്ലാ സ്ക്രീനുകളും ഇപ്പോൾ സ്വീഡിഷ്, ഫിന്നിഷ്, നോർവീജിയൻ, തമിഴ്, തെലുങ്ക്, മലയാളം, പഞ്ചാബി, പേർഷ്യൻ, മലായ് എന്നിവയിലും മറ്റും.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 പുതിയ ഭാഷകൾ</annotation></string>
+    <string name="whats_new_languages_desc">എല്ലാ സ്ക്രീനുകളും ഇപ്പോൾ സ്വീഡിഷ്, ഫിന്നിഷ്, നോർവീജിയൻ, തമിഴ്, തെലുങ്ക്, മലയാളം, പഞ്ചാബി, മലായ് എന്നിവയിലും മറ്റും.</string>
     <string name="whats_new_report_title"><annotation type="accent">സ്വയം വിശദീകരിക്കുന്ന</annotation> റിപ്പോർട്ടുകൾ</string>
     <string name="whats_new_report_desc">ഒരു ടാപ്പിൽ എന്താണ് പ്രശ്നമെന്ന് പറയുന്നു, പരിഹരിക്കാൻ വേണ്ടത് റിപ്പോർട്ടിലുണ്ട്, സ്വകാര്യമായ ഒന്നുമില്ല.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">കുറവ് തടസ്സങ്ങൾ</annotation>, കൂടുതൽ സംഗീതം</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> ഒറ്റ ടാപ്പ് അകലെ</string>
     <string name="whats_new_wrapped_button_desc">ഗ്രീറ്റിംഗ് കാർഡിലെ Wrapped ബട്ടൺ നിങ്ങളുടെ വർഷം തുറക്കുന്നു, Wrapped കാർഡ് അടയ്ക്കുമ്പോൾ ഇപ്പോൾ ആദ്യം ചോദിക്കും.</string>
     <string name="whats_new_report_language_title">പ്രശ്നം <annotation type="accent">നിങ്ങളുടെ ഭാഷയിൽ</annotation> റിപ്പോർട്ട് ചെയ്യുക</string>
-    <string name="whats_new_report_language_desc">എന്താണ് തെറ്റിയത്, എന്താണ് അയയ്ക്കുന്നത് എന്നിവ ഇപ്പോൾ 59 ഭാഷകളിൽ ലഭ്യമാണ്.</string>
+    <string name="whats_new_report_language_desc">എന്താണ് തെറ്റിയത്, എന്താണ് അയയ്ക്കുന്നത് എന്നിവ ഇപ്പോൾ 40 ഭാഷകളിൽ ലഭ്യമാണ്.</string>
     <string name="whats_new_long_words_title">ലൈബ്രറിയിൽ <annotation type="accent">നീണ്ട വാക്കുകളും</annotation> ഒതുങ്ങും</string>
     <string name="whats_new_long_words_desc">റഷ്യൻ പോലുള്ള നീണ്ട വാക്കുകളുള്ള ഭാഷകളിൽ, ഇമ്പോർട്ട് ബട്ടൺ ഒതുങ്ങാൻ ചെറുതാകും, തലക്കെട്ടുകൾ ഇനി വാക്കിന്റെ നടുവിൽ മുറിയില്ല.</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->

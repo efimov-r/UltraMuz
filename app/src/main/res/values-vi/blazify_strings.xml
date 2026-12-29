@@ -863,8 +863,8 @@
     <string name="whats_new_android_auto_desc">Android Auto mở ở Dành cho bạn, hiển thị bài hát, album và nghệ sĩ của bạn bằng ảnh bìa và tải ngay. Không còn tải mãi trên một số điện thoại.</string>
     <string name="whats_new_wrapped_title">Năm của bạn, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Các bài hát hàng đầu của bạn phát thành một bản mix liền mạch và mỗi trang chuyển động theo nhịp. Mở từ thẻ trên Trang chủ.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">Thêm 18 ngôn ngữ</annotation></string>
-    <string name="whats_new_languages_desc">Mọi màn hình giờ có tiếng Thụy Điển, Phần Lan, Na Uy, Tamil, Telugu, Malayalam, Punjab, Ba Tư, Mã Lai và nhiều hơn nữa.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">Thêm 17 ngôn ngữ</annotation></string>
+    <string name="whats_new_languages_desc">Mọi màn hình giờ có tiếng Thụy Điển, Phần Lan, Na Uy, Tamil, Telugu, Malayalam, Punjab, Mã Lai và nhiều hơn nữa.</string>
     <string name="whats_new_report_title">Báo cáo <annotation type="accent">tự nói lên vấn đề</annotation></string>
     <string name="whats_new_report_desc">Một chạm cho biết điều gì đã sai, và báo cáo mang theo những gì cần để sửa, không có gì riêng tư.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Ít bị dừng hơn</annotation>, nhiều nhạc hơn</string>
@@ -955,7 +955,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> chỉ cách một chạm</string>
     <string name="whats_new_wrapped_button_desc">Nút Wrapped trên thẻ lời chào mở năm của bạn, và khi đóng thẻ Wrapped, ứng dụng giờ sẽ hỏi trước.</string>
     <string name="whats_new_report_language_title">Báo cáo sự cố <annotation type="accent">bằng ngôn ngữ của bạn</annotation></string>
-    <string name="whats_new_report_language_desc">Phần chọn sự cố và nội dung được gửi đi giờ đã có 59 ngôn ngữ.</string>
+    <string name="whats_new_report_language_desc">Phần chọn sự cố và nội dung được gửi đi giờ đã có 40 ngôn ngữ.</string>
     <string name="whats_new_long_words_title">Thư viện hiển thị gọn <annotation type="accent">từ dài</annotation></string>
     <string name="whats_new_long_words_desc">Trong tiếng Nga và các ngôn ngữ có từ dài khác, nút Nhập sẽ thu gọn cho vừa và tiêu đề không còn bị ngắt giữa chừng một từ.</string>
     <string name="artist_follow">Theo dõi</string>

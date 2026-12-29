@@ -870,8 +870,8 @@
     <string name="whats_new_android_auto_desc">Az Android Auto a Neked oldalon nyílik meg, borítóként mutatja a dalaidat, albumaidat és előadóidat, és azonnal betölt. Egyes telefonokon már nem tölt a végtelenségig.</string>
     <string name="whats_new_wrapped_title">Az éved <annotation type="accent">Wrapped</annotation> összegzése</string>
     <string name="whats_new_wrapped_desc">A kedvenc dalaid egyetlen folyamatos mixként szólnak, és minden oldal a ritmusra mozog. A Kezdőlap kártyájáról nyithatod meg.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 új nyelv</annotation></string>
-    <string name="whats_new_languages_desc">Minden képernyő már svédül, finnül, norvégul, tamilul, teluguul, malajálamul, pandzsábiul, perzsául, malájul és más nyelveken is.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 új nyelv</annotation></string>
+    <string name="whats_new_languages_desc">Minden képernyő már svédül, finnül, norvégul, tamilul, teluguul, malajálamul, pandzsábiul, malájul és más nyelveken is.</string>
     <string name="whats_new_report_title">Jelentések, amelyek <annotation type="accent">magukért beszélnek</annotation></string>
     <string name="whats_new_report_desc">Egy koppintás megmondja, mi romlott el, a jelentés pedig elviszi, ami a javításhoz kell, semmi személyeset.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Kevesebb megállás</annotation>, több zene</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title">A <annotation type="accent">Wrapped</annotation> egy koppintásra van</string>
     <string name="whats_new_wrapped_button_desc">Az üdvözlőkártyán lévő Wrapped gomb megnyitja az évedet, a Wrapped kártya bezárása pedig most előbb rákérdez.</string>
     <string name="whats_new_report_language_title">Hibajelentés <annotation type="accent">a saját nyelveden</annotation></string>
-    <string name="whats_new_report_language_desc">Hogy mi romlott el, és mi lesz elküldve, most már 59 nyelven olvasható.</string>
+    <string name="whats_new_report_language_desc">Hogy mi romlott el, és mi lesz elküldve, most már 40 nyelven olvasható.</string>
     <string name="whats_new_long_words_title">A könyvtárban elférnek a <annotation type="accent">hosszú szavak</annotation></string>
     <string name="whats_new_long_words_desc">Oroszul és más hosszú szavas nyelveken az Importálás gomb rövidebb lesz, hogy elférjen, és a címek már nem törnek meg egy szó közepén.</string>
     <string name="artist_follow">Követés</string>

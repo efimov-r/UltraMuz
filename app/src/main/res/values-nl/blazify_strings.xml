@@ -870,8 +870,8 @@
     <string name="whats_new_android_auto_desc">Android Auto opent op Voor jou, toont je nummers, albums en artiesten als hoesjes en laadt meteen. Op sommige telefoons blijft het niet meer eindeloos laden.</string>
     <string name="whats_new_wrapped_title">Jouw jaar, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Je topnummers spelen als één vloeiende mix en elke pagina beweegt op de beat. Open het via de kaart op Thuis.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 nieuwe talen</annotation></string>
-    <string name="whats_new_languages_desc">Elk scherm nu in het Zweeds, Fins, Noors, Tamil, Telugu, Malayalam, Punjabi, Perzisch, Maleis en meer.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 nieuwe talen</annotation></string>
+    <string name="whats_new_languages_desc">Elk scherm nu in het Zweeds, Fins, Noors, Tamil, Telugu, Malayalam, Punjabi, Maleis en meer.</string>
     <string name="whats_new_report_title">Meldingen die <annotation type="accent">zichzelf uitleggen</annotation></string>
     <string name="whats_new_report_desc">Eén tik zegt wat er misging, en de melding bevat wat nodig is om het op te lossen, niets privés.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Minder haperingen</annotation>, meer muziek</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> met één tik</string>
     <string name="whats_new_wrapped_button_desc">De Wrapped-knop op de begroetingskaart opent je jaar, en bij het sluiten van de Wrapped-kaart wordt nu eerst gevraagd of je het zeker weet.</string>
     <string name="whats_new_report_language_title">Meld een probleem <annotation type="accent">in je eigen taal</annotation></string>
-    <string name="whats_new_report_language_desc">Wat er misging en wat er wordt verstuurd, staat nu in 59 talen.</string>
+    <string name="whats_new_report_language_desc">Wat er misging en wat er wordt verstuurd, staat nu in 40 talen.</string>
     <string name="whats_new_long_words_title">Ruimte voor <annotation type="accent">lange woorden</annotation> in de bibliotheek</string>
     <string name="whats_new_long_words_desc">In het Russisch en andere talen met lange woorden wordt de knop Importeren korter zodat hij past, en titels breken niet meer midden in een woord af.</string>
     <string name="artist_follow">Volgen</string>

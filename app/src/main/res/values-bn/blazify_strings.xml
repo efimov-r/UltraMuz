@@ -870,8 +870,8 @@
     <string name="whats_new_android_auto_desc">Android Auto এখন “আপনার জন্য” দিয়ে খোলে, আপনার গান, অ্যালবাম ও শিল্পীদের কভার হিসেবে দেখায় এবং সঙ্গে সঙ্গে লোড হয়। কিছু ফোনে আর অবিরাম লোড হতে থাকে না।</string>
     <string name="whats_new_wrapped_title">আপনার বছর, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">আপনার সেরা গানগুলো একটানা একটি মিক্স হয়ে বাজে, আর প্রতিটি পাতা তালে তালে নড়ে। হোমের কার্ড থেকে খুলুন।</string>
-    <string name="whats_new_languages_title"><annotation type="accent">আরও ১৮টি ভাষা</annotation></string>
-    <string name="whats_new_languages_desc">প্রতিটি স্ক্রিন এখন সুইডিশ, ফিনিশ, নরওয়েজীয়, তামিল, তেলুগু, মালয়ালম, পাঞ্জাবি, ফারসি, মালয় এবং আরও অনেক ভাষায়।</string>
+    <string name="whats_new_languages_title"><annotation type="accent">আরও ১৭টি ভাষা</annotation></string>
+    <string name="whats_new_languages_desc">প্রতিটি স্ক্রিন এখন সুইডিশ, ফিনিশ, নরওয়েজীয়, তামিল, তেলুগু, মালয়ালম, পাঞ্জাবি, মালয় এবং আরও অনেক ভাষায়।</string>
     <string name="whats_new_report_title">রিপোর্ট যা <annotation type="accent">নিজেই বুঝিয়ে দেয়</annotation></string>
     <string name="whats_new_report_desc">এক ট্যাপেই জানা যায় কী সমস্যা হয়েছে, আর রিপোর্টে থাকে ঠিক করার জন্য যা দরকার, ব্যক্তিগত কিছু নয়।</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">কম থামা</annotation>, বেশি গান</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> এখন এক ট্যাপেই</string>
     <string name="whats_new_wrapped_button_desc">গ্রিটিং কার্ডের Wrapped বোতাম আপনার বছরটি খোলে, আর Wrapped কার্ড বন্ধ করার আগে এখন জিজ্ঞেস করা হয়।</string>
     <string name="whats_new_report_language_title"><annotation type="accent">আপনার ভাষায়</annotation> সমস্যা জানান</string>
-    <string name="whats_new_report_language_desc">কী ভুল হয়েছে আর কী পাঠানো হয়, সবই এখন 59টি ভাষায়।</string>
+    <string name="whats_new_report_language_desc">কী ভুল হয়েছে আর কী পাঠানো হয়, সবই এখন 40টি ভাষায়।</string>
     <string name="whats_new_long_words_title">লাইব্রেরিতে <annotation type="accent">লম্বা শব্দ</annotation> আঁটে</string>
     <string name="whats_new_long_words_desc">রুশ ও অন্যান্য লম্বা শব্দের ভাষায় ইমপোর্ট বোতাম জায়গামতো ছোট হয়, আর শিরোনাম আর শব্দের মাঝখানে ভাঙে না।</string>
     <string name="artist_follow">অনুসরণ করুন</string>

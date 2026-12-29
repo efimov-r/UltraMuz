@@ -863,8 +863,8 @@
     <string name="whats_new_android_auto_desc">Android Auto s\'obre a Per a tu, mostra les teves cançons, àlbums i artistes amb portades i carrega a l\'instant. En alguns telèfons ja no es queda carregant.</string>
     <string name="whats_new_wrapped_title">La <annotation type="accent">Recopilació</annotation> del teu any</string>
     <string name="whats_new_wrapped_desc">Les teves cançons preferides sonen com una sola mescla fluida i cada pàgina es mou al ritme. Obre-la des de la targeta de l\'Inici.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 idiomes més</annotation></string>
-    <string name="whats_new_languages_desc">Totes les pantalles ara en suec, finès, noruec, tàmil, telugu, malaiàlam, panjabi, persa, malai i més.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 idiomes més</annotation></string>
+    <string name="whats_new_languages_desc">Totes les pantalles ara en suec, finès, noruec, tàmil, telugu, malaiàlam, panjabi, malai i més.</string>
     <string name="whats_new_report_title">Informes que <annotation type="accent">s\'expliquen sols</annotation></string>
     <string name="whats_new_report_desc">Un toc diu què ha fallat, i l\'informe porta el necessari per arreglar-ho, res de privat.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Menys aturades</annotation>, més música</string>
@@ -969,7 +969,7 @@
     <string name="whats_new_wrapped_button_title">La <annotation type="accent">Recopilació</annotation> a un toc</string>
     <string name="whats_new_wrapped_button_desc">El botó Recopilació de la targeta de salutació obre el teu any, i tancar la targeta de la Recopilació ara demana confirmació.</string>
     <string name="whats_new_report_language_title">Informa d\'un problema <annotation type="accent">en la teva llengua</annotation></string>
-    <string name="whats_new_report_language_desc">Què ha fallat i què s\'envia ara està en 59 llengües.</string>
+    <string name="whats_new_report_language_desc">Què ha fallat i què s\'envia ara està en 40 llengües.</string>
     <string name="whats_new_long_words_title">La biblioteca encaixa <annotation type="accent">paraules llargues</annotation></string>
     <string name="whats_new_long_words_desc">En rus i altres llengües llargues, el botó Importa s\'escurça per cabre i els títols ja no es tallen al mig d\'una paraula.</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->

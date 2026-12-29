@@ -870,8 +870,8 @@
     <string name="whats_new_android_auto_desc">Android Auto öffnet sich bei Für dich, zeigt deine Songs, Alben und Künstler als Cover und lädt sofort. Auf manchen Handys lädt es nicht mehr endlos.</string>
     <string name="whats_new_wrapped_title">Dein Jahr, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Deine Top-Songs laufen als ein fließender Mix, und jede Seite bewegt sich im Takt. Öffne es über die Karte auf der Startseite.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 weitere Sprachen</annotation></string>
-    <string name="whats_new_languages_desc">Jeder Bildschirm jetzt auf Schwedisch, Finnisch, Norwegisch, Tamil, Telugu, Malayalam, Punjabi, Persisch, Malaiisch und mehr.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 weitere Sprachen</annotation></string>
+    <string name="whats_new_languages_desc">Jeder Bildschirm jetzt auf Schwedisch, Finnisch, Norwegisch, Tamil, Telugu, Malayalam, Punjabi, Malaiisch und mehr.</string>
     <string name="whats_new_report_title">Berichte, die <annotation type="accent">sich selbst erklären</annotation></string>
     <string name="whats_new_report_desc">Ein Tipp sagt, was schiefging, und der Bericht enthält, was zur Behebung nötig ist, nichts Privates.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Weniger Aussetzer</annotation>, mehr Musik</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> ist nur einen Tipp entfernt</string>
     <string name="whats_new_wrapped_button_desc">Der Wrapped-Button auf der Begrüßungskarte öffnet dein Jahr, und beim Schließen der Wrapped-Karte wird jetzt erst nachgefragt.</string>
     <string name="whats_new_report_language_title">Problem melden <annotation type="accent">in deiner Sprache</annotation></string>
-    <string name="whats_new_report_language_desc">Was schiefgelaufen ist und was gesendet wird, gibt es jetzt in 59 Sprachen.</string>
+    <string name="whats_new_report_language_desc">Was schiefgelaufen ist und was gesendet wird, gibt es jetzt in 40 Sprachen.</string>
     <string name="whats_new_long_words_title">Die Mediathek passt sich <annotation type="accent">langen Wörtern</annotation> an</string>
     <string name="whats_new_long_words_desc">Auf Russisch und in anderen Sprachen mit langen Wörtern wird der Importieren-Button passend gekürzt, und Titel brechen nicht mehr mitten im Wort um.</string>
     <string name="artist_follow">Folgen</string>

@@ -495,6 +495,13 @@ val LanguageCodeToName =
         "ko" to "한국어",
     )
 
+/**
+ * What App language offers before Android 13. The app has no texts in the languages left out here,
+ * but YouTube speaks them, so Default content language still has them all.
+ */
+val AppLanguageCodes =
+    LanguageCodeToName.keys - setOf("af", "ar", "et", "eu", "fa", "iw", "km", "or", "si", "sl", "sq", "ur")
+
 val CountryCodeToName =
     mapOf(
         "DZ" to "Algeria",

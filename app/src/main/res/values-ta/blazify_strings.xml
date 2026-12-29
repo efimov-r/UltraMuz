@@ -848,8 +848,8 @@
     <string name="whats_new_android_auto_desc">Android Auto “உங்களுக்காக” பகுதியில் திறக்கும், உங்கள் பாடல்கள், ஆல்பங்கள், கலைஞர்களை அட்டைப்படங்களாகக் காட்டி உடனே ஏறும். சில போன்களில் இனி முடிவில்லாமல் ஏற்றிக்கொண்டிருக்காது.</string>
     <string name="whats_new_wrapped_title">உங்கள் ஆண்டு, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">உங்கள் சிறந்த பாடல்கள் ஒரே தொடர் மிக்ஸாக இயங்கும், ஒவ்வொரு பக்கமும் தாளத்திற்கு ஏற்ப அசையும். முகப்பில் உள்ள அட்டையிலிருந்து திறக்கவும்.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">மேலும் 18 மொழிகள்</annotation></string>
-    <string name="whats_new_languages_desc">ஒவ்வொரு திரையும் இப்போது ஸ்வீடிஷ், ஃபின்னிஷ், நார்வேஜியன், தமிழ், தெலுங்கு, மலையாளம், பஞ்சாபி, பாரசீகம், மலாய் மற்றும் பல மொழிகளில்.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">மேலும் 17 மொழிகள்</annotation></string>
+    <string name="whats_new_languages_desc">ஒவ்வொரு திரையும் இப்போது ஸ்வீடிஷ், ஃபின்னிஷ், நார்வேஜியன், தமிழ், தெலுங்கு, மலையாளம், பஞ்சாபி, மலாய் மற்றும் பல மொழிகளில்.</string>
     <string name="whats_new_report_title"><annotation type="accent">தானே விளக்கும்</annotation> புகார்கள்</string>
     <string name="whats_new_report_desc">ஒரே தட்டலில் என்ன தவறு நடந்தது என்று சொல்லும், சரிசெய்யத் தேவையானதைப் புகார் கொண்டு செல்லும், தனிப்பட்டது எதுவும் இல்லை.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">குறைவான நிறுத்தங்கள்</annotation>, அதிக இசை</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> ஒரே தட்டலில்</string>
     <string name="whats_new_wrapped_button_desc">வாழ்த்து அட்டையில் உள்ள Wrapped பொத்தான் உங்கள் ஆண்டைத் திறக்கும். Wrapped அட்டையை மூடும்போது இப்போது முதலில் கேட்கும்.</string>
     <string name="whats_new_report_language_title"><annotation type="accent">உங்கள் மொழியில்</annotation> சிக்கலைப் புகாரளியுங்கள்</string>
-    <string name="whats_new_report_language_desc">என்ன தவறு நடந்தது, என்ன அனுப்பப்படுகிறது என்பவை இப்போது 59 மொழிகளில் உள்ளன.</string>
+    <string name="whats_new_report_language_desc">என்ன தவறு நடந்தது, என்ன அனுப்பப்படுகிறது என்பவை இப்போது 40 மொழிகளில் உள்ளன.</string>
     <string name="whats_new_long_words_title">நூலகத்தில் <annotation type="accent">நீண்ட சொற்களுக்கும்</annotation> இடம்</string>
     <string name="whats_new_long_words_desc">ரஷ்ய மொழி போன்ற நீண்ட சொற்கள் கொண்ட மொழிகளில், இறக்குமதி பொத்தான் பொருந்தும்படி சுருங்குகிறது; தலைப்புகள் இனி சொல்லின் நடுவில் உடையாது.</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->

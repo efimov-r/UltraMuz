@@ -884,8 +884,8 @@
     <string name="whats_new_android_auto_desc">Android Auto se otevře na Pro vás, ukáže vaše skladby, alba a interprety jako obaly a načte se hned. Na některých telefonech už se nenačítá donekonečna.</string>
     <string name="whats_new_wrapped_title">Váš rok, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Vaše nejoblíbenější skladby hrají jako jeden plynulý mix a každá stránka se hýbe do rytmu. Otevřete ho z karty na Domů.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 dalších jazyků</annotation></string>
-    <string name="whats_new_languages_desc">Každá obrazovka nově ve švédštině, finštině, norštině, tamilštině, telugštině, malajálamštině, paňdžábštině, perštině, malajštině a dalších.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 dalších jazyků</annotation></string>
+    <string name="whats_new_languages_desc">Každá obrazovka nově ve švédštině, finštině, norštině, tamilštině, telugštině, malajálamštině, paňdžábštině, malajštině a dalších.</string>
     <string name="whats_new_report_title">Hlášení, která <annotation type="accent">mluví sama za sebe</annotation></string>
     <string name="whats_new_report_desc">Jedno klepnutí řekne, co se pokazilo, a hlášení nese vše potřebné k opravě, nic soukromého.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Méně zastavení</annotation>, více hudby</string>
@@ -976,7 +976,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> na jedno klepnutí</string>
     <string name="whats_new_wrapped_button_desc">Tlačítko Wrapped na uvítací kartě otevře váš rok a zavření karty Wrapped se teď nejdřív zeptá.</string>
     <string name="whats_new_report_language_title">Nahlaste problém <annotation type="accent">ve svém jazyce</annotation></string>
-    <string name="whats_new_report_language_desc">Co se pokazilo a co se odesílá, je teď v 59 jazycích.</string>
+    <string name="whats_new_report_language_desc">Co se pokazilo a co se odesílá, je teď ve 40 jazycích.</string>
     <string name="whats_new_long_words_title">Knihovna zvládne <annotation type="accent">dlouhá slova</annotation></string>
     <string name="whats_new_long_words_desc">V ruštině a dalších jazycích s dlouhými slovy se tlačítko Importovat zkrátí, aby se vešlo, a názvy se už nelámou uprostřed slova.</string>
     <string name="artist_follow">Sledovat</string>

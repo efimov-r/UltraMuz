@@ -870,8 +870,8 @@
     <string name="whats_new_android_auto_desc">Το Android Auto ανοίγει στο Για εσάς, δείχνει τα τραγούδια, τα άλμπουμ και τους καλλιτέχνες σας με εξώφυλλα και φορτώνει αμέσως. Δεν μένει πια να φορτώνει σε ορισμένα κινητά.</string>
     <string name="whats_new_wrapped_title">Η χρονιά σας, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Τα κορυφαία σας τραγούδια παίζουν ως ένα ενιαίο μιξ και κάθε σελίδα κινείται στον ρυθμό. Ανοίξτε το από την κάρτα στην Αρχική.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 ακόμη γλώσσες</annotation></string>
-    <string name="whats_new_languages_desc">Κάθε οθόνη πλέον σε σουηδικά, φινλανδικά, νορβηγικά, ταμίλ, τελούγκου, μαλαγιάλαμ, παντζάμπι, περσικά, μαλαισιανά και άλλες.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 ακόμη γλώσσες</annotation></string>
+    <string name="whats_new_languages_desc">Κάθε οθόνη πλέον σε σουηδικά, φινλανδικά, νορβηγικά, ταμίλ, τελούγκου, μαλαγιάλαμ, παντζάμπι, μαλαισιανά και άλλες.</string>
     <string name="whats_new_report_title">Αναφορές που <annotation type="accent">εξηγούνται μόνες τους</annotation></string>
     <string name="whats_new_report_desc">Ένα πάτημα λέει τι πήγε στραβά, και η αναφορά έχει ό,τι χρειάζεται για τη διόρθωση, τίποτα προσωπικό.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Λιγότερες διακοπές</annotation>, περισσότερη μουσική</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title">Το <annotation type="accent">Wrapped</annotation> με ένα πάτημα</string>
     <string name="whats_new_wrapped_button_desc">Το κουμπί Wrapped στην κάρτα χαιρετισμού ανοίγει τη χρονιά σας, και το κλείσιμο της κάρτας Wrapped τώρα ζητά πρώτα επιβεβαίωση.</string>
     <string name="whats_new_report_language_title">Αναφορά προβλήματος <annotation type="accent">στη γλώσσα σας</annotation></string>
-    <string name="whats_new_report_language_desc">Τι πήγε στραβά και τι αποστέλλεται είναι πλέον σε 59 γλώσσες.</string>
+    <string name="whats_new_report_language_desc">Τι πήγε στραβά και τι αποστέλλεται είναι πλέον σε 40 γλώσσες.</string>
     <string name="whats_new_long_words_title">Η βιβλιοθήκη χωράει <annotation type="accent">μεγάλες λέξεις</annotation></string>
     <string name="whats_new_long_words_desc">Στα ρωσικά και σε άλλες γλώσσες με μεγάλες λέξεις, το κουμπί Εισαγωγή μικραίνει για να χωρέσει και οι τίτλοι δεν κόβονται πια στη μέση μιας λέξης.</string>
     <string name="artist_follow">Ακολούθηση</string>

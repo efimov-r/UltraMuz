@@ -860,8 +860,8 @@
     <string name="whats_new_android_auto_desc">Android Auto ábrese en Para ti, amosa as túas cancións, álbums e artistas con portadas e carga ao instante. Xa non se queda cargando nalgúns teléfonos.</string>
     <string name="whats_new_wrapped_title">O <annotation type="accent">Resumo</annotation> do teu ano</string>
     <string name="whats_new_wrapped_desc">As túas cancións favoritas soan como unha soa mestura fluída e cada páxina móvese ao ritmo. Ábreo desde a tarxeta de Inicio.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 idiomas máis</annotation></string>
-    <string name="whats_new_languages_desc">Todas as pantallas agora en sueco, finés, noruegués, támil, telugu, malaiala, panxabí, persa, malaio e máis.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 idiomas máis</annotation></string>
+    <string name="whats_new_languages_desc">Todas as pantallas agora en sueco, finés, noruegués, támil, telugu, malaiala, panxabí, malaio e máis.</string>
     <string name="whats_new_report_title">Informes que <annotation type="accent">se explican sós</annotation></string>
     <string name="whats_new_report_desc">Un toque di que fallou, e o informe leva o necesario para arranxalo, nada privado.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Menos paradas</annotation>, máis música</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title">O <annotation type="accent">Resumo</annotation> a un toque</string>
     <string name="whats_new_wrapped_button_desc">O botón Resumo da tarxeta de saúdo abre o teu ano, e pechar a tarxeta do Resumo agora pide confirmación.</string>
     <string name="whats_new_report_language_title">Informa dun problema <annotation type="accent">na túa lingua</annotation></string>
-    <string name="whats_new_report_language_desc">Que fallou e que se envía xa está en 59 linguas.</string>
+    <string name="whats_new_report_language_desc">Que fallou e que se envía xa está en 40 linguas.</string>
     <string name="whats_new_long_words_title">A biblioteca admite <annotation type="accent">palabras longas</annotation></string>
     <string name="whats_new_long_words_desc">En ruso e noutras linguas con palabras longas, o botón Importar acúrtase para caber e os títulos xa non se parten no medio dunha palabra.</string>
     <!-- Connection page: proxy, Secure DNS and a connection test -->

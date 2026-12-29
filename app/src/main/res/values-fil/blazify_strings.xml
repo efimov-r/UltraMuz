@@ -848,8 +848,8 @@
     <string name="whats_new_android_auto_desc">Bumubukas ang Android Auto sa Para sa iyo, ipinapakita ang iyong mga kanta, album at artist bilang cover at agad na naglo-load. Hindi na ito naiipit sa pag-load sa ilang phone.</string>
     <string name="whats_new_wrapped_title">Ang taon mo, <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">Tumutugtog ang iyong mga top song bilang isang tuloy-tuloy na mix at gumagalaw ang bawat pahina sa beat. Buksan ito mula sa card sa Home.</string>
-    <string name="whats_new_languages_title"><annotation type="accent">18 pang wika</annotation></string>
-    <string name="whats_new_languages_desc">Bawat screen ay nasa Swedish, Finnish, Norwegian, Tamil, Telugu, Malayalam, Punjabi, Persian, Malay at iba pa.</string>
+    <string name="whats_new_languages_title"><annotation type="accent">17 pang wika</annotation></string>
+    <string name="whats_new_languages_desc">Bawat screen ay nasa Swedish, Finnish, Norwegian, Tamil, Telugu, Malayalam, Punjabi, Malay at iba pa.</string>
     <string name="whats_new_report_title">Mga report na <annotation type="accent">nagpapaliwanag na</annotation></string>
     <string name="whats_new_report_desc">Isang tap lang para sabihin kung ano ang nangyari, at dala ng report ang kailangan para maayos ito, walang pribado.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Mas kaunting hinto</annotation>, mas maraming musika</string>
@@ -962,7 +962,7 @@
     <string name="whats_new_wrapped_button_title">Isang tap na lang ang <annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_button_desc">Binubuksan ng Wrapped button sa greeting card ang taon mo, at nagtatanong muna ngayon bago isara ang Wrapped card.</string>
     <string name="whats_new_report_language_title">Mag-report ng problema <annotation type="accent">sa iyong wika</annotation></string>
-    <string name="whats_new_report_language_desc">Nasa 59 na wika na ang kung ano ang nagkamali at kung ano ang ipinapadala.</string>
+    <string name="whats_new_report_language_desc">Nasa 40 na wika na ang kung ano ang nagkamali at kung ano ang ipinapadala.</string>
     <string name="whats_new_long_words_title">Kasya na sa Library ang <annotation type="accent">mahahabang salita</annotation></string>
     <string name="whats_new_long_words_desc">Sa Russian at iba pang wikang mahahaba ang salita, umiikli ang I-import button para magkasya, at hindi na nahahati ang mga pamagat sa gitna ng salita.</string>
     <string name="artist_follow">I-follow</string>

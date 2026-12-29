@@ -195,7 +195,7 @@ Gradle: heap 4 ГБ, параллельная сборка, configuration cache;
 ## Строки и переводы
 
 - `res/values/strings.xml` — унаследованные строки, `res/values/blazify_strings.xml` — новые. Новую строку добавлять в `blazify_strings.xml`.
-- Переводы — `res/values-*` с теми же двумя файлами, часть языков только с `blazify_strings.xml`. Ведутся через Weblate; отсутствие перевода lint не считает ошибкой (`app/lint.xml`).
+- Переводы — `res/values-*` с теми же двумя файлами, у вариантов `bn-rIN` и `en-rCA` только `strings.xml`. Всего 40 языков вместе с английским, все слева направо; неполных нет ([decisions.md](decisions.md)). У автора ведутся через Weblate; отсутствие перевода lint не считает ошибкой (`app/lint.xml`).
 - Changelog в приложении — `app/src/main/assets/changelog.json` и релизы репозитория с GitHub. У автора файл собирает скрипт, у нас он пуст, а скрипт удалён ([decisions.md](decisions.md)).
 - Карточки «What's new» — новый `WhatsNewRelease` сверху списка в `WhatsNewCatalog.kt` и строки к нему; версия — это версия Blazify, в `main` её сравнивают с `BLAZIFY_VERSION`, а не с `versionName` ([decisions.md](decisions.md)).
 

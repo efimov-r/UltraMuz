@@ -863,8 +863,8 @@
     <string name="whats_new_android_auto_desc">Android Auto 一開啟就是「為你推薦」，以封面顯示你的歌曲、專輯和藝人，而且立即載入。部分手機上不再一直轉圈載入。</string>
     <string name="whats_new_wrapped_title">你的年度<annotation type="accent">Wrapped</annotation></string>
     <string name="whats_new_wrapped_desc">你的熱門歌曲串成一段流暢的混音播放，每一頁都隨節拍律動。從首頁的卡片開啟。</string>
-    <string name="whats_new_languages_title"><annotation type="accent">新增 18 種語言</annotation></string>
-    <string name="whats_new_languages_desc">所有畫面現已支援瑞典文、芬蘭文、挪威文、泰米爾文、泰盧固文、馬拉雅拉姆文、旁遮普文、波斯文、馬來文等。</string>
+    <string name="whats_new_languages_title"><annotation type="accent">新增 17 種語言</annotation></string>
+    <string name="whats_new_languages_desc">所有畫面現已支援瑞典文、芬蘭文、挪威文、泰米爾文、泰盧固文、馬拉雅拉姆文、旁遮普文、馬來文等。</string>
     <string name="whats_new_report_title"><annotation type="accent">一看就懂</annotation>的問題回報</string>
     <string name="whats_new_report_desc">輕觸一下就說明出了什麼問題，回報只帶修復所需的資訊，不含任何隱私。</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">更少中斷</annotation>，更多音樂</string>
@@ -955,7 +955,7 @@
     <string name="whats_new_wrapped_button_title"><annotation type="accent">Wrapped</annotation> 一點即開</string>
     <string name="whats_new_wrapped_button_desc">問候卡片上的 Wrapped 按鈕會開啟你的這一年；現在關閉 Wrapped 卡片前會先詢問。</string>
     <string name="whats_new_report_language_title">用<annotation type="accent">你的語言</annotation>回報問題</string>
-    <string name="whats_new_report_language_desc">出了什麼問題、會送出哪些內容，現已支援 59 種語言。</string>
+    <string name="whats_new_report_language_desc">出了什麼問題、會送出哪些內容，現已支援 40 種語言。</string>
     <string name="whats_new_long_words_title">媒體庫容得下<annotation type="accent">長單字</annotation></string>
     <string name="whats_new_long_words_desc">在俄語等單字較長的語言中，「匯入」按鈕會縮短以放得下，標題也不會再從單字中間斷開。</string>
     <string name="artist_follow">追蹤</string>

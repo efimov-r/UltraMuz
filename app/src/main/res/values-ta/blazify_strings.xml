@@ -274,31 +274,6 @@
     <string name="sleep_timer_stop_after_current_song_description">நிறுத்துவதற்கு முன் தற்போது ஒலிக்கும் பாடல் முடியும் வரை காத்திருக்கும்</string>
     <string name="sleep_timer_fade_out_title">மெல்ல மங்கச் செய்</string>
     <string name="sleep_timer_fade_out_description">கடைசி நிமிடத்தில் ஒலியளவை மெல்லக் குறைக்கும்</string>
-    <string name="alarm">அலாரம்</string>
-    <string name="alarm_enabled">அலாரத்தை இயக்கு</string>
-    <string name="alarm_time">அலாரம் நேரம்</string>
-    <string name="alarm_playlist">பிளேலிஸ்ட்</string>
-    <string name="alarm_select_playlist">பிளேலிஸ்ட்டைத் தேர்ந்தெடு</string>
-    <string name="alarm_no_playlists">பிளேலிஸ்ட்கள் எதுவும் இல்லை</string>
-    <string name="alarm_selected">தேர்ந்தெடுக்கப்பட்டது</string>
-    <string name="alarm_add">அலாரம் சேர்</string>
-    <string name="alarm_empty">இன்னும் அலாரங்கள் இல்லை. திட்டமிட்ட இயக்கத்தைத் தொடங்க ஒன்றைச் சேர்க்கவும்</string>
-    <string name="alarm_disabled">முடக்கப்பட்டது</string>
-    <string name="alarm_random_enabled">சீரற்ற முறை</string>
-    <string name="alarm_random_disabled">வரிசைப்படி</string>
-    <string name="alarm_next_prefix">அடுத்து: %s</string>
-    <string name="alarm_new">புதிய அலாரம்</string>
-    <string name="alarm_edit">அலாரத்தைத் திருத்து</string>
-    <string name="alarm_save">சேமி</string>
-    <string name="alarm_time_picker_value">நேரம்: %s</string>
-    <string name="alarm_delete">அலாரத்தை நீக்கு</string>
-    <string name="alarm_duplicate_time_warning">இதே நேரத்தில் வேறொரு அலாரம் ஏற்கனவே உள்ளது. இரண்டும் ஒரே நேரத்தில் இயங்கினால், ஒன்று மட்டுமே ஒலிக்கக்கூடும்</string>
-    <string name="alarm_random_song">பிளேலிஸ்ட்டிலிருந்து சீரற்ற பாடலை இயக்கு</string>
-    <string name="alarm_not_scheduled">திட்டமிடப்படவில்லை</string>
-    <string name="alarm_exact_permission_title">துல்லியமான அலாரங்களை அனுமதி</string>
-    <string name="alarm_exact_permission_desc">துல்லியமான அலாரம் நேரத்துக்கு அனுமதி அளிக்கும், ஆப் பின்னணியில் இருக்கும்போது நம்பகத்தன்மையை மேம்படுத்தும்</string>
-    <string name="alarm_battery_optimization_title">பேட்டரி மேம்படுத்தல்</string>
-    <string name="alarm_battery_optimization_desc">பின்னணியில் அலாரம் நம்பகமாக இயங்க பேட்டரி மேம்படுத்தலை முடக்கவும்</string>
     <string name="disable_load_more_when_repeat_all">எல்லாவற்றையும் மீண்டும் இயக்கும் பயன்முறையில் தானியங்கு ஏற்றலை முடக்கு</string>
     <string name="disable_load_more_when_repeat_all_desc">எல்லாவற்றையும் மீண்டும் இயக்கல் இயக்கத்தில் இருக்கும்போது மேலும் பாடல்களையோ ஒத்த உள்ளடக்கத்தையோ தானாக ஏற்ற வேண்டாம்</string>
     <string name="pause_music_when_media_is_muted">மீடியா ஒலி அணைக்கப்படும்போது இசையை இடைநிறுத்து</string>
@@ -991,10 +966,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d முறை</item>
         <item quantity="other">%1$d முறை</item>
-    </plurals>
-    <plurals name="alarm_playlist_song_count">
-        <item quantity="one">%d பாடல்</item>
-        <item quantity="other">%d பாடல்கள்</item>
     </plurals>
     <plurals name="band_count">
         <item quantity="one">%d பேண்ட்</item>

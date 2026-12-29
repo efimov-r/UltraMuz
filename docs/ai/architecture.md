@@ -57,7 +57,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | `festival` | праздничные оформления |
 | `lyrics` | источники текстов и их порядок, разбор, перевод |
 | `models` | модели уровня приложения (`MediaMetadata` и другие) |
-| `playback` | сервис плеера, очереди, загрузки, Android Auto, таймер сна, будильник |
+| `playback` | сервис плеера, очереди, загрузки, Android Auto, таймер сна |
 | `quicksettings` | плитка распознавания |
 | `recognition` | распознавание песни по микрофону: запись, отпечаток на телефоне, запрос к Shazam на 4-й, 8-й и 12-й секунде; с плитки работает через foreground service |
 | `ui` | экраны, компоненты, меню, плеер, тема |
@@ -140,7 +140,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 | | Что |
 |---|---|
-| Попадает | все таблицы базы; все ключи DataStore, в том числе будильники, cookie YouTube, сессия Last.fm, API-ключи переводчиков, пароль proxy |
+| Попадает | все таблицы базы; все ключи DataStore, в том числе cookie YouTube, сессия Last.fm, API-ключи переводчиков, пароль proxy |
 | Не попадает: файлы | скачанное и кэш плеера, индекс загрузок (`exoplayer_internal.db`), сами локальные файлы, свои обложки локальных плейлистов (лежат в `cacheDir`, в базе только ссылка) |
 | Не попадает: SharedPreferences | профили эквалайзера (`nanosonic_eq_profiles`), bass boost, virtualizer и реверберация (`blazify_audio_effects`) |
 

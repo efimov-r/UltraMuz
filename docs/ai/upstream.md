@@ -256,4 +256,11 @@ Varispeed удалён 2026-12-30 ([decisions.md](decisions.md)):
 - Не возвращать строки `skip_silence_instant*`. Описание `skip_silence_desc` у нас своё, «вырезать» вместо «ускорять»: при конфликте оставить наше.
 - После слияния искать `SilenceDetector` и `SilenceInstant` по `app/src` без учёта регистра: остаться должен только `baseline-prof.txt`.
 
+Будильник удалён 2026-12-30 ([decisions.md](decisions.md)):
+
+- Папку `playback/alarm/`, `AlarmSettings.kt`, `warning.xml` и `add_circle.xml` оставить удалёнными. Иконку вернуть, если автор начал использовать её в другом месте.
+- В `MusicService.kt` не возвращать `handleAlarmTrigger()`, `ACTION_ALARM_TRIGGER` и `EXTRA_ALARM_*`, в `PreferenceKeys.kt` — `AlarmEntriesKey`, в манифесте — `MusicAlarmRescheduleReceiver` и `SCHEDULE_EXACT_ALARM`. `RECEIVE_BOOT_COMPLETED` нужен загрузкам, его оставить.
+- Не возвращать строки `alarm` и `alarm_*`.
+- После слияния искать `alarm` по `app/src` без учёта регистра: остаться должны `StorageSettings.kt` и `LocalMusic.kt` (звуки будильников в папке с музыкой) и `baseline-prof.txt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

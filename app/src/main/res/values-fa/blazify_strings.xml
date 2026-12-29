@@ -278,31 +278,6 @@
     <string name="sleep_timer_stop_after_current_song_description">پیش از توقف، صبر می‌کند تا آهنگ در حال پخش تمام شود</string>
     <string name="sleep_timer_fade_out_title">محو تدریجی</string>
     <string name="sleep_timer_fade_out_description">صدا در دقیقه آخر کم‌کم محو می‌شود</string>
-    <string name="alarm">زنگ هشدار</string>
-    <string name="alarm_enabled">فعال کردن زنگ هشدار</string>
-    <string name="alarm_time">زمان زنگ</string>
-    <string name="alarm_playlist">فهرست پخش</string>
-    <string name="alarm_select_playlist">انتخاب فهرست پخش</string>
-    <string name="alarm_no_playlists">فهرست پخشی پیدا نشد</string>
-    <string name="alarm_selected">انتخاب‌شده</string>
-    <string name="alarm_add">افزودن زنگ</string>
-    <string name="alarm_empty">هنوز زنگی ندارید. یکی اضافه کنید تا پخش زمان‌بندی‌شده شروع شود</string>
-    <string name="alarm_disabled">غیرفعال</string>
-    <string name="alarm_random_enabled">تصادفی</string>
-    <string name="alarm_random_disabled">به ترتیب</string>
-    <string name="alarm_next_prefix">بعدی: %s</string>
-    <string name="alarm_new">زنگ جدید</string>
-    <string name="alarm_edit">ویرایش زنگ</string>
-    <string name="alarm_save">ذخیره</string>
-    <string name="alarm_time_picker_value">زمان: %s</string>
-    <string name="alarm_delete">حذف زنگ</string>
-    <string name="alarm_duplicate_time_warning">زنگ دیگری در همین زمان وجود دارد. اگر هر دو هم‌زمان به صدا درآیند، ممکن است فقط یکی پخش شود</string>
-    <string name="alarm_random_song">پخش یک آهنگ تصادفی از فهرست پخش</string>
-    <string name="alarm_not_scheduled">زمان‌بندی نشده</string>
-    <string name="alarm_exact_permission_title">اجازه زنگ‌های دقیق</string>
-    <string name="alarm_exact_permission_desc">اجازه زمان‌بندی دقیق زنگ را می‌دهد تا وقتی برنامه در پس‌زمینه است، زنگ مطمئن‌تر کار کند</string>
-    <string name="alarm_battery_optimization_title">بهینه‌سازی باتری</string>
-    <string name="alarm_battery_optimization_desc">بهینه‌سازی باتری را غیرفعال کنید تا زنگ در پس‌زمینه مطمئن‌تر کار کند</string>
     <string name="disable_load_more_when_repeat_all">غیرفعال کردن بارگیری خودکار در حالت تکرار همه</string>
     <string name="disable_load_more_when_repeat_all_desc">وقتی تکرار همه روشن است، آهنگ یا محتوای مشابه بیشتری خودکار بارگیری نشود</string>
     <string name="pause_music_when_media_is_muted">مکث موسیقی وقتی صدای رسانه بی‌صداست</string>
@@ -991,10 +966,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d بار</item>
         <item quantity="other">%1$d بار</item>
-    </plurals>
-    <plurals name="alarm_playlist_song_count">
-        <item quantity="one">%d آهنگ</item>
-        <item quantity="other">%d آهنگ</item>
     </plurals>
     <plurals name="band_count">
         <item quantity="one">%d باند</item>

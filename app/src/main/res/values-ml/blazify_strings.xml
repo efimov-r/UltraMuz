@@ -269,31 +269,6 @@
     <string name="sleep_timer_stop_after_current_song_description">നിർത്തുന്നതിന് മുമ്പ് ഇപ്പോൾ പ്ലേ ചെയ്യുന്ന പാട്ട് തീരുന്നതുവരെ കാത്തിരിക്കുന്നു</string>
     <string name="sleep_timer_fade_out_title">ഫേഡ് ഔട്ട്</string>
     <string name="sleep_timer_fade_out_description">അവസാന മിനിറ്റിൽ ശബ്ദം പതിയെ കുറയ്ക്കുന്നു</string>
-    <string name="alarm">അലാറം</string>
-    <string name="alarm_enabled">അലാറം ഓണാക്കുക</string>
-    <string name="alarm_time">അലാറം സമയം</string>
-    <string name="alarm_playlist">പ്ലേലിസ്റ്റ്</string>
-    <string name="alarm_select_playlist">പ്ലേലിസ്റ്റ് തിരഞ്ഞെടുക്കുക</string>
-    <string name="alarm_no_playlists">പ്ലേലിസ്റ്റുകളൊന്നും കണ്ടെത്തിയില്ല</string>
-    <string name="alarm_selected">തിരഞ്ഞെടുത്തു</string>
-    <string name="alarm_add">അലാറം ചേർക്കുക</string>
-    <string name="alarm_empty">ഇതുവരെ അലാറങ്ങളൊന്നുമില്ല. ഷെഡ്യൂൾ ചെയ്ത പ്ലേബാക്ക് തുടങ്ങാൻ ഒന്ന് ചേർക്കുക</string>
-    <string name="alarm_disabled">ഓഫാണ്</string>
-    <string name="alarm_random_enabled">റാൻഡം</string>
-    <string name="alarm_random_disabled">ക്രമത്തിൽ</string>
-    <string name="alarm_next_prefix">അടുത്തത്: %s</string>
-    <string name="alarm_new">പുതിയ അലാറം</string>
-    <string name="alarm_edit">അലാറം എഡിറ്റ് ചെയ്യുക</string>
-    <string name="alarm_save">സേവ്</string>
-    <string name="alarm_time_picker_value">സമയം: %s</string>
-    <string name="alarm_delete">അലാറം ഡിലീറ്റ് ചെയ്യുക</string>
-    <string name="alarm_duplicate_time_warning">ഈ സമയത്ത് മറ്റൊരു അലാറം ഇതിനകം ഉണ്ട്. രണ്ടും ഒരേ സമയം അടിച്ചാൽ, ഒന്ന് മാത്രമേ പ്ലേ ചെയ്തേക്കൂ</string>
-    <string name="alarm_random_song">പ്ലേലിസ്റ്റിൽ നിന്ന് ഒരു റാൻഡം പാട്ട് പ്ലേ ചെയ്യുക</string>
-    <string name="alarm_not_scheduled">ഷെഡ്യൂൾ ചെയ്തിട്ടില്ല</string>
-    <string name="alarm_exact_permission_title">കൃത്യമായ അലാറങ്ങൾ അനുവദിക്കുക</string>
-    <string name="alarm_exact_permission_desc">കൃത്യമായ അലാറം സമയത്തിന് അനുമതി നൽകുന്നു, ആപ്പ് പശ്ചാത്തലത്തിലായിരിക്കുമ്പോൾ വിശ്വാസ്യത കൂട്ടുന്നു</string>
-    <string name="alarm_battery_optimization_title">ബാറ്ററി ഒപ്റ്റിമൈസേഷൻ</string>
-    <string name="alarm_battery_optimization_desc">പശ്ചാത്തലത്തിൽ അലാറം കൂടുതൽ വിശ്വസനീയമായി പ്രവർത്തിക്കാൻ ബാറ്ററി ഒപ്റ്റിമൈസേഷൻ ഓഫാക്കുക</string>
     <string name="disable_load_more_when_repeat_all">എല്ലാം റിപീറ്റ് മോഡിൽ ഓട്ടോ-ലോഡ് ഓഫാക്കുക</string>
     <string name="disable_load_more_when_repeat_all_desc">എല്ലാം റിപീറ്റ് ഓണായിരിക്കുമ്പോൾ കൂടുതൽ പാട്ടുകളോ സമാന ഉള്ളടക്കമോ സ്വയം ലോഡ് ചെയ്യരുത്</string>
     <string name="pause_music_when_media_is_muted">മീഡിയ മ്യൂട്ട് ചെയ്യുമ്പോൾ സംഗീതം താൽക്കാലികമായി നിർത്തുക</string>
@@ -991,10 +966,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d തവണ</item>
         <item quantity="other">%1$d തവണ</item>
-    </plurals>
-    <plurals name="alarm_playlist_song_count">
-        <item quantity="one">%d പാട്ട്</item>
-        <item quantity="other">%d പാട്ടുകൾ</item>
     </plurals>
     <plurals name="band_count">
         <item quantity="one">%d ബാൻഡ്</item>

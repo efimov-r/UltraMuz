@@ -278,31 +278,6 @@
     <string name="sleep_timer_stop_after_current_song_description">ఆపే ముందు ప్రస్తుతం ప్లే అవుతున్న పాట పూర్తయ్యే వరకు వేచి ఉంటుంది</string>
     <string name="sleep_timer_fade_out_title">ఫేడ్ అవుట్</string>
     <string name="sleep_timer_fade_out_description">చివరి నిమిషంలో వాల్యూమ్‌ను క్రమంగా తగ్గిస్తుంది</string>
-    <string name="alarm">అలారం</string>
-    <string name="alarm_enabled">అలారం ఆన్ చేయి</string>
-    <string name="alarm_time">అలారం సమయం</string>
-    <string name="alarm_playlist">ప్లేలిస్ట్</string>
-    <string name="alarm_select_playlist">ప్లేలిస్ట్ ఎంచుకోండి</string>
-    <string name="alarm_no_playlists">ప్లేలిస్ట్‌లు ఏవీ లేవు</string>
-    <string name="alarm_selected">ఎంచుకోబడింది</string>
-    <string name="alarm_add">అలారం జోడించు</string>
-    <string name="alarm_empty">ఇంకా అలారాలు లేవు. షెడ్యూల్ చేసిన ప్లేబ్యాక్ మొదలుపెట్టడానికి ఒకటి జోడించండి</string>
-    <string name="alarm_disabled">ఆఫ్‌లో ఉంది</string>
-    <string name="alarm_random_enabled">యాదృచ్ఛికం</string>
-    <string name="alarm_random_disabled">క్రమంలో</string>
-    <string name="alarm_next_prefix">తదుపరి: %s</string>
-    <string name="alarm_new">కొత్త అలారం</string>
-    <string name="alarm_edit">అలారం సవరించు</string>
-    <string name="alarm_save">సేవ్ చేయి</string>
-    <string name="alarm_time_picker_value">సమయం: %s</string>
-    <string name="alarm_delete">అలారం తొలగించు</string>
-    <string name="alarm_duplicate_time_warning">ఈ సమయానికి ఇప్పటికే మరో అలారం ఉంది. రెండూ ఒకేసారి మోగితే, ఒకటి మాత్రమే ప్లే కావచ్చు</string>
-    <string name="alarm_random_song">ప్లేలిస్ట్ నుండి యాదృచ్ఛిక పాటను ప్లే చేయి</string>
-    <string name="alarm_not_scheduled">షెడ్యూల్ చేయలేదు</string>
-    <string name="alarm_exact_permission_title">ఖచ్చితమైన అలారాలను అనుమతించు</string>
-    <string name="alarm_exact_permission_desc">ఖచ్చితమైన అలారం సమయానికి అనుమతి ఇస్తుంది, యాప్ బ్యాక్‌గ్రౌండ్‌లో ఉన్నప్పుడు విశ్వసనీయతను పెంచుతుంది</string>
-    <string name="alarm_battery_optimization_title">బ్యాటరీ ఆప్టిమైజేషన్</string>
-    <string name="alarm_battery_optimization_desc">బ్యాక్‌గ్రౌండ్‌లో అలారం మరింత విశ్వసనీయంగా పనిచేయడానికి బ్యాటరీ ఆప్టిమైజేషన్‌ను ఆఫ్ చేయండి</string>
     <string name="disable_load_more_when_repeat_all">అన్నీ రిపీట్ మోడ్‌లో ఆటో-లోడ్ ఆఫ్ చేయి</string>
     <string name="disable_load_more_when_repeat_all_desc">అన్నీ రిపీట్ ఆన్‌లో ఉన్నప్పుడు మరిన్ని పాటలు లేదా ఇలాంటి కంటెంట్‌ను ఆటోమేటిక్‌గా లోడ్ చేయవద్దు</string>
     <string name="pause_music_when_media_is_muted">మీడియా మ్యూట్ అయినప్పుడు సంగీతాన్ని పాజ్ చేయి</string>
@@ -991,10 +966,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d సారి</item>
         <item quantity="other">%1$d సార్లు</item>
-    </plurals>
-    <plurals name="alarm_playlist_song_count">
-        <item quantity="one">%d పాట</item>
-        <item quantity="other">%d పాటలు</item>
     </plurals>
     <plurals name="band_count">
         <item quantity="one">%d బ్యాండ్</item>

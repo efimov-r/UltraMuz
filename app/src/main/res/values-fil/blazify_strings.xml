@@ -274,31 +274,6 @@
     <string name="sleep_timer_stop_after_current_song_description">Hinihintay matapos ang kasalukuyang kanta bago huminto</string>
     <string name="sleep_timer_fade_out_title">Fade out</string>
     <string name="sleep_timer_fade_out_description">Unti-unting hinihinaan ang volume sa huling minuto</string>
-    <string name="alarm">Alarm</string>
-    <string name="alarm_enabled">Paganahin ang alarm</string>
-    <string name="alarm_time">Oras ng alarm</string>
-    <string name="alarm_playlist">Playlist</string>
-    <string name="alarm_select_playlist">Pumili ng playlist</string>
-    <string name="alarm_no_playlists">Walang nahanap na playlist</string>
-    <string name="alarm_selected">Napili</string>
-    <string name="alarm_add">Magdagdag ng alarm</string>
-    <string name="alarm_empty">Wala pang alarm. Magdagdag ng isa para simulan ang nakatakdang pagtugtog</string>
-    <string name="alarm_disabled">Naka-off</string>
-    <string name="alarm_random_enabled">Random</string>
-    <string name="alarm_random_disabled">Sunod-sunod</string>
-    <string name="alarm_next_prefix">Susunod: %s</string>
-    <string name="alarm_new">Bagong alarm</string>
-    <string name="alarm_edit">Baguhin ang alarm</string>
-    <string name="alarm_save">I-save</string>
-    <string name="alarm_time_picker_value">Oras: %s</string>
-    <string name="alarm_delete">Burahin ang alarm</string>
-    <string name="alarm_duplicate_time_warning">May ibang alarm na sa oras na ito. Kung sabay silang tumunog, maaaring isa lang ang tumugtog</string>
-    <string name="alarm_random_song">Magpatugtog ng random na kanta mula sa playlist</string>
-    <string name="alarm_not_scheduled">Hindi nakatakda</string>
-    <string name="alarm_exact_permission_title">Payagan ang eksaktong alarm</string>
-    <string name="alarm_exact_permission_desc">Nagbibigay ng pahintulot para sa eksaktong oras ng alarm, para mas maaasahan ito kapag nasa background ang app</string>
-    <string name="alarm_battery_optimization_title">Battery optimization</string>
-    <string name="alarm_battery_optimization_desc">I-disable ang battery optimization para mas maaasahan ang alarm sa background</string>
     <string name="disable_load_more_when_repeat_all">I-disable ang auto-load kapag inuulit ang lahat</string>
     <string name="disable_load_more_when_repeat_all_desc">Huwag awtomatikong mag-load ng higit pang kanta o katulad na nilalaman kapag naka-on ang ulitin lahat</string>
     <string name="pause_music_when_media_is_muted">I-pause ang musika kapag naka-mute ang media</string>
@@ -991,10 +966,6 @@
     <plurals name="repeat_times_count">
         <item quantity="one">%1$d beses</item>
         <item quantity="other">%1$d beses</item>
-    </plurals>
-    <plurals name="alarm_playlist_song_count">
-        <item quantity="one">%d kanta</item>
-        <item quantity="other">%d kanta</item>
     </plurals>
     <plurals name="band_count">
         <item quantity="one">%d band</item>

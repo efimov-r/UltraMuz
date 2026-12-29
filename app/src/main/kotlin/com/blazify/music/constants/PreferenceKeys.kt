@@ -85,7 +85,6 @@ val SeekAmountSecondsKey = intPreferencesKey("seekAmountSeconds")
 val PauseOnMute = booleanPreferencesKey("pauseOnMute")
 val ResumeOnBluetoothConnectKey = booleanPreferencesKey("resumeOnBluetoothConnect")
 val KeepScreenOn = booleanPreferencesKey("keepScreenOn")
-val AlarmEntriesKey = stringPreferencesKey("alarmEntries")
 
 enum class SliderStyle {
     DEFAULT,

@@ -277,31 +277,6 @@
     <string name="sleep_timer_stop_after_current_song_description">Menunggu lagu yang sedang dimainkan selesai sebelum berhenti</string>
     <string name="sleep_timer_fade_out_title">Pudar keluar</string>
     <string name="sleep_timer_fade_out_description">Memperlahankan kelantangan secara beransur-ansur pada minit terakhir</string>
-    <string name="alarm">Penggera</string>
-    <string name="alarm_enabled">Dayakan penggera</string>
-    <string name="alarm_time">Masa penggera</string>
-    <string name="alarm_playlist">Senarai main</string>
-    <string name="alarm_select_playlist">Pilih senarai main</string>
-    <string name="alarm_no_playlists">Tiada senarai main ditemui</string>
-    <string name="alarm_selected">Dipilih</string>
-    <string name="alarm_add">Tambah penggera</string>
-    <string name="alarm_empty">Belum ada penggera. Tambah satu untuk memulakan main balik berjadual</string>
-    <string name="alarm_disabled">Dinyahdayakan</string>
-    <string name="alarm_random_enabled">Rawak</string>
-    <string name="alarm_random_disabled">Mengikut urutan</string>
-    <string name="alarm_next_prefix">Seterusnya: %s</string>
-    <string name="alarm_new">Penggera baharu</string>
-    <string name="alarm_edit">Edit penggera</string>
-    <string name="alarm_save">Simpan</string>
-    <string name="alarm_time_picker_value">Masa: %s</string>
-    <string name="alarm_delete">Padam penggera</string>
-    <string name="alarm_duplicate_time_warning">Penggera lain sudah wujud pada masa ini. Jika kedua-duanya berbunyi serentak, mungkin hanya satu yang dimainkan</string>
-    <string name="alarm_random_song">Mainkan lagu rawak daripada senarai main</string>
-    <string name="alarm_not_scheduled">Tidak dijadualkan</string>
-    <string name="alarm_exact_permission_title">Benarkan penggera tepat</string>
-    <string name="alarm_exact_permission_desc">Memberi kebenaran untuk pemasaan penggera yang tepat, meningkatkan kebolehpercayaan apabila aplikasi berada di latar belakang</string>
-    <string name="alarm_battery_optimization_title">Pengoptimuman bateri</string>
-    <string name="alarm_battery_optimization_desc">Nyahdayakan pengoptimuman bateri supaya penggera lebih boleh dipercayai di latar belakang</string>
     <string name="disable_load_more_when_repeat_all">Nyahdayakan muat automatik dalam mod ulang semua</string>
     <string name="disable_load_more_when_repeat_all_desc">Jangan muatkan lebih banyak lagu atau kandungan serupa secara automatik apabila ulang semua didayakan</string>
     <string name="pause_music_when_media_is_muted">Jeda muzik apabila media dibisukan</string>
@@ -989,9 +964,6 @@
     <string name="wrapped_msg_fallback_reveal">Tetapi anda pasti telah mendengar **%d minit** muzik.</string>
     <plurals name="repeat_times_count">
         <item quantity="other">%1$d kali</item>
-    </plurals>
-    <plurals name="alarm_playlist_song_count">
-        <item quantity="other">%d lagu</item>
     </plurals>
     <plurals name="band_count">
         <item quantity="other">%d jalur</item>

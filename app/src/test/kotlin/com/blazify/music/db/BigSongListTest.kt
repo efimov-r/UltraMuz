@@ -74,11 +74,6 @@ class BigSongListTest {
     }
 
     @Test
-    fun `the artist screen still finds the saved page`() = runBlocking {
-        assertEquals(page, database.artist("artist").first()?.artist?.cachedPageJson)
-    }
-
-    @Test
     fun `the library cards get their count and four covers`() = runBlocking {
         assertEquals(SONGS, database.likedSongsCount().first())
         assertEquals(4, database.downloadedSongThumbnails().first().size)

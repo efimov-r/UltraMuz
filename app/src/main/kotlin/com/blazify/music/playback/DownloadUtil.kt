@@ -179,7 +179,6 @@ constructor(
                             contentLength = actualContentLength,
                             loudnessDb = playbackData.audioConfig?.loudnessDb,
                             perceptualLoudnessDb = playbackData.audioConfig?.perceptualLoudnessDb,
-                            playbackUrl = playbackData.playbackTracking?.videostatsPlaybackUrl?.baseUrl
                         ),
                     )
                 }

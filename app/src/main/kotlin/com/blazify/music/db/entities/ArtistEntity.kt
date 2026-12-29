@@ -30,6 +30,8 @@ data class ArtistEntity(
     val isLocal: Boolean = false,
     @ColumnInfo(name = "isPodcastChannel", defaultValue = false.toString())
     val isPodcastChannel: Boolean = false,
+    // Pages are kept in files now (KeptArtistPages). A row from before may still hold one until the
+    // artist is opened again. The column goes with the next change of the database.
     @ColumnInfo(name = "cachedPageJson")
     val cachedPageJson: String? = null
 ) {

@@ -203,4 +203,10 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 - Не возвращать `kuromoji` и `tinypinyin` в `libs.versions.toml`, `app/build.gradle.kts` и `proguard-rules.pro`.
 - В `MainActivity.kt` `BottomSheetPlayer` вызывается один раз, а не в двух ветках, как у автора: иначе текст и очередь закрываются при повороте ([gotchas.md](gotchas.md)). Правки автора в обеих ветках переносить в этот один вызов.
 
+Лишнее в базу не пишем с 2026-12-29 ([decisions.md](decisions.md)):
+
+- В `MusicService.kt` не возвращать сохранение похожих песен в `recoverSong()`: у нас это `saveRelatedSongs()`, вызов в `onPlaybackStatsReady()`. Правки автора в этом куске переносить туда.
+- В `FormatEntity(...)` в `MusicService.kt` и `DownloadUtil.kt` не возвращать `playbackUrl`.
+- В `ArtistViewModel.kt` страница артиста читается и пишется через `KeptArtistPages`, а не `cachedPageJson`; добавление артиста в базу при просмотре не возвращать.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

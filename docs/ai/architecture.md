@@ -111,6 +111,8 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 |---|---|---|
 | `@PlayerCache` | `filesDir/exoplayer` | LRU, по умолчанию 1024 МБ, −1 — без предела |
 | `@DownloadCache` | `filesDir/download` | без вытеснения |
+| `KeptArtistPages` | `cacheDir/artist_pages` | последние 100 страниц артистов |
+| `KeptHome` | `filesDir/kept_home.json` | последняя Главная, до 3 дней |
 
 ## База данных
 
@@ -204,4 +206,4 @@ Gradle: heap 4 ГБ, параллельная сборка, configuration cache;
 
 ## Тесты
 
-Unit-тесты — `app/src/test` (38 файлов), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.
+Unit-тесты — `app/src/test` (39 файлов), `innertube/src/test`, `betterlyrics/src/test`. Инструментальных тестов и CI в репозитории нет.

@@ -20,7 +20,7 @@ data class AlbumWithSongs(
         // Every column but cachedPageJson. That one holds a whole artist page, and a list of
         // songs reads a fresh copy of its artist row for each song: thousands of downloaded songs
         // by an artist whose page was opened once held thousands of copies of that page, enough to
-        // run the app out of memory. Only the artist screen reads it, from the artist row itself.
+        // run the app out of memory. Nothing reads it now, but rows from before may still hold one.
         projection = ["id", "name", "thumbnailUrl", "channelId", "lastUpdateTime", "bookmarkedAt", "isLocal", "isPodcastChannel"],
         entityColumn = "id",
         parentColumn = "id",

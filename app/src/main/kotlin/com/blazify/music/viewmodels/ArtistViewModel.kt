@@ -35,6 +35,7 @@ import com.blazify.music.db.entities.serializeArtistPage
 import com.blazify.music.db.entities.toArtistPage
 import com.blazify.music.extensions.filterExplicit
 import com.blazify.music.extensions.filterExplicitAlbums
+import com.blazify.music.utils.KeptArtistPages
 import com.blazify.music.utils.SyncUtils
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.get
@@ -220,19 +221,10 @@ class ArtistViewModel @Inject constructor(
 
     private suspend fun loadCachedPage() {
         try {
-            val saved = database.artist(artistId).firstOrNull()?.artist
-            val cachedJson = saved?.cachedPageJson
-            if (cachedJson != null) {
-                val cachedDto = withContext(Dispatchers.IO) { deserializeArtistPage(cachedJson) }
-                // A page saved before its rows were read right can have a length ("4 min 53 sec")
-                // or "Played" as a video's artist: read again, those give way to this artist.
-                val page = cachedDto.toArtistPage().let { page ->
-                    if (page.artist.title.isBlank()) {
-                        page.copy(artist = page.artist.copy(id = artistId, title = saved?.name.orEmpty()))
-                    } else {
-                        page
-                    }
-                }.withPageArtistOnUncredited()
+            val page = withContext(Dispatchers.IO) {
+                KeptArtistPages.read(context, artistId)?.let { deserializeArtistPage(it).toArtistPage() }
+            }
+            if (page != null) {
                 val hideExplicit = context.dataStore.get(HideExplicitKey, false)
                 val hideVideoSongs = context.dataStore.get(HideVideoSongsKey, false)
                 val hideYoutubeShorts = context.dataStore.get(HideYoutubeShortsKey, false)
@@ -338,16 +330,21 @@ class ArtistViewModel @Inject constructor(
                         .filter { section -> section.items.isNotEmpty() }
 
                     artistPage = resolvedPage.copy(sections = filteredSections)
-                    // Cache page data + persist artist metadata
+                    // Keep the page for next time + refresh the artist, if saved. Looking at an
+                    // artist does not save them: following does, and so do their songs.
                     viewModelScope.launch(Dispatchers.IO) {
                         try {
-                            val cachedJson = serializeArtistPage(
-                                sections = resolvedPage.sections,
-                                description = resolvedPage.description,
-                                subscriberCountText = resolvedPage.subscriberCountText,
-                                monthlyListenerCount = resolvedPage.monthlyListenerCount,
-                                isSubscribed = resolvedPage.isSubscribed,
-                                artist = resolvedPage.artist,
+                            KeptArtistPages.write(
+                                context,
+                                artistId,
+                                serializeArtistPage(
+                                    sections = resolvedPage.sections,
+                                    description = resolvedPage.description,
+                                    subscriberCountText = resolvedPage.subscriberCountText,
+                                    monthlyListenerCount = resolvedPage.monthlyListenerCount,
+                                    isSubscribed = resolvedPage.isSubscribed,
+                                    artist = resolvedPage.artist,
+                                ),
                             )
                             val existingArtist = database.artist(artistId).firstOrNull()?.artist
                             if (existingArtist != null) {
@@ -356,19 +353,8 @@ class ArtistViewModel @Inject constructor(
                                         name = resolvedPage.artist.title,
                                         channelId = resolvedPage.artist.channelId ?: existingArtist.channelId,
                                         thumbnailUrl = resolvedPage.artist.thumbnail ?: existingArtist.thumbnailUrl,
-                                        cachedPageJson = cachedJson,
+                                        cachedPageJson = null,
                                         lastUpdateTime = java.time.LocalDateTime.now(),
-                                    )
-                                )
-                            } else {
-                                val apiArtist = resolvedPage.artist
-                                database.insert(
-                                    ArtistEntity(
-                                        id = artistId,
-                                        name = apiArtist.title,
-                                        channelId = apiArtist.channelId,
-                                        thumbnailUrl = apiArtist.thumbnail,
-                                        cachedPageJson = cachedJson,
                                     )
                                 )
                             }

@@ -203,6 +203,7 @@
 - **Отдельная таблица файлов**, а не колонки в `song`: строку `song` местами пишут целиком, и адрес файла терялся бы ([bugs.md](bugs.md), «Отметить все как «Нравится»»).
 - **Связь «несколько id — один файл»** заложить сразу, иначе потом понадобится ещё одна миграция.
 - `isDownloaded` и `dateDownload`: вторая сейчас общая у скачанного и кэша, это надо разделить. Колонка `isCached` есть, но не используется.
+- **Удалить заодно** (не используется, согласовано 2026-12-29): таблица `playCount` вместе с её запросами и числом прослушиваний на Главной, которое никогда не показывается (`HomeScreen.kt`); в `song` — `lyricsOffset`, `romanizeLyrics` и `isCached`, если она не понадобится для раздельных отметок; `format.playbackUrl`; `artist.cachedPageJson` вместе с `projection` в `Song`, `Album`, `AlbumWithSongs`, `SongWithStats` и тестом `BigSongListTest`.
 - Где используются отметки: запросы `DatabaseDao` (артисты, альбомы, скачанные, выпуски подкастов, обложки, кэш), `markCachedIfFullyDownloaded` в `MusicService`, `CachePlaylistViewModel`, в `SyncUtils` — очистка при выходе из аккаунта (`DELETE FROM song WHERE dateDownload IS NULL`) и синхронизация плейлиста.
 
 Правила:

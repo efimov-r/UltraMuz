@@ -429,6 +429,8 @@ class App :
         suspend fun forgetAccount(context: Context) {
             Timber.d("forgetAccount: Starting logout process")
             com.blazify.music.utils.KeptHome.forget(context)
+            // They say which artists this account follows.
+            com.blazify.music.utils.KeptArtistPages.forget(context)
 
             // Clear DataStore preferences
             Timber.d("forgetAccount: Clearing DataStore preferences")

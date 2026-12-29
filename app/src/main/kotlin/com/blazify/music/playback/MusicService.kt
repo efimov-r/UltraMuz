@@ -1894,7 +1894,7 @@ class MusicService :
     }
 
     /**
-     * Registers / refreshes song metadata (title, duration, isVideo, related songs)
+     * Registers / refreshes song metadata (title, duration, isVideo)
      * for [mediaId]. Pure metadata bookkeeping only — does NOT touch [dateDownload].
      *
      * Looks across player, secondaryPlayer and fadingPlayer so metadata is still
@@ -1957,23 +1957,29 @@ class MusicService :
                 database.query { replaceSongArtists(mediaId, named) }
             }
         }
+    }
 
-        if (!database.hasRelatedSongs(mediaId)) {
-            val relatedEndpoint =
-                YouTube.next(WatchEndpoint(videoId = mediaId)).getOrNull()?.relatedEndpoint
-                    ?: return
-            val relatedPage = YouTube.related(relatedEndpoint).getOrNull() ?: return
-            database.query {
-                relatedPage.songs
-                    .map(SongItem::toMediaMetadata)
-                    .onEach(::insert)
-                    .map {
-                        RelatedSongMap(
-                            songId = mediaId,
-                            relatedSongId = it.id,
-                        )
-                    }.forEach(::insert)
-            }
+    /**
+     * Saves the songs YouTube finds similar to [mediaId], once. Only for a song that went into the
+     * listen history, since quick picks start from those. A song skipped, or saved ahead and never
+     * reached, used to bring all of its similar songs into the database too.
+     */
+    private suspend fun saveRelatedSongs(mediaId: String) {
+        if (LocalMusic.isLocal(mediaId) || database.hasRelatedSongs(mediaId)) return
+        val relatedEndpoint =
+            YouTube.next(WatchEndpoint(videoId = mediaId)).getOrNull()?.relatedEndpoint
+                ?: return
+        val relatedPage = YouTube.related(relatedEndpoint).getOrNull() ?: return
+        database.query {
+            relatedPage.songs
+                .map(SongItem::toMediaMetadata)
+                .onEach(::insert)
+                .map {
+                    RelatedSongMap(
+                        songId = mediaId,
+                        relatedSongId = it.id,
+                    )
+                }.forEach(::insert)
         }
     }
 
@@ -4605,7 +4611,6 @@ class MusicService :
                         contentLength = contentLength,
                         loudnessDb = playback.audioConfig?.loudnessDb,
                         perceptualLoudnessDb = playback.audioConfig?.perceptualLoudnessDb,
-                        playbackUrl = playback.playbackTracking?.videostatsPlaybackUrl?.baseUrl,
                     ),
                 )
             }
@@ -5170,7 +5175,6 @@ class MusicService :
                                 contentLength = contentLength,
                                 loudnessDb = loudnessDb,
                                 perceptualLoudnessDb = perceptualLoudnessDb,
-                                playbackUrl = nonNullPlayback.playbackTracking?.videostatsPlaybackUrl?.baseUrl,
                             ),
                         )
                     }
@@ -5371,6 +5375,7 @@ class MusicService :
                 } catch (_: SQLException) {
                 }
             }
+            scope.launch(Dispatchers.IO) { saveRelatedSongs(mediaItem.mediaId) }
         }
 
         // YouTube's own history: only for a signed-in account, and never while listen history

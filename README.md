@@ -34,7 +34,7 @@ Every change is in the [commit history](https://github.com/efimov-r/UltraMuz/com
 
 ## Features
 
-- **Online music:** songs, albums, artists, playlists and podcasts from YouTube Music. Signing in is optional.
+- **Online music:** songs, albums, artists and playlists from YouTube Music. Signing in is optional.
 - **Your own music:** plays the files already on your phone, and lets you browse them by folder.
 - **Downloads:** save songs, albums and playlists to listen without a connection.
 - **Lyrics:** synced word by word when the source has it, with translation.

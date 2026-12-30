@@ -16,9 +16,7 @@ import androidx.lifecycle.viewModelScope
 import com.blazify.innertube.YouTube
 import com.blazify.innertube.models.AlbumItem
 import com.blazify.innertube.models.ArtistItem
-import com.blazify.innertube.models.EpisodeItem
 import com.blazify.innertube.models.PlaylistItem
-import com.blazify.innertube.models.PodcastItem
 import com.blazify.innertube.models.SongItem
 import com.blazify.innertube.models.filterExplicit
 import com.blazify.innertube.models.filterVideoSongs
@@ -35,6 +33,7 @@ import com.blazify.music.db.entities.serializeArtistPage
 import com.blazify.music.db.entities.toArtistPage
 import com.blazify.music.extensions.filterExplicit
 import com.blazify.music.extensions.filterExplicitAlbums
+import com.blazify.music.extensions.withEpisodesAsSongs
 import com.blazify.music.utils.KeptArtistPages
 import com.blazify.music.utils.SyncUtils
 import com.blazify.music.utils.dataStore
@@ -73,7 +72,6 @@ class ArtistViewModel @Inject constructor(
     savedStateHandle: SavedStateHandle,
 ) : ViewModel() {
     val artistId = savedStateHandle.get<String>("artistId")!!
-    private val isPodcastChannel = savedStateHandle.get<Boolean>("isPodcastChannel") ?: false
     var artistPage by mutableStateOf<ArtistPage?>(null)
 
     /** Set when the page could not be loaded and there is nothing to show instead. */
@@ -187,7 +185,7 @@ class ArtistViewModel @Inject constructor(
             val hideVideoSongs = context.dataStore.get(HideVideoSongsKey, false)
             withContext(Dispatchers.IO) { YouTube.artistItems(endpoint) }
                 .onSuccess { page ->
-                    allSongs = page.items.filterIsInstance<SongItem>()
+                    allSongs = page.items.withEpisodesAsSongs().filterIsInstance<SongItem>()
                         .filterExplicit(hideExplicit).filterVideoSongs(hideVideoSongs)
                 }.onFailure {
                     allSongsRequested = false
@@ -222,7 +220,7 @@ class ArtistViewModel @Inject constructor(
     private suspend fun loadCachedPage() {
         try {
             val page = withContext(Dispatchers.IO) {
-                KeptArtistPages.read(context, artistId)?.let { deserializeArtistPage(it).toArtistPage() }
+                KeptArtistPages.read(context, artistId)?.let { deserializeArtistPage(it).toArtistPage().withEpisodesAsSongs() }
             }
             if (page != null) {
                 val hideExplicit = context.dataStore.get(HideExplicitKey, false)
@@ -250,6 +248,7 @@ class ArtistViewModel @Inject constructor(
             val hideYoutubeShorts = context.dataStore.get(HideYoutubeShortsKey, false)
             loadFailed = false
             YouTube.artist(artistId)
+                .map { it.withEpisodesAsSongs() }
                 .onSuccess { page ->
                     // Show the page as soon as YouTube answers. Naming the artists on each
                     // card and fetching song lengths take further requests, which used to
@@ -280,8 +279,6 @@ class ArtistViewModel @Inject constructor(
                                 is SongItem -> item.copy(artists = item.artists.map { it.resolve() })
                                 is AlbumItem -> item.copy(artists = item.artists?.map { it.resolve() })
                                 is PlaylistItem -> item.copy(author = item.author?.resolve())
-                                is EpisodeItem -> item.copy(author = item.author?.resolve())
-                                is PodcastItem -> item.copy(author = item.author?.resolve())
                                 else -> item
                             }
                         })
@@ -395,13 +392,8 @@ class ArtistViewModel @Inject constructor(
                 } else {
                     null
                 }
-                // Also set isPodcastChannel if subscribing from podcast context
-                val updatedArtist = artist.copy(
-                    bookmarkedAt = newBookmark,
-                    isPodcastChannel = if (shouldBeSubscribed && isPodcastChannel) true else artist.isPodcastChannel
-                )
-                Timber.d("[CHANNEL_TOGGLE] Updating existing artist: ${artist.id} -> bookmarkedAt=$newBookmark, isPodcastChannel=${updatedArtist.isPodcastChannel}")
-                database.update(updatedArtist)
+                Timber.d("[CHANNEL_TOGGLE] Updating existing artist: ${artist.id} -> bookmarkedAt=$newBookmark")
+                database.update(artist.copy(bookmarkedAt = newBookmark))
             } else if (shouldBeSubscribed) {
                 Timber.d("[CHANNEL_TOGGLE] No existing artist, inserting new one")
                 artistPage?.artist?.let {
@@ -412,10 +404,9 @@ class ArtistViewModel @Inject constructor(
                             channelId = it.channelId,
                             thumbnailUrl = it.thumbnail,
                             bookmarkedAt = java.time.LocalDateTime.now(),
-                            isPodcastChannel = isPodcastChannel,
                         )
                     )
-                    Timber.d("[CHANNEL_TOGGLE] Inserted new artist: $artistId, isPodcastChannel=$isPodcastChannel")
+                    Timber.d("[CHANNEL_TOGGLE] Inserted new artist: $artistId")
                 } ?: Timber.d("[CHANNEL_TOGGLE] artistPage?.artist is null, cannot insert")
             } else {
                 Timber.d("[CHANNEL_TOGGLE] No artist and shouldBeSubscribed=false, nothing to do")

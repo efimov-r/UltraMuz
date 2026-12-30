@@ -28,6 +28,7 @@ import com.blazify.music.constants.HideVideoSongsKey
 import com.blazify.music.constants.HideYoutubeShortsKey
 import com.blazify.music.models.ItemsPage
 import com.blazify.music.extensions.filterBlockedArtists
+import com.blazify.music.extensions.withoutPodcasts
 import com.blazify.music.utils.SearchRoutes
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.get
@@ -61,6 +62,7 @@ constructor(
                 val blocked = context.dataStore.get(BlockedArtistsKey, emptySet())
                 val shown =
                     page.songOnTop()
+                        .withoutPodcasts()
                         .filterExplicit(hideExplicit)
                         .filterVideoSongs(hideVideoSongs)
                         .filterYoutubeShorts(hideYoutubeShorts)
@@ -102,23 +104,6 @@ constructor(
             filter.collect { filter ->
                 if (filter == null) {
                     loadSummaryPage()
-                } else if (filter == YouTube.SearchFilter.FILTER_EPISODE) {
-                    // The FILTER_EPISODE API returns episodes in a format that differs from the
-                    // summary search: playlistItemData is absent and the subtitle structure is
-                    // different, making reliable isEpisode detection fail for many items.
-                    // Reuse the "Episodes" section from the summary page instead — it is already
-                    // parsed correctly by fromMusicResponsiveListItemRenderer and guaranteed to
-                    // show the same results as the episodes section in the "All" filter.
-                    if (viewStateMap[filter.value] == null) {
-                        loadSummaryPage()
-                        summaryPage?.let { page ->
-                            val episodes = page.summaries
-                                .firstOrNull { it.title == "Episodes" }
-                                ?.items
-                                .orEmpty()
-                            viewStateMap[filter.value] = ItemsPage(episodes, null)
-                        }
-                    }
                 } else {
                     if (viewStateMap[filter.value] == null) {
                         YouTube
@@ -130,6 +115,7 @@ constructor(
                                 val page =
                                     ItemsPage(
                                         result.items
+                                            .withoutPodcasts()
                                             .distinctBy { it.id }
                                             .filterExplicit(hideExplicit)
                                             .filterVideoSongs(hideVideoSongs)
@@ -160,6 +146,7 @@ constructor(
             val hideVideoSongs = context.dataStore.get(HideVideoSongsKey, false)
             val hideYoutubeShorts = context.dataStore.get(HideYoutubeShortsKey, false)
             val newItems = searchResult.items
+                .withoutPodcasts()
                 .filterExplicit(hideExplicit)
                 .filterVideoSongs(hideVideoSongs)
                 .filterYoutubeShorts(hideYoutubeShorts)
@@ -189,8 +176,10 @@ private fun SearchSummaryPage.withoutBlockedArtists(blocked: Set<String>): Searc
 /**
  * In a music app the top result should be a song. When YouTube ranks a video or a podcast
  * episode first ("Shape of You" gives the official video; "Tum Hi Ho" gave a podcast
- * episode), the first song YouTube found moves to the top and its pick stays right below.
- * An artist, album or playlist on top is left alone: that is usually what was searched for.
+ * episode), the first song YouTube found moves to the top and a video it picked stays right
+ * below. An artist, album or playlist on top is left alone: that is usually what was searched
+ * for. Runs before the podcasts are taken out, or an episode on top would go unnoticed and
+ * leave no top result at all.
  */
 private fun SearchSummaryPage.songOnTop(): SearchSummaryPage {
     fun YTItem.isSong() = this is SongItem && !isVideoSong && !isEpisode

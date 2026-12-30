@@ -80,7 +80,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 ### `ui`
 
 - `screens/NavigationBuilder.kt` — все маршруты, строками: `artist/{artistId}`, `settings/connection` и т. д.
-- `screens/` — главная, поиск, библиотека, артист, плейлисты, подкасты, эквалайзер, `settings/`, `wrapped/`, `whatsnew/`.
+- `screens/` — главная, поиск, библиотека, артист, плейлисты, эквалайзер, `settings/`, `wrapped/`, `whatsnew/`.
 - `player/` — варианты плеера, мини-плеер, очередь, ошибки воспроизведения.
 - `component/`, `menu/` — общие элементы и нижние меню; `theme/`, `utils/`.
 - Общие объекты передаются через CompositionLocal, например `LocalPlayerAwareWindowInsets`.
@@ -115,7 +115,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `app/schemas`.
 
-- **Таблицы (19):** Song, Artist, Album, Playlist; связи SongArtistMap, SongAlbumMap, AlbumArtistMap, PlaylistSongMap, RelatedSongMap; Format, Lyrics, Event, PlayCount, SearchHistory, SetVideoId, RecognitionHistory, SpeedDialItem, Podcast, LocalTagOverride.
+- **Таблицы (19):** Song, Artist, Album, Playlist; связи SongArtistMap, SongAlbumMap, AlbumArtistMap, PlaylistSongMap, RelatedSongMap; Format, Lyrics, Event, PlayCount, SearchHistory, SetVideoId, RecognitionHistory, SpeedDialItem, Podcast (не используется с 2026-12-30, [decisions.md](decisions.md)), LocalTagOverride.
 - **Views (3):** SortedSongArtistMap, SortedSongAlbumMap, PlaylistSongMapPreview.
 - **Обёртка `MusicDatabase`** делегирует методы DAO. `query { }` и `transaction { }` выполняются асинхронно, ошибку пишут в лог и дальше не передают. Нужен результат или ошибка — `withTransaction`.
 - **Миграции:** сейчас ни одной, UltraMuz начался с версии 40, миграции автора 1→40 удалены ([decisions.md](decisions.md)). Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.

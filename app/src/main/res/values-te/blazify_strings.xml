@@ -391,11 +391,6 @@
     <string name="error_playback_failed">ప్లేబ్యాక్ విఫలమైంది</string>
     <string name="error_age_restricted">ఈ పాటకు వయస్సు పరిమితి ఉంది, Blazify ఇంకా వయస్సు పరిమితి ఉన్న పాటలను ప్లే చేయలేదు.</string>
     <string name="error_job_cancelled">ఈ వీడియో ప్లేబ్యాక్‌కు అందుబాటులో లేదు. మళ్లీ ప్రయత్నించండి లేదా తదుపరి పాటకు వెళ్లండి.</string>
-    <string name="error_episode_save">ఎపిసోడ్ సేవ్ చేయడం విఫలమైంది</string>
-    <string name="error_episode_remove">ఎపిసోడ్ తీసివేయడం విఫలమైంది</string>
-    <string name="error_podcast_subscribe">పాడ్‌కాస్ట్‌కు సబ్‌స్క్రైబ్ చేయడం విఫలమైంది</string>
-    <string name="error_podcast_unsubscribe">పాడ్‌కాస్ట్ నుండి అన్‌సబ్‌స్క్రైబ్ చేయడం విఫలమైంది</string>
-    <string name="view_channel">ఛానెల్ చూడు</string>
     <string name="previous">మునుపటి</string>
     <string name="play_pause">ప్లే/పాజ్</string>
     <string name="next">తదుపరి</string>
@@ -536,7 +531,6 @@
     <string name="qs_tile_nothing_playing">ఏమీ ప్లే కావడం లేదు</string>
     <string name="shortcut_shuffle">షఫుల్</string>
     <string name="shortcut_shuffle_long">నచ్చిన పాటలను షఫుల్ చేయి</string>
-    <string name="podcast_speed_remembered">తర్వాతిసారి కూడా ఈ పాడ్‌కాస్ట్ ఈ వేగాన్నే ఉంచుకుంటుంది</string>
     <string name="pin">పిన్ చేయి</string>
     <string name="unpin">అన్‌పిన్ చేయి</string>
     <string name="randomize_home_order">హోమ్ స్క్రీన్ క్రమాన్ని యాదృచ్ఛికం చేయి</string>
@@ -551,21 +545,7 @@
     <string name="logout_dialog_message">మీ ప్లేలిస్ట్‌లు మరియు లైబ్రరీ డేటాను ఉంచాలనుకుంటున్నారా? డౌన్‌లోడ్ చేసిన పాటలు ఎప్పుడూ ఉంచబడతాయి</string>
     <string name="logout_keep">ఉంచు</string>
     <string name="logout_clear">క్లియర్ చేయి</string>
-    <string name="filter_podcasts">పాడ్‌కాస్ట్‌లు</string>
-    <string name="view_podcast">పాడ్‌కాస్ట్ చూడు</string>
-    <string name="podcast_channels">పాడ్‌కాస్ట్ ఛానెల్‌లు</string>
-    <string name="latest_episodes">తాజా ఎపిసోడ్‌లు</string>
-    <string name="your_shows">మీ షోలు</string>
-    <string name="new_episodes">కొత్త ఎపిసోడ్‌లు</string>
-    <string name="episodes_for_later">తర్వాత కోసం ఎపిసోడ్‌లు</string>
-    <string name="save_episode_for_later">తర్వాత కోసం సేవ్ చేయి</string>
-    <string name="save_episode_for_later_desc">మీ తర్వాత కోసం ఎపిసోడ్‌లు ప్లేలిస్ట్‌కు జోడించు</string>
-    <string name="remove_episode_from_saved">సేవ్ చేసినవాటి నుండి తీసివేయి</string>
-    <string name="subscribe_to_podcast">పాడ్‌కాస్ట్‌ను లైబ్రరీలో సేవ్ చేయి</string>
-    <string name="filter_episodes">ఎపిసోడ్‌లు</string>
     <string name="filter_profiles">ప్రొఫైల్‌లు</string>
-    <string name="filter_channels">ఛానెల్‌లు</string>
-    <string name="auto_playlist">ఆటో ప్లేలిస్ట్</string>
     <string name="restore_confirm_title">బ్యాకప్ పునరుద్ధరించాలా?</string>
     <string name="restore_confirm_message">ఎంచుకున్న బ్యాకప్ నుండి మీ యాప్ డేటా పునరుద్ధరించబడుతుంది</string>
     <string name="restore_account_warning">కింది ఖాతా సమాచారం పునరుద్ధరించబడి భద్రపరచబడుతుంది:</string>
@@ -924,10 +904,6 @@
     <plurals name="band_count">
         <item quantity="one">%d బ్యాండ్</item>
         <item quantity="other">%d బ్యాండ్‌లు</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d ఎపిసోడ్</item>
-        <item quantity="other">%d ఎపిసోడ్‌లు</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d నిమిషం</item>

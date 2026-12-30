@@ -391,11 +391,6 @@
     <string name="error_playback_failed">Avspillingen mislyktes</string>
     <string name="error_age_restricted">Denne sangen er aldersbegrenset, og Blazify kan ikke spille aldersbegrensede sanger ennå.</string>
     <string name="error_job_cancelled">Videoen er ikke tilgjengelig for avspilling. Prøv igjen eller hopp til neste sang.</string>
-    <string name="error_episode_save">Kunne ikke lagre episoden</string>
-    <string name="error_episode_remove">Kunne ikke fjerne episoden</string>
-    <string name="error_podcast_subscribe">Kunne ikke abonnere på podkasten</string>
-    <string name="error_podcast_unsubscribe">Kunne ikke avslutte abonnementet på podkasten</string>
-    <string name="view_channel">Vis kanal</string>
     <string name="previous">Forrige</string>
     <string name="play_pause">Spill av/pause</string>
     <string name="next">Neste</string>
@@ -536,7 +531,6 @@
     <string name="qs_tile_nothing_playing">Ingenting spilles</string>
     <string name="shortcut_shuffle">Omstokk</string>
     <string name="shortcut_shuffle_long">Omstokk likte sanger</string>
-    <string name="podcast_speed_remembered">Denne podkasten beholder denne hastigheten neste gang</string>
     <string name="pin">Fest</string>
     <string name="unpin">Løsne</string>
     <string name="randomize_home_order">Tilfeldig rekkefølge på Hjem</string>
@@ -551,21 +545,7 @@
     <string name="logout_dialog_message">Vil du beholde spillelistene og bibliotekdataene dine? Nedlastede sanger beholdes alltid</string>
     <string name="logout_keep">Behold</string>
     <string name="logout_clear">Fjern</string>
-    <string name="filter_podcasts">Podkaster</string>
-    <string name="view_podcast">Vis podkast</string>
-    <string name="podcast_channels">Podkastkanaler</string>
-    <string name="latest_episodes">Nyeste episoder</string>
-    <string name="your_shows">Programmene dine</string>
-    <string name="new_episodes">Nye episoder</string>
-    <string name="episodes_for_later">Episoder til senere</string>
-    <string name="save_episode_for_later">Lagre til senere</string>
-    <string name="save_episode_for_later_desc">Legg til i spillelisten Episoder til senere</string>
-    <string name="remove_episode_from_saved">Fjern fra lagrede</string>
-    <string name="subscribe_to_podcast">Lagre podkasten i biblioteket</string>
-    <string name="filter_episodes">Episoder</string>
     <string name="filter_profiles">Profiler</string>
-    <string name="filter_channels">Kanaler</string>
-    <string name="auto_playlist">Automatisk spilleliste</string>
     <string name="restore_confirm_title">Gjenopprette sikkerhetskopi?</string>
     <string name="restore_confirm_message">Dette gjenoppretter appdataene dine fra den valgte sikkerhetskopien</string>
     <string name="restore_account_warning">Følgende kontoinformasjon blir gjenopprettet og bevart:</string>
@@ -924,10 +904,6 @@
     <plurals name="band_count">
         <item quantity="one">%d bånd</item>
         <item quantity="other">%d bånd</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d episode</item>
-        <item quantity="other">%d episoder</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d minutt</item>

@@ -341,10 +341,6 @@
     <string name="failed_to_check_updates">Не удалось проверить обновления: %s</string>
     <string name="found_in_settings_content">Находится в Настройки &gt; Контент</string>
     <string name="plays">прослушиваний</string>
-    <string name="error_episode_save">Не удалось сохранить выпуск</string>
-    <string name="error_episode_remove">Не удалось удалить выпуск</string>
-    <string name="error_podcast_subscribe">Не удалось подписаться на подкаст</string>
-    <string name="error_podcast_unsubscribe">Не удалось отписаться от подкаста</string>
     <string name="speed_dial">Быстрый набор</string>
     <string name="pin_to_speed_dial">Закрепить в быстром наборе</string>
     <string name="unpin_from_speed_dial">Открепить от быстрого набора</string>
@@ -360,23 +356,6 @@
     <string name="logout_dialog_message">Хотите сохранить свои плейлисты и данные библиотеки? Скачанные треки будут сохранены в любом случае</string>
     <string name="logout_keep">Сохранить</string>
     <string name="logout_clear">Очистить</string>
-    <string name="filter_podcasts">Подкасты</string>
-    <string name="view_podcast">Перейти к подкасту</string>
-    <string name="podcast_channels">Каналы подкастов</string>
-    <string name="latest_episodes">Последние выпуски</string>
-    <string name="your_shows">Ваши шоу</string>
-    <string name="new_episodes">Новые выпуски</string>
-    <string name="episodes_for_later">Сохраненные выпуски</string>
-    <string name="save_episode_for_later">Сохранить выпуск</string>
-    <string name="save_episode_for_later_desc">Добавить в плейлист «Сохраненные выпуски»</string>
-    <string name="remove_episode_from_saved">Удалить из сохранённых</string>
-    <string name="subscribe_to_podcast">Сохранить подкаст в библиотеку</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d выпуск</item>
-        <item quantity="few">%d выпуска</item>
-        <item quantity="many">%d выпусков</item>
-        <item quantity="other">%d выпусков</item>
-    </plurals>
     <string name="restore_confirm_title">Восстановить из резервной копии?</string>
     <string name="restore_confirm_message">Данные приложения будут восстановлены из выбранной резервной копии</string>
     <string name="restore_account_warning">Вам потребуется снова войти в аккаунт после восстановления. Будет выполнен выход из следующего аккаунта:</string>
@@ -384,10 +363,6 @@
     <string name="checking_previous_account">Поиск предыдущего аккаунта…</string>
     <string name="no_account_found">Аккаунт не найден</string>
     <string name="importing_playlist">Импорт плейлиста…</string>
-    <string name="filter_episodes">Выпуски</string>
-    <string name="filter_channels">Каналы</string>
-    <string name="auto_playlist">Создан автоматически</string>
-    <string name="view_channel">Перейти к каналу</string>
     <string name="filter_profiles">Профили</string>
     <string name="upload_songs">Загрузить треки</string>
     <string name="uploading">Загрузка…</string>
@@ -582,7 +557,6 @@
     <string name="qs_tile_nothing_playing">Ничего не играет</string>
     <string name="shortcut_shuffle">Перемешать</string>
     <string name="shortcut_shuffle_long">Перемешать любимые треки</string>
-    <string name="podcast_speed_remembered">Этот подкаст запомнит эту скорость</string>
     <string name="recent_searches">Недавние запросы</string>
     <string name="yours">Ваше</string>
     <string name="recently_played">Недавно прослушанные</string>

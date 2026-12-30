@@ -16,8 +16,6 @@ import com.blazify.innertube.models.PlaylistItem
 import com.blazify.innertube.models.filterYoutubeShorts
 import com.blazify.innertube.utils.completed
 import com.blazify.music.constants.HideYoutubeShortsKey
-import com.blazify.music.db.MusicDatabase
-import com.blazify.music.db.entities.PodcastEntity
 import com.blazify.music.ui.utils.resize
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.get
@@ -26,34 +24,22 @@ import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
-import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
 enum class AccountContentType {
-    PLAYLISTS, ALBUMS, ARTISTS, PODCASTS
+    PLAYLISTS, ALBUMS, ARTISTS
 }
 
 @HiltViewModel
 class AccountViewModel @Inject constructor(
     @ApplicationContext private val context: Context,
-    database: MusicDatabase,
 ) : ViewModel() {
     val playlists = MutableStateFlow<List<PlaylistItem>?>(null)
     val albums = MutableStateFlow<List<AlbumItem>?>(null)
     val artists = MutableStateFlow<List<ArtistItem>?>(null)
-    // SE "Episodes for Later" playlist shown in Podcasts tab
-    val sePlaylist = MutableStateFlow<PlaylistItem?>(null)
-    // RDPN "New Episodes" playlist (real thumbnail + count from YouTube)
-    val rdpnPlaylist = MutableStateFlow<PlaylistItem?>(null)
-    // Subscribed podcast shows (from local DB, synced from YT Music)
-    val podcastPlaylists = database.subscribedPodcasts()
-        .stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
-    // Podcast host channels from YT Music library
-    val podcastChannels = MutableStateFlow<List<ArtistItem>>(emptyList())
 
     // Selected content type for chips
     val selectedContentType = MutableStateFlow(AccountContentType.PLAYLISTS)
@@ -61,10 +47,8 @@ class AccountViewModel @Inject constructor(
     private suspend fun loadPlaylists() {
         val hideYoutubeShorts = context.dataStore.get(HideYoutubeShortsKey, false)
         YouTube.library("FEmusic_liked_playlists").completed().onSuccess {
-            val all = it.items.filterIsInstance<PlaylistItem>()
-            // Extract SE playlist separately for Podcasts tab
-            sePlaylist.value = all.find { it.id == "SE" }
-            playlists.value = all
+            playlists.value = it.items.filterIsInstance<PlaylistItem>()
+                // The podcast episodes saved for later, which YouTube lists among the playlists.
                 .filterNot { it.id == "SE" }
                 .filterYoutubeShorts(hideYoutubeShorts)
         }.onFailure {
@@ -86,20 +70,6 @@ class AccountViewModel @Inject constructor(
                         thumbnail = artist.thumbnail?.resize(544, 544)
                     )
                 }
-            }.onFailure {
-                reportException(it)
-            }
-        }
-        viewModelScope.launch {
-            YouTube.newEpisodesPlaylistInfo().onSuccess {
-                rdpnPlaylist.value = it
-            }.onFailure {
-                reportException(it)
-            }
-        }
-        viewModelScope.launch(Dispatchers.IO) {
-            YouTube.libraryPodcastChannels().onSuccess {
-                podcastChannels.value = it.items.filterIsInstance<ArtistItem>()
             }.onFailure {
                 reportException(it)
             }

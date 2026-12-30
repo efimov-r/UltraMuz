@@ -677,10 +677,6 @@ fun HomeScreen(
     val pinnedSpeedDialItems by viewModel.pinnedSpeedDialItems.collectAsStateWithLifecycle()
     val selectedChip by viewModel.selectedChip.collectAsStateWithLifecycle()
 
-    // Official podcast API data
-    val savedPodcastShows by viewModel.savedPodcastShows.collectAsStateWithLifecycle()
-    val episodesForLater by viewModel.episodesForLater.collectAsStateWithLifecycle()
-
     val isLoading: Boolean by viewModel.isLoading.collectAsStateWithLifecycle()
     val firstLoadDone by viewModel.firstLoadDone.collectAsStateWithLifecycle()
     val isRefreshing by viewModel.isRefreshing.collectAsStateWithLifecycle()
@@ -722,46 +718,6 @@ fun HomeScreen(
         )
     }
     val url = if (isLoggedIn) accountImageUrl else null
-
-    // Extract unique podcasts from episodes for "Podcast Channels" row
-    // Cache the podcasts to prevent them from disappearing during refresh
-    var cachedPodcasts by remember { mutableStateOf<List<PodcastItem>>(emptyList()) }
-
-    val featuredPodcasts =
-        remember(homePage, selectedChip) {
-            if (selectedChip == null) {
-                cachedPodcasts = emptyList()
-                emptyList()
-            } else {
-                val newPodcasts =
-                    homePage
-                        ?.sections
-                        ?.flatMap { it.items }
-                        ?.filterIsInstance<EpisodeItem>()
-                        ?.mapNotNull { episode ->
-                            episode.podcast?.let { podcast ->
-                                PodcastItem(
-                                    id = podcast.id,
-                                    title = podcast.name,
-                                    author = episode.author,
-                                    episodeCountText = null,
-                                    thumbnail = episode.thumbnail,
-                                    playEndpoint = null,
-                                    shuffleEndpoint = null,
-                                )
-                            }
-                        }?.distinctBy { it.id }
-                        ?.shuffled()
-                        ?.take(10)
-                        ?: emptyList()
-
-                // Only update cache if we got valid data; keep old data during refresh
-                if (newPodcasts.isNotEmpty()) {
-                    cachedPodcasts = newPodcasts
-                }
-                cachedPodcasts
-            }
-        }
 
     val scope = rememberCoroutineScope()
 
@@ -1030,18 +986,7 @@ fun HomeScreen(
                                     navController.navigate("online_playlist/${item.id}")
                                 }
 
-                                is PodcastItem -> {
-                                    navController.navigate("online_podcast/${item.id}")
-                                }
-
-                                is EpisodeItem -> {
-                                    playerConnection.playQueue(
-                                        YouTubeQueue(
-                                            WatchEndpoint(videoId = item.id),
-                                            item.toMediaMetadata(),
-                                        ),
-                                    )
-                                }
+                                is PodcastItem, is EpisodeItem -> {}
                             }
                         },
                         onLongClick = {
@@ -1077,20 +1022,7 @@ fun HomeScreen(
                                         )
                                     }
 
-                                    is PodcastItem -> {
-                                        YouTubePlaylistMenu(
-                                            playlist = item.asPlaylistItem(),
-                                            coroutineScope = scope,
-                                            onDismiss = menuState::dismiss,
-                                        )
-                                    }
-
-                                    is EpisodeItem -> {
-                                        YouTubeSongMenu(
-                                            song = item.asSongItem(),
-                                            onDismiss = menuState::dismiss,
-                                        )
-                                    }
+                                    is PodcastItem, is EpisodeItem -> {}
                                 }
                             }
                         },
@@ -1437,169 +1369,6 @@ fun HomeScreen(
                     }
                 }
 
-                // Show podcast sections FIRST when podcast chip is selected (fixed at top)
-                if (selectedChip?.title?.contains("Podcast", ignoreCase = true) == true) {
-                    // Show "Your Shows" section from official API
-                    if (savedPodcastShows.isNotEmpty()) {
-                        item(key = "00_your_shows_title", contentType = "home_title") {
-                            NavigationTitle(
-                                title = stringResource(R.string.your_shows),
-                                onClick = {
-                                    navController.navigate("youtube_browse/FEmusic_library_non_music_audio_list")
-                                },
-                            )
-                        }
-
-                        item(key = "00_your_shows_list", contentType = "home_card_rail") {
-                            LazyRow(
-                                contentPadding =
-                                    WindowInsets.systemBars
-                                        .only(WindowInsetsSides.Horizontal)
-                                        .asPaddingValues(),
-                                modifier = Modifier.heightIn(min = gridRowHeight(savedPodcastShows)),
-                            ) {
-                                items(savedPodcastShows.distinctBy { it.id }, key = { "home_saved_podcast_${it.id}" }) { podcast ->
-                                    ytGridItem(podcast)
-                                }
-                            }
-                        }
-                    }
-
-                    // Show "Episodes for Later" section from official API
-                    if (episodesForLater.isNotEmpty()) {
-                        item(key = "00_episodes_for_later_title", contentType = "home_title") {
-                            NavigationTitle(
-                                title = stringResource(R.string.episodes_for_later),
-                                onClick = {
-                                    navController.navigate("online_playlist/SE")
-                                },
-                            )
-                        }
-
-                        item(key = "00_episodes_for_later_list", contentType = "home_card_rail") {
-                            LazyRow(
-                                contentPadding =
-                                    WindowInsets.systemBars
-                                        .only(WindowInsetsSides.Horizontal)
-                                        .asPaddingValues(),
-                                modifier = Modifier.heightIn(min = gridRowHeight(episodesForLater)),
-                            ) {
-                                items(episodesForLater.distinctBy { it.id }, key = { "home_episode_later_${it.id}" }) { episode ->
-                                    ytGridItem(episode)
-                                }
-                            }
-                        }
-                    }
-
-                    // Show Podcast Channels row if we have any (extracted from episodes)
-                    // Only show if "Your Shows" from official API is empty (to avoid duplicates)
-                    if (featuredPodcasts.isNotEmpty() && savedPodcastShows.isEmpty()) {
-                        item(key = "0_podcast_channels_title", contentType = "home_title") {
-                            NavigationTitle(
-                                title = stringResource(R.string.podcast_channels),
-                            )
-                        }
-
-                        item(key = "0_podcast_channels_list", contentType = "home_card_rail") {
-                            LazyRow(
-                                contentPadding =
-                                    WindowInsets.systemBars
-                                        .only(WindowInsetsSides.Horizontal)
-                                        .asPaddingValues(),
-                                modifier = Modifier.heightIn(min = gridRowHeight(featuredPodcasts)),
-                            ) {
-                                items(featuredPodcasts.distinctBy { it.id }, key = { "home_featured_podcast_${it.id}" }) { podcast ->
-                                    ytGridItem(podcast)
-                                }
-                            }
-                        }
-                    }
-
-                    // Add "Latest Episodes" header before episode sections (if we have any sections)
-                    if (homeSections.filterIsInstance<HomeSection.HomePageSection>().isNotEmpty()) {
-                        item(key = "0_latest_episodes_title", contentType = "home_title") {
-                            NavigationTitle(
-                                title = stringResource(R.string.latest_episodes),
-                            )
-                        }
-                    }
-
-                    // Render the regular sections from the chip (episodes grouped by category)
-                    // Use key prefix "1_" to ensure episodes sort after channels "0_"
-                    // Skip sections that duplicate official API sections (Your Shows, Episodes for Later)
-                    homeSections.filterIsInstance<HomeSection.HomePageSection>().forEach { section ->
-                        val sectionData = homePage?.sections?.getOrNull(section.index)
-                        // Skip if this section duplicates an official API section
-                        val skipTitles = listOf("your shows", "episodes for later", "podcast channels", "new episodes")
-                        if (sectionData?.title?.lowercase()?.let { title -> skipTitles.any { title.contains(it) } } == true) {
-                            return@forEach
-                        }
-                        sectionData?.let {
-                            item(key = "1_chip_section_title_${section.index}", contentType = "home_title") {
-                                NavigationTitle(
-                                    title = sectionData.title,
-                                    label = sectionData.label,
-                                    thumbnail =
-                                        sectionData.thumbnail?.let { thumbnailUrl ->
-                                            {
-                                                val shape =
-                                                    if (sectionData.endpoint?.isArtistEndpoint == true) {
-                                                        CircleShape
-                                                    } else {
-                                                        RoundedCornerShape(
-                                                            ThumbnailCornerRadius,
-                                                        )
-                                                    }
-                                                AsyncImage(
-                                                    model = thumbnailUrl,
-                                                    contentDescription = null,
-                                                    modifier =
-                                                        Modifier
-                                                            .size(ListThumbnailSize)
-                                                            .clip(shape),
-                                                )
-                                            }
-                                        },
-                                    onClick =
-                                        sectionData.endpoint?.let { endpoint ->
-                                            {
-                                                when {
-                                                    endpoint.browseId == "FEmusic_moods_and_genres" -> {
-                                                        navController.navigate("mood_and_genres")
-                                                    }
-
-                                                    endpoint.params != null -> {
-                                                        navController.navigate(
-                                                            "youtube_browse/${endpoint.browseId}?params=${endpoint.params}",
-                                                        )
-                                                    }
-
-                                                    else -> {
-                                                        navController.navigate("browse/${endpoint.browseId}")
-                                                    }
-                                                }
-                                            }
-                                        },
-                                )
-                            }
-
-                            item(key = "1_chip_section_list_${section.index}", contentType = "home_card_rail") {
-                                LazyRow(
-                                    contentPadding =
-                                        WindowInsets.systemBars
-                                            .only(WindowInsetsSides.Horizontal)
-                                            .asPaddingValues(),
-                                    modifier = Modifier.heightIn(min = gridRowHeight(sectionData.items)),
-                                ) {
-                                    items(sectionData.items.distinctBy { it.id }, key = { "home_chip_section_${it.id}" }) { item ->
-                                        ytGridItem(item)
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-
                 if (selectedChip == null) {
                     item(key = "wrapped_card") {
                         AnimatedVisibility(visible = shouldShowWrappedCard) {
@@ -1736,25 +1505,7 @@ fun HomeScreen(
                                                                                                     )
                                                                                                 }
 
-                                                                                                is PodcastItem -> {
-                                                                                                    navController.navigate(
-                                                                                                        "online_podcast/${randomItem.id}",
-                                                                                                    )
-                                                                                                }
-
-                                                                                                is EpisodeItem -> {
-                                                                                                    playerConnection.playQueue(
-                                                                                                        ListQueue(
-                                                                                                            title = randomItem.title,
-                                                                                                            items =
-                                                                                                                listOf(
-                                                                                                                    randomItem
-                                                                                                                        .toMediaMetadata()
-                                                                                                                        .toMediaItem(),
-                                                                                                                ),
-                                                                                                        ),
-                                                                                                    )
-                                                                                                }
+                                                                                                is PodcastItem, is EpisodeItem -> {}
                                                                                             }
                                                                                         }
                                                                                     }
@@ -1831,20 +1582,7 @@ fun HomeScreen(
                                                                                                 }
                                                                                             }
 
-                                                                                            is PodcastItem -> {
-                                                                                                navController.navigate(
-                                                                                                    "online_podcast/${item.id}",
-                                                                                                )
-                                                                                            }
-
-                                                                                            is EpisodeItem -> {
-                                                                                                playerConnection.playQueue(
-                                                                                                    YouTubeQueue(
-                                                                                                        WatchEndpoint(videoId = item.id),
-                                                                                                        item.toMediaMetadata(),
-                                                                                                    ),
-                                                                                                )
-                                                                                            }
+                                                                                            is PodcastItem, is EpisodeItem -> {}
                                                                                         }
                                                                                     },
                                                                                     onLongClick = {
@@ -1882,20 +1620,7 @@ fun HomeScreen(
                                                                                                     )
                                                                                                 }
 
-                                                                                                is PodcastItem -> {
-                                                                                                    YouTubePlaylistMenu(
-                                                                                                        playlist = item.asPlaylistItem(),
-                                                                                                        coroutineScope = scope,
-                                                                                                        onDismiss = menuState::dismiss,
-                                                                                                    )
-                                                                                                }
-
-                                                                                                is EpisodeItem -> {
-                                                                                                    YouTubeSongMenu(
-                                                                                                        song = item.asSongItem(),
-                                                                                                        onDismiss = menuState::dismiss,
-                                                                                                    )
-                                                                                                }
+                                                                                                is PodcastItem, is EpisodeItem -> {}
                                                                                             }
                                                                                         }
                                                                                     },
@@ -2415,11 +2140,6 @@ fun HomeScreen(
                         }
 
                         is HomeSection.HomePageSection -> {
-                            // Skip HomePageSection rendering when podcast chip is selected
-                            // Podcast sections are handled separately with special UI
-                            if (selectedChip?.title?.contains("Podcast", ignoreCase = true) == true) {
-                                return@forEach
-                            }
                             val sectionData =
                                 if (section.index == TRENDING_HERE_INDEX) trendingHere
                                 else homePage?.sections?.getOrNull(section.index)
@@ -2468,12 +2188,6 @@ fun HomeScreen(
                                                         // A playlist (the trending chart): the browse page shows none.
                                                         endpoint.browseId.startsWith("VL") -> {
                                                             navController.navigate("online_playlist/${endpoint.browseId.removePrefix("VL")}")
-                                                        }
-
-                                                        // Handle podcast-related browse endpoints
-                                                        endpoint.browseId.startsWith("FEmusic_library_non_music_audio") ||
-                                                            endpoint.browseId.startsWith("FEmusic_non_music_audio") -> {
-                                                            navController.navigate("youtube_browse/${endpoint.browseId}")
                                                         }
 
                                                         endpoint.params != null -> {
@@ -2598,10 +2312,6 @@ fun HomeScreen(
                         }
 
                         HomeSection.MoodAndGenres -> {
-                            // Skip MoodAndGenres when podcast chip is selected
-                            if (selectedChip?.title?.contains("Podcast", ignoreCase = true) == true) {
-                                return@forEach
-                            }
                             explorePage?.moodAndGenres?.let { moodAndGenres ->
                                 item(key = "mood_and_genres_title", contentType = "home_title") {
                                     NavigationTitle(
@@ -2764,20 +2474,7 @@ fun HomeScreen(
                                         }
                                     }
 
-                                    is PodcastItem -> {
-                                        luckyItem.playEndpoint?.let {
-                                            playerConnection.playQueue(YouTubeQueue(it))
-                                        }
-                                    }
-
-                                    is EpisodeItem -> {
-                                        playerConnection.playQueue(
-                                            ListQueue(
-                                                title = luckyItem.title,
-                                                items = listOf(luckyItem.toMediaMetadata().toMediaItem()),
-                                            ),
-                                        )
-                                    }
+                                    is PodcastItem, is EpisodeItem -> {}
                                 }
                             }
                         }

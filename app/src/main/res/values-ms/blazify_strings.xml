@@ -390,11 +390,6 @@
     <string name="error_playback_failed">Main balik gagal</string>
     <string name="error_age_restricted">Lagu ini mempunyai sekatan umur, dan Blazify belum boleh memainkan lagu bersekatan umur.</string>
     <string name="error_job_cancelled">Video ini tidak tersedia untuk dimainkan. Cuba lagi atau langkau ke lagu seterusnya.</string>
-    <string name="error_episode_save">Gagal menyimpan episod</string>
-    <string name="error_episode_remove">Gagal membuang episod</string>
-    <string name="error_podcast_subscribe">Gagal melanggan podcast</string>
-    <string name="error_podcast_unsubscribe">Gagal menyahlanggan podcast</string>
-    <string name="view_channel">Lihat saluran</string>
     <string name="previous">Sebelumnya</string>
     <string name="play_pause">Main/Jeda</string>
     <string name="next">Seterusnya</string>
@@ -535,7 +530,6 @@
     <string name="qs_tile_nothing_playing">Tiada yang dimainkan</string>
     <string name="shortcut_shuffle">Kocok</string>
     <string name="shortcut_shuffle_long">Kocok lagu yang disukai</string>
-    <string name="podcast_speed_remembered">Podcast ini akan mengekalkan kelajuan ini lain kali</string>
     <string name="pin">Sematkan</string>
     <string name="unpin">Nyahsemat</string>
     <string name="randomize_home_order">Rawakkan susunan skrin utama</string>
@@ -550,21 +544,7 @@
     <string name="logout_dialog_message">Adakah anda mahu menyimpan senarai main dan data pustaka anda? Lagu yang dimuat turun akan sentiasa disimpan</string>
     <string name="logout_keep">Simpan</string>
     <string name="logout_clear">Kosongkan</string>
-    <string name="filter_podcasts">Podcast</string>
-    <string name="view_podcast">Lihat podcast</string>
-    <string name="podcast_channels">Saluran podcast</string>
-    <string name="latest_episodes">Episod terkini</string>
-    <string name="your_shows">Rancangan anda</string>
-    <string name="new_episodes">Episod baharu</string>
-    <string name="episodes_for_later">Episod untuk kemudian</string>
-    <string name="save_episode_for_later">Simpan untuk kemudian</string>
-    <string name="save_episode_for_later_desc">Tambah ke senarai main Episod untuk kemudian anda</string>
-    <string name="remove_episode_from_saved">Buang daripada simpanan</string>
-    <string name="subscribe_to_podcast">Simpan podcast ke pustaka</string>
-    <string name="filter_episodes">Episod</string>
     <string name="filter_profiles">Profil</string>
-    <string name="filter_channels">Saluran</string>
-    <string name="auto_playlist">Senarai main automatik</string>
     <string name="restore_confirm_title">Pulihkan sandaran?</string>
     <string name="restore_confirm_message">Ini akan memulihkan data aplikasi anda daripada sandaran yang dipilih</string>
     <string name="restore_account_warning">Maklumat akaun berikut akan dipulihkan dan dikekalkan:</string>
@@ -921,9 +901,6 @@
     </plurals>
     <plurals name="band_count">
         <item quantity="other">%d jalur</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="other">%d episod</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="other">%1$d minit</item>

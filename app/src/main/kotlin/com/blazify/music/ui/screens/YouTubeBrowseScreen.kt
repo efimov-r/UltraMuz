@@ -154,19 +154,7 @@ fun YouTubeBrowseScreen(
                                     navController.navigate("online_playlist/${item.id}")
                                 }
 
-                                is PodcastItem -> {
-                                    navController.navigate("online_podcast/${item.id}")
-                                }
-
-                                is EpisodeItem -> {
-                                    if (item.id == mediaMetadata?.id) {
-                                        playerConnection.togglePlayPause()
-                                    } else {
-                                        playerConnection.playQueue(
-                                            YouTubeQueue.radio(item.toMediaMetadata()),
-                                        )
-                                    }
-                                }
+                                is PodcastItem, is EpisodeItem -> {}
                             }
                         },
                         onLongClick = {
@@ -202,20 +190,7 @@ fun YouTubeBrowseScreen(
                                         )
                                     }
 
-                                    is PodcastItem -> {
-                                        YouTubePlaylistMenu(
-                                            playlist = item.asPlaylistItem(),
-                                            coroutineScope = coroutineScope,
-                                            onDismiss = menuState::dismiss,
-                                        )
-                                    }
-
-                                    is EpisodeItem -> {
-                                        YouTubeSongMenu(
-                                            song = item.asSongItem(),
-                                            onDismiss = menuState::dismiss,
-                                        )
-                                    }
+                                    is PodcastItem, is EpisodeItem -> {}
                                 }
                             }
                         },

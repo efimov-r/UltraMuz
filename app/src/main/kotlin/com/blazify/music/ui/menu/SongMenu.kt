@@ -40,7 +40,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.Saver
@@ -79,7 +78,6 @@ import com.blazify.music.utils.rememberPreference
 import com.blazify.music.constants.ListThumbnailSize
 import com.blazify.music.db.entities.Event
 import com.blazify.music.db.entities.PlaylistSong
-import com.blazify.music.db.entities.PodcastEntity
 import com.blazify.music.db.entities.Song
 import com.blazify.music.db.entities.SpeedDialItem
 import com.blazify.music.extensions.toMediaItem
@@ -101,8 +99,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import timber.log.Timber
-import java.time.LocalDateTime
 import androidx.compose.runtime.LaunchedEffect
 import com.blazify.music.ui.component.EditLocalTagsDialog
 import com.blazify.music.db.entities.LocalTagOverride
@@ -145,15 +141,6 @@ fun SongMenu(
     val isPinned by database.speedDialDao.isPinned(song.id).collectAsStateWithLifecycle(initialValue = false)
     val (hiddenSongIds, setHiddenSongIds) = rememberPreference(HiddenSongIdsKey, emptySet())
     val isHidden = song.id in hiddenSongIds
-
-    // Podcast subscription state for episodes
-    val podcastEntity by produceState<PodcastEntity?>(initialValue = null, song) {
-        val podcastId = song.song.albumId
-        if (song.song.isEpisode && podcastId != null) {
-            database.podcast(podcastId).collect { value = it }
-        }
-    }
-    val isPodcastSubscribed = podcastEntity?.bookmarkedAt != null
 
     var showEditDialog by rememberSaveable {
         mutableStateOf(false)
@@ -467,59 +454,14 @@ fun SongMenu(
         song = song,
         badges = {},
         trailingContent = {
-            // For episodes, show saved state and toggle save for later
-            val isEpisode = song.song.isEpisode
-            val isFavorite = if (isEpisode) song.song.inLibrary != null else song.song.liked
+            val isFavorite = song.song.liked
             IconButton(
                 onClick = {
-                    if (isEpisode) {
-                        // Episode: toggle save for later (same pattern as songs)
-                        val isCurrentlySaved = song.song.inLibrary != null
-                        database.query {
-                            update(
-                                song.song.copy(
-                                    inLibrary = if (isCurrentlySaved) null else LocalDateTime.now(),
-                                    isEpisode = true,
-                                ),
-                            )
-                        }
-                        coroutineScope.launch(Dispatchers.IO) {
-                            if (isCurrentlySaved) {
-                                val setVideoIdEntity = database.getSetVideoId(song.id)
-                                val setVideoId = setVideoIdEntity?.setVideoId
-                                if (setVideoId != null) {
-                                    YouTube
-                                        .removeEpisodeFromSavedEpisodes(song.id, setVideoId)
-                                        .onSuccess {
-                                            Timber.d("[EPISODE_SAVE] Removed episode from Episodes for Later: ${song.id}")
-                                        }.onFailure { e ->
-                                            Timber.e(e, "[EPISODE_SAVE] Failed to remove episode: ${song.id}")
-                                            withContext(Dispatchers.Main) {
-                                                Toast.makeText(context, R.string.error_episode_remove, Toast.LENGTH_SHORT).show()
-                                            }
-                                        }
-                                }
-                            } else {
-                                YouTube
-                                    .addEpisodeToSavedEpisodes(song.id)
-                                    .onSuccess {
-                                        Timber.d("[EPISODE_SAVE] Saved episode to Episodes for Later: ${song.id}")
-                                    }.onFailure { e ->
-                                        Timber.e(e, "[EPISODE_SAVE] Failed to save episode: ${song.id}")
-                                        withContext(Dispatchers.Main) {
-                                            Toast.makeText(context, R.string.error_episode_save, Toast.LENGTH_SHORT).show()
-                                        }
-                                    }
-                            }
-                        }
-                    } else {
-                        // Regular song: toggle like
-                        val s = song.song.toggleLike()
-                        database.query {
-                            update(s)
-                        }
-                        syncUtils.likeSong(s)
+                    val s = song.song.toggleLike()
+                    database.query {
+                        update(s)
                     }
+                    syncUtils.likeSong(s)
                 },
             ) {
                 Icon(
@@ -806,108 +748,52 @@ fun SongMenu(
                                 },
                             ),
                         )
-                        // For episodes, use "Save for later" / "Remove from saved" (Episodes for Later playlist)
-                        // For regular songs, use "Add to library"
-                        if (song.song.isEpisode) {
-                            val isEpisodeSaved = song.song.inLibrary != null
-                            add(
-                                Material3MenuItemData(
-                                    title = {
-                                        Text(
-                                            text =
-                                                stringResource(
-                                                    if (isEpisodeSaved) {
-                                                        R.string.remove_episode_from_saved
-                                                    } else {
-                                                        R.string.save_episode_for_later
-                                                    },
-                                                ),
-                                        )
-                                    },
-                                    description = { Text(text = stringResource(R.string.episodes_for_later)) },
-                                    icon = {
-                                        Icon(
-                                            painter =
-                                                painterResource(
-                                                    if (isEpisodeSaved) {
-                                                        R.drawable.library_add_check
-                                                    } else {
-                                                        R.drawable.library_add
-                                                    },
-                                                ),
-                                            contentDescription = null,
-                                        )
-                                    },
-                                    onClick = {
-                                        coroutineScope.launch(Dispatchers.IO) {
-                                            val shouldBeSaved = !isEpisodeSaved
+                        add(
+                            Material3MenuItemData(
+                                title = {
+                                    Text(
+                                        text =
+                                            stringResource(
+                                                if (song.song.inLibrary == null) {
+                                                    R.string.add_to_library
+                                                } else {
+                                                    R.string.remove_from_library
+                                                },
+                                            ),
+                                    )
+                                },
+                                description = { Text(text = stringResource(R.string.add_to_library_desc)) },
+                                icon = {
+                                    Icon(
+                                        painter =
+                                            painterResource(
+                                                if (song.song.inLibrary == null) {
+                                                    R.drawable.library_add
+                                                } else {
+                                                    R.drawable.library_add_check
+                                                },
+                                            ),
+                                        contentDescription = null,
+                                    )
+                                },
+                                onClick = {
+                                    val currentSong = song.song
+                                    val isInLibrary = currentSong.inLibrary != null
+                                    val token =
+                                        if (isInLibrary) currentSong.libraryRemoveToken else currentSong.libraryAddToken
 
-                                            // Update local database first (optimistic update)
-                                            database.query {
-                                                update(
-                                                    song.song.copy(
-                                                        inLibrary = if (shouldBeSaved) LocalDateTime.now() else null,
-                                                        isEpisode = true,
-                                                    ),
-                                                )
-                                            }
-
-                                            // Sync with YouTube (handles login check internally)
-                                            val setVideoId = if (isEpisodeSaved) database.getSetVideoId(song.id)?.setVideoId else null
-                                            syncUtils.saveEpisode(song.id, shouldBeSaved, setVideoId)
+                                    token?.let {
+                                        coroutineScope.launch {
+                                            YouTube.feedback(listOf(it))
                                         }
-                                        onDismiss()
-                                    },
-                                ),
-                            )
-                        } else {
-                            add(
-                                Material3MenuItemData(
-                                    title = {
-                                        Text(
-                                            text =
-                                                stringResource(
-                                                    if (song.song.inLibrary == null) {
-                                                        R.string.add_to_library
-                                                    } else {
-                                                        R.string.remove_from_library
-                                                    },
-                                                ),
-                                        )
-                                    },
-                                    description = { Text(text = stringResource(R.string.add_to_library_desc)) },
-                                    icon = {
-                                        Icon(
-                                            painter =
-                                                painterResource(
-                                                    if (song.song.inLibrary == null) {
-                                                        R.drawable.library_add
-                                                    } else {
-                                                        R.drawable.library_add_check
-                                                    },
-                                                ),
-                                            contentDescription = null,
-                                        )
-                                    },
-                                    onClick = {
-                                        val currentSong = song.song
-                                        val isInLibrary = currentSong.inLibrary != null
-                                        val token =
-                                            if (isInLibrary) currentSong.libraryRemoveToken else currentSong.libraryAddToken
+                                    }
 
-                                        token?.let {
-                                            coroutineScope.launch {
-                                                YouTube.feedback(listOf(it))
-                                            }
-                                        }
-
-                                        database.query {
-                                            update(song.song.toggleLibrary())
-                                        }
-                                    },
-                                ),
-                            )
-                        }
+                                    database.query {
+                                        update(song.song.toggleLibrary())
+                                    }
+                                },
+                            ),
+                        )
                         if (event != null) {
                             add(
                                 Material3MenuItemData(
@@ -1007,12 +893,11 @@ fun SongMenu(
             Material3MenuGroup(
                 items =
                     buildList {
-                        // Don't show "View Artist" for podcast episodes
                         // The artist page for a local one draws a name, a
                         // Subscribe button that means nothing here, and no songs
                         // at all. It has a local branch, but not one that fills
                         // the page, so it is not offered.
-                        if (!song.song.isEpisode && !isLocal) {
+                        if (song.artists.isNotEmpty() && !isLocal) {
                             add(
                                 Material3MenuItemData(
                                     title = { Text(text = stringResource(R.string.view_artist)) },
@@ -1034,12 +919,11 @@ fun SongMenu(
                                 ),
                             )
                         }
-                        if (song.song.albumId != null && !isLocal) {
-                            // Show "View Podcast" for episodes, "View Album" for songs
-                            val isPodcast = song.song.isEpisode
+                        // An episode's album is its podcast, which has no page here.
+                        if (song.song.albumId != null && !song.song.isEpisode && !isLocal) {
                             add(
                                 Material3MenuItemData(
-                                    title = { Text(text = stringResource(if (isPodcast) R.string.view_podcast else R.string.view_album)) },
+                                    title = { Text(text = stringResource(R.string.view_album)) },
                                     description = {
                                         song.song.albumName?.let {
                                             Text(text = it)
@@ -1047,91 +931,13 @@ fun SongMenu(
                                     },
                                     icon = {
                                         Icon(
-                                            painter = painterResource(if (isPodcast) R.drawable.sound_wave else R.drawable.album),
+                                            painter = painterResource(R.drawable.album),
                                             contentDescription = null,
                                         )
                                     },
                                     onClick = {
                                         onDismiss()
-                                        if (isPodcast) {
-                                            navController.navigate("online_podcast/${song.song.albumId}")
-                                        } else {
-                                            navController.navigate("album/${song.song.albumId}")
-                                        }
-                                    },
-                                ),
-                            )
-                        }
-                        // Subscribe to podcast option for episodes
-                        song.song.albumId?.takeIf { song.song.isEpisode }?.let { podcastId ->
-                            add(
-                                Material3MenuItemData(
-                                    title = {
-                                        Text(
-                                            text =
-                                                stringResource(
-                                                    if (isPodcastSubscribed) {
-                                                        R.string.subscribed
-                                                    } else {
-                                                        R.string.subscribe_to_podcast
-                                                    },
-                                                ),
-                                        )
-                                    },
-                                    description = {
-                                        song.song.albumName?.let {
-                                            Text(text = it)
-                                        }
-                                    },
-                                    icon = {
-                                        Icon(
-                                            painter =
-                                                painterResource(
-                                                    if (isPodcastSubscribed) {
-                                                        R.drawable.library_add_check
-                                                    } else {
-                                                        R.drawable.library_add
-                                                    },
-                                                ),
-                                            contentDescription = null,
-                                        )
-                                    },
-                                    onClick = {
-                                        Timber.d("[PODCAST_LIB] Toggling podcast save for: $podcastId")
-                                        coroutineScope.launch(Dispatchers.IO) {
-                                            val existingPodcast = podcastEntity
-                                            val isCurrentlySaved = existingPodcast?.bookmarkedAt != null
-
-                                            // Call the API to save/unsave on YTM
-                                            YouTube
-                                                .savePodcast(podcastId, !isCurrentlySaved)
-                                                .onSuccess {
-                                                    Timber.d("[PODCAST_LIB] savePodcast API success!")
-                                                }.onFailure { e ->
-                                                    Timber.e(e, "[PODCAST_LIB] savePodcast API failed")
-                                                }
-
-                                            // Update local database
-                                            if (existingPodcast != null) {
-                                                Timber.d("[PODCAST_LIB] Updating existing podcast")
-                                                database.query {
-                                                    update(existingPodcast.toggleBookmark())
-                                                }
-                                            } else {
-                                                Timber.d("[PODCAST_LIB] Creating new podcast entry")
-                                                database.query {
-                                                    insert(
-                                                        PodcastEntity(
-                                                            id = podcastId,
-                                                            title = song.song.albumName ?: "Unknown Podcast",
-                                                            author = song.artists.firstOrNull()?.name,
-                                                            thumbnailUrl = song.song.thumbnailUrl,
-                                                        ).toggleBookmark(),
-                                                    )
-                                                }
-                                            }
-                                        }
-                                        onDismiss()
+                                        navController.navigate("album/${song.song.albumId}")
                                     },
                                 ),
                             )

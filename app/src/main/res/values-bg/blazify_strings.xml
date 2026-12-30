@@ -246,11 +246,6 @@
     <string name="error_playing">Грешка при възпроизвеждането</string>
     <string name="failed_to_parse_proxy">Грешка при разчитане на прокси адреса</string>
     <string name="error_playback_failed">Грешка на възпроизвеждането</string>
-    <string name="error_episode_save">Неуспешно запазване на епизода</string>
-    <string name="error_episode_remove">Неуспешно премахване ма епизода</string>
-    <string name="error_podcast_subscribe">Неуспешно абониране към подкаста</string>
-    <string name="error_podcast_unsubscribe">Неуспешно премахване на абонамента от подкаста</string>
-    <string name="view_channel">Виж канала</string>
     <string name="previous">Предишен</string>
     <string name="play_pause">Пусни/Пауза</string>
     <string name="next">Следващ</string>
@@ -536,7 +531,6 @@
     <string name="qs_tile_nothing_playing">Нищо не звучи</string>
     <string name="shortcut_shuffle">Разбъркай</string>
     <string name="shortcut_shuffle_long">Разбъркай харесаните песни</string>
-    <string name="podcast_speed_remembered">Този подкаст ще запази тази скорост и следващия път</string>
     <string name="pin">Закачи</string>
     <string name="unpin">Откачи</string>
     <string name="randomize_home_order">Случаен ред на началния екран</string>
@@ -551,21 +545,7 @@
     <string name="logout_dialog_message">Искате ли да запазите плейлистите и данните от библиотеката си? Изтеглените песни винаги се запазват</string>
     <string name="logout_keep">Запази</string>
     <string name="logout_clear">Изчисти</string>
-    <string name="filter_podcasts">Подкасти</string>
-    <string name="view_podcast">Виж подкаста</string>
-    <string name="podcast_channels">Канали с подкасти</string>
-    <string name="latest_episodes">Последни епизоди</string>
-    <string name="your_shows">Вашите предавания</string>
-    <string name="new_episodes">Нови епизоди</string>
-    <string name="episodes_for_later">Епизоди за по-късно</string>
-    <string name="save_episode_for_later">Запази за по-късно</string>
-    <string name="save_episode_for_later_desc">Добави към плейлиста „Епизоди за по-късно“</string>
-    <string name="remove_episode_from_saved">Премахни от запазените</string>
-    <string name="subscribe_to_podcast">Запази подкаста в библиотеката</string>
-    <string name="filter_episodes">Епизоди</string>
     <string name="filter_profiles">Профили</string>
-    <string name="filter_channels">Канали</string>
-    <string name="auto_playlist">Автоматичен плейлист</string>
     <string name="restore_confirm_title">Да се възстанови ли резервното копие?</string>
     <string name="restore_confirm_message">Това ще възстанови данните на приложението от избраното резервно копие</string>
     <string name="restore_account_warning">Следната информация за акаунта ще бъде възстановена и запазена:</string>
@@ -924,10 +904,6 @@
     <plurals name="band_count">
         <item quantity="one">%d лента</item>
         <item quantity="other">%d ленти</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d епизод</item>
-        <item quantity="other">%d епизода</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d минута</item>

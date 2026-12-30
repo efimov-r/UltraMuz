@@ -140,7 +140,6 @@ fun OnlinePlaylistScreen(
     val dbPlaylist by viewModel.dbPlaylist.collectAsStateWithLifecycle()
     val isLoading by viewModel.isLoading.collectAsStateWithLifecycle()
     val error by viewModel.error.collectAsStateWithLifecycle()
-    val isPodcastPlaylist = viewModel.isPodcastPlaylist
 
     val hideExplicit by rememberPreference(key = HideExplicitKey, defaultValue = false)
 
@@ -149,7 +148,7 @@ fun OnlinePlaylistScreen(
 
     // Remove from playlist, only in the user's own playlists. YouTube goes
     // first; a song it refuses stays on the page and a note says so.
-    val canRemoveSongs = playlist?.isEditable == true && !isPodcastPlaylist
+    val canRemoveSongs = playlist?.isEditable == true
     val removeFailedText = stringResource(R.string.remove_from_playlist_failed)
     val removeSongs: (List<SongItem>) -> Unit = { toRemove ->
         coroutineScope.launch {
@@ -275,7 +274,6 @@ fun OnlinePlaylistScreen(
                                 dbPlaylist = dbPlaylist,
                                 coroutineScope = coroutineScope,
                                 continuation = viewModel.continuation,
-                                isPodcastPlaylist = isPodcastPlaylist,
                                 modifier = Modifier.animateItem(),
                             )
                         }
@@ -386,12 +384,7 @@ fun OnlinePlaylistScreen(
             title = {
                 if (inSelectMode) {
                     Text(
-                        text =
-                            if (isPodcastPlaylist) {
-                                pluralStringResource(R.plurals.n_episode, selection.size, selection.size)
-                            } else {
-                                pluralStringResource(R.plurals.n_song, selection.size, selection.size)
-                            },
+                        text = pluralStringResource(R.plurals.n_song, selection.size, selection.size),
                         style = MaterialTheme.typography.titleLarge,
                     )
                 } else if (isSearching) {
@@ -521,7 +514,6 @@ private fun OnlinePlaylistHeader(
     dbPlaylist: Playlist?,
     coroutineScope: CoroutineScope,
     continuation: String?,
-    isPodcastPlaylist: Boolean = false,
     modifier: Modifier = Modifier,
 ) {
     val navController = LocalNavController.current
@@ -607,11 +599,7 @@ private fun OnlinePlaylistHeader(
 
         // Metadata row - song count, duration
         val totalDuration = songs.sumOf { it.duration ?: 0 }
-        val nSongs = pluralStringResource(
-            if (isPodcastPlaylist) R.plurals.n_episode else R.plurals.n_song,
-            songs.size,
-            songs.size,
-        )
+        val nSongs = pluralStringResource(R.plurals.n_song, songs.size, songs.size)
         val durationText = if (totalDuration > 0) makeTimeString(totalDuration * 1000L) else null
         val metadataText = buildString {
             append(nSongs)
@@ -688,7 +676,7 @@ private fun OnlinePlaylistHeader(
             // The whole playlist, as on the iPhone. It was only in the menu
             // behind the dots, where nobody looks for it.
             downloadState =
-                if (songs.isNotEmpty() && !isPodcastPlaylist) downloadStateOf(songs.map { it.id }, downloads) else null,
+                if (songs.isNotEmpty()) downloadStateOf(songs.map { it.id }, downloads) else null,
             onDownload = {
                 coroutineScope.launch(Dispatchers.IO) {
                     downloadAll(context, database, songs.map { it.toMediaMetadata() }, downloads)

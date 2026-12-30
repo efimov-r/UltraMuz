@@ -360,11 +360,6 @@
     <string name="error_playback_failed">चलाया नहीं जा सका</string>
     <string name="error_age_restricted">इस गाने पर उम्र की पाबंदी है, और Blazify अभी ऐसे गाने नहीं चला सकता।</string>
     <string name="error_job_cancelled">यह वीडियो चलाया नहीं जा सकता। फिर से कोशिश करें या अगले गाने पर जाएँ।</string>
-    <string name="error_episode_save">एपिसोड सेव नहीं हो सका</string>
-    <string name="error_episode_remove">एपिसोड हटाया नहीं जा सका</string>
-    <string name="error_podcast_subscribe">पॉडकास्ट सब्सक्राइब नहीं हो सका</string>
-    <string name="error_podcast_unsubscribe">पॉडकास्ट अनसब्सक्राइब नहीं हो सका</string>
-    <string name="view_channel">चैनल देखें</string>
     <string name="previous">पिछला</string>
     <string name="play_pause">चलाएँ/रोकें</string>
     <string name="next">अगला</string>
@@ -492,7 +487,6 @@
     <string name="qs_tile_nothing_playing">कुछ नहीं चल रहा</string>
     <string name="shortcut_shuffle">शफ़ल</string>
     <string name="shortcut_shuffle_long">पसंद किए गए गाने शफ़ल करें</string>
-    <string name="podcast_speed_remembered">अगली बार भी यह पॉडकास्ट इसी स्पीड पर चलेगा</string>
     <string name="pin">पिन करें</string>
     <string name="unpin">अनपिन करें</string>
     <string name="randomize_home_order">होम स्क्रीन का क्रम बदलते रहें</string>
@@ -507,25 +501,7 @@
     <string name="logout_dialog_message">क्या आप अपनी प्लेलिस्ट और लाइब्रेरी का डेटा रखना चाहते हैं? डाउनलोड किए गए गाने हमेशा रखे जाएँगे</string>
     <string name="logout_keep">रखें</string>
     <string name="logout_clear">मिटाएँ</string>
-    <string name="filter_podcasts">पॉडकास्ट</string>
-    <string name="view_podcast">पॉडकास्ट देखें</string>
-    <string name="podcast_channels">पॉडकास्ट चैनल</string>
-    <string name="latest_episodes">नए एपिसोड</string>
-    <string name="your_shows">आपके शो</string>
-    <string name="new_episodes">नए एपिसोड</string>
-    <string name="episodes_for_later">बाद में सुनने वाले एपिसोड</string>
-    <string name="save_episode_for_later">बाद के लिए सेव करें</string>
-    <string name="save_episode_for_later_desc">बाद में सुनने वाले एपिसोड की प्लेलिस्ट में जोड़ें</string>
-    <string name="remove_episode_from_saved">सेव किए गए से हटाएँ</string>
-    <string name="subscribe_to_podcast">पॉडकास्ट लाइब्रेरी में सेव करें</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d एपिसोड</item>
-        <item quantity="other">%d एपिसोड</item>
-    </plurals>
-    <string name="filter_episodes">एपिसोड</string>
     <string name="filter_profiles">प्रोफ़ाइल</string>
-    <string name="filter_channels">चैनल</string>
-    <string name="auto_playlist">ऑटो प्लेलिस्ट</string>
     <string name="restore_confirm_title">बैकअप रीस्टोर करें?</string>
     <string name="restore_confirm_message">इससे चुने गए बैकअप से आपके ऐप का डेटा वापस आ जाएगा</string>
     <string name="restore_account_warning">खाते की यह जानकारी वापस लाई और रखी जाएगी:</string>

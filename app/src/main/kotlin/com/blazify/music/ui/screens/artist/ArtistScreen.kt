@@ -136,6 +136,7 @@ import com.blazify.music.db.entities.Song
 import com.blazify.music.db.entities.SpeedDialItem
 import com.blazify.music.extensions.isInternetConnected
 import com.blazify.music.extensions.toMediaItem
+import com.blazify.music.extensions.withEpisodesAsSongs
 import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.playback.downloadAll
 import com.blazify.music.playback.queues.ListQueue
@@ -479,7 +480,7 @@ fun ArtistScreen(
                     val result = YouTube.artistItems(moreEndpoint).getOrNull()
                     withContext(Dispatchers.Main) {
                         val songs =
-                            result?.items?.filterIsInstance<SongItem>()?.takeIf { it.isNotEmpty() } ?: topSongs
+                            result?.items?.withEpisodesAsSongs()?.filterIsInstance<SongItem>()?.takeIf { it.isNotEmpty() } ?: topSongs
                         if (songs.isNotEmpty()) {
                             playerConnection.playQueue(ListQueue(title = page.artist.title, items = songs.map { it.toMediaItem() }))
                         }
@@ -587,17 +588,12 @@ fun ArtistScreen(
 
         val openYTItem: (YTItem) -> Unit = { item ->
             when (item) {
-                is SongItem, is EpisodeItem ->
-                    playerConnection.playQueue(
-                        YouTubeQueue(
-                            WatchEndpoint(videoId = item.id),
-                            if (item is SongItem) item.toMediaMetadata() else (item as EpisodeItem).toMediaMetadata(),
-                        ),
-                    )
+                is SongItem ->
+                    playerConnection.playQueue(YouTubeQueue(WatchEndpoint(videoId = item.id), item.toMediaMetadata()))
                 is AlbumItem -> navController.navigate("album/${item.id}")
                 is ArtistItem -> navController.navigate("artist/${item.id}")
                 is PlaylistItem -> navController.navigate("online_playlist/${item.id}")
-                is PodcastItem -> navController.navigate("online_podcast/${item.id}")
+                is PodcastItem, is EpisodeItem -> {}
             }
         }
         val showYTItemMenu: (YTItem) -> Unit = { item ->
@@ -608,8 +604,7 @@ fun ArtistScreen(
                     is AlbumItem -> YouTubeAlbumMenu(albumItem = item, onDismiss = menuState::dismiss)
                     is ArtistItem -> YouTubeArtistMenu(artist = item, onDismiss = menuState::dismiss)
                     is PlaylistItem -> YouTubePlaylistMenu(playlist = item, coroutineScope = coroutineScope, onDismiss = menuState::dismiss)
-                    is PodcastItem -> YouTubePlaylistMenu(playlist = item.asPlaylistItem(), coroutineScope = coroutineScope, onDismiss = menuState::dismiss)
-                    is EpisodeItem -> YouTubeSongMenu(song = item.asSongItem(), onDismiss = menuState::dismiss)
+                    is PodcastItem, is EpisodeItem -> {}
                 }
             }
         }

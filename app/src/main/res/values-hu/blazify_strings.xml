@@ -331,25 +331,7 @@
     <string name="logout_dialog_message">Szeretné megtartani a lejátszási listáit és a könyvtár adatokat? A letöltött dalok mindenképp megmaradnak</string>
     <string name="logout_keep">Megtartás</string>
     <string name="logout_clear">Törlés</string>
-    <string name="filter_podcasts">Podcastok</string>
-    <string name="view_podcast">Podcast megtekintése</string>
-    <string name="podcast_channels">Podcast csatornák</string>
-    <string name="latest_episodes">Legutóbbi epizódok</string>
-    <string name="your_shows">Az Ön műsorai</string>
-    <string name="new_episodes">Új epizódok</string>
-    <string name="episodes_for_later">Epizódok későbbre</string>
-    <string name="save_episode_for_later">Mentés későbbre</string>
-    <string name="save_episode_for_later_desc">Epizódok hozzáadása egy lejátszási listához későbbre</string>
-    <string name="remove_episode_from_saved">Eltávolítás a mentettek közül</string>
-    <string name="subscribe_to_podcast">Podcast mentése a könyvtárba</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d epizód</item>
-        <item quantity="other">%d epizód</item>
-    </plurals>
-    <string name="filter_episodes">Epizódok</string>
     <string name="filter_profiles">Profilok</string>
-    <string name="filter_channels">Csatornák</string>
-    <string name="auto_playlist">Automatikus lejátszási lista</string>
     <string name="restore_confirm_title">Visszaállítás biztonsági mentésből?</string>
     <string name="restore_confirm_message">Visszaállítja az alkalmazás adatait a kiválasztott biztonsági mentésből</string>
     <string name="restore_account_warning">A visszaállítás után újra be kell jelentkeznie. A következő fiók ki lesz léptetve:</string>
@@ -398,11 +380,6 @@
     <string name="error_playing">Lejátszási hiba</string>
     <string name="failed_to_parse_proxy">Proxy URL feldolgozása sikertelen</string>
     <string name="error_playback_failed">Lejátszás sikertelen</string>
-    <string name="error_episode_save">Epizód mentése sikertelen</string>
-    <string name="error_episode_remove">Epizód eltávolítása sikertelen</string>
-    <string name="error_podcast_subscribe">Podcast feliratkozás sikertelen</string>
-    <string name="error_podcast_unsubscribe">Podcast leiratkozás sikertelen</string>
-    <string name="view_channel">Csatorna megtekintése</string>
     <string name="previous">Előző</string>
     <string name="play_pause">Lejátszás/Szünet</string>
     <string name="next">Következő</string>
@@ -617,7 +594,6 @@
     <string name="qs_tile_nothing_playing">Nincs lejátszás</string>
     <string name="shortcut_shuffle">Keverés</string>
     <string name="shortcut_shuffle_long">Kedvelt dalok keverése</string>
-    <string name="podcast_speed_remembered">Ez a podcast legközelebb is ezt a sebességet használja</string>
     <string name="restore_database_incompatible">A biztonsági mentés nem állítható vissza: nem kompatibilis adatbázis-verzió. A jelenlegi adataid megmaradtak.</string>
     <string name="stream_client">Stream kliens</string>
     <string name="format_player_hash">Lejátszó hash</string>

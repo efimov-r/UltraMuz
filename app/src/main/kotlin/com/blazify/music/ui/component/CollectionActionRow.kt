@@ -50,7 +50,7 @@ private val PlayButton = 68.dp
  * than sliding Play off to one side.
  *
  * [downloadState] is a media3 [Download] state for the whole list, or null
- * where downloading does not apply (a podcast, an empty list). While the list
+ * where downloading does not apply (an empty list). While the list
  * is downloading, the spinner can be tapped to stop it through [onStopDownload];
  * songs that already finished stay on the phone.
  *

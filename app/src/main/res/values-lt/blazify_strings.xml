@@ -403,11 +403,6 @@
     <string name="plays">grojimai</string>
     <string name="error_age_restricted">Šiai dainai taikomas amžiaus apribojimas, o Blazify kol kas negali groti tokių dainų.</string>
     <string name="error_job_cancelled">Vaizdo įrašo negalima atkurti. Bandykite dar kartą arba pereikite prie kitos dainos.</string>
-    <string name="error_episode_save">Nepavyko išsaugoti epizodo</string>
-    <string name="error_episode_remove">Nepavyko pašalinti epizodo</string>
-    <string name="error_podcast_subscribe">Nepavyko užsiprenumeruoti tinklalaidės</string>
-    <string name="error_podcast_unsubscribe">Nepavyko atsisakyti tinklalaidės prenumeratos</string>
-    <string name="view_channel">Žiūrėti kanalą</string>
     <string name="mute">Nutildyti</string>
     <string name="unmute">Įjungti garsą</string>
     <string name="clear">Išvalyti</string>
@@ -544,7 +539,6 @@
     <string name="qs_tile_nothing_playing">Niekas negroja</string>
     <string name="shortcut_shuffle">Maišyti</string>
     <string name="shortcut_shuffle_long">Maišyti pamėgtas dainas</string>
-    <string name="podcast_speed_remembered">Ši tinklalaidė kitą kartą gros tokiu pačiu greičiu</string>
     <string name="pin">Prisegti</string>
     <string name="unpin">Atsegti</string>
     <string name="randomize_home_order">Atsitiktinė pradžios ekrano tvarka</string>
@@ -559,21 +553,7 @@
     <string name="logout_dialog_message">Ar norite palikti savo grojaraščius ir bibliotekos duomenis? Atsisiųstos dainos visada išsaugomos</string>
     <string name="logout_keep">Palikti</string>
     <string name="logout_clear">Išvalyti</string>
-    <string name="filter_podcasts">Tinklalaidės</string>
-    <string name="view_podcast">Žiūrėti tinklalaidę</string>
-    <string name="podcast_channels">Tinklalaidžių kanalai</string>
-    <string name="latest_episodes">Naujausi epizodai</string>
-    <string name="your_shows">Jūsų laidos</string>
-    <string name="new_episodes">Nauji epizodai</string>
-    <string name="episodes_for_later">Epizodai vėlesniam laikui</string>
-    <string name="save_episode_for_later">Išsaugoti vėlesniam laikui</string>
-    <string name="save_episode_for_later_desc">Pridėti į grojaraštį „Epizodai vėlesniam laikui“</string>
-    <string name="remove_episode_from_saved">Pašalinti iš išsaugotų</string>
-    <string name="subscribe_to_podcast">Išsaugoti tinklalaidę bibliotekoje</string>
-    <string name="filter_episodes">Epizodai</string>
     <string name="filter_profiles">Profiliai</string>
-    <string name="filter_channels">Kanalai</string>
-    <string name="auto_playlist">Automatinis grojaraštis</string>
     <string name="restore_confirm_title">Atkurti atsarginę kopiją?</string>
     <string name="restore_confirm_message">Programėlės duomenys bus atkurti iš pasirinktos atsarginės kopijos</string>
     <string name="restore_account_warning">Bus atkurta ir išsaugota ši paskyros informacija:</string>
@@ -930,12 +910,6 @@
         <item quantity="few">%1$d kartus</item>
         <item quantity="many">%1$d karto</item>
         <item quantity="other">%1$d kartų</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d epizodas</item>
-        <item quantity="few">%d epizodai</item>
-        <item quantity="many">%d epizodo</item>
-        <item quantity="other">%d epizodų</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d minutė</item>

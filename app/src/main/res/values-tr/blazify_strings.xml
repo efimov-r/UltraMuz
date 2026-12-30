@@ -337,10 +337,6 @@
     <string name="failed_to_check_updates">Güncellemeler kontrol edilemedi: %s</string>
     <string name="found_in_settings_content">Ayarlar &gt; İçerik bölümünde bulunur</string>
     <string name="plays">dinleme</string>
-    <string name="error_episode_save">Bölüm kaydedilemedi</string>
-    <string name="error_episode_remove">Bölüm kaldırılamadı</string>
-    <string name="error_podcast_subscribe">Podcast\'e abone olunamadı</string>
-    <string name="error_podcast_unsubscribe">Podcast aboneliğinden çıkılamadı</string>
     <string name="speed_dial">Hızlı arama</string>
     <string name="pin_to_speed_dial">Hızlı aramaya sabitle</string>
     <string name="unpin_from_speed_dial">Hızlı aramadan kaldır</string>
@@ -356,21 +352,6 @@
     <string name="logout_dialog_message">Oynatma listelerinizi ve kitaplık verilerinizi saklamak istiyor musunuz? İndirilen şarkılar her durumda saklanacaktır</string>
     <string name="logout_keep">Sakla</string>
     <string name="logout_clear">Temizle</string>
-    <string name="filter_podcasts">Podcastler</string>
-    <string name="view_podcast">Podcast\'i görüntüle</string>
-    <string name="podcast_channels">Podcast kanalları</string>
-    <string name="latest_episodes">Son bölümler</string>
-    <string name="your_shows">Programlarınız</string>
-    <string name="new_episodes">Yeni bölümler</string>
-    <string name="episodes_for_later">Daha sonraki bölümler</string>
-    <string name="save_episode_for_later">Daha sonrası için kaydet</string>
-    <string name="save_episode_for_later_desc">Daha sonra dinle listenize ekleyin</string>
-    <string name="remove_episode_from_saved">Kaydedilenlerden kaldır</string>
-    <string name="subscribe_to_podcast">Podcast\'i kitaplığa kaydet</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d bölüm</item>
-        <item quantity="other">%d bölüm</item>
-    </plurals>
     <string name="restore_confirm_title">Yedek geri yüklensin mi?</string>
     <string name="restore_confirm_message">Bu, uygulama verilerinizi seçilen yedekten geri yükleyecektir</string>
     <string name="restore_account_warning">Geri yüklemeden sonra tekrar giriş yapmanız gerekecek. Şu hesaptan çıkış yapılacak:</string>
@@ -378,10 +359,6 @@
     <string name="checking_previous_account">Önceki hesap kontrol ediliyor…</string>
     <string name="no_account_found">Hesap bulunamadı</string>
     <string name="importing_playlist">Oynatma listesi içe aktarılıyor…</string>
-    <string name="filter_episodes">Bölümler</string>
-    <string name="filter_channels">Kanallar</string>
-    <string name="auto_playlist">Otomatik oynatma listesi</string>
-    <string name="view_channel">Kanalı görüntüle</string>
     <string name="filter_profiles">Profiller</string>
     <string name="upload_songs">Şarkıları yükle</string>
     <string name="uploading">Yükleniyor…</string>
@@ -576,7 +553,6 @@
     <string name="qs_tile_nothing_playing">Hiçbir şey çalmıyor</string>
     <string name="shortcut_shuffle">Karıştır</string>
     <string name="shortcut_shuffle_long">Beğenilen şarkıları karıştır</string>
-    <string name="podcast_speed_remembered">Bu podcast bir dahaki sefere bu hızı korur</string>
     <string name="recent_searches">Son Aramalar</string>
     <string name="yours">Sizin</string>
     <string name="recently_played">Son Çalınanlar</string>

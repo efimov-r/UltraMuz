@@ -51,7 +51,6 @@ import androidx.media3.common.Format
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.PlaybackException
-import androidx.media3.common.PlaybackParameters
 import androidx.media3.common.Player
 import androidx.media3.common.Player.EVENT_POSITION_DISCONTINUITY
 import androidx.media3.common.Player.EVENT_TIMELINE_CHANGED
@@ -119,7 +118,6 @@ import com.blazify.music.constants.HideVideoSongsKey
 import com.blazify.music.constants.IgnoreAudioFocusKey
 import com.blazify.music.constants.HiddenSongIdsKey
 import com.blazify.music.constants.BlockedArtistsKey
-import com.blazify.music.constants.PodcastSpeedsKey
 import com.blazify.music.constants.HistoryDuration
 import com.blazify.music.constants.MediaSessionConstants
 import com.blazify.music.constants.MediaSessionConstants.CommandAddToTargetPlaylist
@@ -483,14 +481,6 @@ class MusicService :
     private var cachedHiddenSongIds: Set<String> = emptySet()
     private var cachedBlockedArtists: Set<String> = emptySet()
 
-    // Podcast speed per show: the saved speed for each show id.
-    @Volatile
-    private var podcastSpeeds: Map<String, Float> = emptyMap()
-    // The speed the service itself last set or saved, so that change isn't saved again.
-    @Volatile
-    private var lastPodcastSpeed: Float? = null
-    // What songs were playing at before episodes started; put back when songs resume.
-    private var speedBeforeEpisodes: Float? = null
     @Volatile
     private var cachedShufflePlaylistFirst = false
     @Volatile
@@ -1017,9 +1007,6 @@ class MusicService :
             }
         }
         scope.launch {
-            dataStore.data.map { it[PodcastSpeedsKey].orEmpty() }.distinctUntilChanged().collect { podcastSpeeds = decodePodcastSpeeds(it) }
-        }
-        scope.launch {
             dataStore.data.map { it[ShufflePlaylistFirstKey] ?: false }.distinctUntilChanged().collect { cachedShufflePlaylistFirst = it }
         }
         scope.launch {
@@ -1134,11 +1121,6 @@ class MusicService :
                 delay(15.seconds)
                 if (cachedPersistentQueue) {
                     saveQueueToDisk()
-                }
-                val currentMetadata = player.currentMediaItem?.metadata
-                if (currentMetadata?.isEpisode == true && player.isPlaying && player.currentPosition > 0) {
-                    previousEpisodePosition = player.currentPosition
-                    saveEpisodePosition(currentMetadata.id, player.currentPosition)
                 }
             }
         }
@@ -1460,7 +1442,7 @@ class MusicService :
         }
     }
 
-    private fun updateNotification(isLiked: Boolean? = currentSong.value?.song?.let { if (it.isEpisode) it.inLibrary != null else it.liked }) {
+    private fun updateNotification(isLiked: Boolean? = currentSong.value?.song?.liked) {
         mediaSession?.setCustomLayout(
             listOf(
                 CommandButton
@@ -2517,15 +2499,7 @@ class MusicService :
         scope.launch {
             val songToToggle = currentSong.first()
             songToToggle?.let { librarySong ->
-                val songEntity = librarySong.song
-
-                // For podcast episodes, toggle save for later instead of like
-                if (songEntity.isEpisode) {
-                    toggleEpisodeSaveForLater(songEntity)
-                    return@let
-                }
-
-                val song = songEntity.toggleLike()
+                val song = librarySong.song.toggleLike()
                 if (song.liked) radioSession?.noteLiked(song.id)
 
                 updateNotification(isLiked = song.liked)
@@ -2580,29 +2554,6 @@ class MusicService :
                 )
             }
         }
-    }
-
-    private suspend fun toggleEpisodeSaveForLater(songEntity: com.blazify.music.db.entities.SongEntity) {
-        val isCurrentlySaved = songEntity.inLibrary != null
-        val shouldBeSaved = !isCurrentlySaved
-
-        updateNotification(isLiked = shouldBeSaved)
-
-        // Update database first (optimistic update)
-        // Also ensure isEpisode = true so it appears in saved episodes list
-        database.query {
-            update(
-                songEntity.copy(
-                    inLibrary = if (isCurrentlySaved) null else java.time.LocalDateTime.now(),
-                    isEpisode = true,
-                ),
-            )
-        }
-        currentMediaMetadata.value = player.currentMetadata
-
-        // Sync with YouTube (handles login check internally)
-        val setVideoId = if (isCurrentlySaved) database.getSetVideoId(songEntity.id)?.setVideoId else null
-        syncUtils.saveEpisode(songEntity.id, shouldBeSaved, setVideoId)
     }
 
     fun toggleStartRadio() {
@@ -2762,103 +2713,12 @@ class MusicService :
     }
 
     private var previousMediaItemIndex = C.INDEX_UNSET
-    private var previousEpisodeId: String? = null
 
     // Tracks the mediaId that was playing immediately before the current
     // onMediaItemTransition call, so we can decide whether IT finished
     // naturally (and is therefore safe to mark as fully cached).
     private var lastTransitionedMediaId: String? = null
-    private var previousEpisodePosition: Long = 0L
 
-    /**
-     * Save podcast episode playback position to database.
-     * Only saves if the item is an episode and position is meaningful (> 3 seconds).
-     */
-    private fun saveEpisodePosition(
-        episodeId: String,
-        positionMs: Long,
-    ) {
-        if (positionMs < 3000) return // Don't save if less than 3 seconds played
-        scope.launch(Dispatchers.IO + SilentHandler) {
-            database.updatePlaybackPosition(episodeId, positionMs)
-            Timber.tag(TAG).d("Saved episode position: $episodeId at ${positionMs}ms")
-        }
-    }
-
-    /**
-     * Podcast speed per show: an episode plays at the speed last chosen for its show,
-     * and songs go back to the speed they had once episodes stop.
-     */
-    private fun applyPodcastSpeed(metadata: com.blazify.music.models.MediaMetadata?) {
-        lastPodcastSpeed = null
-        val current = player.playbackParameters
-        val showId = metadata?.let(::podcastShowId)
-        val target =
-            if (showId != null) {
-                if (speedBeforeEpisodes == null) speedBeforeEpisodes = current.speed
-                podcastSpeeds[showId] ?: return
-            } else {
-                val restore = speedBeforeEpisodes ?: return
-                speedBeforeEpisodes = null
-                restore
-            }
-        if (target == current.speed) return
-        lastPodcastSpeed = target
-        player.playbackParameters = PlaybackParameters(target, current.pitch)
-    }
-
-    /** Saves a speed the listener picked during an episode for that episode's show. */
-    private fun rememberPodcastSpeed(speed: Float) {
-        if (speed == lastPodcastSpeed) return
-        val showId = player.currentMetadata?.let(::podcastShowId) ?: return
-        lastPodcastSpeed = speed
-        if (podcastSpeeds[showId] == speed) return
-        val updated = podcastSpeeds + (showId to speed)
-        podcastSpeeds = updated
-        scope.launch { safeDataStoreEdit { it[PodcastSpeedsKey] = encodePodcastSpeeds(updated) } }
-    }
-
-    /**
-     * The show an episode belongs to. Episodes opened from search or a queue can arrive
-     * without their podcast attached, so the channel that publishes them stands in for it.
-     */
-    private fun podcastShowId(metadata: com.blazify.music.models.MediaMetadata): String? =
-        if (!metadata.isEpisode) null else metadata.album?.id ?: metadata.artists.firstOrNull()?.id
-
-    private fun decodePodcastSpeeds(raw: String): Map<String, Float> =
-        raw.split(';').mapNotNull { entry ->
-            val id = entry.substringBefore('=', "")
-            val speed = entry.substringAfter('=', "").toFloatOrNull()
-            if (id.isBlank() || speed == null) null else id to speed
-        }.toMap()
-
-    private fun encodePodcastSpeeds(speeds: Map<String, Float>): String =
-        speeds.entries.joinToString(";") { "${it.key}=${it.value}" }
-
-    /**
-     * Restore podcast episode playback position from database.
-     * Seeks to saved position if available.
-     */
-    private fun restoreEpisodePosition(episodeId: String) {
-        scope.launch(Dispatchers.IO + SilentHandler) {
-            val savedPosition = database.getPlaybackPosition(episodeId)
-            if (savedPosition != null && savedPosition > 0) {
-                withContext(Dispatchers.Main) {
-                    if (player.currentMediaItem?.mediaId == episodeId) {
-                        player.seekTo(savedPosition)
-                        Timber.tag(TAG).d("Restored episode position: $episodeId to ${savedPosition}ms")
-                    }
-                }
-            }
-        }
-    }
-
-    /**
-     * Ask what to skip in the song that just started.
-     *
-     * Only for songs that came from YouTube: a file on the phone is not in anybody's database,
-     * and a broadcast has no fixed timeline to mark up.
-     */
     /**
      * Play this song [times] more times before moving on, or stop counting when [times] is zero.
      */
@@ -2948,24 +2808,6 @@ class MusicService :
         watchForInitialStall(player.playbackState)
         // A Play next pick that has started playing is no longer waiting.
         mediaItem?.mediaId?.let { pendingPlayNextIds.remove(it) }
-
-        previousEpisodeId?.let { episodeId ->
-            if (previousEpisodePosition > 0) {
-                saveEpisodePosition(episodeId, previousEpisodePosition)
-            }
-        }
-        previousEpisodeId = null
-        previousEpisodePosition = 0L
-
-        val newMetadata = mediaItem?.metadata
-        if (newMetadata?.isEpisode == true) {
-            previousEpisodeId = newMetadata.id
-            scope.launch {
-                delay(100)
-                restoreEpisodePosition(newMetadata.id)
-            }
-        }
-        applyPodcastSpeed(newMetadata)
 
         // Force Repeat One if the player ignored it and auto-advanced
         if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO) {
@@ -3177,14 +3019,6 @@ class MusicService :
             }
         }
 
-        if (!playWhenReady) {
-            val currentMetadata = player.currentMediaItem?.metadata
-            if (currentMetadata?.isEpisode == true && player.currentPosition > 0) {
-                saveEpisodePosition(currentMetadata.id, player.currentPosition)
-                previousEpisodePosition = player.currentPosition
-            }
-        }
-
         if (playWhenReady) {
             applyCachedAudioNormalizationNow()
         }
@@ -3312,11 +3146,6 @@ class MusicService :
             }
             player.setShuffleOrder(DefaultShuffleOrder(shuffledIndices, System.currentTimeMillis()))
         }
-    }
-
-    override fun onPlaybackParametersChanged(playbackParameters: PlaybackParameters) {
-        super.onPlaybackParametersChanged(playbackParameters)
-        rememberPodcastSpeed(playbackParameters.speed)
     }
 
     /**
@@ -5103,13 +4932,6 @@ class MusicService :
             super.onDestroy()
             shutdownDeferred.complete(Unit)
             return
-        }
-
-        val currentMetadata = player.currentMediaItem?.metadata
-        if (currentMetadata?.isEpisode == true && player.currentPosition > 0) {
-            runBlocking(Dispatchers.IO) {
-                database.updatePlaybackPosition(currentMetadata.id, player.currentPosition)
-            }
         }
 
         audioManager.unregisterAudioDeviceCallback(audioDeviceCallback)

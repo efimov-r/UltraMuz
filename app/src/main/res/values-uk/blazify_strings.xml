@@ -277,7 +277,6 @@
     <string name="eq_downloading">Завантаження…</string>
     <string name="import_from_file">Імпортувати з файлу</string>
     <string name="your_daily_discover">Ваші відкриття дня</string>
-    <string name="view_channel">Переглянути канал</string>
     <string name="mute">Вимкнути звук</string>
     <string name="unmute">Увімкнути звук</string>
     <string name="palette_purple">Фіолетовий</string>
@@ -311,10 +310,6 @@
     <string name="importing_playlist">Імпорт списку відтворення…</string>
     <string name="android_auto_target_playlist_not_set">Список відтворення не вибрано. Виберіть його в налаштуваннях Android Auto</string>
     <string name="plays">відтворень</string>
-    <string name="error_episode_save">Не вдалося зберегти епізод</string>
-    <string name="error_episode_remove">Не вдалося видалити епізод</string>
-    <string name="error_podcast_subscribe">Не вдалося підписатися на подкаст</string>
-    <string name="error_podcast_unsubscribe">Не вдалося відписатись від подкаста</string>
     <string name="clear">Очистити</string>
     <string name="copy">Копіювати</string>
     <string name="copied_to_clipboard">Копіювати в буфер обміну</string>
@@ -545,7 +540,6 @@
     <string name="qs_tile_nothing_playing">Нічого не грає</string>
     <string name="shortcut_shuffle">Перемішати</string>
     <string name="shortcut_shuffle_long">Перемішати вподобані пісні</string>
-    <string name="podcast_speed_remembered">Цей подкаст наступного разу гратиме з цією швидкістю</string>
     <string name="pin">Закріпити</string>
     <string name="unpin">Відкріпити</string>
     <string name="randomize_home_order">Випадковий порядок на головній</string>
@@ -560,27 +554,7 @@
     <string name="logout_dialog_message">Зберегти ваші плейлисти й дані бібліотеки? Завантажені пісні зберігаються завжди</string>
     <string name="logout_keep">Зберегти</string>
     <string name="logout_clear">Очистити</string>
-    <string name="filter_podcasts">Подкасти</string>
-    <string name="view_podcast">Переглянути подкаст</string>
-    <string name="podcast_channels">Канали подкастів</string>
-    <string name="latest_episodes">Останні епізоди</string>
-    <string name="your_shows">Ваші шоу</string>
-    <string name="new_episodes">Нові епізоди</string>
-    <string name="episodes_for_later">Епізоди на потім</string>
-    <string name="save_episode_for_later">Зберегти на потім</string>
-    <string name="save_episode_for_later_desc">Додати до плейлиста «Епізоди на потім»</string>
-    <string name="remove_episode_from_saved">Прибрати зі збережених</string>
-    <string name="subscribe_to_podcast">Зберегти подкаст у бібліотеку</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d епізод</item>
-        <item quantity="few">%d епізоди</item>
-        <item quantity="many">%d епізодів</item>
-        <item quantity="other">%d епізоду</item>
-    </plurals>
-    <string name="filter_episodes">Епізоди</string>
     <string name="filter_profiles">Профілі</string>
-    <string name="filter_channels">Канали</string>
-    <string name="auto_playlist">Автоплейлист</string>
     <string name="restore_confirm_title">Відновити резервну копію?</string>
     <string name="restore_confirm_message">Дані застосунку буде відновлено з вибраної резервної копії</string>
     <string name="restore_account_warning">Буде відновлено й збережено таку інформацію облікового запису:</string>

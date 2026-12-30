@@ -387,11 +387,6 @@
     <string name="error_playback_failed">இயக்கம் தோல்வியடைந்தது</string>
     <string name="error_age_restricted">இந்தப் பாடலுக்கு வயது வரம்பு உள்ளது, Blazify இன்னும் வயது வரம்புள்ள பாடல்களை இயக்க முடியாது.</string>
     <string name="error_job_cancelled">இந்த வீடியோவை இயக்க முடியாது. மீண்டும் முயலவும் அல்லது அடுத்த பாடலுக்குச் செல்லவும்.</string>
-    <string name="error_episode_save">எபிசோடைச் சேமிக்க முடியவில்லை</string>
-    <string name="error_episode_remove">எபிசோடை அகற்ற முடியவில்லை</string>
-    <string name="error_podcast_subscribe">பாட்காஸ்ட்டுக்குக் குழுசேர முடியவில்லை</string>
-    <string name="error_podcast_unsubscribe">பாட்காஸ்ட்டிலிருந்து குழுவிலக முடியவில்லை</string>
-    <string name="view_channel">சேனலைப் பார்</string>
     <string name="previous">முந்தையது</string>
     <string name="play_pause">இயக்கு/இடைநிறுத்து</string>
     <string name="next">அடுத்தது</string>
@@ -532,7 +527,6 @@
     <string name="qs_tile_nothing_playing">எதுவும் ஒலிக்கவில்லை</string>
     <string name="shortcut_shuffle">கலக்கு</string>
     <string name="shortcut_shuffle_long">விரும்பிய பாடல்களைக் கலக்கு</string>
-    <string name="podcast_speed_remembered">இந்த பாட்காஸ்ட் அடுத்த முறையும் இதே வேகத்தில் இயங்கும்</string>
     <string name="pin">பின் செய்</string>
     <string name="unpin">பின்னை நீக்கு</string>
     <string name="randomize_home_order">முகப்புத் திரை வரிசையைக் கலக்கு</string>
@@ -547,21 +541,7 @@
     <string name="logout_dialog_message">உங்கள் பிளேலிஸ்ட்களையும் நூலகத் தரவையும் வைத்திருக்க வேண்டுமா? பதிவிறக்கிய பாடல்கள் எப்போதும் வைக்கப்படும்</string>
     <string name="logout_keep">வைத்திரு</string>
     <string name="logout_clear">அழி</string>
-    <string name="filter_podcasts">பாட்காஸ்ட்கள்</string>
-    <string name="view_podcast">பாட்காஸ்ட்டைப் பார்</string>
-    <string name="podcast_channels">பாட்காஸ்ட் சேனல்கள்</string>
-    <string name="latest_episodes">சமீபத்திய எபிசோடுகள்</string>
-    <string name="your_shows">உங்கள் நிகழ்ச்சிகள்</string>
-    <string name="new_episodes">புதிய எபிசோடுகள்</string>
-    <string name="episodes_for_later">பிறகு கேட்க எபிசோடுகள்</string>
-    <string name="save_episode_for_later">பிறகு கேட்கச் சேமி</string>
-    <string name="save_episode_for_later_desc">உங்கள் பிறகு கேட்க எபிசோடுகள் பிளேலிஸ்ட்டில் சேர்</string>
-    <string name="remove_episode_from_saved">சேமித்தவற்றிலிருந்து அகற்று</string>
-    <string name="subscribe_to_podcast">பாட்காஸ்ட்டை நூலகத்தில் சேமி</string>
-    <string name="filter_episodes">எபிசோடுகள்</string>
     <string name="filter_profiles">சுயவிவரங்கள்</string>
-    <string name="filter_channels">சேனல்கள்</string>
-    <string name="auto_playlist">தானியங்கு பிளேலிஸ்ட்</string>
     <string name="restore_confirm_title">காப்புப்பிரதியை மீட்டெடுக்கவா?</string>
     <string name="restore_confirm_message">தேர்ந்தெடுத்த காப்புப்பிரதியிலிருந்து உங்கள் ஆப் தரவை இது மீட்டெடுக்கும்</string>
     <string name="restore_account_warning">பின்வரும் கணக்குத் தகவல் மீட்டெடுக்கப்பட்டுப் பாதுகாக்கப்படும்:</string>
@@ -924,10 +904,6 @@
     <plurals name="band_count">
         <item quantity="one">%d பேண்ட்</item>
         <item quantity="other">%d பேண்டுகள்</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d எபிசோடு</item>
-        <item quantity="other">%d எபிசோடுகள்</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d நிமிடம்</item>

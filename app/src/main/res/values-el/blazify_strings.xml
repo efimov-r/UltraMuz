@@ -399,11 +399,6 @@
     <string name="plays">αναπαραγωγές</string>
     <string name="error_age_restricted">Αυτό το τραγούδι έχει περιορισμό ηλικίας και το Blazify δεν μπορεί ακόμη να παίξει τέτοια τραγούδια.</string>
     <string name="error_job_cancelled">Το βίντεο δεν είναι διαθέσιμο για αναπαραγωγή. Δοκιμάστε ξανά ή μεταβείτε στο επόμενο τραγούδι.</string>
-    <string name="error_episode_save">Αποτυχία αποθήκευσης επεισοδίου</string>
-    <string name="error_episode_remove">Αποτυχία αφαίρεσης επεισοδίου</string>
-    <string name="error_podcast_subscribe">Αποτυχία εγγραφής στο podcast</string>
-    <string name="error_podcast_unsubscribe">Αποτυχία κατάργησης εγγραφής από το podcast</string>
-    <string name="view_channel">Προβολή καναλιού</string>
     <string name="mute">Σίγαση</string>
     <string name="unmute">Κατάργηση σίγασης</string>
     <string name="clear">Εκκαθάριση</string>
@@ -538,7 +533,6 @@
     <string name="qs_tile_nothing_playing">Δεν παίζει τίποτα</string>
     <string name="shortcut_shuffle">Ανακάτεμα</string>
     <string name="shortcut_shuffle_long">Ανακάτεμα αγαπημένων τραγουδιών</string>
-    <string name="podcast_speed_remembered">Αυτό το podcast θα κρατήσει αυτή την ταχύτητα την επόμενη φορά</string>
     <string name="pin">Καρφίτσωμα</string>
     <string name="unpin">Ξεκαρφίτσωμα</string>
     <string name="randomize_home_order">Τυχαία σειρά στην αρχική οθόνη</string>
@@ -553,25 +547,7 @@
     <string name="logout_dialog_message">Θέλετε να κρατήσετε τις λίστες αναπαραγωγής και τα δεδομένα της βιβλιοθήκης σας; Τα ληφθέντα τραγούδια διατηρούνται πάντα</string>
     <string name="logout_keep">Διατήρηση</string>
     <string name="logout_clear">Εκκαθάριση</string>
-    <string name="filter_podcasts">Podcasts</string>
-    <string name="view_podcast">Προβολή podcast</string>
-    <string name="podcast_channels">Κανάλια podcast</string>
-    <string name="latest_episodes">Τελευταία επεισόδια</string>
-    <string name="your_shows">Οι εκπομπές σας</string>
-    <string name="new_episodes">Νέα επεισόδια</string>
-    <string name="episodes_for_later">Επεισόδια για αργότερα</string>
-    <string name="save_episode_for_later">Αποθήκευση για αργότερα</string>
-    <string name="save_episode_for_later_desc">Προσθήκη στη λίστα «Επεισόδια για αργότερα»</string>
-    <string name="remove_episode_from_saved">Αφαίρεση από τα αποθηκευμένα</string>
-    <string name="subscribe_to_podcast">Αποθήκευση podcast στη βιβλιοθήκη</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d επεισόδιο</item>
-        <item quantity="other">%d επεισόδια</item>
-    </plurals>
-    <string name="filter_episodes">Επεισόδια</string>
     <string name="filter_profiles">Προφίλ</string>
-    <string name="filter_channels">Κανάλια</string>
-    <string name="auto_playlist">Αυτόματη λίστα</string>
     <string name="restore_confirm_title">Επαναφορά αντιγράφου ασφαλείας;</string>
     <string name="restore_confirm_message">Θα γίνει επαναφορά των δεδομένων της εφαρμογής από το επιλεγμένο αντίγραφο ασφαλείας</string>
     <string name="restore_account_warning">Οι παρακάτω πληροφορίες λογαριασμού θα επαναφερθούν και θα διατηρηθούν:</string>

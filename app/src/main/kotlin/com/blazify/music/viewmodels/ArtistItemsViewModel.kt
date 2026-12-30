@@ -16,6 +16,7 @@ import com.blazify.innertube.models.filterExplicit
 import com.blazify.innertube.models.filterVideoSongs
 import com.blazify.music.constants.HideExplicitKey
 import com.blazify.music.constants.HideVideoSongsKey
+import com.blazify.music.extensions.withEpisodesAsSongs
 import com.blazify.music.models.ItemsPage
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.get
@@ -56,6 +57,7 @@ constructor(
                     itemsPage.value =
                         ItemsPage(
                             items = resolvedItems
+                                .withEpisodesAsSongs()
                                 .distinctBy { it.id }
                                 .filterExplicit(hideExplicit)
                                 .filterVideoSongs(hideVideoSongs),
@@ -80,7 +82,7 @@ constructor(
                     itemsPage.update {
                         ItemsPage(
                             items =
-                            (oldItemsPage.items + resolvedItems)
+                            (oldItemsPage.items + resolvedItems.withEpisodesAsSongs())
                                 .distinctBy { it.id }
                                 .filterExplicit(hideExplicit)
                                 .filterVideoSongs(hideVideoSongs),

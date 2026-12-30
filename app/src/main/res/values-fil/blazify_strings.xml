@@ -387,11 +387,6 @@
     <string name="error_playback_failed">Nabigo ang pagtugtog</string>
     <string name="error_age_restricted">May age restriction ang kantang ito, at hindi pa kayang patugtugin ng Blazify ang mga kantang may age restriction.</string>
     <string name="error_job_cancelled">Hindi available ang video para patugtugin. Subukan ulit o lumaktaw sa susunod na kanta.</string>
-    <string name="error_episode_save">Nabigong i-save ang episode</string>
-    <string name="error_episode_remove">Nabigong alisin ang episode</string>
-    <string name="error_podcast_subscribe">Nabigong mag-subscribe sa podcast</string>
-    <string name="error_podcast_unsubscribe">Nabigong mag-unsubscribe sa podcast</string>
-    <string name="view_channel">Tingnan ang channel</string>
     <string name="previous">Nakaraan</string>
     <string name="play_pause">Patugtugin/I-pause</string>
     <string name="next">Susunod</string>
@@ -532,7 +527,6 @@
     <string name="qs_tile_nothing_playing">Walang tumutugtog</string>
     <string name="shortcut_shuffle">Balasahin</string>
     <string name="shortcut_shuffle_long">Balasahin ang mga na-like na kanta</string>
-    <string name="podcast_speed_remembered">Gagamitin ulit ng podcast na ito ang bilis na ito sa susunod</string>
     <string name="pin">I-pin</string>
     <string name="unpin">I-unpin</string>
     <string name="randomize_home_order">I-random ang ayos ng home screen</string>
@@ -547,21 +541,7 @@
     <string name="logout_dialog_message">Gusto mo bang itabi ang iyong mga playlist at data ng aklatan? Laging itatabi ang mga na-download na kanta</string>
     <string name="logout_keep">Itabi</string>
     <string name="logout_clear">Burahin</string>
-    <string name="filter_podcasts">Mga podcast</string>
-    <string name="view_podcast">Tingnan ang podcast</string>
-    <string name="podcast_channels">Mga podcast channel</string>
-    <string name="latest_episodes">Mga pinakabagong episode</string>
-    <string name="your_shows">Ang iyong mga show</string>
-    <string name="new_episodes">Mga bagong episode</string>
-    <string name="episodes_for_later">Mga episode para mamaya</string>
-    <string name="save_episode_for_later">I-save para mamaya</string>
-    <string name="save_episode_for_later_desc">Idagdag sa playlist mo na Mga episode para mamaya</string>
-    <string name="remove_episode_from_saved">Alisin sa mga naka-save</string>
-    <string name="subscribe_to_podcast">I-save ang podcast sa aklatan</string>
-    <string name="filter_episodes">Mga episode</string>
     <string name="filter_profiles">Mga profile</string>
-    <string name="filter_channels">Mga channel</string>
-    <string name="auto_playlist">Awtomatikong playlist</string>
     <string name="restore_confirm_title">Ibalik ang backup?</string>
     <string name="restore_confirm_message">Ibabalik nito ang data ng app mula sa napiling backup</string>
     <string name="restore_account_warning">Ibabalik at pananatilihin ang sumusunod na impormasyon ng account:</string>
@@ -924,10 +904,6 @@
     <plurals name="band_count">
         <item quantity="one">%d band</item>
         <item quantity="other">%d band</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d episode</item>
-        <item quantity="other">%d episode</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d minuto</item>

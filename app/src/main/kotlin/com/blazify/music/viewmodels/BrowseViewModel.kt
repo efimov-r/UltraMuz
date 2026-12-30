@@ -11,6 +11,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.blazify.innertube.YouTube
 import com.blazify.innertube.models.YTItem
+import com.blazify.music.extensions.withoutPodcasts
 import com.blazify.music.utils.reportException
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -38,7 +39,7 @@ class BrowseViewModel @Inject constructor(
                 title.value = result.title
  
                 // Flatten the nested structure to get all YTItems
-                val allItems = result.items.flatMap { it.items }
+                val allItems = result.withoutPodcasts().items.flatMap { it.items }
                 items.value = allItems
             }.onFailure {
                 reportException(it)

@@ -241,7 +241,6 @@ fun OnlineSearchScreen(
                         when (item) {
                             is SongItem -> mediaMetadata?.id == item.id
                             is AlbumItem -> mediaMetadata?.album?.id == item.id
-                            is EpisodeItem -> mediaMetadata?.id == item.id
                             else -> false
                         },
                     isPlaying = isPlaying,
@@ -291,26 +290,7 @@ fun OnlineSearchScreen(
                                             )
                                         }
 
-                                        is PodcastItem -> {
-                                            YouTubePlaylistMenu(
-                                                playlist = item.asPlaylistItem(),
-                                                coroutineScope = coroutineScope,
-                                                onDismiss = {
-                                                    menuState.dismiss()
-                                                    onDismiss()
-                                                },
-                                            )
-                                        }
-
-                                        is EpisodeItem -> {
-                                            YouTubeSongMenu(
-                                                song = item.asSongItem(),
-                                                onDismiss = {
-                                                    menuState.dismiss()
-                                                    onDismiss()
-                                                },
-                                            )
-                                        }
+                                        is PodcastItem, is EpisodeItem -> {}
                                     }
                                 }
                             },
@@ -359,21 +339,7 @@ fun OnlineSearchScreen(
                                             onDismiss()
                                         }
 
-                                        is PodcastItem -> {
-                                            navController.navigate("online_podcast/${item.id}")
-                                            onDismiss()
-                                        }
-
-                                        is EpisodeItem -> {
-                                            if (item.id == mediaMetadata?.id) {
-                                                playerConnection.togglePlayPause()
-                                            } else {
-                                                playerConnection.playQueue(
-                                                    YouTubeQueue.radio(item.toMediaMetadata()),
-                                                )
-                                                onDismiss()
-                                            }
-                                        }
+                                        is PodcastItem, is EpisodeItem -> {}
                                     }
                                 },
                                 onLongClick = {
@@ -421,26 +387,7 @@ fun OnlineSearchScreen(
                                                 )
                                             }
 
-                                            is PodcastItem -> {
-                                                YouTubePlaylistMenu(
-                                                    playlist = item.asPlaylistItem(),
-                                                    coroutineScope = coroutineScope,
-                                                    onDismiss = {
-                                                        menuState.dismiss()
-                                                        onDismiss()
-                                                    },
-                                                )
-                                            }
-
-                                            is EpisodeItem -> {
-                                                YouTubeSongMenu(
-                                                    song = item.asSongItem(),
-                                                    onDismiss = {
-                                                        menuState.dismiss()
-                                                        onDismiss()
-                                                    },
-                                                )
-                                            }
+                                            is PodcastItem, is EpisodeItem -> {}
                                         }
                                     }
                                 },
@@ -653,7 +600,6 @@ fun OnlineSearchScreen(
                     when (item) {
                         is SongItem -> mediaMetadata?.id == item.id
                         is AlbumItem -> mediaMetadata?.album?.id == item.id
-                        is EpisodeItem -> mediaMetadata?.id == item.id
                         else -> false
                     },
                 isPlaying = isPlaying,
@@ -703,26 +649,7 @@ fun OnlineSearchScreen(
                                         )
                                     }
 
-                                    is PodcastItem -> {
-                                        YouTubePlaylistMenu(
-                                            playlist = item.asPlaylistItem(),
-                                            coroutineScope = coroutineScope,
-                                            onDismiss = {
-                                                menuState.dismiss()
-                                                onDismiss()
-                                            },
-                                        )
-                                    }
-
-                                    is EpisodeItem -> {
-                                        YouTubeSongMenu(
-                                            song = item.asSongItem(),
-                                            onDismiss = {
-                                                menuState.dismiss()
-                                                onDismiss()
-                                            },
-                                        )
-                                    }
+                                    is PodcastItem, is EpisodeItem -> {}
                                 }
                             }
                         },
@@ -771,21 +698,7 @@ fun OnlineSearchScreen(
                                         onDismiss()
                                     }
 
-                                    is PodcastItem -> {
-                                        navController.navigate("online_podcast/${item.id}")
-                                        onDismiss()
-                                    }
-
-                                    is EpisodeItem -> {
-                                        if (item.id == mediaMetadata?.id) {
-                                            playerConnection.togglePlayPause()
-                                        } else {
-                                            playerConnection.playQueue(
-                                                YouTubeQueue.radio(item.toMediaMetadata()),
-                                            )
-                                            onDismiss()
-                                        }
-                                    }
+                                    is PodcastItem, is EpisodeItem -> {}
                                 }
                             },
                             onLongClick = {
@@ -833,26 +746,7 @@ fun OnlineSearchScreen(
                                             )
                                         }
 
-                                        is PodcastItem -> {
-                                            YouTubePlaylistMenu(
-                                                playlist = item.asPlaylistItem(),
-                                                coroutineScope = coroutineScope,
-                                                onDismiss = {
-                                                    menuState.dismiss()
-                                                    onDismiss()
-                                                },
-                                            )
-                                        }
-
-                                        is EpisodeItem -> {
-                                            YouTubeSongMenu(
-                                                song = item.asSongItem(),
-                                                onDismiss = {
-                                                    menuState.dismiss()
-                                                    onDismiss()
-                                                },
-                                            )
-                                        }
+                                        is PodcastItem, is EpisodeItem -> {}
                                     }
                                 }
                             },

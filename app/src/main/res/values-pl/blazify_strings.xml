@@ -232,8 +232,6 @@
     <string name="deleting">Usuwanie…</string>
     <string name="deleted_n_songs">Usunięto %1$d piosenek</string>
     <string name="filter_profiles">Profile</string>
-    <string name="filter_channels">Kanały</string>
-    <string name="auto_playlist">Automatyczna playlista</string>
     <string name="restore_confirm_title">Przywrócić kopię?</string>
     <string name="lyrics_provider_selection">Wybór dostawcy tekstów utworów</string>
     <string name="lyrics_provider_selection_desc">Wybierz, których dostawców tekstów utworów chcesz używać</string>
@@ -269,11 +267,6 @@
     <string name="latest_version_format">Najnowsza: %s</string>
     <string name="found_in_settings_content">Znajdujące się w Ustawieniach &gt; Zawartość</string>
     <string name="plays">odtworzeń</string>
-    <string name="error_episode_save">Nie udało się zapisać epizodu</string>
-    <string name="error_episode_remove">Nie udało się usunąć epizodu</string>
-    <string name="error_podcast_subscribe">Nie udało się zasubskrybować do podcastu</string>
-    <string name="error_podcast_unsubscribe">Nie udało się odsubskrybować od podcastu</string>
-    <string name="view_channel">Pokaż Kanał</string>
     <string name="mute">Wycisz</string>
     <string name="unmute">Odcisz</string>
     <string name="clear">Wyczyść</string>
@@ -376,24 +369,6 @@
     <string name="logout_dialog_message">Czy chcesz zachować swoje playlisty i dane z biblioteki? Pobrane utwory i tak zostaną zachowane.</string>
     <string name="logout_keep">Zachowaj</string>
     <string name="logout_clear">Wyczyść</string>
-    <string name="filter_podcasts">Podcasty</string>
-    <string name="view_podcast">Pokaż podcast</string>
-    <string name="podcast_channels">Kanały z podcastami</string>
-    <string name="latest_episodes">Najnowsze Epizody</string>
-    <string name="your_shows">Twoje Seriale</string>
-    <string name="new_episodes">Nowe Epizody</string>
-    <string name="episodes_for_later">Epizody na później</string>
-    <string name="save_episode_for_later">Zapisz na później</string>
-    <string name="save_episode_for_later_desc">Dodaj do playlisty „Odcinki na później”</string>
-    <string name="remove_episode_from_saved">Usuń z zapisanych</string>
-    <string name="subscribe_to_podcast">Zapisz podcast w bibliotece</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d epizod</item>
-        <item quantity="few">%d epizody</item>
-        <item quantity="many">%d epizody</item>
-        <item quantity="other">%d epizody</item>
-    </plurals>
-    <string name="filter_episodes">Epizody</string>
     <string name="restore_confirm_message">Spowoduje to przywrócenie danych aplikacji z kopii zapasowej.</string>
     <string name="restore_account_warning">Po przywróceniu będziesz musiał się ponownie zalogować. Następujące konto zostanie wylogowane:</string>
     <string name="restore">Przywróć</string>
@@ -618,7 +593,6 @@
     <string name="qs_tile_nothing_playing">Nic nie gra</string>
     <string name="shortcut_shuffle">Losuj</string>
     <string name="shortcut_shuffle_long">Losuj polubione utwory</string>
-    <string name="podcast_speed_remembered">Ten podcast zachowa tę prędkość następnym razem</string>
     <string name="restore_database_incompatible">Nie można przywrócić kopii: niezgodna wersja bazy danych. Twoje obecne dane zostały zachowane.</string>
     <string name="time_transfer_title">Przenoszenie czasu</string>
     <string name="clear_search">Wyczyść wyszukiwanie</string>

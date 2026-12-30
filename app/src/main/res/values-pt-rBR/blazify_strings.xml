@@ -339,10 +339,6 @@
     <string name="failed_to_check_updates">Erro ao verificar atualizações: %s</string>
     <string name="found_in_settings_content">Encontrado em Configurações &gt; Conteúdo</string>
     <string name="plays">reproduções</string>
-    <string name="error_episode_save">Falha ao salvar episódio</string>
-    <string name="error_episode_remove">Falha ao remover episódio</string>
-    <string name="error_podcast_subscribe">Falha ao se inscrever no podcast</string>
-    <string name="error_podcast_unsubscribe">Falha ao se desinscrever do podcast</string>
     <string name="speed_dial">Acesso rápido</string>
     <string name="pin_to_speed_dial">Fixar no acesso rápido</string>
     <string name="unpin_from_speed_dial">Desafixar do acesso rápido</string>
@@ -358,22 +354,6 @@
     <string name="logout_dialog_message">Deseja manter suas playlists e dados da biblioteca? As músicas baixadas serão sempre mantidas</string>
     <string name="logout_keep">Manter</string>
     <string name="logout_clear">Limpar</string>
-    <string name="filter_podcasts">Podcasts</string>
-    <string name="view_podcast">Ver podcast</string>
-    <string name="podcast_channels">Canais de podcast</string>
-    <string name="latest_episodes">Últimos episódios</string>
-    <string name="your_shows">Seus programas</string>
-    <string name="new_episodes">Novos episódios</string>
-    <string name="episodes_for_later">Episódios para mais tarde</string>
-    <string name="save_episode_for_later">Guarde para mais tarde</string>
-    <string name="save_episode_for_later_desc">Adicionar à sua playlist de Episódios para mais tarde</string>
-    <string name="remove_episode_from_saved">Remover dos salvos</string>
-    <string name="subscribe_to_podcast">Salvar podcast na biblioteca</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d episódio</item>
-        <item quantity="many">%d episódios</item>
-        <item quantity="other">%d episódios</item>
-    </plurals>
     <string name="restore_confirm_title">Restaurar backup?</string>
     <string name="restore_confirm_message">Isto vai restaurar seus dados do app do backup selecionado</string>
     <string name="restore_account_warning">Você vai precisar fazer o login novamente após a restauração. A seguinte conta vai ser desconectada:</string>
@@ -381,10 +361,6 @@
     <string name="checking_previous_account">Verificando se há uma conta anterior…</string>
     <string name="no_account_found">Nenhuma conta encontrada</string>
     <string name="importing_playlist">Importando playlist…</string>
-    <string name="filter_episodes">Episódios</string>
-    <string name="filter_channels">Canais</string>
-    <string name="auto_playlist">Playlist automática</string>
-    <string name="view_channel">Ver canal</string>
     <string name="filter_profiles">Perfis</string>
     <string name="upload_songs">Enviar músicas</string>
     <string name="uploading">Enviando…</string>
@@ -574,7 +550,6 @@
     <string name="qs_tile_nothing_playing">Nada tocando</string>
     <string name="shortcut_shuffle">Aleatório</string>
     <string name="shortcut_shuffle_long">Músicas favoritas no aleatório</string>
-    <string name="podcast_speed_remembered">Este podcast vai manter esta velocidade na próxima vez</string>
     <string name="restore_database_incompatible">Não foi possível restaurar o backup: versão do banco de dados incompatível. Seus dados atuais foram preservados.</string>
     <string name="stream_client">Cliente de stream</string>
     <string name="format_player_hash">Hash do player</string>

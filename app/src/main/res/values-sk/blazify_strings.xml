@@ -399,11 +399,6 @@
     <string name="error_playback_failed">Prehrávanie zlyhalo</string>
     <string name="error_age_restricted">Táto skladba má vekové obmedzenie a Blazify zatiaľ nedokáže prehrávať skladby s vekovým obmedzením.</string>
     <string name="error_job_cancelled">Video nie je dostupné na prehrávanie. Skúste to znova alebo preskočte na ďalšiu skladbu.</string>
-    <string name="error_episode_save">Epizódu sa nepodarilo uložiť</string>
-    <string name="error_episode_remove">Epizódu sa nepodarilo odstrániť</string>
-    <string name="error_podcast_subscribe">Podcast sa nepodarilo odoberať</string>
-    <string name="error_podcast_unsubscribe">Odber podcastu sa nepodarilo zrušiť</string>
-    <string name="view_channel">Zobraziť kanál</string>
     <string name="previous">Predchádzajúca</string>
     <string name="play_pause">Prehrať/pozastaviť</string>
     <string name="next">Ďalšia</string>
@@ -544,7 +539,6 @@
     <string name="qs_tile_nothing_playing">Nič sa neprehráva</string>
     <string name="shortcut_shuffle">Náhodne</string>
     <string name="shortcut_shuffle_long">Náhodne prehrať obľúbené skladby</string>
-    <string name="podcast_speed_remembered">Tento podcast si nabudúce zapamätá túto rýchlosť</string>
     <string name="pin">Pripnúť</string>
     <string name="unpin">Odopnúť</string>
     <string name="randomize_home_order">Náhodné poradie domovskej stránky</string>
@@ -559,21 +553,7 @@
     <string name="logout_dialog_message">Chcete si ponechať playlisty a údaje knižnice? Stiahnuté skladby sa ponechajú vždy</string>
     <string name="logout_keep">Ponechať</string>
     <string name="logout_clear">Vymazať</string>
-    <string name="filter_podcasts">Podcasty</string>
-    <string name="view_podcast">Zobraziť podcast</string>
-    <string name="podcast_channels">Podcastové kanály</string>
-    <string name="latest_episodes">Najnovšie epizódy</string>
-    <string name="your_shows">Vaše relácie</string>
-    <string name="new_episodes">Nové epizódy</string>
-    <string name="episodes_for_later">Epizódy na neskôr</string>
-    <string name="save_episode_for_later">Uložiť na neskôr</string>
-    <string name="save_episode_for_later_desc">Pridať do playlistu Epizódy na neskôr</string>
-    <string name="remove_episode_from_saved">Odstrániť z uložených</string>
-    <string name="subscribe_to_podcast">Uložiť podcast do knižnice</string>
-    <string name="filter_episodes">Epizódy</string>
     <string name="filter_profiles">Profily</string>
-    <string name="filter_channels">Kanály</string>
-    <string name="auto_playlist">Automatický playlist</string>
     <string name="restore_confirm_title">Obnoviť zálohu?</string>
     <string name="restore_confirm_message">Údaje aplikácie sa obnovia z vybranej zálohy</string>
     <string name="restore_account_warning">Nasledujúce údaje účtu sa obnovia a zachovajú:</string>
@@ -930,12 +910,6 @@
         <item quantity="few">%1$d krát</item>
         <item quantity="many">%1$d krát</item>
         <item quantity="other">%1$d krát</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d epizóda</item>
-        <item quantity="few">%d epizódy</item>
-        <item quantity="many">%d epizódy</item>
-        <item quantity="other">%d epizód</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d minúta</item>

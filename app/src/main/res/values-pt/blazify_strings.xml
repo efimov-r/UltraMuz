@@ -400,11 +400,6 @@
     <string name="plays">reproduções</string>
     <string name="error_age_restricted">Esta música tem restrição de idade e o Blazify ainda não consegue reproduzir músicas com restrição de idade.</string>
     <string name="error_job_cancelled">O vídeo não está disponível para reprodução. Tente de novo ou passe à música seguinte.</string>
-    <string name="error_episode_save">Não foi possível guardar o episódio</string>
-    <string name="error_episode_remove">Não foi possível remover o episódio</string>
-    <string name="error_podcast_subscribe">Não foi possível subscrever o podcast</string>
-    <string name="error_podcast_unsubscribe">Não foi possível cancelar a subscrição do podcast</string>
-    <string name="view_channel">Ver canal</string>
     <string name="mute">Silenciar</string>
     <string name="unmute">Reativar som</string>
     <string name="clear">Limpar</string>
@@ -540,7 +535,6 @@
     <string name="qs_tile_nothing_playing">Nada a tocar</string>
     <string name="shortcut_shuffle">Misturar</string>
     <string name="shortcut_shuffle_long">Misturar músicas de que gosto</string>
-    <string name="podcast_speed_remembered">Este podcast mantém esta velocidade da próxima vez</string>
     <string name="pin">Fixar</string>
     <string name="unpin">Desafixar</string>
     <string name="randomize_home_order">Ordem aleatória no ecrã inicial</string>
@@ -555,25 +549,7 @@
     <string name="logout_dialog_message">Quer manter as suas listas de reprodução e os dados da biblioteca? As músicas transferidas são sempre mantidas</string>
     <string name="logout_keep">Manter</string>
     <string name="logout_clear">Limpar</string>
-    <string name="filter_podcasts">Podcasts</string>
-    <string name="view_podcast">Ver podcast</string>
-    <string name="podcast_channels">Canais de podcasts</string>
-    <string name="latest_episodes">Episódios mais recentes</string>
-    <string name="your_shows">Os seus programas</string>
-    <string name="new_episodes">Episódios novos</string>
-    <string name="episodes_for_later">Episódios para mais tarde</string>
-    <string name="save_episode_for_later">Guardar para mais tarde</string>
-    <string name="save_episode_for_later_desc">Adicionar à lista Episódios para mais tarde</string>
-    <string name="remove_episode_from_saved">Remover dos guardados</string>
-    <string name="subscribe_to_podcast">Guardar podcast na biblioteca</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d episódio</item>
-        <item quantity="other">%d episódios</item>
-    </plurals>
-    <string name="filter_episodes">Episódios</string>
     <string name="filter_profiles">Perfis</string>
-    <string name="filter_channels">Canais</string>
-    <string name="auto_playlist">Lista automática</string>
     <string name="restore_confirm_title">Restaurar cópia de segurança?</string>
     <string name="restore_confirm_message">Isto restaura os dados da app a partir da cópia de segurança selecionada</string>
     <string name="restore_account_warning">As seguintes informações da conta serão restauradas e mantidas:</string>

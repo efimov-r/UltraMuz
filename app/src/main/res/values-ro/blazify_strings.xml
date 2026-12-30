@@ -338,10 +338,6 @@
     <string name="view_changelog">Vezi jurnalul modificărilor</string>
     <string name="failed_to_check_updates">Nu s-a putut verifica pentru actualizări: %s</string>
     <string name="plays">redă</string>
-    <string name="error_episode_save">Nu s-a putut salva episodul</string>
-    <string name="error_episode_remove">Nu s-a putut elimina episodul</string>
-    <string name="error_podcast_subscribe">Nu s-a putut abona la podcast</string>
-    <string name="error_podcast_unsubscribe">Nu s-a putut dezabona de la podcast</string>
     <string name="importing_playlist">Se importă playlistul…</string>
     <string name="randomize_home_order">Ordine aleatorie pe ecranul de pornire</string>
     <string name="randomize_home_order_desc">Ordonează aleatoriu secțiunile de pe ecranul de pornire folosind priorități ponderate</string>
@@ -354,25 +350,6 @@
     <string name="logout_dialog_message">Dorești să-ți păstrezi playlisturile și datele din bibliotecă? Melodiile descărcate vor fi întotdeauna păstrate</string>
     <string name="logout_keep">Păstrează</string>
     <string name="logout_clear">Elimină</string>
-    <string name="filter_podcasts">Podcasturi</string>
-    <string name="view_podcast">Vezi podcastul</string>
-    <string name="podcast_channels">Canale de podcasturi</string>
-    <string name="latest_episodes">Cele mai recente episoade</string>
-    <string name="your_shows">Emisiunile tale</string>
-    <string name="new_episodes">Episoade noi</string>
-    <string name="episodes_for_later">Episoade pentru mai târziu</string>
-    <string name="save_episode_for_later">Salvează pentru mai târziu</string>
-    <string name="save_episode_for_later_desc">Adaugă la playlistul Episoade pentru mai târziu</string>
-    <string name="remove_episode_from_saved">Eliminată din salvate</string>
-    <string name="subscribe_to_podcast">Salvează podcastul în bibliotecă</string>
-    <plurals name="n_episode">
-        <item quantity="one">Un episod</item>
-        <item quantity="few">%d episoade</item>
-        <item quantity="other">%d de episoade</item>
-    </plurals>
-    <string name="filter_episodes">Episoade</string>
-    <string name="filter_channels">Canale</string>
-    <string name="auto_playlist">Playlist automat</string>
     <string name="restore_confirm_title">Restaurezi backupul?</string>
     <string name="restore_confirm_message">Acest proces îți va restaura datele aplicației din backupul selectat</string>
     <string name="restore_account_warning">Trebuie să te autentifici din nou după restaurare. Următorul cont va fi deconectat:</string>
@@ -384,7 +361,6 @@
     <string name="pin_to_speed_dial">Fixează la Acces rapid</string>
     <string name="unpin_from_speed_dial">Anulează fixarea la Acces rapid</string>
     <string name="daily_discover_sounds_like">Sună ca %1$s</string>
-    <string name="view_channel">Vezi canalul</string>
     <string name="filter_profiles">Profiluri</string>
     <string name="upload_songs">Încarcă melodii</string>
     <string name="uploading">Se încarcă…</string>
@@ -626,7 +602,6 @@
     <string name="qs_tile_nothing_playing">Nu se redă nimic</string>
     <string name="shortcut_shuffle">Amestecă</string>
     <string name="shortcut_shuffle_long">Amestecă melodiile apreciate</string>
-    <string name="podcast_speed_remembered">Acest podcast va păstra această viteză data viitoare</string>
     <string name="recent_searches">Căutări recente</string>
     <string name="yours">Ale tale</string>
     <string name="recently_played">Redate recent</string>

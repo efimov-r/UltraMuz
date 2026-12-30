@@ -178,11 +178,6 @@
     <string name="error_playing">প্লেব্যাক ত্রুটি</string>
     <string name="failed_to_parse_proxy">প্রক্সি ইউআরএল পার্স করতে ব্যর্থ হয়েছে</string>
     <string name="error_playback_failed">প্লেব্যাক ব্যর্থ হয়েছে</string>
-    <string name="error_episode_save">পর্বটি সংরক্ষণ করা ব্যর্থ হয়েছে</string>
-    <string name="error_episode_remove">পর্বটি সরাতে ব্যর্থ হয়েছে</string>
-    <string name="error_podcast_subscribe">পডকাস্ট সাবস্ক্রাইব করতে ব্যর্থ হয়েছে</string>
-    <string name="error_podcast_unsubscribe">পডকাস্ট থেকে আনসাবস্ক্রাইব করতে ব্যর্থ হয়েছে</string>
-    <string name="view_channel">চ্যানেল দেখুন</string>
     <string name="previous">পূর্ববর্তী</string>
     <string name="next">পরবর্তী</string>
     <string name="like">লাইক</string>
@@ -224,21 +219,7 @@
     <string name="time_transfer_listen_time_label">শোনার সময়:</string>
     <string name="time_transfer_convert">রূপান্তর করুন</string>
     <string name="song_dropdown_more_results">ফলাফল আরও সংকুচিত করতে টাইপ করতে থাকুন (আরও %d টি)</string>
-    <string name="filter_podcasts">পডকাস্ট</string>
-    <string name="view_podcast">পডকাস্ট দেখুন</string>
-    <string name="podcast_channels">পডকাস্ট চ্যানেল সমূহ</string>
-    <string name="latest_episodes">সর্বশেষ পর্বগুলি</string>
-    <string name="your_shows">আপনার শোগুলি</string>
-    <string name="new_episodes">নতুন পর্বগুলি</string>
-    <string name="episodes_for_later">পরবর্তীকালের জন্য পর্বগুলি</string>
-    <string name="save_episode_for_later">পরবর্তীকালের জন্য সংরক্ষণ করুন</string>
-    <string name="save_episode_for_later_desc">পরবর্তীতে শোনার জন্য আপনার এপিসোড প্লেলিস্টে যোগ করুন</string>
-    <string name="remove_episode_from_saved">সংরক্ষিত থেকে সরান</string>
-    <string name="subscribe_to_podcast">পডকাস্টটি লাইব্রেরিতে সংরক্ষণ করুন</string>
-    <string name="filter_episodes">এপিসোড সমূহ</string>
     <string name="filter_profiles">প্রোফাইল সমূহ</string>
-    <string name="filter_channels">চ্যানেল সমূহ</string>
-    <string name="auto_playlist">স্বয়ংক্রিয় প্লেলিস্ট</string>
     <string name="restore_confirm_title">ব্যাকআপ পুনরুদ্ধার করবেন?</string>
     <string name="restore_confirm_message">এটি নির্বাচিত ব্যাকআপ থেকে আপনার অ্যাপের ডেটা পুনরুদ্ধার করবে</string>
     <string name="restore_account_warning">পুনরুদ্ধার করার পর আপনাকে আবার লগ ইন করতে হবে। নিম্নলিখিত অ্যাকাউন্টটি সাইন আউট করা হবে:</string>
@@ -275,10 +256,6 @@
     <string name="logout_dialog_message">আপনি কি আপনার প্লেলিস্ট এবং লাইব্রেরির তথ্য রাখতে চান? ডাউনলোড করা গানগুলো সর্বদা সংরক্ষিত থাকবে</string>
     <string name="logout_keep">রাখুন</string>
     <string name="logout_clear">মুছে ফেলুন</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d টি এপিসোড</item>
-        <item quantity="other">%d টি এপিসোড</item>
-    </plurals>
     <string name="hide_player_thumbnail">প্লেয়ার থাম্বনেইল লুকান</string>
     <string name="hide_player_thumbnail_desc">প্লেয়ারে অ্যালবামের আর্টওয়ার্কটি অ্যাপের লোগো দিয়ে প্রতিস্থাপন করুন</string>
     <string name="crop_album_art">অ্যালবাম আর্ট ক্রপ করুন</string>
@@ -617,7 +594,6 @@
     <string name="qs_tile_nothing_playing">কিছু বাজছে না</string>
     <string name="shortcut_shuffle">শাফেল</string>
     <string name="shortcut_shuffle_long">পছন্দের গান শাফেল করুন</string>
-    <string name="podcast_speed_remembered">পরের বার এই পডকাস্ট এই স্পিডেই চলবে</string>
     <string name="restore_database_incompatible">ব্যাকআপ রিস্টোর করা যাচ্ছে না: ডেটাবেস ভার্সন মেলেনি। আপনার বর্তমান ডেটা সুরক্ষিত আছে।</string>
     <string name="stream_client">স্ট্রিম ক্লায়েন্ট</string>
     <string name="format_player_hash">প্লেয়ার হ্যাশ</string>

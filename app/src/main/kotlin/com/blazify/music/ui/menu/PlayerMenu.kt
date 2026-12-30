@@ -75,7 +75,6 @@ import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalDownloadUtil
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
-import com.blazify.music.extensions.currentMetadata
 import com.blazify.music.ui.component.AudioOutputDialog
 import com.blazify.music.utils.AudioOutput
 import com.blazify.music.constants.HiddenSongIdsKey
@@ -469,9 +468,6 @@ fun PlayerMenu(
         }
 
         item {
-            // Check if this is a podcast episode (album ID doesn't start with MPREb_)
-            val isPodcast = mediaMetadata.album?.let { !it.id.startsWith("MPREb_") } ?: false
-
             Material3MenuGroup(
                 items =
                     buildList {
@@ -570,10 +566,11 @@ fun PlayerMenu(
                         mediaMetadata.artists.firstOrNull()?.let { artist ->
                             add(blockArtistMenuItem(artist.id, artist.name, onDismiss))
                         }
-                        if (mediaMetadata.album != null && !isLocal) {
+                        // An episode's album is its podcast, which has no page here.
+                        if (mediaMetadata.album != null && !mediaMetadata.isEpisode && !isLocal) {
                             add(
                                 Material3MenuItemData(
-                                    title = { Text(text = stringResource(if (isPodcast) R.string.view_podcast else R.string.view_album)) },
+                                    title = { Text(text = stringResource(R.string.view_album)) },
                                     description = {
                                         Text(
                                             text = mediaMetadata.album.title,
@@ -583,17 +580,13 @@ fun PlayerMenu(
                                     },
                                     icon = {
                                         Icon(
-                                            painter = painterResource(if (isPodcast) R.drawable.sound_wave else R.drawable.album),
+                                            painter = painterResource(R.drawable.album),
                                             contentDescription = null,
                                             modifier = Modifier.size(24.dp),
                                         )
                                     },
                                     onClick = {
-                                        if (isPodcast) {
-                                            navController.navigate("online_podcast/${mediaMetadata.album.id}")
-                                        } else {
-                                            navController.navigate("album/${mediaMetadata.album.id}")
-                                        }
+                                        navController.navigate("album/${mediaMetadata.album.id}")
                                         playerBottomSheetState.collapseSoft()
                                         onDismiss()
                                     },
@@ -843,14 +836,6 @@ fun TempoPitchDialog(onDismiss: () -> Unit) {
                     valueText = { "x$it" },
                     modifier = Modifier.padding(bottom = 12.dp),
                 )
-                if (playerConnection.player.currentMetadata?.isEpisode == true) {
-                    Text(
-                        text = stringResource(R.string.podcast_speed_remembered),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(bottom = 12.dp),
-                    )
-                }
                 ValueAdjuster(
                     icon = R.drawable.discover_tune,
                     currentValue = transposeValue,

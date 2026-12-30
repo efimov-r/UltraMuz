@@ -51102,9 +51102,6 @@ Lcom/blazify/music/viewmodels/LibraryMixViewModel_HiltModules_KeyModule_Provide_
 Lcom/blazify/music/viewmodels/LibraryPlaylistsViewModel_HiltModules$KeyModule;
 Lcom/blazify/music/viewmodels/LibraryPlaylistsViewModel_HiltModules_BindsModule_Binds_LazyMapKey;
 Lcom/blazify/music/viewmodels/LibraryPlaylistsViewModel_HiltModules_KeyModule_Provide_LazyMapKey;
-Lcom/blazify/music/viewmodels/LibraryPodcastsViewModel_HiltModules$KeyModule;
-Lcom/blazify/music/viewmodels/LibraryPodcastsViewModel_HiltModules_BindsModule_Binds_LazyMapKey;
-Lcom/blazify/music/viewmodels/LibraryPodcastsViewModel_HiltModules_KeyModule_Provide_LazyMapKey;
 Lcom/blazify/music/viewmodels/LibrarySongsViewModel_HiltModules$KeyModule;
 Lcom/blazify/music/viewmodels/LibrarySongsViewModel_HiltModules_BindsModule_Binds_LazyMapKey;
 Lcom/blazify/music/viewmodels/LibrarySongsViewModel_HiltModules_KeyModule_Provide_LazyMapKey;
@@ -51138,9 +51135,6 @@ Lcom/blazify/music/viewmodels/NewReleaseViewModel_HiltModules_KeyModule_Provide_
 Lcom/blazify/music/viewmodels/OnlinePlaylistViewModel_HiltModules$KeyModule;
 Lcom/blazify/music/viewmodels/OnlinePlaylistViewModel_HiltModules_BindsModule_Binds_LazyMapKey;
 Lcom/blazify/music/viewmodels/OnlinePlaylistViewModel_HiltModules_KeyModule_Provide_LazyMapKey;
-Lcom/blazify/music/viewmodels/OnlinePodcastViewModel_HiltModules$KeyModule;
-Lcom/blazify/music/viewmodels/OnlinePodcastViewModel_HiltModules_BindsModule_Binds_LazyMapKey;
-Lcom/blazify/music/viewmodels/OnlinePodcastViewModel_HiltModules_KeyModule_Provide_LazyMapKey;
 Lcom/blazify/music/viewmodels/OnlineSearchSuggestionViewModel_HiltModules$KeyModule;
 Lcom/blazify/music/viewmodels/OnlineSearchSuggestionViewModel_HiltModules_BindsModule_Binds_LazyMapKey;
 Lcom/blazify/music/viewmodels/OnlineSearchSuggestionViewModel_HiltModules_KeyModule_Provide_LazyMapKey;
@@ -60889,7 +60883,6 @@ PLcom/blazify/music/playback/MusicService;->access$waitUntilPlayerHasEnough(Lcom
 PLcom/blazify/music/playback/MusicService;->access$warmNextStream(Lcom/blazify/music/playback/MusicService;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 PLcom/blazify/music/playback/MusicService;->access$warmStream(Lcom/blazify/music/playback/MusicService;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 PLcom/blazify/music/playback/MusicService;->applyCachedAudioNormalizationNow()V
-PLcom/blazify/music/playback/MusicService;->applyPodcastSpeed(Lcom/blazify/music/models/MediaMetadata;)V
 PLcom/blazify/music/playback/MusicService;->cacheKey(Ljava/lang/String;)Ljava/lang/String;
 PLcom/blazify/music/playback/MusicService;->createDataSourceFactory$lambda$0$5$0(Ljava/lang/String;Lcom/blazify/innertube/models/response/PlayerResponse$StreamingData$Format;Ljava/lang/Long;Ljava/lang/Double;Ljava/lang/Double;Lcom/blazify/music/utils/YTPlayerUtils$PlaybackData;Lcom/blazify/music/db/MusicDatabase;)Lkotlin/Unit;
 PLcom/blazify/music/playback/MusicService;->createExoPlayer$lambda$2(Lcom/blazify/music/playback/MusicService;)Z
@@ -60906,7 +60899,6 @@ PLcom/blazify/music/playback/MusicService;->onTimelineChanged(Landroidx/media3/c
 PLcom/blazify/music/playback/MusicService;->openAudioEffectSession()V
 PLcom/blazify/music/playback/MusicService;->playQueue$default(Lcom/blazify/music/playback/MusicService;Lcom/blazify/music/playback/queues/Queue;ZZILjava/lang/Object;)V
 PLcom/blazify/music/playback/MusicService;->playQueue(Lcom/blazify/music/playback/queues/Queue;ZZ)V
-PLcom/blazify/music/playback/MusicService;->podcastShowId(Lcom/blazify/music/models/MediaMetadata;)Ljava/lang/String;
 PLcom/blazify/music/playback/MusicService;->recoverSong$lambda$2(Lcom/blazify/music/db/entities/Song;Lcom/blazify/music/models/MediaMetadata;ILcom/blazify/music/db/MusicDatabase;)Lkotlin/Unit;
 PLcom/blazify/music/playback/MusicService;->recoverSongDeduped$default(Lcom/blazify/music/playback/MusicService;Ljava/lang/String;Lcom/blazify/music/utils/YTPlayerUtils$PlaybackData;ILjava/lang/Object;)V
 PLcom/blazify/music/playback/MusicService;->recoverSongDeduped(Ljava/lang/String;Lcom/blazify/music/utils/YTPlayerUtils$PlaybackData;)V
@@ -72701,7 +72693,6 @@ SPLcom/blazify/music/constants/PreferenceKeysKt;->getPlayerBackgroundStyleKey()L
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getPlayerButtonsStyleKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getPlayerDesignKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getPlayerVolumeKey()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getPodcastSpeedsKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getProxyEnabledKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getPureBlackKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getQuickPicksKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -73798,7 +73789,6 @@ SPLcom/blazify/music/playback/MusicService$special$$inlined$flatMapLatest$2;->in
 SPLcom/blazify/music/playback/MusicService;-><clinit>()V
 SPLcom/blazify/music/playback/MusicService;-><init>()V
 SPLcom/blazify/music/playback/MusicService;->access$calculateEffectiveVolume(Lcom/blazify/music/playback/MusicService;FZFF)F
-SPLcom/blazify/music/playback/MusicService;->access$decodePodcastSpeeds(Lcom/blazify/music/playback/MusicService;Ljava/lang/String;)Ljava/util/Map;
 SPLcom/blazify/music/playback/MusicService;->access$getAudioQuality$p(Lcom/blazify/music/playback/MusicService;)Lcom/blazify/music/constants/AudioQuality;
 SPLcom/blazify/music/playback/MusicService;->access$getCachedPersistentQueue$p(Lcom/blazify/music/playback/MusicService;)Z
 SPLcom/blazify/music/playback/MusicService;->access$getCurrentSong$p(Lcom/blazify/music/playback/MusicService;)Lkotlinx/coroutines/flow/StateFlow;
@@ -73836,7 +73826,6 @@ SPLcom/blazify/music/playback/MusicService;->access$setLoudnessLevelCached$p(Lco
 SPLcom/blazify/music/playback/MusicService;->access$setNormalizationEnabledCached$p(Lcom/blazify/music/playback/MusicService;Z)V
 SPLcom/blazify/music/playback/MusicService;->access$setOpenedForLinkAt$cp(J)V
 SPLcom/blazify/music/playback/MusicService;->access$setPendingWidgetUpdate$p(Lcom/blazify/music/playback/MusicService;Lkotlin/Pair;)V
-SPLcom/blazify/music/playback/MusicService;->access$setPodcastSpeeds$p(Lcom/blazify/music/playback/MusicService;Ljava/util/Map;)V
 SPLcom/blazify/music/playback/MusicService;->access$setWidgetUpdateInFlight$p(Lcom/blazify/music/playback/MusicService;Z)V
 SPLcom/blazify/music/playback/MusicService;->access$setupAudioNormalization(Lcom/blazify/music/playback/MusicService;)V
 SPLcom/blazify/music/playback/MusicService;->calculateEffectiveVolume(FZFF)F
@@ -73847,7 +73836,6 @@ SPLcom/blazify/music/playback/MusicService;->createFallbackForegroundNotificatio
 SPLcom/blazify/music/playback/MusicService;->createMediaSourceFactory()Landroidx/media3/exoplayer/source/MediaSource$Factory;
 SPLcom/blazify/music/playback/MusicService;->createNetworkDataSource()Landroidx/media3/datasource/DataSource$Factory;
 SPLcom/blazify/music/playback/MusicService;->createRenderersFactory(Lcom/blazify/music/playback/audio/VolumeNormalizationAudioProcessor;Lcom/blazify/music/eq/audio/CustomEqualizerAudioProcessor;Lcom/blazify/music/playback/audio/SilenceDetectorAudioProcessor;Z)Lcom/blazify/music/playback/MusicService$createRenderersFactory$1;
-SPLcom/blazify/music/playback/MusicService;->decodePodcastSpeeds(Ljava/lang/String;)Ljava/util/Map;
 SPLcom/blazify/music/playback/MusicService;->ensureForegroundChannelExists()V
 SPLcom/blazify/music/playback/MusicService;->ensureForegroundWithLatestNotificationOrStop()Z
 SPLcom/blazify/music/playback/MusicService;->ensureStartedAsForegroundOrStop()Z
@@ -75725,7 +75713,6 @@ SPLcom/blazify/music/viewmodels/HomeViewModel;->getContext()Landroid/content/Con
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getDailyDiscover()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getDailyDiscover(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getDatabase()Lcom/blazify/music/db/MusicDatabase;
-SPLcom/blazify/music/viewmodels/HomeViewModel;->getEpisodesForLater()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getExplorePage()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getFirstLoadDone()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getForYouMixOrder()Lkotlinx/coroutines/flow/StateFlow;
@@ -75736,7 +75723,6 @@ SPLcom/blazify/music/viewmodels/HomeViewModel;->getKeepListening()Lkotlinx/corou
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getPinnedSpeedDialItems()Lkotlinx/coroutines/flow/StateFlow;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getQuickPicks()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getQuickPicks(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-SPLcom/blazify/music/viewmodels/HomeViewModel;->getSavedPodcastShows()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getSelectedChip()Lkotlinx/coroutines/flow/MutableStateFlow;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getShowWrappedCard()Lkotlinx/coroutines/flow/StateFlow;
 SPLcom/blazify/music/viewmodels/HomeViewModel;->getSimilarRecommendations()Lkotlinx/coroutines/flow/MutableStateFlow;
@@ -75766,9 +75752,6 @@ SPLcom/blazify/music/viewmodels/LibraryMixViewModel_HiltModules_KeyModule_Provid
 SPLcom/blazify/music/viewmodels/LibraryPlaylistsViewModel_HiltModules$KeyModule;->provide()Z
 SPLcom/blazify/music/viewmodels/LibraryPlaylistsViewModel_HiltModules_BindsModule_Binds_LazyMapKey;-><clinit>()V
 SPLcom/blazify/music/viewmodels/LibraryPlaylistsViewModel_HiltModules_KeyModule_Provide_LazyMapKey;-><clinit>()V
-SPLcom/blazify/music/viewmodels/LibraryPodcastsViewModel_HiltModules$KeyModule;->provide()Z
-SPLcom/blazify/music/viewmodels/LibraryPodcastsViewModel_HiltModules_BindsModule_Binds_LazyMapKey;-><clinit>()V
-SPLcom/blazify/music/viewmodels/LibraryPodcastsViewModel_HiltModules_KeyModule_Provide_LazyMapKey;-><clinit>()V
 SPLcom/blazify/music/viewmodels/LibrarySongsViewModel_HiltModules$KeyModule;->provide()Z
 SPLcom/blazify/music/viewmodels/LibrarySongsViewModel_HiltModules_BindsModule_Binds_LazyMapKey;-><clinit>()V
 SPLcom/blazify/music/viewmodels/LibrarySongsViewModel_HiltModules_KeyModule_Provide_LazyMapKey;-><clinit>()V
@@ -75802,9 +75785,6 @@ SPLcom/blazify/music/viewmodels/NewReleaseViewModel_HiltModules_KeyModule_Provid
 SPLcom/blazify/music/viewmodels/OnlinePlaylistViewModel_HiltModules$KeyModule;->provide()Z
 SPLcom/blazify/music/viewmodels/OnlinePlaylistViewModel_HiltModules_BindsModule_Binds_LazyMapKey;-><clinit>()V
 SPLcom/blazify/music/viewmodels/OnlinePlaylistViewModel_HiltModules_KeyModule_Provide_LazyMapKey;-><clinit>()V
-SPLcom/blazify/music/viewmodels/OnlinePodcastViewModel_HiltModules$KeyModule;->provide()Z
-SPLcom/blazify/music/viewmodels/OnlinePodcastViewModel_HiltModules_BindsModule_Binds_LazyMapKey;-><clinit>()V
-SPLcom/blazify/music/viewmodels/OnlinePodcastViewModel_HiltModules_KeyModule_Provide_LazyMapKey;-><clinit>()V
 SPLcom/blazify/music/viewmodels/OnlineSearchSuggestionViewModel_HiltModules$KeyModule;->provide()Z
 SPLcom/blazify/music/viewmodels/OnlineSearchSuggestionViewModel_HiltModules_BindsModule_Binds_LazyMapKey;-><clinit>()V
 SPLcom/blazify/music/viewmodels/OnlineSearchSuggestionViewModel_HiltModules_KeyModule_Provide_LazyMapKey;-><clinit>()V

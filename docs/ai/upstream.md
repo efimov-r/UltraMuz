@@ -246,7 +246,7 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 
 Varispeed удалён 2026-12-30 ([decisions.md](decisions.md)):
 
-- В `PlayerMenu.kt` не возвращать `SpeedDialog()` и `varispeedMode`, в `MusicService.kt` — `cachedVarispeed`, в `PreferenceKeys.kt` — `VarispeedKey`. Остальные правки автора в `applyPodcastSpeed()` и `TempoPitchDialog()` брать.
+- В `PlayerMenu.kt` не возвращать `SpeedDialog()` и `varispeedMode`, в `MusicService.kt` — `cachedVarispeed`, в `PreferenceKeys.kt` — `VarispeedKey`. Остальные правки автора в `TempoPitchDialog()` брать; `applyPodcastSpeed()` удалён вместе с подкастами, см. ниже.
 - Не возвращать строки `varispeed`, `varispeed_description` и `speed`. Строку `speed` вернуть, если автор начал использовать её в другом месте.
 - После слияния искать `varispeed` и `SpeedDialog` по `app/src` без учёта регистра: остаться должен только `baseline-prof.txt`.
 
@@ -323,5 +323,15 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - В `MusicService.kt` не возвращать `sponsorSegments`, `sponsorFetchJob`, `refreshSponsorSegments()`, `skipSponsorSegmentIfInside()` и цикл с `delay(300)`, в `PlayerSettings.kt` — два пункта и `SponsorCategoryDialog()`, в `PreferenceKeys.kt` — `SponsorBlockEnabledKey` и `SponsorBlockCategoriesKey`.
 - Не возвращать строки `sponsorblock*`.
 - После слияния искать `sponsor` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
+Подкасты удалены 2026-12-30 ([decisions.md](decisions.md)):
+
+- `OnlinePodcastScreen.kt` и `OnlinePodcastViewModel.kt` оставить удалёнными. Новый экран автора в `ui/screens/podcast/` приходит без конфликта: после слияния проверить, что папки нет.
+- Правки автора в `innertube` брать целиком, `PodcastItem` и `EpisodeItem` там остаются. В `app` ветки `when` с ними у нас пустые: `is PodcastItem, is EpisodeItem -> {}`. Содержимое веток автора отбросить.
+- Всё, что приходит с YouTube на Главную, в подборки, поиск и подсказки, проходит через `withoutPodcasts()`, а на страницы артиста — через `withEpisodesAsSongs()` (`extensions/PodcastExt.kt`). Новый запрос автора к этим страницам пропустить через то же: без этого подкасты появятся, но нажать на них будет нельзя.
+- В `MusicService.kt` не возвращать `applyPodcastSpeed()`, `podcastShowId()`, `restoreEpisodePosition()` и ветку для выпусков в `toggleLike()`, в `SyncUtils.kt` — `executeSyncPodcastSubscriptions()`, `executeSyncEpisodesForLater()`, `saveEpisode()` и `executeClearPodcastData()`, в `PreferenceKeys.kt` — `PodcastSpeedsKey`, в `DatabaseDao.kt` — запросы к таблице `podcast` и `updatePlaybackPosition()`. Условия `isEpisode` в запросах скачанных не возвращать, в подборках оставить.
+- Маршрут `online_podcast/…` и параметр `isPodcastChannel` у `artist/{artistId}` не возвращать.
+- Не возвращать строки `error_episode_*`, `error_podcast_*`, `podcast_*`, `filter_podcasts`, `filter_episodes`, `filter_channels`, `view_podcast`, `view_channel`, `latest_episodes`, `new_episodes`, `your_shows`, `episodes_for_later`, `save_episode_for_later*`, `remove_episode_from_saved`, `subscribe_to_podcast`, `auto_playlist` и plurals `n_episode`. `eq_preset_podcast` — пресет эквалайзера, он нужен. `filter_channels`, `view_channel` и `auto_playlist` вернуть, если автор начал использовать их в другом месте.
+- После слияния искать `podcast` по `app/src` без учёта регистра: остаться должны `PodcastExt.kt` с тестом, пустые ветки `when`, `SpeedDialItem.kt`, `ArtistPageCache.kt`, `PodcastEntity` и `isPodcastChannel` в `db/`, пресет эквалайзера, папка `podcasts` в `LocalMusic.kt`, комментарии и `baseline-prof.txt`.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

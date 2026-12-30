@@ -335,11 +335,6 @@
     <string name="failed_to_check_updates">Gagal memeriksa pembaruan: %s</string>
     <string name="found_in_settings_content">Tersedia di Pengaturan &gt; Konten</string>
     <string name="plays">diputar</string>
-    <string name="error_episode_save">Gagal menyimpan episode</string>
-    <string name="error_episode_remove">Gagal menghapus episode</string>
-    <string name="error_podcast_subscribe">Gagal berlangganan podcast</string>
-    <string name="error_podcast_unsubscribe">Gagal berhenti berlangganan podcast</string>
-    <string name="view_channel">Lihat saluran</string>
     <string name="importing_playlist">Mengimpor playlist…</string>
     <string name="speed_dial">Panggilan cepat</string>
     <string name="pin_to_speed_dial">Sematkan ke speed dial</string>
@@ -356,24 +351,7 @@
     <string name="logout_dialog_message">Apakah Anda ingin menyimpan playlist dan data perpustakaan Anda? Lagu yang diunduh akan selalu disimpan</string>
     <string name="logout_keep">Simpan</string>
     <string name="logout_clear">Hapus</string>
-    <string name="filter_podcasts">Podcast</string>
-    <string name="view_podcast">Lihat podcast</string>
-    <string name="podcast_channels">Saluran podcast</string>
-    <string name="latest_episodes">Episode terbaru</string>
-    <string name="your_shows">Acara Anda</string>
-    <string name="new_episodes">Episode baru</string>
-    <string name="episodes_for_later">Episode untuk nanti</string>
-    <string name="save_episode_for_later">Simpan untuk nanti</string>
-    <string name="save_episode_for_later_desc">Tambahkan ke playlist Episode untuk nanti Anda</string>
-    <string name="remove_episode_from_saved">Hapus dari tersimpan</string>
-    <string name="subscribe_to_podcast">Simpan podcast ke perpustakaan</string>
-    <plurals name="n_episode">
-        <item quantity="other">%d episode</item>
-    </plurals>
-    <string name="filter_episodes">Episode</string>
     <string name="filter_profiles">Profil</string>
-    <string name="filter_channels">Saluran</string>
-    <string name="auto_playlist">Daftar putar otomatis</string>
     <string name="restore_confirm_title">Pulihkan cadangan?</string>
     <string name="restore_confirm_message">Ini akan memulihkan data aplikasi Anda dari cadangan yang dipilih</string>
     <string name="restore_account_warning">Anda perlu masuk kembali setelah memulihkan. Akun berikut akan keluar:</string>
@@ -573,7 +551,6 @@
     <string name="qs_tile_nothing_playing">Tidak ada yang diputar</string>
     <string name="shortcut_shuffle">Acak</string>
     <string name="shortcut_shuffle_long">Acak lagu yang disukai</string>
-    <string name="podcast_speed_remembered">Podcast ini akan memakai kecepatan ini lain kali</string>
     <string name="recent_searches">Pencarian Terbaru</string>
     <string name="yours">Milik Anda</string>
     <string name="recently_played">Baru Diputar</string>

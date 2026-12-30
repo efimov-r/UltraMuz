@@ -55,6 +55,8 @@ import com.blazify.music.extensions.filterExplicit
 import com.blazify.music.extensions.filterVideoSongs
 import com.blazify.music.extensions.filterBlockedArtists
 import com.blazify.music.extensions.toEnum
+import com.blazify.music.extensions.withEpisodesAsSongs
+import com.blazify.music.extensions.withoutPodcasts
 import com.blazify.music.models.SimilarRecommendation
 import com.blazify.music.ui.screens.wrapped.WrappedAudioService
 import com.blazify.music.ui.screens.wrapped.WrappedManager
@@ -161,7 +163,7 @@ class HomeViewModel @Inject constructor(
                 .all()
                 .filter { kinds.allows(it.sources) }
                 .map { it.song }
-                // A shuffle of music, so podcast episodes kept for later are left to their own page.
+                // A shuffle of music, so podcast episodes saved while the app had them stay out of it.
                 .filterNot { it.song.isEpisode }
                 .filterExplicit(hideExplicit)
         }
@@ -190,10 +192,6 @@ class HomeViewModel @Inject constructor(
     val communityPlaylists = MutableStateFlow<List<CommunityPlaylistItem>?>(null)
     val selectedChip = MutableStateFlow<HomePage.Chip?>(null)
     private val previousHomePage = MutableStateFlow<HomePage?>(null)
-
-    // Official API data for podcast sections
-    val savedPodcastShows = MutableStateFlow<List<com.blazify.innertube.models.PodcastItem>>(emptyList())
-    val episodesForLater = MutableStateFlow<List<SongItem>>(emptyList())
 
     val allLocalItems = MutableStateFlow<List<LocalItem>>(emptyList())
     val allYtItems = MutableStateFlow<List<YTItem>>(emptyList())
@@ -675,16 +673,18 @@ class HomeViewModel @Inject constructor(
         // Phase 1: Load essential sections in parallel — local DB (fast) + YouTube home page.
         // isLoading is set to false as soon as all Phase 1 tasks complete so the UI appears quickly.
         fun forShowing(page: HomePage) =
-            page.copy(
-                sections = page.sections.mapNotNull { section ->
-                    val filtered = section.items
-                        .filterOutNulls()
-                        .filterExplicit(hideExplicit)
-                        .filterVideoSongs(hideVideoSongs)
-                        .filterYoutubeShorts(hideYoutubeShorts)
-                    if (filtered.isEmpty()) null else section.copy(items = filtered)
-                }
-            )
+            page.withoutPodcasts().let { music ->
+                music.copy(
+                    sections = music.sections.mapNotNull { section ->
+                        val filtered = section.items
+                            .filterOutNulls()
+                            .filterExplicit(hideExplicit)
+                            .filterVideoSongs(hideVideoSongs)
+                            .filterYoutubeShorts(hideYoutubeShorts)
+                        if (filtered.isEmpty()) null else section.copy(items = filtered)
+                    }
+                )
+            }
 
         var showingKept = false
 
@@ -771,7 +771,7 @@ class HomeViewModel @Inject constructor(
                 .mapNotNull {
                     val items = mutableListOf<YTItem>()
                     YouTube.artist(it.id).onSuccess { page ->
-                        page.sections.takeLast(3).forEach { section -> items += section.items }
+                        page.sections.takeLast(3).forEach { section -> items += section.items.withEpisodesAsSongs() }
                     }
                     SimilarRecommendation(
                         title = it,
@@ -798,6 +798,7 @@ class HomeViewModel @Inject constructor(
                                 page.albums.shuffled().take(5) +
                                 page.artists.shuffled().take(3) +
                                 page.playlists.shuffled().take(3))
+                            .withoutPodcasts()
                             .distinctBy { it.id }
                             .filterExplicit(hideExplicit)
                             .filterVideoSongs(hideVideoSongs)
@@ -817,7 +818,7 @@ class HomeViewModel @Inject constructor(
                     }
                     album.artists.firstOrNull()?.id?.let { artistId ->
                         YouTube.artist(artistId).onSuccess { page ->
-                            page.sections.lastOrNull()?.items?.let { items += it }
+                            page.sections.lastOrNull()?.items?.let { items += it.withEpisodesAsSongs() }
                         }
                     }
                     SimilarRecommendation(
@@ -847,7 +848,7 @@ class HomeViewModel @Inject constructor(
 
         viewModelScope.launch(Dispatchers.IO) {
             _isLoadingMore.value = true
-            val nextSections = YouTube.home(continuation).getOrNull() ?: run {
+            val nextSections = YouTube.home(continuation).getOrNull()?.withoutPodcasts() ?: run {
                 _isLoadingMore.value = false
                 return@launch
             }
@@ -883,7 +884,7 @@ class HomeViewModel @Inject constructor(
             val hideExplicit = context.dataStore.get(HideExplicitKey, false)
             val hideVideoSongs = context.dataStore.get(HideVideoSongsKey, false)
             val hideYoutubeShorts = context.dataStore.get(HideYoutubeShortsKey, false)
-            val nextSections = YouTube.home(params = chip.endpoint?.params).getOrNull() ?: return@launch
+            val nextSections = YouTube.home(params = chip.endpoint?.params).getOrNull()?.withoutPodcasts() ?: return@launch
 
             homePage.value = nextSections.copy(
                 chips = homePage.value?.chips,
@@ -892,27 +893,6 @@ class HomeViewModel @Inject constructor(
                 }
             )
             selectedChip.value = chip
-
-            // Fetch podcast-specific data when podcasts chip is selected
-            if (chip.title.contains("Podcast", ignoreCase = true)) {
-                fetchPodcastData()
-            }
-        }
-    }
-
-    private suspend fun fetchPodcastData() {
-        // Fetch saved podcast shows from official API
-        YouTube.savedPodcastShows().onSuccess { shows ->
-            savedPodcastShows.value = shows.filterOutNulls()
-        }.onFailure {
-            reportException(it)
-        }
-
-        // Fetch episodes for later from official API
-        YouTube.episodesForLater().onSuccess { episodes ->
-            episodesForLater.value = episodes.filterOutNulls()
-        }.onFailure {
-            reportException(it)
         }
     }
 
@@ -949,7 +929,7 @@ class HomeViewModel @Inject constructor(
                 val hideExplicit = context.dataStore.get(HideExplicitKey, false)
                 val hideVideoSongs = context.dataStore.get(HideVideoSongsKey, false)
                 val hideYoutubeShorts = context.dataStore.get(HideYoutubeShortsKey, false)
-                val nextSections = YouTube.home(params = currentChip.endpoint?.params).getOrNull()
+                val nextSections = YouTube.home(params = currentChip.endpoint?.params).getOrNull()?.withoutPodcasts()
                 if (nextSections != null) {
                     homePage.value = nextSections.copy(
                         chips = homePage.value?.chips,

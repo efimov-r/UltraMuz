@@ -382,11 +382,6 @@
     <string name="error_playback_failed">Toisto epäonnistui</string>
     <string name="error_age_restricted">Tällä kappaleella on ikäraja, eikä Blazify voi vielä toistaa ikärajoitettuja kappaleita.</string>
     <string name="error_job_cancelled">Video ei ole toistettavissa. Yritä uudelleen tai siirry seuraavaan kappaleeseen.</string>
-    <string name="error_episode_save">Jakson tallentaminen epäonnistui</string>
-    <string name="error_episode_remove">Jakson poistaminen epäonnistui</string>
-    <string name="error_podcast_subscribe">Podcastin tilaaminen epäonnistui</string>
-    <string name="error_podcast_unsubscribe">Podcastin tilauksen peruminen epäonnistui</string>
-    <string name="view_channel">Näytä kanava</string>
     <string name="previous">Edellinen</string>
     <string name="play_pause">Toista/keskeytä</string>
     <string name="next">Seuraava</string>
@@ -527,7 +522,6 @@
     <string name="qs_tile_nothing_playing">Mikään ei soi</string>
     <string name="shortcut_shuffle">Sekoita</string>
     <string name="shortcut_shuffle_long">Sekoita tykätyt kappaleet</string>
-    <string name="podcast_speed_remembered">Tämä podcast käyttää tätä nopeutta myös ensi kerralla</string>
     <string name="pin">Kiinnitä</string>
     <string name="unpin">Irrota</string>
     <string name="randomize_home_order">Satunnaista etusivun järjestys</string>
@@ -542,21 +536,7 @@
     <string name="logout_dialog_message">Haluatko säilyttää soittolistasi ja kirjaston tiedot? Ladatut kappaleet säilytetään aina</string>
     <string name="logout_keep">Säilytä</string>
     <string name="logout_clear">Tyhjennä</string>
-    <string name="filter_podcasts">Podcastit</string>
-    <string name="view_podcast">Näytä podcast</string>
-    <string name="podcast_channels">Podcast-kanavat</string>
-    <string name="latest_episodes">Uusimmat jaksot</string>
-    <string name="your_shows">Ohjelmasi</string>
-    <string name="new_episodes">Uudet jaksot</string>
-    <string name="episodes_for_later">Myöhemmin kuunneltavat jaksot</string>
-    <string name="save_episode_for_later">Tallenna myöhemmäksi</string>
-    <string name="save_episode_for_later_desc">Lisää Myöhemmin kuunneltavat jaksot -soittolistaasi</string>
-    <string name="remove_episode_from_saved">Poista tallennetuista</string>
-    <string name="subscribe_to_podcast">Tallenna podcast kirjastoon</string>
-    <string name="filter_episodes">Jaksot</string>
     <string name="filter_profiles">Profiilit</string>
-    <string name="filter_channels">Kanavat</string>
-    <string name="auto_playlist">Automaattinen soittolista</string>
     <string name="restore_confirm_title">Palautetaanko varmuuskopio?</string>
     <string name="restore_confirm_message">Tämä palauttaa sovelluksen tiedot valitusta varmuuskopiosta</string>
     <string name="restore_account_warning">Seuraavat tilitiedot palautetaan ja säilytetään:</string>
@@ -924,10 +904,6 @@
     <plurals name="band_count">
         <item quantity="one">%d kaista</item>
         <item quantity="other">%d kaistaa</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d jakso</item>
-        <item quantity="other">%d jaksoa</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d minuutti</item>

@@ -105,8 +105,6 @@ val BetaUpdatesKey = booleanPreferencesKey("betaUpdates")
 
 // Downloads wait for Wi-Fi (an unmetered network) when this is on.
 val DownloadOnWifiOnlyKey = booleanPreferencesKey("downloadOnWifiOnly")
-// Playback speed chosen for each podcast show, as "showId=speed;showId=speed".
-val PodcastSpeedsKey = stringPreferencesKey("podcastSpeeds")
 
 val IgnoreAudioFocusKey = booleanPreferencesKey("ignoreAudioFocus")
 

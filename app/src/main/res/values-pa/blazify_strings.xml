@@ -382,11 +382,6 @@
     <string name="error_playback_failed">ਚਲਾਉਣਾ ਅਸਫਲ ਰਿਹਾ</string>
     <string name="error_age_restricted">ਇਸ ਗੀਤ ’ਤੇ ਉਮਰ ਦੀ ਪਾਬੰਦੀ ਹੈ, ਅਤੇ Blazify ਹਾਲੇ ਉਮਰ-ਪਾਬੰਦੀ ਵਾਲੇ ਗੀਤ ਨਹੀਂ ਚਲਾ ਸਕਦਾ।</string>
     <string name="error_job_cancelled">ਇਹ ਵੀਡੀਓ ਚਲਾਉਣ ਲਈ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਜਾਂ ਅਗਲੇ ਗੀਤ ’ਤੇ ਜਾਓ।</string>
-    <string name="error_episode_save">ਐਪੀਸੋਡ ਸਾਂਭਣਾ ਅਸਫਲ ਰਿਹਾ</string>
-    <string name="error_episode_remove">ਐਪੀਸੋਡ ਹਟਾਉਣਾ ਅਸਫਲ ਰਿਹਾ</string>
-    <string name="error_podcast_subscribe">ਪੌਡਕਾਸਟ ਸਬਸਕ੍ਰਾਈਬ ਕਰਨਾ ਅਸਫਲ ਰਿਹਾ</string>
-    <string name="error_podcast_unsubscribe">ਪੌਡਕਾਸਟ ਅਨਸਬਸਕ੍ਰਾਈਬ ਕਰਨਾ ਅਸਫਲ ਰਿਹਾ</string>
-    <string name="view_channel">ਚੈਨਲ ਵੇਖੋ</string>
     <string name="previous">ਪਿਛਲਾ</string>
     <string name="play_pause">ਚਲਾਓ/ਰੋਕੋ</string>
     <string name="next">ਅਗਲਾ</string>
@@ -527,7 +522,6 @@
     <string name="qs_tile_nothing_playing">ਕੁਝ ਨਹੀਂ ਚੱਲ ਰਿਹਾ</string>
     <string name="shortcut_shuffle">ਸ਼ਫਲ</string>
     <string name="shortcut_shuffle_long">ਪਸੰਦ ਕੀਤੇ ਗੀਤ ਸ਼ਫਲ ਕਰੋ</string>
-    <string name="podcast_speed_remembered">ਇਹ ਪੌਡਕਾਸਟ ਅਗਲੀ ਵਾਰ ਵੀ ਇਹੀ ਰਫ਼ਤਾਰ ਰੱਖੇਗਾ</string>
     <string name="pin">ਪਿੰਨ ਕਰੋ</string>
     <string name="unpin">ਅਨਪਿੰਨ ਕਰੋ</string>
     <string name="randomize_home_order">ਘਰ ਸਕ੍ਰੀਨ ਦਾ ਕ੍ਰਮ ਬੇਤਰਤੀਬ ਕਰੋ</string>
@@ -542,21 +536,7 @@
     <string name="logout_dialog_message">ਕੀ ਤੁਸੀਂ ਆਪਣੀਆਂ ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਡਾਟਾ ਰੱਖਣਾ ਚਾਹੁੰਦੇ ਹੋ? ਡਾਊਨਲੋਡ ਕੀਤੇ ਗੀਤ ਹਮੇਸ਼ਾ ਰੱਖੇ ਜਾਣਗੇ</string>
     <string name="logout_keep">ਰੱਖੋ</string>
     <string name="logout_clear">ਸਾਫ਼ ਕਰੋ</string>
-    <string name="filter_podcasts">ਪੌਡਕਾਸਟ</string>
-    <string name="view_podcast">ਪੌਡਕਾਸਟ ਵੇਖੋ</string>
-    <string name="podcast_channels">ਪੌਡਕਾਸਟ ਚੈਨਲ</string>
-    <string name="latest_episodes">ਨਵੀਨਤਮ ਐਪੀਸੋਡ</string>
-    <string name="your_shows">ਤੁਹਾਡੇ ਸ਼ੋਅ</string>
-    <string name="new_episodes">ਨਵੇਂ ਐਪੀਸੋਡ</string>
-    <string name="episodes_for_later">ਬਾਅਦ ਲਈ ਐਪੀਸੋਡ</string>
-    <string name="save_episode_for_later">ਬਾਅਦ ਲਈ ਸਾਂਭੋ</string>
-    <string name="save_episode_for_later_desc">ਆਪਣੀ ਬਾਅਦ ਲਈ ਐਪੀਸੋਡ ਪਲੇਲਿਸਟ ਵਿੱਚ ਜੋੜੋ</string>
-    <string name="remove_episode_from_saved">ਸਾਂਭਿਆਂ ਵਿੱਚੋਂ ਹਟਾਓ</string>
-    <string name="subscribe_to_podcast">ਪੌਡਕਾਸਟ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸਾਂਭੋ</string>
-    <string name="filter_episodes">ਐਪੀਸੋਡ</string>
     <string name="filter_profiles">ਪ੍ਰੋਫਾਈਲਾਂ</string>
-    <string name="filter_channels">ਚੈਨਲ</string>
-    <string name="auto_playlist">ਆਟੋ ਪਲੇਲਿਸਟ</string>
     <string name="restore_confirm_title">ਬੈਕਅੱਪ ਰੀਸਟੋਰ ਕਰੀਏ?</string>
     <string name="restore_confirm_message">ਇਹ ਚੁਣੇ ਹੋਏ ਬੈਕਅੱਪ ਤੋਂ ਤੁਹਾਡਾ ਐਪ ਡਾਟਾ ਰੀਸਟੋਰ ਕਰੇਗਾ</string>
     <string name="restore_account_warning">ਹੇਠ ਲਿਖੀ ਖਾਤਾ ਜਾਣਕਾਰੀ ਰੀਸਟੋਰ ਅਤੇ ਸੁਰੱਖਿਅਤ ਰੱਖੀ ਜਾਵੇਗੀ:</string>
@@ -924,10 +904,6 @@
     <plurals name="band_count">
         <item quantity="one">%d ਬੈਂਡ</item>
         <item quantity="other">%d ਬੈਂਡ</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d ਐਪੀਸੋਡ</item>
-        <item quantity="other">%d ਐਪੀਸੋਡ</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d ਮਿੰਟ</item>

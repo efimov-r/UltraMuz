@@ -1056,9 +1056,7 @@ fun BottomSheetPlayer(
                 Spacer(modifier = Modifier.width(12.dp))
 
                 // Blazify layout: favorite heart next to the title
-                // For episodes, show saved state (inLibrary); for songs, show liked state
-                val isEpisode = currentSong?.song?.isEpisode == true
-                val isFavorite = if (isEpisode) currentSong?.song?.inLibrary != null else currentSong?.song?.liked == true
+                val isFavorite = currentSong?.song?.liked == true
                 Box(
                     modifier =
                         Modifier
@@ -1313,13 +1311,7 @@ fun BottomSheetPlayer(
                 val cassetteControls: @Composable () -> Unit = {
                     // Title / artist on the left, with the like, theme and menu keys beside
                     // them — the same arrangement as the other designs, in this one's style.
-                    val cassetteIsEpisode = currentSong?.song?.isEpisode == true
-                    val cassetteIsFavorite =
-                        if (cassetteIsEpisode) {
-                            currentSong?.song?.inLibrary != null
-                        } else {
-                            currentSong?.song?.liked == true
-                        }
+                    val cassetteIsFavorite = currentSong?.song?.liked == true
                     Row(
                         verticalAlignment = Alignment.CenterVertically,
                         modifier = Modifier.fillMaxWidth().padding(horizontal = PlayerHorizontalPadding),
@@ -1400,13 +1392,7 @@ fun BottomSheetPlayer(
                 } else if (playerDesign == PlayerDesign.RING) {
                     val ringShuffle by playerConnection.shuffleModeEnabled.collectAsStateWithLifecycle()
                     val ringQueueTitle by playerConnection.queueTitle.collectAsStateWithLifecycle()
-                    val ringIsEpisode = currentSong?.song?.isEpisode == true
-                    val ringIsFavorite =
-                        if (ringIsEpisode) {
-                            currentSong?.song?.inLibrary != null
-                        } else {
-                            currentSong?.song?.liked == true
-                        }
+                    val ringIsFavorite = currentSong?.song?.liked == true
                     RingPlayerLayout(
                         mediaMetadata = mediaMetadata,
                         isLive = isLive,

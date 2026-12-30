@@ -392,11 +392,6 @@
     <string name="error_playback_failed">Reprodukcija nije uspela</string>
     <string name="error_age_restricted">Ova pesma ima starosno ograničenje, a Blazify još ne može da pušta takve pesme.</string>
     <string name="error_job_cancelled">Video nije dostupan za reprodukciju. Pokušaj ponovo ili pređi na sledeću pesmu.</string>
-    <string name="error_episode_save">Čuvanje epizode nije uspelo</string>
-    <string name="error_episode_remove">Uklanjanje epizode nije uspelo</string>
-    <string name="error_podcast_subscribe">Pretplata na podkast nije uspela</string>
-    <string name="error_podcast_unsubscribe">Otkazivanje pretplate na podkast nije uspelo</string>
-    <string name="view_channel">Pogledaj kanal</string>
     <string name="previous">Prethodna</string>
     <string name="play_pause">Pusti/Pauziraj</string>
     <string name="next">Sledeća</string>
@@ -537,7 +532,6 @@
     <string name="qs_tile_nothing_playing">Ništa ne svira</string>
     <string name="shortcut_shuffle">Promešaj</string>
     <string name="shortcut_shuffle_long">Promešaj lajkovane pesme</string>
-    <string name="podcast_speed_remembered">Ovaj podkast će sledeći put zadržati ovu brzinu</string>
     <string name="pin">Zakači</string>
     <string name="unpin">Otkači</string>
     <string name="randomize_home_order">Nasumičan redosled početnog ekrana</string>
@@ -552,21 +546,7 @@
     <string name="logout_dialog_message">Da li želiš da zadržiš svoje plejliste i podatke biblioteke? Preuzete pesme se uvek zadržavaju</string>
     <string name="logout_keep">Zadrži</string>
     <string name="logout_clear">Obriši</string>
-    <string name="filter_podcasts">Podkasti</string>
-    <string name="view_podcast">Pogledaj podkast</string>
-    <string name="podcast_channels">Kanali podkasta</string>
-    <string name="latest_episodes">Najnovije epizode</string>
-    <string name="your_shows">Tvoje emisije</string>
-    <string name="new_episodes">Nove epizode</string>
-    <string name="episodes_for_later">Epizode za kasnije</string>
-    <string name="save_episode_for_later">Sačuvaj za kasnije</string>
-    <string name="save_episode_for_later_desc">Dodaj u plejlistu Epizode za kasnije</string>
-    <string name="remove_episode_from_saved">Ukloni iz sačuvanih</string>
-    <string name="subscribe_to_podcast">Sačuvaj podkast u biblioteku</string>
-    <string name="filter_episodes">Epizode</string>
     <string name="filter_profiles">Profili</string>
-    <string name="filter_channels">Kanali</string>
-    <string name="auto_playlist">Automatska plejlista</string>
     <string name="restore_confirm_title">Vratiti rezervnu kopiju?</string>
     <string name="restore_confirm_message">Ovo će vratiti podatke aplikacije iz izabrane rezervne kopije</string>
     <string name="restore_account_warning">Sledeći podaci o nalogu biće vraćeni i sačuvani:</string>
@@ -927,11 +907,6 @@
         <item quantity="one">%d opseg</item>
         <item quantity="few">%d opsega</item>
         <item quantity="other">%d opsega</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d epizoda</item>
-        <item quantity="few">%d epizode</item>
-        <item quantity="other">%d epizoda</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d minut</item>

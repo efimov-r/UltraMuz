@@ -391,11 +391,6 @@
     <string name="error_playback_failed">Uppspelningen misslyckades</string>
     <string name="error_age_restricted">Den här låten är åldersbegränsad, och Blazify kan inte spela åldersbegränsade låtar än.</string>
     <string name="error_job_cancelled">Videon går inte att spela upp. Försök igen eller hoppa till nästa låt.</string>
-    <string name="error_episode_save">Kunde inte spara avsnittet</string>
-    <string name="error_episode_remove">Kunde inte ta bort avsnittet</string>
-    <string name="error_podcast_subscribe">Kunde inte prenumerera på podden</string>
-    <string name="error_podcast_unsubscribe">Kunde inte avsluta prenumerationen på podden</string>
-    <string name="view_channel">Visa kanal</string>
     <string name="previous">Föregående</string>
     <string name="play_pause">Spela/pausa</string>
     <string name="next">Nästa</string>
@@ -536,7 +531,6 @@
     <string name="qs_tile_nothing_playing">Inget spelas</string>
     <string name="shortcut_shuffle">Blanda</string>
     <string name="shortcut_shuffle_long">Blanda gillade låtar</string>
-    <string name="podcast_speed_remembered">Den här podden behåller hastigheten nästa gång</string>
     <string name="pin">Fäst</string>
     <string name="unpin">Lossa</string>
     <string name="randomize_home_order">Slumpa ordningen på startsidan</string>
@@ -551,21 +545,7 @@
     <string name="logout_dialog_message">Vill du behålla dina spellistor och biblioteksdata? Nedladdade låtar behålls alltid</string>
     <string name="logout_keep">Behåll</string>
     <string name="logout_clear">Rensa</string>
-    <string name="filter_podcasts">Poddar</string>
-    <string name="view_podcast">Visa podd</string>
-    <string name="podcast_channels">Poddkanaler</string>
-    <string name="latest_episodes">Senaste avsnitten</string>
-    <string name="your_shows">Dina program</string>
-    <string name="new_episodes">Nya avsnitt</string>
-    <string name="episodes_for_later">Avsnitt till senare</string>
-    <string name="save_episode_for_later">Spara till senare</string>
-    <string name="save_episode_for_later_desc">Lägg till i spellistan Avsnitt till senare</string>
-    <string name="remove_episode_from_saved">Ta bort från sparade</string>
-    <string name="subscribe_to_podcast">Spara podden i biblioteket</string>
-    <string name="filter_episodes">Avsnitt</string>
     <string name="filter_profiles">Profiler</string>
-    <string name="filter_channels">Kanaler</string>
-    <string name="auto_playlist">Automatisk spellista</string>
     <string name="restore_confirm_title">Återställa säkerhetskopia?</string>
     <string name="restore_confirm_message">Det här återställer appens data från den valda säkerhetskopian</string>
     <string name="restore_account_warning">Följande kontoinformation återställs och bevaras:</string>
@@ -924,10 +904,6 @@
     <plurals name="band_count">
         <item quantity="one">%d band</item>
         <item quantity="other">%d band</item>
-    </plurals>
-    <plurals name="n_episode">
-        <item quantity="one">%d avsnitt</item>
-        <item quantity="other">%d avsnitt</item>
     </plurals>
     <plurals name="local_music_minutes">
         <item quantity="one">%1$d minut</item>

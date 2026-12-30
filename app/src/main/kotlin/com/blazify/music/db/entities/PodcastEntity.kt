@@ -12,14 +12,8 @@ import androidx.room.PrimaryKey
 import java.time.LocalDateTime
 
 /**
- * Podcast library entries with YTM "Save to Library" sync support.
- *
- * Podcasts are saved using the likePlaylist API (like/like endpoint with playlistId).
- * The podcast ID format is "MPSP<playlistId>", e.g., "MPSPPLxxx..." where the
- * playlistId is extracted by removing the "MPSP" prefix.
- *
- * Note: channelId, libraryAddToken, libraryRemoveToken are legacy fields kept
- * for backwards compatibility. The correct API is likePlaylist().
+ * Podcasts saved while the app had them. Nothing reads or writes them now; the table is still
+ * here because dropping it changes the database, and older backups carry it.
  */
 @Immutable
 @Entity(tableName = "podcast")
@@ -33,11 +27,4 @@ data class PodcastEntity(
     val lastUpdateTime: LocalDateTime = LocalDateTime.now(),
     val libraryAddToken: String? = null,
     val libraryRemoveToken: String? = null,
-) {
-    fun toggleBookmark() = copy(
-        bookmarkedAt = if (bookmarkedAt != null) null else LocalDateTime.now(),
-        lastUpdateTime = LocalDateTime.now(),
-    )
-
-    val inLibrary: Boolean get() = bookmarkedAt != null
-}
+)

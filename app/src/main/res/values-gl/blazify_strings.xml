@@ -232,11 +232,6 @@
     <string name="error_playing">Erro na reprodución</string>
     <string name="failed_to_parse_proxy">Erro ao analizar o URL do proxy</string>
     <string name="error_playback_failed">Fallo na reprodución</string>
-    <string name="error_episode_save">Fallo ao gardar o episodio</string>
-    <string name="error_episode_remove">Fallo ao eliminar o episodio</string>
-    <string name="error_podcast_subscribe">Erro ao subscribirse ao pódcast</string>
-    <string name="error_podcast_unsubscribe">Erro ao cancelar a subscrición ao pódcast</string>
-    <string name="view_channel">Ver canle</string>
     <string name="previous">Anterior</string>
     <string name="play_pause">Reproducir/Pausar</string>
     <string name="next">Seguinte</string>
@@ -357,7 +352,6 @@
     <string name="switch_to_grid_view">Cambiar a vista de cadro</string>
     <string name="randomize_home_order_desc">Reordenar de xeito aleatorio as seccións da pantalla de inicio mediante prioridades ponderadas</string>
     <string name="upload_failed">Fallou a subida</string>
-    <string name="auto_playlist">Lista de reprodución automática</string>
     <string name="restore_confirm_title">Restaurar copia de seguridade?</string>
     <string name="restore_confirm_message">Isto restablecerá os datos da túa aplicación desde a copia de seguridade</string>
     <string name="restore_account_warning">Precisarás iniciar sesión de novo após da restauración. Pecharase a sesión da seguinte conta:</string>
@@ -369,24 +363,7 @@
     <string name="uploading">Subindo…</string>
     <string name="upload_progress">%1$d de %2$d</string>
     <string name="upload_complete">Subida completada</string>
-    <string name="filter_podcasts">Pódcasts</string>
-    <string name="view_podcast">Ver pódcast</string>
-    <string name="podcast_channels">Canles de pódcast</string>
-    <string name="latest_episodes">Últimos episodios</string>
-    <string name="your_shows">Os teus programas</string>
-    <string name="new_episodes">Novos episodios</string>
-    <string name="episodes_for_later">Episodios para máis tarde</string>
-    <string name="save_episode_for_later">Gardar para máis tarde</string>
-    <string name="save_episode_for_later_desc">Engadir á túa lista de reprodución de episodios para máis tarde</string>
-    <string name="remove_episode_from_saved">Eliminar de gardados</string>
-    <string name="subscribe_to_podcast">Gardar pódcast na biblioteca</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d episodio</item>
-        <item quantity="other">%d episodios</item>
-    </plurals>
-    <string name="filter_episodes">Episodios</string>
     <string name="filter_profiles">Perfís</string>
-    <string name="filter_channels">Canles</string>
     <string name="speed_dial">Acceso rápido</string>
     <string name="pin_to_speed_dial">Fixar no acceso rápido</string>
     <string name="unpin_from_speed_dial">Quitar fixación do acceso rápido</string>
@@ -624,7 +601,6 @@
     <string name="qs_tile_nothing_playing">Non soa nada</string>
     <string name="shortcut_shuffle">Aleatorio</string>
     <string name="shortcut_shuffle_long">Reproducir ao chou as cancións que che gustan</string>
-    <string name="podcast_speed_remembered">Este pódcast manterá esta velocidade a próxima vez</string>
     <string name="recent_searches">Buscas recentes</string>
     <string name="yours">O teu</string>
     <string name="recently_played">Reproducido recentemente</string>

@@ -463,11 +463,6 @@
     <string name="error_playback_failed">Playback failed</string>
     <string name="error_age_restricted">This song is age-restricted, and Blazify can\'t play age-restricted songs yet.</string>
     <string name="error_job_cancelled">The video is not available for playback. Try again or skip to the next song.</string>
-    <string name="error_episode_save">Failed to save episode</string>
-    <string name="error_episode_remove">Failed to remove episode</string>
-    <string name="error_podcast_subscribe">Failed to subscribe to podcast</string>
-    <string name="error_podcast_unsubscribe">Failed to unsubscribe from podcast</string>
-    <string name="view_channel">View channel</string>
 
     <!-- Mini player actions -->
     <string name="previous">Previous</string>
@@ -629,7 +624,6 @@
     <string name="qs_tile_nothing_playing">Nothing playing</string>
     <string name="shortcut_shuffle">Shuffle</string>
     <string name="shortcut_shuffle_long">Shuffle liked songs</string>
-    <string name="podcast_speed_remembered">This podcast keeps this speed next time</string>
     <string name="pin">Pin</string>
     <string name="unpin">Unpin</string>
     <string name="randomize_home_order">Randomize home screen order</string>
@@ -649,26 +643,8 @@
     <string name="logout_keep">Keep</string>
     <string name="logout_clear">Clear</string>
 
-    <!-- Podcasts -->
-    <string name="filter_podcasts">Podcasts</string>
-    <string name="view_podcast">View podcast</string>
-    <string name="podcast_channels">Podcast channels</string>
-    <string name="latest_episodes">Latest episodes</string>
-    <string name="your_shows">Your shows</string>
-    <string name="new_episodes">New episodes</string>
-    <string name="episodes_for_later">Episodes for later</string>
-    <string name="save_episode_for_later">Save for later</string>
-    <string name="save_episode_for_later_desc">Add to your Episodes for later playlist</string>
-    <string name="remove_episode_from_saved">Remove from saved</string>
-    <string name="subscribe_to_podcast">Save podcast to library</string>
-    <plurals name="n_episode">
-        <item quantity="one">%d episode</item>
-        <item quantity="other">%d episodes</item>
-    </plurals>
-    <string name="filter_episodes">Episodes</string>
+    <!-- Search filters -->
     <string name="filter_profiles">Profiles</string>
-    <string name="filter_channels">Channels</string>
-    <string name="auto_playlist">Auto playlist</string>
 
     <!-- Restore confirmation dialog -->
     <string name="restore_confirm_title">Restore backup?</string>

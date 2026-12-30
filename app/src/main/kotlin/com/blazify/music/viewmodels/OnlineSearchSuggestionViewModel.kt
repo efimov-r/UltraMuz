@@ -24,6 +24,7 @@ import com.blazify.music.constants.HideExplicitKey
 import com.blazify.music.constants.HideVideoSongsKey
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.SearchHistory
+import com.blazify.music.extensions.withoutPodcasts
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.get
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -133,6 +134,7 @@ class OnlineSearchSuggestionViewModel
                                             items =
                                                 result
                                                     ?.recommendedItems
+                                                    ?.withoutPodcasts()
                                                     ?.distinctBy { it.id }
                                                     ?.filterExplicit(hideExplicit)
                                                     ?.filterVideoSongs(hideVideoSongs)

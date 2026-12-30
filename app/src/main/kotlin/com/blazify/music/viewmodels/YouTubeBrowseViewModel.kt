@@ -18,6 +18,7 @@ import com.blazify.music.constants.HideExplicitKey
 import com.blazify.music.constants.HideVideoSongsKey
 import com.blazify.music.constants.HideYoutubeShortsKey
 import com.blazify.music.db.MusicDatabase
+import com.blazify.music.extensions.withoutPodcasts
 import com.blazify.music.utils.GenreTaste
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.get
@@ -88,6 +89,7 @@ constructor(
                 .browse(browseId, params)
                 .onSuccess {
                     result.value = it
+                        .withoutPodcasts()
                         .filterExplicit(hideExplicit)
                         .filterVideoSongs(hideVideoSongs)
                         .filterYoutubeShorts(hideYoutubeShorts)
@@ -118,7 +120,7 @@ constructor(
                 val chipParams = chip.endpoint?.params ?: return@launch
                 YouTube.home(params = chipParams)
                     .onSuccess { page ->
-                        forYou.value = page.sections
+                        forYou.value = page.withoutPodcasts().sections
                             .map { section ->
                                 if (hideExplicit) section.copy(items = section.items.filter { !it.explicit }) else section
                             }

@@ -44,7 +44,6 @@ import com.blazify.music.ui.screens.playlist.CachePlaylistScreen
 import com.blazify.music.ui.screens.playlist.LocalPlaylistScreen
 import com.blazify.music.ui.screens.playlist.OnlinePlaylistScreen
 import com.blazify.music.ui.screens.playlist.TopPlaylistScreen
-import com.blazify.music.ui.screens.podcast.OnlinePodcastScreen
 import com.blazify.music.ui.screens.recognition.RecognitionHistoryScreen
 import com.blazify.music.ui.screens.recognition.RecognitionScreen
 import com.blazify.music.ui.screens.search.OnlineSearchResult
@@ -284,15 +283,11 @@ fun NavGraphBuilder.navigationBuilder(
     }
 
     composable(
-        route = "artist/{artistId}?isPodcastChannel={isPodcastChannel}",
+        route = "artist/{artistId}",
         arguments =
             listOf(
                 navArgument("artistId") {
                     type = NavType.StringType
-                },
-                navArgument("isPodcastChannel") {
-                    type = NavType.BoolType
-                    defaultValue = false
                 },
             ),
     ) {
@@ -353,18 +348,6 @@ fun NavGraphBuilder.navigationBuilder(
             ),
     ) {
         OnlinePlaylistScreen(navController)
-    }
-
-    composable(
-        route = "online_podcast/{podcastId}",
-        arguments =
-            listOf(
-                navArgument("podcastId") {
-                    type = NavType.StringType
-                },
-            ),
-    ) {
-        OnlinePodcastScreen(navController, scrollBehavior)
     }
 
     composable(

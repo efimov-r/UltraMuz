@@ -199,7 +199,6 @@
     <string name="grid_cell_size">Tamanho da célula da grade</string>
     <string name="auto_load_more_desc">Adicionar mais músicas automaticamente quando o fim da fila é atingido, se possível</string>
     <string name="listen_history">Histórico de reprodução</string>
-    <string name="disable_screenshot">Desativar capturas de tela</string>
     <string name="similar_to">Parecido com</string>
     <string name="library_artist_empty">Artistas na biblioteca aparecerão aqui</string>
     <string name="library_album_empty">Álbuns na biblioteca aparecerão aqui</string>
@@ -216,7 +215,6 @@
     <string name="auto_load_more">Carregar mais músicas automaticamente</string>
     <string name="stop_music_on_task_clear">Parar música ao remover dos apps recentes</string>
     <string name="search_history">Histórico de pesquisa</string>
-    <string name="disable_screenshot_desc">Quando esta opção está ativada, as capturas de tela e a visualização do app nos recentes são desativadas.</string>
     <string name="forgotten_favorites">Favoritos esquecidos</string>
     <string name="library_playlist_empty">Suas playlists aparecerão aqui</string>
     <string name="theme">Tema</string>

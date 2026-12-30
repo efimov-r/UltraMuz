@@ -170,8 +170,6 @@
     <string name="pause_search_history">Pausa sökhistorik</string>
     <string name="clear_search_history">Rensa sökhistorik</string>
     <string name="clear_search_history_confirm">Är du säker på att du vill rensa hela sökhistoriken?</string>
-    <string name="disable_screenshot">Inaktivera skärmdumpar</string>
-    <string name="disable_screenshot_desc">När det här alternativet är på inaktiveras skärmdumpar och appens vy i Senaste.</string>
     <string name="enable_lrclib">Aktivera låttextkällan LrcLib</string>
     <string name="enable_kugou">Aktivera låttextkällan KuGou</string>
     <string name="hide_explicit">Dölj explicit innehåll</string>

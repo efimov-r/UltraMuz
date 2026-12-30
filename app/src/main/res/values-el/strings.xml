@@ -207,11 +207,9 @@
     <string name="about">Σχετικά</string>
     <string name="auto_load_more_desc">Αυτόματη προσθήκη περισσότερων τραγουδιών όταν το τέλος της ουράς επιτυγχάνεται, αν είναι δυνατόν</string>
     <string name="listen_history">Ιστορικό ακρόασης</string>
-    <string name="disable_screenshot_desc">Όταν αυτή η επιλογή είναι ενεργή, τα στιγμιότυπα και η Πρόσφατη προβολή εφαρμογών θα είναι ανενεργή.</string>
     <string name="other_versions">Άλλες εκδόσεις</string>
     <string name="auto_load_more">Αυτόματη φόρτωση περισσότερων τραγουδιών</string>
     <string name="search_history">Ιστορικό αναζήτησης</string>
-    <string name="disable_screenshot">Απενεργοποίηση στιγμιότυπων οθόνης</string>
     <string name="pause">Παύση</string>
     <string name="theme_mode">Λειτουργία θέματος</string>
     <string name="color_palette">Παλέτα χρωμάτων</string>

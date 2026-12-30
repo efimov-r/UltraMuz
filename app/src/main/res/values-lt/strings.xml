@@ -170,8 +170,6 @@
     <string name="pause_search_history">Pristabdyti paieškos istoriją</string>
     <string name="clear_search_history">Išvalyti paieškos istoriją</string>
     <string name="clear_search_history_confirm">Ar tikrai norite išvalyti visą paieškos istoriją?</string>
-    <string name="disable_screenshot">Išjungti ekrano kopijas</string>
-    <string name="disable_screenshot_desc">Įjungus šią parinktį, ekrano kopijos ir programėlės vaizdas naujausių programų sąraše išjungiami.</string>
     <string name="enable_lrclib">Įjungti LrcLib dainų žodžių tiekėją</string>
     <string name="enable_kugou">Įjungti KuGou dainų žodžių tiekėją</string>
     <string name="hide_explicit">Slėpti atviro turinio elementus</string>

@@ -101,7 +101,6 @@
     <string name="auto_load_more_desc">സാധ്യമെങ്കിൽ, ക്യൂവിന്റെ അവസാനം എത്തുമ്പോൾ കൂടുതൽ പാട്ടുകൾ യാന്ത്രികമായി ചേർക്കുക</string>
     <string name="search_history">തിരയൽ ചരിത്രം</string>
     <string name="skip_duplicates">പകര്‍പ്പുകള്‍ ഒഴിവാക്കുക</string>
-    <string name="disable_screenshot_desc">ഈ ഓപ്ഷൻ ഓണായിരിക്കുമ്പോൾ, സ്ക്രീൻഷോട്ടുകളും സമീപകാലങ്ങളിലെ ആപ്പിന്റെ കാഴ്ചയും പ്രവർത്തനരഹിതമാകും.</string>
     <string name="delete_playlist_confirm">\"%s\" എന്ന പ്ലേലിസ്റ്റ് ഡിലീറ്റ് ചെയ്യാന്‍ നിങ്ങൾ ശരിക്കും ആഗ്രഹിക്കുന്നുണ്ടോ?</string>
     <string name="persistent_queue_desc">ആപ്പ് പുനരാരംഭിക്കുമ്പോൾ നിങ്ങളുടെ അവസാന ക്യൂ പുനഃസ്ഥാപിക്കുക</string>
     <string name="library_artist_empty">ലൈബ്രറി ആർട്ടിസ്റ്റുകൾ ഇവിടെ കാണിക്കും</string>
@@ -126,7 +125,6 @@
     <string name="queue">ക്യൂ</string>
     <string name="auto_load_more">കൂടുതൽ പാട്ടുകൾ സ്വയമേവ ലോഡ് ചെയ്യുക</string>
     <string name="stop_music_on_task_clear">ടാസ്‌ക് ക്ലിയറാകുമ്പോൾ സംഗീതം നിർത്തുക</string>
-    <string name="disable_screenshot">സ്ക്രീൻഷോട്ട് പ്രവർത്തനരഹിതമാക്കുക</string>
     <string name="hide_explicit">അശ്ലീല ഉള്ളടക്കം മറയ്ക്കുക</string>
     <string name="dismiss">പിരിച്ചുവിടുക</string>
     <string name="action_logout">Logout</string>

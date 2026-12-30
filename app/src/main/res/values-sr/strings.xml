@@ -170,8 +170,6 @@
     <string name="pause_search_history">Паузирај историју претраге</string>
     <string name="clear_search_history">Обриши историју претраге</string>
     <string name="clear_search_history_confirm">Да ли сигурно желиш да обришеш сву историју претраге?</string>
-    <string name="disable_screenshot">Онемогући снимке екрана</string>
-    <string name="disable_screenshot_desc">Када је ова опција укључена, снимци екрана и приказ апликације у Недавним су онемогућени.</string>
     <string name="enable_lrclib">Омогући LrcLib извор текстова</string>
     <string name="enable_kugou">Омогући KuGou извор текстова</string>
     <string name="hide_explicit">Сакриј експлицитни садржај</string>

@@ -202,8 +202,6 @@
     <string name="pause_search_history">खोज इतिहास रोकें</string>
     <string name="clear_search_history">खोज इतिहास मिटाएँ</string>
     <string name="clear_search_history_confirm">क्या आप पूरा खोज इतिहास मिटाना चाहते हैं?</string>
-    <string name="disable_screenshot">स्क्रीनशॉट बंद करें</string>
-    <string name="disable_screenshot_desc">यह विकल्प चालू होने पर स्क्रीनशॉट और हाल के ऐप्स में ऐप का व्यू बंद रहता है।</string>
     <string name="enable_lrclib">LrcLib बोल स्रोत चालू करें</string>
     <string name="enable_kugou">KuGou बोल स्रोत चालू करें</string>
     <string name="hide_explicit">अश्लील कॉन्टेंट छिपाएँ</string>

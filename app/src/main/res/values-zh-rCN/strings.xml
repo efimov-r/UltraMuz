@@ -195,8 +195,6 @@
     <string name="squiggly">波浪</string>
     <string name="listen_history">听歌历史</string>
     <string name="search_history">搜索历史</string>
-    <string name="disable_screenshot">禁用截屏</string>
-    <string name="disable_screenshot_desc">启用此选项后， 您无法截屏，也无法在“最近用过”中看到此应用的内容。</string>
     <string name="remove_from_queue">从待播列表中移除</string>
     <string name="forgotten_favorites">重温最爱</string>
     <string name="similar_to">类似风格</string>

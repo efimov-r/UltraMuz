@@ -24,7 +24,6 @@
     <string name="listen_history">Povijest slušanja</string>
     <string name="clear_listen_history">Izbriši povijest slušanja</string>
     <string name="clear_search_history_confirm">Jeste li sigurni da želite izbrisati svu povijest pretrage?</string>
-    <string name="disable_screenshot_desc">Kada je ova opcija uključena, snimanje slika ekrana i pregled aplikacije u „Nedavni“ su isključeni.</string>
     <string name="action_backup">Sigurnosna kopija</string>
     <string name="action_restore">Obnovi</string>
     <string name="albums">Albumi</string>
@@ -147,7 +146,6 @@
     <string name="search_history">Povijest pretrage</string>
     <string name="pause_search_history">Pauziraj povijest pretrage</string>
     <string name="clear_search_history">Izbriši povijest pretrage</string>
-    <string name="disable_screenshot">Isključi snimanje slike ekrana</string>
     <string name="enable_lrclib">Uključi LrcLib dobavljača tekstova pjesama</string>
     <string name="enable_kugou">Uključi KuGou dobavljača tekstova pjesama</string>
     <string name="hide_explicit">Sakrij eksplicitan sadržaj</string>

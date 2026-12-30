@@ -215,8 +215,6 @@
     <string name="pause_search_history">Pozastaviť históriu vyhľadávania</string>
     <string name="clear_search_history">Vymazať históriu vyhľadávania</string>
     <string name="clear_search_history_confirm">Naozaj chcete vymazať celú históriu vyhľadávania?</string>
-    <string name="disable_screenshot">Zakázať snímky obrazovky</string>
-    <string name="disable_screenshot_desc">Keď je táto možnosť zapnutá, snímky obrazovky a zobrazenie aplikácie v nedávnych položkách sú zakázané.</string>
     <string name="enable_lrclib">Povoliť poskytovateľa textov LrcLib</string>
     <string name="enable_kugou">Povoliť poskytovateľa textov KuGou</string>
     <string name="hide_explicit">Skryť nevhodný obsah</string>

@@ -169,7 +169,6 @@
     <string name="clear_search_history">Neteja l’historial de cerques</string>
     <string name="pause_search_history">Pausa l’historial de cerques</string>
     <string name="clear_search_history_confirm">Segur que voleu netejar tot l’historial de cerques?</string>
-    <string name="disable_screenshot">Desactiva les captures de pantalla</string>
     <string name="enable_lrclib">Activa el proveïdor de lletres LrcLib</string>
     <string name="enable_kugou">Activa el proveïdor de lletres KuGou</string>
     <string name="action_backup">Fes una còpia de seguretat</string>
@@ -218,7 +217,6 @@
     <string name="clear_listen_history">Neteja l\'historial de reproducció</string>
     <string name="error_timeout">Pausa</string>
     <string name="repeat_mode_all">Repeteix la cua</string>
-    <string name="disable_screenshot_desc">Quan aquesta opció és activada, les captures de pantalla i la visualització a \"recents\" són desactivades.</string>
     <string name="dismiss">Ignora</string>
     <string name="pause">Pausa</string>
     <string name="theme_mode">Mode del tema</string>

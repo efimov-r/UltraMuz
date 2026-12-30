@@ -124,8 +124,6 @@
     <string name="privacy">Personvern</string>
     <string name="listen_history">Lyttehistorikk</string>
     <string name="clear_search_history">Fjern søkehistorikk</string>
-    <string name="disable_screenshot">Skru av skjermavbildninger</string>
-    <string name="disable_screenshot_desc">Når dette er aktivert, kan skjermavbildninger ikke utføres i programmet, og «Nylig» i programmet er avslått</string>
     <string name="enable_lrclib">Slå på LrcLib-sangteksttilbyder</string>
     <string name="enable_kugou">Slå på KuGou-sangteksttilbyder</string>
     <string name="action_backup">Sikkerhetskopier</string>

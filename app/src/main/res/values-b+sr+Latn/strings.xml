@@ -164,8 +164,6 @@
     <string name="clear_listen_history_confirm">Da li ste sigurni da želite da obrišete svu istoriju slušanja?</string>
     <string name="search_history">Istorija pretrage</string>
     <string name="pause_search_history">Pauziraj istoriju pretrage</string>
-    <string name="disable_screenshot">Onemogući slikanje ekrana</string>
-    <string name="disable_screenshot_desc">Kada je opcija omogućena, slikanje zaslona i pregled aplikacije u Nedavnim je onemogućeno.</string>
     <string name="enable_lrclib">Omogući LrcLib dobavljača teksta pesama</string>
     <string name="enable_kugou">Omogući KuGou dobavljača teksta</string>
     <string name="hide_explicit">Sakrij eksplicitan sadržaj</string>

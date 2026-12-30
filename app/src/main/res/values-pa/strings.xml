@@ -210,8 +210,6 @@
     <string name="stop_music_on_task_clear">ਟਾਸਕ ਹਟਾਉਣ ’ਤੇ ਸੰਗੀਤ ਬੰਦ ਕਰੋ</string>
     <string name="listen_history">ਸੁਣਨ ਦਾ ਅਤੀਤ</string>
     <string name="search_history">ਖੋਜ ਇਤਿਹਾਸ</string>
-    <string name="disable_screenshot">ਸਕ੍ਰੀਨਸ਼ਾਟ ਬੰਦ ਕਰੋ</string>
-    <string name="disable_screenshot_desc">ਇਹ ਵਿਕਲਪ ਚਾਲੂ ਹੋਣ ’ਤੇ ਸਕ੍ਰੀਨਸ਼ਾਟ ਅਤੇ ਹਾਲੀਆ ਐਪਾਂ ਵਿੱਚ ਐਪ ਦਾ ਦ੍ਰਿਸ਼ ਬੰਦ ਰਹਿੰਦਾ ਹੈ।</string>
     <string name="enable_lrclib">LrcLib ਬੋਲ ਪ੍ਰਦਾਤਾ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ</string>
     <string name="hide_explicit">ਅਸ਼ਲੀਲ ਸਮੱਗਰੀ ਲੁਕਾਓ</string>
     <string name="dismiss">ਖਾਰਜ ਕਰੋ</string>

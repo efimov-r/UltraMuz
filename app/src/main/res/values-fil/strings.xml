@@ -195,8 +195,6 @@
     <string name="pause_search_history">Ihinto ang kasaysayan ng paghahanap</string>
     <string name="clear_search_history">Alisin ang kasaysayan ng paghahanap</string>
     <string name="clear_search_history_confirm">Sigurado ka bang nais mong alisin ang lahat ng kasaysayan ng paghahanap?</string>
-    <string name="disable_screenshot">Patayin ang screenshot</string>
-    <string name="disable_screenshot_desc">Kapag naka-on ang opsyong ito, hindi pinagana ang mga screenshot at view ng aplikasyon sa Mga Kamakailan.</string>
     <string name="enable_lrclib">Paganahin ang LrcLib lyrics provider</string>
     <string name="enable_kugou">Paganahin ang KuGou lyrics provider</string>
     <string name="hide_explicit">Itago ang malalaswang nilalaman</string>

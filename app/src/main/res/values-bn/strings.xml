@@ -207,8 +207,6 @@
     <string name="stop_music_on_task_clear">টাস্ক ক্লিয়ার হলে মিউজিক বন্ধ করুন</string>
     <string name="listen_history">ইতিহাস শুনুন</string>
     <string name="search_history">অনুসন্ধান ইতিহাস</string>
-    <string name="disable_screenshot">স্ক্রিনশট নিষ্ক্রিয় করুন</string>
-    <string name="disable_screenshot_desc">যখন এই বিকল্পটি চালু থাকে, তখন স্ক্রিনশট এবং রিসেন্টস-এ অ্যাপের ভিউ নিষ্ক্রিয় থাকে।</string>
     <string name="enable_lrclib">LrcLib গানের লিরিক্স প্রদানকারী সক্রিয় করুন</string>
     <string name="hide_explicit">স্পষ্ট বিষয়বস্তু লুকান</string>
     <string name="dismiss">বাতিল করুন</string>

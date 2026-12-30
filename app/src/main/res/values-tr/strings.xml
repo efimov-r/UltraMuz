@@ -179,8 +179,6 @@
     <string name="dismiss">İptal</string>
     <string name="auto_load_more">Daha fazla şarkıyı otomatik ekle</string>
     <string name="theme">Tema</string>
-    <string name="disable_screenshot_desc">Bu özellik etkinleştirildiğinde ekran görüntüleri ve son kullanılanlardaki uygulamalar görünümü devre dışı bırakılır.</string>
-    <string name="disable_screenshot">Ekran görüntüsünü devre dışı bırak</string>
     <string name="remove_from_queue">Sıradan çıkar</string>
     <string name="auto_load_more_desc">Sıranın sonuna gelindiğinde mümkünse otomatik olarak daha fazla şarkı ekler</string>
     <string name="player">Oynatıcı</string>

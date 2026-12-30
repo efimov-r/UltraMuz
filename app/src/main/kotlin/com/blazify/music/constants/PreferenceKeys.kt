@@ -134,7 +134,6 @@ val GenreTasteScannedAtKey = longPreferencesKey("genreTasteScannedAt")
 val GenreTasteOpenedKey = stringPreferencesKey("genreTasteOpened")
 val GenreTasteGenresKey = stringPreferencesKey("genreTasteGenres")
 val PauseSearchHistoryKey = booleanPreferencesKey("pauseSearchHistory")
-val DisableScreenshotKey = booleanPreferencesKey("disableScreenshot")
 
 val SongSortTypeKey = stringPreferencesKey("songSortType")
 val SongSortDescendingKey = booleanPreferencesKey("songSortDescending")

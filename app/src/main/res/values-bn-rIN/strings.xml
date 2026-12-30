@@ -210,8 +210,6 @@
     <string name="stop_music_on_task_clear">টাস্ক সাফ করলে গান থামান</string>
     <string name="listen_history">শোনার ইতিহাস</string>
     <string name="search_history">অনুসন্ধানের ইতিহাস</string>
-    <string name="disable_screenshot">স্ক্রিনশট বন্ধ করুন</string>
-    <string name="disable_screenshot_desc">এই বিকল্প চালু থাকলে স্ক্রিনশট এবং সাম্প্রতিক অ্যাপের তালিকায় অ্যাপের দৃশ্য বন্ধ থাকে।</string>
     <string name="enable_lrclib">LrcLib গানের কথা প্রদানকারী চালু করুন</string>
     <string name="hide_explicit">অশালীন কনটেন্ট লুকান</string>
     <string name="dismiss">বাতিল</string>

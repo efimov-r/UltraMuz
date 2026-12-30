@@ -191,8 +191,6 @@
     <string name="pause_search_history">หยุดบันทึกประวัติการค้นหา</string>
     <string name="clear_search_history">ล้างประวัติการค้นหา</string>
     <string name="clear_search_history_confirm">คุณแน่ใจหรือไม่ว่าต้องการล้างประวัติการค้นหาทั้งหมด?</string>
-    <string name="disable_screenshot">ปิดการจับภาพหน้าจอ</string>
-    <string name="disable_screenshot_desc">เมื่อเปิดใช้งาน จะไม่สามารถจับภาพหน้าจอหรือดูตัวอย่างแอปในหน้าจอแอปล่าสุดได้</string>
     <string name="enable_lrclib">เปิดใช้งานผู้ให้บริการเนื้อเพลง LrcLib</string>
     <string name="enable_kugou">เปิดใช้งานผู้ให้บริการเนื้อเพลง KuGou</string>
     <string name="hide_explicit">ซ่อนเนื้อหาที่ไม่เหมาะสม</string>

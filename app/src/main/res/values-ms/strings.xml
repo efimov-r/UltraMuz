@@ -170,8 +170,6 @@
     <string name="pause_search_history">Jeda sejarah carian</string>
     <string name="clear_search_history">Kosongkan sejarah carian</string>
     <string name="clear_search_history_confirm">Adakah anda pasti mahu mengosongkan semua sejarah carian?</string>
-    <string name="disable_screenshot">Nyahdayakan tangkapan skrin</string>
-    <string name="disable_screenshot_desc">Apabila pilihan ini dihidupkan, tangkapan skrin dan paparan aplikasi dalam Terkini dinyahdayakan.</string>
     <string name="enable_lrclib">Dayakan penyedia lirik LrcLib</string>
     <string name="enable_kugou">Dayakan penyedia lirik KuGou</string>
     <string name="hide_explicit">Sembunyikan kandungan eksplisit</string>

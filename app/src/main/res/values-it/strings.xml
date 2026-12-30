@@ -215,8 +215,6 @@
     <string name="stop_music_on_task_clear">Interrompi la musica quando l\'attività è interrotta</string>
     <string name="listen_history">Cronologia ascolti</string>
     <string name="search_history">Cronologia ricerche</string>
-    <string name="disable_screenshot">Disabilita screenshot</string>
-    <string name="disable_screenshot_desc">Quando questa opzione è attiva, gli screenshot e la visualizzazione dell\'app nei Recenti sono disabilitati.</string>
     <string name="hide_explicit">Nascondi contenuti espliciti</string>
     <string name="action_logout">Esci</string>
     <string name="dismiss">Ignorare</string>

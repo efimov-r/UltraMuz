@@ -391,4 +391,9 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - Не возвращать `NavBarStyle` и `NavBarStyleKey` в `PreferenceKeys.kt`, пункт и окно в `LookAndFeelScreen.kt`, `navStyle` в `ThemeScreen.kt`, строки `nav_bar_style` и `nav_style_*`. Иконка `nav_bar.xml` нужна «Тонкой панели».
 - После слияния искать `NavBarStyle` и `nav_style_` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
+«Отключить снимок экрана» удалено 2026-12-31 ([decisions.md](decisions.md)):
+
+- Не возвращать `DisableScreenshotKey`, установку `FLAG_SECURE` в `MainActivity.kt`, раздел «Разное» в `PrivacySettings.kt`, строки `disable_screenshot` и `disable_screenshot_desc`. Если автор добавил в этот раздел другой пункт, раздел вернуть с ним одним. Иконка `screenshot` нужна настройкам плеера.
+- После слияния искать `DisableScreenshot`, `disable_screenshot` и `FLAG_SECURE` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

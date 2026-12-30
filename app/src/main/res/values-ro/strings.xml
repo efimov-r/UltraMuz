@@ -204,8 +204,6 @@
     <string name="pause_search_history">Pune pe pauză istoricul căutărilor</string>
     <string name="clear_search_history">Șterge istoricul căutărilor</string>
     <string name="clear_search_history_confirm">Sigur vrei să ștergi tot istoricul căutărilor?</string>
-    <string name="disable_screenshot">Dezactivează capturile de ecran</string>
-    <string name="disable_screenshot_desc">Când această opțiune este pornită, capturile de ecran sunt dezactivate și aplicația nu poate fi văzută în Recente.</string>
     <string name="enable_lrclib">Activează furnizorul de versuri LrcLib</string>
     <string name="enable_kugou">Activează furnizorul de versuri KuGou</string>
     <string name="hide_explicit">Ascunde conținutul explicit</string>

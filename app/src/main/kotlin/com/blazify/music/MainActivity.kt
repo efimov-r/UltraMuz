@@ -21,7 +21,6 @@ import android.os.Build
 import android.os.Bundle
 import android.os.IBinder
 import android.view.View
-import android.view.WindowManager
 import android.view.Choreographer
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -147,7 +146,6 @@ import com.blazify.music.constants.BetaUpdatesKey
 import com.blazify.music.constants.CheckForUpdatesKey
 import com.blazify.music.constants.DarkModeKey
 import com.blazify.music.constants.DefaultOpenTabKey
-import com.blazify.music.constants.DisableScreenshotKey
 import com.blazify.music.constants.DynamicThemeKey
 import androidx.datastore.preferences.core.edit
 import com.blazify.music.constants.LastSeenVersionKey
@@ -477,22 +475,6 @@ class MainActivity : ComponentActivity() {
                     ?.let { Locale.forLanguageTag(it) }
                     ?: Locale.getDefault()
             setAppLocale(this, locale)
-        }
-
-        lifecycleScope.launch {
-            dataStore.data
-                .map { it[DisableScreenshotKey] ?: false }
-                .distinctUntilChanged()
-                .collectLatest {
-                    if (it) {
-                        window.setFlags(
-                            WindowManager.LayoutParams.FLAG_SECURE,
-                            WindowManager.LayoutParams.FLAG_SECURE,
-                        )
-                    } else {
-                        window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
-                    }
-                }
         }
 
         // Defer version tracking to avoid blocking first frame

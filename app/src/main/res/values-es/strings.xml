@@ -215,9 +215,7 @@
     <string name="about">Acerca de</string>
     <string name="listen_history">Historial de reproducciones</string>
     <string name="search_history">Historial de búsqueda</string>
-    <string name="disable_screenshot">Desactivar captura de pantalla</string>
     <string name="auto_load_more">Cargar automáticamente más canciones</string>
-    <string name="disable_screenshot_desc">Cuando esta opción está activada, las capturas de pantalla y la vista de la aplicación en Recientes estará deshabilitada.</string>
     <string name="auto_load_more_desc">Añade automáticamente más canciones cuando llegues al final de la cola, si es posible</string>
     <string name="other_versions">Otras versiones</string>
     <string name="pause">Pausar</string>

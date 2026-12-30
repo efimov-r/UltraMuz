@@ -197,7 +197,6 @@
     <string name="auto_load_more">Automatycznie załaduj więcej utworów</string>
     <string name="auto_load_more_desc">Automatycznie dodaj więcej utworów, kiedy kolejka się skończy, o ile to możliwe</string>
     <string name="stop_music_on_task_clear">Zatrzymaj muzykę po wykonaniu zadania</string>
-    <string name="disable_screenshot_desc">Gdy ta opcja jest włączona, zrzuty ekranu i widok aplikacji na ekranie Ostatnie są wyłączone.</string>
     <string name="enable_lrclib">Pobieraj teksty utworów z LrcLib</string>
     <string name="small">Mały</string>
     <string name="remove_from_playlist">Usuń z playlisty</string>
@@ -224,7 +223,6 @@
     <string name="grid_cell_size">Rozmiar komórki siatki</string>
     <string name="listen_history">Słuchaj historii</string>
     <string name="search_history">Szukaj w historii</string>
-    <string name="disable_screenshot">Wyłącz zrzut ekranu</string>
     <string name="hide_explicit">Ukryj wulgarne treści</string>
     <string name="dismiss">Odrzuć</string>
     <string name="action_logout">Wyloguj</string>

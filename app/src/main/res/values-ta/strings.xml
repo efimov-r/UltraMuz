@@ -81,7 +81,6 @@
     <string name="persistent_queue">தொடர்ச்சியான வரிசை</string>
     <string name="auto_load_more">ஆட்டோ ஏற்றும் கூடுதல் பாடல்கள்</string>
     <string name="song_cache">பாடல் கேச்</string>
-    <string name="disable_screenshot">ச்கிரீன்சாட்டை முடக்கு</string>
     <string name="action_restore">மீட்டெடு</string>
     <string name="albums">ஆல்பம்</string>
     <string name="playlists">பிளேலிச்ட்கள்</string>
@@ -196,7 +195,6 @@
     <string name="pause_search_history">தேடல் வரலாறு இடைநிறுத்தவும்</string>
     <string name="clear_search_history">தேடல் வரலாற்றை அழிக்கவும்</string>
     <string name="clear_search_history_confirm">எல்லா தேடல் வரலாற்றையும் அழிக்க விரும்புகிறீர்களா?</string>
-    <string name="disable_screenshot_desc">இந்த விருப்பம் இயக்கத்தில் இருக்கும்போது, ச்கிரீன் சாட்கள் மற்றும் ரெசென்ட்களில் பயன்பாட்டின் பார்வை முடக்கப்பட்டுள்ளன.</string>
     <string name="enable_lrclib">LRCLIB பாடல் வழங்குநரை இயக்கு</string>
     <string name="enable_kugou">குகோ பாடல் வழங்குநரை இயக்கு</string>
     <string name="hide_explicit">வெளிப்படையான உள்ளடக்கத்தை மறைக்கவும்</string>

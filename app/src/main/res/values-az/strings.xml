@@ -170,8 +170,6 @@
     <string name="pause_search_history">Axtarış tarixçəsini dayandır</string>
     <string name="clear_search_history">Axtarış tarixçəsini təmizlə</string>
     <string name="clear_search_history_confirm">Bütün axtarış tarixçəsini təmizləmək istədiyinizə əminsiniz?</string>
-    <string name="disable_screenshot">Ekran şəklini qadağan et</string>
-    <string name="disable_screenshot_desc">Bu seçim aktiv olanda ekran şəkilləri və son tətbiqlərdə tətbiqin görünüşü bağlanır.</string>
     <string name="enable_lrclib">LrcLib mahnı sözləri provayderini aktiv et</string>
     <string name="enable_kugou">KuGou mahnı sözləri provayderini aktiv et</string>
     <string name="hide_explicit">Açıq-saçıq məzmunu gizlət</string>

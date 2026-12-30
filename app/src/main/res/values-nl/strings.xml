@@ -208,8 +208,6 @@
     <string name="auto_load_more">Automatisch meer nummers laden</string>
     <string name="listen_history">Luistergeschiedenis</string>
     <string name="search_history">Zoekgeschiedenis</string>
-    <string name="disable_screenshot">Schermafbeelding uitschakelen</string>
-    <string name="disable_screenshot_desc">Als deze optie is ingeschakeld, zijn schermafbeeldingen en de weergave van de app in Recente bestanden uitgeschakeld.</string>
     <string name="hide_explicit">Expliciete inhoud verbergen</string>
     <string name="action_logout">Afmelden</string>
     <string name="pause">Pauzeren</string>

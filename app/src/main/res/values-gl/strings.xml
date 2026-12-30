@@ -170,8 +170,6 @@
     <string name="pause_search_history">Pausar o historial de buscas</string>
     <string name="clear_search_history">Borrar o historial de buscas</string>
     <string name="clear_search_history_confirm">Seguro que queres borrar todo o historial de buscas?</string>
-    <string name="disable_screenshot">Desactivar capturas de pantalla</string>
-    <string name="disable_screenshot_desc">Cando esta opción está activada, as capturas de pantalla e a vista da aplicación en Recentes desactívanse.</string>
     <string name="enable_lrclib">Activar o provedor de letras LrcLib</string>
     <string name="enable_kugou">Activar o provedor de letras KuGou</string>
     <string name="hide_explicit">Ocultar contido explícito</string>

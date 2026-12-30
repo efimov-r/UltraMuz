@@ -62,10 +62,6 @@
     <string name="app_language">Jezik aplikacije</string>
     <string name="enable_similar_content">Omogućite sličan sadržaj</string>
     <string name="similar_content_desc">Automatski dodajte više sličnih pjesama kada se dostigne kraj redoslijeda</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Uvozite \"m3u\" popise</string>
-    <string name="import_csv">Uvozite \"csv\" datoteke sa listama</string>
-    <string name="playlist_add_local_to_synced_note">Dodavanje lokalnih pjesama na sinkronizirane/udaljene playliste nije podržano. Sve ostale kombinacije su važeće</string>
     <string name="auto_download_on_like">Automatsko preuzimanje na scroll (prijenos) ili na \"like</string>
     <string name="auto_download_on_like_desc">Automatski preuzmi pjesme kada vam se svide</string>
     <string name="swipe_sensitivity">Osetljivost poteza minijaturnog reproduktora</string>
@@ -316,7 +312,6 @@
     <string name="cache_size_warning_title">Trenutak!</string>
     <string name="cache_size_warning_message">Odabrano ograničenje (%1$s) manje je od onoga što aplikacija trenutno koristi. Nastavak može ukloniti dio predmemorije (%2$s). Svejedno nastaviti?</string>
     <string name="cache_size_warning_confirm">Nastavi</string>
-    <string name="none">Ništa</string>
     <string name="album_art_for">Naslovnica albuma za %s</string>
     <string name="wrapped_total_albums_title">Slušali ste</string>
     <string name="wrapped_total_albums_subtitle">različitih albuma!</string>
@@ -378,7 +373,6 @@
     <string name="found_in_settings_content">Nalazi se u Postavke &gt; Sadržaj</string>
     <string name="your_daily_discover">Vaša dnevna otkrića</string>
     <string name="plays">reprodukcija</string>
-    <string name="progress_percent">Napredak %s%%</string>
     <string name="open">Otvori</string>
     <string name="failed_to_create_image">Izrada slike nije uspjela: %s</string>
     <string name="copied_title">Naslov kopiran</string>
@@ -488,16 +482,6 @@
     <string name="recognition_notification_no_match">Nema podudaranja</string>
     <string name="recognition_notification_failed">Prepoznavanje nije uspjelo</string>
     <string name="listen_on_blazify">Slušaj na Blazifyju</string>
-    <string name="map_csv_columns">Mapiraj CSV stupce</string>
-    <string name="first_row_is_header">Prvi redak je zaglavlje</string>
-    <string name="artist_name_column">Stupac imena izvođača</string>
-    <string name="song_title_column">Stupac naslova pjesme</string>
-    <string name="youtube_url_column">Stupac YouTube URL-a (neobavezno)</string>
-    <string name="continue_action">Nastavi</string>
-    <string name="importing_csv">Uvoz CSV-a…</string>
-    <string name="importing_playlist">Uvoz playliste…</string>
-    <string name="recently_converted">Nedavno pretvoreno</string>
-    <string name="column_label">Stupac %d</string>
     <string name="speed_dial">Brzi pristup</string>
     <string name="pin_to_speed_dial">Prikvači na brzi pristup</string>
     <string name="unpin_from_speed_dial">Otkvači s brzog pristupa</string>
@@ -768,17 +752,13 @@
     <string name="update_prompt_title">Stigao je Blazify %s</string>
     <string name="update_prompt_body">Nove značajke i ispravci su spremni. Vaša glazba i zbirka ostaju točno onakve kakve jesu.</string>
     <string name="update_prompt_update">Ažuriraj</string>
-    <string name="import_spotify_csv_tip">Za cijeli popis izvezite ga kao CSV datoteku (Exportify to radi uz vašu Spotify prijavu), a zatim upotrijebite Postavke › Sigurnosna kopija i obnova › Uvezi CSV playlistu.</string>
-    <string name="import_playlist_any">Zalijepite vezu playliste iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ili Gaana.</string>
+    <string name="import_playlist_any">Zalijepite vezu playliste iz aplikacije Spotify, Apple Music, YouTube Music ili Deezer.</string>
     <string name="import_playlist_paste">Zalijepite vezu</string>
     <string name="import_playlist_how">U drugoj aplikaciji otvorite playlistu, dodirnite Podijeli pa Kopiraj vezu. Mora biti javna.</string>
     <string name="import_playlist_found">Veza iz aplikacije %1$s. Dodirnite Uvezi da je prenesete.</string>
     <string name="import_playlist_unknown">Ovo nije veza playliste ili albuma ni iz jedne od ovih aplikacija.</string>
     <string name="import_playlist_checked">Provjereno %1$d od %2$d</string>
     <string name="import_playlist_cut">%1$s dijeli samo prvih %2$d pjesama ovog popisa, pa ostatak nije uvezen.</string>
-    <string name="import_playlist_other">Druge aplikacije</string>
-    <string name="import_playlist_other_where">Izvezite playlistu kao CSV datoteku iz te aplikacije (ili putem stranice kao što je TuneMyMusic), a zatim upotrijebite Postavke › Sigurnosna kopija i obnova › Uvezi CSV playlistu.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music i druge: izvezite playlistu kao CSV datoteku i odaberite je ovdje</string>
     <string name="search_offline">Pretražite pjesme na ovom telefonu…</string>
     <string name="search_offline_notice">Nema veze. Prikazuju se pjesme koje rade bez interneta: preuzete, predmemorirane i na ovom uređaju.</string>
     <string name="offline_home_group">Početna bez veze</string>
@@ -834,7 +814,7 @@
     <string name="whats_new_core_local_music_desc">Glazbene datoteke na telefonu dijele istu zbirku, red i reproduktor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Izgled i dojam</annotation> preuređuje aplikaciju</string>
     <string name="whats_new_import_title">Prenesite playliste iz <annotation type="accent">bilo koje aplikacije</annotation></string>
-    <string name="whats_new_import_desc">Zalijepite vezu iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ili Gaana. Blazify prepoznaje aplikaciju i pronalazi svaku pjesmu.</string>
+    <string name="whats_new_import_desc">Zalijepite vezu iz aplikacije Spotify, Apple Music, YouTube Music ili Deezer. Blazify prepoznaje aplikaciju i pronalazi svaku pjesmu.</string>
     <string name="wrapped_msg_1_tease">Stvarno se nadam da nećete biti razočarani...</string>
     <string name="wrapped_msg_1_reveal">To je **%d minuta**. Tek se zagrijavate?</string>
     <string name="wrapped_msg_2_tease">Tek ispitujete teren, ha?</string>

@@ -226,7 +226,6 @@
     <string name="backup_create_failed">Не вдалося створити резервну копію</string>
     <string name="restore_failed">Не вдалося відновити з резервної копії</string>
     <string name="dismiss">Закрити</string>
-    <string name="preview">Попередній перегляд</string>
     <string name="action_logout">Вийти</string>
     <string name="about">Про програму</string>
     <string name="pause">Пауза</string>

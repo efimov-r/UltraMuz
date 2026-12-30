@@ -20,9 +20,7 @@ import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.contentOrNull
-import kotlinx.serialization.json.int
 import kotlinx.serialization.json.intOrNull
-import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.longOrNull
@@ -31,7 +29,7 @@ import kotlinx.serialization.json.longOrNull
  * The apps a playlist can be brought over from, each read from the page or open API behind
  * its share link: no key, no sign-in, nothing but the song names (the sound always comes
  * from YouTube Music). Tidal, Amazon Music and the like hand a page without the list to
- * anyone not signed in, so those come in through a CSV export instead.
+ * anyone not signed in, so those cannot be brought over.
  */
 enum class ImportSource(
     /** The app's own name: never translated. */
@@ -41,9 +39,7 @@ enum class ImportSource(
     SPOTIFY("Spotify", R.drawable.import_logo_spotify),
     APPLE_MUSIC("Apple Music", R.drawable.import_logo_applemusic),
     YOUTUBE_MUSIC("YouTube Music", R.drawable.import_logo_ytmusic),
-    JIOSAAVN("JioSaavn", R.drawable.import_logo_jiosaavn),
     DEEZER("Deezer", R.drawable.import_logo_deezer),
-    GAANA("Gaana", R.drawable.import_logo_gaana),
     ;
 
     /** Whether [link] looks like one of this app's playlists or albums. */
@@ -74,10 +70,8 @@ object PlaylistSources {
     private val SPOTIFY_SHORT = Regex("""https?://(spotify\.link|spoti\.fi)/\S+""")
     private val APPLE = Regex("""music\.apple\.com/([a-z]{2})/(playlist|album)/[^/?#]+/((?:pl\.)?[A-Za-z0-9.\-]+)""")
     private val YT = Regex("""(?:youtube\.com|youtu\.be)\S*[?&]list=([A-Za-z0-9_\-]+)""")
-    private val SAAVN = Regex("""jiosaavn\.com/(featured|s/playlist|album)/[^?#]*?/([A-Za-z0-9_,\-]+)(?:[/?#]|$)""")
     private val DEEZER = Regex("""deezer\.com/(?:[a-z]{2}/)?(playlist|album)/(\d+)""")
     private val DEEZER_SHORT = Regex("""https?://(link\.deezer\.com|deezer\.page\.link|dzr\.page\.link)/\S+""")
-    private val GAANA = Regex("""gaana\.com/(playlist|album)/([A-Za-z0-9_\-]+)""")
 
     /** The parts of [link] that matter to [source] (a kind and an id), or null when it is not theirs. */
     fun parse(source: ImportSource, link: String): Pair<String, String>? =
@@ -86,12 +80,9 @@ object PlaylistSources {
                 SpotifyPlaylist.parseLink(link) ?: SPOTIFY_SHORT.find(link)?.let { "short" to it.value }
             ImportSource.APPLE_MUSIC -> APPLE.find(link)?.let { it.groupValues[2] to it.value }
             ImportSource.YOUTUBE_MUSIC -> YT.find(link)?.let { "playlist" to it.groupValues[1] }
-            ImportSource.JIOSAAVN ->
-                SAAVN.find(link)?.let { (if (it.groupValues[1] == "album") "album" else "playlist") to it.groupValues[2] }
             ImportSource.DEEZER ->
                 DEEZER.find(link)?.let { it.groupValues[1] to it.groupValues[2] }
                     ?: DEEZER_SHORT.find(link)?.let { "short" to it.value }
-            ImportSource.GAANA -> GAANA.find(link)?.let { it.groupValues[1] to it.groupValues[2] }
         }
 
     suspend fun read(source: ImportSource, link: String): Result<Read> =
@@ -105,7 +96,6 @@ object PlaylistSources {
                 }
                 ImportSource.APPLE_MUSIC -> apple(id)
                 ImportSource.YOUTUBE_MUSIC -> youtube(id)
-                ImportSource.JIOSAAVN -> saavn(kind, id)
                 ImportSource.DEEZER -> {
                     if (kind == "short") {
                         val (k, i) = DEEZER.find(finalUrl(id))?.let { it.groupValues[1] to it.groupValues[2] }
@@ -115,7 +105,6 @@ object PlaylistSources {
                         deezer(kind, id)
                     }
                 }
-                ImportSource.GAANA -> gaana(kind, id)
             }.also { if (it.tracks.isEmpty() && it.ready.isEmpty()) throw IllegalStateException("no songs in the list") }
         }
 
@@ -192,48 +181,6 @@ object PlaylistSources {
         return Read(first.playlist.title, emptyList(), mayHaveMore = false, ready = songs.distinctBy { it.id })
     }
 
-    /** JioSaavn: its own web API answers a page of the list at a time. */
-    private suspend fun saavn(
-        kind: String,
-        token: String,
-    ): Read {
-        val tracks = mutableListOf<SpotifyPlaylist.Track>()
-        var name = "JioSaavn playlist"
-        var total = Int.MAX_VALUE
-        var page = 1
-        while (tracks.size < total && page <= 20) {
-            val body =
-                page(
-                    "https://www.jiosaavn.com/api.php?__call=webapi.get&token=$token&type=$kind&p=$page&n=100" +
-                        "&includeMetaTags=0&ctx=web6dot0&api_version=4&_format=json&_marker=0",
-                )
-            val root = json.parseToJsonElement(body).jsonObject
-            if (page == 1) {
-                name = root["title"]?.jsonPrimitive?.contentOrNull?.let(::unescape) ?: name
-                total = root["list_count"]?.jsonPrimitive?.contentOrNull?.toIntOrNull() ?: 0
-            }
-            val list = (root["list"] as? JsonArray).orEmpty()
-            if (list.isEmpty()) break
-            list.forEach { item ->
-                val o = item.jsonObject
-                val title = o["title"]?.jsonPrimitive?.contentOrNull?.let(::unescape) ?: return@forEach
-                val info = o["more_info"] as? JsonObject
-                val artists =
-                    (info?.get("artistMap") as? JsonObject)
-                        ?.get("primary_artists")
-                        ?.let { it as? JsonArray }
-                        ?.mapNotNull { a -> a.jsonObject["name"]?.jsonPrimitive?.contentOrNull?.let(::unescape) }
-                        ?.takeIf { it.isNotEmpty() }
-                        ?.joinToString(", ")
-                        ?: o["subtitle"]?.jsonPrimitive?.contentOrNull?.substringBefore(" - ")?.let(::unescape).orEmpty()
-                val seconds = info?.get("duration")?.jsonPrimitive?.contentOrNull?.toIntOrNull() ?: 0
-                tracks += SpotifyPlaylist.Track(title, artists, seconds)
-            }
-            page++
-        }
-        return Read(name, tracks, mayHaveMore = false)
-    }
-
     /** Deezer: an open API, a hundred songs a page. */
     private suspend fun deezer(
         kind: String,
@@ -259,56 +206,4 @@ object PlaylistSources {
         }
         return Read(name, tracks, mayHaveMore = false)
     }
-
-    /** Gaana: the page describes its list for search engines, songs with artist and length. */
-    internal fun gaana(page: String): Read {
-        val block =
-            Regex("""<script[^>]*application/ld\+json[^>]*>(.*?)</script>""", RegexOption.DOT_MATCHES_ALL)
-                .findAll(page)
-                .map { it.groupValues[1] }
-                .firstOrNull { "MusicRecording" in it }
-                ?: throw IllegalStateException("no track list on the page")
-        val root = json.parseToJsonElement(block).jsonObject
-        val list = (root["track"] ?: root["tracks"])?.jsonArray.orEmpty()
-        val tracks =
-            list.mapNotNull { item ->
-                val o = item.jsonObject
-                val title = o["name"]?.jsonPrimitive?.contentOrNull?.let(::unescape) ?: return@mapNotNull null
-                val artist =
-                    when (val by = o["byArtist"]) {
-                        is JsonObject -> by["name"]?.jsonPrimitive?.contentOrNull
-                        is JsonArray -> by.mapNotNull { it.jsonObject["name"]?.jsonPrimitive?.contentOrNull }.joinToString(", ")
-                        else -> null
-                    }.orEmpty()
-                SpotifyPlaylist.Track(title, unescape(artist), isoSeconds(o["duration"]?.jsonPrimitive?.contentOrNull))
-            }
-        val total = root["numTracks"]?.jsonPrimitive?.let { runCatching { it.int }.getOrNull() } ?: tracks.size
-        return Read(
-            name = root["name"]?.jsonPrimitive?.contentOrNull?.let(::unescape) ?: "Gaana playlist",
-            tracks = tracks,
-            mayHaveMore = total > tracks.size,
-        )
-    }
-
-    private suspend fun gaana(
-        kind: String,
-        id: String,
-    ): Read = gaana(page("https://gaana.com/$kind/$id"))
-
-    /** "PT02M54S" → 174. */
-    internal fun isoSeconds(text: String?): Int {
-        val m = Regex("""PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?""").find(text ?: return 0) ?: return 0
-        val (h, min, s) = m.destructured
-        return (h.toIntOrNull() ?: 0) * 3600 + (min.toIntOrNull() ?: 0) * 60 + (s.toIntOrNull() ?: 0)
-    }
-
-    private fun unescape(text: String): String =
-        text
-            .replace("&quot;", "\"")
-            .replace("&#039;", "'")
-            .replace("&#39;", "'")
-            .replace("&amp;", "&")
-            .replace("&lt;", "<")
-            .replace("&gt;", ">")
-            .trim()
 }

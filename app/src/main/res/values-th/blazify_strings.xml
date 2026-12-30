@@ -104,10 +104,6 @@
     <string name="persistent_shuffle_desc">คงสถานะโหมดสุ่มไว้เมื่อเริ่มเพลงหรือเพลย์ลิสต์ใหม่</string>
     <string name="remember_shuffle_and_repeat">จดจำการตั้งค่าโหมดสุ่มและเล่นซ้ำ</string>
     <string name="remember_shuffle_and_repeat_desc">จดจำการตั้งค่าโหมดสุ่มและเล่นซ้ำเมื่อเปิดแอปอีกครั้ง</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">นำเข้าเพลย์ลิสต์ M3U</string>
-    <string name="import_csv">นำเข้าเพลย์ลิสต์ CSV</string>
-    <string name="playlist_add_local_to_synced_note">หมายเหตุ: ไม่รองรับการเพิ่มเพลงในเครื่องลงในเพลย์ลิสต์ที่ซิงค์หรือเพลย์ลิสต์ระยะไกล การใช้งานในรูปแบบอื่นทั้งหมดสามารถใช้งานได้</string>
     <string name="auto_download_on_like">ดาวน์โหลดอัตโนมัติเมื่อกดถูกใจ</string>
     <string name="auto_download_on_like_desc">ดาวน์โหลดเพลงโดยอัตโนมัติเมื่อคุณกดถูกใจ</string>
     <string name="swipe_sensitivity">ความไวในการปัดของมินิเพลเยอร์</string>
@@ -163,7 +159,6 @@
     <string name="cache_size_warning_title">เดี๋ยวก่อน!</string>
     <string name="cache_size_warning_message">คุณได้เลือกขีดจำกัดแคชที่น้อยกว่าที่แอปกำลังใช้อยู่ในขณะนี้ (%1$s) หากดำเนินการต่อ แอปอาจลบ %2$s บางส่วนที่ถูกแคชไว้เพื่อให้ตรงกับขีดจำกัดใหม่ ต้องการดำเนินการต่อหรือไม่?</string>
     <string name="cache_size_warning_confirm">ดำเนินการต่อ</string>
-    <string name="none">ไม่มี</string>
     <string name="album_art_for">ปกอัลบั้มของ %s</string>
     <string name="wrapped_total_albums_title">คุณฟังไปทั้งหมด</string>
     <string name="wrapped_total_albums_subtitle">อัลบั้มที่ไม่ซ้ำกัน!</string>
@@ -211,7 +206,6 @@
     <string name="import_error_title">ข้อผิดพลาดในการนำเข้า</string>
     <string name="error_title">ข้อผิดพลาด</string>
     <string name="error_eq_apply_failed">ไม่สามารถใช้โปรไฟล์อีควอไลเซอร์: %1$s</string>
-    <string name="progress_percent">ความคืบหน้า %s%%</string>
     <string name="open">เปิด</string>
     <string name="failed_to_create_image">ไม่สามารถสร้างรูปภาพ: %s</string>
     <string name="copied_title">คัดลอกชื่อเพลงแล้ว</string>
@@ -285,15 +279,6 @@
     <string name="delete_from_history">ออก</string>
     <string name="re_listen">ฟังอีกครั้ง</string>
     <string name="play_on_app">เล่นบน Blazify</string>
-    <string name="map_csv_columns">จับคู่คอลัมน์ CSV</string>
-    <string name="first_row_is_header">แถวแรกเป็นหัวตาราง</string>
-    <string name="artist_name_column">คอลัมน์ชื่อศิลปิน</string>
-    <string name="song_title_column">คอลัมน์ชื่อเพลง</string>
-    <string name="youtube_url_column">คอลัมน์ YouTube URL (ไม่บังคับ)</string>
-    <string name="continue_action">ดำเนินการต่อ</string>
-    <string name="importing_csv">กำลังนำเข้าไฟล์ CSV…</string>
-    <string name="recently_converted">แปลงล่าสุด</string>
-    <string name="column_label">คอลัมน์ %d</string>
     <string name="prevent_duplicate_tracks_in_queue">ป้องกันแทร็กซ้ำในคิว</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">เมื่อเพิ่มแทร็กที่มีอยู่ในคิวแล้ว ระบบจะย้ายแทร็กออกจากตำแหน่งเดิม แทนการเพิ่มซ้ำอีกครั้ง</string>
     <string name="ai_translation_literal_desc">แปลความหมายเป็นภาษาปลายทาง</string>
@@ -334,7 +319,6 @@
     <string name="failed_to_check_updates">ไม่สามารถตรวจสอบการอัปเดต: %s</string>
     <string name="found_in_settings_content">ดูได้ที่ การตั้งค่า &gt; เนื้อหา</string>
     <string name="plays">ครั้ง</string>
-    <string name="importing_playlist">กำลังนำเข้าเพลย์ลิสต์…</string>
     <string name="speed_dial">ปุ่มลัด</string>
     <string name="pin_to_speed_dial">ปักหมุดไว้ในปุ่มลัด</string>
     <string name="unpin_from_speed_dial">เอาหมุดออกจากปุ่มลัด</string>
@@ -775,17 +759,13 @@
     <string name="update_prompt_title">Blazify %s มาแล้ว</string>
     <string name="update_prompt_body">ฟีเจอร์ใหม่และการแก้ไขพร้อมแล้ว เพลงและคลังเพลงของคุณจะยังอยู่เหมือนเดิม</string>
     <string name="update_prompt_update">อัปเดต</string>
-    <string name="import_spotify_csv_tip">หากต้องการทั้งรายการ ให้ส่งออกเป็นไฟล์ CSV (Exportify ทำได้โดยใช้การเข้าสู่ระบบ Spotify ของคุณเอง) แล้วไปที่ การตั้งค่า › สำรองข้อมูลและกู้คืน › นำเข้าเพลย์ลิสต์ CSV</string>
-    <string name="import_playlist_any">วางลิงก์เพลย์ลิสต์จาก Spotify, Apple Music, YouTube Music, JioSaavn, Deezer หรือ Gaana</string>
+    <string name="import_playlist_any">วางลิงก์เพลย์ลิสต์จาก Spotify, Apple Music, YouTube Music หรือ Deezer</string>
     <string name="import_playlist_paste">วางลิงก์</string>
     <string name="import_playlist_how">ในแอปอื่น เปิดเพลย์ลิสต์ แตะ แชร์ แล้วแตะ คัดลอกลิงก์ เพลย์ลิสต์ต้องเป็นแบบสาธารณะ</string>
     <string name="import_playlist_found">ลิงก์จาก %1$s แตะ นำเข้า เพื่อย้ายมา</string>
     <string name="import_playlist_unknown">นี่ไม่ใช่ลิงก์เพลย์ลิสต์หรืออัลบั้มจากแอปเหล่านี้</string>
     <string name="import_playlist_checked">ตรวจแล้ว %1$d จาก %2$d</string>
     <string name="import_playlist_cut">%1$s แชร์เฉพาะ %2$d เพลงแรกของรายการนี้ เพลงหลังจากนั้นจึงไม่ได้ถูกนำเข้า</string>
-    <string name="import_playlist_other">แอปอื่นๆ</string>
-    <string name="import_playlist_other_where">ส่งออกเพลย์ลิสต์เป็นไฟล์ CSV จากแอปนั้น (หรือจากเว็บอย่าง TuneMyMusic) แล้วไปที่ การตั้งค่า › สำรองข้อมูลและกู้คืน › นำเข้าเพลย์ลิสต์ CSV</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music และอื่นๆ: ส่งออกเพลย์ลิสต์เป็นไฟล์ CSV แล้วเลือกที่นี่</string>
     <string name="search_offline">ค้นหาเพลงในโทรศัพท์เครื่องนี้…</string>
     <string name="search_offline_notice">ไม่มีการเชื่อมต่อ กำลังแสดงเพลงที่เล่นแบบออฟไลน์ได้: ที่ดาวน์โหลดแล้ว ที่แคชไว้ และที่อยู่ในอุปกรณ์นี้</string>
     <string name="offline_home_group">หน้าแรกเมื่อไม่มีการเชื่อมต่อ</string>
@@ -843,7 +823,7 @@
     <string name="whats_new_core_local_music_desc">ไฟล์เพลงในโทรศัพท์ของคุณใช้คลังเพลง คิว และเครื่องเล่นเดียวกัน</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">รูปลักษณ์และสไตล์</annotation> ปรับโฉมแอป</string>
     <string name="whats_new_import_title">ย้ายเพลย์ลิสต์มาจาก<annotation type="accent">แอปไหนก็ได้</annotation></string>
-    <string name="whats_new_import_desc">วางลิงก์จาก Spotify, Apple Music, YouTube Music, JioSaavn, Deezer หรือ Gaana แล้ว Blazify จะรู้ว่าเป็นแอปไหนและหาทุกเพลงให้</string>
+    <string name="whats_new_import_desc">วางลิงก์จาก Spotify, Apple Music, YouTube Music หรือ Deezer แล้ว Blazify จะรู้ว่าเป็นแอปไหนและหาทุกเพลงให้</string>
     <string name="together_paste">วาง</string>
     <string name="wrapped_msg_1_tease">หวังว่าคุณจะไม่ผิดหวังนะ...</string>
     <string name="wrapped_msg_1_reveal">**%d นาที** เพิ่งวอร์มอัปอยู่เหรอ?</string>

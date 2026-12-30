@@ -211,7 +211,6 @@
     <string name="backup_create_success">Архивирането е създадено успешно</string>
     <string name="restore_failed">Неуспешно възстановяване на резервно копие</string>
     <string name="dismiss">Отхвърли</string>
-    <string name="preview">Преглед</string>
     <string name="action_logout">Изход</string>
     <string name="pause">Пауза</string>
     <string name="theme_mode">Режим на темата</string>

@@ -176,7 +176,6 @@
     <string name="delete_playlist_confirm">Bạn có thực sự muốn xóa \"%s\" danh sách phát không?</string>
     <string name="enable_lrclib">Bật nhà cung cấp lời bài hát LrcLib</string>
     <string name="dismiss">Bỏ qua</string>
-    <string name="preview">Xem trước</string>
     <string name="action_logout">Đăng xuất</string>
     <string name="hide_explicit">Ẩn nội dung phản cảm</string>
     <string name="forgotten_favorites">Những mục yêu thích bị lãng quên</string>

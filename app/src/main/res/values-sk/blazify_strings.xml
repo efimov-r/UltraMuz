@@ -70,10 +70,6 @@
     <string name="app_language">Jazyk aplikácie</string>
     <string name="enable_similar_content">Povoliť podobný obsah</string>
     <string name="similar_content_desc">Automaticky pridávať ďalšie podobné skladby po dosiahnutí konca frontu</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Importovať zoznamy skladieb vo formáte „m3u“</string>
-    <string name="import_csv">Importovať zoznamy skladieb vo formáte „csv“</string>
-    <string name="playlist_add_local_to_synced_note">Poznámka: Pridávanie lokálnych skladieb do synchronizovaných/vzdialených zoznamov skladieb nie je podporované. Akákoľvek iná kombinácia je platná</string>
     <string name="auto_download_on_like">Automatické sťahovanie pri lajkovaní</string>
     <string name="auto_download_on_like_desc">Automaticky sťahujte skladby, keď sa vám páčia</string>
     <string name="swipe_sensitivity">Citlivosť potiahnutia prstom v mini prehrávači</string>
@@ -148,7 +144,6 @@
     <string name="cache_size_warning_title">Počkajte!</string>
     <string name="cache_size_warning_message">Zvolili ste limit veľ\'kosti vyrovnávacej pamäte, ktorý je menší než ten ktorý aplikácia momentálne používa (%1$s). Ak budete pokračovať, aplikácia môže odstrániť niektoré uložené %2$s, aby sa prispôsobila novému limitu. Chcete napriek tomu pokračovať?</string>
     <string name="cache_size_warning_confirm">Pokračovať</string>
-    <string name="none">Žiadne</string>
     <string name="album_art_for">Obal albumu pre %s</string>
     <string name="wrapped_total_albums_title">Vypočuli ste si</string>
     <string name="wrapped_total_albums_subtitle">jedinečné albumy</string>
@@ -385,7 +380,6 @@
     <string name="found_in_settings_content">Nájdete v Nastavenia &gt; Obsah</string>
     <string name="your_daily_discover">Váš denný objav</string>
     <string name="plays">prehratí</string>
-    <string name="progress_percent">Priebeh %s%%</string>
     <string name="open">Otvoriť</string>
     <string name="failed_to_create_image">Obrázok sa nepodarilo vytvoriť: %s</string>
     <string name="copied_title">Názov skopírovaný</string>
@@ -495,16 +489,6 @@
     <string name="recognition_notification_no_match">Nenašla sa zhoda</string>
     <string name="recognition_notification_failed">Rozpoznanie zlyhalo</string>
     <string name="listen_on_blazify">Počúvať v Blazify</string>
-    <string name="map_csv_columns">Priradiť stĺpce CSV</string>
-    <string name="first_row_is_header">Prvý riadok je hlavička</string>
-    <string name="artist_name_column">Stĺpec s interpretom</string>
-    <string name="song_title_column">Stĺpec s názvom skladby</string>
-    <string name="youtube_url_column">Stĺpec s URL YouTube (voliteľné)</string>
-    <string name="continue_action">Pokračovať</string>
-    <string name="importing_csv">Importuje sa CSV…</string>
-    <string name="importing_playlist">Importuje sa playlist…</string>
-    <string name="recently_converted">Nedávno prevedené</string>
-    <string name="column_label">Stĺpec %d</string>
     <string name="speed_dial">Rýchla voľba</string>
     <string name="pin_to_speed_dial">Pripnúť do rýchlej voľby</string>
     <string name="unpin_from_speed_dial">Odopnúť z rýchlej voľby</string>
@@ -775,17 +759,13 @@
     <string name="update_prompt_title">Blazify %s je tu</string>
     <string name="update_prompt_body">Nové funkcie a opravy sú pripravené. Vaša hudba a knižnica zostanú presne také, aké sú.</string>
     <string name="update_prompt_update">Aktualizovať</string>
-    <string name="import_spotify_csv_tip">Ak chcete celý zoznam, exportujte ho ako súbor CSV (Exportify to urobí s vaším vlastným prihlásením do Spotify) a potom použite Nastavenia › Zálohovanie a obnovenie › Importovať playlist CSV.</string>
-    <string name="import_playlist_any">Vložte odkaz na playlist zo Spotify, Apple Music, YouTube Music, JioSaavn, Deezer alebo Gaana.</string>
+    <string name="import_playlist_any">Vložte odkaz na playlist zo Spotify, Apple Music, YouTube Music alebo Deezer.</string>
     <string name="import_playlist_paste">Vložiť odkaz</string>
     <string name="import_playlist_how">V druhej aplikácii otvorte playlist, klepnite na Zdieľať a potom na Kopírovať odkaz. Musí byť verejný.</string>
     <string name="import_playlist_found">Odkaz z aplikácie %1$s. Klepnutím na Importovať ho prenesiete.</string>
     <string name="import_playlist_unknown">Toto nie je odkaz na playlist ani album zo žiadnej z týchto aplikácií.</string>
     <string name="import_playlist_checked">Skontrolované %1$d z %2$d</string>
     <string name="import_playlist_cut">%1$s zdieľa iba prvých %2$d skladieb tohto zoznamu, takže zvyšok sa neimportoval.</string>
-    <string name="import_playlist_other">Ďalšie aplikácie</string>
-    <string name="import_playlist_other_where">Exportujte playlist z tej aplikácie ako súbor CSV (alebo cez web ako TuneMyMusic) a potom použite Nastavenia › Zálohovanie a obnovenie › Importovať playlist CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music a ďalšie: exportujte playlist ako súbor CSV a vyberte ho tu</string>
     <string name="search_offline">Hľadať skladby v tomto telefóne…</string>
     <string name="search_offline_notice">Žiadne pripojenie. Zobrazujú sa skladby, ktoré hrajú offline: stiahnuté, vo vyrovnávacej pamäti a v tomto zariadení.</string>
     <string name="offline_home_group">Domov bez pripojenia</string>
@@ -841,7 +821,7 @@
     <string name="whats_new_core_local_music_desc">Hudobné súbory v telefóne zdieľajú tú istú knižnicu, front aj prehrávač.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Vzhľad a dojem</annotation> zmení štýl aplikácie</string>
     <string name="whats_new_import_title">Preneste playlisty z <annotation type="accent">akejkoľvek aplikácie</annotation></string>
-    <string name="whats_new_import_desc">Vložte odkaz zo Spotify, Apple Music, YouTube Music, JioSaavn, Deezer alebo Gaana. Blazify spozná aplikáciu a nájde každú skladbu.</string>
+    <string name="whats_new_import_desc">Vložte odkaz zo Spotify, Apple Music, YouTube Music alebo Deezer. Blazify spozná aplikáciu a nájde každú skladbu.</string>
     <string name="wrapped_msg_1_tease">Naozaj dúfam, že nebudete sklamaní...</string>
     <string name="wrapped_msg_1_reveal">To je **%d minút**. Len sa rozohrievate?</string>
     <string name="wrapped_msg_2_tease">Zatiaľ len skúmate terén?</string>

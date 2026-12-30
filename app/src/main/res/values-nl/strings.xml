@@ -211,7 +211,6 @@
     <string name="disable_screenshot">Schermafbeelding uitschakelen</string>
     <string name="disable_screenshot_desc">Als deze optie is ingeschakeld, zijn schermafbeeldingen en de weergave van de app in Recente bestanden uitgeschakeld.</string>
     <string name="hide_explicit">Expliciete inhoud verbergen</string>
-    <string name="preview">Voorbeeld</string>
     <string name="action_logout">Afmelden</string>
     <string name="pause">Pauzeren</string>
     <string name="theme_mode">Themamodus</string>

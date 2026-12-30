@@ -206,7 +206,6 @@
     <string name="backup_create_failed">காப்புப்பிரதியை உருவாக்க முடியவில்லை</string>
     <string name="restore_failed">காப்புப்பிரதியை மீட்டெடுப்பதில் தோல்வி</string>
     <string name="dismiss">தள்ளுபடி</string>
-    <string name="preview">முன்னோட்டம்</string>
     <string name="action_logout">வெளியேறு</string>
     <string name="about">பற்றி</string>
     <plurals name="n_selected">

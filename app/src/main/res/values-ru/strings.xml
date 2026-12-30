@@ -226,7 +226,6 @@
     <string name="backup_create_failed">Не удалось создать резервную копию</string>
     <string name="restore_failed">Не удалось восстановить резервную копию</string>
     <string name="dismiss">Закрыть</string>
-    <string name="preview">Предпросмотр</string>
     <string name="action_logout">Выйти</string>
     <string name="about">О приложении</string>
     <string name="pause">Пауза</string>

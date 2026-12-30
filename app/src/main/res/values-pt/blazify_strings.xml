@@ -62,10 +62,6 @@
     <string name="app_language">Idioma da app</string>
     <string name="enable_similar_content">Ativar conteúdo similar</string>
     <string name="similar_content_desc">Adicionar automaticamente mais músicas similares quando o final da fila for alcançado (sugestões)</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Importar uma lista \"m3u\"</string>
-    <string name="import_csv">Importar uma lista \"csv\"</string>
-    <string name="playlist_add_local_to_synced_note">Observação: Não há apoio para adicionar músicas locais em listas sincronizadas ou remotas. Qualquer outra combinação é válida</string>
     <string name="auto_download_on_like">Descarregar automaticamente ao curtir</string>
     <string name="auto_download_on_like_desc">Descarregar músicas automaticamente quando as curte</string>
     <string name="swipe_sensitivity">Sensibilidade do gesto de deslizar no reprodutor minimizado</string>
@@ -179,7 +175,6 @@
     <string name="cache_size_warning_title">Aguarde!</string>
     <string name="cache_size_warning_message">Escolheu um limite de tamanho de cache menor do que o que a aplicação está a utilizar atualmente (%1$s). Se continuar, a aplicação poderá remover alguns %2$s armazenados em cache para corresponder ao novo limite. Deseja continuar mesmo assim?</string>
     <string name="cache_size_warning_confirm">Continuar</string>
-    <string name="none">Nenhum</string>
     <string name="wrapped_playlist_saved">Listas de reprodução guardadas</string>
     <string name="equalizer_header">Equalizador</string>
     <string name="no_profiles">Sem perfis de equalização</string>
@@ -190,7 +185,6 @@
     <string name="error_file_read">Impossível ler o ficheiro</string>
     <string name="error_file_open">Falha ao abrir o ficheiro: %1$s</string>
     <string name="import_error_title">Erro de importação</string>
-    <string name="progress_percent">Progresso %s%%</string>
     <string name="open">Aberto</string>
     <string name="failed_to_create_image">Falha ao criar imagem: %s</string>
     <string name="copied_title">Título copiado</string>
@@ -494,16 +488,6 @@
     <string name="recognition_notification_no_match">Nenhuma correspondência</string>
     <string name="recognition_notification_failed">O reconhecimento falhou</string>
     <string name="listen_on_blazify">Ouvir no Blazify</string>
-    <string name="map_csv_columns">Mapear colunas do CSV</string>
-    <string name="first_row_is_header">A primeira linha é o cabeçalho</string>
-    <string name="artist_name_column">Coluna do nome do artista</string>
-    <string name="song_title_column">Coluna do título da música</string>
-    <string name="youtube_url_column">Coluna do URL do YouTube (opcional)</string>
-    <string name="continue_action">Continuar</string>
-    <string name="importing_csv">A importar CSV…</string>
-    <string name="importing_playlist">A importar a lista de reprodução…</string>
-    <string name="recently_converted">Convertidas recentemente</string>
-    <string name="column_label">Coluna %d</string>
     <string name="speed_dial">Marcação rápida</string>
     <string name="pin_to_speed_dial">Fixar na marcação rápida</string>
     <string name="unpin_from_speed_dial">Desafixar da marcação rápida</string>
@@ -782,17 +766,13 @@
     <string name="update_prompt_title">Chegou o Blazify %s</string>
     <string name="update_prompt_body">Há novas funcionalidades e correções prontas. A sua música e biblioteca ficam tal como estão.</string>
     <string name="update_prompt_update">Atualizar</string>
-    <string name="import_spotify_csv_tip">Para a lista inteira, exporte-a como ficheiro CSV (o Exportify faz isso com a sua própria sessão do Spotify) e depois use Definições › Cópia de segurança e restauro › Importar lista de reprodução CSV.</string>
-    <string name="import_playlist_any">Cole a ligação de uma lista do Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana.</string>
+    <string name="import_playlist_any">Cole a ligação de uma lista do Spotify, Apple Music, YouTube Music ou Deezer.</string>
     <string name="import_playlist_paste">Colar a ligação</string>
     <string name="import_playlist_how">Na outra app, abra a lista, toque em Partilhar e depois em Copiar ligação. Tem de ser pública.</string>
     <string name="import_playlist_found">Ligação de %1$s. Toque em Importar para a trazer.</string>
     <string name="import_playlist_unknown">Esta não é uma ligação de lista nem de álbum de nenhuma destas apps.</string>
     <string name="import_playlist_checked">%1$d de %2$d verificadas</string>
     <string name="import_playlist_cut">%1$s só partilha as primeiras %2$d músicas desta lista, por isso o resto não foi importado.</string>
-    <string name="import_playlist_other">Outras apps</string>
-    <string name="import_playlist_other_where">Exporte a lista como ficheiro CSV nessa app (ou num site como o TuneMyMusic) e depois use Definições › Cópia de segurança e restauro › Importar lista de reprodução CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music e outras: exporte a lista como ficheiro CSV e escolha-a aqui</string>
     <string name="search_offline">Pesquisar músicas neste telemóvel…</string>
     <string name="search_offline_notice">Sem ligação. A mostrar músicas que tocam offline: transferidas, em cache e neste dispositivo.</string>
     <string name="offline_home_group">Início sem ligação</string>
@@ -850,7 +830,7 @@
     <string name="whats_new_core_local_music_desc">Os ficheiros de música do telemóvel partilham a mesma biblioteca, fila e leitor.</string>
     <string name="whats_new_core_look_and_feel_title">O <annotation type="accent">Aspeto e estilo</annotation> muda o visual da app</string>
     <string name="whats_new_import_title">Traga listas de <annotation type="accent">qualquer app</annotation></string>
-    <string name="whats_new_import_desc">Cole uma ligação do Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana. O Blazify reconhece a app e encontra cada música.</string>
+    <string name="whats_new_import_desc">Cole uma ligação do Spotify, Apple Music, YouTube Music ou Deezer. O Blazify reconhece a app e encontra cada música.</string>
     <string name="together_paste">Colar</string>
     <string name="wrapped_msg_1_tease">Espero mesmo que não fiques desiludido...</string>
     <string name="wrapped_msg_1_reveal">São **%d minutos**. Ainda a aquecer?</string>

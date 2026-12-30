@@ -66,7 +66,6 @@
     <string name="app_language">Langue de l\'application</string>
     <string name="enable_similar_content">Activer le contenu similaire</string>
     <string name="similar_content_desc">Ajoute automatiquement d\'autres titres similaires lorsque la file d\'attente est terminée</string>
-    <string name="percentage_format">%d%%</string>
     <string name="clear_song_cache_dialog">Êtes-vous sûr de vouloir effacer tous les titres en cache ?</string>
     <string name="clear_downloads_dialog">Êtes-vous sûr·e de vouloir supprimer tous les téléchargements ?</string>
     <string name="not_logged_in_youtube">Non connecté à YouTube</string>
@@ -81,9 +80,6 @@
     <string name="cancel">Annuler</string>
     <string name="auto_download_on_like">Téléchargement automatique dès qu\'on clique sur « J\'aime »</string>
     <string name="auto_download_on_like_desc">Téléchargez automatiquement les titres quand vous les aimez</string>
-    <string name="playlist_add_local_to_synced_note">REMARQUE : L’ajout de titres locaux à des playlists synchronisées ou distantes n’est pas pris en charge. Toute autre combinaison est valide</string>
-    <string name="import_online">Importer une playlist M3U</string>
-    <string name="import_csv">Importer une playlist CSV</string>
     <string name="yt_sync">Synchronisation automatique avec le compte</string>
     <string name="more_content">Plus de contenu</string>
     <string name="swipe_sensitivity">Sensibilité du balayage du mini-lecteur</string>
@@ -144,7 +140,6 @@
     <string name="delete_playlist_desc">Supprimer définitivement cette playlist</string>
     <string name="sync_playlist_desc">Synchroniser cette playlist avec YouTube Music</string>
     <string name="enable_better_lyrics">Activer Better Lyrics</string>
-    <string name="none">Aucun</string>
     <string name="shuffle_playlist_first">Commencez par mettre la playlist ou l\'album en lecture aléatoire</string>
     <string name="shuffle_playlist_first_desc">Lors de la lecture aléatoire, écoutez tous les titres de la playlist ou de l\'album en cours avant de passer à un contenu similaire</string>
     <string name="show_wrapped_card">Montrer le résumé</string>
@@ -180,7 +175,6 @@
     <string name="wrapped_playlist_title">Votre %s en résumé</string>
     <string name="wrapped_create_playlist">Créer une playlist</string>
     <string name="wrapped_playlist_saved">Playlist enregistrée</string>
-    <string name="progress_percent">Progression %s%%</string>
     <string name="open">Ouvrir</string>
     <string name="failed_to_create_image">Échec de la création de l\'image : %s</string>
     <string name="copied_title">Titre copié</string>
@@ -278,25 +272,16 @@
     <string name="ai_error_translation_failed">Échec de la traduction</string>
     <string name="play_all">Tout lire</string>
     <string name="recognize_music">Reconnaître la musique</string>
-    <string name="youtube_url_column">Colonne « URL YouTube » (facultatif)</string>
     <string name="re_listen">Réécouter</string>
     <string name="clear_recognition_history_confirm">Êtes-vous sûr de vouloir effacer tout l\'historique de reconnaissance ?</string>
     <string name="delete_from_history">Supprimer de l\'historique</string>
-    <string name="artist_name_column">Colonne « Nom de l\'artiste »</string>
     <string name="clear_recognition_history">Effacer l\'historique de reconnaissance</string>
-    <string name="map_csv_columns">Colonnes CSV de la carte</string>
-    <string name="column_label">Colonne %d</string>
     <string name="recognition_error">Erreur de reconnaissance</string>
-    <string name="first_row_is_header">La première ligne est l\'en-tête</string>
     <string name="try_again">Réessayer</string>
     <string name="tap_to_recognize">Appuyez pour reconnaître</string>
     <string name="recognition_history">Historique de reconnaissance</string>
-    <string name="song_title_column">Colonne « Titre de la chanson »</string>
-    <string name="recently_converted">Récemment converti</string>
-    <string name="importing_csv">Importation du fichier CSV…</string>
     <string name="play_on_app">Jouer sur Blazify</string>
     <string name="listening">Écoute…</string>
-    <string name="continue_action">Continuer</string>
     <string name="hide_youtube_shorts">Masquer YouTube Shorts</string>
     <string name="prevent_duplicate_tracks_in_queue">Empêcher les doublons dans la file d\'attente</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Lorsqu\'un titre déjà présent dans la file d\'attente est ajouté, il sera déplacé de sa position précédente plutôt que d\'être ajouté à nouveau</string>
@@ -359,7 +344,6 @@
     <string name="logout_dialog_message">Souhaitez-vous conserver vos playlists et les données de votre bibliothèque ? Les titres téléchargés seront toujours conservés</string>
     <string name="logout_keep">Conserver</string>
     <string name="logout_clear">Effacer</string>
-    <string name="importing_playlist">Importation de la playlist…</string>
     <string name="filter_profiles">Profils</string>
     <string name="upload_songs">Télécharger des titres</string>
     <string name="uploading">Envoi en cours…</string>
@@ -780,17 +764,13 @@
     <string name="artist_you_and">Vous et %1$s</string>
     <string name="star_prompt_title_short">Vous aimez Blazify ?</string>
     <string name="star_prompt_body_short">Une étoile sur GitHub aide d’autres personnes à le trouver. Gratuit et sans pub.</string>
-    <string name="import_spotify_csv_tip">Pour la liste entière, exportez-la en fichier CSV (Exportify le fait avec votre propre connexion Spotify), puis utilisez Paramètres › Sauvegarde et restauration › Importer une playlist CSV.</string>
-    <string name="import_playlist_any">Collez le lien d\'une playlist Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana.</string>
+    <string name="import_playlist_any">Collez le lien d\'une playlist Spotify, Apple Music, YouTube Music ou Deezer.</string>
     <string name="import_playlist_paste">Collez le lien</string>
     <string name="import_playlist_how">Dans l\'autre app, ouvrez la playlist, appuyez sur Partager, puis sur Copier le lien. Elle doit être publique.</string>
     <string name="import_playlist_found">Lien %1$s. Appuyez sur Importer pour la récupérer.</string>
     <string name="import_playlist_unknown">Ce n\'est pas un lien de playlist ou d\'album d\'une de ces apps.</string>
     <string name="import_playlist_checked">%1$d sur %2$d vérifiés</string>
     <string name="import_playlist_cut">%1$s ne partage que les %2$d premiers titres de cette liste ; tout ce qui vient après n\'a donc pas été importé.</string>
-    <string name="import_playlist_other">Autres applications</string>
-    <string name="import_playlist_other_where">Exportez la playlist au format CSV depuis cette application (ou un site comme TuneMyMusic), puis sélectionnez Paramètres › Sauvegarde et restauration › Importer une playlist CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music et autres : exportez la playlist au format CSV et sélectionnez-la ici</string>
     <string name="festival_greeting_halloween">Joyeux Halloween !</string>
     <string name="star_prompt_already">Déjà ajouté aux favoris</string>
     <string name="update_prompt_title">Blazify %s est arrivé</string>
@@ -909,7 +889,7 @@
     <string name="whats_new_android_auto_title">C\'est mieux en <annotation type="accent">voiture</annotation></string>
     <string name="whats_new_android_auto_desc">Android Auto s\'ouvre sur la page « Pour vous », affiche vos chansons, albums et artistes sous forme de pochettes et se charge en une seule fois. Sur certains téléphones, il ne reste plus bloqué en chargement.</string>
     <string name="whats_new_import_title">Vos playlists depuis <annotation type="accent">n\'importe quelle app</annotation></string>
-    <string name="whats_new_import_desc">Collez un lien Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana. Blazify reconnaît l\'app et retrouve chaque titre.</string>
+    <string name="whats_new_import_desc">Collez un lien Spotify, Apple Music, YouTube Music ou Deezer. Blazify reconnaît l\'app et retrouve chaque titre.</string>
     <string name="whats_new_wrapped_button_title">La <annotation type="accent">Rétrospective</annotation> en un geste</string>
     <string name="whats_new_wrapped_button_desc">Le bouton Rétrospective de la carte d\'accueil ouvre votre année, et fermer la carte Rétrospective demande désormais confirmation.</string>
     <string name="whats_new_report_language_title">Signaler un problème <annotation type="accent">dans votre langue</annotation></string>

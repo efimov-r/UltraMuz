@@ -58,7 +58,6 @@
     <string name="app_language">Γλώσσα εφαρμογής</string>
     <string name="enable_similar_content">Ενεργοποίηση Παρόμοιου Περιεχομένου</string>
     <string name="similar_content_desc">Αυτόματη προσθήκη περισσότερων παρόμοιων τραγουδιών όταν φτάσει στο τέλος της ουράς</string>
-    <string name="percentage_format">%d%%</string>
     <string name="clear_song_cache_dialog">Είστε σίγουροι ότι θέλετε να διαγράψετε όλα τα τραγούδια που είναι στην κρυφή μνήμη;</string>
     <string name="clear_downloads_dialog">Είστε σίγουροι ότι θέλετε να διαγράψετε όλες τις λήψεις;</string>
     <string name="not_logged_in_youtube">Δεν έχετε συνδεθεί στο YouTube</string>
@@ -80,9 +79,6 @@
     <string name="cancel">Ακύρωση</string>
     <string name="auto_download_on_like">Αυτόματη λήψη όταν κάνω like</string>
     <string name="auto_download_on_like_desc">Αυτόματη λήψη τραγουδιών όταν έχω πατήσει like</string>
-    <string name="import_online">Εισαγωγή λιστών αναπαραγωγής \"m3u\"</string>
-    <string name="import_csv">Εισαγωγή λιστών αναπαραγωγής \"csv\"</string>
-    <string name="playlist_add_local_to_synced_note">Σημείωση: Η προσθήκη τοπικών τραγουδιών σε συγχρονισμένες/απομακρυσμένες λίστες αναπαραγωγής δεν υποστηρίζεται. Οποιοσδήποτε άλλος συνδυασμός είναι έγκυρος</string>
     <string name="swipe_sensitivity">Ευαισθησία ολίσθησης mini player</string>
     <string name="sensitivity_percentage">%1$d%%</string>
     <string name="clear_image_cache_dialog">Είστε βέβαιοι ότι θέλετε να διαγράψετε όλες τις εικόνες που έχουν αποθηκευτεί στην προσωρινή μνήμη;</string>
@@ -196,7 +192,6 @@
     <string name="import_error_title">Σφάλμα Εισαγωγής</string>
     <string name="error_title">Σφάλμα</string>
     <string name="error_eq_apply_failed">Αποτυχία εφαρμογής προφίλ ισοσταθμιστή: %1$s</string>
-    <string name="progress_percent">Πρόοδος %s%%</string>
     <string name="open">Άνοιγμα</string>
     <string name="error_playback_failed">Η αναπαραγωγή απέτυχε</string>
     <string name="previous">Προηγούμενο</string>
@@ -207,7 +202,6 @@
     <string name="play_next_desc">Προσθήκη στην κορυφή της σειράς αναπαραγωγής</string>
     <string name="add_to_queue_desc">Προσθήκη στο τέλος της σειράς αναπαραγωγής</string>
     <string name="mini_player">Μίνι πρόγραμμα αναπαραγωγής</string>
-    <string name="none">Κανένα</string>
     <string name="album_art_for">Εξώφυλλο άλμπουμ για %s</string>
     <string name="wrapped_top_song_album_art_content_description">Εξώφυλλο άλμπουμ</string>
     <string name="wrapped_top_artist_image_content_description">Εικόνα κορυφαίου καλλιτέχνη</string>
@@ -492,16 +486,6 @@
     <string name="recognition_notification_no_match">Δεν βρέθηκε αντιστοιχία</string>
     <string name="recognition_notification_failed">Η αναγνώριση απέτυχε</string>
     <string name="listen_on_blazify">Ακρόαση στο Blazify</string>
-    <string name="map_csv_columns">Αντιστοίχιση στηλών CSV</string>
-    <string name="first_row_is_header">Η πρώτη γραμμή είναι κεφαλίδα</string>
-    <string name="artist_name_column">Στήλη ονόματος καλλιτέχνη</string>
-    <string name="song_title_column">Στήλη τίτλου τραγουδιού</string>
-    <string name="youtube_url_column">Στήλη URL YouTube (προαιρετικά)</string>
-    <string name="continue_action">Συνέχεια</string>
-    <string name="importing_csv">Εισαγωγή CSV…</string>
-    <string name="importing_playlist">Εισαγωγή λίστας αναπαραγωγής…</string>
-    <string name="recently_converted">Πρόσφατα μετατραπέντα</string>
-    <string name="column_label">Στήλη %d</string>
     <string name="speed_dial">Γρήγορη πρόσβαση</string>
     <string name="pin_to_speed_dial">Καρφίτσωμα στη γρήγορη πρόσβαση</string>
     <string name="unpin_from_speed_dial">Ξεκαρφίτσωμα από τη γρήγορη πρόσβαση</string>
@@ -780,17 +764,13 @@
     <string name="update_prompt_title">Το Blazify %s είναι εδώ</string>
     <string name="update_prompt_body">Νέες λειτουργίες και διορθώσεις είναι έτοιμες. Η μουσική και η βιβλιοθήκη σας μένουν ακριβώς όπως είναι.</string>
     <string name="update_prompt_update">Ενημέρωση</string>
-    <string name="import_spotify_csv_tip">Για ολόκληρη τη λίστα, εξαγάγετέ την ως αρχείο CSV (το Exportify το κάνει με τη δική σας σύνδεση Spotify) και μετά χρησιμοποιήστε Ρυθμίσεις › Αντίγραφα ασφ. και επαναφορά › Εισαγωγή λίστας CSV.</string>
-    <string name="import_playlist_any">Επικολλήστε σύνδεσμο λίστας από Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ή Gaana.</string>
+    <string name="import_playlist_any">Επικολλήστε σύνδεσμο λίστας από Spotify, Apple Music, YouTube Music ή Deezer.</string>
     <string name="import_playlist_paste">Επικόλληση συνδέσμου</string>
     <string name="import_playlist_how">Στην άλλη εφαρμογή, ανοίξτε τη λίστα, πατήστε Κοινοποίηση και μετά Αντιγραφή συνδέσμου. Πρέπει να είναι δημόσια.</string>
     <string name="import_playlist_found">Σύνδεσμος από %1$s. Πατήστε Εισαγωγή για να τη φέρετε εδώ.</string>
     <string name="import_playlist_unknown">Αυτός δεν είναι σύνδεσμος λίστας ή άλμπουμ από κάποια από αυτές τις εφαρμογές.</string>
     <string name="import_playlist_checked">Ελέγχθηκαν %1$d από %2$d</string>
     <string name="import_playlist_cut">Το %1$s μοιράζεται μόνο τα πρώτα %2$d τραγούδια αυτής της λίστας, οπότε όσα ακολουθούν δεν εισήχθησαν.</string>
-    <string name="import_playlist_other">Άλλες εφαρμογές</string>
-    <string name="import_playlist_other_where">Εξαγάγετε τη λίστα ως αρχείο CSV από εκείνη την εφαρμογή (ή από έναν ιστότοπο όπως το TuneMyMusic) και μετά χρησιμοποιήστε Ρυθμίσεις › Αντίγραφα ασφ. και επαναφορά › Εισαγωγή λίστας CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music και άλλες: εξαγάγετε τη λίστα ως αρχείο CSV και επιλέξτε την εδώ</string>
     <string name="search_offline">Αναζήτηση τραγουδιών σε αυτό το τηλέφωνο…</string>
     <string name="search_offline_notice">Δεν υπάρχει σύνδεση. Εμφανίζονται τραγούδια που παίζουν εκτός σύνδεσης: ληφθέντα, στην κρυφή μνήμη και σε αυτή τη συσκευή.</string>
     <string name="offline_home_group">Αρχική χωρίς σύνδεση</string>
@@ -848,7 +828,7 @@
     <string name="whats_new_core_local_music_desc">Τα αρχεία μουσικής στο τηλέφωνό σας μοιράζονται την ίδια βιβλιοθήκη, ουρά και αναπαραγωγέα.</string>
     <string name="whats_new_core_look_and_feel_title">Το <annotation type="accent">Εμφάνιση &amp; Αίσθηση</annotation> αλλάζει το στυλ της εφαρμογής</string>
     <string name="whats_new_import_title">Φέρτε λίστες από <annotation type="accent">οποιαδήποτε εφαρμογή</annotation></string>
-    <string name="whats_new_import_desc">Επικολλήστε σύνδεσμο από Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ή Gaana. Το Blazify αναγνωρίζει την εφαρμογή και βρίσκει κάθε τραγούδι.</string>
+    <string name="whats_new_import_desc">Επικολλήστε σύνδεσμο από Spotify, Apple Music, YouTube Music ή Deezer. Το Blazify αναγνωρίζει την εφαρμογή και βρίσκει κάθε τραγούδι.</string>
     <string name="together_paste">Επικόλληση</string>
     <string name="wrapped_msg_1_tease">Ελπίζουμε πραγματικά να μην απογοητευτείτε...</string>
     <string name="wrapped_msg_1_reveal">Αυτά είναι **%d λεπτά**. Απλώς ζεσταίνεστε;</string>

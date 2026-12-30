@@ -38,7 +38,6 @@
     <string name="app_language">Ngôn ngữ ứng dụng</string>
     <string name="enable_similar_content">Bật hiển thị nội dung tương tự</string>
     <string name="similar_content_desc">Tự động thêm các bài hát tương tự khi phát hết danh sách hàng chờ</string>
-    <string name="percentage_format">%d%%</string>
     <string name="clear_song_cache_dialog">Bạn có muốn xóa tất cả bộ nhớ đệm (cache) liên quan đến nhạc?</string>
     <string name="clear_downloads_dialog">Bạn có muốn xóa tất cả bài hát đã tải xuống?</string>
     <string name="not_logged_in_youtube">Chưa đăng nhập vào YouTube</string>
@@ -59,8 +58,6 @@
     <string name="dislikes">Không thích</string>
     <string name="show_top_playlist">Hiện danh sách phát hàng đầu</string>
     <string name="show_cached_playlist">Hiện danh sách phát có trong bộ nhớ đệm</string>
-    <string name="import_csv">Nhập danh sách phát từ tệp CSV</string>
-    <string name="import_online">Nhập danh sách phát từ tệp M3U</string>
     <string name="charts">Biểu đồ</string>
     <string name="album_cover_desc">Ảnh bìa Album</string>
     <string name="top_music_videos">Top MV</string>
@@ -81,7 +78,6 @@
     <string name="cached_playlist">Đã lưu vào bộ đệm</string>
     <string name="yt_sync">Tự động đồng bộ tài khoản</string>
     <string name="more_content">Nội dung khác</string>
-    <string name="playlist_add_local_to_synced_note">LƯU Ý: Không hỗ trợ thêm bài hát cục bộ vào danh sách phát đã đồng bộ hoặc danh sách phát từ xa. Mọi sự kết hợp khác đều hợp lệ</string>
     <string name="auto_download_on_like">Tự động tải xuống khi thích</string>
     <string name="auto_download_on_like_desc">Tự động tải xuống các bài hát khi bạn thích chúng</string>
     <string name="swipe_sensitivity">Độ nhạy vuốt của trình phát mini</string>
@@ -187,7 +183,6 @@
     <string name="hide_video_songs">Ẩn bài hát video</string>
     <string name="details_desc">Xem thông tin chi tiết của bài hát</string>
     <string name="edit_desc">Sửa tên bài hát hoặc nghệ sĩ</string>
-    <string name="none">Không có</string>
     <string name="wavy">Lượn sóng</string>
     <string name="play_next_desc">Thêm vào đầu danh sách phát trong hàng đợi</string>
     <string name="add_to_queue_desc">Thêm vào cuối hàng chờ</string>
@@ -323,7 +318,6 @@
     <string name="ai_provider_openai_help">Truy cập https://platform.openai.com/api-keys</string>
     <string name="ai_provider_claude_help">Truy cập https://console.anthropic.com/settings/keys</string>
     <string name="ai_provider_gemini_help">Truy cập https://aistudio.google.com/apikey</string>
-    <string name="progress_percent">Tiến trình %s%%</string>
     <string name="error_playing">Không thể phát bài hát</string>
     <string name="ai_api_key">Khoá API</string>
     <string name="ai_provider_perplexity_help">Truy cập https://perplexity.ai/settings/api</string>
@@ -366,16 +360,6 @@
     <string name="recognition_notification_no_match">Không tìm thấy kết quả phù hợp</string>
     <string name="recognition_notification_failed">Không nhận dạng được</string>
     <string name="listen_on_blazify">Nghe trên Blazify</string>
-    <string name="map_csv_columns">Ánh xạ các cột CSV</string>
-    <string name="first_row_is_header">Dòng đầu tiên là tiêu đề</string>
-    <string name="artist_name_column">Cột Tên nghệ sĩ</string>
-    <string name="song_title_column">Cột tên bài hát</string>
-    <string name="youtube_url_column">Cột URL YouTube (tùy chọn)</string>
-    <string name="continue_action">Tiếp tục</string>
-    <string name="importing_csv">Nhập từ CSV…</string>
-    <string name="importing_playlist">Đang nhập Danh sách phát…</string>
-    <string name="recently_converted">Mới chuyển đổi</string>
-    <string name="column_label">Cột %d</string>
     <string name="pin_to_speed_dial">Ghim vào kệ Phát nhanh</string>
     <string name="unpin_from_speed_dial">Bỏ ghim khỏi kệ Phát nhanh</string>
     <string name="randomize_home_order">Xáo trộn thứ tự trên màn hình chính</string>
@@ -770,17 +754,13 @@
     <string name="artist_you_and">Bạn và %1$s</string>
     <string name="star_prompt_title_short">Bạn thích Blazify chứ?</string>
     <string name="star_prompt_body_short">Một ngôi sao trên GitHub giúp người khác tìm thấy nó. Miễn phí, không quảng cáo.</string>
-    <string name="import_spotify_csv_tip">Để có cả danh sách, hãy xuất nó thành tệp CSV (Exportify làm việc này bằng đăng nhập Spotify của bạn), rồi dùng Cài đặt › Sao lưu và khôi phục › Nhập danh sách phát CSV.</string>
-    <string name="import_playlist_any">Dán liên kết danh sách phát từ Spotify, Apple Music, YouTube Music, JioSaavn, Deezer hoặc Gaana.</string>
+    <string name="import_playlist_any">Dán liên kết danh sách phát từ Spotify, Apple Music, YouTube Music hoặc Deezer.</string>
     <string name="import_playlist_paste">Dán liên kết</string>
     <string name="import_playlist_how">Trong ứng dụng kia, mở danh sách phát, chạm Chia sẻ rồi Sao chép liên kết. Danh sách phải ở chế độ công khai.</string>
     <string name="import_playlist_found">Liên kết từ %1$s. Chạm Nhập để chuyển sang.</string>
     <string name="import_playlist_unknown">Đây không phải liên kết danh sách phát hay album của ứng dụng nào trong số này.</string>
     <string name="import_playlist_checked">Đã kiểm tra %1$d/%2$d</string>
     <string name="import_playlist_cut">%1$s chỉ chia sẻ %2$d bài hát đầu tiên của danh sách này, nên các bài sau đó không được nhập.</string>
-    <string name="import_playlist_other">Ứng dụng khác</string>
-    <string name="import_playlist_other_where">Xuất danh sách phát thành tệp CSV từ ứng dụng đó (hoặc qua trang như TuneMyMusic), rồi dùng Cài đặt › Sao lưu và khôi phục › Nhập danh sách phát CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music và các ứng dụng khác: xuất danh sách phát thành tệp CSV và chọn ở đây</string>
     <string name="festival_greeting_halloween">Chúc mừng Halloween</string>
     <string name="star_prompt_already">Đã gắn sao rồi</string>
     <string name="update_prompt_title">Blazify %s đã có mặt</string>
@@ -843,7 +823,7 @@
     <string name="whats_new_core_local_music_desc">Tệp nhạc trên điện thoại dùng chung thư viện, hàng đợi và trình phát.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Giao diện</annotation> thay đổi phong cách ứng dụng</string>
     <string name="whats_new_import_title">Mang danh sách phát từ <annotation type="accent">mọi ứng dụng</annotation></string>
-    <string name="whats_new_import_desc">Dán liên kết từ Spotify, Apple Music, YouTube Music, JioSaavn, Deezer hoặc Gaana. Blazify nhận ra ứng dụng và tìm từng bài hát.</string>
+    <string name="whats_new_import_desc">Dán liên kết từ Spotify, Apple Music, YouTube Music hoặc Deezer. Blazify nhận ra ứng dụng và tìm từng bài hát.</string>
     <string name="together_paste">Dán</string>
     <string name="wrapped_msg_1_tease">Hy vọng bạn sẽ không thất vọng...</string>
     <string name="wrapped_msg_1_reveal">Mới **%d phút** thôi. Đang khởi động à?</string>

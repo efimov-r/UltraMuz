@@ -211,7 +211,6 @@
     <string name="backup_create_failed">No se ha podido crear la copia de seguridad</string>
     <string name="restore_failed">Error al restaurar la copia de seguridad</string>
     <string name="dismiss">Descartar</string>
-    <string name="preview">Vista previa</string>
     <string name="action_logout">Finalizar sesión</string>
     <string name="about">Acerca de</string>
     <string name="listen_history">Historial de reproducciones</string>

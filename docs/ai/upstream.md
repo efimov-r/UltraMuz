@@ -81,9 +81,9 @@ InnerTune → Metrolist → Blazify. Сказано в `NOTICE` и README.
 
 | Issue | О чём |
 |---|---|
-| #85 | импорт CSV завершается, а плейлист пуст |
+| #85 | импорт CSV завершается, а плейлист пуст; у нас импорт из файлов удалён |
 | #84 | импортированный плейлист: после удаления песни пропадают обложка и кнопка правки |
-| #83 | импорт CSV: предпросмотр перевёрнут, трудно сопоставить столбцы |
+| #83 | импорт CSV: предпросмотр перевёрнут, трудно сопоставить столбцы; у нас удалён |
 | #81, 80, 79 | Android Auto: обложки без сети, «Source error» без сети, размытые значки в «More» |
 | #78, 49, 25 | загрузка плейлистов и альбомов, загрузки в хранилище телефона |
 | #74 | медленная сеть, просьба о proxy для сервера |
@@ -361,5 +361,13 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - В `LocalPlaylistScreen.kt` не возвращать `SwipeToDismissBox`, `deleteFromPlaylist()` и `syncUtils`: `SongListItem` у нас лежит прямо в `Box` с `animateItem()`, без отдельной `content`. `SwipeToDismissBox` в `Queue.kt` — это свайпы в очереди, правки автора там брать.
 - Не возвращать `SwipeToRemoveSongKey` в `PreferenceKeys.kt`, пункт в `AppearanceSettings.kt`, `getSetVideoId()` в `DatabaseDao.kt` и строки `swipe_song_to_remove*`. `getSetVideoId()` вернуть, если автор начал использовать его в другом месте.
 - После слияния искать `SwipeToRemove` и `swipe_song_to_remove` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
+Импорт из CSV и M3U, JioSaavn и Gaana удалены 2026-12-30 ([decisions.md](decisions.md)):
+
+- `AddToPlaylistDialogOnline.kt`, `CsvColumnMappingDialog.kt`, `LoadingScreen.kt`, `import_logo_jiosaavn.webp` и `import_logo_gaana.webp` оставить удалёнными. Новый вызов `AddToPlaylistDialogOnline` у автора заменить на `AddToPlaylistDialog`, образец — `YouTubeSelectionSongMenu.kt`.
+- В `BackupRestoreViewModel.kt` не возвращать `CsvImportState`, `ConvertedSongLog`, `previewCsvFile()`, `importPlaylistFromCsv()` и `loadM3UOnline()`, в `PlaylistImportDialog.kt` — `onCsv` и `OtherAppsRow()`, в `PlaylistSources.kt` — `JIOSAAVN`, `GAANA`, `saavn()`, `gaana()`, `isoSeconds()` и `unescape()`. Остальные правки автора в импорте по ссылке брать.
+- В `ImportDemo.kt` у нас четыре логотипа, в `import_playlist_any` и `whats_new_import_desc` четыре сервиса: при конфликте оставить наше.
+- Не возвращать строки `import_online`, `import_csv`, `import_spotify_csv_tip`, `import_playlist_other*`, `map_csv_columns`, `importing_csv` и другие про столбцы CSV. Экспорт (`export_as_csv`, `PlaylistExporter.kt`) остаётся, его правки брать.
+- После слияния искать `saavn`, `gaana`, `CsvImport`, `loadM3U` и `AddToPlaylistDialogOnline` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

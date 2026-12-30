@@ -182,7 +182,6 @@
     <string name="backup_create_failed">Non se puido crear a copia de seguridade</string>
     <string name="restore_failed">Non se puido restaurar a copia de seguridade</string>
     <string name="dismiss">Descartar</string>
-    <string name="preview">Vista previa</string>
     <string name="about">Sobre</string>
     <plurals name="n_selected">
         <item quantity="one">%d seleccionado</item>

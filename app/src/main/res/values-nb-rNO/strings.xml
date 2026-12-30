@@ -211,7 +211,6 @@
     <string name="restore_failed">Kunne ikke utføre gjenoppretting</string>
     <string name="action_restore">Gjenopprett</string>
     <string name="action_logout">Logg ut</string>
-    <string name="preview">Forhåndsvisning</string>
     <string name="about">Om</string>
     <string name="pause">Pause</string>
     <string name="theme_mode">Temamodus</string>

@@ -203,7 +203,6 @@
     <string name="backup_create_failed">Αδυναμία δημιουργίας αντιγράφων ασφαλείας</string>
     <string name="restore_failed">Αποτυχία επαναφοράς αντιγράφου ασφαλείας</string>
     <string name="dismiss">Απόρριψη</string>
-    <string name="preview">Προεπισκόπηση</string>
     <string name="action_logout">Αποσύνδεση</string>
     <string name="about">Σχετικά</string>
     <string name="auto_load_more_desc">Αυτόματη προσθήκη περισσότερων τραγουδιών όταν το τέλος της ουράς επιτυγχάνεται, αν είναι δυνατόν</string>

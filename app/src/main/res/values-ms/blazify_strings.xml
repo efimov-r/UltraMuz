@@ -174,9 +174,6 @@
     <string name="persistent_shuffle_desc">Kekalkan kocok aktif apabila memulakan lagu atau senarai main baharu</string>
     <string name="remember_shuffle_and_repeat">Ingat kocok dan ulang</string>
     <string name="remember_shuffle_and_repeat_desc">Ingat tetapan kocok dan ulang apabila aplikasi dimulakan semula</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Import senarai main M3U</string>
-    <string name="import_csv">Import senarai main CSV</string>
     <string name="import_spotify">Import daripada Spotify</string>
     <string name="repeat_times">Mainkan ini beberapa kali</string>
     <string name="repeat_times_hint">Ulang lagu beberapa kali yang ditetapkan, kemudian teruskan</string>
@@ -190,7 +187,6 @@
     <string name="import_spotify_missing">Tidak ditemui: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify hanya berkongsi 100 lagu pertama dalam senarai main, jadi lagu selepas itu tidak diimport.</string>
     <string name="import_spotify_failed">Tidak dapat membaca senarai main itu. Semak pautan, dan pastikan senarai main itu awam.</string>
-    <string name="playlist_add_local_to_synced_note">NOTA: Menambah lagu setempat ke senarai main yang disegerakkan atau jauh tidak disokong. Gabungan lain dibenarkan</string>
     <string name="export_playlist">Eksport senarai main</string>
     <string name="export_as_csv">Eksport sebagai CSV</string>
     <string name="export_as_m3u">Eksport sebagai M3U</string>
@@ -314,7 +310,6 @@
     <string name="cache_size_warning_title">Tunggu sekejap!</string>
     <string name="cache_size_warning_message">Had yang anda pilih (%1$s) lebih kecil daripada yang sedang digunakan oleh aplikasi. Meneruskan mungkin menyebabkan sebahagian %2$s dalam cache dibuang. Teruskan juga?</string>
     <string name="cache_size_warning_confirm">Teruskan</string>
-    <string name="none">Tiada</string>
     <string name="album_art_for">Seni album untuk %s</string>
     <string name="wrapped_total_albums_title">Anda telah mendengar</string>
     <string name="wrapped_total_albums_subtitle">album berbeza!</string>
@@ -376,7 +371,6 @@
     <string name="found_in_settings_content">Terdapat dalam Tetapan &gt; Kandungan</string>
     <string name="your_daily_discover">Penemuan harian anda</string>
     <string name="plays">mainan</string>
-    <string name="progress_percent">Kemajuan %s%%</string>
     <string name="open">Buka</string>
     <string name="failed_to_create_image">Gagal mencipta imej: %s</string>
     <string name="copied_title">Tajuk disalin</string>
@@ -486,16 +480,6 @@
     <string name="recognition_notification_no_match">Tiada padanan ditemui</string>
     <string name="recognition_notification_failed">Pengecaman gagal</string>
     <string name="listen_on_blazify">Dengar di Blazify</string>
-    <string name="map_csv_columns">Petakan lajur CSV</string>
-    <string name="first_row_is_header">Baris pertama ialah pengepala</string>
-    <string name="artist_name_column">Lajur nama artis</string>
-    <string name="song_title_column">Lajur tajuk lagu</string>
-    <string name="youtube_url_column">Lajur URL YouTube (pilihan)</string>
-    <string name="continue_action">Teruskan</string>
-    <string name="importing_csv">Mengimport CSV…</string>
-    <string name="importing_playlist">Mengimport senarai main…</string>
-    <string name="recently_converted">Baru ditukar</string>
-    <string name="column_label">Lajur %d</string>
     <string name="speed_dial">Dail pantas</string>
     <string name="pin_to_speed_dial">Sematkan ke dail pantas</string>
     <string name="unpin_from_speed_dial">Nyahsemat daripada dail pantas</string>
@@ -766,17 +750,13 @@
     <string name="update_prompt_title">Blazify %s sudah tiba</string>
     <string name="update_prompt_body">Ciri baharu dan pembetulan sudah sedia. Muzik dan pustaka anda kekal seperti sedia ada.</string>
     <string name="update_prompt_update">Kemas kini</string>
-    <string name="import_spotify_csv_tip">Untuk keseluruhan senarai, eksportnya sebagai fail CSV (Exportify melakukannya dengan log masuk Spotify anda sendiri), kemudian gunakan Tetapan › Sandaran dan pemulihan › Import senarai main CSV.</string>
-    <string name="import_playlist_any">Tampal pautan senarai main daripada Spotify, Apple Music, YouTube Music, JioSaavn, Deezer atau Gaana.</string>
+    <string name="import_playlist_any">Tampal pautan senarai main daripada Spotify, Apple Music, YouTube Music atau Deezer.</string>
     <string name="import_playlist_paste">Tampal pautan</string>
     <string name="import_playlist_how">Dalam apl lain, buka senarai main, ketik Kongsi, kemudian Salin pautan. Ia mesti awam.</string>
     <string name="import_playlist_found">Pautan daripada %1$s. Ketik Import untuk membawanya ke sini.</string>
     <string name="import_playlist_unknown">Ini bukan pautan senarai main atau album daripada mana-mana apl ini.</string>
     <string name="import_playlist_checked">%1$d daripada %2$d disemak</string>
     <string name="import_playlist_cut">%1$s hanya berkongsi %2$d lagu pertama dalam senarai ini, jadi lagu selepas itu tidak diimport.</string>
-    <string name="import_playlist_other">Apl lain</string>
-    <string name="import_playlist_other_where">Eksport senarai main sebagai fail CSV daripada apl itu (atau laman seperti TuneMyMusic), kemudian gunakan Tetapan › Sandaran dan pemulihan › Import senarai main CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music dan lain-lain: eksport senarai main sebagai fail CSV dan pilih di sini</string>
     <string name="search_offline">Cari lagu pada telefon ini…</string>
     <string name="search_offline_notice">Tiada sambungan. Menunjukkan lagu yang boleh dimainkan di luar talian: dimuat turun, dalam cache dan pada peranti ini.</string>
     <string name="offline_home_group">Utama tanpa sambungan</string>
@@ -832,7 +812,7 @@
     <string name="whats_new_core_local_music_desc">Fail muzik pada telefon anda berkongsi pustaka, barisan dan pemain yang sama.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Rupa &amp; Gaya</annotation> menggayakan semula aplikasi</string>
     <string name="whats_new_import_title">Bawa senarai main dari <annotation type="accent">mana-mana apl</annotation></string>
-    <string name="whats_new_import_desc">Tampal pautan daripada Spotify, Apple Music, YouTube Music, JioSaavn, Deezer atau Gaana. Blazify kenal apl itu dan mencari setiap lagu.</string>
+    <string name="whats_new_import_desc">Tampal pautan daripada Spotify, Apple Music, YouTube Music atau Deezer. Blazify kenal apl itu dan mencari setiap lagu.</string>
     <string name="wrapped_msg_1_tease">Saya sangat berharap anda tidak kecewa...</string>
     <string name="wrapped_msg_1_reveal">Itu **%d minit**. Baru panaskan badan?</string>
     <string name="wrapped_msg_2_tease">Sekadar mencuba-cuba, ya?</string>

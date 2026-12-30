@@ -196,10 +196,7 @@
     <string name="persistent_shuffle_desc">Keep shuffle enabled when starting new songs or playlists</string>
     <string name="remember_shuffle_and_repeat">Remember shuffle and repeat</string>
     <string name="remember_shuffle_and_repeat_desc">Remember shuffle and repeat settings when the app is restarted</string>
-    <string name="percentage_format">%d%%</string>
 
-    <string name="import_online">Import an M3U playlist</string>
-    <string name="import_csv">Import a CSV playlist</string>
     <string name="import_spotify">Import from Spotify</string>
     <string name="repeat_times">Play this a few times</string>
     <string name="repeat_times_hint">Repeat the song a set number of times, then carry on</string>
@@ -217,7 +214,6 @@
     <string name="import_spotify_missing">Not found: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify only shares the first 100 songs of a playlist, so anything after that was not imported.</string>
     <string name="import_spotify_failed">Could not read that playlist. Check the link, and that the playlist is public.</string>
-    <string name="playlist_add_local_to_synced_note">NOTE: Adding local songs to synced or remote playlists is not supported. Any other combination is valid</string>
     <string name="export_playlist">Export playlist</string>
     <string name="export_as_csv">Export as CSV</string>
     <string name="export_as_m3u">Export as M3U</string>
@@ -372,7 +368,6 @@
     <string name="cache_size_warning_message">The limit you\'ve chosen (%1$s) is smaller than what the app is currently using. Continuing may cause some cached %2$s to be removed. Proceed anyway?</string>
     <string name="cache_size_warning_confirm">Continue</string>
 
-    <string name="none">None</string>
     <string name="album_art_for">Album art for %s</string>
     <string name="wrapped_total_albums_title">You\'ve listened to</string>
     <string name="wrapped_total_albums_subtitle">unique albums!</string>
@@ -450,7 +445,6 @@
     <string name="found_in_settings_content">Found in Settings &gt; Content</string>
     <string name="your_daily_discover">Your daily discover</string>
     <string name="plays">plays</string>
-    <string name="progress_percent">Progress %s%%</string>
     <string name="open">Open</string>
     <string name="failed_to_create_image">Failed to create image: %s</string>
     <string name="copied_title">Title copied</string>
@@ -579,19 +573,6 @@
     <string name="recognition_notification_no_match">No match found</string>
     <string name="recognition_notification_failed">Recognition failed</string>
     <string name="listen_on_blazify">Listen on Blazify</string>
-
-    <!-- CSV Import Strings -->
-    <string name="map_csv_columns">Map CSV columns</string>
-    <string name="first_row_is_header">First row is header</string>
-    <string name="artist_name_column">Artist name column</string>
-    <string name="song_title_column">Song title column</string>
-    <string name="youtube_url_column">YouTube URL column (optional)</string>
-    <string name="continue_action">Continue</string>
-    <string name="importing_csv">Importing CSV…</string>
-    <string name="importing_playlist">Importing playlist…</string>
-
-    <string name="recently_converted">Recently converted</string>
-    <string name="column_label">Column %d</string>
 
     <string name="speed_dial">Speed dial</string>
     <string name="pin_to_speed_dial">Pin to speed dial</string>
@@ -924,17 +905,13 @@
     <string name="update_prompt_title">Blazify %s is here</string>
     <string name="update_prompt_body">New features and fixes are ready. Your music and library stay just as they are.</string>
     <string name="update_prompt_update">Update</string>
-    <string name="import_spotify_csv_tip">For the whole list, export it as a CSV file (Exportify does it with your own Spotify sign-in), then use Settings › Backup and restore › Import a CSV playlist.</string>
-    <string name="import_playlist_any">Paste a playlist link from Spotify, Apple Music, YouTube Music, JioSaavn, Deezer or Gaana.</string>
+    <string name="import_playlist_any">Paste a playlist link from Spotify, Apple Music, YouTube Music or Deezer.</string>
     <string name="import_playlist_paste">Paste the link</string>
     <string name="import_playlist_how">In the other app, open the playlist, tap Share, then Copy link. It has to be public.</string>
     <string name="import_playlist_found">Link from %1$s. Tap Import to bring it over.</string>
     <string name="import_playlist_unknown">This isn\'t a playlist or album link from one of these apps.</string>
     <string name="import_playlist_checked">%1$d of %2$d checked</string>
     <string name="import_playlist_cut">%1$s only shares the first %2$d songs of this list, so anything after that was not imported.</string>
-    <string name="import_playlist_other">Other apps</string>
-    <string name="import_playlist_other_where">Export the playlist as a CSV file from that app (or a site like TuneMyMusic), then use Settings › Backup and restore › Import a CSV playlist.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music and others: export the playlist as a CSV file and pick it here</string>
     <string name="search_offline">Search songs on this phone…</string>
     <string name="search_offline_notice">No connection. Showing songs that play offline: downloaded, cached and on this device.</string>
     <string name="offline_home_group">Home with no connection</string>
@@ -982,7 +959,7 @@
     <string name="whats_new_report_title">Reports that <annotation type="accent">explain themselves</annotation></string>
     <string name="whats_new_report_desc">One tap says what went wrong, and the report carries what is needed to fix it, nothing private.</string>
     <string name="whats_new_import_title">Bring playlists from <annotation type="accent">any app</annotation></string>
-    <string name="whats_new_import_desc">Paste a link from Spotify, Apple Music, YouTube Music, JioSaavn, Deezer or Gaana. Blazify knows the app and finds every song.</string>
+    <string name="whats_new_import_desc">Paste a link from Spotify, Apple Music, YouTube Music or Deezer. Blazify knows the app and finds every song.</string>
     <string name="whats_new_fewer_stops_title"><annotation type="accent">Fewer stops</annotation>, more music</string>
     <string name="whats_new_fewer_stops_desc">Downloads keep their covers offline, damaged copies are fetched again, and quick taps no longer stop a song.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Search</annotation> works with no connection</string>

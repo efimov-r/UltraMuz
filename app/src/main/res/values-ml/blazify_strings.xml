@@ -169,9 +169,6 @@
     <string name="persistent_shuffle_desc">പുതിയ പാട്ടുകളോ പ്ലേലിസ്റ്റുകളോ തുടങ്ങുമ്പോഴും ഷഫിൾ ഓണായി നിലനിർത്തുക</string>
     <string name="remember_shuffle_and_repeat">ഷഫിളും റിപീറ്റും ഓർമ്മിക്കുക</string>
     <string name="remember_shuffle_and_repeat_desc">ആപ്പ് റീസ്റ്റാർട്ട് ചെയ്യുമ്പോൾ ഷഫിൾ, റിപീറ്റ് ക്രമീകരണങ്ങൾ ഓർമ്മിക്കുക</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">ഒരു M3U പ്ലേലിസ്റ്റ് ഇമ്പോർട്ട് ചെയ്യുക</string>
-    <string name="import_csv">ഒരു CSV പ്ലേലിസ്റ്റ് ഇമ്പോർട്ട് ചെയ്യുക</string>
     <string name="import_spotify">Spotify-ൽ നിന്ന് ഇമ്പോർട്ട് ചെയ്യുക</string>
     <string name="repeat_times">ഇത് കുറച്ച് തവണ പ്ലേ ചെയ്യുക</string>
     <string name="repeat_times_hint">പാട്ട് നിശ്ചിത തവണ ആവർത്തിച്ച ശേഷം തുടരുക</string>
@@ -185,7 +182,6 @@
     <string name="import_spotify_missing">കണ്ടെത്തിയില്ല: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify ഒരു പ്ലേലിസ്റ്റിലെ ആദ്യ 100 പാട്ടുകൾ മാത്രമേ പങ്കിടൂ, അതിനാൽ അതിനു ശേഷമുള്ളവ ഇമ്പോർട്ട് ചെയ്തില്ല.</string>
     <string name="import_spotify_failed">ആ പ്ലേലിസ്റ്റ് വായിക്കാൻ കഴിഞ്ഞില്ല. ലിങ്കും പ്ലേലിസ്റ്റ് പബ്ലിക് ആണോ എന്നും പരിശോധിക്കുക.</string>
-    <string name="playlist_add_local_to_synced_note">ശ്രദ്ധിക്കുക: സിങ്ക് ചെയ്തതോ റിമോട്ടോ ആയ പ്ലേലിസ്റ്റുകളിൽ ലോക്കൽ പാട്ടുകൾ ചേർക്കാൻ കഴിയില്ല. മറ്റെല്ലാ രീതികളും സാധ്യമാണ്</string>
     <string name="export_playlist">പ്ലേലിസ്റ്റ് എക്സ്പോർട്ട് ചെയ്യുക</string>
     <string name="export_as_csv">CSV ആയി എക്സ്പോർട്ട് ചെയ്യുക</string>
     <string name="export_as_m3u">M3U ആയി എക്സ്പോർട്ട് ചെയ്യുക</string>
@@ -309,7 +305,6 @@
     <string name="cache_size_warning_title">ഒരു നിമിഷം!</string>
     <string name="cache_size_warning_message">നിങ്ങൾ തിരഞ്ഞെടുത്ത പരിധി (%1$s) ആപ്പ് ഇപ്പോൾ ഉപയോഗിക്കുന്നതിലും കുറവാണ്. തുടർന്നാൽ കാഷ് ചെയ്ത ചില %2$s നീക്കം ചെയ്യപ്പെട്ടേക്കാം. എന്തായാലും തുടരണോ?</string>
     <string name="cache_size_warning_confirm">തുടരുക</string>
-    <string name="none">ഒന്നുമില്ല</string>
     <string name="album_art_for">%s-ന്റെ ആൽബം ആർട്ട്</string>
     <string name="wrapped_total_albums_title">നിങ്ങൾ കേട്ടത്</string>
     <string name="wrapped_total_albums_subtitle">വ്യത്യസ്ത ആൽബങ്ങൾ!</string>
@@ -371,7 +366,6 @@
     <string name="found_in_settings_content">ക്രമീകരണങ്ങൾ &gt; ഉള്ളടക്കം എന്നതിൽ കാണാം</string>
     <string name="your_daily_discover">നിങ്ങളുടെ ദിവസേനയുള്ള കണ്ടെത്തലുകൾ</string>
     <string name="plays">പ്ലേകൾ</string>
-    <string name="progress_percent">പുരോഗതി %s%%</string>
     <string name="open">തുറക്കുക</string>
     <string name="failed_to_create_image">ചിത്രം സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല: %s</string>
     <string name="copied_title">പേര് പകർത്തി</string>
@@ -481,16 +475,6 @@
     <string name="recognition_notification_no_match">പൊരുത്തമൊന്നും കണ്ടെത്തിയില്ല</string>
     <string name="recognition_notification_failed">തിരിച്ചറിയൽ പരാജയപ്പെട്ടു</string>
     <string name="listen_on_blazify">Blazify-ൽ കേൾക്കുക</string>
-    <string name="map_csv_columns">CSV കോളങ്ങൾ മാപ്പ് ചെയ്യുക</string>
-    <string name="first_row_is_header">ആദ്യ വരി തലക്കെട്ടാണ്</string>
-    <string name="artist_name_column">ആർട്ടിസ്റ്റിന്റെ പേര് കോളം</string>
-    <string name="song_title_column">പാട്ടിന്റെ പേര് കോളം</string>
-    <string name="youtube_url_column">YouTube URL കോളം (ഓപ്ഷണൽ)</string>
-    <string name="continue_action">തുടരുക</string>
-    <string name="importing_csv">CSV ഇമ്പോർട്ട് ചെയ്യുന്നു…</string>
-    <string name="importing_playlist">പ്ലേലിസ്റ്റ് ഇമ്പോർട്ട് ചെയ്യുന്നു…</string>
-    <string name="recently_converted">അടുത്തിടെ മാറ്റിയവ</string>
-    <string name="column_label">കോളം %d</string>
     <string name="speed_dial">സ്പീഡ് ഡയൽ</string>
     <string name="pin_to_speed_dial">സ്പീഡ് ഡയലിൽ പിൻ ചെയ്യുക</string>
     <string name="unpin_from_speed_dial">സ്പീഡ് ഡയലിൽ നിന്ന് അൺപിൻ ചെയ്യുക</string>
@@ -761,17 +745,13 @@
     <string name="update_prompt_title">Blazify %s എത്തി</string>
     <string name="update_prompt_body">പുതിയ ഫീച്ചറുകളും പരിഹാരങ്ങളും തയ്യാർ. നിങ്ങളുടെ സംഗീതവും ലൈബ്രറിയും അതേപടി നിലനിൽക്കും.</string>
     <string name="update_prompt_update">അപ്‌ഡേറ്റ് ചെയ്യുക</string>
-    <string name="import_spotify_csv_tip">മുഴുവൻ ലിസ്റ്റിനും, അത് ഒരു CSV ഫയലായി എക്സ്പോർട്ട് ചെയ്യുക (നിങ്ങളുടെ സ്വന്തം Spotify സൈൻ ഇൻ ഉപയോഗിച്ച് Exportify ഇത് ചെയ്യും), എന്നിട്ട് ക്രമീകരണങ്ങൾ › ബാക്കപ്പും വീണ്ടെടുക്കലും › ഒരു CSV പ്ലേലിസ്റ്റ് ഇമ്പോർട്ട് ചെയ്യുക ഉപയോഗിക്കുക.</string>
-    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer അല്ലെങ്കിൽ Gaana എന്നിവയിൽ നിന്നുള്ള ഒരു പ്ലേലിസ്റ്റ് ലിങ്ക് പേസ്റ്റ് ചെയ്യുക.</string>
+    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music അല്ലെങ്കിൽ Deezer എന്നിവയിൽ നിന്നുള്ള ഒരു പ്ലേലിസ്റ്റ് ലിങ്ക് പേസ്റ്റ് ചെയ്യുക.</string>
     <string name="import_playlist_paste">ലിങ്ക് പേസ്റ്റ് ചെയ്യുക</string>
     <string name="import_playlist_how">മറ്റേ ആപ്പിൽ പ്ലേലിസ്റ്റ് തുറന്ന്, Share ടാപ്പ് ചെയ്ത്, Copy link അമർത്തുക. അത് പബ്ലിക് ആയിരിക്കണം.</string>
     <string name="import_playlist_found">%1$s ലിങ്ക്. കൊണ്ടുവരാൻ ഇമ്പോർട്ട് ടാപ്പ് ചെയ്യുക.</string>
     <string name="import_playlist_unknown">ഇത് ഈ ആപ്പുകളിൽ ഒന്നിന്റെയും പ്ലേലിസ്റ്റ് അല്ലെങ്കിൽ ആൽബം ലിങ്ക് അല്ല.</string>
     <string name="import_playlist_checked">%2$d-ൽ %1$d പരിശോധിച്ചു</string>
     <string name="import_playlist_cut">%1$s ഈ ലിസ്റ്റിലെ ആദ്യ %2$d പാട്ടുകൾ മാത്രമേ പങ്കിടൂ, അതിനാൽ അതിനു ശേഷമുള്ളവ ഇമ്പോർട്ട് ചെയ്തില്ല.</string>
-    <string name="import_playlist_other">മറ്റ് ആപ്പുകൾ</string>
-    <string name="import_playlist_other_where">ആ ആപ്പിൽ നിന്ന് (അല്ലെങ്കിൽ TuneMyMusic പോലുള്ള ഒരു സൈറ്റിൽ നിന്ന്) പ്ലേലിസ്റ്റ് ഒരു CSV ഫയലായി എക്സ്പോർട്ട് ചെയ്യുക, എന്നിട്ട് ക്രമീകരണങ്ങൾ › ബാക്കപ്പും വീണ്ടെടുക്കലും › ഒരു CSV പ്ലേലിസ്റ്റ് ഇമ്പോർട്ട് ചെയ്യുക ഉപയോഗിക്കുക.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music തുടങ്ങിയവ: പ്ലേലിസ്റ്റ് ഒരു CSV ഫയലായി എക്സ്പോർട്ട് ചെയ്ത് ഇവിടെ തിരഞ്ഞെടുക്കുക</string>
     <string name="search_offline">ഈ ഫോണിലെ പാട്ടുകൾ തിരയുക…</string>
     <string name="search_offline_notice">കണക്ഷനില്ല. ഓഫ്‌ലൈനായി പ്ലേ ചെയ്യുന്ന പാട്ടുകൾ കാണിക്കുന്നു: ഡൗൺലോഡ് ചെയ്തവ, കാഷ് ചെയ്തവ, ഈ ഉപകരണത്തിലുള്ളവ.</string>
     <string name="offline_home_group">കണക്ഷനില്ലാത്തപ്പോൾ ഹോം</string>
@@ -829,7 +809,7 @@
     <string name="whats_new_core_local_music_desc">നിങ്ങളുടെ ഫോണിലെ മ്യൂസിക് ഫയലുകൾ അതേ ലൈബ്രറിയും ക്യൂവും പ്ലെയറും പങ്കിടുന്നു.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">രൂപവും ഭാവവും</annotation> ആപ്പിനെ പുതിയ ശൈലിയിലാക്കുന്നു</string>
     <string name="whats_new_import_title"><annotation type="accent">ഏത് ആപ്പിൽ</annotation> നിന്നും പ്ലേലിസ്റ്റുകൾ കൊണ്ടുവരാം</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer അല്ലെങ്കിൽ Gaana എന്നിവയിൽ നിന്നുള്ള ഒരു ലിങ്ക് പേസ്റ്റ് ചെയ്യുക. Blazify ആപ്പ് തിരിച്ചറിഞ്ഞ് എല്ലാ പാട്ടും കണ്ടെത്തും.</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music അല്ലെങ്കിൽ Deezer എന്നിവയിൽ നിന്നുള്ള ഒരു ലിങ്ക് പേസ്റ്റ് ചെയ്യുക. Blazify ആപ്പ് തിരിച്ചറിഞ്ഞ് എല്ലാ പാട്ടും കണ്ടെത്തും.</string>
     <string name="wrapped_msg_1_tease">നിങ്ങൾ നിരാശരാകില്ലെന്ന് ഞാൻ ശരിക്കും പ്രതീക്ഷിക്കുന്നു...</string>
     <string name="wrapped_msg_1_reveal">അത് **%d മിനിറ്റ്**. ഇപ്പോൾ തുടങ്ങിയതേയുള്ളോ?</string>
     <string name="wrapped_msg_2_tease">വെള്ളത്തിന്റെ ആഴം നോക്കുകയാണല്ലേ?</string>

@@ -89,10 +89,6 @@
     <string name="persistent_shuffle_desc">Manter a reprodución aleatoria activada cando comezan novas cancións ou listas de reprodución</string>
     <string name="remember_shuffle_and_repeat">Lembrar mesturar e repetir</string>
     <string name="remember_shuffle_and_repeat_desc">Lembrar os axustes de mesturar e repetir cando se reinicia a aplicación</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Importar unha lista de reprodución M3U</string>
-    <string name="import_csv">Importar unha lista de reprodución CSV</string>
-    <string name="playlist_add_local_to_synced_note">NOTA: non está permitido engadir cancións locais a listas de reprodución sincronizadas ou remotas. Calquera outra combinación é valida</string>
     <string name="export_playlist">Exportar lista de reprodución</string>
     <string name="export_as_csv">Exportar como CSV</string>
     <string name="export_as_m3u">Exportar como M3U</string>
@@ -158,7 +154,6 @@
     <string name="cache_size_warning_title">Agarde!</string>
     <string name="cache_size_warning_message">O límite que escolliches (%1$s) é menor que o que está a usar actualmente a aplicación. Se continúas pode que se eliminen %2$s almacenados na caché. Queres continuar igualmente?</string>
     <string name="cache_size_warning_confirm">Continuar</string>
-    <string name="none">Ningún</string>
     <string name="album_art_for">Portada do álbum de %s</string>
     <string name="wrapped_total_albums_title">Escoitaches</string>
     <string name="wrapped_total_albums_subtitle">álbums únicos!</string>
@@ -224,7 +219,6 @@
     <string name="found_in_settings_content">Atópase en Axustes &gt; Contido</string>
     <string name="your_daily_discover">O teu descubrimento diario</string>
     <string name="plays">reproducións</string>
-    <string name="progress_percent">Progreso %s%%</string>
     <string name="open">Abrir</string>
     <string name="failed_to_create_image">Erro ao crear a imaxe: %s</string>
     <string name="copied_title">Título copiado</string>
@@ -301,16 +295,6 @@
     <string name="recognition_notification_no_match">Non se atoparon coincidencias</string>
     <string name="recognition_notification_failed">Fallou o recoñecemento</string>
     <string name="listen_on_blazify">Escoitar en Blazify</string>
-    <string name="map_csv_columns">Asociar columnas do CSV</string>
-    <string name="first_row_is_header">A primeira fila é o encabezado</string>
-    <string name="artist_name_column">Columna do nome do artista</string>
-    <string name="song_title_column">Columna do título da canción</string>
-    <string name="youtube_url_column">Columna do URL de YouTube (opcional)</string>
-    <string name="continue_action">Continuar</string>
-    <string name="importing_csv">Importando CSV…</string>
-    <string name="importing_playlist">Importando lista de reprodución…</string>
-    <string name="recently_converted">Convertidos recentemente</string>
-    <string name="column_label">Columna %d</string>
     <string name="android_auto_youtube_playlists">Amosar listas de reprodución suxeridas de YouTube</string>
     <string name="android_auto_youtube_playlists_desc">Amosar listas de reprodución recomendadas de YouTube Music na sección de listas de reprodución mentres navegas con Android Auto</string>
     <string name="android_auto_target_playlist">Destino de engadido rápido</string>
@@ -771,17 +755,13 @@
     <string name="update_prompt_title">Chegou Blazify %s</string>
     <string name="update_prompt_body">Hai novas funcións e correccións listas. A túa música e a túa biblioteca quedan tal como están.</string>
     <string name="update_prompt_update">Actualizar</string>
-    <string name="import_spotify_csv_tip">Para a lista completa, expórtaa como ficheiro CSV (Exportify faino coa túa propia sesión de Spotify) e despois usa Axustes › Copia de seguridade e restauración › Importar unha lista de reprodución CSV.</string>
-    <string name="import_playlist_any">Pega a ligazón dunha lista de reprodución de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana.</string>
+    <string name="import_playlist_any">Pega a ligazón dunha lista de reprodución de Spotify, Apple Music, YouTube Music ou Deezer.</string>
     <string name="import_playlist_paste">Pegar a ligazón</string>
     <string name="import_playlist_how">Na outra app, abre a lista, toca Compartir e despois Copiar ligazón. Ten que ser pública.</string>
     <string name="import_playlist_found">Ligazón de %1$s. Toca Importar para traela.</string>
     <string name="import_playlist_unknown">Esta non é unha ligazón de lista nin de álbum de ningunha destas apps.</string>
     <string name="import_playlist_checked">%1$d de %2$d revisadas</string>
     <string name="import_playlist_cut">%1$s só comparte as primeiras %2$d cancións desta lista, así que o resto non se importou.</string>
-    <string name="import_playlist_other">Outras apps</string>
-    <string name="import_playlist_other_where">Exporta a lista como ficheiro CSV desde esa app (ou cun sitio como TuneMyMusic) e despois usa Axustes › Copia de seguridade e restauración › Importar unha lista de reprodución CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music e outras: exporta a lista como ficheiro CSV e escóllea aquí</string>
     <string name="search_offline">Busca cancións neste teléfono…</string>
     <string name="search_offline_notice">Sen conexión. Amosando cancións que soan sen conexión: descargadas, na caché e neste dispositivo.</string>
     <string name="offline_home_group">Inicio sen conexión</string>
@@ -837,7 +817,7 @@
     <string name="whats_new_core_local_music_desc">Os ficheiros de música do teu teléfono comparten a mesma biblioteca, cola e reprodutor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspecto e estilo</annotation> renova a aplicación</string>
     <string name="whats_new_import_title">Trae listas desde <annotation type="accent">calquera app</annotation></string>
-    <string name="whats_new_import_desc">Pega unha ligazón de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana. Blazify recoñece a app e atopa cada canción.</string>
+    <string name="whats_new_import_desc">Pega unha ligazón de Spotify, Apple Music, YouTube Music ou Deezer. Blazify recoñece a app e atopa cada canción.</string>
     <string name="wrapped_msg_1_tease">Espero de verdade que non te decepciones...</string>
     <string name="wrapped_msg_1_reveal">Son **%d minutos**. Estás quentando?</string>
     <string name="wrapped_msg_2_tease">Tanteando o terreo, non?</string>

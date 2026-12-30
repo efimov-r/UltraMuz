@@ -61,10 +61,6 @@
     <string name="app_language">App nyelve</string>
     <string name="enable_similar_content">Hasonló tartalom engedélyezése</string>
     <string name="similar_content_desc">Automatikusan hozzáad hasonló zenéket ha a lista a végéhez ért</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">M3U lejátszási lista importálása</string>
-    <string name="import_csv">CSV lejátszásilista importálása</string>
-    <string name="playlist_add_local_to_synced_note">MEGJEGYZÉS: A szinkronizált/távoli lejátszásilistához nem adhat hozzá helyi zenét. Minden más kombináció azonban elfogadott</string>
     <string name="auto_download_on_like">A kedvelt zenék automata letöltése</string>
     <string name="auto_download_on_like_desc">Ha a szív ikonnal bekedveli zenéjét, az automatikusan letöltésre is kerül</string>
     <string name="swipe_sensitivity">Mini-lejátszó félrehúzás érzékenység</string>
@@ -201,7 +197,6 @@
     <string name="cache_size_warning_title">Várjon!</string>
     <string name="cache_size_warning_message">A kiválasztott %1$s határérték, kisebb mint amit a lejátszó jelenleg használ. Ha folytatja akkor a %2$s cache-lt adat törlésre kerülhet. Biztosan folytatja?</string>
     <string name="cache_size_warning_confirm">Tovább</string>
-    <string name="none">Nincs</string>
     <string name="album_art_for">%s albumborítója</string>
     <string name="wrapped_total_albums_title">Ezt hallgatta</string>
     <string name="wrapped_total_albums_subtitle">egyedi albumok!</string>
@@ -305,16 +300,6 @@
     <string name="re_listen">Újrahallgatás</string>
     <string name="play_on_app">Lejátszás Blazify-en</string>
     <string name="qs_tile_music_recognizer">Zenefelismerés</string>
-    <string name="map_csv_columns">CSV oszlopok kiosztása</string>
-    <string name="first_row_is_header">Az első sor a fejléc</string>
-    <string name="artist_name_column">Előadó Név oszlop</string>
-    <string name="song_title_column">Dal Cím oszlop</string>
-    <string name="youtube_url_column">YouTube URL oszlop (nem kötelező)</string>
-    <string name="continue_action">Tovább</string>
-    <string name="importing_csv">CSV importálása…</string>
-    <string name="importing_playlist">Lejátszási lista importálása…</string>
-    <string name="recently_converted">Nemrég konvertáltak</string>
-    <string name="column_label">%d oszlop</string>
     <string name="speed_dial">Gyorshívó</string>
     <string name="pin_to_speed_dial">Kitűzés a gyorshívóra</string>
     <string name="unpin_from_speed_dial">Kitűzés eltávolítása a gyorshívóról</string>
@@ -371,7 +356,6 @@
     <string name="error_eq_apply_failed">%1$s hangszínprofil alkalmazása sikertelen</string>
     <string name="found_in_settings_content">Megtalálható a Beállítások &gt; Taralom menüben</string>
     <string name="plays">játssza</string>
-    <string name="progress_percent">Állapot %s%%</string>
     <string name="open">Megnyitás</string>
     <string name="failed_to_create_image">%s kép létrehozása sikertelen</string>
     <string name="copied_title">Cím másolva</string>
@@ -780,17 +764,13 @@
     <string name="update_prompt_title">Megérkezett a Blazify %s</string>
     <string name="update_prompt_body">Új funkciók és javítások várnak. A zenéid és a könyvtárad pontosan úgy maradnak, ahogy vannak.</string>
     <string name="update_prompt_update">Frissítés</string>
-    <string name="import_spotify_csv_tip">A teljes listához exportáld CSV-fájlként (az Exportify ezt a saját Spotify-bejelentkezéseddel elvégzi), majd használd ezt: Beállítások › Biztonsági mentés és visszaállítás › CSV lejátszási lista importálása.</string>
-    <string name="import_playlist_any">Illessz be egy lejátszásilista-linket ezek egyikéből: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer vagy Gaana.</string>
+    <string name="import_playlist_any">Illessz be egy lejátszásilista-linket ezek egyikéből: Spotify, Apple Music, YouTube Music vagy Deezer.</string>
     <string name="import_playlist_paste">Link beillesztése</string>
     <string name="import_playlist_how">A másik appban nyisd meg a listát, koppints a Megosztás, majd a Link másolása gombra. Nyilvánosnak kell lennie.</string>
     <string name="import_playlist_found">Link innen: %1$s. Koppints az Importálás gombra az átvételéhez.</string>
     <string name="import_playlist_unknown">Ez egyik app lejátszási listájának vagy albumának linkje sem.</string>
     <string name="import_playlist_checked">%1$d / %2$d ellenőrizve</string>
     <string name="import_playlist_cut">A(z) %1$s csak a lista első %2$d dalát osztja meg, így az ezután következők nem lettek importálva.</string>
-    <string name="import_playlist_other">Más appok</string>
-    <string name="import_playlist_other_where">Exportáld a listát CSV-fájlként abból az appból (vagy egy olyan oldallal, mint a TuneMyMusic), majd használd ezt: Beállítások › Biztonsági mentés és visszaállítás › CSV lejátszási lista importálása.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music és mások: exportáld a listát CSV-fájlként, és válaszd ki itt</string>
     <string name="search_offline">Dalok keresése ezen a telefonon…</string>
     <string name="search_offline_notice">Nincs kapcsolat. Az offline lejátszható dalok láthatók: letöltött, gyorsítótárazott és ezen az eszközön lévő dalok.</string>
     <string name="offline_home_group">Kezdőlap kapcsolat nélkül</string>
@@ -848,7 +828,7 @@
     <string name="whats_new_core_local_music_desc">A telefonodon lévő zenefájlok ugyanazt a könyvtárat, lejátszási sort és lejátszót használják.</string>
     <string name="whats_new_core_look_and_feel_title">A <annotation type="accent">Megjelenés és hangulat</annotation> újraformálja az alkalmazást</string>
     <string name="whats_new_import_title">Lejátszási listák <annotation type="accent">bármelyik appból</annotation></string>
-    <string name="whats_new_import_desc">Illessz be egy linket ezek egyikéből: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer vagy Gaana. A Blazify felismeri az appot, és megtalál minden dalt.</string>
+    <string name="whats_new_import_desc">Illessz be egy linket ezek egyikéből: Spotify, Apple Music, YouTube Music vagy Deezer. A Blazify felismeri az appot, és megtalál minden dalt.</string>
     <string name="together_paste">Beillesztés</string>
     <string name="wrapped_msg_1_tease">Nagyon reméljük, hogy nem fog csalódni...</string>
     <string name="wrapped_msg_1_reveal">Ez **%d perc**. Még csak bemelegít?</string>

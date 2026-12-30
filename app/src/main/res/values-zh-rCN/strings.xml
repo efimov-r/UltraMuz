@@ -183,7 +183,6 @@
     <string name="queue">待播列表</string>
     <string name="hide_explicit">隐藏不适宜内容</string>
     <string name="enable_lrclib">使用 LrcLib 提供歌词</string>
-    <string name="preview">预览</string>
     <string name="action_logout">登出</string>
     <string name="duplicates_description_single">这首歌曲已在您的播放列表中</string>
     <string name="dismiss">关闭</string>

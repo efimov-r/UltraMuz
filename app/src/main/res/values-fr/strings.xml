@@ -191,7 +191,6 @@
     <string name="enable_lrclib">Activer le fournisseur de paroles LrcLib</string>
     <string name="hide_explicit">Masquer le contenu explicite</string>
     <string name="dismiss">Abandonner</string>
-    <string name="preview">Prévisualisation</string>
     <string name="action_logout">Se déconnecter</string>
     <string name="delete_playlist_confirm">Voulez-vous vraiment supprimer la playlist « %s » ?</string>
     <string name="listen_history">Historique d\'écoute</string>

@@ -220,7 +220,6 @@
         <item quantity="few">%d godine</item>
         <item quantity="other">%d godina</item>
     </plurals>
-    <string name="preview">Pregled</string>
     <string name="pause">Pauza</string>
     <string name="theme_mode">Način teme</string>
     <string name="color_palette">Paleta boja</string>

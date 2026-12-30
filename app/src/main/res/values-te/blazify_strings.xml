@@ -175,9 +175,6 @@
     <string name="persistent_shuffle_desc">కొత్త పాటలు లేదా ప్లేలిస్ట్‌లు మొదలుపెట్టినప్పుడు కూడా షఫుల్ ఆన్‌లో ఉంచు</string>
     <string name="remember_shuffle_and_repeat">షఫుల్ మరియు రిపీట్ గుర్తుంచుకో</string>
     <string name="remember_shuffle_and_repeat_desc">యాప్ రీస్టార్ట్ అయినప్పుడు షఫుల్ మరియు రిపీట్ సెట్టింగ్‌లను గుర్తుంచుకో</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">M3U ప్లేలిస్ట్‌ను దిగుమతి చేయి</string>
-    <string name="import_csv">CSV ప్లేలిస్ట్‌ను దిగుమతి చేయి</string>
     <string name="import_spotify">Spotify నుండి దిగుమతి చేయి</string>
     <string name="repeat_times">దీన్ని కొన్ని సార్లు ప్లే చేయి</string>
     <string name="repeat_times_hint">పాటను నిర్ణీత సార్లు రిపీట్ చేసి, ఆ తర్వాత కొనసాగించు</string>
@@ -191,7 +188,6 @@
     <string name="import_spotify_missing">దొరకలేదు: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify ప్లేలిస్ట్‌లోని మొదటి 100 పాటలను మాత్రమే షేర్ చేస్తుంది, కాబట్టి ఆ తర్వాతివి దిగుమతి కాలేదు.</string>
     <string name="import_spotify_failed">ఆ ప్లేలిస్ట్‌ను చదవలేకపోయాం. లింక్‌ను, ప్లేలిస్ట్ పబ్లిక్‌గా ఉందో లేదో తనిఖీ చేయండి.</string>
-    <string name="playlist_add_local_to_synced_note">గమనిక: సింక్ అయిన లేదా రిమోట్ ప్లేలిస్ట్‌లకు లోకల్ పాటలను జోడించడం సాధ్యం కాదు. మిగతా ఏ కలయికైనా చెల్లుతుంది</string>
     <string name="export_playlist">ప్లేలిస్ట్‌ను ఎగుమతి చేయి</string>
     <string name="export_as_csv">CSVగా ఎగుమతి చేయి</string>
     <string name="export_as_m3u">M3Uగా ఎగుమతి చేయి</string>
@@ -315,7 +311,6 @@
     <string name="cache_size_warning_title">ఆగండి!</string>
     <string name="cache_size_warning_message">మీరు ఎంచుకున్న పరిమితి (%1$s) యాప్ ప్రస్తుతం ఉపయోగిస్తున్న దానికంటే తక్కువ. కొనసాగితే కాష్ చేసిన కొన్ని %2$s తీసివేయబడవచ్చు. అయినా కొనసాగాలా?</string>
     <string name="cache_size_warning_confirm">కొనసాగించు</string>
-    <string name="none">ఏదీ లేదు</string>
     <string name="album_art_for">%s ఆల్బమ్ ఆర్ట్</string>
     <string name="wrapped_total_albums_title">మీరు విన్నవి</string>
     <string name="wrapped_total_albums_subtitle">వేర్వేరు ఆల్బమ్‌లు!</string>
@@ -377,7 +372,6 @@
     <string name="found_in_settings_content">సెట్టింగ్‌లు &gt; కంటెంట్‌లో ఉంది</string>
     <string name="your_daily_discover">మీ రోజువారీ ఆవిష్కరణ</string>
     <string name="plays">ప్లేలు</string>
-    <string name="progress_percent">పురోగతి %s%%</string>
     <string name="open">తెరువు</string>
     <string name="failed_to_create_image">చిత్రాన్ని సృష్టించడం విఫలమైంది: %s</string>
     <string name="copied_title">శీర్షిక కాపీ చేయబడింది</string>
@@ -487,16 +481,6 @@
     <string name="recognition_notification_no_match">సరిపోలిక దొరకలేదు</string>
     <string name="recognition_notification_failed">గుర్తింపు విఫలమైంది</string>
     <string name="listen_on_blazify">Blazifyలో వినండి</string>
-    <string name="map_csv_columns">CSV నిలువు వరుసలను మ్యాప్ చేయి</string>
-    <string name="first_row_is_header">మొదటి వరుస హెడర్</string>
-    <string name="artist_name_column">కళాకారుడి పేరు నిలువు వరుస</string>
-    <string name="song_title_column">పాట శీర్షిక నిలువు వరుస</string>
-    <string name="youtube_url_column">YouTube URL నిలువు వరుస (ఐచ్ఛికం)</string>
-    <string name="continue_action">కొనసాగించు</string>
-    <string name="importing_csv">CSV దిగుమతి చేస్తోంది…</string>
-    <string name="importing_playlist">ప్లేలిస్ట్ దిగుమతి చేస్తోంది…</string>
-    <string name="recently_converted">ఇటీవల మార్చినవి</string>
-    <string name="column_label">నిలువు వరుస %d</string>
     <string name="speed_dial">స్పీడ్ డయల్</string>
     <string name="pin_to_speed_dial">స్పీడ్ డయల్‌కు పిన్ చేయి</string>
     <string name="unpin_from_speed_dial">స్పీడ్ డయల్ నుండి అన్‌పిన్ చేయి</string>
@@ -767,17 +751,13 @@
     <string name="update_prompt_title">Blazify %s వచ్చేసింది</string>
     <string name="update_prompt_body">కొత్త ఫీచర్లు మరియు పరిష్కారాలు సిద్ధంగా ఉన్నాయి. మీ సంగీతం మరియు లైబ్రరీ ఉన్నట్లే ఉంటాయి.</string>
     <string name="update_prompt_update">అప్‌డేట్ చేయి</string>
-    <string name="import_spotify_csv_tip">మొత్తం జాబితా కోసం, దాన్ని CSV ఫైల్‌గా ఎగుమతి చేయండి (Exportify మీ స్వంత Spotify సైన్ ఇన్‌తో చేస్తుంది), ఆ తర్వాత సెట్టింగ్‌లు › బ్యాకప్ మరియు పునరుద్ధరణ › CSV ప్లేలిస్ట్‌ను దిగుమతి చేయి ఉపయోగించండి.</string>
-    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer లేదా Gaana నుండి ప్లేలిస్ట్ లింక్‌ను పేస్ట్ చేయండి.</string>
+    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music లేదా Deezer నుండి ప్లేలిస్ట్ లింక్‌ను పేస్ట్ చేయండి.</string>
     <string name="import_playlist_paste">లింక్ పేస్ట్ చేయండి</string>
     <string name="import_playlist_how">ఇతర యాప్‌లో ప్లేలిస్ట్ తెరిచి, Share నొక్కి, ఆ తర్వాత Copy link నొక్కండి. అది పబ్లిక్‌గా ఉండాలి.</string>
     <string name="import_playlist_found">%1$s లింక్. తీసుకురావడానికి దిగుమతి చేయి నొక్కండి.</string>
     <string name="import_playlist_unknown">ఇది ఈ యాప్‌లలో దేనికీ చెందిన ప్లేలిస్ట్ లేదా ఆల్బమ్ లింక్ కాదు.</string>
     <string name="import_playlist_checked">%2$dలో %1$d తనిఖీ చేశాం</string>
     <string name="import_playlist_cut">%1$s ఈ జాబితాలోని మొదటి %2$d పాటలను మాత్రమే షేర్ చేస్తుంది, కాబట్టి ఆ తర్వాతివి దిగుమతి కాలేదు.</string>
-    <string name="import_playlist_other">ఇతర యాప్‌లు</string>
-    <string name="import_playlist_other_where">ఆ యాప్ నుండి (లేదా TuneMyMusic వంటి సైట్ నుండి) ప్లేలిస్ట్‌ను CSV ఫైల్‌గా ఎగుమతి చేయండి, ఆ తర్వాత సెట్టింగ్‌లు › బ్యాకప్ మరియు పునరుద్ధరణ › CSV ప్లేలిస్ట్‌ను దిగుమతి చేయి ఉపయోగించండి.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music మరియు ఇతరాలు: ప్లేలిస్ట్‌ను CSV ఫైల్‌గా ఎగుమతి చేసి ఇక్కడ ఎంచుకోండి</string>
     <string name="search_offline">ఈ ఫోన్‌లోని పాటలను వెతకండి…</string>
     <string name="search_offline_notice">కనెక్షన్ లేదు. ఆఫ్‌లైన్‌లో ప్లే అయ్యే పాటలు చూపబడుతున్నాయి: డౌన్‌లోడ్ చేసినవి, కాష్ చేసినవి మరియు ఈ పరికరంలోనివి.</string>
     <string name="offline_home_group">కనెక్షన్ లేనప్పుడు హోమ్</string>
@@ -833,7 +813,7 @@
     <string name="whats_new_core_local_music_desc">మీ ఫోన్‌లోని సంగీత ఫైల్‌లు అదే లైబ్రరీ, క్యూ మరియు ప్లేయర్‌ను పంచుకుంటాయి.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">రూపం &amp; అనుభూతి</annotation> యాప్ రూపాన్ని మారుస్తుంది</string>
     <string name="whats_new_import_title"><annotation type="accent">ఏ యాప్ నుండైనా</annotation> ప్లేలిస్ట్‌లు తెచ్చుకోండి</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer లేదా Gaana లింక్‌ను పేస్ట్ చేయండి. Blazify యాప్‌ను గుర్తించి ప్రతి పాటను కనుగొంటుంది.</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music లేదా Deezer లింక్‌ను పేస్ట్ చేయండి. Blazify యాప్‌ను గుర్తించి ప్రతి పాటను కనుగొంటుంది.</string>
     <string name="wrapped_msg_1_tease">మీరు నిరాశ చెందరని నిజంగా ఆశిస్తున్నాను...</string>
     <string name="wrapped_msg_1_reveal">అది **%d నిమిషాలు**. ఇప్పుడే వార్మప్ చేస్తున్నారా?</string>
     <string name="wrapped_msg_2_tease">నీళ్ల లోతు చూస్తున్నారా?</string>

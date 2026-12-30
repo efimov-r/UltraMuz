@@ -70,7 +70,6 @@
     <string name="advanced_login">Logar com token</string>
     <string name="token_hidden">Toque para mostrar o token</string>
     <string name="token_shown">Toque novamente para copiar ou editar</string>
-    <string name="percentage_format">%d%%</string>
     <string name="clear_song_cache_dialog">Você tem certeza que quer limpar todas as músicas em cache?</string>
     <string name="clear_downloads_dialog">Você tem certeza que você quer limpar todos os downloads?</string>
     <string name="not_logged_in_youtube">Não conectado ao YouTube</string>
@@ -81,9 +80,6 @@
     <string name="cancel">Cancelar</string>
     <string name="auto_download_on_like">Baixar automaticamente ao curtir</string>
     <string name="auto_download_on_like_desc">Baixa músicas automaticamente quando você as curte</string>
-    <string name="import_online">Importar uma playlist M3U</string>
-    <string name="import_csv">Importar uma playlist CSV</string>
-    <string name="playlist_add_local_to_synced_note">OBSERVAÇÃO: Adicionar músicas locais as playlist sincronizadas ou remotas não é suportado. Qualquer outra combinação é valida</string>
     <string name="yt_sync">Sincronizar automaticamente com a conta</string>
     <string name="more_content">Mais conteúdo</string>
     <string name="swipe_sensitivity">Sensibilidade ao deslizar no mini tocador</string>
@@ -147,7 +143,6 @@
     <string name="shuffle_playlist_first">Embaralhar playlist ou álbum primeiro</string>
     <string name="shuffle_playlist_first_desc">Quando no aleatório, tocar todas as músicas da playlist ou álbum atual primeiro, depois tocar conteúdo similar</string>
     <string name="show_wrapped_card">Mostrar cartão da retrospectiva</string>
-    <string name="none">Nenhum</string>
     <string name="album_art_for">Arte de álbum para %s</string>
     <string name="wrapped_total_albums_title">Você já ouviu</string>
     <string name="wrapped_total_albums_subtitle">álbuns únicos!</string>
@@ -195,7 +190,6 @@
     <string name="error_file_read">Não foi possível ler o arquivo</string>
     <string name="error_file_open">Não foi possível abrir o arquivo: %1$s</string>
     <string name="import_error_title">Erro de importação</string>
-    <string name="progress_percent">Progresso %s%%</string>
     <string name="open">Abrir</string>
     <string name="failed_to_create_image">Falha ao criar a imagem: %s</string>
     <string name="copied_title">Título copiado</string>
@@ -288,15 +282,6 @@
     <string name="recognize_music">Reconhecer música</string>
     <string name="tap_to_recognize">Toque para reconhecer</string>
     <string name="recognition_history">Histórico de reconhecimento</string>
-    <string name="map_csv_columns">Mapear colunas CSV</string>
-    <string name="first_row_is_header">A primeira linha é o cabeçalho</string>
-    <string name="artist_name_column">Coluna com o nome do artista</string>
-    <string name="song_title_column">Coluna com o título da música</string>
-    <string name="youtube_url_column">Coluna com URL do YouTube (Opcional)</string>
-    <string name="continue_action">Continuar</string>
-    <string name="importing_csv">Importando CSV…</string>
-    <string name="recently_converted">Convertido Recentemente</string>
-    <string name="column_label">Coluna %d</string>
     <string name="palette_teal">Verde-Azulado</string>
     <string name="prevent_duplicate_tracks_in_queue">Impedir faixas duplicadas na fila</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Quando adicionar uma faixa que já está na fila, ela será movida da sua posição anterior ao invés de ser adicionada novamente</string>
@@ -359,7 +344,6 @@
     <string name="restore">Restaurar</string>
     <string name="checking_previous_account">Verificando se há uma conta anterior…</string>
     <string name="no_account_found">Nenhuma conta encontrada</string>
-    <string name="importing_playlist">Importando playlist…</string>
     <string name="filter_profiles">Perfis</string>
     <string name="upload_songs">Enviar músicas</string>
     <string name="uploading">Enviando…</string>
@@ -780,17 +764,13 @@
     <string name="artist_you_and">Você e %1$s</string>
     <string name="star_prompt_title_short">Curtindo o Blazify?</string>
     <string name="star_prompt_body_short">Uma estrela no GitHub ajuda outras pessoas a encontrá-lo. É grátis e sem anúncios.</string>
-    <string name="import_spotify_csv_tip">Para a lista completa, exporte como arquivo CSV (o Exportify faz isso com o seu próprio login do Spotify) e use Configurações › Backup e restauração › Importar uma playlist CSV.</string>
-    <string name="import_playlist_any">Cole o link de uma playlist do Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana.</string>
+    <string name="import_playlist_any">Cole o link de uma playlist do Spotify, Apple Music, YouTube Music ou Deezer.</string>
     <string name="import_playlist_paste">Colar o link</string>
     <string name="import_playlist_how">No outro app, abra a playlist, toque em Compartilhar e depois em Copiar link. Ela precisa ser pública.</string>
     <string name="import_playlist_found">Link de %1$s. Toque em Importar para trazê-la.</string>
     <string name="import_playlist_unknown">Este não é um link de playlist nem de álbum de nenhum desses apps.</string>
     <string name="import_playlist_checked">%1$d de %2$d verificadas</string>
     <string name="import_playlist_cut">%1$s só compartilha as primeiras %2$d músicas desta lista, então o restante não foi importado.</string>
-    <string name="import_playlist_other">Outros apps</string>
-    <string name="import_playlist_other_where">Exporte a playlist como arquivo CSV nesse app (ou em um site como o TuneMyMusic) e use Configurações › Backup e restauração › Importar uma playlist CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music e outros: exporte a playlist como arquivo CSV e escolha aqui</string>
     <string name="festival_greeting_halloween">Feliz Halloween</string>
     <string name="star_prompt_already">Já dei estrela</string>
     <string name="update_prompt_title">Chegou o Blazify %s</string>
@@ -853,7 +833,7 @@
     <string name="whats_new_core_local_music_desc">Os arquivos de música do seu celular usam a mesma biblioteca, fila e tocador.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aparência</annotation> muda o estilo do app</string>
     <string name="whats_new_import_title">Traga playlists de <annotation type="accent">qualquer app</annotation></string>
-    <string name="whats_new_import_desc">Cole um link do Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana. O Blazify reconhece o app e encontra cada música.</string>
+    <string name="whats_new_import_desc">Cole um link do Spotify, Apple Music, YouTube Music ou Deezer. O Blazify reconhece o app e encontra cada música.</string>
     <string name="together_paste">Colar</string>
     <string name="wrapped_msg_1_tease">Tomara que você não fique decepcionado...</string>
     <string name="wrapped_msg_1_reveal">São **%d minutos**. Só aquecendo?</string>

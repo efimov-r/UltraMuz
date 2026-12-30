@@ -218,7 +218,6 @@
     <string name="backup_create_failed">No se pudo crear la copia de seguridad</string>
     <string name="restore_failed">No se pudo restaurar la copia de seguridad</string>
     <string name="dismiss">Desestimar</string>
-    <string name="preview">Vista previa</string>
     <string name="about">Sobre</string>
     <string name="squiggly">Ondulado</string>
     <string name="pause">Pausar</string>

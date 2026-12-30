@@ -116,7 +116,6 @@
     <string name="delete_playlist_desc">Afspeellijst verwijderen</string>
     <string name="sync_playlist_desc">Synchroniseer afspeellijst met YouTube Music</string>
     <string name="show_wrapped_card">Toon Wrapped</string>
-    <string name="progress_percent">Vooruitgang %s%%</string>
     <string name="copied_title">Titel gekopieerd</string>
     <string name="copied_artist">Artiest gekopieerd</string>
     <string name="download_playlist_desc">Alle nummers downloaden voor offline afspelen</string>
@@ -131,18 +130,13 @@
     <string name="seek_seconds_addup">Muziek progressief doorzoeken</string>
     <string name="wavy">Golvend</string>
     <string name="seek_seconds_addup_description">voegt 5 seconden toe bij elke skip</string>
-    <string name="import_online">Importeer een \"m3u\" afspeellijst</string>
-    <string name="import_csv">Importeer een \"csv\" afspeellijst</string>
     <string name="enable_better_lyrics">Better Lyrics</string>
     <string name="set_quick_picks">Snelle keuzes instellen</string>
     <string name="play_pause">Afspelen/Pauzeer</string>
-    <string name="none">Geen</string>
     <string name="crop_album_art">Albumhoes bijsnijden</string>
     <string name="remember_shuffle_and_repeat">Behoud de shuffle- en herhaalmodus</string>
     <string name="remember_shuffle_and_repeat_desc">Behoud de shuffle- en herhaalmodus bij het opnieuw opstarten van de app</string>
     <string name="crop_album_art_desc">Dwing een vierkante beeldverhouding door videominiaturen bij te snijden</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="playlist_add_local_to_synced_note">Opmerking: het toevoegen van lokale nummers aan gesynchroniseerde/externe afspeellijsten wordt niet ondersteund. Alle andere combinaties zijn geldig</string>
     <string name="auto_download_on_like_desc">Download automatisch nummers die je leuk vindt</string>
     <string name="all_time">Altijd</string>
     <string name="likes">Vind-ik-leuks</string>
@@ -492,16 +486,6 @@
     <string name="recognition_notification_no_match">Niets gevonden</string>
     <string name="recognition_notification_failed">Herkenning mislukt</string>
     <string name="listen_on_blazify">Luister op Blazify</string>
-    <string name="map_csv_columns">CSV-kolommen koppelen</string>
-    <string name="first_row_is_header">Eerste rij is koptekst</string>
-    <string name="artist_name_column">Kolom artiestennaam</string>
-    <string name="song_title_column">Kolom nummertitel</string>
-    <string name="youtube_url_column">Kolom YouTube-URL (optioneel)</string>
-    <string name="continue_action">Doorgaan</string>
-    <string name="importing_csv">CSV importeren…</string>
-    <string name="importing_playlist">Afspeellijst importeren…</string>
-    <string name="recently_converted">Onlangs omgezet</string>
-    <string name="column_label">Kolom %d</string>
     <string name="speed_dial">Snelkiezer</string>
     <string name="pin_to_speed_dial">Vastzetten in snelkiezer</string>
     <string name="unpin_from_speed_dial">Losmaken uit snelkiezer</string>
@@ -780,17 +764,13 @@
     <string name="update_prompt_title">Blazify %s is er</string>
     <string name="update_prompt_body">Nieuwe functies en verbeteringen staan klaar. Je muziek en bibliotheek blijven precies zoals ze zijn.</string>
     <string name="update_prompt_update">Bijwerken</string>
-    <string name="import_spotify_csv_tip">Voor de hele lijst exporteer je die als CSV-bestand (Exportify doet dat met je eigen Spotify-login) en gebruik je daarna Instellingen › Back-up en herstel › CSV-afspeellijst importeren.</string>
-    <string name="import_playlist_any">Plak een afspeellijstlink uit Spotify, Apple Music, YouTube Music, JioSaavn, Deezer of Gaana.</string>
+    <string name="import_playlist_any">Plak een afspeellijstlink uit Spotify, Apple Music, YouTube Music of Deezer.</string>
     <string name="import_playlist_paste">Link plakken</string>
     <string name="import_playlist_how">Open de afspeellijst in de andere app, tik op Delen en dan op Link kopiëren. Hij moet openbaar zijn.</string>
     <string name="import_playlist_found">Link uit %1$s. Tik op Importeren om hem over te zetten.</string>
     <string name="import_playlist_unknown">Dit is geen afspeellijst- of albumlink uit een van deze apps.</string>
     <string name="import_playlist_checked">%1$d van %2$d gecontroleerd</string>
     <string name="import_playlist_cut">%1$s deelt alleen de eerste %2$d nummers van deze lijst, dus alles daarna is niet geïmporteerd.</string>
-    <string name="import_playlist_other">Andere apps</string>
-    <string name="import_playlist_other_where">Exporteer de afspeellijst als CSV-bestand uit die app (of via een site als TuneMyMusic) en gebruik daarna Instellingen › Back-up en herstel › CSV-afspeellijst importeren.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music en andere: exporteer de afspeellijst als CSV-bestand en kies hem hier</string>
     <string name="search_offline">Zoek nummers op deze telefoon…</string>
     <string name="search_offline_notice">Geen verbinding. Nummers die offline spelen worden getoond: gedownload, gecached en op dit apparaat.</string>
     <string name="offline_home_group">Thuis zonder verbinding</string>
@@ -848,7 +828,7 @@
     <string name="whats_new_core_local_music_desc">Muziekbestanden op je telefoon delen dezelfde bibliotheek, wachtrij en speler.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Look &amp; Feel</annotation> geeft de app een nieuwe stijl</string>
     <string name="whats_new_import_title">Haal afspeellijsten uit <annotation type="accent">elke app</annotation></string>
-    <string name="whats_new_import_desc">Plak een link uit Spotify, Apple Music, YouTube Music, JioSaavn, Deezer of Gaana. Blazify herkent de app en vindt elk nummer.</string>
+    <string name="whats_new_import_desc">Plak een link uit Spotify, Apple Music, YouTube Music of Deezer. Blazify herkent de app en vindt elk nummer.</string>
     <string name="together_paste">Plakken</string>
     <string name="wrapped_msg_1_tease">Ik hoop echt dat je niet teleurgesteld bent...</string>
     <string name="wrapped_msg_1_reveal">Dat is **%d minuten**. Nog aan het opwarmen?</string>

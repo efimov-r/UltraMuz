@@ -59,7 +59,6 @@
     <string name="app_language">Idioma de la aplicación</string>
     <string name="enable_similar_content">Habilitar contenido similar</string>
     <string name="similar_content_desc">Añadir automáticamente más canciones similares cuando se alcance el final de la cola</string>
-    <string name="percentage_format">%d%%</string>
     <string name="clear_song_cache_dialog">¿Estás seguro de que quieres borrar todas las canciones en caché?</string>
     <string name="clear_downloads_dialog">¿Estás seguro de que quieres eliminar todas las descargas?</string>
     <string name="not_logged_in_youtube">No has iniciado sesión en YouTube</string>
@@ -81,9 +80,6 @@
     <string name="cancel">Cancelar</string>
     <string name="auto_download_on_like">Descargar automáticamente al dar me gusta</string>
     <string name="auto_download_on_like_desc">Descargar canciones automáticamente al darle a me gusta</string>
-    <string name="import_csv">Importar una lista de reproducción CSV</string>
-    <string name="import_online">Importar una lista de reproducción M3U</string>
-    <string name="playlist_add_local_to_synced_note">Nota: No es posible añadir canciones locales a listas de reproducción sincronizadas o remotas. Cualquier otra combinación es válida</string>
     <string name="yt_sync">Sincronización automática con la cuenta</string>
     <string name="more_content">Más contenido</string>
     <string name="swipe_sensitivity">Sensibilidad al deslizar el mini reproductor</string>
@@ -144,7 +140,6 @@
     <string name="delete_playlist_desc">Eliminar esta lista de reproducción de forma permanente</string>
     <string name="sync_playlist_desc">Sincronizar lista de reproducción con YouTube Music</string>
     <string name="enable_better_lyrics">Habilitar Better Lyrics</string>
-    <string name="none">Ninguno</string>
     <string name="shuffle_playlist_first">Mezclar primero la lista de reproducción o el álbum</string>
     <string name="shuffle_playlist_first_desc">Al reproducir en modo aleatorio, reproduce primero todas las canciones de la lista de reproducción o álbum actual antes de pasar al contenido similar</string>
     <string name="show_wrapped_card">Mostrar tarjeta Recap</string>
@@ -179,7 +174,6 @@
     <string name="wrapped_playlist_title">Tu Recap %s</string>
     <string name="wrapped_create_playlist">Crear lista de reproducción</string>
     <string name="wrapped_playlist_saved">Lista de reproducción guardada</string>
-    <string name="progress_percent">Progreso %s%%</string>
     <string name="open">Abrir</string>
     <string name="failed_to_create_image">No se pudo crear la imagen: %s</string>
     <string name="copied_title">Título copiado</string>
@@ -278,25 +272,16 @@
     <string name="ai_error_translation_failed">Traducción fallida</string>
     <string name="play_all">Reproducir todo</string>
     <string name="recognize_music">Identificar música</string>
-    <string name="youtube_url_column">Columna de URL de YouTube (opcional)</string>
     <string name="re_listen">Volver a escuchar</string>
     <string name="clear_recognition_history_confirm">¿Estás seguro de que quieres borrar todo el historial de identificación?</string>
     <string name="delete_from_history">Eliminar del historial</string>
-    <string name="artist_name_column">Columna de nombre del artista</string>
     <string name="clear_recognition_history">Borrar historial de identificación</string>
-    <string name="map_csv_columns">Asignar columnas CSV</string>
-    <string name="column_label">Columna %d</string>
     <string name="recognition_error">Error de identificación</string>
-    <string name="first_row_is_header">La primera fila es el encabezado</string>
     <string name="try_again">Inténtalo de nuevo</string>
     <string name="tap_to_recognize">Toca para identificar</string>
     <string name="recognition_history">Historial de identificación</string>
-    <string name="song_title_column">Columna de título de la canción</string>
-    <string name="recently_converted">Convertidos recientemente</string>
-    <string name="importing_csv">Importando CSV…</string>
     <string name="play_on_app">Reproducir en Blazify</string>
     <string name="listening">Escuchando…</string>
-    <string name="continue_action">Continuar</string>
     <string name="hide_youtube_shorts">Ocultar YouTube Shorts</string>
     <string name="prevent_duplicate_tracks_in_queue">Evitar pistas duplicadas en la cola</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Al agregar una pista que ya está en la cola, se moverá desde su posición anterior en lugar de añadirse de nuevo</string>
@@ -349,7 +334,6 @@
     <string name="hide_changelog">Ocultar registro de cambios</string>
     <string name="view_changelog">Ver registro de cambios</string>
     <string name="failed_to_check_updates">Error al buscar actualizaciones: %s</string>
-    <string name="importing_playlist">Importando lista de reproducción…</string>
     <string name="logout_dialog_title">¿Conservar los datos de la biblioteca?</string>
     <string name="logout_dialog_message">¿Quieres conservar tus listas de reproducción y los datos de tu biblioteca? Las canciones descargadas se conservarán igualmente</string>
     <string name="logout_keep">Conservar</string>
@@ -780,17 +764,13 @@
     <string name="artist_you_and">Tú y %1$s</string>
     <string name="star_prompt_title_short">¿Te gusta Blazify?</string>
     <string name="star_prompt_body_short">Una estrella en GitHub ayuda a que otros lo encuentren. Es gratis y sin anuncios.</string>
-    <string name="import_spotify_csv_tip">Para la lista completa, expórtala como archivo CSV (Exportify lo hace con tu propio inicio de sesión de Spotify) y luego usa Ajustes › Copia de seguridad y restauración › Importar una playlist CSV.</string>
-    <string name="import_playlist_any">Pega el enlace de una lista de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana.</string>
+    <string name="import_playlist_any">Pega el enlace de una lista de Spotify, Apple Music, YouTube Music o Deezer.</string>
     <string name="import_playlist_paste">Pegar el enlace</string>
     <string name="import_playlist_how">En la otra app, abre la lista, toca Compartir y luego Copiar enlace. Tiene que ser pública.</string>
     <string name="import_playlist_found">Enlace de %1$s. Toca Importar para traerla.</string>
     <string name="import_playlist_unknown">Este no es un enlace de lista ni de álbum de ninguna de estas apps.</string>
     <string name="import_playlist_checked">%1$d de %2$d revisadas</string>
     <string name="import_playlist_cut">%1$s solo comparte las primeras %2$d canciones de esta lista, así que las demás no se importaron.</string>
-    <string name="import_playlist_other">Otras apps</string>
-    <string name="import_playlist_other_where">Exporta la lista como archivo CSV desde esa app (o con un sitio como TuneMyMusic) y luego usa Ajustes › Copia de seguridad y restauración › Importar una playlist CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music y otras: exporta la lista como archivo CSV y elígela aquí</string>
     <string name="festival_greeting_halloween">Feliz Halloween</string>
     <string name="star_prompt_already">Ya le di una estrella</string>
     <string name="update_prompt_title">Ya está aquí Blazify %s</string>
@@ -853,7 +833,7 @@
     <string name="whats_new_core_local_music_desc">Los archivos de música de tu teléfono comparten la misma biblioteca, cola y reproductor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspecto</annotation> cambia el estilo de la app</string>
     <string name="whats_new_import_title">Trae tus listas desde <annotation type="accent">cualquier app</annotation></string>
-    <string name="whats_new_import_desc">Pega un enlace de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Blazify reconoce la app y encuentra cada canción.</string>
+    <string name="whats_new_import_desc">Pega un enlace de Spotify, Apple Music, YouTube Music o Deezer. Blazify reconoce la app y encuentra cada canción.</string>
     <string name="together_paste">Pegar</string>
     <string name="wrapped_msg_1_tease">Ojalá no te decepcione...</string>
     <string name="wrapped_msg_1_reveal">Son **%d minutos**. ¿Calentando motores?</string>

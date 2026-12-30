@@ -182,7 +182,6 @@
     <string name="backup_create_failed">Kunde inte skapa säkerhetskopia</string>
     <string name="restore_failed">Kunde inte återställa säkerhetskopian</string>
     <string name="dismiss">Stäng</string>
-    <string name="preview">Förhandsvisning</string>
     <string name="about">Om</string>
     <plurals name="n_selected">
         <item quantity="one">%d vald</item>

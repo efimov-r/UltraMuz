@@ -48,7 +48,6 @@
     <string name="last_song_listened">根据最后听的那首歌</string>
     <string name="enable_similar_content">启用相似内容</string>
     <string name="similar_content_desc">在待播列表快结束时，自动添加更多相似歌曲</string>
-    <string name="percentage_format">%d%%</string>
     <string name="app_language">应用语言</string>
     <string name="auto_download_on_like">点赞后自动下载</string>
     <string name="auto_download_on_like_desc">当您点赞某首歌曲时，将自动下载这首歌</string>
@@ -82,9 +81,6 @@
     <string name="now_playing">正在播放</string>
     <string name="yt_sync">与账号自动同步</string>
     <string name="more_content">更多内容</string>
-    <string name="import_online">导入 M3U 格式的播放列表</string>
-    <string name="import_csv">导入 CSV 格式的播放列表</string>
-    <string name="playlist_add_local_to_synced_note">注意：不支持将本地歌曲添加到同步或远程播放列表，其他任何组合均有效</string>
     <string name="swipe_sensitivity">迷你播放器滑动灵敏度</string>
     <string name="clear_image_cache_dialog">确定要清除所有已缓存的图片吗？</string>
     <string name="disable">禁用</string>
@@ -145,7 +141,6 @@
     <string name="cache_size_warning_title">且慢！</string>
     <string name="cache_size_warning_message">您选择的限制（%1$s）小于应用当前使用的限制。继续可能会导致部分已缓存的 %2$s 被移除。仍要继续？</string>
     <string name="cache_size_warning_confirm">继续</string>
-    <string name="none">无</string>
     <string name="album_art_for">%s 的专辑封面</string>
     <string name="wrapped_total_albums_title">您已听了</string>
     <string name="wrapped_total_albums_subtitle">独特的专辑！</string>
@@ -178,7 +173,6 @@
     <string name="wrapped_playlist_title">您的 %s 年度总结</string>
     <string name="wrapped_create_playlist">创建播放列表</string>
     <string name="wrapped_playlist_saved">播放列表已保存</string>
-    <string name="progress_percent">进度 %s%%</string>
     <string name="open">打开</string>
     <string name="failed_to_create_image">无法创建图片：%s</string>
     <string name="copied_title">标题已复制</string>
@@ -274,25 +268,16 @@
     <string name="play_all">播放全部</string>
     <string name="ai_translation_transcribed">转录</string>
     <string name="recognize_music">识别音乐</string>
-    <string name="youtube_url_column">YouTube 网址列（可选）</string>
     <string name="re_listen">重听</string>
     <string name="clear_recognition_history_confirm">确定要清除所有识别历史吗？</string>
     <string name="delete_from_history">从历史中删除</string>
-    <string name="artist_name_column">音乐人名称列</string>
     <string name="clear_recognition_history">清除识别历史</string>
-    <string name="map_csv_columns">映射 CSV 列</string>
-    <string name="column_label">列 %d</string>
     <string name="recognition_error">识别错误</string>
-    <string name="first_row_is_header">首行是标题</string>
     <string name="try_again">重试</string>
     <string name="tap_to_recognize">点击识别</string>
     <string name="recognition_history">识别历史</string>
-    <string name="song_title_column">歌曲标题列</string>
-    <string name="recently_converted">最近转换</string>
-    <string name="importing_csv">正在导入 CSV…</string>
     <string name="play_on_app">在 Blazify 上播放</string>
     <string name="listening">正在听…</string>
-    <string name="continue_action">继续</string>
     <string name="hide_youtube_shorts">隐藏 YouTube Shorts 短视频</string>
     <string name="prevent_duplicate_tracks_in_queue">防止待播列表中出现重复曲目</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">如果添加的曲目已在待播列表中，则会将其从先前位置移动，而不是再次添加</string>
@@ -333,7 +318,6 @@
     <string name="view_changelog">查看更新日志</string>
     <string name="failed_to_check_updates">无法检查更新：%s</string>
     <string name="found_in_settings_content">可在“设置”&gt;“内容”中找到</string>
-    <string name="importing_playlist">正在导入播放列表…</string>
     <string name="logout_dialog_title">保留媒体库数据？</string>
     <string name="logout_dialog_message">要保留您的播放列表和媒体库数据吗？已下载的歌曲将始终保留</string>
     <string name="logout_keep">保留</string>
@@ -770,17 +754,13 @@
     <string name="artist_you_and">你和%1$s</string>
     <string name="star_prompt_title_short">喜欢 Blazify 吗？</string>
     <string name="star_prompt_body_short">在 GitHub 上点个星，能帮更多人发现它。免费，无广告。</string>
-    <string name="import_spotify_csv_tip">要导入完整列表，请先导出为 CSV 文件（Exportify 可用你自己的 Spotify 登录完成），然后使用 设置 › 备份与恢复 › 导入 CSV 播放列表。</string>
-    <string name="import_playlist_any">粘贴来自 Spotify、Apple Music、YouTube Music、JioSaavn、Deezer 或 Gaana 的播放列表链接。</string>
+    <string name="import_playlist_any">粘贴来自 Spotify、Apple Music、YouTube Music 或 Deezer 的播放列表链接。</string>
     <string name="import_playlist_paste">粘贴链接</string>
     <string name="import_playlist_how">在另一个应用中打开播放列表，点击“分享”，再点击“复制链接”。播放列表必须是公开的。</string>
     <string name="import_playlist_found">来自 %1$s 的链接。点击“导入”即可搬过来。</string>
     <string name="import_playlist_unknown">这不是这些应用中的播放列表或专辑链接。</string>
     <string name="import_playlist_checked">已检查 %1$d / %2$d</string>
     <string name="import_playlist_cut">%1$s 只分享此列表的前 %2$d 首歌曲，之后的歌曲未能导入。</string>
-    <string name="import_playlist_other">其他应用</string>
-    <string name="import_playlist_other_where">在该应用中（或通过 TuneMyMusic 等网站）将播放列表导出为 CSV 文件，然后使用 设置 › 备份与恢复 › 导入 CSV 播放列表。</string>
-    <string name="import_playlist_other_desc">Tidal、Amazon Music 等：将播放列表导出为 CSV 文件，然后在这里选择</string>
     <string name="festival_greeting_halloween">万圣节快乐</string>
     <string name="star_prompt_already">已经点过星了</string>
     <string name="update_prompt_title">Blazify %s 来了</string>
@@ -843,7 +823,7 @@
     <string name="whats_new_core_local_music_desc">手机上的音乐文件共用同一个媒体库、待播列表和播放器。</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">外观与体验</annotation>重塑应用风格</string>
     <string name="whats_new_import_title">从<annotation type="accent">任何应用</annotation>导入播放列表</string>
-    <string name="whats_new_import_desc">粘贴来自 Spotify、Apple Music、YouTube Music、JioSaavn、Deezer 或 Gaana 的链接。Blazify 会识别应用并找到每首歌。</string>
+    <string name="whats_new_import_desc">粘贴来自 Spotify、Apple Music、YouTube Music 或 Deezer 的链接。Blazify 会识别应用并找到每首歌。</string>
     <string name="together_paste">粘贴</string>
     <string name="wrapped_msg_1_tease">真心希望您不会失望……</string>
     <string name="wrapped_msg_1_reveal">一共 **%d 分钟**。还在热身吗？</string>

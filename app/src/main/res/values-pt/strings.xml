@@ -212,7 +212,6 @@
     <string name="action_restore">Restaurar</string>
     <string name="action_backup">Efetuar Cópia</string>
     <string name="backup_create_failed">Não foi possível criar a cópia de segurança</string>
-    <string name="preview">Prever</string>
     <string name="pause_listen_history">Pausar histórico de reprodução</string>
     <string name="clear_listen_history">Limpar histórico de reprodução</string>
     <string name="storage">Armazenamento</string>

@@ -217,7 +217,6 @@
     <string name="disable_screenshot">Zakázat snímky obrazovky</string>
     <string name="enable_lrclib">Povolit poskytovatele textů LrcLib</string>
     <string name="hide_explicit">Skrýt explicitní obsah</string>
-    <string name="preview">Náhled</string>
     <string name="delete_playlist_confirm">Opravdu chcete odstranit playlist „%s“?</string>
     <string name="theme">Motiv</string>
     <string name="action_logout">Odhlásit se</string>

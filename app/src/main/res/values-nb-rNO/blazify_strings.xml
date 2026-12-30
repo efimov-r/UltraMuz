@@ -175,9 +175,6 @@
     <string name="persistent_shuffle_desc">Behold omstokking på når du starter nye sanger eller spillelister</string>
     <string name="remember_shuffle_and_repeat">Husk omstokking og gjentakelse</string>
     <string name="remember_shuffle_and_repeat_desc">Husk innstillingene for omstokking og gjentakelse når appen startes på nytt</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Importer en M3U-spilleliste</string>
-    <string name="import_csv">Importer en CSV-spilleliste</string>
     <string name="import_spotify">Importer fra Spotify</string>
     <string name="repeat_times">Spill denne noen ganger</string>
     <string name="repeat_times_hint">Gjenta sangen et bestemt antall ganger, og fortsett så videre</string>
@@ -191,7 +188,6 @@
     <string name="import_spotify_missing">Ikke funnet: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify deler bare de første 100 sangene i en spilleliste, så resten ble ikke importert.</string>
     <string name="import_spotify_failed">Kunne ikke lese den spillelisten. Sjekk lenken, og at spillelisten er offentlig.</string>
-    <string name="playlist_add_local_to_synced_note">MERK: Det er ikke støtte for å legge til lokale sanger i synkroniserte eller eksterne spillelister. Alle andre kombinasjoner er gyldige</string>
     <string name="export_playlist">Eksporter spilleliste</string>
     <string name="export_as_csv">Eksporter som CSV</string>
     <string name="export_as_m3u">Eksporter som M3U</string>
@@ -315,7 +311,6 @@
     <string name="cache_size_warning_title">Vent litt!</string>
     <string name="cache_size_warning_message">Grensen du har valgt (%1$s) er mindre enn det appen bruker nå. Hvis du fortsetter, kan noen hurtiglagrede %2$s bli fjernet. Fortsette likevel?</string>
     <string name="cache_size_warning_confirm">Fortsett</string>
-    <string name="none">Ingen</string>
     <string name="album_art_for">Albumomslag for %s</string>
     <string name="wrapped_total_albums_title">Du har hørt på</string>
     <string name="wrapped_total_albums_subtitle">ulike album!</string>
@@ -377,7 +372,6 @@
     <string name="found_in_settings_content">Finnes under Innstillinger &gt; Innhold</string>
     <string name="your_daily_discover">Dagens oppdagelser</string>
     <string name="plays">avspillinger</string>
-    <string name="progress_percent">Fremdrift %s%%</string>
     <string name="open">Åpne</string>
     <string name="failed_to_create_image">Kunne ikke lage bilde: %s</string>
     <string name="copied_title">Tittel kopiert</string>
@@ -487,16 +481,6 @@
     <string name="recognition_notification_no_match">Fant ingen treff</string>
     <string name="recognition_notification_failed">Gjenkjenningen mislyktes</string>
     <string name="listen_on_blazify">Lytt på Blazify</string>
-    <string name="map_csv_columns">Tilordne CSV-kolonner</string>
-    <string name="first_row_is_header">Første rad er overskrift</string>
-    <string name="artist_name_column">Kolonne for artistnavn</string>
-    <string name="song_title_column">Kolonne for sangtittel</string>
-    <string name="youtube_url_column">Kolonne for YouTube-URL (valgfritt)</string>
-    <string name="continue_action">Fortsett</string>
-    <string name="importing_csv">Importerer CSV…</string>
-    <string name="importing_playlist">Importerer spilleliste…</string>
-    <string name="recently_converted">Nylig konvertert</string>
-    <string name="column_label">Kolonne %d</string>
     <string name="speed_dial">Kortnummer</string>
     <string name="pin_to_speed_dial">Fest til kortnummer</string>
     <string name="unpin_from_speed_dial">Løsne fra kortnummer</string>
@@ -767,17 +751,13 @@
     <string name="update_prompt_title">Blazify %s er her</string>
     <string name="update_prompt_body">Nye funksjoner og rettelser er klare. Musikken og biblioteket ditt forblir akkurat som før.</string>
     <string name="update_prompt_update">Oppdater</string>
-    <string name="import_spotify_csv_tip">For hele listen kan du eksportere den som en CSV-fil (Exportify gjør det med din egen Spotify-innlogging), og så bruke Innstillinger › Sikkerhetskopiering og gjenoppretting › Importer en CSV-spilleliste.</string>
-    <string name="import_playlist_any">Lim inn en spillelistelenke fra Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana.</string>
+    <string name="import_playlist_any">Lim inn en spillelistelenke fra Spotify, Apple Music, YouTube Music eller Deezer.</string>
     <string name="import_playlist_paste">Lim inn lenken</string>
     <string name="import_playlist_how">Åpne spillelisten i den andre appen, trykk Del og så Kopier lenke. Den må være offentlig.</string>
     <string name="import_playlist_found">Lenke fra %1$s. Trykk Importer for å hente den.</string>
     <string name="import_playlist_unknown">Dette er ikke en spilleliste- eller albumlenke fra noen av disse appene.</string>
     <string name="import_playlist_checked">%1$d av %2$d sjekket</string>
     <string name="import_playlist_cut">%1$s deler bare de første %2$d sangene i denne listen, så resten ble ikke importert.</string>
-    <string name="import_playlist_other">Andre apper</string>
-    <string name="import_playlist_other_where">Eksporter spillelisten som en CSV-fil fra den appen (eller via et nettsted som TuneMyMusic), og bruk så Innstillinger › Sikkerhetskopiering og gjenoppretting › Importer en CSV-spilleliste.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music og andre: eksporter spillelisten som en CSV-fil og velg den her</string>
     <string name="search_offline">Søk etter sanger på denne telefonen…</string>
     <string name="search_offline_notice">Ingen tilkobling. Viser sanger som kan spilles uten nett: nedlastede, hurtiglagrede og på denne enheten.</string>
     <string name="offline_home_group">Hjem uten tilkobling</string>
@@ -833,7 +813,7 @@
     <string name="whats_new_core_local_music_desc">Musikkfiler på telefonen deler samme bibliotek, kø og spiller.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Utseende og følelse</annotation> gir appen ny stil</string>
     <string name="whats_new_import_title">Hent spillelister fra <annotation type="accent">hvilken som helst app</annotation></string>
-    <string name="whats_new_import_desc">Lim inn en lenke fra Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana. Blazify kjenner igjen appen og finner hver sang.</string>
+    <string name="whats_new_import_desc">Lim inn en lenke fra Spotify, Apple Music, YouTube Music eller Deezer. Blazify kjenner igjen appen og finner hver sang.</string>
     <string name="wrapped_msg_1_tease">Jeg håper virkelig at du ikke blir skuffet...</string>
     <string name="wrapped_msg_1_reveal">Det er **%d minutter**. Bare oppvarming?</string>
     <string name="wrapped_msg_2_tease">Kjenner du på vannet, eller?</string>

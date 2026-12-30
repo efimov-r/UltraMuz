@@ -212,7 +212,6 @@
     <string name="enable_lrclib">A LrcLib dalszöveg szolgáltató engedélyezése</string>
     <string name="hide_explicit">Felnőtt tartalom elrejtése</string>
     <string name="dismiss">Elrejtés</string>
-    <string name="preview">Előnézet</string>
     <string name="pause">Szünet</string>
     <string name="theme_mode">Téma mód</string>
     <string name="color_palette">Színpaletta</string>

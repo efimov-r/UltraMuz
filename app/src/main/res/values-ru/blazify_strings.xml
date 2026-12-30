@@ -66,10 +66,6 @@
     <string name="more_content">Доп. контент</string>
     <string name="general">Общие</string>
     <string name="set_quick_picks">Выбрать тип рекомендаций</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Импортировать плейлист M3U</string>
-    <string name="import_csv">Импортировать плейлист CSV</string>
-    <string name="playlist_add_local_to_synced_note">ПРИМЕЧАНИЕ: Добавление локальных треков в синхронизированные или удаленные плейлисты не поддерживается. Любые другие комбинации допустимы</string>
     <string name="auto_download_on_like">Автоскачивание при отметке «Нравится»</string>
     <string name="auto_download_on_like_desc">Автоматически скачивать треки, отмечаемые как понравившиеся</string>
     <string name="clear_song_cache_dialog">Вы уверены, что хотите очистить все закэшированные треки?</string>
@@ -145,7 +141,6 @@
     <string name="delete_playlist_desc">Удалить этот плейлист навсегда</string>
     <string name="sync_playlist_desc">Синхронизировать этот плейлист с YouTube Music</string>
     <string name="enable_better_lyrics">Включить Better Lyrics</string>
-    <string name="none">Нет</string>
     <string name="shuffle_playlist_first">Сначала перемешать плейлист или альбом</string>
     <string name="shuffle_playlist_first_desc">При перемешивании проигрывать все треки из текущего плейлиста или альбома перед переходом к похожему контенту</string>
     <string name="show_wrapped_card">Показать карточку Wrapped</string>
@@ -181,7 +176,6 @@
     <string name="wrapped_playlist_title">Ваш Wrapped %s</string>
     <string name="wrapped_create_playlist">Создать плейлист</string>
     <string name="wrapped_playlist_saved">Плейлист сохранён</string>
-    <string name="progress_percent">Прогресс %s%%</string>
     <string name="open">Открыть</string>
     <string name="failed_to_create_image">Не удалось создать изображение: %s</string>
     <string name="copied_title">Название скопировано</string>
@@ -280,25 +274,16 @@
     <string name="ai_error_translation_failed">Ошибка перевода</string>
     <string name="play_all">Играть все</string>
     <string name="recognize_music">Распознать музыку</string>
-    <string name="youtube_url_column">Столбец ссылки на YouTube (необязательно)</string>
     <string name="re_listen">Прослушать снова</string>
     <string name="clear_recognition_history_confirm">Вы уверены, что хотите очистить всю историю распознавания?</string>
     <string name="delete_from_history">Удалить из истории</string>
-    <string name="artist_name_column">Столбец имени исполнителя</string>
     <string name="clear_recognition_history">Очистить историю распознавания</string>
-    <string name="map_csv_columns">Сопоставление столбцов CSV</string>
-    <string name="column_label">Столбец %d</string>
     <string name="recognition_error">Ошибка распознавания</string>
-    <string name="first_row_is_header">Первая строка — заголовок</string>
     <string name="try_again">Попробовать снова</string>
     <string name="tap_to_recognize">Нажмите, чтобы распознать</string>
     <string name="recognition_history">История распознавания</string>
-    <string name="song_title_column">Столбец названия трека</string>
-    <string name="recently_converted">Недавно конвертированные</string>
-    <string name="importing_csv">Импорт CSV…</string>
     <string name="play_on_app">Играть в Blazify</string>
     <string name="listening">Слушаем…</string>
-    <string name="continue_action">Продолжить</string>
     <string name="hide_youtube_shorts">Скрыть YouTube Shorts</string>
     <string name="prevent_duplicate_tracks_in_queue">Исключать дубликаты в очереди</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Если трек уже есть в очереди, он будет перемещён, а не добавлен повторно</string>
@@ -361,7 +346,6 @@
     <string name="restore">Восстановить</string>
     <string name="checking_previous_account">Поиск предыдущего аккаунта…</string>
     <string name="no_account_found">Аккаунт не найден</string>
-    <string name="importing_playlist">Импорт плейлиста…</string>
     <string name="filter_profiles">Профили</string>
     <string name="upload_songs">Загрузить треки</string>
     <string name="uploading">Загрузка…</string>
@@ -785,17 +769,13 @@
     <string name="artist_you_and">Вы и %1$s</string>
     <string name="star_prompt_title_short">Нравится Blazify?</string>
     <string name="star_prompt_body_short">Звезда на GitHub помогает другим найти его. Бесплатно и без рекламы.</string>
-    <string name="import_spotify_csv_tip">Чтобы получить весь список, экспортируйте его в CSV (Exportify делает это через ваш вход в Spotify), затем откройте Настройки › Резервное копирование › Импорт плейлиста CSV.</string>
-    <string name="import_playlist_any">Вставьте ссылку на плейлист из Spotify, Apple Music, YouTube Music, JioSaavn, Deezer или Gaana.</string>
+    <string name="import_playlist_any">Вставьте ссылку на плейлист из Spotify, Apple Music, YouTube Music или Deezer.</string>
     <string name="import_playlist_paste">Вставить ссылку</string>
     <string name="import_playlist_how">В другом приложении откройте плейлист, нажмите «Поделиться», затем «Копировать ссылку». Он должен быть публичным.</string>
     <string name="import_playlist_found">Ссылка из %1$s. Нажмите «Импортировать», чтобы перенести его.</string>
     <string name="import_playlist_unknown">Это не ссылка на плейлист или альбом ни из одного из этих приложений.</string>
     <string name="import_playlist_checked">Проверено %1$d из %2$d</string>
     <string name="import_playlist_cut">%1$s отдаёт только первые %2$d песен этого списка, поэтому остальные не были импортированы.</string>
-    <string name="import_playlist_other">Другие приложения</string>
-    <string name="import_playlist_other_where">Экспортируйте плейлист в CSV в том приложении (или через сайт вроде TuneMyMusic), затем откройте Настройки › Резервное копирование › Импорт плейлиста CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music и другие: экспортируйте плейлист в CSV и выберите его здесь</string>
     <string name="festival_greeting_halloween">Счастливого Хеллоуина</string>
     <string name="star_prompt_already">Звезда уже есть</string>
     <string name="update_prompt_title">Вышел Blazify %s</string>
@@ -858,7 +838,7 @@
     <string name="whats_new_core_local_music_desc">Музыкальные файлы на телефоне используют ту же библиотеку, очередь и плеер.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Оформление</annotation> меняет стиль приложения</string>
     <string name="whats_new_import_title">Переносите плейлисты из <annotation type="accent">любого приложения</annotation></string>
-    <string name="whats_new_import_desc">Вставьте ссылку из Spotify, Apple Music, YouTube Music, JioSaavn, Deezer или Gaana. Blazify узнает приложение и найдёт каждую песню.</string>
+    <string name="whats_new_import_desc">Вставьте ссылку из Spotify, Apple Music, YouTube Music или Deezer. Blazify узнает приложение и найдёт каждую песню.</string>
     <string name="together_paste">Вставить</string>
     <string name="wrapped_msg_1_tease">Очень надеемся, что вы не расстроитесь...</string>
     <string name="wrapped_msg_1_reveal">Это **%d мин**. Только разогреваетесь?</string>

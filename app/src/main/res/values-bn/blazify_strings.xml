@@ -169,7 +169,6 @@
     <string name="wizard_save_profiles">প্রোফাইল সেভ করুন</string>
     <string name="found_in_settings_content">সেটিংস &gt; কন্টেন্ট-এ পাওয়া</string>
     <string name="your_daily_discover">আপনার দৈনন্দিন ডিসকভার</string>
-    <string name="progress_percent">অগ্রগতি %s%%</string>
     <string name="open">খুলুন</string>
     <string name="failed_to_create_image">ছবি তৈরি ব্যর্থ হয়েছে: %s</string>
     <string name="copied_title">শিরোনাম কপি করা হয়েছে</string>
@@ -278,10 +277,6 @@
     <string name="persistent_shuffle_desc">নতুন গান বা প্লেলিস্ট শুরু করার সময় শাফেল চালু রাখুন</string>
     <string name="remember_shuffle_and_repeat">শাফেল মনে রাখুন এবং পুনরাবৃত্তি করুন</string>
     <string name="remember_shuffle_and_repeat_desc">অ্যাপটি পুনরায় চালু করা হলে শাফেল এবং রিপিট সেটিংস মনে রাখুন</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">একটি M3U প্লেলিস্ট ইম্পোর্ট করুন</string>
-    <string name="import_csv">একটি CSV প্লেলিস্ট ইম্পোর্ট করুন</string>
-    <string name="playlist_add_local_to_synced_note">দ্রষ্টব্য: সিঙ্ক করা বা রিমোট প্লেলিস্টে স্থানীয় গান যোগ করা সমর্থিত নয়। অন্য যেকোনো সংমিশ্রণ বৈধ</string>
     <string name="export_playlist">প্লেলিস্ট এক্সপোর্ট করুন</string>
     <string name="export_as_csv">CSV আকারে এক্সপোর্ট করুন</string>
     <string name="export_as_m3u">M3U আকারে এক্সপোর্ট করুন</string>
@@ -317,7 +312,6 @@
     <string name="cache_size_warning_title">একটু দাঁড়ান!</string>
     <string name="cache_size_warning_message">আপনার নির্বাচিত সীমা (%1$s) অ্যাপটি বর্তমানে যা ব্যবহার করছে তার চেয়ে কম। চালিয়ে গেলে কিছু ক্যাশ করা %2$s মুছে যেতে পারে। তবুও কি এগিয়ে যাবেন?</string>
     <string name="cache_size_warning_confirm">এগিয়ে যান</string>
-    <string name="none">কোনোটিই নয়</string>
     <string name="album_art_for">%s এর জন্য অ্যালবাম আর্ট</string>
     <string name="wrapped_total_albums_title">আপনি শুনেছেন</string>
     <string name="wrapped_total_albums_subtitle">অনন্য অ্যালবাম!</string>
@@ -429,16 +423,6 @@
     <string name="recognition_notification_no_match">কোনো মিল খুঁজে পাওয়া যায়নি</string>
     <string name="recognition_notification_failed">শনাক্তকরণ ব্যর্থ হয়েছে</string>
     <string name="listen_on_blazify">Blazify-এ শুনুন</string>
-    <string name="map_csv_columns">CSV কলামগুলি ম্যাপ করুন</string>
-    <string name="first_row_is_header">প্রথম সারিটি হেডার</string>
-    <string name="artist_name_column">শিল্পীর নামের কলাম</string>
-    <string name="song_title_column">গানের শিরোনামের কলাম</string>
-    <string name="youtube_url_column">ইউটিউব ইউআরএল কলাম (ঐচ্ছিক)</string>
-    <string name="continue_action">চালিয়ে যান</string>
-    <string name="importing_csv">CSV ইম্পোর্ট করা হচ্ছে…</string>
-    <string name="importing_playlist">প্লেলিস্ট ইম্পোর্ট করা হচ্ছে…</string>
-    <string name="recently_converted">সম্প্রতি রূপান্তরিত</string>
-    <string name="column_label">কলাম %d</string>
     <string name="mixes">মিক্সসমূহ</string>
     <string name="pin">পিন করুন</string>
     <string name="unpin">আনপিন করুন</string>
@@ -780,17 +764,13 @@
     <string name="update_prompt_title">Blazify %s এসে গেছে</string>
     <string name="update_prompt_body">নতুন ফিচার ও সমাধান তৈরি। আপনার গান ও লাইব্রেরি যেমন আছে তেমনই থাকবে।</string>
     <string name="update_prompt_update">আপডেট</string>
-    <string name="import_spotify_csv_tip">পুরো লিস্টের জন্য এটি CSV ফাইল হিসেবে এক্সপোর্ট করুন (Exportify আপনার নিজের Spotify সাইন-ইন দিয়ে এটি করে), তারপর সেটিংস › ব্যাকআপ এবং রিস্টোর › একটি CSV প্লেলিস্ট ইম্পোর্ট করুন ব্যবহার করুন।</string>
-    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer বা Gaana থেকে একটি প্লেলিস্টের লিংক পেস্ট করুন।</string>
+    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music বা Deezer থেকে একটি প্লেলিস্টের লিংক পেস্ট করুন।</string>
     <string name="import_playlist_paste">লিংক পেস্ট করুন</string>
     <string name="import_playlist_how">অন্য অ্যাপে প্লেলিস্টটি খুলুন, শেয়ার ট্যাপ করুন, তারপর লিংক কপি করুন। এটি পাবলিক হতে হবে।</string>
     <string name="import_playlist_found">%1$s থেকে লিংক। আনতে ইমপোর্ট ট্যাপ করুন।</string>
     <string name="import_playlist_unknown">এটি এই অ্যাপগুলোর কোনোটির প্লেলিস্ট বা অ্যালবামের লিংক নয়।</string>
     <string name="import_playlist_checked">%2$dটির মধ্যে %1$dটি দেখা হয়েছে</string>
     <string name="import_playlist_cut">%1$s এই লিস্টের শুধু প্রথম %2$dটি গান শেয়ার করে, তাই এর পরের গানগুলো ইমপোর্ট হয়নি।</string>
-    <string name="import_playlist_other">অন্যান্য অ্যাপ</string>
-    <string name="import_playlist_other_where">সেই অ্যাপ থেকে (বা TuneMyMusic-এর মতো সাইট থেকে) প্লেলিস্টটি CSV ফাইল হিসেবে এক্সপোর্ট করুন, তারপর সেটিংস › ব্যাকআপ এবং রিস্টোর › একটি CSV প্লেলিস্ট ইম্পোর্ট করুন ব্যবহার করুন।</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music এবং অন্যান্য: প্লেলিস্টটি CSV ফাইল হিসেবে এক্সপোর্ট করে এখানে বেছে নিন</string>
     <string name="search_offline">এই ফোনের গান সার্চ করুন…</string>
     <string name="search_offline_notice">কোনো কানেকশন নেই। অফলাইনে চলে এমন গান দেখানো হচ্ছে: ডাউনলোড করা, ক্যাশ করা এবং এই ডিভাইসের গান।</string>
     <string name="offline_home_group">কানেকশন ছাড়া হোম</string>
@@ -848,7 +828,7 @@
     <string name="whats_new_core_local_music_desc">আপনার ফোনের গানের ফাইলগুলো একই লাইব্রেরি, কিউ ও প্লেয়ার ব্যবহার করে।</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">লুক ও ফিল</annotation> অ্যাপের স্টাইল বদলে দেয়</string>
     <string name="whats_new_import_title"><annotation type="accent">যেকোনো অ্যাপ</annotation> থেকে প্লেলিস্ট আনুন</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer বা Gaana থেকে একটি লিংক পেস্ট করুন। Blazify অ্যাপটি চিনে নেয় আর প্রতিটি গান খুঁজে দেয়।</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music বা Deezer থেকে একটি লিংক পেস্ট করুন। Blazify অ্যাপটি চিনে নেয় আর প্রতিটি গান খুঁজে দেয়।</string>
     <string name="together_paste">পেস্ট</string>
     <string name="wrapped_msg_1_tease">আশা করি আপনি হতাশ হবেন না...</string>
     <string name="wrapped_msg_1_reveal">মোট **%d মিনিট**। এখনো ওয়ার্ম-আপ চলছে?</string>

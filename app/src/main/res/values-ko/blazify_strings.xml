@@ -46,7 +46,6 @@
     <string name="token_adv_login_description">고급 로그인 방식입니다. 토큰을 직접 입력해 여러 기기에 빠르게 로그인할 수 있습니다. 올바르지 않은 형식의 토큰은 거부됩니다</string>
     <string name="youtube_music_lyrics_note">참고: 다른 출처가 없으면 YouTube Music 가사가 자동으로 표시되며, 보통 싱크가 지원되지 않습니다</string>
     <string name="swipe_song_to_add">왼쪽으로 스와이프해 재생목록에 추가, 혹은 오른쪽으로 스와이프해 다음에 재생</string>
-    <string name="playlist_add_local_to_synced_note">참고: 동기화 / 원격 재생목록에 로컬 곡 추가는 지원되지 않습니다. 그 외 조합은 모두 가능합니다</string>
     <string name="allows_for_sync_witch_youtube">참고: 이 옵션은 YouTube Music과의 동기화를 활성화하며 나중에 변경할 수 없습니다</string>
     <string name="seek_seconds_addup_description">탐색 시마다 탐색 시간이 5초씩 누적됩니다</string>
     <string name="sleep_timer_stop_after_current_song_description">현재 재생 중인 곡이 끝나면 재생을 중단합니다</string>
@@ -123,8 +122,6 @@
     <string name="proxy">프록시</string>
     <string name="proxy_username">프록시 사용자 이름</string>
     <string name="proxy_password">프록시 비밀번호</string>
-    <string name="import_online">M3U 재생목록 가져오기</string>
-    <string name="import_csv">CSV 재생목록 가져오기</string>
     <string name="disable">비활성화</string>
     <string name="default_links">지원되는 링크 열기</string>
     <string name="dislikes">싫어요</string>
@@ -137,8 +134,6 @@
     <string name="export_playlist">재생목록 내보내기</string>
     <string name="export_success">재생목록을 성공적으로 내보냈습니다</string>
     <string name="export_failed">재생목록을 내보내지 못했습니다</string>
-    <string name="importing_csv">CSV 파일을 가져오는 중…</string>
-    <string name="importing_playlist">재생목록을 가져오는 중…</string>
     <string name="enable_similar_content">추천 곡 활성화</string>
     <string name="similar_content_desc">대기열의 마지막 곡이 끝나면 추천 곡을 자동으로 추가합니다</string>
     <string name="disable_load_more_when_repeat_all">전체 반복 시 자동 로드 비활성화</string>
@@ -156,7 +151,6 @@
     <string name="persistent_shuffle_desc">새 곡이나 재생목록을 시작할 때도 셔플 상태를 유지합니다</string>
     <string name="remember_shuffle_and_repeat">셔플 및 반복 설정 기억</string>
     <string name="remember_shuffle_and_repeat_desc">앱을 다시 시작할 때 셔플 및 반복 설정을 그대로 유지합니다</string>
-    <string name="percentage_format">%d%%</string>
     <string name="export_as_csv">CSV로 내보내기</string>
     <string name="export_as_m3u">M3U로 내보내기</string>
     <string name="export_option_share">공유</string>
@@ -214,7 +208,6 @@
     <string name="error_eq_apply_failed">이퀄라이저 프로필을 적용하지 못했습니다: %1$s</string>
     <string name="your_daily_discover">오늘의 발견</string>
     <string name="plays">회 재생</string>
-    <string name="progress_percent">진행률 %s%%</string>
     <string name="failed_to_create_image">이미지를 생성하지 못했습니다: %s</string>
     <string name="error_playing">재생 오류</string>
     <string name="failed_to_parse_proxy">프록시 URL을 분석하지 못했습니다</string>
@@ -384,14 +377,6 @@
     <string name="switch_to_list_view">목록 보기로 전환</string>
     <string name="switch_to_grid_view">격자(그리드) 보기로 전환</string>
     <string name="song_dropdown_more_results">계속 입력하여 결과를 구체화 해주세요 (결과 %d개 더 있음)</string>
-    <string name="map_csv_columns">CSV 열 설정</string>
-    <string name="first_row_is_header">첫 번째 행은 헤더(제목)로 취급합니다</string>
-    <string name="artist_name_column">아티스트 이름 열</string>
-    <string name="song_title_column">곡 제목 열</string>
-    <string name="youtube_url_column">YouTube URL 열 (선택 사항)</string>
-    <string name="continue_action">계속</string>
-    <string name="recently_converted">최근 변환된 항목</string>
-    <string name="column_label">%d열</string>
     <string name="mute">음소거</string>
     <string name="unmute">음소거 해제</string>
     <string name="clear">지우기</string>
@@ -408,7 +393,6 @@
     <string name="set_quick_picks">빠른 선곡 설정</string>
     <string name="top_length">\'나의 Top\' 목록 길이</string>
     <string name="history_duration">시청 기록 기간</string>
-    <string name="none">없음</string>
     <string name="wrapped_special_thanks">음악을 사랑하는 분들을 위해 ❤️ 담아 만들었어요</string>
     <string name="wrapped_create_playlist">재생목록 만들기</string>
     <string name="wrapped_playlist_saved">재생목록이 저장되었습니다</string>
@@ -770,17 +754,13 @@
     <string name="artist_you_and">나와 %1$s</string>
     <string name="star_prompt_title_short">Blazify 마음에 드세요?</string>
     <string name="star_prompt_body_short">GitHub에 별을 남기면 다른 사람들이 찾기 쉬워져요. 무료이고 광고가 없어요.</string>
-    <string name="import_spotify_csv_tip">전체 목록을 가져오려면 CSV 파일로 내보낸 뒤(Exportify에서 내 Spotify 로그인으로 할 수 있어요) 설정 › 백업 및 복원 › CSV 재생목록 가져오기를 사용하세요.</string>
-    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer 또는 Gaana의 재생목록 링크를 붙여넣으세요.</string>
+    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music 또는 Deezer의 재생목록 링크를 붙여넣으세요.</string>
     <string name="import_playlist_paste">링크 붙여넣기</string>
     <string name="import_playlist_how">다른 앱에서 재생목록을 열고 공유 → 링크 복사를 탭하세요. 공개 상태여야 합니다.</string>
     <string name="import_playlist_found">%1$s 링크예요. 가져오기를 탭하면 옮겨 옵니다.</string>
     <string name="import_playlist_unknown">이 앱들의 재생목록이나 앨범 링크가 아니에요.</string>
     <string name="import_playlist_checked">%2$d곡 중 %1$d곡 확인</string>
     <string name="import_playlist_cut">%1$s은(는) 이 목록의 처음 %2$d곡만 공유하므로 그 이후의 곡은 가져오지 못했습니다.</string>
-    <string name="import_playlist_other">다른 앱</string>
-    <string name="import_playlist_other_where">그 앱에서(또는 TuneMyMusic 같은 사이트에서) 재생목록을 CSV 파일로 내보낸 뒤 설정 › 백업 및 복원 › CSV 재생목록 가져오기를 사용하세요.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music 등: 재생목록을 CSV 파일로 내보내고 여기서 선택하세요</string>
     <string name="festival_greeting_halloween">해피 할로윈</string>
     <string name="star_prompt_already">이미 별을 남겼어요</string>
     <string name="update_prompt_title">Blazify %s 출시</string>
@@ -843,7 +823,7 @@
     <string name="whats_new_core_local_music_desc">휴대폰 속 음악 파일도 같은 보관함, 대기열, 플레이어를 함께 써요.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">디자인</annotation>에서 앱 스타일을 바꿔요</string>
     <string name="whats_new_import_title"><annotation type="accent">어떤 앱</annotation>에서든 재생목록 가져오기</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer 또는 Gaana 링크를 붙여넣으세요. Blazify가 앱을 알아보고 모든 곡을 찾아 줍니다.</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music 또는 Deezer 링크를 붙여넣으세요. Blazify가 앱을 알아보고 모든 곡을 찾아 줍니다.</string>
     <string name="together_paste">붙여넣기</string>
     <string name="wrapped_msg_1_tease">실망하지 않으셨으면 좋겠어요...</string>
     <string name="wrapped_msg_1_reveal">**%d분**이에요. 아직 몸풀기 중인가요?</string>

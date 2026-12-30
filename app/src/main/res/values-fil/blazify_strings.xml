@@ -171,9 +171,6 @@
     <string name="persistent_shuffle_desc">Panatilihing naka-on ang balasa kapag nagsisimula ng bagong kanta o playlist</string>
     <string name="remember_shuffle_and_repeat">Tandaan ang balasa at ulit</string>
     <string name="remember_shuffle_and_repeat_desc">Tandaan ang setting ng balasa at ulit kapag ni-restart ang app</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Mag-import ng M3U playlist</string>
-    <string name="import_csv">Mag-import ng CSV playlist</string>
     <string name="import_spotify">Mag-import mula sa Spotify</string>
     <string name="repeat_times">Patugtugin ito nang ilang beses</string>
     <string name="repeat_times_hint">Ulitin ang kanta nang nakatakdang bilang ng beses, saka magpatuloy</string>
@@ -187,7 +184,6 @@
     <string name="import_spotify_missing">Hindi nahanap: %1$s</string>
     <string name="import_spotify_only_hundred">Unang 100 kanta lang ng playlist ang ibinabahagi ng Spotify, kaya hindi na-import ang mga kasunod nito.</string>
     <string name="import_spotify_failed">Hindi mabasa ang playlist na iyon. Suriin ang link, at kung pampubliko ang playlist.</string>
-    <string name="playlist_add_local_to_synced_note">PAALALA: Hindi suportado ang pagdagdag ng mga lokal na kanta sa mga naka-sync o remote na playlist. Puwede ang anumang ibang kombinasyon</string>
     <string name="export_playlist">I-export ang playlist</string>
     <string name="export_as_csv">I-export bilang CSV</string>
     <string name="export_as_m3u">I-export bilang M3U</string>
@@ -311,7 +307,6 @@
     <string name="cache_size_warning_title">Sandali lang!</string>
     <string name="cache_size_warning_message">Mas maliit ang napili mong limitasyon (%1$s) kaysa sa kasalukuyang ginagamit ng app. Kapag nagpatuloy, maaaring maalis ang ilang naka-cache na %2$s. Magpatuloy pa rin?</string>
     <string name="cache_size_warning_confirm">Magpatuloy</string>
-    <string name="none">Wala</string>
     <string name="album_art_for">Album art ng %s</string>
     <string name="wrapped_total_albums_title">Napakinggan mo ang</string>
     <string name="wrapped_total_albums_subtitle">iba\'t ibang album!</string>
@@ -373,7 +368,6 @@
     <string name="found_in_settings_content">Makikita sa Mga pagpipilian &gt; Nilalaman</string>
     <string name="your_daily_discover">Ang iyong pang-araw-araw na tuklas</string>
     <string name="plays">beses tinugtog</string>
-    <string name="progress_percent">Progreso %s%%</string>
     <string name="open">Buksan</string>
     <string name="failed_to_create_image">Nabigong gumawa ng larawan: %s</string>
     <string name="copied_title">Nakopya ang pamagat</string>
@@ -483,16 +477,6 @@
     <string name="recognition_notification_no_match">Walang nahanap na tugma</string>
     <string name="recognition_notification_failed">Nabigo ang pagkilala</string>
     <string name="listen_on_blazify">Makinig sa Blazify</string>
-    <string name="map_csv_columns">Itugma ang mga column ng CSV</string>
-    <string name="first_row_is_header">Header ang unang row</string>
-    <string name="artist_name_column">Column ng pangalan ng artista</string>
-    <string name="song_title_column">Column ng pamagat ng kanta</string>
-    <string name="youtube_url_column">Column ng YouTube URL (opsyonal)</string>
-    <string name="continue_action">Magpatuloy</string>
-    <string name="importing_csv">Ini-import ang CSV…</string>
-    <string name="importing_playlist">Ini-import ang playlist…</string>
-    <string name="recently_converted">Kamakailang na-convert</string>
-    <string name="column_label">Column %d</string>
     <string name="speed_dial">Speed dial</string>
     <string name="pin_to_speed_dial">I-pin sa speed dial</string>
     <string name="unpin_from_speed_dial">Alisin sa speed dial</string>
@@ -763,17 +747,13 @@
     <string name="update_prompt_title">Narito na ang Blazify %s</string>
     <string name="update_prompt_body">Handa na ang mga bagong feature at ayos. Mananatili ang iyong musika at aklatan gaya ng dati.</string>
     <string name="update_prompt_update">I-update</string>
-    <string name="import_spotify_csv_tip">Para sa buong listahan, i-export ito bilang CSV file (kaya ito ng Exportify gamit ang sarili mong Spotify sign-in), saka gamitin ang Mga pagpipilian › I-backup at ibalik › Mag-import ng CSV playlist.</string>
-    <string name="import_playlist_any">I-paste ang link ng playlist mula sa Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana.</string>
+    <string name="import_playlist_any">I-paste ang link ng playlist mula sa Spotify, Apple Music, YouTube Music o Deezer.</string>
     <string name="import_playlist_paste">I-paste ang link</string>
     <string name="import_playlist_how">Sa kabilang app, buksan ang playlist, i-tap ang Share, saka Copy link. Dapat pampubliko ito.</string>
     <string name="import_playlist_found">Link mula sa %1$s. I-tap ang I-import para mailipat ito.</string>
     <string name="import_playlist_unknown">Hindi ito link ng playlist o album mula sa alinman sa mga app na ito.</string>
     <string name="import_playlist_checked">%1$d sa %2$d ang nasuri</string>
     <string name="import_playlist_cut">Unang %2$d kanta lang ng listahang ito ang ibinabahagi ng %1$s, kaya hindi na-import ang mga kasunod nito.</string>
-    <string name="import_playlist_other">Ibang mga app</string>
-    <string name="import_playlist_other_where">I-export ang playlist bilang CSV file mula sa app na iyon (o sa site tulad ng TuneMyMusic), saka gamitin ang Mga pagpipilian › I-backup at ibalik › Mag-import ng CSV playlist.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music at iba pa: i-export ang playlist bilang CSV file at piliin ito rito</string>
     <string name="search_offline">Maghanap ng kanta sa teleponong ito…</string>
     <string name="search_offline_notice">Walang koneksyon. Ipinapakita ang mga kantang tumutugtog offline: na-download, naka-cache at nasa device na ito.</string>
     <string name="offline_home_group">Home kapag walang koneksyon</string>
@@ -829,7 +809,7 @@
     <string name="whats_new_core_local_music_desc">Iisang aklatan, pila at player ang gamit ng mga music file sa telepono mo.</string>
     <string name="whats_new_core_look_and_feel_title">Binabago ng <annotation type="accent">Hitsura at Pakiramdam</annotation> ang istilo ng app</string>
     <string name="whats_new_import_title">Ilipat ang mga playlist mula sa <annotation type="accent">kahit anong app</annotation></string>
-    <string name="whats_new_import_desc">I-paste ang link mula sa Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Kilala ng Blazify ang app at hahanapin nito ang bawat kanta.</string>
+    <string name="whats_new_import_desc">I-paste ang link mula sa Spotify, Apple Music, YouTube Music o Deezer. Kilala ng Blazify ang app at hahanapin nito ang bawat kanta.</string>
     <string name="wrapped_msg_1_tease">Sana talaga hindi ka madismaya...</string>
     <string name="wrapped_msg_1_reveal">**%d minuto** iyan. Nag-iinit pa lang?</string>
     <string name="wrapped_msg_2_tease">Sinusubukan mo pa lang ang tubig, ano?</string>

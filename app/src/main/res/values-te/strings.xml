@@ -212,7 +212,6 @@
     <string name="backup_create_failed">బ్యాకప్‌ను సృష్టించలేకపోయింది</string>
     <string name="restore_failed">బ్యాకప్‌ను పునరుద్ధరించడంలో విఫలమైంది</string>
     <string name="dismiss">తొలగించు</string>
-    <string name="preview">పరిదృశ్యం</string>
     <string name="pause">పాజ్</string>
     <string name="theme_mode">థీమ్ మోడ్</string>
     <string name="color_palette">రంగుల పాలెట్</string>

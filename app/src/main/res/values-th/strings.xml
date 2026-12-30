@@ -203,7 +203,6 @@
     <string name="backup_create_failed">ไม่สามารถสร้างไฟล์สำรองข้อมูลได้</string>
     <string name="restore_failed">ไม่สามารถกู้คืนข้อมูลสำรองได้</string>
     <string name="dismiss">ปิด</string>
-    <string name="preview">ตัวอย่าง</string>
     <string name="about">เกี่ยวกับ</string>
     <string name="pause">หยุดชั่วคราว</string>
     <string name="theme_mode">โหมดธีม</string>

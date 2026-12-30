@@ -169,7 +169,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 | музыка | YouTube / InnerTube, Return YouTube Dislike |
 | тексты | LRCLIB, KuGou, Better Lyrics, Paxsenix |
 | перевод текстов | DeepL, OpenRouter, Mistral |
-| импорт плейлистов | Spotify, Deezer, JioSaavn, Gaana и другие (`utils/PlaylistSources`, `Spotify*`) |
+| импорт плейлистов | Spotify, Apple Music, YouTube Music, Deezer, только по ссылке (`utils/PlaylistSources`, `Spotify*`) |
 | звук | AutoEQ (данные с GitHub) |
 | распознавание | Shazam |
 | обновления | GitHub Releases форка |

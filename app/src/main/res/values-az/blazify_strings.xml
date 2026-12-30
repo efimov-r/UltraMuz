@@ -175,9 +175,6 @@
     <string name="persistent_shuffle_desc">Yeni mahnı və ya pleylist başladanda qarışdırma aktiv qalsın</string>
     <string name="remember_shuffle_and_repeat">Qarışdırma və təkrarı yadda saxla</string>
     <string name="remember_shuffle_and_repeat_desc">Tətbiq yenidən başladıldıqda qarışdırma və təkrar ayarlarını yadda saxla</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">M3U pleylisti idxal et</string>
-    <string name="import_csv">CSV pleylisti idxal et</string>
     <string name="import_spotify">Spotify-dan idxal et</string>
     <string name="repeat_times">Bunu bir neçə dəfə oxut</string>
     <string name="repeat_times_hint">Mahnını müəyyən sayda təkrarla, sonra davam et</string>
@@ -191,7 +188,6 @@
     <string name="import_spotify_missing">Tapılmadı: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify pleylistin yalnız ilk 100 mahnısını paylaşır, ona görə ondan sonrakılar idxal edilmədi.</string>
     <string name="import_spotify_failed">Bu pleylisti oxumaq mümkün olmadı. Linki və pleylistin açıq olduğunu yoxlayın.</string>
-    <string name="playlist_add_local_to_synced_note">QEYD: Lokal mahnıları sinxron və ya uzaq pleylistlərə əlavə etmək dəstəklənmir. Digər bütün birləşmələr mümkündür</string>
     <string name="export_playlist">Pleylisti ixrac et</string>
     <string name="export_as_csv">CSV kimi ixrac et</string>
     <string name="export_as_m3u">M3U kimi ixrac et</string>
@@ -315,7 +311,6 @@
     <string name="cache_size_warning_title">Bir dəqiqə!</string>
     <string name="cache_size_warning_message">Seçdiyiniz limit (%1$s) tətbiqin hazırda istifadə etdiyindən kiçikdir. Davam etsəniz, keşlənmiş %2$s qismən silinə bilər. Yenə də davam edilsin?</string>
     <string name="cache_size_warning_confirm">Davam et</string>
-    <string name="none">Yoxdur</string>
     <string name="album_art_for">%s üçün albom üzlüyü</string>
     <string name="wrapped_total_albums_title">Siz dinləmisiniz</string>
     <string name="wrapped_total_albums_subtitle">fərqli albom!</string>
@@ -377,7 +372,6 @@
     <string name="found_in_settings_content">Ayarlar &gt; Məzmun bölməsində</string>
     <string name="your_daily_discover">Gündəlik kəşfləriniz</string>
     <string name="plays">dinlənmə</string>
-    <string name="progress_percent">İrəliləmə %s%%</string>
     <string name="open">Aç</string>
     <string name="failed_to_create_image">Şəkil yaratmaq alınmadı: %s</string>
     <string name="copied_title">Ad kopyalandı</string>
@@ -487,16 +481,6 @@
     <string name="recognition_notification_no_match">Uyğunluq tapılmadı</string>
     <string name="recognition_notification_failed">Tanıma alınmadı</string>
     <string name="listen_on_blazify">Blazify-da dinlə</string>
-    <string name="map_csv_columns">CSV sütunlarını uyğunlaşdır</string>
-    <string name="first_row_is_header">Birinci sətir başlıqdır</string>
-    <string name="artist_name_column">Sənətçi adı sütunu</string>
-    <string name="song_title_column">Mahnı adı sütunu</string>
-    <string name="youtube_url_column">YouTube URL sütunu (istəyə bağlı)</string>
-    <string name="continue_action">Davam et</string>
-    <string name="importing_csv">CSV idxal olunur…</string>
-    <string name="importing_playlist">Pleylist idxal olunur…</string>
-    <string name="recently_converted">Son çevrilənlər</string>
-    <string name="column_label">Sütun %d</string>
     <string name="speed_dial">Sürətli yığım</string>
     <string name="pin_to_speed_dial">Sürətli yığıma bərkid</string>
     <string name="unpin_from_speed_dial">Sürətli yığımdan çıxar</string>
@@ -767,17 +751,13 @@
     <string name="update_prompt_title">Blazify %s gəldi</string>
     <string name="update_prompt_body">Yeni funksiyalar və düzəlişlər hazırdır. Musiqiniz və kitabxananız olduğu kimi qalır.</string>
     <string name="update_prompt_update">Yenilə</string>
-    <string name="import_spotify_csv_tip">Bütün siyahı üçün onu CSV faylı kimi ixrac edin (Exportify bunu sizin Spotify girişinizlə edir), sonra Ayarlar › Ehtiyat nüsxə və bərpa › CSV pleylisti idxal et bölməsindən istifadə edin.</string>
-    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer və ya Gaana tətbiqindən pleylist linkini yapışdırın.</string>
+    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music və ya Deezer tətbiqindən pleylist linkini yapışdırın.</string>
     <string name="import_playlist_paste">Linki yapışdırın</string>
     <string name="import_playlist_how">Digər tətbiqdə pleylisti açın, Paylaş, sonra Linki kopyala düyməsinə toxunun. Pleylist açıq olmalıdır.</string>
     <string name="import_playlist_found">Link: %1$s. Köçürmək üçün İdxal et düyməsinə toxunun.</string>
     <string name="import_playlist_unknown">Bu, həmin tətbiqlərdən heç birinin pleylist və ya albom linki deyil.</string>
     <string name="import_playlist_checked">%1$d / %2$d yoxlanıldı</string>
     <string name="import_playlist_cut">%1$s bu siyahının yalnız ilk %2$d mahnısını paylaşır, ona görə ondan sonrakılar idxal edilmədi.</string>
-    <string name="import_playlist_other">Digər tətbiqlər</string>
-    <string name="import_playlist_other_where">Pleylisti həmin tətbiqdən (və ya TuneMyMusic kimi saytdan) CSV faylı kimi ixrac edin, sonra Ayarlar › Ehtiyat nüsxə və bərpa › CSV pleylisti idxal et bölməsindən istifadə edin.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music və digərləri: pleylisti CSV faylı kimi ixrac edin və burada seçin</string>
     <string name="search_offline">Bu telefondakı mahnıları axtarın…</string>
     <string name="search_offline_notice">Bağlantı yoxdur. Oflayn oxunan mahnılar göstərilir: yüklənmiş, keşlənmiş və bu cihazdakılar.</string>
     <string name="offline_home_group">Bağlantı olmadan Ana səhifə</string>
@@ -833,7 +813,7 @@
     <string name="whats_new_core_local_music_desc">Telefonunuzdakı musiqi faylları eyni kitabxana, növbə və pleyerdən istifadə edir.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Görünüş və hiss</annotation> tətbiqin üslubunu dəyişir</string>
     <string name="whats_new_import_title">Pleylistləri <annotation type="accent">istənilən tətbiqdən</annotation> gətirin</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer və ya Gaana linkini yapışdırın. Blazify tətbiqi tanıyır və hər mahnını tapır.</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music və ya Deezer linkini yapışdırın. Blazify tətbiqi tanıyır və hər mahnını tapır.</string>
     <string name="wrapped_msg_1_tease">Ümid edirəm, məyus olmamısınız...</string>
     <string name="wrapped_msg_1_reveal">Cəmi **%d dəqiqə**. Hələ isinirsiniz?</string>
     <string name="wrapped_msg_2_tease">Suyu yoxlayırsınız, deyəsən?</string>

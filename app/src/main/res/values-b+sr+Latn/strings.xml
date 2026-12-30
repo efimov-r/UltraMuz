@@ -219,7 +219,6 @@
     <string name="unlimited">Neograničeno</string>
     <string name="max_image_cache_size">Maksimalna veličina keša slika</string>
     <string name="clear_image_cache">Obrišite keš slika</string>
-    <string name="preview">Pregled</string>
     <string name="action_logout">Izloguj se</string>
     <string name="pause">Pauziraj</string>
     <string name="theme_mode">Režim teme</string>

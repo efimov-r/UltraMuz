@@ -33,8 +33,6 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -53,20 +51,13 @@ import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.R
-import com.blazify.music.db.entities.Song
 import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.ui.component.IconButton
 import com.blazify.music.ui.component.Material3SettingsGroup
 import com.blazify.music.ui.component.Material3SettingsItem
-import com.blazify.music.ui.menu.AddToPlaylistDialogOnline
-import com.blazify.music.ui.menu.CsvColumnMappingDialog
-import com.blazify.music.ui.menu.CsvImportProgressDialog
-import com.blazify.music.ui.menu.LoadingScreen
 import com.blazify.music.ui.utils.backToMain
 import com.blazify.music.viewmodels.BackupPreviewInfo
 import com.blazify.music.viewmodels.BackupRestoreViewModel
-import com.blazify.music.viewmodels.ConvertedSongLog
-import com.blazify.music.viewmodels.CsvImportState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import java.time.LocalDateTime
@@ -78,29 +69,6 @@ fun BackupAndRestore(
     navController: NavController,
     viewModel: BackupRestoreViewModel = hiltViewModel(),
 ) {
-    var importedTitle by remember { mutableStateOf("") }
-    val importedSongs = remember { mutableStateListOf<Song>() }
-    var showChoosePlaylistDialogOnline by rememberSaveable {
-        mutableStateOf(false)
-    }
-
-    var currentImportSong by rememberSaveable { mutableStateOf("") }
-    var isProgressStarted by rememberSaveable {
-        mutableStateOf(false)
-    }
-
-    var progressPercentage by rememberSaveable {
-        mutableIntStateOf(0)
-    }
-
-    // CSV column mapping state
-    var csvImportState by remember { mutableStateOf<CsvImportState?>(null) }
-    var showCsvColumnMapping by rememberSaveable { mutableStateOf(false) }
-    var showCsvImportProgress by rememberSaveable { mutableStateOf(false) }
-    var csvImportProgress by rememberSaveable { mutableIntStateOf(0) }
-    val csvRecentLogs = remember { mutableStateListOf<ConvertedSongLog>() }
-    var pendingCsvUri by remember { mutableStateOf<android.net.Uri?>(null) }
-
     // Restore confirmation dialog state
     var showRestoreConfirmDialog by rememberSaveable { mutableStateOf(false) }
     var pendingRestoreUri by remember { mutableStateOf<android.net.Uri?>(null) }
@@ -141,25 +109,6 @@ fun BackupAndRestore(
                 }
             }
         }
-    val importPlaylistFromCsv =
-        rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-            if (uri == null) return@rememberLauncherForActivityResult
-            pendingCsvUri = uri
-            val previewState = viewModel.previewCsvFile(context, uri)
-            csvImportState = previewState
-            showCsvColumnMapping = true
-        }
-    val importM3uLauncherOnline =
-        rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-            if (uri == null) return@rememberLauncherForActivityResult
-            val result = viewModel.loadM3UOnline(context, uri)
-            importedSongs.clear()
-            importedSongs.addAll(result)
-
-            if (importedSongs.isNotEmpty()) {
-                showChoosePlaylistDialogOnline = true
-            }
-        }
 
     Column(
         Modifier
@@ -198,22 +147,6 @@ fun BackupAndRestore(
                             restoreLauncher.launch(arrayOf("application/octet-stream"))
                         },
                     ),
-                    Material3SettingsItem(
-                        title = { Text(stringResource(R.string.import_online)) },
-                        icon = painterResource(R.drawable.playlist_add),
-                        onClick = {
-                            importM3uLauncherOnline.launch(arrayOf("audio/*"))
-                        },
-                    ),
-                    Material3SettingsItem(
-                        title = { Text(stringResource(R.string.import_csv)) },
-                        icon = painterResource(R.drawable.playlist_add),
-                        onClick = {
-                            importPlaylistFromCsv.launch(
-                                arrayOf("text/csv", "text/comma-separated-values", "application/csv", "text/plain"),
-                            )
-                        },
-                    ),
                 ),
         )
     }
@@ -230,75 +163,6 @@ fun BackupAndRestore(
                     contentDescription = null,
                 )
             }
-        },
-    )
-
-    AddToPlaylistDialogOnline(
-        isVisible = showChoosePlaylistDialogOnline,
-        allowSyncing = false,
-        initialTextFieldValue = importedTitle,
-        songs = importedSongs,
-        onDismiss = { showChoosePlaylistDialogOnline = false },
-        onProgressStart = { newVal -> isProgressStarted = newVal },
-        onPercentageChange = { newPercentage -> progressPercentage = newPercentage },
-        onSongChange = { currentImportSong = it },
-    )
-
-    LoadingScreen(
-        isVisible = isProgressStarted,
-        value = progressPercentage,
-        songTitle = currentImportSong,
-    )
-
-    // CSV column mapping dialog
-    csvImportState?.let { state ->
-        CsvColumnMappingDialog(
-            isVisible = showCsvColumnMapping,
-            csvState = state,
-            onDismiss = {
-                showCsvColumnMapping = false
-                csvImportState = null
-            },
-            onConfirm = { mappingState ->
-                showCsvColumnMapping = false
-                csvImportState = mappingState
-                pendingCsvUri?.let { uri ->
-                    showCsvImportProgress = true
-                    coroutineScope.launch(Dispatchers.Default) {
-                        val result =
-                            viewModel.importPlaylistFromCsv(
-                                context,
-                                uri,
-                                mappingState,
-                                onProgress = { progress ->
-                                    csvImportProgress = progress
-                                },
-                                onLogUpdate = { logs ->
-                                    csvRecentLogs.clear()
-                                    csvRecentLogs.addAll(logs)
-                                },
-                            )
-                        importedSongs.clear()
-                        importedSongs.addAll(result)
-                        if (result.isNotEmpty()) {
-                            showCsvImportProgress = false
-                            csvImportProgress = 0
-                            csvRecentLogs.clear()
-                            showChoosePlaylistDialogOnline = true
-                        }
-                    }
-                }
-            },
-        )
-    }
-
-    // CSV import progress dialog
-    CsvImportProgressDialog(
-        isVisible = showCsvImportProgress,
-        progress = csvImportProgress,
-        recentLogs = csvRecentLogs.toList(),
-        onDismiss = {
-            // Cannot dismiss while importing
         },
     )
 

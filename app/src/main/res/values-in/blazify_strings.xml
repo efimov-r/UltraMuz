@@ -76,10 +76,6 @@
     <string name="last_song_listened">Berdasarkan lagu terakhir yang Anda dengarkan</string>
     <string name="enable_similar_content">Aktifkan konten serupa</string>
     <string name="similar_content_desc">Secara otomatis menambahkan lebih banyak lagu serupa saat akhir antrean tercapai</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Impor playlist M3U</string>
-    <string name="import_csv">Impor playlist CSV</string>
-    <string name="playlist_add_local_to_synced_note">CATATAN: Menambahkan lagu lokal ke playlist yang disinkronkan atau jarak jauh tidak didukung. Kombinasi lainnya berlaku</string>
     <string name="auto_download_on_like">Unduh otomatis saat disukai</string>
     <string name="auto_download_on_like_desc">Unduh lagu secara otomatis saat Anda menyukainya</string>
     <string name="swipe_sensitivity">Sensitivitas geser mini-player</string>
@@ -132,7 +128,6 @@
     <string name="cache_size_warning_title">Tunggu dulu!</string>
     <string name="cache_size_warning_message">Batas yang Anda pilih (%1$s) lebih kecil dari yang sedang digunakan aplikasi. Melanjutkan dapat menyebabkan beberapa %2$s yang tersimpan dihapus. Lanjutkan saja?</string>
     <string name="cache_size_warning_confirm">Lanjutkan</string>
-    <string name="none">Tidak ada</string>
     <string name="album_art_for">Sampul album untuk %s</string>
     <string name="wrapped_total_albums_title">Anda telah mendengarkan</string>
     <string name="wrapped_total_albums_subtitle">album unik!</string>
@@ -165,7 +160,6 @@
     <string name="wrapped_playlist_title">Wrapped %s Anda</string>
     <string name="wrapped_create_playlist">Buat playlist</string>
     <string name="wrapped_playlist_saved">Playlist tersimpan</string>
-    <string name="progress_percent">Progres %s%%</string>
     <string name="open">Buka</string>
     <string name="failed_to_create_image">Gagal membuat gambar: %s</string>
     <string name="copied_title">Judul disalin</string>
@@ -299,15 +293,6 @@
     <string name="delete_from_history">Hapus dari riwayat</string>
     <string name="re_listen">Dengarkan ulang</string>
     <string name="play_on_app">Putar di Blazify</string>
-    <string name="map_csv_columns">Petakan kolom CSV</string>
-    <string name="first_row_is_header">Baris pertama adalah header</string>
-    <string name="artist_name_column">Kolom nama artis</string>
-    <string name="song_title_column">Kolom judul lagu</string>
-    <string name="youtube_url_column">Kolom URL YouTube (opsional)</string>
-    <string name="continue_action">Lanjutkan</string>
-    <string name="importing_csv">Mengimpor CSV…</string>
-    <string name="recently_converted">Baru-baru ini dikonversi</string>
-    <string name="column_label">Kolom %d</string>
     <string name="prevent_duplicate_tracks_in_queue">Cegah lagu yang sama di antrean</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Saat menambahkan lagu yang sudah ada di antrean, lagu tersebut akan dipindahkan dari posisi sebelumnya daripada ditambahkan lagi</string>
     <string name="resume_on_bluetooth_connect">Lanjutkan saat koneksi Bluetooth tersambung</string>
@@ -334,7 +319,6 @@
     <string name="failed_to_check_updates">Gagal memeriksa pembaruan: %s</string>
     <string name="found_in_settings_content">Tersedia di Pengaturan &gt; Konten</string>
     <string name="plays">diputar</string>
-    <string name="importing_playlist">Mengimpor playlist…</string>
     <string name="speed_dial">Panggilan cepat</string>
     <string name="pin_to_speed_dial">Sematkan ke speed dial</string>
     <string name="unpin_from_speed_dial">Lepas sematan dari speed dial</string>
@@ -770,17 +754,13 @@
     <string name="artist_you_and">Kamu dan %1$s</string>
     <string name="star_prompt_title_short">Suka Blazify?</string>
     <string name="star_prompt_body_short">Bintang di GitHub membantu orang lain menemukannya. Gratis, tanpa iklan.</string>
-    <string name="import_spotify_csv_tip">Untuk seluruh daftar, ekspor sebagai file CSV (Exportify melakukannya dengan login Spotify milikmu), lalu buka Setelan › Cadangkan dan pulihkan › Impor playlist CSV.</string>
-    <string name="import_playlist_any">Tempel link playlist dari Spotify, Apple Music, YouTube Music, JioSaavn, Deezer, atau Gaana.</string>
+    <string name="import_playlist_any">Tempel link playlist dari Spotify, Apple Music, YouTube Music, atau Deezer.</string>
     <string name="import_playlist_paste">Tempel link</string>
     <string name="import_playlist_how">Di aplikasi lain, buka playlist, ketuk Bagikan, lalu Salin link. Playlist harus publik.</string>
     <string name="import_playlist_found">Link dari %1$s. Ketuk Impor untuk memindahkannya.</string>
     <string name="import_playlist_unknown">Ini bukan link playlist atau album dari salah satu aplikasi ini.</string>
     <string name="import_playlist_checked">%1$d dari %2$d dicek</string>
     <string name="import_playlist_cut">%1$s hanya membagikan %2$d lagu pertama dari daftar ini, jadi lagu setelahnya tidak diimpor.</string>
-    <string name="import_playlist_other">Aplikasi lain</string>
-    <string name="import_playlist_other_where">Ekspor playlist sebagai file CSV dari aplikasi itu (atau situs seperti TuneMyMusic), lalu buka Setelan › Cadangkan dan pulihkan › Impor playlist CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music, dan lainnya: ekspor playlist sebagai file CSV lalu pilih di sini</string>
     <string name="festival_greeting_halloween">Selamat Halloween</string>
     <string name="star_prompt_already">Sudah diberi bintang</string>
     <string name="update_prompt_title">Blazify %s sudah hadir</string>
@@ -843,7 +823,7 @@
     <string name="whats_new_core_local_music_desc">File musik di ponsel Anda berbagi pustaka, antrean, dan pemutar yang sama.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Tampilan &amp; Nuansa</annotation> mengubah gaya aplikasi</string>
     <string name="whats_new_import_title">Bawa playlist dari <annotation type="accent">aplikasi apa pun</annotation></string>
-    <string name="whats_new_import_desc">Tempel link dari Spotify, Apple Music, YouTube Music, JioSaavn, Deezer, atau Gaana. Blazify mengenali aplikasinya dan menemukan setiap lagu.</string>
+    <string name="whats_new_import_desc">Tempel link dari Spotify, Apple Music, YouTube Music, atau Deezer. Blazify mengenali aplikasinya dan menemukan setiap lagu.</string>
     <string name="together_paste">Tempel</string>
     <string name="wrapped_msg_1_tease">Semoga Anda tidak kecewa...</string>
     <string name="wrapped_msg_1_reveal">Itu **%d menit**. Baru pemanasan?</string>

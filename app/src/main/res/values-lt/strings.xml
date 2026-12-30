@@ -182,7 +182,6 @@
     <string name="backup_create_failed">Nepavyko sukurti atsarginės kopijos</string>
     <string name="restore_failed">Nepavyko atkurti atsarginės kopijos</string>
     <string name="dismiss">Atmesti</string>
-    <string name="preview">Peržiūra</string>
     <string name="about">Apie</string>
     <plurals name="n_selected">
         <item quantity="one">Pasirinkta: %d</item>

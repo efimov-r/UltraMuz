@@ -71,7 +71,6 @@
     <string name="show_cached_playlist">Показати кешований список відтворення</string>
     <string name="show_liked_playlist">Показати список відтворення \"Вподобане\"</string>
     <string name="proxy">Проксі</string>
-    <string name="percentage_format">%d%%</string>
     <string name="auto_download_on_like">Автоматично завантажувати вподобані пісні</string>
     <string name="auto_download_on_like_desc">Автоматично завантажувати пісні, які ви вподобали</string>
     <string name="clear_song_cache_dialog">Ви впевнені, що хочете очистити всі кешовані пісні?</string>
@@ -82,9 +81,6 @@
     <string name="views">Перегляди</string>
     <string name="likes">Вподобання</string>
     <string name="dislikes">Невподобання</string>
-    <string name="import_online">Імпортувати список відтворення у форматі M3U</string>
-    <string name="import_csv">Імпортувати список відтворення у форматі CSV</string>
-    <string name="playlist_add_local_to_synced_note">ПРИМІТКА: Додавання локальних пісень до синхронізованих або віддалених списків відтворення не підтримується. Усі інші комбінації можливі</string>
     <string name="yt_sync">Автосинхронізація з акаунтом</string>
     <string name="more_content">Більше контенту</string>
     <string name="swipe_sensitivity">Чутливість проведення по мініпрогравачу</string>
@@ -145,7 +141,6 @@
     <string name="delete_playlist_desc">Видалити цей плейлист назавжди</string>
     <string name="sync_playlist_desc">Синхронізуйте цей список відтворення з YouTube Music</string>
     <string name="enable_better_lyrics">Увімкнути кращі тексти пісень</string>
-    <string name="none">Жоден</string>
     <string name="shuffle_playlist_first">Спочатку перемішати список відтворення або альбом</string>
     <string name="shuffle_playlist_first_desc">Під час перемішування спочатку відтворювати всі пісні з оригінального списку відтворення/альбому, а потім схожий контент</string>
     <string name="show_wrapped_card">Показати обгорнуту картку</string>
@@ -181,7 +176,6 @@
     <string name="wrapped_playlist_title">Ваш Wrapped %s</string>
     <string name="wrapped_create_playlist">Створити список відтворення</string>
     <string name="wrapped_playlist_saved">Список відтворення збережено</string>
-    <string name="progress_percent">Прогрес %s%%</string>
     <string name="open">Відкрити</string>
     <string name="failed_to_create_image">Не вдалося створити зображення: %s</string>
     <string name="copied_title">Скопійована назва</string>
@@ -306,7 +300,6 @@
     <string name="delete_from_history">Видалити з історії</string>
     <string name="re_listen">Переслухати</string>
     <string name="play_on_app">Відтворити в Blazify</string>
-    <string name="importing_playlist">Імпорт списку відтворення…</string>
     <string name="android_auto_target_playlist_not_set">Список відтворення не вибрано. Виберіть його в налаштуваннях Android Auto</string>
     <string name="plays">відтворень</string>
     <string name="clear">Очистити</string>
@@ -500,15 +493,6 @@
     <string name="recognition_notification_no_match">Збігів не знайдено</string>
     <string name="recognition_notification_failed">Не вдалося розпізнати</string>
     <string name="listen_on_blazify">Слухати в Blazify</string>
-    <string name="map_csv_columns">Зіставлення стовпців CSV</string>
-    <string name="first_row_is_header">Перший рядок — заголовок</string>
-    <string name="artist_name_column">Стовпець з виконавцем</string>
-    <string name="song_title_column">Стовпець з назвою пісні</string>
-    <string name="youtube_url_column">Стовпець з URL YouTube (необов’язково)</string>
-    <string name="continue_action">Продовжити</string>
-    <string name="importing_csv">Імпорт CSV…</string>
-    <string name="recently_converted">Нещодавно конвертовані</string>
-    <string name="column_label">Стовпець %d</string>
     <string name="speed_dial">Швидкий доступ</string>
     <string name="pin_to_speed_dial">Закріпити у швидкому доступі</string>
     <string name="unpin_from_speed_dial">Відкріпити зі швидкого доступу</string>
@@ -790,17 +774,13 @@
     <string name="update_prompt_title">Вийшов Blazify %s</string>
     <string name="update_prompt_body">Нові функції та виправлення готові. Ваша музика й бібліотека залишаться такими, як є.</string>
     <string name="update_prompt_update">Оновити</string>
-    <string name="import_spotify_csv_tip">Щоб отримати весь список, експортуйте його у файл CSV (Exportify робить це з вашим власним входом у Spotify), а потім відкрийте Параметри › Резервне копіювання та відновлення › Імпорт плейлиста CSV.</string>
-    <string name="import_playlist_any">Вставте посилання на плейлист зі Spotify, Apple Music, YouTube Music, JioSaavn, Deezer або Gaana.</string>
+    <string name="import_playlist_any">Вставте посилання на плейлист зі Spotify, Apple Music, YouTube Music або Deezer.</string>
     <string name="import_playlist_paste">Вставити посилання</string>
     <string name="import_playlist_how">В іншому застосунку відкрийте плейлист, натисніть «Поділитися», потім «Копіювати посилання». Він має бути загальнодоступним.</string>
     <string name="import_playlist_found">Посилання з %1$s. Натисніть «Імпортувати», щоб перенести його.</string>
     <string name="import_playlist_unknown">Це не посилання на плейлист чи альбом із жодного з цих застосунків.</string>
     <string name="import_playlist_checked">Перевірено %1$d з %2$d</string>
     <string name="import_playlist_cut">%1$s надає лише перші %2$d пісень цього списку, тож решту не імпортовано.</string>
-    <string name="import_playlist_other">Інші застосунки</string>
-    <string name="import_playlist_other_where">Експортуйте плейлист у файл CSV у тому застосунку (або через сайт на кшталт TuneMyMusic), а потім відкрийте Параметри › Резервне копіювання та відновлення › Імпорт плейлиста CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music та інші: експортуйте плейлист у файл CSV і виберіть його тут</string>
     <string name="search_offline">Пошук пісень на телефоні…</string>
     <string name="search_offline_notice">Немає з’єднання. Показано пісні, доступні офлайн: завантажені, кешовані й на цьому пристрої.</string>
     <string name="offline_home_group">Головна без з’єднання</string>
@@ -858,7 +838,7 @@
     <string name="whats_new_core_local_music_desc">Музичні файли на телефоні мають ту саму бібліотеку, чергу й плеєр.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Вигляд і стиль</annotation> змінює застосунок</string>
     <string name="whats_new_import_title">Переносьте плейлисти з <annotation type="accent">будь-якого застосунку</annotation></string>
-    <string name="whats_new_import_desc">Вставте посилання зі Spotify, Apple Music, YouTube Music, JioSaavn, Deezer або Gaana. Blazify розпізнає застосунок і знайде кожну пісню.</string>
+    <string name="whats_new_import_desc">Вставте посилання зі Spotify, Apple Music, YouTube Music або Deezer. Blazify розпізнає застосунок і знайде кожну пісню.</string>
     <string name="together_paste">Вставити</string>
     <string name="wrapped_msg_1_tease">Дуже сподіваємося, що ви не розчаруєтеся...</string>
     <string name="wrapped_msg_1_reveal">Це **%d хв**. Лише розігріваєтеся?</string>

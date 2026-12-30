@@ -179,7 +179,6 @@
     <string name="backup_create_failed">No s’ha pogut crear la còpia de seguretat</string>
     <string name="restore_failed">No s’ha pogut restaurar la còpia de seguretat</string>
     <string name="backup_create_success">S’ha creat la còpia de seguretat satisfactòriament</string>
-    <string name="preview">Previsualitza</string>
     <string name="about">Quant a</string>
     <string name="downloading">S’està baixant</string>
     <string name="add_to_library">Afegeix a la col·lecció</string>

@@ -207,7 +207,6 @@
     <string name="backup_create_failed">Hindi makagawa ng backup</string>
     <string name="restore_failed">Nabigong ibalik ang backup</string>
     <string name="dismiss">Balewalain</string>
-    <string name="preview">Pasilip</string>
     <string name="about">Tungkol sa</string>
     <string name="pause">I-pause</string>
     <string name="theme_mode">Mode ng Tema</string>

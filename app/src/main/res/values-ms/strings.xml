@@ -182,7 +182,6 @@
     <string name="backup_create_failed">Tidak dapat mencipta sandaran</string>
     <string name="restore_failed">Gagal memulihkan sandaran</string>
     <string name="dismiss">Ketepikan</string>
-    <string name="preview">Pratonton</string>
     <string name="about">Perihal</string>
     <plurals name="n_selected">
         <item quantity="other">%d dipilih</item>

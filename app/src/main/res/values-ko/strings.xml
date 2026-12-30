@@ -195,7 +195,6 @@
     <string name="listen_history">다시 듣기</string>
     <string name="enable_lrclib">LrcLib 가사 제공자 활성화</string>
     <string name="hide_explicit">선정적인 내용 숨기기</string>
-    <string name="preview">미리보기</string>
     <string name="action_logout">로그아웃</string>
     <string name="squiggly">구불구불</string>
     <string name="forgotten_favorites">잊고 있던 좋은 음악</string>

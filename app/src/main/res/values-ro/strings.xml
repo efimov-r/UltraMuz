@@ -216,7 +216,6 @@
     <string name="backup_create_failed">Nu s-a putut creea backup-ul</string>
     <string name="restore_failed">Nu s-a putut restaura backup-ul</string>
     <string name="dismiss">Închide</string>
-    <string name="preview">Previzualizează</string>
     <string name="about">Despre</string>
     <string name="squiggly">Ondulat</string>
     <string name="refetch">Reîncarcă</string>

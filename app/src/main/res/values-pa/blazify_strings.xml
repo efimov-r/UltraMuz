@@ -169,9 +169,6 @@
     <string name="persistent_shuffle_desc">ਨਵੇਂ ਗੀਤ ਜਾਂ ਪਲੇਲਿਸਟ ਸ਼ੁਰੂ ਕਰਨ ’ਤੇ ਸ਼ਫਲ ਚਾਲੂ ਰੱਖੋ</string>
     <string name="remember_shuffle_and_repeat">ਸ਼ਫਲ ਅਤੇ ਰਿਪੀਟ ਯਾਦ ਰੱਖੋ</string>
     <string name="remember_shuffle_and_repeat_desc">ਐਪ ਮੁੜ-ਚਾਲੂ ਹੋਣ ’ਤੇ ਸ਼ਫਲ ਅਤੇ ਰਿਪੀਟ ਸੈਟਿੰਗਾਂ ਯਾਦ ਰੱਖੋ</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">M3U ਪਲੇਲਿਸਟ ਇੰਪੋਰਟ ਕਰੋ</string>
-    <string name="import_csv">CSV ਪਲੇਲਿਸਟ ਇੰਪੋਰਟ ਕਰੋ</string>
     <string name="import_spotify">Spotify ਤੋਂ ਇੰਪੋਰਟ ਕਰੋ</string>
     <string name="repeat_times">ਇਸ ਨੂੰ ਕੁਝ ਵਾਰ ਚਲਾਓ</string>
     <string name="repeat_times_hint">ਗੀਤ ਨੂੰ ਤੈਅ ਵਾਰ ਦੁਹਰਾਓ, ਫਿਰ ਅੱਗੇ ਚੱਲੋ</string>
@@ -185,7 +182,6 @@
     <string name="import_spotify_missing">ਨਹੀਂ ਮਿਲੇ: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify ਪਲੇਲਿਸਟ ਦੇ ਸਿਰਫ਼ ਪਹਿਲੇ 100 ਗੀਤ ਸਾਂਝੇ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਉਸ ਤੋਂ ਬਾਅਦ ਵਾਲੇ ਇੰਪੋਰਟ ਨਹੀਂ ਹੋਏ।</string>
     <string name="import_spotify_failed">ਉਹ ਪਲੇਲਿਸਟ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਲਿੰਕ ਦੀ ਜਾਂਚ ਕਰੋ, ਅਤੇ ਇਹ ਵੀ ਕਿ ਪਲੇਲਿਸਟ ਜਨਤਕ ਹੈ।</string>
-    <string name="playlist_add_local_to_synced_note">ਨੋਟ: ਸਿੰਕ ਕੀਤੀਆਂ ਜਾਂ ਰਿਮੋਟ ਪਲੇਲਿਸਟਾਂ ਵਿੱਚ ਸਥਾਨਕ ਗੀਤ ਜੋੜਨਾ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ। ਬਾਕੀ ਹਰ ਜੋੜ ਠੀਕ ਹੈ</string>
     <string name="export_playlist">ਪਲੇਲਿਸਟ ਐਕਸਪੋਰਟ ਕਰੋ</string>
     <string name="export_as_csv">CSV ਵਜੋਂ ਐਕਸਪੋਰਟ ਕਰੋ</string>
     <string name="export_as_m3u">M3U ਵਜੋਂ ਐਕਸਪੋਰਟ ਕਰੋ</string>
@@ -309,7 +305,6 @@
     <string name="cache_size_warning_title">ਜ਼ਰਾ ਰੁਕੋ!</string>
     <string name="cache_size_warning_message">ਤੁਹਾਡੀ ਚੁਣੀ ਸੀਮਾ (%1$s) ਐਪ ਵੱਲੋਂ ਹੁਣ ਵਰਤੀ ਜਾ ਰਹੀ ਥਾਂ ਤੋਂ ਛੋਟੀ ਹੈ। ਜਾਰੀ ਰੱਖਣ ਨਾਲ ਕੁਝ ਕੈਸ਼ ਕੀਤੇ %2$s ਹਟ ਸਕਦੇ ਹਨ। ਫਿਰ ਵੀ ਜਾਰੀ ਰੱਖੀਏ?</string>
     <string name="cache_size_warning_confirm">ਜਾਰੀ ਰੱਖੋ</string>
-    <string name="none">ਕੋਈ ਨਹੀਂ</string>
     <string name="album_art_for">%s ਲਈ ਐਲਬਮ ਆਰਟ</string>
     <string name="wrapped_total_albums_title">ਤੁਸੀਂ ਸੁਣੀਆਂ ਹਨ</string>
     <string name="wrapped_total_albums_subtitle">ਵੱਖ-ਵੱਖ ਐਲਬਮਾਂ!</string>
@@ -371,7 +366,6 @@
     <string name="found_in_settings_content">ਸੈਟਿੰਗਾਂ &gt; ਸਮੱਗਰੀ ਵਿੱਚ ਮਿਲੇਗਾ</string>
     <string name="your_daily_discover">ਤੁਹਾਡੀ ਰੋਜ਼ਾਨਾ ਖੋਜ</string>
     <string name="plays">ਵਾਰ ਚੱਲਿਆ</string>
-    <string name="progress_percent">ਪ੍ਰਗਤੀ %s%%</string>
     <string name="open">ਖੋਲ੍ਹੋ</string>
     <string name="failed_to_create_image">ਚਿੱਤਰ ਬਣਾਉਣਾ ਅਸਫਲ ਰਿਹਾ: %s</string>
     <string name="copied_title">ਸਿਰਲੇਖ ਕਾਪੀ ਹੋਇਆ</string>
@@ -481,16 +475,6 @@
     <string name="recognition_notification_no_match">ਕੋਈ ਮੇਲ ਨਹੀਂ ਮਿਲਿਆ</string>
     <string name="recognition_notification_failed">ਪਛਾਣ ਅਸਫਲ ਰਹੀ</string>
     <string name="listen_on_blazify">Blazify ’ਤੇ ਸੁਣੋ</string>
-    <string name="map_csv_columns">CSV ਕਾਲਮ ਮਿਲਾਓ</string>
-    <string name="first_row_is_header">ਪਹਿਲੀ ਕਤਾਰ ਸਿਰਲੇਖ ਹੈ</string>
-    <string name="artist_name_column">ਕਲਾਕਾਰ ਦੇ ਨਾਮ ਦਾ ਕਾਲਮ</string>
-    <string name="song_title_column">ਗੀਤ ਦੇ ਸਿਰਲੇਖ ਦਾ ਕਾਲਮ</string>
-    <string name="youtube_url_column">YouTube URL ਕਾਲਮ (ਵਿਕਲਪਿਕ)</string>
-    <string name="continue_action">ਜਾਰੀ ਰੱਖੋ</string>
-    <string name="importing_csv">CSV ਇੰਪੋਰਟ ਹੋ ਰਹੀ ਹੈ…</string>
-    <string name="importing_playlist">ਪਲੇਲਿਸਟ ਇੰਪੋਰਟ ਹੋ ਰਹੀ ਹੈ…</string>
-    <string name="recently_converted">ਹਾਲ ਹੀ ਵਿੱਚ ਬਦਲੇ</string>
-    <string name="column_label">ਕਾਲਮ %d</string>
     <string name="speed_dial">ਸਪੀਡ ਡਾਇਲ</string>
     <string name="pin_to_speed_dial">ਸਪੀਡ ਡਾਇਲ ’ਤੇ ਪਿੰਨ ਕਰੋ</string>
     <string name="unpin_from_speed_dial">ਸਪੀਡ ਡਾਇਲ ਤੋਂ ਅਨਪਿੰਨ ਕਰੋ</string>
@@ -761,17 +745,13 @@
     <string name="update_prompt_title">Blazify %s ਆ ਗਿਆ ਹੈ</string>
     <string name="update_prompt_body">ਨਵੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਸੁਧਾਰ ਤਿਆਰ ਹਨ। ਤੁਹਾਡਾ ਸੰਗੀਤ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਬਿਲਕੁਲ ਉਵੇਂ ਹੀ ਰਹਿਣਗੇ।</string>
     <string name="update_prompt_update">ਅੱਪਡੇਟ ਕਰੋ</string>
-    <string name="import_spotify_csv_tip">ਪੂਰੀ ਸੂਚੀ ਲਈ, ਇਸ ਨੂੰ CSV ਫਾਈਲ ਵਜੋਂ ਐਕਸਪੋਰਟ ਕਰੋ (Exportify ਇਹ ਤੁਹਾਡੇ ਆਪਣੇ Spotify ਸਾਈਨ-ਇਨ ਨਾਲ ਕਰਦਾ ਹੈ), ਫਿਰ ਸੈਟਿੰਗਾਂ › ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ › CSV ਪਲੇਲਿਸਟ ਇੰਪੋਰਟ ਕਰੋ ਵਰਤੋ।</string>
-    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ਜਾਂ Gaana ਤੋਂ ਪਲੇਲਿਸਟ ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ।</string>
+    <string name="import_playlist_any">Spotify, Apple Music, YouTube Music ਜਾਂ Deezer ਤੋਂ ਪਲੇਲਿਸਟ ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ।</string>
     <string name="import_playlist_paste">ਲਿੰਕ ਪੇਸਟ ਕਰੋ</string>
     <string name="import_playlist_how">ਦੂਜੀ ਐਪ ਵਿੱਚ ਪਲੇਲਿਸਟ ਖੋਲ੍ਹੋ, ਸਾਂਝਾ ਕਰੋ ’ਤੇ ਟੈਪ ਕਰੋ, ਫਿਰ ਲਿੰਕ ਕਾਪੀ ਕਰੋ। ਇਹ ਜਨਤਕ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।</string>
     <string name="import_playlist_found">%1$s ਦਾ ਲਿੰਕ। ਲਿਆਉਣ ਲਈ ਇੰਪੋਰਟ ਕਰੋ ’ਤੇ ਟੈਪ ਕਰੋ।</string>
     <string name="import_playlist_unknown">ਇਹ ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਐਪ ਦੀ ਪਲੇਲਿਸਟ ਜਾਂ ਐਲਬਮ ਦਾ ਲਿੰਕ ਨਹੀਂ ਹੈ।</string>
     <string name="import_playlist_checked">%2$d ਵਿੱਚੋਂ %1$d ਜਾਂਚੇ ਗਏ</string>
     <string name="import_playlist_cut">%1$s ਇਸ ਸੂਚੀ ਦੇ ਸਿਰਫ਼ ਪਹਿਲੇ %2$d ਗੀਤ ਸਾਂਝੇ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਉਸ ਤੋਂ ਬਾਅਦ ਵਾਲੇ ਇੰਪੋਰਟ ਨਹੀਂ ਹੋਏ।</string>
-    <string name="import_playlist_other">ਹੋਰ ਐਪਾਂ</string>
-    <string name="import_playlist_other_where">ਉਸ ਐਪ ਤੋਂ (ਜਾਂ TuneMyMusic ਵਰਗੀ ਸਾਈਟ ਤੋਂ) ਪਲੇਲਿਸਟ ਨੂੰ CSV ਫਾਈਲ ਵਜੋਂ ਐਕਸਪੋਰਟ ਕਰੋ, ਫਿਰ ਸੈਟਿੰਗਾਂ › ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ › CSV ਪਲੇਲਿਸਟ ਇੰਪੋਰਟ ਕਰੋ ਵਰਤੋ।</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music ਅਤੇ ਹੋਰ: ਪਲੇਲਿਸਟ ਨੂੰ CSV ਫਾਈਲ ਵਜੋਂ ਐਕਸਪੋਰਟ ਕਰੋ ਅਤੇ ਇੱਥੇ ਚੁਣੋ</string>
     <string name="search_offline">ਇਸ ਫ਼ੋਨ ’ਤੇ ਗੀਤ ਖੋਜੋ…</string>
     <string name="search_offline_notice">ਕੋਈ ਕਨੈਕਸ਼ਨ ਨਹੀਂ। ਆਫ਼ਲਾਈਨ ਚੱਲਣ ਵਾਲੇ ਗੀਤ ਦਿਖਾ ਰਹੇ ਹਾਂ: ਡਾਊਨਲੋਡ ਕੀਤੇ, ਕੈਸ਼ ਕੀਤੇ ਅਤੇ ਇਸ ਡਿਵਾਈਸ ’ਤੇ।</string>
     <string name="offline_home_group">ਬਿਨਾਂ ਕਨੈਕਸ਼ਨ ਘਰ</string>
@@ -829,7 +809,7 @@
     <string name="whats_new_core_local_music_desc">ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੀਆਂ ਸੰਗੀਤ ਫਾਈਲਾਂ ਉਹੀ ਲਾਇਬ੍ਰੇਰੀ, ਕਤਾਰ ਅਤੇ ਪਲੇਅਰ ਵਰਤਦੀਆਂ ਹਨ।</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">ਦਿੱਖ ਅਤੇ ਅਹਿਸਾਸ</annotation> ਐਪ ਦੀ ਸ਼ੈਲੀ ਬਦਲਦਾ ਹੈ</string>
     <string name="whats_new_import_title"><annotation type="accent">ਕਿਸੇ ਵੀ ਐਪ</annotation> ਤੋਂ ਪਲੇਲਿਸਟਾਂ ਲਿਆਓ</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ਜਾਂ Gaana ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ। Blazify ਐਪ ਨੂੰ ਪਛਾਣ ਲੈਂਦਾ ਹੈ ਅਤੇ ਹਰ ਗੀਤ ਲੱਭ ਲੈਂਦਾ ਹੈ।</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music ਜਾਂ Deezer ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ। Blazify ਐਪ ਨੂੰ ਪਛਾਣ ਲੈਂਦਾ ਹੈ ਅਤੇ ਹਰ ਗੀਤ ਲੱਭ ਲੈਂਦਾ ਹੈ।</string>
     <string name="wrapped_msg_1_tease">ਮੈਨੂੰ ਸੱਚਮੁੱਚ ਉਮੀਦ ਹੈ ਕਿ ਤੁਸੀਂ ਨਿਰਾਸ਼ ਨਹੀਂ ਹੋ...</string>
     <string name="wrapped_msg_1_reveal">ਇਹ **%d ਮਿੰਟ** ਹਨ। ਹਾਲੇ ਤਾਂ ਸ਼ੁਰੂਆਤ ਹੈ?</string>
     <string name="wrapped_msg_2_tease">ਪਾਣੀ ਪਰਖ ਰਹੇ ਹੋ, ਹੈ ਨਾ?</string>

@@ -118,7 +118,6 @@
     <string name="cache_size_warning_title">Palaukite!</string>
     <string name="cache_size_warning_message">Jūs pasirinkote talpyklos dydžio limitą mažesnį nei programėlė dabar naudoja (%1$s). Jei tęsite, programėlė panaikins talpykloje saugojamų %2$s, kad susilygintų su nauju limitu. Tęsti vis tiek?</string>
     <string name="cache_size_warning_confirm">Tęsti</string>
-    <string name="none">Joks</string>
     <string name="album_art_for">%s Albumo viršelis</string>
     <string name="wrapped_total_albums_title">Jūs klausėte</string>
     <string name="wrapped_total_albums_subtitle">unikalių albumų</string>
@@ -168,7 +167,6 @@
     <string name="import_error_title">Įkėlimo klaida</string>
     <string name="error_title">Klaida</string>
     <string name="error_eq_apply_failed">Klaida, įkeliant ekvalaizerio profilį %1$s</string>
-    <string name="progress_percent">Progresas %s%%</string>
     <string name="open">Atidaryti</string>
     <string name="failed_to_create_image">Klaida, kuriant nuotrauką %s</string>
     <string name="copied_title">Nukopijuotas pavadinimas</string>
@@ -202,7 +200,6 @@
     <string name="persistent_shuffle_desc">Paleidžiant naujas dainas ar grojaraščius, įjunkite atsitiktinę grojimą</string>
     <string name="remember_shuffle_and_repeat">Atsiminti maišymą ir kartojimą</string>
     <string name="remember_shuffle_and_repeat_desc">Perkraunant programėlę, atsiminti maišymą ir kartojimo režimą</string>
-    <string name="percentage_format">%d%%</string>
     <string name="enable_lrclib_desc">Bendruomenės kuriama sinchronizuota dainų tekstų duomenų bazė</string>
     <string name="enable_kugou_desc">Naudoja dainų tekstus iš KuGou, populiarios kinų muzikos platformos</string>
     <string name="youtube_music_lyrics_note">SVARBU: Dainų tekstai iš YouTube Music bus automatiškai rodomi, kai kiti dainų tekstai nebus galimi. Dainų tekstai iš YTM paprastai nėra sinchronizuoti.</string>
@@ -212,9 +209,6 @@
     <string name="prevent_duplicate_tracks_in_queue_desc">Pridedant dainą į eilę, pašalinti ją iš buvusios vietos, jei ji anksčiau jau buvo eilėje</string>
     <string name="lyrics_provider_priority">Dainų tekstų tiekėjo pirmenybė</string>
     <string name="lyrics_provider_priority_desc">Braukite, kad pakeistumėte tiekėjų eilės tvarką pagal pirmenybę. Kuo aukščiau, tuo didesnė pirmenybė.</string>
-    <string name="import_online">Įkelti M3U grojaraštį</string>
-    <string name="import_csv">Įkelti CSV grojaraštį</string>
-    <string name="playlist_add_local_to_synced_note">Svarbu: Vietinių dainų pridėjimas į sinchronizuotus/nuotolinius grojaraščius nėra palaikomas. Bet kuri kita kombinacija yra galima</string>
     <string name="export_playlist">Eksportuoti grojaraštį</string>
     <string name="export_as_csv">Eksportuoti kaip CSV</string>
     <string name="export_as_m3u">Eksportuoti kaip M3U</string>
@@ -495,16 +489,6 @@
     <string name="recognition_notification_no_match">Atitikmenų nerasta</string>
     <string name="recognition_notification_failed">Atpažinti nepavyko</string>
     <string name="listen_on_blazify">Klausytis per Blazify</string>
-    <string name="map_csv_columns">Susieti CSV stulpelius</string>
-    <string name="first_row_is_header">Pirmoji eilutė yra antraštė</string>
-    <string name="artist_name_column">Atlikėjo vardo stulpelis</string>
-    <string name="song_title_column">Dainos pavadinimo stulpelis</string>
-    <string name="youtube_url_column">YouTube URL stulpelis (neprivaloma)</string>
-    <string name="continue_action">Tęsti</string>
-    <string name="importing_csv">Importuojamas CSV…</string>
-    <string name="importing_playlist">Importuojamas grojaraštis…</string>
-    <string name="recently_converted">Neseniai konvertuoti</string>
-    <string name="column_label">Stulpelis %d</string>
     <string name="speed_dial">Greitasis rinkinys</string>
     <string name="pin_to_speed_dial">Prisegti prie greitojo rinkinio</string>
     <string name="unpin_from_speed_dial">Atsegti nuo greitojo rinkinio</string>
@@ -775,17 +759,13 @@
     <string name="update_prompt_title">Pasirodė Blazify %s</string>
     <string name="update_prompt_body">Naujos funkcijos ir pataisymai paruošti. Jūsų muzika ir biblioteka liks tokios pat.</string>
     <string name="update_prompt_update">Atnaujinti</string>
-    <string name="import_spotify_csv_tip">Norėdami viso sąrašo, eksportuokite jį kaip CSV failą (Exportify tai padaro prisijungus jūsų Spotify paskyra), tada naudokite Nustatymai › Atsarginė kopija ir atkūrimas › Importuoti CSV grojaraštį.</string>
-    <string name="import_playlist_any">Įklijuokite grojaraščio nuorodą iš Spotify, Apple Music, YouTube Music, JioSaavn, Deezer arba Gaana.</string>
+    <string name="import_playlist_any">Įklijuokite grojaraščio nuorodą iš Spotify, Apple Music, YouTube Music arba Deezer.</string>
     <string name="import_playlist_paste">Įklijuoti nuorodą</string>
     <string name="import_playlist_how">Kitoje programėlėje atidarykite grojaraštį, palieskite Bendrinti, tada Kopijuoti nuorodą. Jis turi būti viešas.</string>
     <string name="import_playlist_found">Nuoroda iš %1$s. Palieskite Importuoti, kad jį perkeltumėte.</string>
     <string name="import_playlist_unknown">Tai nėra nė vienos iš šių programėlių grojaraščio ar albumo nuoroda.</string>
     <string name="import_playlist_checked">Patikrinta %1$d iš %2$d</string>
     <string name="import_playlist_cut">%1$s bendrina tik pirmąsias %2$d šio sąrašo dainų, todėl tolesnės nebuvo importuotos.</string>
-    <string name="import_playlist_other">Kitos programėlės</string>
-    <string name="import_playlist_other_where">Eksportuokite grojaraštį kaip CSV failą iš tos programėlės (arba per svetainę, pvz., TuneMyMusic), tada naudokite Nustatymai › Atsarginė kopija ir atkūrimas › Importuoti CSV grojaraštį.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music ir kitos: eksportuokite grojaraštį kaip CSV failą ir pasirinkite jį čia</string>
     <string name="search_offline">Ieškokite dainų šiame telefone…</string>
     <string name="search_offline_notice">Nėra ryšio. Rodomos dainos, kurias galima groti neprisijungus: atsisiųstos, talpykloje ir šiame įrenginyje.</string>
     <string name="offline_home_group">Pradžia be ryšio</string>
@@ -841,7 +821,7 @@
     <string name="whats_new_core_local_music_desc">Muzikos failai telefone naudoja tą pačią biblioteką, eilę ir grotuvą.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Išvaizda ir pojūtis</annotation> pertvarko programėlę</string>
     <string name="whats_new_import_title">Perkelkite grojaraščius iš <annotation type="accent">bet kurios programėlės</annotation></string>
-    <string name="whats_new_import_desc">Įklijuokite nuorodą iš Spotify, Apple Music, YouTube Music, JioSaavn, Deezer arba Gaana. Blazify atpažįsta programėlę ir suranda kiekvieną dainą.</string>
+    <string name="whats_new_import_desc">Įklijuokite nuorodą iš Spotify, Apple Music, YouTube Music arba Deezer. Blazify atpažįsta programėlę ir suranda kiekvieną dainą.</string>
     <string name="wrapped_msg_1_tease">Labai tikiuosi, kad nenusivylėte...</string>
     <string name="wrapped_msg_1_reveal">Tai **%d min.** Tik apšilimas?</string>
     <string name="wrapped_msg_2_tease">Tik bandote vandenį, ar ne?</string>

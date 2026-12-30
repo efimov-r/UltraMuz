@@ -182,7 +182,6 @@
     <string name="backup_create_failed">Није могуће направити резервну копију</string>
     <string name="restore_failed">Враћање резервне копије није успело</string>
     <string name="dismiss">Одбаци</string>
-    <string name="preview">Преглед</string>
     <string name="about">О апликацији</string>
     <plurals name="n_selected">
         <item quantity="one">%d изабран</item>

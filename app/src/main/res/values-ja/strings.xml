@@ -202,7 +202,6 @@
     <string name="backup_create_failed">バックアップを作成できませんでした</string>
     <string name="restore_failed">バックアップの復元に失敗しました</string>
     <string name="dismiss">非表示</string>
-    <string name="preview">プレビュー</string>
     <string name="action_logout">ログアウト</string>
     <string name="about">アプリについて</string>
     <string name="pause">一時停止</string>

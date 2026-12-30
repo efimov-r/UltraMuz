@@ -43,7 +43,6 @@
     <string name="app_language">應用程式語言</string>
     <string name="enable_similar_content">啟用相似內容</string>
     <string name="similar_content_desc">當播放佇列快結束時，自動加入更多相似歌曲</string>
-    <string name="percentage_format">%d%%</string>
     <string name="default_links">開啟支援的連結</string>
     <string name="open_app_settings_error">無法開啟應用設定</string>
     <string name="release_notes">更新記錄</string>
@@ -57,9 +56,6 @@
     <string name="show_liked_playlist">顯示「喜歡的歌曲」播放清單</string>
     <string name="show_downloaded_playlist">顯示「已下載」播放清單</string>
     <string name="show_cached_playlist">顯示「快取」播放清單</string>
-    <string name="import_csv">匯入「CSV」播放清單</string>
-    <string name="import_online">匯入「 M3U」播放清單</string>
-    <string name="playlist_add_local_to_synced_note">Note: 不支援新增本地歌曲到同步雲端播放清單。任何其他組合才有效</string>
     <string name="show_top_playlist">顯示「Top」播放清單</string>
     <string name="charts">排行榜</string>
     <string name="back_button_desc">返回</string>
@@ -161,7 +157,6 @@
     <string name="skip_silence_desc">剪掉歌曲中的靜音片段</string>
     <string name="equalizer_desc">開啓等化器</string>
     <string name="error_file_open">開啟檔案時發生錯誤：%1$s</string>
-    <string name="progress_percent">進度 %s%%</string>
     <string name="open">開啟</string>
     <string name="error_file_read">無法閱讀檔案</string>
     <string name="pause_music_when_media_is_muted">靜音時暫停音樂播放</string>
@@ -235,12 +230,6 @@
     <string name="randomize_home_order_desc">隨機重新排列主螢幕各部分的順序，並賦予其不同的優先順序</string>
     <string name="randomize_home_order">隨機排列主頁順序</string>
     <string name="unpin_from_speed_dial">從快速撥號中取消固定</string>
-    <string name="importing_playlist">加入播放列表…</string>
-    <string name="importing_csv">導入 CSV 文件…</string>
-    <string name="continue_action">繼續</string>
-    <string name="youtube_url_column">YouTube網址（可選）</string>
-    <string name="artist_name_column">藝術家姓名列</string>
-    <string name="map_csv_columns">映射 CSV 列</string>
     <string name="qs_tile_music_recognizer">辨識音樂</string>
     <string name="play_on_app">在 Blazify 上播放</string>
     <string name="re_listen">再聽一遍</string>
@@ -328,7 +317,6 @@
     <string name="mini_player">迷你播放器</string>
     <string name="cache_size_warning_title">請稍等！</string>
     <string name="cache_size_warning_message">您選擇的限制 (%1$s) 小於應用程式目前使用的限制。繼續可能會造成部分快取的 %2$s 被刪除。是否仍然要繼續嗎？</string>
-    <string name="none">沒有</string>
     <string name="album_art_for">%s 的專輯封面</string>
     <string name="wrapped_total_albums_title">你已經聽過了</string>
     <string name="wrapped_total_albums_subtitle">獨特的專輯！</string>
@@ -368,8 +356,6 @@
     <string name="previous">上一首</string>
     <string name="play_pause">播放/暫停</string>
     <string name="next">下一首</string>
-    <string name="first_row_is_header">第一行是標題行</string>
-    <string name="song_title_column">歌曲標題欄</string>
     <string name="speed_dial">快速存取</string>
     <string name="mute">靜音</string>
     <string name="unmute">取消靜音</string>
@@ -426,8 +412,6 @@
     <string name="ai_deepl_formality">語氣功能</string>
     <string name="cd_palette_item">樣式 %1$s</string>
     <string name="recognition_notification_no_match">未找到匹配</string>
-    <string name="recently_converted">最近轉換</string>
-    <string name="column_label">行 %d</string>
     <string name="pin_to_speed_dial">固定到快速存取</string>
     <string name="daily_discover_sounds_like">%1$s 相似風格</string>
     <string name="time_transfer_title">時長轉移</string>
@@ -770,17 +754,13 @@
     <string name="artist_you_and">你和%1$s</string>
     <string name="star_prompt_title_short">喜歡 Blazify 嗎？</string>
     <string name="star_prompt_body_short">在 GitHub 上給顆星，能幫更多人發現它。免費，無廣告。</string>
-    <string name="import_spotify_csv_tip">要匯入完整清單，請先匯出為 CSV 檔（Exportify 可用你自己的 Spotify 登入完成），然後使用 設定 › 備份與還原 › 匯入 CSV 播放清單。</string>
-    <string name="import_playlist_any">貼上來自 Spotify、Apple Music、YouTube Music、JioSaavn、Deezer 或 Gaana 的播放清單連結。</string>
+    <string name="import_playlist_any">貼上來自 Spotify、Apple Music、YouTube Music 或 Deezer 的播放清單連結。</string>
     <string name="import_playlist_paste">貼上連結</string>
     <string name="import_playlist_how">在另一個 App 開啟播放清單，輕觸「分享」，再輕觸「複製連結」。播放清單必須設為公開。</string>
     <string name="import_playlist_found">來自 %1$s 的連結。輕觸「匯入」即可搬過來。</string>
     <string name="import_playlist_unknown">這不是這些 App 的播放清單或專輯連結。</string>
     <string name="import_playlist_checked">已檢查 %1$d / %2$d</string>
     <string name="import_playlist_cut">%1$s 只會分享此清單的前 %2$d 首歌曲，之後的歌曲沒有匯入。</string>
-    <string name="import_playlist_other">其他 App</string>
-    <string name="import_playlist_other_where">在該 App 中（或透過 TuneMyMusic 等網站）將播放清單匯出為 CSV 檔，然後使用 設定 › 備份與還原 › 匯入 CSV 播放清單。</string>
-    <string name="import_playlist_other_desc">Tidal、Amazon Music 等：將播放清單匯出為 CSV 檔，然後在這裡選擇</string>
     <string name="festival_greeting_halloween">萬聖節快樂</string>
     <string name="star_prompt_already">已經給過星星了</string>
     <string name="update_prompt_title">Blazify %s 來了</string>
@@ -843,7 +823,7 @@
     <string name="whats_new_core_local_music_desc">手機上的音樂檔案共用同一個媒體庫、播放佇列和播放器。</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">外觀與風格</annotation>改變應用程式的樣貌</string>
     <string name="whats_new_import_title">從<annotation type="accent">任何 App</annotation>匯入播放清單</string>
-    <string name="whats_new_import_desc">貼上來自 Spotify、Apple Music、YouTube Music、JioSaavn、Deezer 或 Gaana 的連結。Blazify 會辨識 App 並找到每一首歌。</string>
+    <string name="whats_new_import_desc">貼上來自 Spotify、Apple Music、YouTube Music 或 Deezer 的連結。Blazify 會辨識 App 並找到每一首歌。</string>
     <string name="together_paste">貼上</string>
     <string name="wrapped_msg_1_tease">真心希望你不會失望……</string>
     <string name="wrapped_msg_1_reveal">總共 **%d 分鐘**。還在暖身嗎？</string>

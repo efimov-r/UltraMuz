@@ -128,9 +128,7 @@ private val ImportSource.colour: Color
             ImportSource.SPOTIFY -> Color(0xFF1ED760)
             ImportSource.APPLE_MUSIC -> Color(0xFFFA2D48)
             ImportSource.YOUTUBE_MUSIC -> Color(0xFFFF0033)
-            ImportSource.JIOSAAVN -> Color(0xFF2BC5B4)
             ImportSource.DEEZER -> Color(0xFFA238FF)
-            ImportSource.GAANA -> Color(0xFFE72C30)
         }
 
 /**
@@ -277,8 +275,6 @@ internal object PlaylistImportRun {
 fun PlaylistImportDialog(
     onDismiss: () -> Unit,
     onImported: (String) -> Unit,
-    /** Opens the CSV picker for apps that cannot be read from a link; null hides that row. */
-    onCsv: (() -> Unit)? = null,
 ) {
     val database = LocalDatabase.current
     val landscape = LocalConfiguration.current.orientation == Configuration.ORIENTATION_LANDSCAPE
@@ -382,7 +378,6 @@ fun PlaylistImportDialog(
                     if (result.mayHaveMore) {
                         if (from == ImportSource.SPOTIFY) {
                             Note(stringResource(R.string.import_spotify_only_hundred))
-                            Note(stringResource(R.string.import_spotify_csv_tip))
                         } else {
                             Note(stringResource(R.string.import_playlist_cut, from.label, result.total))
                         }
@@ -442,8 +437,6 @@ fun PlaylistImportDialog(
                             },
                         modifier = Modifier.fillMaxWidth().padding(horizontal = 6.dp),
                     )
-                    Spacer(Modifier.height(2.dp))
-                    OtherAppsRow(onCsv = onCsv)
                 }
             }
         }
@@ -570,50 +563,6 @@ private fun LinkAndImport(
                 text = stringResource(R.string.import_action),
                 style = MaterialTheme.typography.labelLarge,
                 fontWeight = FontWeight.SemiBold,
-            )
-        }
-    }
-}
-
-/**
- * Apps whose lists cannot be read from a link come in through a CSV file: straight to the file
- * picker where there is one, otherwise a line saying where the CSV import lives.
- */
-@Composable
-private fun OtherAppsRow(onCsv: (() -> Unit)?) {
-    var where by rememberSaveable { mutableStateOf(false) }
-    Row(
-        verticalAlignment = Alignment.CenterVertically,
-        modifier =
-            Modifier
-                .fillMaxWidth()
-                .clip(RoundedCornerShape(20.dp))
-                .background(MaterialTheme.colorScheme.surfaceContainer)
-                .clickable { if (onCsv != null) onCsv() else where = !where }
-                .padding(horizontal = 12.dp, vertical = 10.dp),
-    ) {
-        Box(
-            contentAlignment = Alignment.Center,
-            modifier =
-                Modifier
-                    .size(32.dp)
-                    .clip(CircleShape)
-                    .background(MaterialTheme.colorScheme.secondaryContainer),
-        ) {
-            Icon(
-                painter = painterResource(R.drawable.playlist_add),
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.onSecondaryContainer,
-                modifier = Modifier.size(18.dp),
-            )
-        }
-        Spacer(Modifier.width(12.dp))
-        Column(Modifier.weight(1f)) {
-            Text(stringResource(R.string.import_playlist_other), style = MaterialTheme.typography.titleMedium)
-            Text(
-                text = stringResource(if (where) R.string.import_playlist_other_where else R.string.import_playlist_other_desc),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
     }

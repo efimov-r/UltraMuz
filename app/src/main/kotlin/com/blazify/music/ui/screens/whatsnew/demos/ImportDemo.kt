@@ -33,7 +33,7 @@ import kotlin.math.sin
 private const val LINK = "open.spotify.com/playlist/37i9dQ…"
 
 /**
- * Import playlist as it is: the six apps' marks above one link field; a Spotify link goes in,
+ * Import playlist as it is: the four apps' marks above one link field; a Spotify link goes in,
  * its mark pops into the field and lifts out of the row, the finger taps Import. Then Blazify's
  * flame fills with the amber wave while the songs come in beside it, each with its tick (one
  * with a cross, as in a real import), and the tick lands on the flame at the end.
@@ -49,9 +49,7 @@ internal fun ImportDemo(
             painterResource(R.drawable.import_logo_spotify),
             painterResource(R.drawable.import_logo_applemusic),
             painterResource(R.drawable.import_logo_ytmusic),
-            painterResource(R.drawable.import_logo_jiosaavn),
             painterResource(R.drawable.import_logo_deezer),
-            painterResource(R.drawable.import_logo_gaana),
         )
     val linkIcon = painterResource(R.drawable.link)
     val note = painterResource(R.drawable.music_note)
@@ -77,7 +75,7 @@ internal fun ImportDemo(
                 // The row of marks; Spotify's lifts and the rest fade back once the link is read.
                 val size = 18f
                 val step = size * 0.62f
-                val rowX = DESIGN_W / 2f - (size + step * 5f) / 2f
+                val rowX = DESIGN_W / 2f - (size + step * (logos.size - 1)) / 2f
                 logos.forEachIndexed { i, logo ->
                     val picked = i == 0
                     val s = if (picked) 1f + 0.22f * found else 1f

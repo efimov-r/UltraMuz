@@ -11,7 +11,6 @@
     <string name="similar_content_desc">Agrega automáticamente más canciones similares cuando se llega al final de la cola</string>
     <string name="all_time">Todo el tiempo</string>
     <string name="past_24_hours">Últimas 24 horas</string>
-    <string name="percentage_format">%d%%</string>
     <string name="open_app_settings_error">No se pudo abrir la configuración de la aplicación</string>
     <string name="top_length">Longitud de mi lista de favoritos</string>
     <string name="information">Información</string>
@@ -21,9 +20,6 @@
     <string name="show_top_playlist">Mostrar lista de reproducción Top</string>
     <string name="show_cached_playlist">Mostrar lista de reproducción en caché</string>
     <string name="enable_similar_content">Habilitar contenido similar</string>
-    <string name="import_online">Importar una lista de reproducción M3U</string>
-    <string name="import_csv">Importar una lista de reproducción CSV</string>
-    <string name="playlist_add_local_to_synced_note">NOTA: No se admite agregar canciones locales a listas de reproducción sincronizadas o remotas. Cualquier otra combinación es válida</string>
     <string name="release_notes">Notas de actualizaciones</string>
     <string name="past_week">Semana pasada</string>
     <string name="past_month">Mes pasado</string>
@@ -161,7 +157,6 @@
     <string name="cache_size_warning_title">¡Espera!</string>
     <string name="cache_size_warning_message">Elegiste un límite de tamaño de caché menor que el usado actualmente por la app (%1$s). Si continúas, la app podría remover algunos %2$s de la caché para ajustarse al nuevo límite. ¿Proceder de todas formas?</string>
     <string name="cache_size_warning_confirm">Continuar</string>
-    <string name="none">Ninguno</string>
     <string name="album_art_for">Carátula del álbum para %s</string>
     <string name="wrapped_total_albums_title">Ya escuchaste</string>
     <string name="wrapped_total_albums_subtitle">álbumes únicos</string>
@@ -219,7 +214,6 @@
     <string name="play_pause">Reproducir/pausar</string>
     <string name="next">Siguiente</string>
     <string name="like">Me Gusta</string>
-    <string name="progress_percent">Progreso %s%%</string>
     <string name="error_playback_failed">Falló la reproducción</string>
     <string name="crop_album_art">Recortar la portada del álbum</string>
     <string name="crop_album_art_desc">Recortar las miniaturas de los videos para forzar una relación de aspecto cuadrada</string>
@@ -306,15 +300,6 @@
     <string name="delete_from_history">Eliminar del historial</string>
     <string name="re_listen">Volver a escuchar</string>
     <string name="play_on_app">Escuchar en Blazify</string>
-    <string name="map_csv_columns">Asignar columnas CSV</string>
-    <string name="first_row_is_header">La primera fila es el encabezado</string>
-    <string name="artist_name_column">Columna del nombre del artista</string>
-    <string name="song_title_column">Columna del título de la canción</string>
-    <string name="youtube_url_column">Columna URL de YouTube (opcional)</string>
-    <string name="continue_action">Continuar</string>
-    <string name="importing_csv">Importando CSV</string>
-    <string name="recently_converted">Convertidos Recientemente</string>
-    <string name="column_label">Columna %d</string>
     <string name="found_in_settings_content">Encontrado en ajustes &gt; Contenido</string>
     <string name="plays">reproducciones</string>
     <string name="speed_dial">Velocidad de reproducción</string>
@@ -393,7 +378,6 @@
     <string name="recognition_notification_no_match">Sin coincidencias</string>
     <string name="recognition_notification_failed">Reconocimiento fallido</string>
     <string name="listen_on_blazify">Escuchar en Blazify</string>
-    <string name="importing_playlist">Importando listas de reproducción…</string>
     <string name="pin_to_speed_dial">Anclar para acción rapida</string>
     <string name="unpin_from_speed_dial">Desanclar de acción rapida</string>
     <string name="logout_dialog_title">¿Mantener los datos de la biblioteca?</string>
@@ -780,17 +764,13 @@
     <string name="artist_you_and">Tú y %1$s</string>
     <string name="star_prompt_title_short">¿Te gusta Blazify?</string>
     <string name="star_prompt_body_short">Una estrella en GitHub ayuda a que otros lo encuentren. Es gratis y sin anuncios.</string>
-    <string name="import_spotify_csv_tip">Para la lista completa, expórtala como archivo CSV (Exportify lo hace con tu propio inicio de sesión de Spotify) y luego usa Ajustes › Copia de seguridad y restauración › Importar una playlist CSV.</string>
-    <string name="import_playlist_any">Pega el enlace de una lista de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana.</string>
+    <string name="import_playlist_any">Pega el enlace de una lista de Spotify, Apple Music, YouTube Music o Deezer.</string>
     <string name="import_playlist_paste">Pegar el enlace</string>
     <string name="import_playlist_how">En la otra app, abre la lista, toca Compartir y luego Copiar enlace. Tiene que ser pública.</string>
     <string name="import_playlist_found">Enlace de %1$s. Toca Importar para traerla.</string>
     <string name="import_playlist_unknown">Este no es un enlace de lista ni de álbum de ninguna de estas apps.</string>
     <string name="import_playlist_checked">%1$d de %2$d revisadas</string>
     <string name="import_playlist_cut">%1$s solo comparte las primeras %2$d canciones de esta lista, así que las demás no se importaron.</string>
-    <string name="import_playlist_other">Otras apps</string>
-    <string name="import_playlist_other_where">Exporta la lista como archivo CSV desde esa app (o con un sitio como TuneMyMusic) y luego usa Ajustes › Copia de seguridad y restauración › Importar una playlist CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music y otras: exporta la lista como archivo CSV y elígela aquí</string>
     <string name="festival_greeting_halloween">Feliz Halloween</string>
     <string name="star_prompt_already">Ya le di una estrella</string>
     <string name="update_prompt_title">Ya llegó Blazify %s</string>
@@ -853,7 +833,7 @@
     <string name="whats_new_core_local_music_desc">Los archivos de música de tu teléfono comparten la misma biblioteca, cola y reproductor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspecto</annotation> cambia el estilo de la app</string>
     <string name="whats_new_import_title">Trae tus listas desde <annotation type="accent">cualquier app</annotation></string>
-    <string name="whats_new_import_desc">Pega un enlace de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Blazify reconoce la app y encuentra cada canción.</string>
+    <string name="whats_new_import_desc">Pega un enlace de Spotify, Apple Music, YouTube Music o Deezer. Blazify reconoce la app y encuentra cada canción.</string>
     <string name="together_paste">Pegar</string>
     <string name="wrapped_msg_1_tease">Ojalá no te decepcione...</string>
     <string name="wrapped_msg_1_reveal">Son **%d minutos**. ¿Apenas calentando?</string>

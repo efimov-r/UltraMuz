@@ -7,11 +7,9 @@
     <string name="last_song_listened">Baserat på den senast lyssnade låten</string>
     <string name="app_language">Appspråk</string>
     <string name="similar_content_desc">Lägg automatiskt till liknande låtar när kön tar slut</string>
-    <string name="percentage_format">%d%%</string>
     <string name="auto_download_on_like">Ladda ner automatiskt vid gilla</string>
     <string name="history_duration">Historikens längd</string>
     <string name="enable_similar_content">Aktivera liknande innehåll</string>
-    <string name="import_online">Importera M3U-spellista</string>
     <string name="auto_download_on_like_desc">Ladda automatiskt ner låtar när du gillar dem</string>
     <string name="open_app_settings_error">Kunde inte öppna appinställningar</string>
     <string name="past_24_hours">Senaste 24 timmarna</string>
@@ -25,10 +23,8 @@
     <string name="top_length">Längd på min topplista</string>
     <string name="show_downloaded_playlist">Visa spellistan \"Nedladdade\"</string>
     <string name="past_week">Senaste veckan</string>
-    <string name="import_csv">Importera \"csv\" spellista</string>
     <string name="clear_song_cache_dialog">Är du säker på att du vill rensa alla cachade låtar?</string>
     <string name="token_adv_login_description">Detta är en AVANCERAD inloggningsmetod. Som ett alternativ till webbportalen kan du ange eller uppdatera din inloggningstoken här. Detta kan till exempel göra det snabbare att logga in på flera enheter. Observera att ogiltiga token-format som appen inte kan tolka kommer att nekas</string>
-    <string name="playlist_add_local_to_synced_note">Obs! Att lägga till lokala låtar i synkade/fjärrspellistor stöds inte. Alla andra kombinationer fungerar</string>
     <string name="past_month">Senaste månaden</string>
     <string name="past_year">Senaste året</string>
     <string name="back_button_desc">Tillbaka</string>
@@ -315,7 +311,6 @@
     <string name="cache_size_warning_title">Vänta lite!</string>
     <string name="cache_size_warning_message">Gränsen du har valt (%1$s) är mindre än vad appen använder just nu. Om du fortsätter kan en del cachade %2$s tas bort. Fortsätta ändå?</string>
     <string name="cache_size_warning_confirm">Fortsätt</string>
-    <string name="none">Ingen</string>
     <string name="album_art_for">Skivomslag för %s</string>
     <string name="wrapped_total_albums_title">Du har lyssnat på</string>
     <string name="wrapped_total_albums_subtitle">olika album!</string>
@@ -377,7 +372,6 @@
     <string name="found_in_settings_content">Finns under Inställningar &gt; Innehåll</string>
     <string name="your_daily_discover">Dina dagliga upptäckter</string>
     <string name="plays">spelningar</string>
-    <string name="progress_percent">Förlopp %s%%</string>
     <string name="open">Öppna</string>
     <string name="failed_to_create_image">Kunde inte skapa bild: %s</string>
     <string name="copied_title">Titel kopierad</string>
@@ -487,16 +481,6 @@
     <string name="recognition_notification_no_match">Ingen träff</string>
     <string name="recognition_notification_failed">Igenkänningen misslyckades</string>
     <string name="listen_on_blazify">Lyssna i Blazify</string>
-    <string name="map_csv_columns">Koppla CSV-kolumner</string>
-    <string name="first_row_is_header">Första raden är rubrik</string>
-    <string name="artist_name_column">Kolumn för artistnamn</string>
-    <string name="song_title_column">Kolumn för låttitel</string>
-    <string name="youtube_url_column">Kolumn för YouTube-URL (valfritt)</string>
-    <string name="continue_action">Fortsätt</string>
-    <string name="importing_csv">Importerar CSV…</string>
-    <string name="importing_playlist">Importerar spellista…</string>
-    <string name="recently_converted">Nyligen konverterade</string>
-    <string name="column_label">Kolumn %d</string>
     <string name="speed_dial">Kortnummer</string>
     <string name="pin_to_speed_dial">Fäst i Kortnummer</string>
     <string name="unpin_from_speed_dial">Lossa från Kortnummer</string>
@@ -767,17 +751,13 @@
     <string name="update_prompt_title">Blazify %s är här</string>
     <string name="update_prompt_body">Nya funktioner och rättningar är klara. Din musik och ditt bibliotek förblir precis som de är.</string>
     <string name="update_prompt_update">Uppdatera</string>
-    <string name="import_spotify_csv_tip">För hela listan, exportera den som en CSV-fil (Exportify gör det med din egen Spotify-inloggning) och använd sedan Inställningar › Säkerhetskopiera och återställ › Importera en CSV-spellista.</string>
-    <string name="import_playlist_any">Klistra in en spellistelänk från Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana.</string>
+    <string name="import_playlist_any">Klistra in en spellistelänk från Spotify, Apple Music, YouTube Music eller Deezer.</string>
     <string name="import_playlist_paste">Klistra in länken</string>
     <string name="import_playlist_how">Öppna spellistan i den andra appen, tryck på Dela och sedan Kopiera länk. Den måste vara offentlig.</string>
     <string name="import_playlist_found">Länk från %1$s. Tryck på Importera för att hämta den.</string>
     <string name="import_playlist_unknown">Det här är ingen spellist- eller albumlänk från någon av de här apparna.</string>
     <string name="import_playlist_checked">%1$d av %2$d kollade</string>
     <string name="import_playlist_cut">%1$s delar bara de första %2$d låtarna i den här listan, så resten importerades inte.</string>
-    <string name="import_playlist_other">Andra appar</string>
-    <string name="import_playlist_other_where">Exportera spellistan som en CSV-fil från den appen (eller via en sajt som TuneMyMusic) och använd sedan Inställningar › Säkerhetskopiera och återställ › Importera en CSV-spellista.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music och andra: exportera spellistan som en CSV-fil och välj den här</string>
     <string name="search_offline">Sök låtar på den här telefonen…</string>
     <string name="search_offline_notice">Ingen anslutning. Visar låtar som spelas offline: nedladdade, cachade och på den här enheten.</string>
     <string name="offline_home_group">Hem utan anslutning</string>
@@ -833,7 +813,7 @@
     <string name="whats_new_core_local_music_desc">Musikfilerna på din telefon delar samma bibliotek, kö och spelare.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Utseende och känsla</annotation> ger appen ny stil</string>
     <string name="whats_new_import_title">Hämta spellistor från <annotation type="accent">vilken app som helst</annotation></string>
-    <string name="whats_new_import_desc">Klistra in en länk från Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana. Blazify känner igen appen och hittar varje låt.</string>
+    <string name="whats_new_import_desc">Klistra in en länk från Spotify, Apple Music, YouTube Music eller Deezer. Blazify känner igen appen och hittar varje låt.</string>
     <string name="wrapped_msg_1_tease">Jag hoppas verkligen att du inte blir besviken...</string>
     <string name="wrapped_msg_1_reveal">Det blir **%d minuter**. Bara uppvärmning?</string>
     <string name="wrapped_msg_2_tease">Känner vi oss för lite?</string>

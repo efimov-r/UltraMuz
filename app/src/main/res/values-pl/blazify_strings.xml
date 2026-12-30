@@ -32,7 +32,6 @@
     <string name="player_background_blur">Rozmycie</string>
     <string name="default_style">Domyślny</string>
     <string name="general">Ogólne</string>
-    <string name="percentage_format">%d%%</string>
     <string name="information">Informacje</string>
     <string name="views">Wyświetlenia</string>
     <string name="likes">Polubienia</string>
@@ -82,9 +81,6 @@
     <string name="release_notes">Informacje o wersji</string>
     <string name="history_duration">Czas trwania historii</string>
     <string name="dislikes">Dislajki</string>
-    <string name="import_online">Importuj listę odtwarzania \"m3u\"</string>
-    <string name="import_csv">Importuj playlistę CSV</string>
-    <string name="playlist_add_local_to_synced_note">Notatka: Dodawanie lokalnej muzyki do synchronizowanej/zewnętrznej listy odtworzeń nie jest wspierane. Wszelkie inne kombinacje są poprawne</string>
     <string name="yt_sync">Automatyczna synchronizacja z kontem</string>
     <string name="more_content">Więcej zawartości</string>
     <string name="swipe_sensitivity">Czułość przesunięcia</string>
@@ -149,7 +145,6 @@
     <string name="shuffle_playlist_first">Najpierw odtwórz losowo playlistę lub album</string>
     <string name="shuffle_playlist_first_desc">Podczas odtwarzania losowego najpierw odtwarzaj wszystkie utwory z bieżącej playlisty lub albumu, przed przejściem do podobnych utworów</string>
     <string name="show_wrapped_card">Wyświetl kartę Wrapped</string>
-    <string name="none">Brak</string>
     <string name="album_art_for">Okładka albumu %s</string>
     <string name="wrapped_total_albums_title">Słuchałeś/aś</string>
     <string name="wrapped_total_albums_subtitle">Unikalne albumy!</string>
@@ -197,7 +192,6 @@
     <string name="error_file_read">Nie można odczytać pliku</string>
     <string name="error_file_open">Nie udało się otworzyć pliku: %1$s</string>
     <string name="import_error_title">Błąd importu</string>
-    <string name="progress_percent">Postęp %s%%</string>
     <string name="open">Otwórz</string>
     <string name="failed_to_create_image">Nie udało się utworzyć obrazu: %s</string>
     <string name="copied_title">Skopiowano Tytuł</string>
@@ -343,16 +337,6 @@
     <string name="re_listen">Posłuchaj ponownie</string>
     <string name="play_on_app">Odtwórz w Blazify</string>
     <string name="qs_tile_music_recognizer">Rozpoznawaj muzykę</string>
-    <string name="map_csv_columns">Mapuj kolumny CSV</string>
-    <string name="first_row_is_header">Pierwszy wiersz to nagłówek</string>
-    <string name="artist_name_column">Kolumna Nazwy artysty</string>
-    <string name="song_title_column">Kolumna tytułu piosenki</string>
-    <string name="youtube_url_column">Kolumna adresu URL YouTube (opcjonalnie)</string>
-    <string name="continue_action">Kontynuuj</string>
-    <string name="importing_csv">Importowanie CSV</string>
-    <string name="importing_playlist">Importowanie Playlisty</string>
-    <string name="recently_converted">Ostatnio Przekonwertowane</string>
-    <string name="column_label">Kol %d</string>
     <string name="speed_dial">Szybkie wybieranie</string>
     <string name="pin_to_speed_dial">Przypnij do szybkiego wybierania</string>
     <string name="unpin_from_speed_dial">Odepnij od szybkiego wybierania</string>
@@ -790,17 +774,13 @@
     <string name="update_prompt_title">Blazify %s już jest</string>
     <string name="update_prompt_body">Nowe funkcje i poprawki są gotowe. Twoja muzyka i biblioteka pozostaną bez zmian.</string>
     <string name="update_prompt_update">Aktualizuj</string>
-    <string name="import_spotify_csv_tip">Aby zaimportować całą listę, wyeksportuj ją jako plik CSV (Exportify zrobi to z Twoim logowaniem do Spotify), a potem użyj Ustawienia › Kopia zapasowa i przywracanie › Importuj playlistę CSV.</string>
-    <string name="import_playlist_any">Wklej link do playlisty ze Spotify, Apple Music, YouTube Music, JioSaavn, Deezer lub Gaana.</string>
+    <string name="import_playlist_any">Wklej link do playlisty ze Spotify, Apple Music, YouTube Music lub Deezer.</string>
     <string name="import_playlist_paste">Wklej link</string>
     <string name="import_playlist_how">W drugiej aplikacji otwórz playlistę, stuknij Udostępnij, a potem Kopiuj link. Musi być publiczna.</string>
     <string name="import_playlist_found">Link z aplikacji %1$s. Stuknij Importuj, aby ją przenieść.</string>
     <string name="import_playlist_unknown">To nie jest link do playlisty ani albumu z żadnej z tych aplikacji.</string>
     <string name="import_playlist_checked">Sprawdzono %1$d z %2$d</string>
     <string name="import_playlist_cut">%1$s udostępnia tylko pierwsze %2$d utworów tej listy, więc dalsze nie zostały zaimportowane.</string>
-    <string name="import_playlist_other">Inne aplikacje</string>
-    <string name="import_playlist_other_where">Wyeksportuj playlistę jako plik CSV z tej aplikacji (albo przez stronę taką jak TuneMyMusic), a potem użyj Ustawienia › Kopia zapasowa i przywracanie › Importuj playlistę CSV.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music i inne: wyeksportuj playlistę jako plik CSV i wybierz ją tutaj</string>
     <string name="search_offline">Szukaj utworów na tym telefonie…</string>
     <string name="search_offline_notice">Brak połączenia. Pokazuję utwory dostępne offline: pobrane, z pamięci podręcznej i na tym urządzeniu.</string>
     <string name="offline_home_group">Strona główna bez połączenia</string>
@@ -858,7 +838,7 @@
     <string name="whats_new_core_local_music_desc">Pliki muzyczne z telefonu mają tę samą bibliotekę, kolejkę i odtwarzacz.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Wygląd i styl</annotation> odmienia aplikację</string>
     <string name="whats_new_import_title">Przenieś playlisty z <annotation type="accent">dowolnej aplikacji</annotation></string>
-    <string name="whats_new_import_desc">Wklej link ze Spotify, Apple Music, YouTube Music, JioSaavn, Deezer lub Gaana. Blazify rozpozna aplikację i znajdzie każdy utwór.</string>
+    <string name="whats_new_import_desc">Wklej link ze Spotify, Apple Music, YouTube Music lub Deezer. Blazify rozpozna aplikację i znajdzie każdy utwór.</string>
     <string name="together_paste">Wklej</string>
     <string name="wrapped_msg_1_tease">Mamy szczerą nadzieję, że się nie zawiedziesz...</string>
     <string name="wrapped_msg_1_reveal">To **%d min**. Dopiero się rozgrzewasz?</string>

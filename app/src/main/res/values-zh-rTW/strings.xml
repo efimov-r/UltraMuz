@@ -202,7 +202,6 @@
     <string name="backup_create_failed">無法建立備份</string>
     <string name="restore_failed">無法還原備份</string>
     <string name="dismiss">了解</string>
-    <string name="preview">預覽</string>
     <string name="action_logout">登出</string>
     <string name="about">關於</string>
     <string name="pause">暫停</string>

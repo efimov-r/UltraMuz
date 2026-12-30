@@ -214,6 +214,5 @@
     <string name="backup_create_failed">बैकअप नहीं बन सका</string>
     <string name="restore_failed">बैकअप रीस्टोर नहीं हो सका</string>
     <string name="dismiss">खारिज करें</string>
-    <string name="preview">प्रीव्यू</string>
     <string name="about">जानकारी</string>
 </resources>

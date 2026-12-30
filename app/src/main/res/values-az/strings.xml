@@ -182,7 +182,6 @@
     <string name="backup_create_failed">Ehtiyat nüsxə yaratmaq mümkün olmadı</string>
     <string name="restore_failed">Ehtiyat nüsxəni bərpa etmək alınmadı</string>
     <string name="dismiss">Bağla</string>
-    <string name="preview">Önizləmə</string>
     <string name="about">Haqqında</string>
     <plurals name="n_selected">
         <item quantity="one">%d seçilib</item>

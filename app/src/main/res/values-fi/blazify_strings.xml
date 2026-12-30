@@ -169,9 +169,6 @@
     <string name="persistent_shuffle_desc">Pidä sekoitus päällä, kun aloitat uusia kappaleita tai soittolistoja</string>
     <string name="remember_shuffle_and_repeat">Muista sekoitus ja toisto</string>
     <string name="remember_shuffle_and_repeat_desc">Muista sekoitus- ja toistoasetukset, kun sovellus käynnistetään uudelleen</string>
-    <string name="percentage_format">%d %%</string>
-    <string name="import_online">Tuo M3U-soittolista</string>
-    <string name="import_csv">Tuo CSV-soittolista</string>
     <string name="import_spotify">Tuo Spotifysta</string>
     <string name="repeat_times">Toista tämä muutaman kerran</string>
     <string name="repeat_times_hint">Toista kappale valitun monta kertaa ja jatka sitten eteenpäin</string>
@@ -185,7 +182,6 @@
     <string name="import_spotify_missing">Ei löytynyt: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify jakaa vain soittolistan 100 ensimmäistä kappaletta, joten niiden jälkeisiä ei tuotu.</string>
     <string name="import_spotify_failed">Soittolistaa ei voitu lukea. Tarkista linkki ja että soittolista on julkinen.</string>
-    <string name="playlist_add_local_to_synced_note">HUOM: Paikallisten kappaleiden lisäämistä synkronoituihin tai etäsoittolistoihin ei tueta. Kaikki muut yhdistelmät ovat sallittuja</string>
     <string name="export_playlist">Vie soittolista</string>
     <string name="export_as_csv">Vie CSV-muodossa</string>
     <string name="export_as_m3u">Vie M3U-muodossa</string>
@@ -309,7 +305,6 @@
     <string name="cache_size_warning_title">Hetkinen!</string>
     <string name="cache_size_warning_message">Valitsemasi raja (%1$s) on pienempi kuin sovelluksen nykyinen käyttö. Jatkaminen voi poistaa välimuistista osan kohteista (%2$s). Jatketaanko silti?</string>
     <string name="cache_size_warning_confirm">Jatka</string>
-    <string name="none">Ei mitään</string>
     <string name="album_art_for">Albumin kansikuva: %s</string>
     <string name="wrapped_total_albums_title">Olet kuunnellut</string>
     <string name="wrapped_total_albums_subtitle">eri albumia!</string>
@@ -371,7 +366,6 @@
     <string name="found_in_settings_content">Löytyy kohdasta Asetukset &gt; Sisältö</string>
     <string name="your_daily_discover">Päivän löytösi</string>
     <string name="plays">toistoa</string>
-    <string name="progress_percent">Edistyminen %s %%</string>
     <string name="open">Avaa</string>
     <string name="failed_to_create_image">Kuvan luominen epäonnistui: %s</string>
     <string name="copied_title">Nimi kopioitu</string>
@@ -481,16 +475,6 @@
     <string name="recognition_notification_no_match">Vastaavuutta ei löytynyt</string>
     <string name="recognition_notification_failed">Tunnistus epäonnistui</string>
     <string name="listen_on_blazify">Kuuntele Blazifyssä</string>
-    <string name="map_csv_columns">Määritä CSV-sarakkeet</string>
-    <string name="first_row_is_header">Ensimmäinen rivi on otsikkorivi</string>
-    <string name="artist_name_column">Artistin nimen sarake</string>
-    <string name="song_title_column">Kappaleen nimen sarake</string>
-    <string name="youtube_url_column">YouTube-URL-sarake (valinnainen)</string>
-    <string name="continue_action">Jatka</string>
-    <string name="importing_csv">Tuodaan CSV:tä…</string>
-    <string name="importing_playlist">Tuodaan soittolistaa…</string>
-    <string name="recently_converted">Äskettäin muunnetut</string>
-    <string name="column_label">Sarake %d</string>
     <string name="speed_dial">Pikavalinnat</string>
     <string name="pin_to_speed_dial">Kiinnitä pikavalintoihin</string>
     <string name="unpin_from_speed_dial">Irrota pikavalinnoista</string>
@@ -761,17 +745,13 @@
     <string name="update_prompt_title">Blazify %s on täällä</string>
     <string name="update_prompt_body">Uudet ominaisuudet ja korjaukset ovat valmiina. Musiikkisi ja kirjastosi pysyvät ennallaan.</string>
     <string name="update_prompt_update">Päivitä</string>
-    <string name="import_spotify_csv_tip">Saat koko listan viemällä sen CSV-tiedostoksi (Exportify tekee sen omalla Spotify-kirjautumisellasi) ja valitsemalla sitten Asetukset › Varmuuskopiointi ja palautus › Tuo CSV-soittolista.</string>
-    <string name="import_playlist_any">Liitä soittolistan linkki jostakin näistä: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer tai Gaana.</string>
+    <string name="import_playlist_any">Liitä soittolistan linkki jostakin näistä: Spotify, Apple Music, YouTube Music tai Deezer.</string>
     <string name="import_playlist_paste">Liitä linkki</string>
     <string name="import_playlist_how">Avaa soittolista toisessa sovelluksessa, napauta Jaa ja sitten Kopioi linkki. Listan on oltava julkinen.</string>
     <string name="import_playlist_found">Linkki palvelusta %1$s. Tuo se napauttamalla Tuo.</string>
     <string name="import_playlist_unknown">Tämä ei ole minkään näiden sovellusten soittolistan tai albumin linkki.</string>
     <string name="import_playlist_checked">%1$d/%2$d tarkistettu</string>
     <string name="import_playlist_cut">%1$s jakaa vain tämän listan %2$d ensimmäistä kappaletta, joten niiden jälkeisiä ei tuotu.</string>
-    <string name="import_playlist_other">Muut sovellukset</string>
-    <string name="import_playlist_other_where">Vie soittolista CSV-tiedostoksi siinä sovelluksessa (tai esimerkiksi TuneMyMusic-sivustolla) ja valitse sitten Asetukset › Varmuuskopiointi ja palautus › Tuo CSV-soittolista.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music ja muut: vie soittolista CSV-tiedostoksi ja valitse se tästä</string>
     <string name="search_offline">Hae tämän puhelimen kappaleista…</string>
     <string name="search_offline_notice">Ei yhteyttä. Näytetään offline-tilassa toistettavat kappaleet: ladatut, välimuistissa olevat ja tämän laitteen kappaleet.</string>
     <string name="offline_home_group">Etusivu ilman yhteyttä</string>
@@ -829,7 +809,7 @@
     <string name="whats_new_core_local_music_desc">Puhelimesi musiikkitiedostot jakavat saman kirjaston, jonon ja soittimen.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Ulkoasu ja tuntuma</annotation> muuttaa sovelluksen tyylin</string>
     <string name="whats_new_import_title">Tuo soittolistat <annotation type="accent">mistä tahansa sovelluksesta</annotation></string>
-    <string name="whats_new_import_desc">Liitä linkki jostakin näistä: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer tai Gaana. Blazify tunnistaa sovelluksen ja löytää jokaisen kappaleen.</string>
+    <string name="whats_new_import_desc">Liitä linkki jostakin näistä: Spotify, Apple Music, YouTube Music tai Deezer. Blazify tunnistaa sovelluksen ja löytää jokaisen kappaleen.</string>
     <string name="wrapped_msg_1_tease">Toivottavasti et pety...</string>
     <string name="wrapped_msg_1_reveal">Se on **%d minuuttia**. Vasta lämmittelyä?</string>
     <string name="wrapped_msg_2_tease">Vasta varovasti kokeillen, vai?</string>

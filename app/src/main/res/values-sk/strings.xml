@@ -227,7 +227,6 @@
     <string name="backup_create_failed">Nepodarilo sa vytvoriť zálohu</string>
     <string name="restore_failed">Nepodarilo sa obnoviť zálohu</string>
     <string name="dismiss">Zatvoriť</string>
-    <string name="preview">Náhľad</string>
     <string name="about">Informácie</string>
     <string name="pause">Pozastaviť</string>
     <string name="theme_mode">Režim témy</string>

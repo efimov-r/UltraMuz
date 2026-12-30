@@ -169,9 +169,6 @@
     <string name="persistent_shuffle_desc">Задржи мешање укљученим при покретању нових песама или плејлиста</string>
     <string name="remember_shuffle_and_repeat">Запамти мешање и понављање</string>
     <string name="remember_shuffle_and_repeat_desc">Запамти подешавања мешања и понављања када се апликација поново покрене</string>
-    <string name="percentage_format">%d%%</string>
-    <string name="import_online">Увези M3U плејлисту</string>
-    <string name="import_csv">Увези CSV плејлисту</string>
     <string name="import_spotify">Увези са Spotify-а</string>
     <string name="repeat_times">Пусти ово неколико пута</string>
     <string name="repeat_times_hint">Понови песму задати број пута, па настави даље</string>
@@ -185,7 +182,6 @@
     <string name="import_spotify_missing">Није пронађено: %1$s</string>
     <string name="import_spotify_only_hundred">Spotify дели само првих 100 песама плејлисте, тако да све после тога није увезено.</string>
     <string name="import_spotify_failed">Није могуће прочитати ту плејлисту. Провери линк и да ли је плејлиста јавна.</string>
-    <string name="playlist_add_local_to_synced_note">НАПОМЕНА: Додавање локалних песама у синхронизоване или удаљене плејлисте није подржано. Свака друга комбинација је дозвољена</string>
     <string name="export_playlist">Извези плејлисту</string>
     <string name="export_as_csv">Извези као CSV</string>
     <string name="export_as_m3u">Извези као M3U</string>
@@ -309,7 +305,6 @@
     <string name="cache_size_warning_title">Сачекај!</string>
     <string name="cache_size_warning_message">Ограничење које си изабрао (%1$s) мање је од онога што апликација тренутно користи. Ако наставиш, неки кеширани %2$s могу бити уклоњени. Ипак наставити?</string>
     <string name="cache_size_warning_confirm">Настави</string>
-    <string name="none">Ништа</string>
     <string name="album_art_for">Омот албума за %s</string>
     <string name="wrapped_total_albums_title">Слушао си</string>
     <string name="wrapped_total_albums_subtitle">различитих албума!</string>
@@ -371,7 +366,6 @@
     <string name="found_in_settings_content">Налази се у Подешавања &gt; Садржај</string>
     <string name="your_daily_discover">Твоја дневна открића</string>
     <string name="plays">пуштања</string>
-    <string name="progress_percent">Напредак %s%%</string>
     <string name="open">Отвори</string>
     <string name="failed_to_create_image">Прављење слике није успело: %s</string>
     <string name="copied_title">Наслов је копиран</string>
@@ -481,16 +475,6 @@
     <string name="recognition_notification_no_match">Нема поклапања</string>
     <string name="recognition_notification_failed">Препознавање није успело</string>
     <string name="listen_on_blazify">Слушај на Blazify-у</string>
-    <string name="map_csv_columns">Повежи CSV колоне</string>
-    <string name="first_row_is_header">Први ред је заглавље</string>
-    <string name="artist_name_column">Колона са именом извођача</string>
-    <string name="song_title_column">Колона са насловом песме</string>
-    <string name="youtube_url_column">Колона са YouTube URL-ом (опционо)</string>
-    <string name="continue_action">Настави</string>
-    <string name="importing_csv">Увозим CSV…</string>
-    <string name="importing_playlist">Увозим плејлисту…</string>
-    <string name="recently_converted">Недавно конвертовано</string>
-    <string name="column_label">Колона %d</string>
     <string name="speed_dial">Брзо бирање</string>
     <string name="pin_to_speed_dial">Закачи на брзо бирање</string>
     <string name="unpin_from_speed_dial">Откачи са брзог бирања</string>
@@ -761,17 +745,13 @@
     <string name="update_prompt_title">Blazify %s је стигао</string>
     <string name="update_prompt_body">Нове функције и исправке су спремне. Твоја музика и библиотека остају онакве какве јесу.</string>
     <string name="update_prompt_update">Ажурирај</string>
-    <string name="import_spotify_csv_tip">За целу листу извези је као CSV датотеку (Exportify то ради уз твоју Spotify пријаву), па користи Подешавања › Резервне копије и враћање › Увези CSV плејлисту.</string>
-    <string name="import_playlist_any">Налепи линк плејлисте из апликације Spotify, Apple Music, YouTube Music, JioSaavn, Deezer или Gaana.</string>
+    <string name="import_playlist_any">Налепи линк плејлисте из апликације Spotify, Apple Music, YouTube Music или Deezer.</string>
     <string name="import_playlist_paste">Налепи линк</string>
     <string name="import_playlist_how">У другој апликацији отвори плејлисту, додирни Подели, па Копирај линк. Мора бити јавна.</string>
     <string name="import_playlist_found">Линк из апликације %1$s. Додирни Увези да је пребациш.</string>
     <string name="import_playlist_unknown">Ово није линк плејлисте или албума ни из једне од ових апликација.</string>
     <string name="import_playlist_checked">Проверено %1$d од %2$d</string>
     <string name="import_playlist_cut">%1$s дели само првих %2$d песама ове листе, тако да све после тога није увезено.</string>
-    <string name="import_playlist_other">Друге апликације</string>
-    <string name="import_playlist_other_where">Извези плејлисту као CSV датотеку из те апликације (или са сајта као што је TuneMyMusic), па користи Подешавања › Резервне копије и враћање › Увези CSV плејлисту.</string>
-    <string name="import_playlist_other_desc">Tidal, Amazon Music и друге: извези плејлисту као CSV датотеку и изабери је овде</string>
     <string name="search_offline">Претражи песме на овом телефону…</string>
     <string name="search_offline_notice">Нема везе. Приказују се песме које раде ван мреже: преузете, кеширане и на овом уређају.</string>
     <string name="offline_home_group">Почетна без везе</string>
@@ -829,7 +809,7 @@
     <string name="whats_new_core_local_music_desc">Музичке датотеке на телефону деле исту библиотеку, ред и плејер.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Изглед и осећај</annotation> мења стил апликације</string>
     <string name="whats_new_import_title">Пребаци плејлисте из <annotation type="accent">било које апликације</annotation></string>
-    <string name="whats_new_import_desc">Налепи линк из апликације Spotify, Apple Music, YouTube Music, JioSaavn, Deezer или Gaana. Blazify препознаје апликацију и проналази сваку песму.</string>
+    <string name="whats_new_import_desc">Налепи линк из апликације Spotify, Apple Music, YouTube Music или Deezer. Blazify препознаје апликацију и проналази сваку песму.</string>
     <string name="wrapped_msg_1_tease">Стварно се надам да ниси разочаран...</string>
     <string name="wrapped_msg_1_reveal">То је **%d минута**. Тек се загреваш?</string>
     <string name="wrapped_msg_2_tease">Испитујемо терен, а?</string>

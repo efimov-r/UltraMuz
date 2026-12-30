@@ -60230,10 +60230,6 @@ PLcom/blazify/music/constants/AudioQuality;->values()[Lcom/blazify/music/constan
 PLcom/blazify/music/constants/DimensionsKt;->getListItemHeight()F
 PLcom/blazify/music/constants/DimensionsKt;->getListThumbnailSize()F
 PLcom/blazify/music/constants/LoudnessLevel;->getTargetLufs()F
-PLcom/blazify/music/constants/MiniPlayerBackgroundStyle;->$values()[Lcom/blazify/music/constants/MiniPlayerBackgroundStyle;
-PLcom/blazify/music/constants/MiniPlayerBackgroundStyle;-><clinit>()V
-PLcom/blazify/music/constants/MiniPlayerBackgroundStyle;-><init>(Ljava/lang/String;I)V
-PLcom/blazify/music/constants/MiniPlayerBackgroundStyle;->values()[Lcom/blazify/music/constants/MiniPlayerBackgroundStyle;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getBrowseArtKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getBrowseArtSavedAtKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableBetterLyricsKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -60248,7 +60244,6 @@ PLcom/blazify/music/constants/PreferenceKeysKt;->getGenreTasteScannedAtKey()Land
 PLcom/blazify/music/constants/PreferenceKeysKt;->getHistoryDuration()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getLocalMusicFoldersKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getMaxSongCacheSizeKey()Landroidx/datastore/preferences/core/Preferences$Key;
-PLcom/blazify/music/constants/PreferenceKeysKt;->getMiniPlayerBackgroundStyleKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getMiniPlayerDesignKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getPauseSearchHistoryKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getPersistentShuffleAcrossQueuesKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -61154,7 +61149,6 @@ PLcom/blazify/music/ui/player/MiniPlayerKt;->NewMiniPlayer$lambda$10(Landroidx/c
 PLcom/blazify/music/ui/player/MiniPlayerKt;->NewMiniPlayer$lambda$15(Landroidx/compose/runtime/State;)Z
 PLcom/blazify/music/ui/player/MiniPlayerKt;->NewMiniPlayer$lambda$16(Landroidx/compose/runtime/MutableState;)F
 PLcom/blazify/music/ui/player/MiniPlayerKt;->NewMiniPlayer$lambda$17(Landroidx/compose/runtime/MutableState;)Z
-PLcom/blazify/music/ui/player/MiniPlayerKt;->NewMiniPlayer$lambda$2(Landroidx/compose/runtime/MutableState;)Lcom/blazify/music/constants/MiniPlayerBackgroundStyle;
 PLcom/blazify/music/ui/player/MiniPlayerKt;->NewMiniPlayer$lambda$31$1$0(Landroidx/compose/animation/core/Animatable;Landroidx/compose/ui/unit/Density;)Landroidx/compose/ui/unit/IntOffset;
 PLcom/blazify/music/ui/player/MiniPlayerKt;->NewMiniPlayer$lambda$32(Lcom/blazify/music/ui/player/ProgressState;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Lcom/blazify/music/ui/player/MiniPlayerDesign;IILandroidx/compose/runtime/Composer;I)Lkotlin/Unit;
 PLcom/blazify/music/ui/player/MiniPlayerKt;->NewMiniPlayer$lambda$4(Landroidx/compose/runtime/MutableState;)Ljava/util/List;
@@ -61173,7 +61167,6 @@ PLcom/blazify/music/ui/player/MiniPlayerKt;->NewMiniPlayerSongInfo_eopBjH0$lambd
 PLcom/blazify/music/ui/player/MiniPlayerKt;->SubscribeButton--ANb2zM(Ljava/lang/String;Lcom/blazify/music/models/MediaMetadata;JJJLandroidx/compose/runtime/Composer;I)V
 PLcom/blazify/music/ui/player/MiniPlayerKt;->SubscribeButton__ANb2zM$lambda$0(Landroidx/compose/runtime/State;)Lcom/blazify/music/db/entities/Artist;
 PLcom/blazify/music/ui/player/MiniPlayerKt;->SubscribeButton__ANb2zM$lambda$3(Ljava/lang/String;Lcom/blazify/music/models/MediaMetadata;JJJILandroidx/compose/runtime/Composer;I)Lkotlin/Unit;
-PLcom/blazify/music/ui/player/MiniPlayerKt;->access$NewMiniPlayer$lambda$2(Landroidx/compose/runtime/MutableState;)Lcom/blazify/music/constants/MiniPlayerBackgroundStyle;
 PLcom/blazify/music/ui/player/MiniPlayerKt;->access$NewMiniPlayer$lambda$5(Landroidx/compose/runtime/MutableState;Ljava/util/List;)V
 PLcom/blazify/music/ui/player/MiniPlayerKt;->access$NewMiniPlayer$lambda$9(Landroidx/compose/runtime/State;)Lcom/blazify/music/models/MediaMetadata;
 PLcom/blazify/music/ui/player/PlayerKt$$ExternalSyntheticLambda100;-><init>(Lcom/blazify/music/playback/PlayerConnection;)V

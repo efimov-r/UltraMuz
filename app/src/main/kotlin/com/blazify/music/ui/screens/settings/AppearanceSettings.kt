@@ -16,7 +16,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import com.blazify.music.ui.player.MiniPlayerDesign
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -63,8 +62,6 @@ import com.blazify.music.constants.CropAlbumArtDefault
 import com.blazify.music.constants.CropAlbumArtKey
 import com.blazify.music.constants.DynamicThemeKey
 import com.blazify.music.constants.HidePlayerThumbnailKey
-import com.blazify.music.constants.MiniPlayerBackgroundStyle
-import com.blazify.music.constants.MiniPlayerBackgroundStyleKey
 import com.blazify.music.constants.PlayerBackgroundStyle
 import com.blazify.music.constants.PlayerBackgroundStyleKey
 import com.blazify.music.constants.PlayerButtonsStyle
@@ -1004,16 +1001,13 @@ private fun MiniPlayerDesignCard(
  * Lightweight SKELETON preview of a mini-player design for the picker card:
  * placeholder art + title/subtitle bars laid out exactly like the real
  * mini-player, with each design's real control icons and shape. No image
- * loading or palette work (keeps the picker light); the chosen background
- * style is reflected representatively. Non-interactive (the card selects).
+ * loading or palette work (keeps the picker light): the theme's colour stands
+ * in for the cover's gradient. Non-interactive (the card selects).
  */
 @Composable
 private fun MiniPlayerDesignPreview(design: MiniPlayerDesign) {
     val cs = MaterialTheme.colorScheme
-    // Reflect the chosen mini-player background style in the preview.
-    val bgStyle by rememberEnumPreference(MiniPlayerBackgroundStyleKey, MiniPlayerBackgroundStyle.GRADIENT)
-    val lightText = bgStyle == MiniPlayerBackgroundStyle.GRADIENT || bgStyle == MiniPlayerBackgroundStyle.BLUR
-    val onColor = if (lightText) Color.White else cs.onSurface
+    val onColor = Color.White
     val barFill = onColor.copy(alpha = 0.32f)   // skeleton title/subtitle lines
     val artFill = onColor.copy(alpha = 0.22f)   // skeleton album-art placeholder
 
@@ -1025,27 +1019,15 @@ private fun MiniPlayerDesignPreview(design: MiniPlayerDesign) {
     val artShape =
         if (design == MiniPlayerDesign.FLAT || design == MiniPlayerDesign.FLOATING) RoundedCornerShape(6.dp) else CircleShape
 
-    // Representative background per style (theme-based, no album art needed).
-    val bgMod = when (bgStyle) {
-        MiniPlayerBackgroundStyle.GRADIENT ->
-            Modifier.background(Brush.horizontalGradient(listOf(cs.primary, cs.primary.copy(alpha = 0.62f))))
-        MiniPlayerBackgroundStyle.BLUR -> Modifier.background(cs.surfaceVariant)
-        else -> Modifier.background(cs.surfaceContainerHighest)
-    }
-
     Box(
         modifier = Modifier
             .fillMaxWidth(if (design == MiniPlayerDesign.FLOATING) 0.9f else 1f)
             .then(if (design == MiniPlayerDesign.FLOATING) Modifier.shadow(6.dp, barShape, clip = false) else Modifier)
             .height(44.dp)
             .clip(barShape)
-            .then(bgMod),
+            .background(Brush.horizontalGradient(listOf(cs.primary, cs.primary.copy(alpha = 0.62f)))),
         contentAlignment = Alignment.CenterStart,
     ) {
-        // Subtle overlay hints at a blurred art background.
-        if (bgStyle == MiniPlayerBackgroundStyle.BLUR) {
-            Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.12f)))
-        }
         Row(
             verticalAlignment = Alignment.CenterVertically,
             modifier = Modifier.fillMaxWidth().padding(horizontal = 7.dp),

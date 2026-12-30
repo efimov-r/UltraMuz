@@ -96,8 +96,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import com.blazify.music.constants.DefaultOpenTabKey
 import com.blazify.music.constants.GridItemSize
 import com.blazify.music.constants.GridItemsSizeKey
-import com.blazify.music.constants.MiniPlayerBackgroundStyle
-import com.blazify.music.constants.MiniPlayerBackgroundStyleKey
 import com.blazify.music.constants.MiniPlayerDesignKey
 import com.blazify.music.constants.NavBarStyle
 import com.blazify.music.constants.NavBarStyleKey
@@ -670,10 +668,9 @@ internal fun ThemePhonePreview(
         DarkMode.ON -> true
         DarkMode.OFF -> false
     }
-    // Reflect the chosen mini-player design + background in the preview.
+    // Reflect the chosen mini-player design in the preview.
     val (miniDesignId) = rememberPreference(MiniPlayerDesignKey, defaultValue = "")
     val miniDesign = remember(miniDesignId) { MiniPlayerDesign.fromId(miniDesignId) }
-    val (miniBgStyle) = rememberEnumPreference(MiniPlayerBackgroundStyleKey, MiniPlayerBackgroundStyle.GRADIENT)
     // Reflect the home-layout settings too, so the preview updates when they change.
     val (defaultTab) = rememberEnumPreference(DefaultOpenTabKey, NavigationTab.HOME)
     val (gridSize) = rememberEnumPreference(GridItemsSizeKey, GridItemSize.SMALL)
@@ -890,18 +887,7 @@ internal fun ThemePhonePreview(
                 else -> RoundedCornerShape(50)
             }
             val miniArtShape = if (isFlat) RoundedCornerShape(5.dp) else CircleShape
-            val onMini = when (miniBgStyle) {
-                MiniPlayerBackgroundStyle.GRADIENT -> cs.onPrimary
-                MiniPlayerBackgroundStyle.PURE_BLACK -> Color.White
-                else -> cs.onSurface
-            }
-            val miniBackground: Modifier = when (miniBgStyle) {
-                MiniPlayerBackgroundStyle.GRADIENT ->
-                    Modifier.background(Brush.horizontalGradient(listOf(cs.primary, cs.primary.copy(alpha = 0.72f))))
-                MiniPlayerBackgroundStyle.PURE_BLACK -> Modifier.background(Color.Black)
-                MiniPlayerBackgroundStyle.BLUR -> Modifier.background(cs.surfaceVariant)
-                else -> Modifier.background(cs.surfaceContainerHighest)
-            }
+            val onMini = cs.onPrimary
             Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
                 Box(
                     modifier = Modifier
@@ -909,14 +895,13 @@ internal fun ThemePhonePreview(
                         .then(if (isFloating) Modifier.shadow(4.dp, miniShape, clip = false) else Modifier)
                         .height(34.dp)
                         .clip(miniShape)
-                        .then(miniBackground)
+                        .background(Brush.horizontalGradient(listOf(cs.primary, cs.primary.copy(alpha = 0.72f))))
                         .then(if (isFlat) Modifier else Modifier.border(0.6.dp, onMini.copy(alpha = 0.25f), miniShape)),
                     contentAlignment = Alignment.CenterStart,
                 ) {
                     Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().padding(horizontal = 5.dp)) {
                         // The real mini-player wraps the round art in a progress ring;
                         // only the flat design keeps a plain square thumbnail.
-                        val ringColor = if (miniBgStyle == MiniPlayerBackgroundStyle.GRADIENT) onMini else cs.primary
                         Box(
                             contentAlignment = Alignment.Center,
                             modifier = Modifier
@@ -931,7 +916,7 @@ internal fun ThemePhonePreview(
                                             val inset = stroke.width / 2
                                             val arcSize = Size(size.width - stroke.width, size.height - stroke.width)
                                             drawArc(onMini.copy(alpha = 0.2f), 0f, 360f, false, Offset(inset, inset), arcSize, style = stroke)
-                                            drawArc(ringColor, -90f, 360f * 0.35f, false, Offset(inset, inset), arcSize, style = stroke)
+                                            drawArc(onMini, -90f, 360f * 0.35f, false, Offset(inset, inset), arcSize, style = stroke)
                                         }
                                     },
                                 ),
@@ -963,7 +948,7 @@ internal fun ThemePhonePreview(
                                 Box(Modifier.size(15.dp).clip(CircleShape).background(onMini), contentAlignment = Alignment.Center) {
                                     Icon(
                                         painterResource(R.drawable.play), null,
-                                        tint = if (miniBgStyle == MiniPlayerBackgroundStyle.GRADIENT) cs.primary else cs.surface,
+                                        tint = cs.primary,
                                         modifier = Modifier.size(9.dp),
                                     )
                                 }

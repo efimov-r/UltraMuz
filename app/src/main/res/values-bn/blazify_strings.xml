@@ -750,29 +750,13 @@
     <string name="queue_selection">সিলেক্ট করা গান</string>
     <string name="offline_mix">এই ফোনে সেভ করা</string>
     <string name="offline_mix_empty">কোনো কানেকশন নেই, আর এই ফোনে এখনো কোনো গান সেভ করা নেই। অফলাইনে শুনতে গান ডাউনলোড করুন।</string>
-    <string name="accounts_and_channels">অ্যাকাউন্ট ও চ্যানেল</string>
-    <string name="accounts_restart_note">আপনি যেটি বেছে নেবেন, Blazify সেটি দিয়ে আবার চালু হবে এবং তার প্লেলিস্ট ও লাইব্রেরি চলে আসবে। আপনার ডাউনলোড থেকে যাবে।</string>
-    <string name="accounts_channels_heading">এই অ্যাকাউন্টের চ্যানেল</string>
-    <string name="accounts_other_heading">অন্যান্য অ্যাকাউন্ট</string>
-    <string name="accounts_add_another">আরেকটি অ্যাকাউন্ট যোগ করুন</string>
-    <string name="accounts_remove">এই ফোন থেকে সরান</string>
-    <string name="accounts_remove_title">এই ফোন থেকে %1$s সরাবেন?</string>
-    <string name="accounts_remove_text">এখানে এই অ্যাকাউন্টটি আবার ব্যবহার করতে হলে আবার সাইন ইন করতে হবে। Google অ্যাকাউন্টে কোনো পরিবর্তন হবে না।</string>
-    <string name="accounts_remove_confirm">সরান</string>
     <string name="accounts_choose_channel">একটি চ্যানেল বেছে নিন</string>
-    <string name="accounts_choose_channel_note">আপনার বেছে নেওয়া চ্যানেল থেকেই আপনার প্লেলিস্ট ও লাইব্রেরি আসবে। পরে অ্যাকাউন্ট থেকে এটি বদলাতে পারবেন।</string>
+    <string name="accounts_choose_channel_note">আপনার বেছে নেওয়া চ্যানেল থেকেই আপনার প্লেলিস্ট ও লাইব্রেরি আসবে।</string>
     <string name="signing_in">সাইন ইন হচ্ছে…</string>
     <string name="accounts_add_account">একটি অ্যাকাউন্ট যোগ করুন</string>
     <string name="accounts_sign_in_hint">আপনার প্লেলিস্ট ও লাইব্রেরির জন্য Google দিয়ে সাইন ইন করুন</string>
-    <string name="accounts_tap_to_manage">আপনার অ্যাকাউন্ট, চ্যানেল ও সিঙ্ক</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">আরও %1$d টি অ্যাকাউন্ট</item>
-        <item quantity="other">আরও %1$d টি অ্যাকাউন্ট</item>
-    </plurals>
     <string name="update_card_title">আপডেট এসেছে</string>
     <string name="update_card_text">Blazify %1$s ডাউনলোডের জন্য তৈরি</string>
-    <string name="accounts_switching">বদলানো হচ্ছে…</string>
-    <string name="accounts_expired">এই অ্যাকাউন্টটি সাইন আউট হয়ে গেছে। ব্যবহার করতে আবার যোগ করুন।</string>
     <string name="mini_player_buttons">বাটন</string>
     <string name="mini_player_buttons_desc">তিনটি বাটন, বাঁ থেকে ডানে। একটি জায়গায় ট্যাপ করুন, তারপর সেখানে কী থাকবে তা বেছে নিন; আগে থেকে ব্যবহৃত কোনোটিতে ট্যাপ করলে দুটি জায়গা বদল করবে।</string>
     <string name="mini_player_buttons_reset">রিসেট</string>
@@ -850,8 +834,6 @@
     <string name="whats_new_trending_desc">চার্ট এবং হোমের একটি নতুন শেলফ দেখায় আপনার এলাকায় কী জনপ্রিয়।</string>
     <string name="whats_new_keeps_playing_title">এরপরের গান <annotation type="accent">আপনার মুডের সঙ্গে মেলে</annotation></string>
     <string name="whats_new_keeps_playing_desc">হোম থেকে চালানো গানের পরে আসে তার ভাষা ও ধরনের আরও গান, আর লিস্ট শেষ হলেও গান চলতে থাকে।</string>
-    <string name="whats_new_accounts_title">এক ট্যাপে <annotation type="accent">অ্যাকাউন্ট বদলান</annotation></string>
-    <string name="whats_new_accounts_desc">আপনি যেসব Google অ্যাকাউন্টে সাইন ইন করেন সেগুলো রাখা থাকে, তাই সহজেই একটি থেকে অন্যটিতে যেতে পারেন।</string>
     <string name="whats_new_queue_swipe_title">পরের গান হিসেবে চালাতে <annotation type="accent">ডানে সোয়াইপ করুন</annotation></string>
     <string name="whats_new_queue_swipe_desc">কিউতে কোনো লক নেই: ক্রম বদলাতে টেনে আনুন, সরাতে বাঁয়ে সোয়াইপ করুন।</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">গান শনাক্তকরণ</annotation> সাউন্ড ওয়েভ দেখিয়ে শোনে</string>

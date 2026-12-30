@@ -740,25 +740,13 @@
     <string name="queue_selection">Избрани песни</string>
     <string name="offline_mix">Запазени в този телефон</string>
     <string name="offline_mix_empty">Няма връзка и все още няма запазени песни в този телефон. Изтеглете песни, за да слушате офлайн.</string>
-    <string name="accounts_and_channels">Акаунти и канали</string>
-    <string name="accounts_restart_note">Blazify се рестартира с избрания акаунт и зарежда неговите плейлисти и библиотека. Изтеглянията ви остават.</string>
-    <string name="accounts_channels_heading">Канали в този акаунт</string>
-    <string name="accounts_other_heading">Други акаунти</string>
-    <string name="accounts_add_another">Добави друг акаунт</string>
-    <string name="accounts_remove">Премахни от този телефон</string>
-    <string name="accounts_remove_title">Да се премахне ли %1$s от този телефон?</string>
-    <string name="accounts_remove_text">За да използвате този акаунт тук отново, ще трябва да влезете в него наново. В самия акаунт в Google нищо не се променя.</string>
-    <string name="accounts_remove_confirm">Премахни</string>
     <string name="accounts_choose_channel">Изберете канал</string>
-    <string name="accounts_choose_channel_note">Плейлистите и библиотеката ви идват от избрания канал. Можете да го смените по-късно в акаунта си.</string>
+    <string name="accounts_choose_channel_note">Плейлистите и библиотеката ви идват от избрания канал.</string>
     <string name="signing_in">Влизане…</string>
     <string name="accounts_add_account">Добави акаунт</string>
     <string name="accounts_sign_in_hint">Влезте с Google за вашите плейлисти и библиотека</string>
-    <string name="accounts_tap_to_manage">Вашият акаунт, канали и синхронизация</string>
     <string name="update_card_title">Налична е актуализация</string>
     <string name="update_card_text">Blazify %1$s е готов за изтегляне</string>
-    <string name="accounts_switching">Превключване…</string>
-    <string name="accounts_expired">Излезли сте от този акаунт. Добавете го отново, за да го използвате.</string>
     <string name="mini_player_buttons">Бутони</string>
     <string name="mini_player_buttons_desc">Три бутона, отляво надясно. Докоснете място, после какво да стои там; ако докоснете вече използван бутон, двата си разменят местата.</string>
     <string name="mini_player_buttons_reset">Нулиране</string>
@@ -836,8 +824,6 @@
     <string name="whats_new_trending_desc">Класациите и нов рафт в Начало показват какво е популярно там, където живеете.</string>
     <string name="whats_new_keeps_playing_title">Следващото <annotation type="accent">съвпада с настроението ви</annotation></string>
     <string name="whats_new_keeps_playing_desc">След песен от Начало идват още на нейния език и в нейния стил, а музиката продължава, когато списъкът свърши.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Сменяйте акаунти</annotation> с едно докосване</string>
-    <string name="whats_new_accounts_desc">Акаунтите в Google, в които влизате, се запазват, така че можете да превключвате между тях.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Плъзнете надясно</annotation>, за да пуснете песен следваща</string>
     <string name="whats_new_queue_swipe_desc">Опашката няма заключване: влачете, за да пренаредите, плъзнете наляво, за да премахнете.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Разпознаването на песни</annotation> слуша със звукова вълна</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d папка</item>
         <item quantity="other">%1$d папки</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Още %1$d акаунт</item>
-        <item quantity="other">Още %1$d акаунта</item>
     </plurals>
     <string name="report_problem_what">Какъв е проблемът?</string>
     <string name="report_kind_no_sound">Няма звук</string>

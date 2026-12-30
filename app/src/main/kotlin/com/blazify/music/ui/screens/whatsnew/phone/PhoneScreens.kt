@@ -19,7 +19,6 @@ import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.luminance
 import com.blazify.music.ui.screens.whatsnew.demos.SAMPLE_SONGS
 import com.blazify.music.ui.screens.whatsnew.demos.SampleSong
-import com.blazify.music.ui.screens.whatsnew.demos.avatar
 import com.blazify.music.ui.screens.whatsnew.demos.centredText
 import com.blazify.music.ui.screens.whatsnew.demos.cover
 import com.blazify.music.ui.screens.whatsnew.demos.easeOut
@@ -49,9 +48,6 @@ internal val OFFLINE_RESULTS =
         SampleSong("Slow Orbit", "Mira Vale"),
     )
 
-internal val ACCOUNT_NAMES = listOf("Alex", "Maya")
-internal val ACCOUNT_HANDLES = listOf("@alexplays", "@mayamusic")
-
 /** Where the Trending shelf's arrow sits on Home, before scrolling. */
 internal const val TRENDING_ARROW_Y = 276.5f
 
@@ -70,16 +66,11 @@ private const val PLAYLIST = "Mira Vale Mix"
 internal fun DrawScope.home(
     p: Ph,
     scroll: Float = 0f,
-    account: Int = 0,
 ) = with(p) {
     drawRect(c.panel)
     translate(top = -scroll * u) {
         // Header: account | logo + UltraMuz | settings, the two icons in the theme's colour.
-        if (account == 0) {
-            icon(a.person, 14.4f, 27.7f, 10f, c.accent, u)
-        } else {
-            avatar(m, ACCOUNT_NAMES[account].take(1), 14.4f, 27.7f, 6.5f, c.control, c.onControl, u)
-        }
+        icon(a.person, 14.4f, 27.7f, 10f, c.accent, u)
         image(a.logo, 49f, 21.4f, 12.6f, 12.6f, u)
         text(m, "UltraMuz",64f, 20.6f, 10.5f, c.ink, u, bold = true)
         icon(a.settings, 135.3f, 27.7f, 10f, c.accent, u)
@@ -350,22 +341,4 @@ internal fun DrawScope.queueRow(
     cover(c, song, a.note, 10f + dx, y, 18f, 3f, u, alpha = alpha)
     songLines(m, c, SAMPLE_SONGS[song], 33f + dx, y + 0.5f, u, titleSize = 7.5f, maxWidth = 88f, alpha = alpha, titleColor = if (current) c.accent else c.ink)
     if (current) playingBars(c, 126f + dx, y + 3f, t, u, alpha) else pill(c.inkSoft.fade(0.5f * alpha), 128f + dx, y + 8f, 10f, 1.6f, u)
-}
-
-/** The account sheet: who is signed in, and the accounts kept on this phone. */
-internal fun DrawScope.accountSheet(
-    p: Ph,
-    top: Float,
-    current: Int,
-) = with(p) {
-    avatar(m, ACCOUNT_NAMES[current].take(1), 75f, top + 30f, 16f, if (current == 0) c.accent else c.control, if (current == 0) c.onAccent else c.onControl, u)
-    centredText(m, ACCOUNT_NAMES[current], 75f, top + 55f, 8.5f, c.ink, u)
-    centredText(m, ACCOUNT_HANDLES[current], 75f, top + 66f, 6.5f, c.inkSoft, u, bold = false)
-    text(m, a.accounts, 12f, top + 78f, 6f, c.inkSoft, u, bold = true, maxWidth = 126f)
-    for (who in 0 until 2) {
-        val y = top + 98f + who * 22f
-        avatar(m, ACCOUNT_NAMES[who].take(1), 20f, y, 7f, if (who == 0) c.accent else c.control, if (who == 0) c.onAccent else c.onControl, u)
-        text(m, ACCOUNT_NAMES[who], 32f, y - 5f, 7.5f, c.ink, u, bold = true)
-        if (who == current) icon(a.check, 136f, y, 9f, c.accent, u)
-    }
 }

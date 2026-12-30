@@ -755,29 +755,13 @@
     <string name="queue_selection">Brani selezionati</string>
     <string name="offline_mix">Salvati su questo telefono</string>
     <string name="offline_mix_empty">Nessuna connessione e ancora nessun brano salvato su questo telefono. Scarica i brani per ascoltarli offline.</string>
-    <string name="accounts_and_channels">Account e canali</string>
-    <string name="accounts_restart_note">Blazify si riavvia con quello che scegli e carica le sue playlist e la sua libreria. I tuoi download restano.</string>
-    <string name="accounts_channels_heading">Canali di questo account</string>
-    <string name="accounts_other_heading">Altri account</string>
-    <string name="accounts_add_another">Aggiungi un altro account</string>
-    <string name="accounts_remove">Rimuovi da questo telefono</string>
-    <string name="accounts_remove_title">Rimuovere %1$s da questo telefono?</string>
-    <string name="accounts_remove_text">Per usare di nuovo questo account qui dovrai accedere di nuovo. Non cambia nulla nell\'account Google.</string>
-    <string name="accounts_remove_confirm">Rimuovi</string>
     <string name="accounts_choose_channel">Scegli un canale</string>
-    <string name="accounts_choose_channel_note">Le tue playlist e la libreria vengono dal canale che scegli. Puoi cambiarlo più tardi nel tuo account.</string>
+    <string name="accounts_choose_channel_note">Le tue playlist e la libreria vengono dal canale che scegli.</string>
     <string name="signing_in">Accesso in corso…</string>
     <string name="accounts_add_account">Aggiungi un account</string>
     <string name="accounts_sign_in_hint">Accedi con Google per le tue playlist e la libreria</string>
-    <string name="accounts_tap_to_manage">Il tuo account, i canali e la sincronizzazione</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Ancora %1$d account</item>
-        <item quantity="other">Ancora %1$d account</item>
-    </plurals>
     <string name="update_card_title">Aggiornamento disponibile</string>
     <string name="update_card_text">Blazify %1$s è pronto da scaricare</string>
-    <string name="accounts_switching">Cambio in corso…</string>
-    <string name="accounts_expired">Quell\'account è disconnesso. Aggiungilo di nuovo per usarlo.</string>
     <string name="festival_greeting_tihar">Buon Tihar</string>
     <string name="festival_greeting_diwali">Buon Diwali</string>
     <string name="festival_wish_lights">Luce, amore e musica a te e ai tuoi cari</string>
@@ -852,8 +836,6 @@
     <string name="whats_new_trending_desc">Le classifiche e una nuova sezione nella Home mostrano cosa è popolare dove vivi.</string>
     <string name="whats_new_keeps_playing_title">I brani successivi <annotation type="accent">seguono il tuo umore</annotation></string>
     <string name="whats_new_keeps_playing_desc">Un brano dalla Home è seguito da altri nella sua lingua e nel suo stile, e la musica continua quando un elenco finisce.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Cambia account</annotation> con un tocco</string>
-    <string name="whats_new_accounts_desc">Gli account Google con cui accedi vengono conservati, così puoi passare dall\'uno all\'altro.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Scorri a destra</annotation> per riprodurre un brano dopo</string>
     <string name="whats_new_queue_swipe_desc">La coda non ha blocco: trascina per riordinare, scorri a sinistra per rimuovere.</string>
     <string name="whats_new_recognition_wave_title">Il <annotation type="accent">riconoscimento</annotation> ascolta con un\'onda sonora</string>

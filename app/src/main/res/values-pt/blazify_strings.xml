@@ -752,29 +752,13 @@
     <string name="queue_selection">Músicas selecionadas</string>
     <string name="offline_mix">Guardadas neste telemóvel</string>
     <string name="offline_mix_empty">Sem ligação e ainda sem músicas guardadas neste telemóvel. Transfira músicas para ouvir offline.</string>
-    <string name="accounts_and_channels">Contas e canais</string>
-    <string name="accounts_restart_note">O Blazify reinicia na conta que escolher e carrega as listas de reprodução e a biblioteca dela. As suas transferências ficam.</string>
-    <string name="accounts_channels_heading">Canais desta conta</string>
-    <string name="accounts_other_heading">Outras contas</string>
-    <string name="accounts_add_another">Adicionar outra conta</string>
-    <string name="accounts_remove">Remover deste telemóvel</string>
-    <string name="accounts_remove_title">Remover %1$s deste telemóvel?</string>
-    <string name="accounts_remove_text">Para voltar a usar esta conta aqui, terá de iniciar sessão nela outra vez. Nada muda na própria conta Google.</string>
-    <string name="accounts_remove_confirm">Remover</string>
     <string name="accounts_choose_channel">Escolher um canal</string>
-    <string name="accounts_choose_channel_note">As suas listas de reprodução e biblioteca vêm do canal que escolher. Pode alterá-lo mais tarde na sua conta.</string>
+    <string name="accounts_choose_channel_note">As suas listas de reprodução e biblioteca vêm do canal que escolher.</string>
     <string name="signing_in">A iniciar sessão…</string>
     <string name="accounts_add_account">Adicionar uma conta</string>
     <string name="accounts_sign_in_hint">Inicie sessão com o Google para ter as suas listas de reprodução e biblioteca</string>
-    <string name="accounts_tap_to_manage">A sua conta, canais e sincronização</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Mais %1$d conta</item>
-        <item quantity="other">Mais %1$d contas</item>
-    </plurals>
     <string name="update_card_title">Atualização disponível</string>
     <string name="update_card_text">O Blazify %1$s está pronto a transferir</string>
-    <string name="accounts_switching">A mudar…</string>
-    <string name="accounts_expired">Essa conta terminou a sessão. Adicione-a de novo para a usar.</string>
     <string name="mini_player_buttons">Botões</string>
     <string name="mini_player_buttons_desc">Três botões, da esquerda para a direita. Toque num lugar e depois no que lá fica; toque num já em uso e os dois trocam.</string>
     <string name="mini_player_buttons_reset">Repor</string>
@@ -852,8 +836,6 @@
     <string name="whats_new_trending_desc">Os tops e uma nova secção no Início mostram o que é popular onde vive.</string>
     <string name="whats_new_keeps_playing_title">O que toca a seguir <annotation type="accent">combina com o seu estado de espírito</annotation></string>
     <string name="whats_new_keeps_playing_desc">Depois de uma música do Início vêm outras na mesma língua e estilo, e a reprodução continua quando uma lista acaba.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Mude de conta</annotation> com um toque</string>
-    <string name="whats_new_accounts_desc">As contas Google em que inicia sessão ficam guardadas, para poder alternar entre elas.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Deslize para a direita</annotation> para tocar uma música a seguir</string>
     <string name="whats_new_queue_swipe_desc">A fila não tem bloqueio: arraste para reordenar, deslize para a esquerda para remover.</string>
     <string name="whats_new_recognition_wave_title">O <annotation type="accent">reconhecimento de músicas</annotation> ouve com uma onda sonora</string>

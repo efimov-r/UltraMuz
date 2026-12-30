@@ -740,25 +740,13 @@
     <string name="queue_selection">Valgte sanger</string>
     <string name="offline_mix">Lagret på denne telefonen</string>
     <string name="offline_mix_empty">Ingen tilkobling, og ingen sanger lagret på denne telefonen ennå. Last ned sanger for å lytte uten nett.</string>
-    <string name="accounts_and_channels">Kontoer og kanaler</string>
-    <string name="accounts_restart_note">Blazify starter på nytt med den du velger, og spillelistene og biblioteket derfra hentes inn. Nedlastingene dine blir værende.</string>
-    <string name="accounts_channels_heading">Kanaler på denne kontoen</string>
-    <string name="accounts_other_heading">Andre kontoer</string>
-    <string name="accounts_add_another">Legg til en konto til</string>
-    <string name="accounts_remove">Fjern fra denne telefonen</string>
-    <string name="accounts_remove_title">Fjerne %1$s fra denne telefonen?</string>
-    <string name="accounts_remove_text">For å bruke denne kontoen her igjen må du logge inn på nytt. Ingenting endres på selve Google-kontoen.</string>
-    <string name="accounts_remove_confirm">Fjern</string>
     <string name="accounts_choose_channel">Velg en kanal</string>
-    <string name="accounts_choose_channel_note">Spillelistene og biblioteket ditt kommer fra kanalen du velger. Du kan endre den senere under kontoen din.</string>
+    <string name="accounts_choose_channel_note">Spillelistene og biblioteket ditt kommer fra kanalen du velger.</string>
     <string name="signing_in">Logger inn…</string>
     <string name="accounts_add_account">Legg til en konto</string>
     <string name="accounts_sign_in_hint">Logg inn med Google for spillelistene og biblioteket ditt</string>
-    <string name="accounts_tap_to_manage">Kontoen din, kanaler og synkronisering</string>
     <string name="update_card_title">Oppdatering tilgjengelig</string>
     <string name="update_card_text">Blazify %1$s er klar til nedlasting</string>
-    <string name="accounts_switching">Bytter…</string>
-    <string name="accounts_expired">Den kontoen er logget ut. Legg den til igjen for å bruke den.</string>
     <string name="mini_player_buttons">Knapper</string>
     <string name="mini_player_buttons_desc">Tre knapper, fra venstre mot høyre. Trykk på en plass, og så på det som skal stå der; trykker du på en som allerede er i bruk, bytter de to plass.</string>
     <string name="mini_player_buttons_reset">Tilbakestill</string>
@@ -836,8 +824,6 @@
     <string name="whats_new_trending_desc">Hitlister og en ny hylle på Hjem viser hva som er populært der du bor.</string>
     <string name="whats_new_keeps_playing_title">Neste sang <annotation type="accent">passer humøret ditt</annotation></string>
     <string name="whats_new_keeps_playing_desc">En sang fra Hjem følges av flere på samme språk og i samme stil, og musikken fortsetter når en liste er slutt.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Bytt konto</annotation> med ett trykk</string>
-    <string name="whats_new_accounts_desc">Google-kontoene du logger inn på, blir husket, så du kan bytte mellom dem.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Sveip til høyre</annotation> for å spille en sang som neste</string>
     <string name="whats_new_queue_swipe_desc">Køen har ingen lås: dra for å endre rekkefølgen, sveip til venstre for å fjerne.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Sanggjenkjenning</annotation> lytter med en lydbølge</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d mappe</item>
         <item quantity="other">%1$d mapper</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d konto til</item>
-        <item quantity="other">%1$d kontoer til</item>
     </plurals>
     <string name="report_problem_what">Hva er galt?</string>
     <string name="report_kind_no_sound">Ingen lyd</string>

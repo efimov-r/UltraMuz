@@ -739,19 +739,8 @@
     <string name="queue_selection">Bài hát đã chọn</string>
     <string name="offline_mix">Đã lưu trên điện thoại này</string>
     <string name="offline_mix_empty">Không có kết nối và chưa có bài hát nào được lưu trên điện thoại này. Hãy tải bài hát xuống để nghe ngoại tuyến.</string>
-    <string name="accounts_and_channels">Tài khoản và kênh</string>
-    <string name="accounts_restart_note">Blazify sẽ khởi động lại với tài khoản bạn chọn, kèm danh sách phát và thư viện của tài khoản đó. Các bài đã tải xuống vẫn được giữ.</string>
-    <string name="accounts_channels_heading">Các kênh trong tài khoản này</string>
-    <string name="accounts_other_heading">Tài khoản khác</string>
-    <string name="accounts_add_another">Thêm tài khoản khác</string>
-    <string name="accounts_remove">Xoá khỏi điện thoại này</string>
-    <string name="accounts_remove_title">Xóa %1$s khỏi điện thoại này?</string>
-    <string name="accounts_remove_text">Để dùng lại tài khoản này ở đây, bạn cần đăng nhập lại. Tài khoản Google không bị thay đổi gì.</string>
-    <string name="accounts_remove_confirm">Xóa</string>
     <string name="accounts_choose_channel">Chọn kênh</string>
-    <string name="accounts_choose_channel_note">Danh sách phát và thư viện của bạn lấy từ kênh bạn chọn. Bạn có thể đổi sau trong tài khoản.</string>
-    <string name="accounts_switching">Đang chuyển…</string>
-    <string name="accounts_expired">Tài khoản đó đã bị đăng xuất. Hãy thêm lại để sử dụng.</string>
+    <string name="accounts_choose_channel_note">Danh sách phát và thư viện của bạn lấy từ kênh bạn chọn.</string>
     <string name="removed_song_from_queue">Đã xóa \"%s\" khỏi hàng đợi</string>
     <string name="downloading_tap_to_stop">Đang tải xuống… chạm để dừng</string>
     <string name="stop_downloading_title">Dừng tải xuống?</string>
@@ -761,12 +750,8 @@
     <string name="signing_in">Đang đăng nhập…</string>
     <string name="accounts_add_account">Thêm tài khoản</string>
     <string name="accounts_sign_in_hint">Đăng nhập bằng Google để xem danh sách phát và thư viện</string>
-    <string name="accounts_tap_to_manage">Tài khoản, kênh và đồng bộ của bạn</string>
     <string name="update_card_title">Có bản cập nhật</string>
     <string name="update_card_text">Blazify %1$s đã sẵn sàng để tải xuống</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="other">Thêm %1$d tài khoản trên điện thoại này</item>
-    </plurals>
     <string name="mini_player_buttons">Nút</string>
     <string name="mini_player_buttons_desc">Ba nút, từ trái sang phải. Chạm vào một vị trí, rồi chọn nút đặt vào đó; nếu chọn nút đang dùng, hai nút sẽ đổi chỗ.</string>
     <string name="mini_player_buttons_reset">Đặt lại</string>
@@ -844,8 +829,6 @@
     <string name="whats_new_trending_desc">Biểu đồ và một mục mới trên Trang chủ cho thấy những gì đang phổ biến nơi bạn sống.</string>
     <string name="whats_new_keeps_playing_title">Bài tiếp theo <annotation type="accent">hợp với tâm trạng của bạn</annotation></string>
     <string name="whats_new_keeps_playing_desc">Sau một bài hát từ Trang chủ là những bài cùng ngôn ngữ và phong cách, và nhạc vẫn tiếp tục phát khi danh sách kết thúc.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Chuyển tài khoản</annotation> chỉ với một chạm</string>
-    <string name="whats_new_accounts_desc">Các tài khoản Google bạn đã đăng nhập được giữ lại để bạn chuyển qua lại giữa chúng.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Vuốt sang phải</annotation> để phát bài hát tiếp theo</string>
     <string name="whats_new_queue_swipe_desc">Hàng đợi không còn khóa: kéo để sắp xếp lại, vuốt sang trái để xóa.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Nhận dạng bài hát</annotation> lắng nghe với sóng âm</string>

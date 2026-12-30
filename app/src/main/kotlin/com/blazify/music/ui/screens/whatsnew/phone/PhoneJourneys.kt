@@ -43,7 +43,6 @@ private val JOURNEYS: Map<DemoId, Journey> =
         DemoId.SEARCH_OFFLINE to Journey(7600, 0.64f) { offlineSearchJourney(it) },
         DemoId.TRENDING to Journey(7600, 0.62f) { trending(it) },
         DemoId.KEEPS_PLAYING to Journey(8400, 0.76f) { keepsPlaying(it) },
-        DemoId.ACCOUNTS to Journey(7200, 0.55f) { accounts(it) },
         DemoId.QUEUE_SWIPE to Journey(8000, 0.60f) { queueSwipe(it) },
         DemoId.RECOGNITION to Journey(7600, 0.45f) { recognition(it) },
     )
@@ -150,26 +149,6 @@ private fun DrawScope.keepsPlaying(p: Ph) {
         y = mix(mix(230f, 272.4f, toMini), PLAYER_ROW_Y, toQueue),
         visible = seg(t, 0.04f, 0.07f) * (1f - seg(t, 0.46f, 0.50f)),
         tap = if (t < 0.30f) seg(t, 0.14f, 0.18f) else seg(t, 0.38f, 0.42f),
-    )
-    backToHome(p)
-}
-
-/** Accounts: the account button › the kept accounts › switch to the other one. */
-private fun DrawScope.accounts(p: Ph) {
-    val t = p.t
-    val current = if (t > 0.56f && t < 0.96f) 1 else 0
-    home(p, account = if (t > 0.70f) current else 0)
-    val open = easeOut(seg(t, 0.22f, 0.32f)) * (1f - ease(seg(t, 0.66f, 0.74f)))
-    sheet(p, open, 150f) { top -> accountSheet(p, top, current) }
-
-    val toButton = ease(seg(t, 0.06f, 0.14f))
-    val toMaya = ease(seg(t, 0.40f, 0.48f))
-    tapAt(
-        p,
-        x = mix(mix(110f, 14.4f, toButton), 75f, toMaya),
-        y = mix(mix(230f, 27.7f, toButton), SCREEN_H - 150f + 120f, toMaya),
-        visible = seg(t, 0.04f, 0.07f) * (1f - seg(t, 0.60f, 0.64f)),
-        tap = if (t < 0.40f) seg(t, 0.16f, 0.20f) else seg(t, 0.50f, 0.56f),
     )
     backToHome(p)
 }

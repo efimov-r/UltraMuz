@@ -745,28 +745,13 @@
     <string name="queue_selection">เพลงที่เลือก</string>
     <string name="offline_mix">บันทึกไว้ในโทรศัพท์เครื่องนี้</string>
     <string name="offline_mix_empty">ไม่มีการเชื่อมต่อ และยังไม่มีเพลงที่บันทึกไว้ในโทรศัพท์เครื่องนี้ ดาวน์โหลดเพลงเพื่อฟังแบบออฟไลน์</string>
-    <string name="accounts_and_channels">บัญชีและช่อง</string>
-    <string name="accounts_restart_note">Blazify จะรีสตาร์ทด้วยบัญชีที่คุณเลือก และโหลดเพลย์ลิสต์และคลังเพลงของบัญชีนั้นเข้ามา ไฟล์ดาวน์โหลดของคุณยังอยู่ครบ</string>
-    <string name="accounts_channels_heading">ช่องในบัญชีนี้</string>
-    <string name="accounts_other_heading">บัญชีอื่น</string>
-    <string name="accounts_add_another">เพิ่มบัญชีอื่น</string>
-    <string name="accounts_remove">นำออกจากโทรศัพท์เครื่องนี้</string>
-    <string name="accounts_remove_title">นำ %1$s ออกจากโทรศัพท์เครื่องนี้ไหม?</string>
-    <string name="accounts_remove_text">หากต้องการใช้บัญชีนี้ที่นี่อีก คุณต้องเข้าสู่ระบบใหม่อีกครั้ง บัญชี Google จะไม่มีการเปลี่ยนแปลงใด ๆ</string>
-    <string name="accounts_remove_confirm">นำออก</string>
     <string name="accounts_choose_channel">เลือกช่อง</string>
-    <string name="accounts_choose_channel_note">เพลย์ลิสต์และคลังเพลงของคุณมาจากช่องที่คุณเลือก คุณเปลี่ยนได้ภายหลังในหน้าบัญชีของคุณ</string>
+    <string name="accounts_choose_channel_note">เพลย์ลิสต์และคลังเพลงของคุณมาจากช่องที่คุณเลือก</string>
     <string name="signing_in">กำลังเข้าสู่ระบบ…</string>
     <string name="accounts_add_account">เพิ่มบัญชี</string>
     <string name="accounts_sign_in_hint">เข้าสู่ระบบด้วย Google เพื่อใช้เพลย์ลิสต์และคลังเพลงของคุณ</string>
-    <string name="accounts_tap_to_manage">บัญชี ช่อง และการซิงค์ของคุณ</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="other">อีก %1$d บัญชี</item>
-    </plurals>
     <string name="update_card_title">มีอัปเดตใหม่</string>
     <string name="update_card_text">Blazify %1$s พร้อมให้ดาวน์โหลดแล้ว</string>
-    <string name="accounts_switching">กำลังสลับ…</string>
-    <string name="accounts_expired">บัญชีนั้นออกจากระบบแล้ว เพิ่มบัญชีอีกครั้งเพื่อใช้งาน</string>
     <string name="mini_player_buttons">ปุ่ม</string>
     <string name="mini_player_buttons_desc">สามปุ่ม เรียงจากซ้ายไปขวา แตะตำแหน่งหนึ่ง แล้วเลือกสิ่งที่จะวางไว้ตรงนั้น หากเลือกปุ่มที่ใช้อยู่แล้ว ทั้งสองปุ่มจะสลับที่กัน</string>
     <string name="mini_player_buttons_reset">รีเซ็ต</string>
@@ -844,8 +829,6 @@
     <string name="whats_new_trending_desc">ชาร์ตเพลงและแถวใหม่บนหน้าแรกแสดงสิ่งที่กำลังนิยมในที่ที่คุณอยู่</string>
     <string name="whats_new_keeps_playing_title">เพลงถัดไป<annotation type="accent">เข้ากับอารมณ์ของคุณ</annotation></string>
     <string name="whats_new_keeps_playing_desc">เพลงจากหน้าแรกจะตามด้วยเพลงอื่นในภาษาและสไตล์เดียวกัน และเพลงจะเล่นต่อไม่หยุดเมื่อรายการจบ</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">สลับบัญชี</annotation>ได้ในแตะเดียว</string>
-    <string name="whats_new_accounts_desc">บัญชี Google ที่คุณเข้าสู่ระบบจะถูกเก็บไว้ คุณจึงสลับไปมาได้</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">ปัดขวา</annotation>เพื่อเล่นเพลงเป็นเพลงถัดไป</string>
     <string name="whats_new_queue_swipe_desc">คิวไม่มีการล็อกแล้ว: ลากเพื่อจัดเรียงใหม่ ปัดซ้ายเพื่อนำออก</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">ค้นหาเพลงจากเสียง</annotation> พร้อมคลื่นเสียงขณะฟัง</string>

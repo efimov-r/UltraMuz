@@ -740,25 +740,13 @@
     <string name="queue_selection">ఎంచుకున్న పాటలు</string>
     <string name="offline_mix">ఈ ఫోన్‌లో సేవ్ చేసినవి</string>
     <string name="offline_mix_empty">కనెక్షన్ లేదు, ఈ ఫోన్‌లో ఇంకా పాటలు సేవ్ కాలేదు. ఆఫ్‌లైన్‌లో వినడానికి పాటలను డౌన్‌లోడ్ చేయండి.</string>
-    <string name="accounts_and_channels">ఖాతాలు మరియు ఛానెల్‌లు</string>
-    <string name="accounts_restart_note">మీరు ఎంచుకున్న ఖాతాతో Blazify రీస్టార్ట్ అవుతుంది, దాని ప్లేలిస్ట్‌లు మరియు లైబ్రరీ వస్తాయి. మీ డౌన్‌లోడ్‌లు అలాగే ఉంటాయి.</string>
-    <string name="accounts_channels_heading">ఈ ఖాతాలోని ఛానెల్‌లు</string>
-    <string name="accounts_other_heading">ఇతర ఖాతాలు</string>
-    <string name="accounts_add_another">మరో ఖాతాను జోడించు</string>
-    <string name="accounts_remove">ఈ ఫోన్ నుండి తీసివేయి</string>
-    <string name="accounts_remove_title">%1$sని ఈ ఫోన్ నుండి తీసివేయాలా?</string>
-    <string name="accounts_remove_text">ఈ ఖాతాను ఇక్కడ మళ్లీ ఉపయోగించడానికి, మీరు మళ్లీ సైన్ ఇన్ చేయాలి. Google ఖాతాలో ఏమీ మారదు.</string>
-    <string name="accounts_remove_confirm">తీసివేయి</string>
     <string name="accounts_choose_channel">ఛానెల్ ఎంచుకోండి</string>
-    <string name="accounts_choose_channel_note">మీ ప్లేలిస్ట్‌లు మరియు లైబ్రరీ మీరు ఎంచుకున్న ఛానెల్ నుండి వస్తాయి. దీన్ని తర్వాత మీ ఖాతాలో మార్చవచ్చు.</string>
+    <string name="accounts_choose_channel_note">మీ ప్లేలిస్ట్‌లు మరియు లైబ్రరీ మీరు ఎంచుకున్న ఛానెల్ నుండి వస్తాయి.</string>
     <string name="signing_in">సైన్ ఇన్ అవుతోంది…</string>
     <string name="accounts_add_account">ఖాతాను జోడించు</string>
     <string name="accounts_sign_in_hint">మీ ప్లేలిస్ట్‌లు మరియు లైబ్రరీ కోసం Googleతో సైన్ ఇన్ చేయండి</string>
-    <string name="accounts_tap_to_manage">మీ ఖాతా, ఛానెల్‌లు మరియు సింక్</string>
     <string name="update_card_title">అప్‌డేట్ అందుబాటులో ఉంది</string>
     <string name="update_card_text">Blazify %1$s డౌన్‌లోడ్‌కు సిద్ధంగా ఉంది</string>
-    <string name="accounts_switching">మారుస్తోంది…</string>
-    <string name="accounts_expired">ఆ ఖాతా సైన్ అవుట్ అయింది. ఉపయోగించడానికి దాన్ని మళ్లీ జోడించండి.</string>
     <string name="mini_player_buttons">బటన్‌లు</string>
     <string name="mini_player_buttons_desc">ఎడమ నుండి కుడికి మూడు బటన్‌లు. ఒక స్థానంపై ట్యాప్ చేసి, అక్కడ ఏది రావాలో ఎంచుకోండి; ఇప్పటికే వాడుతున్నదానిపై ట్యాప్ చేస్తే రెండూ స్థానాలు మారుతాయి.</string>
     <string name="mini_player_buttons_reset">రీసెట్</string>
@@ -836,8 +824,6 @@
     <string name="whats_new_trending_desc">చార్ట్‌లు మరియు హోమ్‌లోని కొత్త షెల్ఫ్ మీరు ఉండే చోట ఏది ప్రాచుర్యంలో ఉందో చూపిస్తాయి.</string>
     <string name="whats_new_keeps_playing_title">తదుపరి పాటలు <annotation type="accent">మీ మూడ్‌కు సరిపోతాయి</annotation></string>
     <string name="whats_new_keeps_playing_desc">హోమ్ నుండి వచ్చిన పాట తర్వాత అదే భాష, శైలిలో మరిన్ని వస్తాయి, జాబితా ముగిసినప్పుడు కూడా సంగీతం ప్లే అవుతూనే ఉంటుంది.</string>
-    <string name="whats_new_accounts_title">ఒక్క ట్యాప్‌తో <annotation type="accent">ఖాతాలు మార్చండి</annotation></string>
-    <string name="whats_new_accounts_desc">మీరు సైన్ ఇన్ చేసే Google ఖాతాలు ఉంచబడతాయి, కాబట్టి వాటి మధ్య మారవచ్చు.</string>
     <string name="whats_new_queue_swipe_title">పాటను తర్వాత ప్లే చేయడానికి <annotation type="accent">కుడికి స్వైప్ చేయండి</annotation></string>
     <string name="whats_new_queue_swipe_desc">క్యూకు లాక్ లేదు: క్రమం మార్చడానికి లాగండి, తీసివేయడానికి ఎడమకు స్వైప్ చేయండి.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">పాట గుర్తింపు</annotation> సౌండ్ వేవ్‌తో వింటుంది</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d ఫోల్డర్</item>
         <item quantity="other">%1$d ఫోల్డర్‌లు</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">మరో %1$d ఖాతా</item>
-        <item quantity="other">మరో %1$d ఖాతాలు</item>
     </plurals>
     <string name="report_problem_what">సమస్య ఏమిటి?</string>
     <string name="report_kind_no_sound">సౌండ్ రావడం లేదు</string>

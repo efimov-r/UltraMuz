@@ -739,19 +739,8 @@
     <string name="queue_selection">選択した曲</string>
     <string name="offline_mix">このスマートフォンに保存済み</string>
     <string name="offline_mix_empty">接続がなく、このスマートフォンに保存された曲もまだありません。オフラインで聴くには曲をダウンロードしてください。</string>
-    <string name="accounts_and_channels">アカウントとチャンネル</string>
-    <string name="accounts_restart_note">選んだアカウントでBlazifyが再起動し、そのプレイリストとライブラリが読み込まれます。ダウンロードはそのまま残ります。</string>
-    <string name="accounts_channels_heading">このアカウントのチャンネル</string>
-    <string name="accounts_other_heading">その他のアカウント</string>
-    <string name="accounts_add_another">別のアカウントを追加</string>
-    <string name="accounts_remove">このスマートフォンから削除</string>
-    <string name="accounts_remove_title">%1$s をこのスマートフォンから削除しますか？</string>
-    <string name="accounts_remove_text">このアカウントをここで再び使うには、もう一度ログインする必要があります。Google アカウント自体は変わりません。</string>
-    <string name="accounts_remove_confirm">削除</string>
     <string name="accounts_choose_channel">チャンネルを選択</string>
-    <string name="accounts_choose_channel_note">プレイリストとライブラリは選んだチャンネルのものになります。後からアカウント画面で変更できます。</string>
-    <string name="accounts_switching">切り替え中…</string>
-    <string name="accounts_expired">このアカウントはログアウトされています。使うにはもう一度追加してください。</string>
+    <string name="accounts_choose_channel_note">プレイリストとライブラリは選んだチャンネルのものになります。</string>
     <string name="removed_song_from_queue">「%s」を再生キューから削除しました</string>
     <string name="downloading_tap_to_stop">ダウンロード中… タップで停止</string>
     <string name="stop_downloading_title">ダウンロードを停止しますか？</string>
@@ -761,12 +750,8 @@
     <string name="signing_in">ログインしています…</string>
     <string name="accounts_add_account">アカウントを追加</string>
     <string name="accounts_sign_in_hint">Google でログインしてプレイリストとライブラリを表示</string>
-    <string name="accounts_tap_to_manage">アカウント、チャンネル、同期</string>
     <string name="update_card_title">アップデートがあります</string>
     <string name="update_card_text">Blazify %1$s をダウンロードできます</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="other">この端末にほかに %1$d 個のアカウント</item>
-    </plurals>
     <string name="mini_player_buttons">ボタン</string>
     <string name="mini_player_buttons_desc">左から順に3つのボタン。場所をタップしてから、そこに置くものを選びます。使用中のボタンを選ぶと入れ替わります。</string>
     <string name="mini_player_buttons_reset">リセット</string>
@@ -844,8 +829,6 @@
     <string name="whats_new_trending_desc">チャートとホームの新しい棚で、あなたの住む地域の人気曲がわかります。</string>
     <string name="whats_new_keeps_playing_title">次に流れる曲が<annotation type="accent">気分にぴったり</annotation></string>
     <string name="whats_new_keeps_playing_desc">ホームから再生した曲のあとに、同じ言語やスタイルの曲が続きます。リストが終わっても音楽は再生され続けます。</string>
-    <string name="whats_new_accounts_title">ワンタップで<annotation type="accent">アカウントを切り替え</annotation></string>
-    <string name="whats_new_accounts_desc">ログインした Google アカウントは保存されるので、すぐに切り替えられます。</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">右にスワイプ</annotation>で次に再生</string>
     <string name="whats_new_queue_swipe_desc">再生キューのロックはなくなりました。ドラッグで並べ替え、左にスワイプで削除できます。</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">楽曲認識</annotation>が音の波で聞き取り中を表示</string>

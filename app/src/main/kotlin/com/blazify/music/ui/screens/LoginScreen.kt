@@ -14,12 +14,21 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
@@ -28,14 +37,21 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.navigation.NavController
+import coil3.compose.AsyncImage
 import com.blazify.innertube.YouTube
+import com.blazify.innertube.models.AccountChannel
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.R
 import com.blazify.music.constants.AccountChannelHandleKey
@@ -66,17 +82,16 @@ fun LoginScreen(navController: NavController) {
     // recomposition, so Back could no longer step back through the page.
     var webView by remember { mutableStateOf<WebView?>(null) }
     // The finishing work, kept so Back can call it off, and what was in use
-    // before it began, so calling it off leaves that account working.
+    // before it began, so calling it off leaves everything as it was.
     var completion by remember { mutableStateOf<kotlinx.coroutines.Job?>(null) }
     var identityBefore by remember { mutableStateOf<Triple<String?, String?, String?>?>(null) }
     var visitorDataFromWeb by remember { mutableStateOf("") }
     var dataSyncIdFromWeb by remember { mutableStateOf("") }
-    val accountsViewModel: com.blazify.music.viewmodels.AccountSettingsViewModel = androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel()
     var channelChoice by remember {
-        mutableStateOf<Pair<List<com.blazify.innertube.models.AccountChannel>, kotlinx.coroutines.CompletableDeferred<com.blazify.innertube.models.AccountChannel>>?>(null)
+        mutableStateOf<Pair<List<AccountChannel>, kotlinx.coroutines.CompletableDeferred<AccountChannel>>?>(null)
     }
 
-    /** The account that was in use before, put back whole: cookie, visitor and channel. */
+    /** What was in use before, put back whole: cookie, visitor and channel. */
     fun restoreIdentity() {
         identityBefore?.let { (cookie, visitor, sync) ->
             YouTube.cookie = cookie
@@ -104,10 +119,9 @@ fun LoginScreen(navController: NavController) {
                 return@launch
             }
 
-            // Put back if this comes to nothing, so backing out of adding an
-            // account leaves the one in use working.
-            val previousCookie = YouTube.cookie
-            identityBefore = Triple(previousCookie, YouTube.visitorData, YouTube.dataSyncId)
+            // Put back if this comes to nothing, so backing out does not leave
+            // the app asking as an account it never finished signing in to.
+            identityBefore = Triple(YouTube.cookie, YouTube.visitorData, YouTube.dataSyncId)
 
             // The cookie first, so anything fetched below belongs to the
             // account that was just signed in to rather than to nobody.
@@ -163,21 +177,12 @@ fun LoginScreen(navController: NavController) {
                             .orEmpty()
                     val chosen =
                         if (channels.size > 1) {
-                            val answer = kotlinx.coroutines.CompletableDeferred<com.blazify.innertube.models.AccountChannel>()
+                            val answer = kotlinx.coroutines.CompletableDeferred<AccountChannel>()
                             channelChoice = channels to answer
                             answer.await().also { channelChoice = null }
                         } else {
                             null
                         }
-
-                    // Adding an account: keep the one being left on the list, and take
-                    // what was synced for it out of the library so the two don't mix.
-                    if (!previousCookie.isNullOrBlank() && previousCookie != currentCookie) {
-                        com.blazify.music.utils.AccountSwitcher.rememberCurrent(context)
-                        // Limited too: the new account's own sync replaces this
-                        // content anyway, so a slow clear must not hold up signing in.
-                        kotlinx.coroutines.withTimeoutOrNull(30_000) { accountsViewModel.clearSyncedContent() }
-                    }
 
                     // Save ALL credentials atomically to DataStore, then restart the app.
                     // This replicates the exact token login pattern (saveTokenAndRestart) that
@@ -204,8 +209,6 @@ fun LoginScreen(navController: NavController) {
                         isCompletingLogin = false
                         return@onSuccess
                     }
-
-                    com.blazify.music.utils.AccountSwitcher.rememberCurrent(context, chosen?.thumbnailUrl ?: info.thumbnailUrl)
 
                     withContext(Dispatchers.Main) {
                         val intent = context.packageManager.getLaunchIntentForPackage(context.packageName)
@@ -338,11 +341,15 @@ fun LoginScreen(navController: NavController) {
     )
 
     channelChoice?.let { (channels, answer) ->
-        val active = com.blazify.music.ui.screens.settings.activeChannel(channels, dataSyncIdFromWeb)
+        // The channel in use: the one the page named, or else whichever the answer marks.
+        val active =
+            channels.firstOrNull { it.id == dataSyncIdFromWeb }
+                ?: channels.firstOrNull { it.isSelected }
+                ?: channels.first()
         androidx.compose.material3.AlertDialog(
             // Closing it keeps the channel Google picked rather than leaving
             // the sign-in waiting on an answer that will never come.
-            onDismissRequest = { answer.complete(active ?: channels.first()) },
+            onDismissRequest = { answer.complete(active) },
             title = { Text(androidx.compose.ui.res.stringResource(R.string.accounts_choose_channel)) },
             text = {
                 androidx.compose.foundation.layout.Column(
@@ -350,11 +357,9 @@ fun LoginScreen(navController: NavController) {
                 ) {
                     Text(androidx.compose.ui.res.stringResource(R.string.accounts_choose_channel_note))
                     channels.forEach { channel ->
-                        com.blazify.music.ui.screens.settings.AccountRow(
-                            name = channel.name,
-                            detail = channel.handle.orEmpty(),
-                            photo = channel.thumbnailUrl,
-                            selected = channel.id == active?.id,
+                        ChannelRow(
+                            channel = channel,
+                            selected = channel.id == active.id,
                             onClick = { answer.complete(channel) },
                         )
                     }
@@ -373,6 +378,70 @@ fun LoginScreen(navController: NavController) {
             currentWebView.goBack()
         } else {
             completeLogin(navController::navigateUp)
+        }
+    }
+}
+
+@Composable
+private fun ChannelRow(
+    channel: AccountChannel,
+    selected: Boolean,
+    onClick: () -> Unit,
+) {
+    val handle = channel.handle.orEmpty()
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .clickable(onClick = onClick)
+                .padding(horizontal = 18.dp, vertical = 8.dp),
+    ) {
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier =
+                Modifier
+                    .size(40.dp)
+                    .clip(CircleShape)
+                    .background(MaterialTheme.colorScheme.surfaceContainerHighest),
+        ) {
+            if (channel.thumbnailUrl.isNullOrBlank()) {
+                Icon(painterResource(R.drawable.person), null, Modifier.size(24.dp))
+            } else {
+                AsyncImage(
+                    model = channel.thumbnailUrl,
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier.size(40.dp),
+                )
+            }
+        }
+        Column(Modifier.weight(1f)) {
+            Text(
+                text = channel.name,
+                style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.SemiBold,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            if (handle.isNotBlank()) {
+                Text(
+                    text = handle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+        }
+        if (selected) {
+            Icon(
+                painterResource(R.drawable.check),
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.size(20.dp),
+            )
         }
     }
 }

@@ -334,4 +334,13 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - Не возвращать строки `error_episode_*`, `error_podcast_*`, `podcast_*`, `filter_podcasts`, `filter_episodes`, `filter_channels`, `view_podcast`, `view_channel`, `latest_episodes`, `new_episodes`, `your_shows`, `episodes_for_later`, `save_episode_for_later*`, `remove_episode_from_saved`, `subscribe_to_podcast`, `auto_playlist` и plurals `n_episode`. `eq_preset_podcast` — пресет эквалайзера, он нужен. `filter_channels`, `view_channel` и `auto_playlist` вернуть, если автор начал использовать их в другом месте.
 - После слияния искать `podcast` по `app/src` без учёта регистра: остаться должны `PodcastExt.kt` с тестом, пустые ветки `when`, `SpeedDialItem.kt`, `ArtistPageCache.kt`, `PodcastEntity` и `isPodcastChannel` в `db/`, пресет эквалайзера, папка `podcasts` в `LocalMusic.kt`, комментарии и `baseline-prof.txt`.
 
+Список аккаунтов и смена канала удалены 2026-12-30 ([decisions.md](decisions.md)):
+
+- `AccountSwitcher.kt`, `AccountsDialog.kt` и `AccountsDemo.kt` оставить удалёнными. Правки автора в `AccountRow()` и `activeChannel()` переносить в `LoginScreen.kt`: там наш `ChannelRow()` и выбор `active` в окне каналов.
+- `AccountCard.kt` у нас свой: без списка, со значком выхода. Правки автора в `LogoutDialog()` брать.
+- В `LoginScreen.kt` не возвращать `rememberCurrent()` и `clearSyncedContent()`: вход открывается только после выхода. В `SyncUtils.kt` не возвращать `clearAllSyncedContentSuspend()` и `executeClearAllSyncedContent()`, в `AccountSettingsViewModel.kt` — `switchAccount()` и `forgetCurrent()`.
+- В `App.kt` сохранить стирание `SavedAccountsKey` в `initializeSettings()` и сброс `LastFullSyncKey` в `forgetAccount()`.
+- Не возвращать строки `accounts_*`, кроме `accounts_choose_channel`, `accounts_choose_channel_note`, `accounts_add_account` и `accounts_sign_in_hint`, и строки `whats_new_accounts_*`. В `accounts_choose_channel_note` у нас одно предложение, при конфликте оставить его.
+- После слияния искать `AccountSwitcher`, `SavedAccount` и `SyncedContent` по `app/src`: остаться должен только `SavedAccountsKey` в `PreferenceKeys.kt` и `App.kt`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

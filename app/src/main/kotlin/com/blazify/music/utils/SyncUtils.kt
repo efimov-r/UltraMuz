@@ -283,7 +283,6 @@ class SyncUtils @Inject constructor(
 
     suspend fun syncLikedSongsSuspend() = executeSyncLikedSongs()
     suspend fun syncUploadedSongsSuspend() = executeSyncUploadedSongs()
-    suspend fun clearAllSyncedContentSuspend() = executeClearAllSyncedContent()
 
     suspend fun clearAllLibraryData() = withContext(Dispatchers.IO) {
         Timber.d("[LOGOUT_CLEAR] Starting complete library data cleanup")
@@ -1073,64 +1072,6 @@ class SyncUtils @Inject constructor(
             }
         }.onFailure { e ->
             Timber.e(e, "syncPlaylist: Failed after retries")
-        }
-    }
-
-    private suspend fun executeClearAllSyncedContent() = withContext(Dispatchers.IO) {
-        Timber.d("clearAllSyncedContent: Starting cleanup")
-
-        updateState { copy(overallStatus = SyncStatus.Syncing, currentOperation = "Clearing synced content") }
-
-        try {
-            // Read everything FIRST, outside the transaction: a DAO Flow collected inside
-            // withTransaction can wait on the very transaction it is inside, and adding a
-            // second account hung here for good.
-            val likedSongs = database.likedSongsByNameAsc().first()
-            val librarySongs = database.songsByNameAsc().first().filter { it.song.inLibrary != null }
-            val likedAlbums = database.albumsLikedByNameAsc().first()
-            val subscribedArtists = database.artistsBookmarkedByNameAsc().first()
-            val syncedPlaylists = database.playlistsByNameAsc().first().filter { it.playlist.browseId != null }
-            val uploadedSongs = database.uploadedSongsByNameAsc().first()
-            val uploadedAlbums = database.albumsUploadedByCreateDateAsc().first()
-
-            // Then every write together, so the library is never left half cleared.
-            database.withTransaction {
-                likedSongs.forEach {
-                    database.update(it.song.copy(liked = false, likedDate = null))
-                }
-                librarySongs.forEach {
-                    database.update(it.song.copy(inLibrary = null))
-                }
-                likedAlbums.forEach {
-                    database.update(it.album.copy(bookmarkedAt = null))
-                }
-                subscribedArtists.forEach {
-                    database.update(it.artist.copy(bookmarkedAt = null))
-                }
-                syncedPlaylists.forEach {
-                    database.clearPlaylist(it.playlist.id)
-                    database.delete(it.playlist)
-                }
-                uploadedSongs.forEach {
-                    database.update(it.song.copy(isUploaded = false, uploadEntityId = null))
-                }
-                uploadedAlbums.forEach {
-                    database.update(it.album.copy(isUploaded = false))
-                }
-            }
-
-            // Reset sync timestamp
-            val now = LocalDateTime.now().toEpochSecond(ZoneOffset.UTC)
-            cachedLastSyncEpoch = now
-            context.safeDataStoreEdit { settings ->
-                settings[LastFullSyncKey] = now
-            }
-
-            updateState { copy(overallStatus = SyncStatus.Completed, currentOperation = "") }
-            Timber.d("clearAllSyncedContent: Cleanup completed successfully")
-        } catch (e: Exception) {
-            Timber.e(e, "clearAllSyncedContent: Error during cleanup")
-            updateState { copy(overallStatus = SyncStatus.Error(e.message ?: "Unknown error"), currentOperation = "") }
         }
     }
 

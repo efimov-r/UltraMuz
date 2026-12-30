@@ -750,29 +750,13 @@
     <string name="queue_selection">Επιλεγμένα τραγούδια</string>
     <string name="offline_mix">Αποθηκευμένα σε αυτό το τηλέφωνο</string>
     <string name="offline_mix_empty">Δεν υπάρχει σύνδεση και δεν υπάρχουν ακόμη αποθηκευμένα τραγούδια σε αυτό το τηλέφωνο. Κατεβάστε τραγούδια για ακρόαση εκτός σύνδεσης.</string>
-    <string name="accounts_and_channels">Λογαριασμοί και κανάλια</string>
-    <string name="accounts_restart_note">Το Blazify επανεκκινείται με αυτόν που θα επιλέξετε, και φέρνει τις λίστες και τη βιβλιοθήκη του. Οι λήψεις σας παραμένουν.</string>
-    <string name="accounts_channels_heading">Κανάλια σε αυτόν τον λογαριασμό</string>
-    <string name="accounts_other_heading">Άλλοι λογαριασμοί</string>
-    <string name="accounts_add_another">Προσθήκη άλλου λογαριασμού</string>
-    <string name="accounts_remove">Αφαίρεση από αυτό το τηλέφωνο</string>
-    <string name="accounts_remove_title">Αφαίρεση του %1$s από αυτό το τηλέφωνο;</string>
-    <string name="accounts_remove_text">Για να χρησιμοποιήσετε ξανά αυτόν τον λογαριασμό εδώ, θα χρειαστεί να συνδεθείτε ξανά. Τίποτα δεν αλλάζει στον ίδιο τον λογαριασμό Google.</string>
-    <string name="accounts_remove_confirm">Αφαίρεση</string>
     <string name="accounts_choose_channel">Επιλογή καναλιού</string>
-    <string name="accounts_choose_channel_note">Οι λίστες και η βιβλιοθήκη σας προέρχονται από το κανάλι που επιλέγετε. Μπορείτε να το αλλάξετε αργότερα στον λογαριασμό σας.</string>
+    <string name="accounts_choose_channel_note">Οι λίστες και η βιβλιοθήκη σας προέρχονται από το κανάλι που επιλέγετε.</string>
     <string name="signing_in">Σύνδεση…</string>
     <string name="accounts_add_account">Προσθήκη λογαριασμού</string>
     <string name="accounts_sign_in_hint">Συνδεθείτε με Google για τις λίστες και τη βιβλιοθήκη σας</string>
-    <string name="accounts_tap_to_manage">Ο λογαριασμός, τα κανάλια και ο συγχρονισμός σας</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d ακόμη λογαριασμός</item>
-        <item quantity="other">%1$d ακόμη λογαριασμοί</item>
-    </plurals>
     <string name="update_card_title">Διαθέσιμη ενημέρωση</string>
     <string name="update_card_text">Το Blazify %1$s είναι έτοιμο για λήψη</string>
-    <string name="accounts_switching">Εναλλαγή…</string>
-    <string name="accounts_expired">Αυτός ο λογαριασμός είναι αποσυνδεδεμένος. Προσθέστε τον ξανά για να τον χρησιμοποιήσετε.</string>
     <string name="mini_player_buttons">Κουμπιά</string>
     <string name="mini_player_buttons_desc">Τρία κουμπιά, από αριστερά προς τα δεξιά. Πατήστε μια θέση και μετά τι θα μπει εκεί· αν πατήσετε ένα που ήδη χρησιμοποιείται, τα δύο αλλάζουν θέση.</string>
     <string name="mini_player_buttons_reset">Επαναφορά</string>
@@ -850,8 +834,6 @@
     <string name="whats_new_trending_desc">Οι κατατάξεις και ένα νέο ράφι στην Αρχική δείχνουν τι είναι δημοφιλές εκεί που ζείτε.</string>
     <string name="whats_new_keeps_playing_title">Τα επόμενα τραγούδια <annotation type="accent">ταιριάζουν στη διάθεσή σας</annotation></string>
     <string name="whats_new_keeps_playing_desc">Μετά από ένα τραγούδι από την Αρχική ακολουθούν κι άλλα στη γλώσσα και στο ύφος του, και η μουσική συνεχίζει να παίζει όταν τελειώνει μια λίστα.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Αλλαγή λογαριασμού</annotation> με ένα πάτημα</string>
-    <string name="whats_new_accounts_desc">Οι λογαριασμοί Google στους οποίους συνδέεστε διατηρούνται, ώστε να μετακινείστε ανάμεσά τους.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Σύρετε δεξιά</annotation> για να παίξει ένα τραγούδι αμέσως μετά</string>
     <string name="whats_new_queue_swipe_desc">Η ουρά δεν έχει κλείδωμα: σύρετε για αναδιάταξη, σύρετε αριστερά για αφαίρεση.</string>
     <string name="whats_new_recognition_wave_title">Η <annotation type="accent">αναγνώριση τραγουδιών</annotation> ακούει με ένα ηχητικό κύμα</string>

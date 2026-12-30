@@ -749,19 +749,8 @@
     <string name="finding_the_song">Buscando la canción…</string>
     <string name="offline_mix">Guardadas en este teléfono</string>
     <string name="offline_mix_empty">Sin conexión y todavía no hay canciones guardadas en este teléfono. Descarga canciones para escucharlas sin conexión.</string>
-    <string name="accounts_and_channels">Cuentas y canales</string>
-    <string name="accounts_restart_note">Blazify se reinicia con la que elijas y se cargan sus listas y su biblioteca. Tus descargas se conservan.</string>
-    <string name="accounts_channels_heading">Canales de esta cuenta</string>
-    <string name="accounts_other_heading">Otras cuentas</string>
-    <string name="accounts_add_another">Agregar otra cuenta</string>
-    <string name="accounts_remove">Quitar de este teléfono</string>
-    <string name="accounts_remove_title">¿Quitar %1$s de este teléfono?</string>
-    <string name="accounts_remove_text">Para volver a usar esta cuenta aquí, tendrás que iniciar sesión de nuevo. No cambia nada en la cuenta de Google.</string>
-    <string name="accounts_remove_confirm">Quitar</string>
     <string name="accounts_choose_channel">Elige un canal</string>
-    <string name="accounts_choose_channel_note">Tus listas y tu biblioteca vienen del canal que elijas. Puedes cambiarlo después en tu cuenta.</string>
-    <string name="accounts_switching">Cambiando…</string>
-    <string name="accounts_expired">Se cerró la sesión de esa cuenta. Vuelve a agregarla para usarla.</string>
+    <string name="accounts_choose_channel_note">Tus listas y tu biblioteca vienen del canal que elijas.</string>
     <string name="removed_song_from_queue">Se quitó \"%s\" de la cola</string>
     <string name="downloading_tap_to_stop">Descargando… toca para detener</string>
     <string name="stop_downloading_title">¿Detener la descarga?</string>
@@ -771,13 +760,8 @@
     <string name="signing_in">Iniciando sesión…</string>
     <string name="accounts_add_account">Agregar una cuenta</string>
     <string name="accounts_sign_in_hint">Inicia sesión con Google para tus listas y tu biblioteca</string>
-    <string name="accounts_tap_to_manage">Tu cuenta, canales y sincronización</string>
     <string name="update_card_title">Actualización disponible</string>
     <string name="update_card_text">Blazify %1$s está listo para descargar</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Hay %1$d cuenta más en este teléfono</item>
-        <item quantity="other">Hay %1$d cuentas más en este teléfono</item>
-    </plurals>
     <string name="mini_player_buttons">Botones</string>
     <string name="mini_player_buttons_desc">Tres botones, de izquierda a derecha. Toca un lugar y luego lo que va ahí; si eliges uno que ya está en uso, los dos se intercambian.</string>
     <string name="mini_player_buttons_reset">Restablecer</string>
@@ -855,8 +839,6 @@
     <string name="whats_new_trending_desc">La lista de éxitos y una nueva sección en Inicio muestran lo que es popular donde vives.</string>
     <string name="whats_new_keeps_playing_title">Lo siguiente <annotation type="accent">va con tu estado de ánimo</annotation></string>
     <string name="whats_new_keeps_playing_desc">Después de una canción de Inicio vienen más en su idioma y estilo, y la música sigue sonando cuando termina una lista.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Cambia de cuenta</annotation> con un toque</string>
-    <string name="whats_new_accounts_desc">Las cuentas de Google con las que inicias sesión se guardan para que puedas pasar de una a otra.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Desliza a la derecha</annotation> para reproducir una canción a continuación</string>
     <string name="whats_new_queue_swipe_desc">La cola ya no tiene bloqueo: arrastra para reordenar y desliza a la izquierda para quitar.</string>
     <string name="whats_new_recognition_wave_title">La <annotation type="accent">identificación de canciones</annotation> escucha con una onda de sonido</string>

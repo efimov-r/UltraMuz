@@ -21,7 +21,6 @@ enum class DemoId {
     EQUALIZER,
     TRENDING,
     KEEPS_PLAYING,
-    ACCOUNTS,
     PLAYER_DESIGNS,
     LOCAL_MUSIC,
     LOOK_AND_FEEL,
@@ -210,13 +209,6 @@ object WhatsNewCatalog {
                 version = "9.19.0",
                 entries =
                     listOf(
-                        FeatureEntry(
-                            id = "accounts",
-                            heading = R.string.whats_new_accounts_title,
-                            description = R.string.whats_new_accounts_desc,
-                            demo = DemoId.ACCOUNTS,
-                            icon = R.drawable.person,
-                        ),
                         FeatureEntry(
                             id = "queue_swipe",
                             heading = R.string.whats_new_queue_swipe_title,

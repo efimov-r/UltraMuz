@@ -30,7 +30,6 @@ fun FeatureDemo(
         DemoId.EQUALIZER -> EqualizerDemo(playing, quiet)
         DemoId.TRENDING -> TrendingDemo(playing, quiet)
         DemoId.KEEPS_PLAYING -> KeepsPlayingDemo(playing, quiet)
-        DemoId.ACCOUNTS -> AccountsDemo(playing, quiet)
         DemoId.PLAYER_DESIGNS -> PlayerDesignsDemo(playing, quiet)
         DemoId.LOCAL_MUSIC -> LocalMusicDemo(playing, quiet)
         DemoId.LOOK_AND_FEEL -> LookAndFeelDemo(playing, quiet)

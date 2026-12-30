@@ -739,19 +739,8 @@
     <string name="queue_selection">선택한 노래</string>
     <string name="offline_mix">이 휴대폰에 저장됨</string>
     <string name="offline_mix_empty">인터넷에 연결되어 있지 않고, 이 휴대폰에 저장된 노래도 아직 없습니다. 오프라인으로 들으려면 노래를 다운로드하세요.</string>
-    <string name="accounts_and_channels">계정 및 채널</string>
-    <string name="accounts_restart_note">선택한 계정으로 Blazify가 다시 시작되고 해당 계정의 재생목록과 보관함을 불러옵니다. 다운로드한 항목은 그대로 유지됩니다.</string>
-    <string name="accounts_channels_heading">이 계정의 채널</string>
-    <string name="accounts_other_heading">다른 계정</string>
-    <string name="accounts_add_another">다른 계정 추가</string>
-    <string name="accounts_remove">이 휴대폰에서 삭제</string>
-    <string name="accounts_remove_title">이 휴대전화에서 %1$s 계정을 삭제할까요?</string>
-    <string name="accounts_remove_text">이 계정을 여기서 다시 사용하려면 다시 로그인해야 합니다. Google 계정 자체는 바뀌지 않습니다.</string>
-    <string name="accounts_remove_confirm">삭제</string>
     <string name="accounts_choose_channel">채널 선택</string>
-    <string name="accounts_choose_channel_note">재생목록과 보관함은 선택한 채널에서 불러옵니다. 나중에 계정에서 변경할 수 있습니다.</string>
-    <string name="accounts_switching">전환 중…</string>
-    <string name="accounts_expired">이 계정은 로그아웃되었습니다. 사용하려면 다시 추가하세요.</string>
+    <string name="accounts_choose_channel_note">재생목록과 보관함은 선택한 채널에서 불러옵니다.</string>
     <string name="removed_song_from_queue">대기열에서 \"%s\" 삭제됨</string>
     <string name="downloading_tap_to_stop">다운로드 중… 탭하여 중지</string>
     <string name="stop_downloading_title">다운로드를 중지할까요?</string>
@@ -761,12 +750,8 @@
     <string name="signing_in">로그인 중…</string>
     <string name="accounts_add_account">계정 추가</string>
     <string name="accounts_sign_in_hint">재생목록과 보관함을 보려면 Google로 로그인하세요</string>
-    <string name="accounts_tap_to_manage">내 계정, 채널, 동기화</string>
     <string name="update_card_title">업데이트 있음</string>
     <string name="update_card_text">Blazify %1$s 다운로드 준비 완료</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="other">이 휴대폰에 계정 %1$d개 더 있음</item>
-    </plurals>
     <string name="mini_player_buttons">버튼</string>
     <string name="mini_player_buttons_desc">왼쪽부터 버튼 3개. 자리를 누른 다음 넣을 것을 고르세요. 이미 쓰는 버튼을 고르면 서로 자리가 바뀝니다.</string>
     <string name="mini_player_buttons_reset">초기화</string>
@@ -844,8 +829,6 @@
     <string name="whats_new_trending_desc">차트와 홈의 새 섹션에서 내가 사는 곳의 인기 음악을 보여 줘요.</string>
     <string name="whats_new_keeps_playing_title">다음 곡이 <annotation type="accent">내 기분에 딱 맞아요</annotation></string>
     <string name="whats_new_keeps_playing_desc">홈에서 튼 노래 뒤에는 같은 언어와 스타일의 노래가 이어지고, 목록이 끝나도 음악이 계속 재생돼요.</string>
-    <string name="whats_new_accounts_title">한 번의 탭으로 <annotation type="accent">계정 전환</annotation></string>
-    <string name="whats_new_accounts_desc">로그인한 Google 계정이 저장되어 계정 사이를 오갈 수 있어요.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">오른쪽으로 스와이프</annotation>해서 다음 곡으로 재생</string>
     <string name="whats_new_queue_swipe_desc">이제 대기열에 잠금이 없어요. 드래그해서 순서를 바꾸고, 왼쪽으로 스와이프해서 삭제하세요.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">노래 인식</annotation>이 음파로 듣고 있음을 보여 줘요</string>

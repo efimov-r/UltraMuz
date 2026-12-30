@@ -229,6 +229,10 @@ class App :
 
         YouTube.useLoginForBrowse = settings[UseLoginForBrowse] ?: true
 
+        // The sign-ins of every account once used here, from when the app switched between them.
+        // Looked for on every launch, as restoring a backup made back then brings them in again.
+        if (settings[SavedAccountsKey] != null) safeDataStoreEdit { it.remove(SavedAccountsKey) }
+
         val channel =
             NotificationChannel(
                 "updates",
@@ -415,6 +419,9 @@ class App :
                 settings.remove(AccountNameKey)
                 settings.remove(AccountEmailKey)
                 settings.remove(AccountChannelHandleKey)
+                // Kept, it would hold back the first full sync after signing in again for up to
+                // half an hour, and the library would look empty until then.
+                settings.remove(LastFullSyncKey)
             }
             if (!cleared) {
                 Timber.e("forgetAccount: Failed to clear DataStore preferences — proceeding with in-memory cleanup only")

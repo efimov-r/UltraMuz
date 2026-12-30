@@ -739,19 +739,8 @@
     <string name="queue_selection">Lagu yang dipilih</string>
     <string name="offline_mix">Tersimpan di ponsel ini</string>
     <string name="offline_mix_empty">Tidak ada koneksi, dan belum ada lagu yang tersimpan di ponsel ini. Unduh lagu untuk mendengarkan secara offline.</string>
-    <string name="accounts_and_channels">Akun dan saluran</string>
-    <string name="accounts_restart_note">Blazify dimulai ulang dengan akun yang Anda pilih, lalu playlist dan pustakanya dimuat. Unduhan Anda tetap ada.</string>
-    <string name="accounts_channels_heading">Saluran di akun ini</string>
-    <string name="accounts_other_heading">Akun lain</string>
-    <string name="accounts_add_another">Tambah akun lain</string>
-    <string name="accounts_remove">Hapus dari ponsel ini</string>
-    <string name="accounts_remove_title">Hapus %1$s dari ponsel ini?</string>
-    <string name="accounts_remove_text">Untuk memakai akun ini di sini lagi, kamu perlu masuk lagi. Tidak ada yang berubah pada akun Google-nya.</string>
-    <string name="accounts_remove_confirm">Hapus</string>
     <string name="accounts_choose_channel">Pilih saluran</string>
-    <string name="accounts_choose_channel_note">Playlist dan pustaka Anda berasal dari saluran yang Anda pilih. Anda bisa menggantinya nanti di akun Anda.</string>
-    <string name="accounts_switching">Beralih…</string>
-    <string name="accounts_expired">Akun itu sudah keluar. Tambahkan lagi untuk menggunakannya.</string>
+    <string name="accounts_choose_channel_note">Playlist dan pustaka Anda berasal dari saluran yang Anda pilih.</string>
     <string name="removed_song_from_queue">\"%s\" dihapus dari antrean</string>
     <string name="downloading_tap_to_stop">Mengunduh… ketuk untuk berhenti</string>
     <string name="stop_downloading_title">Hentikan unduhan?</string>
@@ -761,12 +750,8 @@
     <string name="signing_in">Masuk…</string>
     <string name="accounts_add_account">Tambahkan akun</string>
     <string name="accounts_sign_in_hint">Masuk dengan Google untuk playlist dan pustaka Anda</string>
-    <string name="accounts_tap_to_manage">Akun, saluran, dan sinkronisasi Anda</string>
     <string name="update_card_title">Pembaruan tersedia</string>
     <string name="update_card_text">Blazify %1$s siap diunduh</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="other">%1$d akun lagi di ponsel ini</item>
-    </plurals>
     <string name="mini_player_buttons">Tombol</string>
     <string name="mini_player_buttons_desc">Tiga tombol, dari kiri ke kanan. Ketuk satu tempat, lalu pilih isinya; jika memilih tombol yang sudah dipakai, keduanya bertukar.</string>
     <string name="mini_player_buttons_reset">Atur ulang</string>
@@ -844,8 +829,6 @@
     <string name="whats_new_trending_desc">Tangga lagu dan bagian baru di Beranda menampilkan apa yang populer di tempat Anda.</string>
     <string name="whats_new_keeps_playing_title">Lagu berikutnya <annotation type="accent">sesuai suasana hati Anda</annotation></string>
     <string name="whats_new_keeps_playing_desc">Lagu dari Beranda diikuti lagu lain dengan bahasa dan gaya yang sama, dan musik terus berputar saat daftar selesai.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Ganti akun</annotation> dengan sekali ketuk</string>
-    <string name="whats_new_accounts_desc">Akun Google yang Anda gunakan untuk masuk tetap tersimpan, jadi Anda bisa berpindah di antaranya.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Geser ke kanan</annotation> untuk memutar lagu berikutnya</string>
     <string name="whats_new_queue_swipe_desc">Antrean tidak lagi dikunci: seret untuk mengurutkan, geser ke kiri untuk menghapus.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Pengenal lagu</annotation> mendengarkan dengan gelombang suara</string>

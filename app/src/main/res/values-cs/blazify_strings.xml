@@ -760,31 +760,13 @@
     <string name="queue_selection">Vybrané skladby</string>
     <string name="offline_mix">Uloženo v tomto telefonu</string>
     <string name="offline_mix_empty">Žádné připojení a v tomto telefonu zatím nejsou uložené žádné skladby. Stáhněte si skladby k poslechu offline.</string>
-    <string name="accounts_and_channels">Účty a kanály</string>
-    <string name="accounts_restart_note">Blazify se restartuje se zvoleným účtem a načte se jeho playlisty a knihovna. Vaše stažené skladby zůstanou.</string>
-    <string name="accounts_channels_heading">Kanály v tomto účtu</string>
-    <string name="accounts_other_heading">Další účty</string>
-    <string name="accounts_add_another">Přidat další účet</string>
-    <string name="accounts_remove">Odebrat z tohoto telefonu</string>
-    <string name="accounts_remove_title">Odebrat %1$s z tohoto telefonu?</string>
-    <string name="accounts_remove_text">Chcete-li tento účet zde znovu použít, budete se do něj muset znovu přihlásit. Na samotném účtu Google se nic nezmění.</string>
-    <string name="accounts_remove_confirm">Odebrat</string>
     <string name="accounts_choose_channel">Vyberte kanál</string>
-    <string name="accounts_choose_channel_note">Vaše playlisty a knihovna pocházejí z kanálu, který vyberete. Později to můžete změnit ve svém účtu.</string>
+    <string name="accounts_choose_channel_note">Vaše playlisty a knihovna pocházejí z kanálu, který vyberete.</string>
     <string name="signing_in">Přihlašování…</string>
     <string name="accounts_add_account">Přidat účet</string>
     <string name="accounts_sign_in_hint">Přihlaste se přes Google a získejte své playlisty a knihovnu</string>
-    <string name="accounts_tap_to_manage">Váš účet, kanály a synchronizace</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d další účet</item>
-        <item quantity="few">%1$d další účty</item>
-        <item quantity="many">%1$d dalšího účtu</item>
-        <item quantity="other">%1$d dalších účtů</item>
-    </plurals>
     <string name="update_card_title">K dispozici je aktualizace</string>
     <string name="update_card_text">Blazify %1$s je připraveno ke stažení</string>
-    <string name="accounts_switching">Přepínání…</string>
-    <string name="accounts_expired">Tento účet je odhlášený. Pro použití ho znovu přidejte.</string>
     <string name="mini_player_buttons">Tlačítka</string>
     <string name="mini_player_buttons_desc">Tři tlačítka zleva doprava. Klepněte na místo a pak na to, co tam patří; klepnete-li na již použité, obě si místo vymění.</string>
     <string name="mini_player_buttons_reset">Obnovit</string>
@@ -862,8 +844,6 @@
     <string name="whats_new_trending_desc">Žebříčky a nová řada na Domů ukazují, co je populární tam, kde žijete.</string>
     <string name="whats_new_keeps_playing_title">Další skladby <annotation type="accent">ladí s vaší náladou</annotation></string>
     <string name="whats_new_keeps_playing_desc">Po skladbě z Domů následují další ve stejném jazyce a stylu a hudba hraje dál, i když seznam skončí.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Přepínejte účty</annotation> jedním klepnutím</string>
-    <string name="whats_new_accounts_desc">Účty Google, do kterých se přihlásíte, zůstanou uložené, takže mezi nimi můžete přepínat.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Přejetím doprava</annotation> pustíte skladbu jako další</string>
     <string name="whats_new_queue_swipe_desc">Fronta nemá zámek: přetažením změníte pořadí, přejetím doleva odeberete.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Rozpoznávání skladeb</annotation> poslouchá se zvukovou vlnou</string>

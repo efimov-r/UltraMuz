@@ -740,25 +740,13 @@
     <string name="queue_selection">Seçilmiş mahnılar</string>
     <string name="offline_mix">Bu telefonda saxlananlar</string>
     <string name="offline_mix_empty">Bağlantı yoxdur və bu telefonda hələ saxlanmış mahnı yoxdur. Oflayn dinləmək üçün mahnıları yükləyin.</string>
-    <string name="accounts_and_channels">Hesablar və kanallar</string>
-    <string name="accounts_restart_note">Blazify seçdiyiniz hesabla yenidən başlayır və onun pleylistləri və kitabxanası gəlir. Yükləmələriniz qalır.</string>
-    <string name="accounts_channels_heading">Bu hesabdakı kanallar</string>
-    <string name="accounts_other_heading">Digər hesablar</string>
-    <string name="accounts_add_another">Başqa hesab əlavə et</string>
-    <string name="accounts_remove">Bu telefondan sil</string>
-    <string name="accounts_remove_title">%1$s bu telefondan silinsin?</string>
-    <string name="accounts_remove_text">Bu hesabdan burada yenidən istifadə etmək üçün ona yenidən daxil olmalı olacaqsınız. Google hesabının özündə heç nə dəyişmir.</string>
-    <string name="accounts_remove_confirm">Sil</string>
     <string name="accounts_choose_channel">Kanal seçin</string>
-    <string name="accounts_choose_channel_note">Pleylistləriniz və kitabxananız seçdiyiniz kanaldan gəlir. Bunu sonra hesabınızda dəyişə bilərsiniz.</string>
+    <string name="accounts_choose_channel_note">Pleylistləriniz və kitabxananız seçdiyiniz kanaldan gəlir.</string>
     <string name="signing_in">Daxil olunur…</string>
     <string name="accounts_add_account">Hesab əlavə et</string>
     <string name="accounts_sign_in_hint">Pleylistləriniz və kitabxananız üçün Google ilə daxil olun</string>
-    <string name="accounts_tap_to_manage">Hesabınız, kanallar və sinxronizasiya</string>
     <string name="update_card_title">Yeniləmə mövcuddur</string>
     <string name="update_card_text">Blazify %1$s yükləməyə hazırdır</string>
-    <string name="accounts_switching">Keçid edilir…</string>
-    <string name="accounts_expired">Bu hesabdan çıxış edilib. İstifadə etmək üçün onu yenidən əlavə edin.</string>
     <string name="mini_player_buttons">Düymələr</string>
     <string name="mini_player_buttons_desc">Soldan sağa üç düymə. Bir yerə, sonra ora qoyulacaq düyməyə toxunun; artıq istifadədə olana toxunsanız, ikisi yer dəyişir.</string>
     <string name="mini_player_buttons_reset">Sıfırla</string>
@@ -836,8 +824,6 @@
     <string name="whats_new_trending_desc">Çartlar və Ana səhifədəki yeni rəf yaşadığınız yerdə nəyin populyar olduğunu göstərir.</string>
     <string name="whats_new_keeps_playing_title">Növbəti mahnılar <annotation type="accent">əhvalınıza uyğundur</annotation></string>
     <string name="whats_new_keeps_playing_desc">Ana səhifədən seçilən mahnının ardınca eyni dildə və üslubda başqaları gəlir, siyahı bitəndə musiqi oxunmağa davam edir.</string>
-    <string name="whats_new_accounts_title">Bir toxunuşla <annotation type="accent">hesab dəyişin</annotation></string>
-    <string name="whats_new_accounts_desc">Daxil olduğunuz Google hesabları saxlanılır, beləliklə onlar arasında keçid edə bilərsiniz.</string>
     <string name="whats_new_queue_swipe_title">Mahnını növbəti oxutmaq üçün <annotation type="accent">sağa sürüşdürün</annotation></string>
     <string name="whats_new_queue_swipe_desc">Növbədə kilid yoxdur: sıranı dəyişmək üçün sürükləyin, silmək üçün sola sürüşdürün.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Mahnı tanıma</annotation> səs dalğası ilə dinləyir</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d qovluq</item>
         <item quantity="other">%1$d qovluq</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Daha %1$d hesab</item>
-        <item quantity="other">Daha %1$d hesab</item>
     </plurals>
     <string name="report_problem_what">Nə problem var?</string>
     <string name="report_kind_no_sound">Səs yoxdur</string>

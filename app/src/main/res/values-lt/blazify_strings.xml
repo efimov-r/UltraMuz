@@ -748,25 +748,13 @@
     <string name="queue_selection">Pasirinktos dainos</string>
     <string name="offline_mix">Išsaugota šiame telefone</string>
     <string name="offline_mix_empty">Nėra ryšio, o šiame telefone dar nėra išsaugotų dainų. Atsisiųskite dainas, kad galėtumėte klausytis neprisijungę.</string>
-    <string name="accounts_and_channels">Paskyros ir kanalai</string>
-    <string name="accounts_restart_note">Blazify pasileis iš naujo su pasirinkta paskyra ir įkels jos grojaraščius bei biblioteką. Jūsų atsisiuntimai liks.</string>
-    <string name="accounts_channels_heading">Šios paskyros kanalai</string>
-    <string name="accounts_other_heading">Kitos paskyros</string>
-    <string name="accounts_add_another">Pridėti kitą paskyrą</string>
-    <string name="accounts_remove">Pašalinti iš šio telefono</string>
-    <string name="accounts_remove_title">Pašalinti %1$s iš šio telefono?</string>
-    <string name="accounts_remove_text">Norėdami vėl naudoti šią paskyrą čia, turėsite į ją prisijungti iš naujo. Pačioje Google paskyroje niekas nepasikeis.</string>
-    <string name="accounts_remove_confirm">Pašalinti</string>
     <string name="accounts_choose_channel">Pasirinkite kanalą</string>
-    <string name="accounts_choose_channel_note">Jūsų grojaraščiai ir biblioteka gaunami iš pasirinkto kanalo. Vėliau tai galėsite pakeisti paskyroje.</string>
+    <string name="accounts_choose_channel_note">Jūsų grojaraščiai ir biblioteka gaunami iš pasirinkto kanalo.</string>
     <string name="signing_in">Prisijungiama…</string>
     <string name="accounts_add_account">Pridėti paskyrą</string>
     <string name="accounts_sign_in_hint">Prisijunkite su Google, kad matytumėte savo grojaraščius ir biblioteką</string>
-    <string name="accounts_tap_to_manage">Jūsų paskyra, kanalai ir sinchronizavimas</string>
     <string name="update_card_title">Galimas atnaujinimas</string>
     <string name="update_card_text">Blazify %1$s paruošta atsisiųsti</string>
-    <string name="accounts_switching">Perjungiama…</string>
-    <string name="accounts_expired">Ši paskyra atjungta. Pridėkite ją iš naujo, kad galėtumėte naudoti.</string>
     <string name="mini_player_buttons">Mygtukai</string>
     <string name="mini_player_buttons_desc">Trys mygtukai iš kairės į dešinę. Palieskite vietą, tada tai, kas ten bus; palietus jau naudojamą, abu sukeičiami vietomis.</string>
     <string name="mini_player_buttons_reset">Atstatyti</string>
@@ -844,8 +832,6 @@
     <string name="whats_new_trending_desc">Topai ir nauja lentyna pradžios ekrane rodo, kas populiaru jūsų šalyje.</string>
     <string name="whats_new_keeps_playing_title">Kitos dainos <annotation type="accent">atitinka jūsų nuotaiką</annotation></string>
     <string name="whats_new_keeps_playing_desc">Po dainos iš pradžios ekrano groja daugiau tos pačios kalbos ir stiliaus dainų, o sąrašui pasibaigus muzika groja toliau.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Perjunkite paskyras</annotation> vienu palietimu</string>
-    <string name="whats_new_accounts_desc">Google paskyros, į kurias prisijungiate, išsaugomos, todėl galite tarp jų pereiti.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Braukite į dešinę</annotation>, kad daina grotų kita</string>
     <string name="whats_new_queue_swipe_desc">Eilė neturi užrakto: vilkite, kad pakeistumėte tvarką, braukite į kairę, kad pašalintumėte.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Dainų atpažinimas</annotation> klausosi su garso banga</string>
@@ -922,12 +908,6 @@
         <item quantity="few">%1$d aplankai</item>
         <item quantity="many">%1$d aplanko</item>
         <item quantity="other">%1$d aplankų</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Dar %1$d paskyra</item>
-        <item quantity="few">Dar %1$d paskyros</item>
-        <item quantity="many">Dar %1$d paskyros</item>
-        <item quantity="other">Dar %1$d paskyrų</item>
     </plurals>
     <string name="report_problem_what">Kas negerai?</string>
     <string name="report_kind_no_sound">Nėra garso</string>

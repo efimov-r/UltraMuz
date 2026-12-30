@@ -23,8 +23,8 @@ import kotlin.math.abs
 import kotlin.math.sin
 
 /*
- * What fills the demos so they look like the real screens: sample songs, text, album covers,
- * the playing indicator and account pictures.
+ * What fills the demos so they look like the real screens: sample songs, text, album covers
+ * and the playing indicator.
  */
 
 internal class SampleSong(
@@ -143,20 +143,4 @@ internal fun DrawScope.playingBars(
         val h = 4f + 8f * abs(sin(t * 2f * PI.toFloat() * 6f + k * 1.3f))
         pill(colors.accent.fade(alpha), x + k * 4.5f, y + 12f - h, 2.8f, h, u, radius = 1.4f)
     }
-}
-
-/** A round account picture with the first letter of the name. */
-internal fun DrawScope.avatar(
-    measurer: TextMeasurer,
-    letter: String,
-    cx: Float,
-    cy: Float,
-    radius: Float,
-    background: Color,
-    foreground: Color,
-    u: Float,
-) {
-    if (radius <= 0f) return
-    drawCircle(background, radius * u, Offset(cx * u, cy * u))
-    centredText(measurer, letter, cx, cy, radius * 0.95f, foreground, u)
 }

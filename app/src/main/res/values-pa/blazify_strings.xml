@@ -732,25 +732,13 @@
     <string name="queue_selection">ਚੁਣੇ ਹੋਏ ਗੀਤ</string>
     <string name="offline_mix">ਇਸ ਫ਼ੋਨ ’ਤੇ ਸਾਂਭੇ</string>
     <string name="offline_mix_empty">ਕੋਈ ਕਨੈਕਸ਼ਨ ਨਹੀਂ, ਅਤੇ ਇਸ ਫ਼ੋਨ ’ਤੇ ਹਾਲੇ ਕੋਈ ਗੀਤ ਸਾਂਭਿਆ ਨਹੀਂ। ਆਫ਼ਲਾਈਨ ਸੁਣਨ ਲਈ ਗੀਤ ਡਾਊਨਲੋਡ ਕਰੋ।</string>
-    <string name="accounts_and_channels">ਖਾਤੇ ਅਤੇ ਚੈਨਲ</string>
-    <string name="accounts_restart_note">Blazify ਤੁਹਾਡੇ ਚੁਣੇ ਖਾਤੇ ’ਤੇ ਮੁੜ-ਚਾਲੂ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਉਸ ਦੀਆਂ ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਆ ਜਾਂਦੀਆਂ ਹਨ। ਤੁਹਾਡੇ ਡਾਊਨਲੋਡ ਬਣੇ ਰਹਿੰਦੇ ਹਨ।</string>
-    <string name="accounts_channels_heading">ਇਸ ਖਾਤੇ ਦੇ ਚੈਨਲ</string>
-    <string name="accounts_other_heading">ਹੋਰ ਖਾਤੇ</string>
-    <string name="accounts_add_another">ਇੱਕ ਹੋਰ ਖਾਤਾ ਜੋੜੋ</string>
-    <string name="accounts_remove">ਇਸ ਫ਼ੋਨ ਤੋਂ ਹਟਾਓ</string>
-    <string name="accounts_remove_title">ਕੀ %1$s ਨੂੰ ਇਸ ਫ਼ੋਨ ਤੋਂ ਹਟਾਈਏ?</string>
-    <string name="accounts_remove_text">ਇਸ ਖਾਤੇ ਨੂੰ ਇੱਥੇ ਦੁਬਾਰਾ ਵਰਤਣ ਲਈ, ਤੁਹਾਨੂੰ ਇਸ ਵਿੱਚ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰਨਾ ਪਵੇਗਾ। Google ਖਾਤੇ ਵਿੱਚ ਕੁਝ ਨਹੀਂ ਬਦਲਦਾ।</string>
-    <string name="accounts_remove_confirm">ਹਟਾਓ</string>
     <string name="accounts_choose_channel">ਚੈਨਲ ਚੁਣੋ</string>
-    <string name="accounts_choose_channel_note">ਤੁਹਾਡੀਆਂ ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਤੁਹਾਡੇ ਚੁਣੇ ਚੈਨਲ ਤੋਂ ਆਉਂਦੀਆਂ ਹਨ। ਤੁਸੀਂ ਇਸ ਨੂੰ ਬਾਅਦ ਵਿੱਚ ਆਪਣੇ ਖਾਤੇ ਵਿੱਚ ਬਦਲ ਸਕਦੇ ਹੋ।</string>
+    <string name="accounts_choose_channel_note">ਤੁਹਾਡੀਆਂ ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਤੁਹਾਡੇ ਚੁਣੇ ਚੈਨਲ ਤੋਂ ਆਉਂਦੀਆਂ ਹਨ।</string>
     <string name="signing_in">ਸਾਈਨ ਇਨ ਹੋ ਰਿਹਾ ਹੈ…</string>
     <string name="accounts_add_account">ਖਾਤਾ ਜੋੜੋ</string>
     <string name="accounts_sign_in_hint">ਆਪਣੀਆਂ ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਲਈ Google ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ</string>
-    <string name="accounts_tap_to_manage">ਤੁਹਾਡਾ ਖਾਤਾ, ਚੈਨਲ ਅਤੇ ਸਿੰਕ</string>
     <string name="update_card_title">ਅੱਪਡੇਟ ਉਪਲਬਧ ਹੈ</string>
     <string name="update_card_text">Blazify %1$s ਡਾਊਨਲੋਡ ਲਈ ਤਿਆਰ ਹੈ</string>
-    <string name="accounts_switching">ਬਦਲਿਆ ਜਾ ਰਿਹਾ ਹੈ…</string>
-    <string name="accounts_expired">ਉਹ ਖਾਤਾ ਸਾਈਨ ਆਊਟ ਹੈ। ਵਰਤਣ ਲਈ ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਜੋੜੋ।</string>
     <string name="mini_player_buttons">ਬਟਨ</string>
     <string name="mini_player_buttons_desc">ਤਿੰਨ ਬਟਨ, ਖੱਬੇ ਤੋਂ ਸੱਜੇ। ਕੋਈ ਥਾਂ ਟੈਪ ਕਰੋ, ਫਿਰ ਉੱਥੇ ਕੀ ਆਵੇ; ਪਹਿਲਾਂ ਤੋਂ ਵਰਤੋਂ ਵਿੱਚ ਵਾਲੇ ’ਤੇ ਟੈਪ ਕਰੋ ਤਾਂ ਦੋਵੇਂ ਥਾਂ ਬਦਲ ਲੈਂਦੇ ਹਨ।</string>
     <string name="mini_player_buttons_reset">ਰੀਸੈੱਟ</string>
@@ -830,8 +818,6 @@
     <string name="whats_new_trending_desc">ਚਾਰਟ ਅਤੇ ਘਰ ’ਤੇ ਇੱਕ ਨਵੀਂ ਕਤਾਰ ਦਿਖਾਉਂਦੇ ਹਨ ਕਿ ਤੁਹਾਡੇ ਇਲਾਕੇ ਵਿੱਚ ਕੀ ਪ੍ਰਸਿੱਧ ਹੈ।</string>
     <string name="whats_new_keeps_playing_title">ਅਗਲਾ ਗੀਤ <annotation type="accent">ਤੁਹਾਡੇ ਮੂਡ ਨਾਲ ਮਿਲਦਾ ਹੈ</annotation></string>
     <string name="whats_new_keeps_playing_desc">ਘਰ ਤੋਂ ਚਲਾਏ ਗੀਤ ਤੋਂ ਬਾਅਦ ਉਸੇ ਭਾਸ਼ਾ ਅਤੇ ਸ਼ੈਲੀ ਦੇ ਹੋਰ ਗੀਤ ਆਉਂਦੇ ਹਨ, ਅਤੇ ਸੂਚੀ ਖ਼ਤਮ ਹੋਣ ’ਤੇ ਵੀ ਸੰਗੀਤ ਚੱਲਦਾ ਰਹਿੰਦਾ ਹੈ।</string>
-    <string name="whats_new_accounts_title">ਇੱਕ ਟੈਪ ਨਾਲ <annotation type="accent">ਖਾਤੇ ਬਦਲੋ</annotation></string>
-    <string name="whats_new_accounts_desc">ਤੁਹਾਡੇ ਸਾਈਨ ਇਨ ਕੀਤੇ Google ਖਾਤੇ ਰੱਖੇ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਉਹਨਾਂ ਵਿਚਕਾਰ ਜਾ ਸਕੋ।</string>
     <string name="whats_new_queue_swipe_title">ਗੀਤ ਅਗਲਾ ਚਲਾਉਣ ਲਈ <annotation type="accent">ਸੱਜੇ ਸਵਾਈਪ ਕਰੋ</annotation></string>
     <string name="whats_new_queue_swipe_desc">ਕਤਾਰ ’ਤੇ ਕੋਈ ਲੌਕ ਨਹੀਂ: ਕ੍ਰਮ ਬਦਲਣ ਲਈ ਖਿੱਚੋ, ਹਟਾਉਣ ਲਈ ਖੱਬੇ ਸਵਾਈਪ ਕਰੋ।</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">ਗੀਤ ਪਛਾਣ</annotation> ਧੁਨੀ ਲਹਿਰ ਨਾਲ ਸੁਣਦੀ ਹੈ</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d ਫੋਲਡਰ</item>
         <item quantity="other">%1$d ਫੋਲਡਰ</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d ਹੋਰ ਖਾਤਾ</item>
-        <item quantity="other">%1$d ਹੋਰ ਖਾਤੇ</item>
     </plurals>
     <string name="report_problem_what">ਕੀ ਗੜਬੜ ਹੈ?</string>
     <string name="report_kind_no_sound">ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ</string>

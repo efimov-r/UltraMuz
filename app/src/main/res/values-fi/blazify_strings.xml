@@ -732,25 +732,13 @@
     <string name="queue_selection">Valitut kappaleet</string>
     <string name="offline_mix">Tallennettu tähän puhelimeen</string>
     <string name="offline_mix_empty">Ei yhteyttä, eikä tähän puhelimeen ole vielä tallennettu kappaleita. Lataa kappaleita kuunnellaksesi offline-tilassa.</string>
-    <string name="accounts_and_channels">Tilit ja kanavat</string>
-    <string name="accounts_restart_note">Blazify käynnistyy uudelleen valitsemallasi tilillä, ja sen soittolistat ja kirjasto tuodaan. Latauksesi säilyvät.</string>
-    <string name="accounts_channels_heading">Tämän tilin kanavat</string>
-    <string name="accounts_other_heading">Muut tilit</string>
-    <string name="accounts_add_another">Lisää toinen tili</string>
-    <string name="accounts_remove">Poista tästä puhelimesta</string>
-    <string name="accounts_remove_title">Poistetaanko %1$s tästä puhelimesta?</string>
-    <string name="accounts_remove_text">Jotta voit käyttää tätä tiliä täällä uudelleen, sinun on kirjauduttava siihen uudelleen. Itse Google-tiliin ei tehdä muutoksia.</string>
-    <string name="accounts_remove_confirm">Poista</string>
     <string name="accounts_choose_channel">Valitse kanava</string>
-    <string name="accounts_choose_channel_note">Soittolistasi ja kirjastosi tulevat valitsemaltasi kanavalta. Voit vaihtaa sen myöhemmin tililläsi.</string>
+    <string name="accounts_choose_channel_note">Soittolistasi ja kirjastosi tulevat valitsemaltasi kanavalta.</string>
     <string name="signing_in">Kirjaudutaan sisään…</string>
     <string name="accounts_add_account">Lisää tili</string>
     <string name="accounts_sign_in_hint">Kirjaudu Googlella saadaksesi soittolistasi ja kirjastosi</string>
-    <string name="accounts_tap_to_manage">Tilisi, kanavat ja synkronointi</string>
     <string name="update_card_title">Päivitys saatavilla</string>
     <string name="update_card_text">Blazify %1$s on valmis ladattavaksi</string>
-    <string name="accounts_switching">Vaihdetaan…</string>
-    <string name="accounts_expired">Tili on kirjautunut ulos. Lisää se uudelleen käyttääksesi sitä.</string>
     <string name="mini_player_buttons">Painikkeet</string>
     <string name="mini_player_buttons_desc">Kolme painiketta vasemmalta oikealle. Napauta paikkaa ja sitten sitä, mitä siihen tulee; jos napautat jo käytössä olevaa, ne vaihtavat paikkaa.</string>
     <string name="mini_player_buttons_reset">Nollaa</string>
@@ -830,8 +818,6 @@
     <string name="whats_new_trending_desc">Listat ja uusi hylly etusivulla näyttävät, mikä on suosittua siellä, missä asut.</string>
     <string name="whats_new_keeps_playing_title">Seuraavaksi soiva <annotation type="accent">sopii tunnelmaasi</annotation></string>
     <string name="whats_new_keeps_playing_desc">Etusivulta valittua kappaletta seuraa lisää samaa kieltä ja tyyliä, ja musiikki jatkuu, kun lista loppuu.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Vaihda tiliä</annotation> yhdellä napautuksella</string>
-    <string name="whats_new_accounts_desc">Google-tilit, joille kirjaudut, säilytetään, joten voit siirtyä niiden välillä.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Pyyhkäise oikealle</annotation> toistaaksesi kappaleen seuraavaksi</string>
     <string name="whats_new_queue_swipe_desc">Jonossa ei ole lukkoa: järjestä vetämällä, poista pyyhkäisemällä vasemmalle.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Kappaleiden tunnistus</annotation> kuuntelee ääniaallon kanssa</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d kansio</item>
         <item quantity="other">%1$d kansiota</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d muu tili</item>
-        <item quantity="other">%1$d muuta tiliä</item>
     </plurals>
     <string name="report_problem_what">Mikä on vialla?</string>
     <string name="report_kind_no_sound">Ei ääntä</string>

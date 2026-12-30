@@ -749,19 +749,8 @@
     <string name="queue_selection">Titres sélectionnés</string>
     <string name="offline_mix">Enregistrés sur ce téléphone</string>
     <string name="offline_mix_empty">Pas de connexion, et aucun titre enregistré sur ce téléphone pour l\'instant. Téléchargez des titres pour écouter hors ligne.</string>
-    <string name="accounts_and_channels">Comptes et chaînes</string>
-    <string name="accounts_restart_note">Blazify redémarre sur celui que vous choisissez, et ses playlists et sa bibliothèque sont chargées. Vos téléchargements sont conservés.</string>
-    <string name="accounts_channels_heading">Chaînes de ce compte</string>
-    <string name="accounts_other_heading">Autres comptes</string>
-    <string name="accounts_add_another">Ajouter un autre compte</string>
-    <string name="accounts_remove">Retirer de ce téléphone</string>
-    <string name="accounts_remove_title">Retirer %1$s de ce téléphone ?</string>
-    <string name="accounts_remove_text">Pour réutiliser ce compte ici, vous devrez vous reconnecter. Rien ne change sur le compte Google lui-même.</string>
-    <string name="accounts_remove_confirm">Retirer</string>
     <string name="accounts_choose_channel">Choisir une chaîne</string>
-    <string name="accounts_choose_channel_note">Vos playlists et votre bibliothèque viennent de la chaîne choisie. Vous pourrez la changer plus tard dans votre compte.</string>
-    <string name="accounts_switching">Changement…</string>
-    <string name="accounts_expired">Ce compte est déconnecté. Ajoutez-le de nouveau pour l\'utiliser.</string>
+    <string name="accounts_choose_channel_note">Vos playlists et votre bibliothèque viennent de la chaîne choisie.</string>
     <string name="removed_song_from_queue">« %s » retiré de la file d\'attente</string>
     <string name="downloading_tap_to_stop">Téléchargement… touchez pour arrêter</string>
     <string name="stop_downloading_title">Arrêter le téléchargement ?</string>
@@ -771,14 +760,8 @@
     <string name="signing_in">Connexion…</string>
     <string name="accounts_add_account">Ajouter un compte</string>
     <string name="accounts_sign_in_hint">Connectez-vous avec Google pour vos playlists et votre bibliothèque</string>
-    <string name="accounts_tap_to_manage">Votre compte, vos chaînes et la synchronisation</string>
     <string name="update_card_title">Mise à jour disponible</string>
     <string name="update_card_text">Blazify %1$s est prêt à être téléchargé</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d compte supplémentaire</item>
-        <item quantity="many">%1$d comptes supplémentaires</item>
-        <item quantity="other">%1$d comptes supplémentaires</item>
-    </plurals>
     <string name="mini_player_buttons">Boutons</string>
     <string name="mini_player_buttons_desc">Trois boutons, de gauche à droite. Touchez un emplacement, puis ce qui doit y aller ; si vous choisissez un bouton déjà utilisé, les deux s’échangent.</string>
     <string name="mini_player_buttons_reset">Réinitialiser</string>
@@ -846,8 +829,6 @@
     <string name="whats_new_trending_desc">Les classements et une nouvelle section sur la page d\'accueil vous indiquent les contenus les plus populaires dans votre région.</string>
     <string name="whats_new_keeps_playing_title">La suite <annotation type="accent">s\'accorde à votre humeur</annotation></string>
     <string name="whats_new_keeps_playing_desc">Un titre lancé depuis l\'Accueil est suivi d\'autres dans sa langue et son style, et la musique continue quand une liste se termine.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Changez de compte</annotation> en un geste</string>
-    <string name="whats_new_accounts_desc">Les comptes Google auxquels vous vous connectez sont conservés, pour passer de l\'un à l\'autre.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Balayez vers la droite</annotation> pour lire un titre ensuite</string>
     <string name="whats_new_queue_swipe_desc">La file d\'attente n\'a plus de verrou : faites glisser pour réorganiser, balayez vers la gauche pour retirer.</string>
     <string name="whats_new_recognition_wave_title">La <annotation type="accent">reconnaissance musicale</annotation> écoute avec une onde sonore</string>

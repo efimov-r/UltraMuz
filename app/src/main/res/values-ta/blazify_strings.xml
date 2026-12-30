@@ -736,25 +736,13 @@
     <string name="queue_selection">தேர்ந்தெடுத்த பாடல்கள்</string>
     <string name="offline_mix">இந்த ஃபோனில் சேமித்தவை</string>
     <string name="offline_mix_empty">இணைப்பு இல்லை, இந்த ஃபோனில் இன்னும் பாடல்கள் சேமிக்கப்படவில்லை. ஆஃப்லைனில் கேட்கப் பாடல்களைப் பதிவிறக்கவும்.</string>
-    <string name="accounts_and_channels">கணக்குகள் மற்றும் சேனல்கள்</string>
-    <string name="accounts_restart_note">நீங்கள் தேர்வுசெய்யும் கணக்கில் Blazify மறுதொடக்கம் ஆகும், அதன் பிளேலிஸ்ட்களும் நூலகமும் வந்துசேரும். உங்கள் பதிவிறக்கங்கள் அப்படியே இருக்கும்.</string>
-    <string name="accounts_channels_heading">இந்தக் கணக்கிலுள்ள சேனல்கள்</string>
-    <string name="accounts_other_heading">பிற கணக்குகள்</string>
-    <string name="accounts_add_another">மற்றொரு கணக்கைச் சேர்</string>
-    <string name="accounts_remove">இந்த ஃபோனிலிருந்து அகற்று</string>
-    <string name="accounts_remove_title">இந்த ஃபோனிலிருந்து %1$s ஐ அகற்றவா?</string>
-    <string name="accounts_remove_text">இந்தக் கணக்கை இங்கே மீண்டும் பயன்படுத்த, நீங்கள் மீண்டும் உள்நுழைய வேண்டும். Google கணக்கில் எதுவும் மாறாது.</string>
-    <string name="accounts_remove_confirm">அகற்று</string>
     <string name="accounts_choose_channel">சேனலைத் தேர்வுசெய்</string>
-    <string name="accounts_choose_channel_note">நீங்கள் தேர்வுசெய்யும் சேனலிலிருந்து உங்கள் பிளேலிஸ்ட்களும் நூலகமும் வரும். பின்னர் உங்கள் கணக்கில் இதை மாற்றலாம்.</string>
+    <string name="accounts_choose_channel_note">நீங்கள் தேர்வுசெய்யும் சேனலிலிருந்து உங்கள் பிளேலிஸ்ட்களும் நூலகமும் வரும்.</string>
     <string name="signing_in">உள்நுழைகிறது…</string>
     <string name="accounts_add_account">கணக்கைச் சேர்</string>
     <string name="accounts_sign_in_hint">உங்கள் பிளேலிஸ்ட்கள் மற்றும் நூலகத்துக்கு Google மூலம் உள்நுழையவும்</string>
-    <string name="accounts_tap_to_manage">உங்கள் கணக்கு, சேனல்கள் மற்றும் ஒத்திசைவு</string>
     <string name="update_card_title">புதுப்பிப்பு கிடைக்கிறது</string>
     <string name="update_card_text">Blazify %1$s பதிவிறக்கத் தயார்</string>
-    <string name="accounts_switching">மாறுகிறது…</string>
-    <string name="accounts_expired">அந்தக் கணக்கு வெளியேறியுள்ளது. அதைப் பயன்படுத்த மீண்டும் சேர்க்கவும்.</string>
     <string name="mini_player_buttons">பட்டன்கள்</string>
     <string name="mini_player_buttons_desc">இடமிருந்து வலமாக மூன்று பட்டன்கள். ஒரு இடத்தைத் தட்டி, அங்கே எது வர வேண்டும் எனத் தேர்வுசெய்யவும்; ஏற்கனவே பயன்பாட்டில் உள்ள ஒன்றைத் தட்டினால் இரண்டும் இடம் மாறும்.</string>
     <string name="mini_player_buttons_reset">மீட்டமை</string>
@@ -832,8 +820,6 @@
     <string name="whats_new_trending_desc">பட்டியல்களும் முகப்பில் ஒரு புதிய பகுதியும் நீங்கள் வசிக்கும் இடத்தில் பிரபலமானவற்றைக் காட்டும்.</string>
     <string name="whats_new_keeps_playing_title">அடுத்து வருபவை <annotation type="accent">உங்கள் மனநிலைக்குப் பொருந்தும்</annotation></string>
     <string name="whats_new_keeps_playing_desc">முகப்பிலிருந்து ஒரு பாடலுக்குப் பிறகு அதே மொழியிலும் பாணியிலும் மேலும் பாடல்கள் வரும், பட்டியல் முடிந்தாலும் இசை தொடர்ந்து ஒலிக்கும்.</string>
-    <string name="whats_new_accounts_title">ஒரே தட்டலில் <annotation type="accent">கணக்குகளை மாற்றுங்கள்</annotation></string>
-    <string name="whats_new_accounts_desc">நீங்கள் உள்நுழையும் Google கணக்குகள் வைக்கப்படும், எனவே அவற்றுக்கிடையே மாறலாம்.</string>
     <string name="whats_new_queue_swipe_title">ஒரு பாடலை அடுத்து இயக்க <annotation type="accent">வலப்பக்கம் ஸ்வைப் செய்யுங்கள்</annotation></string>
     <string name="whats_new_queue_swipe_desc">வரிசைக்குப் பூட்டு இல்லை: மறுவரிசைப்படுத்த இழுக்கவும், அகற்ற இடப்பக்கம் ஸ்வைப் செய்யவும்.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">பாடல் அடையாளம் காணல்</annotation> ஒலி அலையுடன் கேட்கும்</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d கோப்புறை</item>
         <item quantity="other">%1$d கோப்புறைகள்</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">மேலும் %1$d கணக்கு</item>
-        <item quantity="other">மேலும் %1$d கணக்குகள்</item>
     </plurals>
     <string name="report_problem_what">என்ன சிக்கல்?</string>
     <string name="report_kind_no_sound">ஒலி வரவில்லை</string>

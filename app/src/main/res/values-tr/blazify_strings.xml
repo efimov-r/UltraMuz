@@ -744,19 +744,8 @@
     <string name="queue_selection">Seçilen şarkılar</string>
     <string name="offline_mix">Bu telefonda kayıtlı</string>
     <string name="offline_mix_empty">Bağlantı yok ve bu telefonda henüz kayıtlı şarkı yok. Çevrimdışı dinlemek için şarkı indirin.</string>
-    <string name="accounts_and_channels">Hesaplar ve kanallar</string>
-    <string name="accounts_restart_note">Blazify seçtiğiniz hesapla yeniden başlar ve o hesabın çalma listeleri ile kitaplığı yüklenir. İndirdikleriniz kalır.</string>
-    <string name="accounts_channels_heading">Bu hesaptaki kanallar</string>
-    <string name="accounts_other_heading">Diğer hesaplar</string>
-    <string name="accounts_add_another">Başka bir hesap ekle</string>
-    <string name="accounts_remove">Bu telefondan kaldır</string>
-    <string name="accounts_remove_title">%1$s bu telefondan kaldırılsın mı?</string>
-    <string name="accounts_remove_text">Bu hesabı burada yeniden kullanmak için tekrar oturum açman gerekir. Google hesabının kendisinde hiçbir şey değişmez.</string>
-    <string name="accounts_remove_confirm">Kaldır</string>
     <string name="accounts_choose_channel">Bir kanal seçin</string>
-    <string name="accounts_choose_channel_note">Çalma listeleriniz ve kitaplığınız seçtiğiniz kanaldan gelir. Bunu daha sonra hesabınızdan değiştirebilirsiniz.</string>
-    <string name="accounts_switching">Geçiş yapılıyor…</string>
-    <string name="accounts_expired">Bu hesabın oturumu kapalı. Kullanmak için yeniden ekleyin.</string>
+    <string name="accounts_choose_channel_note">Çalma listeleriniz ve kitaplığınız seçtiğiniz kanaldan gelir.</string>
     <string name="removed_song_from_queue">\"%s\" sıradan kaldırıldı</string>
     <string name="downloading_tap_to_stop">İndiriliyor… durdurmak için dokunun</string>
     <string name="stop_downloading_title">İndirme durdurulsun mu?</string>
@@ -766,13 +755,8 @@
     <string name="signing_in">Oturum açılıyor…</string>
     <string name="accounts_add_account">Hesap ekle</string>
     <string name="accounts_sign_in_hint">Çalma listeleriniz ve kitaplığınız için Google ile oturum açın</string>
-    <string name="accounts_tap_to_manage">Hesabınız, kanallarınız ve senkronizasyon</string>
     <string name="update_card_title">Güncelleme var</string>
     <string name="update_card_text">Blazify %1$s indirilmeye hazır</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Bu telefonda %1$d hesap daha</item>
-        <item quantity="other">Bu telefonda %1$d hesap daha</item>
-    </plurals>
     <string name="mini_player_buttons">Düğmeler</string>
     <string name="mini_player_buttons_desc">Soldan sağa üç düğme. Bir yere dokun, sonra oraya ne geleceğini seç; kullanılan bir düğmeyi seçersen ikisi yer değiştirir.</string>
     <string name="mini_player_buttons_reset">Sıfırla</string>
@@ -850,8 +834,6 @@
     <string name="whats_new_trending_desc">Listeler ve Ana Sayfa\'daki yeni bir bölüm, yaşadığın yerde neyin popüler olduğunu gösterir.</string>
     <string name="whats_new_keeps_playing_title">Sıradakiler <annotation type="accent">ruh haline uyar</annotation></string>
     <string name="whats_new_keeps_playing_desc">Ana Sayfa\'dan bir şarkının ardından aynı dilde ve tarzda başkaları gelir, bir liste bitince de müzik çalmaya devam eder.</string>
-    <string name="whats_new_accounts_title">Tek dokunuşla <annotation type="accent">hesap değiştir</annotation></string>
-    <string name="whats_new_accounts_desc">Giriş yaptığın Google hesapları saklanır, böylece aralarında geçiş yapabilirsin.</string>
     <string name="whats_new_queue_swipe_title">Bir şarkıyı sıradaki yapmak için <annotation type="accent">sağa kaydır</annotation></string>
     <string name="whats_new_queue_swipe_desc">Sırada artık kilit yok: sıralamak için sürükle, kaldırmak için sola kaydır.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Şarkı tanıma</annotation> bir ses dalgasıyla dinler</string>

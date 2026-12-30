@@ -750,29 +750,13 @@
     <string name="queue_selection">Kijelölt dalok</string>
     <string name="offline_mix">Ezen a telefonon mentve</string>
     <string name="offline_mix_empty">Nincs kapcsolat, és még nincs dal mentve ezen a telefonon. Tölts le dalokat az offline hallgatáshoz.</string>
-    <string name="accounts_and_channels">Fiókok és csatornák</string>
-    <string name="accounts_restart_note">A Blazify a kiválasztott fiókkal indul újra, és betöltődnek annak lejátszási listái és könyvtára. A letöltéseid megmaradnak.</string>
-    <string name="accounts_channels_heading">Csatornák ebben a fiókban</string>
-    <string name="accounts_other_heading">Más fiókok</string>
-    <string name="accounts_add_another">Másik fiók hozzáadása</string>
-    <string name="accounts_remove">Eltávolítás erről a telefonról</string>
-    <string name="accounts_remove_title">%1$s eltávolítása erről a telefonról?</string>
-    <string name="accounts_remove_text">Ha itt újra használni szeretnéd ezt a fiókot, újra be kell jelentkezned. A Google-fiókban semmi sem változik.</string>
-    <string name="accounts_remove_confirm">Eltávolítás</string>
     <string name="accounts_choose_channel">Válassz csatornát</string>
-    <string name="accounts_choose_channel_note">A lejátszási listáid és a könyvtárad a kiválasztott csatornából származnak. Később a fiókodban módosíthatod.</string>
+    <string name="accounts_choose_channel_note">A lejátszási listáid és a könyvtárad a kiválasztott csatornából származnak.</string>
     <string name="signing_in">Bejelentkezés…</string>
     <string name="accounts_add_account">Fiók hozzáadása</string>
     <string name="accounts_sign_in_hint">Jelentkezz be Google-lel a lejátszási listáidhoz és a könyvtáradhoz</string>
-    <string name="accounts_tap_to_manage">Fiókod, csatornáid és szinkronizálás</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Még %1$d fiók</item>
-        <item quantity="other">Még %1$d fiók</item>
-    </plurals>
     <string name="update_card_title">Frissítés érhető el</string>
     <string name="update_card_text">A Blazify %1$s letölthető</string>
-    <string name="accounts_switching">Váltás…</string>
-    <string name="accounts_expired">Ebből a fiókból kijelentkeztél. A használatához add hozzá újra.</string>
     <string name="mini_player_buttons">Gombok</string>
     <string name="mini_player_buttons_desc">Három gomb, balról jobbra. Koppints egy helyre, majd arra, ami oda kerüljön; ha egy már használt gombra koppintasz, a kettő helyet cserél.</string>
     <string name="mini_player_buttons_reset">Visszaállítás</string>
@@ -850,8 +834,6 @@
     <string name="whats_new_trending_desc">A slágerlisták és egy új sáv a Kezdőlapon megmutatják, mi népszerű ott, ahol élsz.</string>
     <string name="whats_new_keeps_playing_title">A következő dalok <annotation type="accent">illenek a hangulatodhoz</annotation></string>
     <string name="whats_new_keeps_playing_desc">Egy Kezdőlapról indított dalt további, azonos nyelvű és stílusú dalok követnek, és a zene tovább szól, amikor egy lista véget ér.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Fiókváltás</annotation> egyetlen koppintással</string>
-    <string name="whats_new_accounts_desc">A Google-fiókok, amelyekkel bejelentkezel, megmaradnak, így válthatsz közöttük.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Húzd jobbra</annotation> a dalt, hogy következőként szóljon</string>
     <string name="whats_new_queue_swipe_desc">A lejátszási sor nincs zárolva: húzással átrendezheted, balra húzva eltávolíthatod.</string>
     <string name="whats_new_recognition_wave_title">A <annotation type="accent">dalfelismerés</annotation> hanghullámmal figyel</string>

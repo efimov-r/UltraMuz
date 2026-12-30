@@ -760,31 +760,13 @@
     <string name="queue_selection">Вибрані пісні</string>
     <string name="offline_mix">Збережене на телефоні</string>
     <string name="offline_mix_empty">Немає з’єднання, а на телефоні ще немає збережених пісень. Завантажуйте пісні, щоб слухати офлайн.</string>
-    <string name="accounts_and_channels">Облікові записи й канали</string>
-    <string name="accounts_restart_note">Blazify перезапуститься з вибраним обліковим записом, і підтягнуться його плейлисти й бібліотека. Ваші завантаження залишаться.</string>
-    <string name="accounts_channels_heading">Канали цього облікового запису</string>
-    <string name="accounts_other_heading">Інші облікові записи</string>
-    <string name="accounts_add_another">Додати ще один обліковий запис</string>
-    <string name="accounts_remove">Видалити з цього телефона</string>
-    <string name="accounts_remove_title">Видалити %1$s з цього телефона?</string>
-    <string name="accounts_remove_text">Щоб знову користуватися тут цим обліковим записом, доведеться ввійти в нього ще раз. В самому обліковому записі Google нічого не зміниться.</string>
-    <string name="accounts_remove_confirm">Видалити</string>
     <string name="accounts_choose_channel">Виберіть канал</string>
-    <string name="accounts_choose_channel_note">Ваші плейлисти й бібліотека беруться з вибраного каналу. Змінити його можна пізніше в обліковому записі.</string>
+    <string name="accounts_choose_channel_note">Ваші плейлисти й бібліотека беруться з вибраного каналу.</string>
     <string name="signing_in">Вхід…</string>
     <string name="accounts_add_account">Додати обліковий запис</string>
     <string name="accounts_sign_in_hint">Увійдіть через Google, щоб отримати свої плейлисти й бібліотеку</string>
-    <string name="accounts_tap_to_manage">Ваш обліковий запис, канали й синхронізація</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Ще %1$d обліковий запис</item>
-        <item quantity="few">Ще %1$d облікові записи</item>
-        <item quantity="many">Ще %1$d облікових записів</item>
-        <item quantity="other">Ще %1$d облікового запису</item>
-    </plurals>
     <string name="update_card_title">Доступне оновлення</string>
     <string name="update_card_text">Blazify %1$s можна завантажити</string>
-    <string name="accounts_switching">Перемикання…</string>
-    <string name="accounts_expired">Ви вийшли з цього облікового запису. Додайте його знову, щоб користуватися.</string>
     <string name="mini_player_buttons">Кнопки</string>
     <string name="mini_player_buttons_desc">Три кнопки, зліва направо. Натисніть місце, а потім що туди поставити; натисніть уже зайняту кнопку, і вони поміняються місцями.</string>
     <string name="mini_player_buttons_reset">Скинути</string>
@@ -862,8 +844,6 @@
     <string name="whats_new_trending_desc">Чарти й нова полиця на головній показують, що популярне там, де ви живете.</string>
     <string name="whats_new_keeps_playing_title">Наступні пісні <annotation type="accent">під ваш настрій</annotation></string>
     <string name="whats_new_keeps_playing_desc">Після пісні з головної звучать інші тією ж мовою та в тому ж стилі, а коли список закінчився, музика грає далі.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Перемикайте облікові записи</annotation> одним дотиком</string>
-    <string name="whats_new_accounts_desc">Облікові записи Google, у які ви входите, зберігаються, тож між ними можна перемикатися.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Змахніть праворуч</annotation>, щоб пісня грала наступною</string>
     <string name="whats_new_queue_swipe_desc">Черга без блокування: перетягуйте, щоб змінити порядок, змахніть ліворуч, щоб видалити.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Розпізнавання пісень</annotation> слухає зі звуковою хвилею</string>

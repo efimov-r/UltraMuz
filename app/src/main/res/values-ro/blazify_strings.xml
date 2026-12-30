@@ -755,30 +755,13 @@
     <string name="queue_selection">Melodii selectate</string>
     <string name="offline_mix">Salvate pe acest telefon</string>
     <string name="offline_mix_empty">Nu există conexiune și încă nu ai melodii salvate pe acest telefon. Descarcă melodii pentru a asculta offline.</string>
-    <string name="accounts_and_channels">Conturi și canale</string>
-    <string name="accounts_restart_note">Blazify repornește cu contul ales, iar playlisturile și biblioteca acestuia sunt încărcate. Descărcările tale rămân.</string>
-    <string name="accounts_channels_heading">Canale din acest cont</string>
-    <string name="accounts_other_heading">Alte conturi</string>
-    <string name="accounts_add_another">Adaugă alt cont</string>
-    <string name="accounts_remove">Elimină de pe acest telefon</string>
-    <string name="accounts_remove_title">Elimini %1$s de pe acest telefon?</string>
-    <string name="accounts_remove_text">Pentru a folosi din nou acest cont aici, va trebui să te conectezi din nou la el. Nimic nu se schimbă în contul Google propriu-zis.</string>
-    <string name="accounts_remove_confirm">Elimină</string>
     <string name="accounts_choose_channel">Alege un canal</string>
-    <string name="accounts_choose_channel_note">Playlisturile și biblioteca ta vin de pe canalul ales. Îl poți schimba mai târziu din contul tău.</string>
+    <string name="accounts_choose_channel_note">Playlisturile și biblioteca ta vin de pe canalul ales.</string>
     <string name="signing_in">Se conectează…</string>
     <string name="accounts_add_account">Adaugă un cont</string>
     <string name="accounts_sign_in_hint">Conectează-te cu Google pentru playlisturile și biblioteca ta</string>
-    <string name="accounts_tap_to_manage">Contul, canalele și sincronizarea ta</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Încă %1$d cont</item>
-        <item quantity="few">Încă %1$d conturi</item>
-        <item quantity="other">Încă %1$d de conturi</item>
-    </plurals>
     <string name="update_card_title">Actualizare disponibilă</string>
     <string name="update_card_text">Blazify %1$s este gata de descărcare</string>
-    <string name="accounts_switching">Se comută…</string>
-    <string name="accounts_expired">Acest cont este deconectat. Adaugă-l din nou pentru a-l folosi.</string>
     <string name="mini_player_buttons">Butoane</string>
     <string name="mini_player_buttons_desc">Trei butoane, de la stânga la dreapta. Atinge o poziție, apoi ce vrei acolo; dacă atingi unul deja folosit, cele două își schimbă locul.</string>
     <string name="mini_player_buttons_reset">Resetează</string>
@@ -856,8 +839,6 @@
     <string name="whats_new_trending_desc">Clasamentele și un nou raft pe ecranul Acasă arată ce este popular acolo unde locuiești.</string>
     <string name="whats_new_keeps_playing_title">Ce urmează <annotation type="accent">se potrivește cu starea ta</annotation></string>
     <string name="whats_new_keeps_playing_desc">După o melodie de pe ecranul Acasă urmează altele în aceeași limbă și stil, iar muzica continuă când se termină o listă.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Schimbă conturile</annotation> cu o singură atingere</string>
-    <string name="whats_new_accounts_desc">Conturile Google în care te conectezi sunt păstrate, ca să poți trece de la unul la altul.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Glisează la dreapta</annotation> pentru a reda o melodie următoarea</string>
     <string name="whats_new_queue_swipe_desc">Coada nu mai are blocare: trage pentru a reordona, glisează la stânga pentru a elimina.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Recunoașterea melodiilor</annotation> ascultă cu o undă sonoră</string>

@@ -749,19 +749,8 @@
     <string name="queue_selection">Músicas selecionadas</string>
     <string name="offline_mix">Salvas neste celular</string>
     <string name="offline_mix_empty">Sem conexão e ainda não há músicas salvas neste celular. Baixe músicas para ouvir offline.</string>
-    <string name="accounts_and_channels">Contas e canais</string>
-    <string name="accounts_restart_note">O Blazify reinicia na conta que você escolher e traz as playlists e a biblioteca dela. Seus downloads continuam.</string>
-    <string name="accounts_channels_heading">Canais nesta conta</string>
-    <string name="accounts_other_heading">Outras contas</string>
-    <string name="accounts_add_another">Adicionar outra conta</string>
-    <string name="accounts_remove">Remover deste celular</string>
-    <string name="accounts_remove_title">Remover %1$s deste celular?</string>
-    <string name="accounts_remove_text">Para usar esta conta aqui de novo, você precisará entrar nela outra vez. Nada muda na própria conta do Google.</string>
-    <string name="accounts_remove_confirm">Remover</string>
     <string name="accounts_choose_channel">Escolha um canal</string>
-    <string name="accounts_choose_channel_note">Suas playlists e sua biblioteca vêm do canal que você escolher. Dá para mudar depois na sua conta.</string>
-    <string name="accounts_switching">Trocando…</string>
-    <string name="accounts_expired">Essa conta foi desconectada. Adicione-a de novo para usá-la.</string>
+    <string name="accounts_choose_channel_note">Suas playlists e sua biblioteca vêm do canal que você escolher.</string>
     <string name="removed_song_from_queue">\"%s\" removida da fila</string>
     <string name="downloading_tap_to_stop">Baixando… toque para parar</string>
     <string name="stop_downloading_title">Parar o download?</string>
@@ -771,13 +760,8 @@
     <string name="signing_in">Entrando…</string>
     <string name="accounts_add_account">Adicionar uma conta</string>
     <string name="accounts_sign_in_hint">Entre com o Google para ver suas playlists e sua biblioteca</string>
-    <string name="accounts_tap_to_manage">Sua conta, canais e sincronização</string>
     <string name="update_card_title">Atualização disponível</string>
     <string name="update_card_text">O Blazify %1$s está pronto para baixar</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Mais %1$d conta neste celular</item>
-        <item quantity="other">Mais %1$d contas neste celular</item>
-    </plurals>
     <string name="mini_player_buttons">Botões</string>
     <string name="mini_player_buttons_desc">Três botões, da esquerda para a direita. Toque em um lugar e depois no que vai nele; se escolher um que já está em uso, os dois trocam.</string>
     <string name="mini_player_buttons_reset">Redefinir</string>
@@ -855,8 +839,6 @@
     <string name="whats_new_trending_desc">Os ranques e uma nova seção no Início mostram o que está fazendo sucesso onde você mora.</string>
     <string name="whats_new_keeps_playing_title">O que toca em seguida <annotation type="accent">combina com seu humor</annotation></string>
     <string name="whats_new_keeps_playing_desc">Depois de uma música do Início vêm outras no mesmo idioma e estilo, e a música continua tocando quando uma lista acaba.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Troque de conta</annotation> com um toque</string>
-    <string name="whats_new_accounts_desc">As contas Google em que você entra ficam salvas, para você alternar entre elas.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Deslize para a direita</annotation> para tocar uma música em seguida</string>
     <string name="whats_new_queue_swipe_desc">A fila não tem mais trava: arraste para reordenar, deslize para a esquerda para remover.</string>
     <string name="whats_new_recognition_wave_title">O <annotation type="accent">reconhecimento de músicas</annotation> escuta com uma onda sonora</string>

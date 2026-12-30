@@ -732,25 +732,13 @@
     <string name="queue_selection">Изабране песме</string>
     <string name="offline_mix">Сачувано на овом телефону</string>
     <string name="offline_mix_empty">Нема везе, а на овом телефону још нема сачуваних песама. Преузми песме да слушаш ван мреже.</string>
-    <string name="accounts_and_channels">Налози и канали</string>
-    <string name="accounts_restart_note">Blazify се поново покреће на налогу који изабереш и учитава његове плејлисте и библиотеку. Твоја преузимања остају.</string>
-    <string name="accounts_channels_heading">Канали на овом налогу</string>
-    <string name="accounts_other_heading">Други налози</string>
-    <string name="accounts_add_another">Додај још један налог</string>
-    <string name="accounts_remove">Уклони са овог телефона</string>
-    <string name="accounts_remove_title">Уклонити %1$s са овог телефона?</string>
-    <string name="accounts_remove_text">Да би поново користио овај налог овде, мораћеш поново да се пријавиш. На самом Google налогу се ништа не мења.</string>
-    <string name="accounts_remove_confirm">Уклони</string>
     <string name="accounts_choose_channel">Изабери канал</string>
-    <string name="accounts_choose_channel_note">Твоје плејлисте и библиотека долазе са канала који изабереш. Можеш га касније променити у свом налогу.</string>
+    <string name="accounts_choose_channel_note">Твоје плејлисте и библиотека долазе са канала који изабереш.</string>
     <string name="signing_in">Пријављујем се…</string>
     <string name="accounts_add_account">Додај налог</string>
     <string name="accounts_sign_in_hint">Пријави се преко Google-а за своје плејлисте и библиотеку</string>
-    <string name="accounts_tap_to_manage">Твој налог, канали и синхронизација</string>
     <string name="update_card_title">Доступно је ажурирање</string>
     <string name="update_card_text">Blazify %1$s је спреман за преузимање</string>
-    <string name="accounts_switching">Мењам налог…</string>
-    <string name="accounts_expired">Тај налог је одјављен. Додај га поново да би га користио.</string>
     <string name="mini_player_buttons">Дугмад</string>
     <string name="mini_player_buttons_desc">Три дугмета, слева надесно. Додирни место, па шта иде на њега; додирни неко које је већ у употреби и та два ће заменити места.</string>
     <string name="mini_player_buttons_reset">Ресетуј</string>
@@ -830,8 +818,6 @@
     <string name="whats_new_trending_desc">Листе и нова полица на Почетној показују шта је популарно тамо где живиш.</string>
     <string name="whats_new_keeps_playing_title">Следеће <annotation type="accent">прати твоје расположење</annotation></string>
     <string name="whats_new_keeps_playing_desc">Након песме са Почетне следе друге на истом језику и у истом стилу, а музика наставља да свира кад се листа заврши.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Промени налог</annotation> једним додиром</string>
-    <string name="whats_new_accounts_desc">Google налози на које се пријавиш остају сачувани, па можеш да прелазиш између њих.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Превуци удесно</annotation> да пустиш песму следећу</string>
     <string name="whats_new_queue_swipe_desc">Ред нема закључавање: превуци да промениш редослед, превуци улево да уклониш.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Препознавање песама</annotation> слуша уз звучни талас</string>
@@ -917,11 +903,6 @@
         <item quantity="one">%1$d фасцикла</item>
         <item quantity="few">%1$d фасцикле</item>
         <item quantity="other">%1$d фасцикли</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Још %1$d налог</item>
-        <item quantity="few">Још %1$d налога</item>
-        <item quantity="other">Још %1$d налога</item>
     </plurals>
     <string name="report_problem_what">Шта није у реду?</string>
     <string name="report_kind_no_sound">Нема звука</string>

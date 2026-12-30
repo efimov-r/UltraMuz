@@ -736,25 +736,13 @@
     <string name="queue_selection">Mga napiling kanta</string>
     <string name="offline_mix">Naka-save sa teleponong ito</string>
     <string name="offline_mix_empty">Walang koneksyon, at wala pang kantang naka-save sa teleponong ito. Mag-download ng mga kanta para makinig offline.</string>
-    <string name="accounts_and_channels">Mga account at channel</string>
-    <string name="accounts_restart_note">Magre-restart ang Blazify sa account na pipiliin mo, at papasok ang mga playlist at aklatan nito. Mananatili ang mga download mo.</string>
-    <string name="accounts_channels_heading">Mga channel sa account na ito</string>
-    <string name="accounts_other_heading">Ibang mga account</string>
-    <string name="accounts_add_another">Magdagdag ng isa pang account</string>
-    <string name="accounts_remove">Alisin sa teleponong ito</string>
-    <string name="accounts_remove_title">Alisin ang %1$s sa teleponong ito?</string>
-    <string name="accounts_remove_text">Para magamit ulit dito ang account na ito, kailangan mong mag-sign in ulit. Walang magbabago sa mismong Google account.</string>
-    <string name="accounts_remove_confirm">Alisin</string>
     <string name="accounts_choose_channel">Pumili ng channel</string>
-    <string name="accounts_choose_channel_note">Mula sa channel na pipiliin mo ang iyong mga playlist at aklatan. Mapapalitan mo ito mamaya sa iyong account.</string>
+    <string name="accounts_choose_channel_note">Mula sa channel na pipiliin mo ang iyong mga playlist at aklatan.</string>
     <string name="signing_in">Nagsa-sign in…</string>
     <string name="accounts_add_account">Magdagdag ng account</string>
     <string name="accounts_sign_in_hint">Mag-sign in gamit ang Google para sa iyong mga playlist at aklatan</string>
-    <string name="accounts_tap_to_manage">Ang iyong account, mga channel at sync</string>
     <string name="update_card_title">May available na update</string>
     <string name="update_card_text">Handa nang i-download ang Blazify %1$s</string>
-    <string name="accounts_switching">Lumilipat…</string>
-    <string name="accounts_expired">Naka-sign out ang account na iyon. Idagdag ito ulit para magamit.</string>
     <string name="mini_player_buttons">Mga button</string>
     <string name="mini_player_buttons_desc">Tatlong button, mula kaliwa pakanan. I-tap ang isang puwesto, saka ang ilalagay doon; kapag pinili mo ang isang ginagamit na, magpapalit ang dalawa.</string>
     <string name="mini_player_buttons_reset">I-reset</string>
@@ -832,8 +820,6 @@
     <string name="whats_new_trending_desc">Ipinapakita ng mga tsart at bagong shelf sa Home kung ano ang sikat kung saan ka nakatira.</string>
     <string name="whats_new_keeps_playing_title">Ang susunod ay <annotation type="accent">tugma sa mood mo</annotation></string>
     <string name="whats_new_keeps_playing_desc">Ang kanta mula sa Home ay sinusundan ng iba pa sa parehong wika at istilo, at patuloy ang musika kapag natapos ang listahan.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Magpalit ng account</annotation> sa isang tap</string>
-    <string name="whats_new_accounts_desc">Naitatabi ang mga Google account na pinag-sign in-an mo, kaya makakalipat ka sa pagitan ng mga ito.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Mag-swipe pakanan</annotation> para patugtugin ang kanta sa susunod</string>
     <string name="whats_new_queue_swipe_desc">Walang lock ang pila: i-drag para ayusin, mag-swipe pakaliwa para alisin.</string>
     <string name="whats_new_recognition_wave_title">Nakikinig ang <annotation type="accent">pagkilala ng kanta</annotation> gamit ang sound wave</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d folder</item>
         <item quantity="other">%1$d folder</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d pang account</item>
-        <item quantity="other">%1$d pang account</item>
     </plurals>
     <string name="report_problem_what">Ano ang problema?</string>
     <string name="report_kind_no_sound">Walang tunog</string>

@@ -746,25 +746,13 @@
     <string name="queue_selection">Cançons seleccionades</string>
     <string name="offline_mix">Desades en aquest telèfon</string>
     <string name="offline_mix_empty">No hi ha connexió ni cap cançó desada en aquest telèfon. Baixa cançons per escoltar-les sense connexió.</string>
-    <string name="accounts_and_channels">Comptes i canals</string>
-    <string name="accounts_restart_note">Blazify es reinicia amb el que triïs i se\'n carreguen les llistes i la col·lecció. Les baixades es mantenen.</string>
-    <string name="accounts_channels_heading">Canals d\'aquest compte</string>
-    <string name="accounts_other_heading">Altres comptes</string>
-    <string name="accounts_add_another">Afegeix un altre compte</string>
-    <string name="accounts_remove">Treu d\'aquest telèfon</string>
-    <string name="accounts_remove_title">Vols treure %1$s d\'aquest telèfon?</string>
-    <string name="accounts_remove_text">Per tornar a fer servir aquest compte aquí, hauràs de tornar a iniciar-hi la sessió. Al compte de Google no hi canvia res.</string>
-    <string name="accounts_remove_confirm">Treu</string>
     <string name="accounts_choose_channel">Tria un canal</string>
-    <string name="accounts_choose_channel_note">Les llistes i la col·lecció venen del canal que triïs. Ho pots canviar més endavant al teu compte.</string>
+    <string name="accounts_choose_channel_note">Les llistes i la col·lecció venen del canal que triïs.</string>
     <string name="signing_in">S\'està iniciant la sessió…</string>
     <string name="accounts_add_account">Afegeix un compte</string>
     <string name="accounts_sign_in_hint">Inicia la sessió amb Google per tenir les teves llistes i la col·lecció</string>
-    <string name="accounts_tap_to_manage">El teu compte, canals i sincronització</string>
     <string name="update_card_title">Actualització disponible</string>
     <string name="update_card_text">Blazify %1$s ja es pot baixar</string>
-    <string name="accounts_switching">S\'està canviant…</string>
-    <string name="accounts_expired">La sessió d\'aquest compte s\'ha tancat. Torna\'l a afegir per fer-lo servir.</string>
     <string name="mini_player_buttons">Botons</string>
     <string name="mini_player_buttons_desc">Tres botons, d\'esquerra a dreta. Toca una posició i després què hi va; si toques un que ja està en ús, s\'intercanvien.</string>
     <string name="mini_player_buttons_reset">Restableix</string>
@@ -842,8 +830,6 @@
     <string name="whats_new_trending_desc">Les llistes d\'èxits i una nova fila a l\'Inici mostren què és popular on vius.</string>
     <string name="whats_new_keeps_playing_title">El que ve a continuació <annotation type="accent">s\'adapta al teu estat d\'ànim</annotation></string>
     <string name="whats_new_keeps_playing_desc">Després d\'una cançó de l\'Inici en sonen més del mateix idioma i estil, i la música continua quan s\'acaba una llista.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Canvia de compte</annotation> amb un toc</string>
-    <string name="whats_new_accounts_desc">Es conserven els comptes de Google amb què inicies la sessió, així que pots passar d\'un a l\'altre.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Llisca a la dreta</annotation> per reproduir una cançó a continuació</string>
     <string name="whats_new_queue_swipe_desc">La cua no té bloqueig: arrossega per reordenar i llisca a l\'esquerra per treure.</string>
     <string name="whats_new_recognition_wave_title">El <annotation type="accent">reconeixement de cançons</annotation> escolta amb una ona de so</string>
@@ -917,11 +903,6 @@
         <item quantity="one">%1$d carpeta</item>
         <item quantity="many">%1$d carpetes</item>
         <item quantity="other">%1$d carpetes</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d compte més</item>
-        <item quantity="many">%1$d comptes més</item>
-        <item quantity="other">%1$d comptes més</item>
     </plurals>
     <string name="report_problem_what">Què falla?</string>
     <string name="report_kind_no_sound">Sense so</string>

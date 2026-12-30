@@ -750,29 +750,13 @@
     <string name="queue_selection">Geselecteerde nummers</string>
     <string name="offline_mix">Opgeslagen op deze telefoon</string>
     <string name="offline_mix_empty">Geen verbinding en nog geen nummers opgeslagen op deze telefoon. Download nummers om offline te luisteren.</string>
-    <string name="accounts_and_channels">Accounts en kanalen</string>
-    <string name="accounts_restart_note">Blazify start opnieuw met het account dat je kiest, en de afspeellijsten en bibliotheek daarvan worden geladen. Je downloads blijven staan.</string>
-    <string name="accounts_channels_heading">Kanalen op dit account</string>
-    <string name="accounts_other_heading">Andere accounts</string>
-    <string name="accounts_add_another">Nog een account toevoegen</string>
-    <string name="accounts_remove">Verwijderen van deze telefoon</string>
-    <string name="accounts_remove_title">%1$s verwijderen van deze telefoon?</string>
-    <string name="accounts_remove_text">Om dit account hier weer te gebruiken, moet je er opnieuw mee inloggen. Er verandert niets aan het Google-account zelf.</string>
-    <string name="accounts_remove_confirm">Verwijderen</string>
     <string name="accounts_choose_channel">Kies een kanaal</string>
-    <string name="accounts_choose_channel_note">Je afspeellijsten en bibliotheek komen van het kanaal dat je kiest. Je kunt dit later wijzigen in je account.</string>
+    <string name="accounts_choose_channel_note">Je afspeellijsten en bibliotheek komen van het kanaal dat je kiest.</string>
     <string name="signing_in">Inloggen…</string>
     <string name="accounts_add_account">Account toevoegen</string>
     <string name="accounts_sign_in_hint">Log in met Google voor je afspeellijsten en bibliotheek</string>
-    <string name="accounts_tap_to_manage">Je account, kanalen en synchronisatie</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Nog %1$d account</item>
-        <item quantity="other">Nog %1$d accounts</item>
-    </plurals>
     <string name="update_card_title">Update beschikbaar</string>
     <string name="update_card_text">Blazify %1$s staat klaar om te downloaden</string>
-    <string name="accounts_switching">Wisselen…</string>
-    <string name="accounts_expired">Dat account is uitgelogd. Voeg het opnieuw toe om het te gebruiken.</string>
     <string name="mini_player_buttons">Knoppen</string>
     <string name="mini_player_buttons_desc">Drie knoppen, van links naar rechts. Tik op een plek en dan op wat daar komt; tik je op een knop die al in gebruik is, dan wisselen ze van plaats.</string>
     <string name="mini_player_buttons_reset">Resetten</string>
@@ -850,8 +834,6 @@
     <string name="whats_new_trending_desc">Hitlijsten en een nieuwe rij op Thuis tonen wat populair is waar jij woont.</string>
     <string name="whats_new_keeps_playing_title">Wat hierna komt, <annotation type="accent">past bij je stemming</annotation></string>
     <string name="whats_new_keeps_playing_desc">Na een nummer van Thuis volgen er meer in dezelfde taal en stijl, en muziek blijft spelen als een lijst afloopt.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Wissel van account</annotation> met één tik</string>
-    <string name="whats_new_accounts_desc">De Google-accounts waarmee je inlogt worden bewaard, zodat je ertussen kunt wisselen.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Veeg naar rechts</annotation> om een nummer hierna af te spelen</string>
     <string name="whats_new_queue_swipe_desc">De wachtrij zit niet meer op slot: sleep om de volgorde te wijzigen, veeg naar links om te verwijderen.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Muziekherkenning</annotation> luistert met een geluidsgolf</string>

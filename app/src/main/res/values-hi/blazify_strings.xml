@@ -744,19 +744,8 @@
     <string name="queue_selection">चुने गए गाने</string>
     <string name="offline_mix">इस फ़ोन में सेव</string>
     <string name="offline_mix_empty">कनेक्शन नहीं है, और इस फ़ोन में अभी कोई गाना सेव नहीं है। ऑफ़लाइन सुनने के लिए गाने डाउनलोड करें।</string>
-    <string name="accounts_and_channels">खाते और चैनल</string>
-    <string name="accounts_restart_note">Blazify आपके चुने हुए खाते पर फिर से शुरू होगा, और उसकी प्लेलिस्ट और लाइब्रेरी आ जाएँगी। आपके डाउनलोड बने रहेंगे।</string>
-    <string name="accounts_channels_heading">इस खाते के चैनल</string>
-    <string name="accounts_other_heading">दूसरे खाते</string>
-    <string name="accounts_add_another">एक और खाता जोड़ें</string>
-    <string name="accounts_remove">इस फ़ोन से हटाएँ</string>
-    <string name="accounts_remove_title">%1$s को इस फ़ोन से हटाएँ?</string>
-    <string name="accounts_remove_text">इस खाते को यहाँ फिर से इस्तेमाल करने के लिए आपको दोबारा साइन इन करना होगा। Google खाते में कुछ नहीं बदलता।</string>
-    <string name="accounts_remove_confirm">हटाएँ</string>
     <string name="accounts_choose_channel">चैनल चुनें</string>
-    <string name="accounts_choose_channel_note">आपकी प्लेलिस्ट और लाइब्रेरी आपके चुने हुए चैनल से आती हैं। आप इसे बाद में अपने खाते में बदल सकते हैं।</string>
-    <string name="accounts_switching">बदला जा रहा है…</string>
-    <string name="accounts_expired">वह खाता साइन आउट हो गया है। इस्तेमाल करने के लिए उसे फिर से जोड़ें।</string>
+    <string name="accounts_choose_channel_note">आपकी प्लेलिस्ट और लाइब्रेरी आपके चुने हुए चैनल से आती हैं।</string>
     <string name="removed_song_from_queue">\"%s\" को कतार से हटाया गया</string>
     <string name="downloading_tap_to_stop">डाउनलोड हो रहा है… रोकने के लिए टैप करें</string>
     <string name="stop_downloading_title">डाउनलोड रोकें?</string>
@@ -766,13 +755,8 @@
     <string name="signing_in">साइन इन हो रहा है…</string>
     <string name="accounts_add_account">खाता जोड़ें</string>
     <string name="accounts_sign_in_hint">अपनी प्लेलिस्ट और लाइब्रेरी के लिए Google से साइन इन करें</string>
-    <string name="accounts_tap_to_manage">आपका खाता, चैनल और सिंक</string>
     <string name="update_card_title">अपडेट उपलब्ध है</string>
     <string name="update_card_text">Blazify %1$s डाउनलोड के लिए तैयार है</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">इस फ़ोन पर %1$d और खाता</item>
-        <item quantity="other">इस फ़ोन पर %1$d और खाते</item>
-    </plurals>
     <string name="mini_player_buttons">बटन</string>
     <string name="mini_player_buttons_desc">बाएँ से दाएँ तीन बटन। कोई जगह टैप करें, फिर वह चुनें जो वहाँ जाए; पहले से लगे बटन को चुनने पर दोनों की जगह बदल जाती है।</string>
     <string name="mini_player_buttons_reset">रीसेट करें</string>
@@ -850,8 +834,6 @@
     <string name="whats_new_trending_desc">चार्ट और मुख्य स्थान पर एक नई पंक्ति दिखाती है कि आपके इलाके में क्या लोकप्रिय है।</string>
     <string name="whats_new_keeps_playing_title">आगे के गाने <annotation type="accent">आपके मूड से मेल खाते हैं</annotation></string>
     <string name="whats_new_keeps_playing_desc">मुख्य स्थान से चलाए गए गाने के बाद उसी भाषा और शैली के और गाने आते हैं, और सूची खत्म होने पर भी संगीत चलता रहता है।</string>
-    <string name="whats_new_accounts_title">एक टैप में <annotation type="accent">खाता बदलें</annotation></string>
-    <string name="whats_new_accounts_desc">जिन Google खातों में आप साइन इन करते हैं वे सहेजे रहते हैं, ताकि आप उनके बीच आ-जा सकें।</string>
     <string name="whats_new_queue_swipe_title">गाना अगला चलाने के लिए <annotation type="accent">दाएँ स्वाइप करें</annotation></string>
     <string name="whats_new_queue_swipe_desc">कतार पर अब कोई लॉक नहीं: क्रम बदलने के लिए खींचें, हटाने के लिए बाएँ स्वाइप करें।</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">गाना पहचान</annotation> ध्वनि तरंग के साथ सुनती है</string>

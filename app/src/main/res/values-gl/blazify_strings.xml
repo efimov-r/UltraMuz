@@ -744,25 +744,13 @@
     <string name="queue_selection">Cancións seleccionadas</string>
     <string name="offline_mix">Gardado neste teléfono</string>
     <string name="offline_mix_empty">Sen conexión e aínda non hai cancións gardadas neste teléfono. Descarga cancións para escoitalas sen conexión.</string>
-    <string name="accounts_and_channels">Contas e canles</string>
-    <string name="accounts_restart_note">Blazify reiníciase coa que escollas e cargan as súas listas de reprodución e a biblioteca. As túas descargas mantéñense.</string>
-    <string name="accounts_channels_heading">Canles desta conta</string>
-    <string name="accounts_other_heading">Outras contas</string>
-    <string name="accounts_add_another">Engadir outra conta</string>
-    <string name="accounts_remove">Quitar deste teléfono</string>
-    <string name="accounts_remove_title">Quitar %1$s deste teléfono?</string>
-    <string name="accounts_remove_text">Para volver usar esta conta aquí terás que iniciar sesión nela de novo. Non cambia nada na propia conta de Google.</string>
-    <string name="accounts_remove_confirm">Quitar</string>
     <string name="accounts_choose_channel">Escolle unha canle</string>
-    <string name="accounts_choose_channel_note">As túas listas de reprodución e a biblioteca veñen da canle que escollas. Podes cambiala máis tarde na túa conta.</string>
+    <string name="accounts_choose_channel_note">As túas listas de reprodución e a biblioteca veñen da canle que escollas.</string>
     <string name="signing_in">Iniciando sesión…</string>
     <string name="accounts_add_account">Engadir unha conta</string>
     <string name="accounts_sign_in_hint">Inicia sesión con Google para ver as túas listas e a biblioteca</string>
-    <string name="accounts_tap_to_manage">A túa conta, canles e sincronización</string>
     <string name="update_card_title">Actualización dispoñible</string>
     <string name="update_card_text">Blazify %1$s está listo para descargar</string>
-    <string name="accounts_switching">Cambiando…</string>
-    <string name="accounts_expired">Esa conta pechou a sesión. Engádea de novo para usala.</string>
     <string name="mini_player_buttons">Botóns</string>
     <string name="mini_player_buttons_desc">Tres botóns, de esquerda a dereita. Toca un lugar e despois o que vai nel; se tocas un que xa está en uso, os dous intercámbianse.</string>
     <string name="mini_player_buttons_reset">Restablecer</string>
@@ -840,8 +828,6 @@
     <string name="whats_new_trending_desc">As listas de éxitos e unha nova sección en Inicio amosan o que é popular onde vives.</string>
     <string name="whats_new_keeps_playing_title">O que vén a seguir <annotation type="accent">encaixa co teu estado de ánimo</annotation></string>
     <string name="whats_new_keeps_playing_desc">A unha canción de Inicio séguenlle outras no seu idioma e estilo, e a música segue soando cando remata unha lista.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Cambia de conta</annotation> cun toque</string>
-    <string name="whats_new_accounts_desc">As contas de Google nas que inicias sesión gárdanse, así que podes pasar dunha a outra.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Desliza á dereita</annotation> para reproducir unha canción a seguir</string>
     <string name="whats_new_queue_swipe_desc">A cola non ten bloqueo: arrastra para reordenar e desliza á esquerda para quitar.</string>
     <string name="whats_new_recognition_wave_title">O <annotation type="accent">recoñecemento de cancións</annotation> escoita cunha onda de son</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d cartafol</item>
         <item quantity="other">%1$d cartafoles</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d conta máis</item>
-        <item quantity="other">%1$d contas máis</item>
     </plurals>
     <string name="report_problem_what">Que falla?</string>
     <string name="report_kind_no_sound">Sen son</string>

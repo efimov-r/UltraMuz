@@ -744,19 +744,8 @@
     <string name="queue_selection">Ausgewählte Songs</string>
     <string name="offline_mix">Auf diesem Telefon gespeichert</string>
     <string name="offline_mix_empty">Keine Verbindung und noch keine Songs auf diesem Telefon gespeichert. Lade Songs herunter, um offline zu hören.</string>
-    <string name="accounts_and_channels">Konten und Kanäle</string>
-    <string name="accounts_restart_note">Blazify startet mit dem gewählten Konto neu und lädt dessen Playlists und Bibliothek. Deine Downloads bleiben erhalten.</string>
-    <string name="accounts_channels_heading">Kanäle in diesem Konto</string>
-    <string name="accounts_other_heading">Andere Konten</string>
-    <string name="accounts_add_another">Weiteres Konto hinzufügen</string>
-    <string name="accounts_remove">Von diesem Telefon entfernen</string>
-    <string name="accounts_remove_title">%1$s von diesem Handy entfernen?</string>
-    <string name="accounts_remove_text">Um dieses Konto hier wieder zu nutzen, musst du dich erneut anmelden. Am Google-Konto selbst ändert sich nichts.</string>
-    <string name="accounts_remove_confirm">Entfernen</string>
     <string name="accounts_choose_channel">Kanal auswählen</string>
-    <string name="accounts_choose_channel_note">Deine Playlists und Bibliothek kommen vom gewählten Kanal. Du kannst ihn später in deinem Konto ändern.</string>
-    <string name="accounts_switching">Wird gewechselt…</string>
-    <string name="accounts_expired">Dieses Konto ist abgemeldet. Füge es erneut hinzu, um es zu nutzen.</string>
+    <string name="accounts_choose_channel_note">Deine Playlists und Bibliothek kommen vom gewählten Kanal.</string>
     <string name="removed_song_from_queue">„%s“ aus der Warteschlange entfernt</string>
     <string name="downloading_tap_to_stop">Wird geladen … tippen zum Stoppen</string>
     <string name="stop_downloading_title">Download stoppen?</string>
@@ -766,13 +755,8 @@
     <string name="signing_in">Anmeldung…</string>
     <string name="accounts_add_account">Konto hinzufügen</string>
     <string name="accounts_sign_in_hint">Melde dich mit Google an, um deine Playlists und Bibliothek zu sehen</string>
-    <string name="accounts_tap_to_manage">Dein Konto, Kanäle und Synchronisierung</string>
     <string name="update_card_title">Update verfügbar</string>
     <string name="update_card_text">Blazify %1$s kann heruntergeladen werden</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d weiteres Konto auf diesem Telefon</item>
-        <item quantity="other">%1$d weitere Konten auf diesem Telefon</item>
-    </plurals>
     <string name="mini_player_buttons">Schaltflächen</string>
     <string name="mini_player_buttons_desc">Drei Schaltflächen, von links nach rechts. Tippe auf einen Platz und dann auf das, was dorthin soll; wählst du eine schon belegte, tauschen beide.</string>
     <string name="mini_player_buttons_reset">Zurücksetzen</string>
@@ -850,8 +834,6 @@
     <string name="whats_new_trending_desc">Charts und ein neuer Bereich auf der Startseite zeigen, was dort beliebt ist, wo du lebst.</string>
     <string name="whats_new_keeps_playing_title">Als Nächstes läuft, <annotation type="accent">was zu deiner Stimmung passt</annotation></string>
     <string name="whats_new_keeps_playing_desc">Auf einen Song von der Startseite folgen weitere in seiner Sprache und seinem Stil, und die Musik spielt weiter, wenn eine Liste endet.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Konten wechseln</annotation> mit einem Tippen</string>
-    <string name="whats_new_accounts_desc">Die Google-Konten, mit denen du dich anmeldest, bleiben gespeichert, sodass du zwischen ihnen wechseln kannst.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Nach rechts wischen</annotation>, um einen Song als Nächstes abzuspielen</string>
     <string name="whats_new_queue_swipe_desc">Die Warteschlange ist nicht mehr gesperrt: Zum Sortieren ziehen, zum Entfernen nach links wischen.</string>
     <string name="whats_new_recognition_wave_title">Die <annotation type="accent">Songerkennung</annotation> hört mit einer Schallwelle zu</string>

@@ -739,19 +739,8 @@
     <string name="queue_selection">已選取的歌曲</string>
     <string name="offline_mix">已儲存在這支手機</string>
     <string name="offline_mix_empty">沒有網路連線，這支手機上也還沒有儲存歌曲。下載歌曲即可離線收聽。</string>
-    <string name="accounts_and_channels">帳號和頻道</string>
-    <string name="accounts_restart_note">Blazify 會以你選擇的帳號重新啟動，並載入該帳號的播放清單和媒體庫。你下載的內容會保留。</string>
-    <string name="accounts_channels_heading">這個帳號的頻道</string>
-    <string name="accounts_other_heading">其他帳號</string>
-    <string name="accounts_add_another">新增其他帳號</string>
-    <string name="accounts_remove">從這支手機移除</string>
-    <string name="accounts_remove_title">要從這支手機移除 %1$s 嗎？</string>
-    <string name="accounts_remove_text">若要在這裡再次使用此帳戶，需要重新登入。Google 帳戶本身不會有任何變更。</string>
-    <string name="accounts_remove_confirm">移除</string>
     <string name="accounts_choose_channel">選擇頻道</string>
-    <string name="accounts_choose_channel_note">你的播放清單和媒體庫會來自所選的頻道。之後可以在帳號中變更。</string>
-    <string name="accounts_switching">正在切換…</string>
-    <string name="accounts_expired">這個帳號已登出。請重新新增後再使用。</string>
+    <string name="accounts_choose_channel_note">你的播放清單和媒體庫會來自所選的頻道。</string>
     <string name="removed_song_from_queue">已從播放佇列中移除「%s」</string>
     <string name="downloading_tap_to_stop">下載中… 輕觸即可停止</string>
     <string name="stop_downloading_title">要停止下載嗎？</string>
@@ -761,12 +750,8 @@
     <string name="signing_in">正在登入…</string>
     <string name="accounts_add_account">新增帳號</string>
     <string name="accounts_sign_in_hint">使用 Google 登入以查看播放清單和媒體庫</string>
-    <string name="accounts_tap_to_manage">你的帳號、頻道和同步</string>
     <string name="update_card_title">有可用的更新</string>
     <string name="update_card_text">Blazify %1$s 已可下載</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="other">這支手機上還有 %1$d 個帳號</item>
-    </plurals>
     <string name="mini_player_buttons">按鈕</string>
     <string name="mini_player_buttons_desc">三個按鈕，由左至右。先點一個位置，再選要放在那裡的按鈕；選已在使用的按鈕時，兩者會互換位置。</string>
     <string name="mini_player_buttons_reset">重設</string>
@@ -844,8 +829,6 @@
     <string name="whats_new_trending_desc">排行榜和首頁的新區塊會顯示你所在地區的熱門內容。</string>
     <string name="whats_new_keeps_playing_title">接下來的歌曲<annotation type="accent">契合你的心情</annotation></string>
     <string name="whats_new_keeps_playing_desc">從首頁播放一首歌後，會接著播放同語言、同風格的歌曲；清單結束後音樂也會繼續播放。</string>
-    <string name="whats_new_accounts_title">輕觸一下就能<annotation type="accent">切換帳號</annotation></string>
-    <string name="whats_new_accounts_desc">你登入過的 Google 帳號都會保留，方便在它們之間切換。</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">向右滑動</annotation>即可下一首播放</string>
     <string name="whats_new_queue_swipe_desc">播放佇列不再上鎖：拖曳可調整順序，向左滑動可移除。</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">歌曲辨識</annotation>以聲波顯示聆聽狀態</string>

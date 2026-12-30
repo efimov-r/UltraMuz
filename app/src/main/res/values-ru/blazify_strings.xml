@@ -754,19 +754,8 @@
     <string name="queue_selection">Выбранные песни</string>
     <string name="offline_mix">Сохранено на телефоне</string>
     <string name="offline_mix_empty">Нет подключения, а на этом телефоне ещё нет сохранённых песен. Скачайте песни, чтобы слушать офлайн.</string>
-    <string name="accounts_and_channels">Аккаунты и каналы</string>
-    <string name="accounts_restart_note">Blazify перезапустится с выбранным аккаунтом и загрузит его плейлисты и библиотеку. Скачанное останется.</string>
-    <string name="accounts_channels_heading">Каналы этого аккаунта</string>
-    <string name="accounts_other_heading">Другие аккаунты</string>
-    <string name="accounts_add_another">Добавить другой аккаунт</string>
-    <string name="accounts_remove">Удалить с этого телефона</string>
-    <string name="accounts_remove_title">Удалить %1$s с этого телефона?</string>
-    <string name="accounts_remove_text">Чтобы снова использовать этот аккаунт здесь, нужно будет войти в него заново. В самом аккаунте Google ничего не изменится.</string>
-    <string name="accounts_remove_confirm">Удалить</string>
     <string name="accounts_choose_channel">Выберите канал</string>
-    <string name="accounts_choose_channel_note">Плейлисты и библиотека берутся с выбранного канала. Его можно сменить позже в аккаунте.</string>
-    <string name="accounts_switching">Переключение…</string>
-    <string name="accounts_expired">Из этого аккаунта выполнен выход. Добавьте его снова, чтобы им пользоваться.</string>
+    <string name="accounts_choose_channel_note">Плейлисты и библиотека берутся с выбранного канала.</string>
     <string name="removed_song_from_queue">«%s» удалена из очереди</string>
     <string name="downloading_tap_to_stop">Загрузка… нажмите, чтобы остановить</string>
     <string name="stop_downloading_title">Остановить загрузку?</string>
@@ -776,15 +765,8 @@
     <string name="signing_in">Вход…</string>
     <string name="accounts_add_account">Добавить аккаунт</string>
     <string name="accounts_sign_in_hint">Войдите через Google, чтобы видеть плейлисты и библиотеку</string>
-    <string name="accounts_tap_to_manage">Ваш аккаунт, каналы и синхронизация</string>
     <string name="update_card_title">Доступно обновление</string>
     <string name="update_card_text">Blazify %1$s готов к загрузке</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Ещё %1$d аккаунт на этом телефоне</item>
-        <item quantity="few">Ещё %1$d аккаунта на этом телефоне</item>
-        <item quantity="many">Ещё %1$d аккаунтов на этом телефоне</item>
-        <item quantity="other">Ещё %1$d аккаунтов на этом телефоне</item>
-    </plurals>
     <string name="mini_player_buttons">Кнопки</string>
     <string name="mini_player_buttons_desc">Три кнопки слева направо. Нажмите на место, затем выберите, что туда поставить; если выбрать уже занятую кнопку, они поменяются местами.</string>
     <string name="mini_player_buttons_reset">Сбросить</string>
@@ -862,8 +844,6 @@
     <string name="whats_new_trending_desc">Чарты и новая подборка на Главной показывают, что популярно там, где вы живёте.</string>
     <string name="whats_new_keeps_playing_title">Следующие песни <annotation type="accent">под ваше настроение</annotation></string>
     <string name="whats_new_keeps_playing_desc">После песни с Главной звучат другие на том же языке и в том же стиле, а когда список заканчивается, музыка играет дальше.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Смена аккаунта</annotation> одним касанием</string>
-    <string name="whats_new_accounts_desc">Аккаунты Google, в которые вы входите, сохраняются, и между ними можно переключаться.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Смахните вправо</annotation>, чтобы песня играла следующей</string>
     <string name="whats_new_queue_swipe_desc">В очереди больше нет блокировки: перетаскивайте, чтобы изменить порядок, смахните влево, чтобы удалить.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Распознавание музыки</annotation> слушает со звуковой волной</string>

@@ -748,25 +748,13 @@
     <string name="queue_selection">Vybrané skladby</string>
     <string name="offline_mix">Uložené v tomto telefóne</string>
     <string name="offline_mix_empty">Žiadne pripojenie a v tomto telefóne zatiaľ nie sú uložené žiadne skladby. Stiahnite si skladby na počúvanie offline.</string>
-    <string name="accounts_and_channels">Účty a kanály</string>
-    <string name="accounts_restart_note">Blazify sa reštartuje s účtom, ktorý vyberiete, a načítajú sa jeho playlisty a knižnica. Vaše stiahnuté súbory zostanú.</string>
-    <string name="accounts_channels_heading">Kanály v tomto účte</string>
-    <string name="accounts_other_heading">Ďalšie účty</string>
-    <string name="accounts_add_another">Pridať ďalší účet</string>
-    <string name="accounts_remove">Odstrániť z tohto telefónu</string>
-    <string name="accounts_remove_title">Odstrániť %1$s z tohto telefónu?</string>
-    <string name="accounts_remove_text">Ak budete chcieť tento účet tu znova použiť, budete sa doň musieť znova prihlásiť. V samotnom účte Google sa nič nezmení.</string>
-    <string name="accounts_remove_confirm">Odstrániť</string>
     <string name="accounts_choose_channel">Vyberte kanál</string>
-    <string name="accounts_choose_channel_note">Playlisty a knižnica sa načítajú z kanála, ktorý vyberiete. Neskôr ho môžete zmeniť vo svojom účte.</string>
+    <string name="accounts_choose_channel_note">Playlisty a knižnica sa načítajú z kanála, ktorý vyberiete.</string>
     <string name="signing_in">Prihlasuje sa…</string>
     <string name="accounts_add_account">Pridať účet</string>
     <string name="accounts_sign_in_hint">Prihláste sa cez Google a získajte svoje playlisty a knižnicu</string>
-    <string name="accounts_tap_to_manage">Váš účet, kanály a synchronizácia</string>
     <string name="update_card_title">Aktualizácia je k dispozícii</string>
     <string name="update_card_text">Blazify %1$s je pripravené na stiahnutie</string>
-    <string name="accounts_switching">Prepína sa…</string>
-    <string name="accounts_expired">Tento účet je odhlásený. Ak ho chcete používať, pridajte ho znova.</string>
     <string name="mini_player_buttons">Tlačidlá</string>
     <string name="mini_player_buttons_desc">Tri tlačidlá zľava doprava. Klepnite na miesto a potom na to, čo tam má byť; ak klepnete na už použité tlačidlo, tie dve sa vymenia.</string>
     <string name="mini_player_buttons_reset">Resetovať</string>
@@ -844,8 +832,6 @@
     <string name="whats_new_trending_desc">Rebríčky a nová polica na domovskej stránke ukazujú, čo je populárne tam, kde žijete.</string>
     <string name="whats_new_keeps_playing_title">Ďalej v poradí <annotation type="accent">podľa vašej nálady</annotation></string>
     <string name="whats_new_keeps_playing_desc">Po skladbe z domovskej stránky nasledujú ďalšie v jej jazyku a štýle a hudba hrá ďalej, aj keď sa zoznam skončí.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Prepínajte účty</annotation> jedným klepnutím</string>
-    <string name="whats_new_accounts_desc">Účty Google, do ktorých sa prihlásite, sa uchovajú, takže medzi nimi môžete prepínať.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Potiahnite doprava</annotation> a skladba sa prehrá ako ďalšia</string>
     <string name="whats_new_queue_swipe_desc">Front nemá zámok: potiahnutím zmeníte poradie, potiahnutím doľava odstránite.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Rozpoznávanie skladieb</annotation> počúva so zvukovou vlnou</string>
@@ -922,12 +908,6 @@
         <item quantity="few">%1$d priečinky</item>
         <item quantity="many">%1$d priečinka</item>
         <item quantity="other">%1$d priečinkov</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Ešte %1$d účet</item>
-        <item quantity="few">Ešte %1$d účty</item>
-        <item quantity="many">Ešte %1$d účtu</item>
-        <item quantity="other">Ešte %1$d účtov</item>
     </plurals>
     <string name="report_problem_what">Čo je zle?</string>
     <string name="report_kind_no_sound">Žiadny zvuk</string>

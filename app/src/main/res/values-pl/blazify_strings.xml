@@ -760,31 +760,13 @@
     <string name="queue_selection">Wybrane utwory</string>
     <string name="offline_mix">Zapisane na tym telefonie</string>
     <string name="offline_mix_empty">Brak połączenia i brak utworów zapisanych na tym telefonie. Pobierz utwory, aby słuchać offline.</string>
-    <string name="accounts_and_channels">Konta i kanały</string>
-    <string name="accounts_restart_note">Blazify uruchomi się ponownie na wybranym koncie i wczyta jego playlisty i bibliotekę. Pobrane utwory zostają.</string>
-    <string name="accounts_channels_heading">Kanały na tym koncie</string>
-    <string name="accounts_other_heading">Inne konta</string>
-    <string name="accounts_add_another">Dodaj kolejne konto</string>
-    <string name="accounts_remove">Usuń z tego telefonu</string>
-    <string name="accounts_remove_title">Usunąć %1$s z tego telefonu?</string>
-    <string name="accounts_remove_text">Aby znów używać tu tego konta, trzeba będzie się na nie ponownie zalogować. Na samym koncie Google nic się nie zmienia.</string>
-    <string name="accounts_remove_confirm">Usuń</string>
     <string name="accounts_choose_channel">Wybierz kanał</string>
-    <string name="accounts_choose_channel_note">Twoje playlisty i biblioteka pochodzą z wybranego kanału. Możesz to zmienić później na swoim koncie.</string>
+    <string name="accounts_choose_channel_note">Twoje playlisty i biblioteka pochodzą z wybranego kanału.</string>
     <string name="signing_in">Logowanie…</string>
     <string name="accounts_add_account">Dodaj konto</string>
     <string name="accounts_sign_in_hint">Zaloguj się przez Google, aby mieć swoje playlisty i bibliotekę</string>
-    <string name="accounts_tap_to_manage">Twoje konto, kanały i synchronizacja</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">Jeszcze %1$d konto</item>
-        <item quantity="few">Jeszcze %1$d konta</item>
-        <item quantity="many">Jeszcze %1$d kont</item>
-        <item quantity="other">Jeszcze %1$d konta</item>
-    </plurals>
     <string name="update_card_title">Dostępna aktualizacja</string>
     <string name="update_card_text">Blazify %1$s jest gotowe do pobrania</string>
-    <string name="accounts_switching">Przełączanie…</string>
-    <string name="accounts_expired">To konto jest wylogowane. Dodaj je ponownie, aby go używać.</string>
     <string name="mini_player_buttons">Przyciski</string>
     <string name="mini_player_buttons_desc">Trzy przyciski, od lewej do prawej. Stuknij miejsce, a potem to, co ma się tam znaleźć; stuknij już użyty, a oba zamienią się miejscami.</string>
     <string name="mini_player_buttons_reset">Resetuj</string>
@@ -862,8 +844,6 @@
     <string name="whats_new_trending_desc">Listy przebojów i nowa półka na stronie głównej pokazują, co jest popularne tam, gdzie mieszkasz.</string>
     <string name="whats_new_keeps_playing_title">Kolejne utwory <annotation type="accent">pasują do twojego nastroju</annotation></string>
     <string name="whats_new_keeps_playing_desc">Po utworze ze strony głównej grają kolejne w tym samym języku i stylu, a muzyka gra dalej, gdy lista się kończy.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Przełączaj konta</annotation> jednym stuknięciem</string>
-    <string name="whats_new_accounts_desc">Konta Google, na które się logujesz, są zapamiętywane, więc możesz się między nimi przełączać.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Przesuń w prawo</annotation>, aby odtworzyć utwór jako następny</string>
     <string name="whats_new_queue_swipe_desc">Kolejka nie ma blokady: przeciągnij, aby zmienić kolejność, przesuń w lewo, aby usunąć.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Rozpoznawanie utworów</annotation> słucha z falą dźwięku</string>

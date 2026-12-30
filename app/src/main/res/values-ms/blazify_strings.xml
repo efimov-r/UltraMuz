@@ -739,25 +739,13 @@
     <string name="queue_selection">Lagu dipilih</string>
     <string name="offline_mix">Disimpan pada telefon ini</string>
     <string name="offline_mix_empty">Tiada sambungan, dan belum ada lagu disimpan pada telefon ini. Muat turun lagu untuk mendengar di luar talian.</string>
-    <string name="accounts_and_channels">Akaun dan saluran</string>
-    <string name="accounts_restart_note">Blazify dimulakan semula pada akaun yang anda pilih, dan senarai main serta pustakanya dimuatkan. Muat turun anda kekal.</string>
-    <string name="accounts_channels_heading">Saluran pada akaun ini</string>
-    <string name="accounts_other_heading">Akaun lain</string>
-    <string name="accounts_add_another">Tambah akaun lain</string>
-    <string name="accounts_remove">Buang daripada telefon ini</string>
-    <string name="accounts_remove_title">Buang %1$s daripada telefon ini?</string>
-    <string name="accounts_remove_text">Untuk menggunakan akaun ini di sini semula, anda perlu log masuk sekali lagi. Tiada apa-apa yang berubah pada akaun Google itu sendiri.</string>
-    <string name="accounts_remove_confirm">Buang</string>
     <string name="accounts_choose_channel">Pilih saluran</string>
-    <string name="accounts_choose_channel_note">Senarai main dan pustaka anda datang daripada saluran yang anda pilih. Anda boleh menukarnya kemudian dalam akaun anda.</string>
+    <string name="accounts_choose_channel_note">Senarai main dan pustaka anda datang daripada saluran yang anda pilih.</string>
     <string name="signing_in">Sedang log masuk…</string>
     <string name="accounts_add_account">Tambah akaun</string>
     <string name="accounts_sign_in_hint">Log masuk dengan Google untuk senarai main dan pustaka anda</string>
-    <string name="accounts_tap_to_manage">Akaun, saluran dan penyegerakan anda</string>
     <string name="update_card_title">Kemas kini tersedia</string>
     <string name="update_card_text">Blazify %1$s sedia untuk dimuat turun</string>
-    <string name="accounts_switching">Menukar…</string>
-    <string name="accounts_expired">Akaun itu telah log keluar. Tambahkannya semula untuk menggunakannya.</string>
     <string name="mini_player_buttons">Butang</string>
     <string name="mini_player_buttons_desc">Tiga butang, dari kiri ke kanan. Ketik satu tempat, kemudian apa yang hendak diletakkan di situ; ketik butang yang sudah digunakan dan kedua-duanya bertukar tempat.</string>
     <string name="mini_player_buttons_reset">Set semula</string>
@@ -835,8 +823,6 @@
     <string name="whats_new_trending_desc">Carta dan rak baharu di Utama menunjukkan apa yang popular di tempat anda.</string>
     <string name="whats_new_keeps_playing_title">Lagu seterusnya <annotation type="accent">sepadan dengan mood anda</annotation></string>
     <string name="whats_new_keeps_playing_desc">Lagu dari Utama disusuli lebih banyak lagu dalam bahasa dan gaya yang sama, dan muzik terus dimainkan apabila senarai tamat.</string>
-    <string name="whats_new_accounts_title"><annotation type="accent">Tukar akaun</annotation> dengan satu ketikan</string>
-    <string name="whats_new_accounts_desc">Akaun Google yang anda log masuk disimpan, jadi anda boleh beralih antara akaun.</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">Leret ke kanan</annotation> untuk memainkan lagu seterusnya</string>
     <string name="whats_new_queue_swipe_desc">Barisan tidak berkunci: seret untuk menyusun semula, leret ke kiri untuk membuang.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">Pengecaman lagu</annotation> mendengar dengan gelombang bunyi</string>
@@ -907,9 +893,6 @@
     </plurals>
     <plurals name="local_music_folders_some">
         <item quantity="other">%1$d folder</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="other">%1$d akaun lagi</item>
     </plurals>
     <string name="report_problem_what">Apa masalahnya?</string>
     <string name="report_kind_no_sound">Tiada bunyi</string>

@@ -732,25 +732,13 @@
     <string name="queue_selection">തിരഞ്ഞെടുത്ത പാട്ടുകൾ</string>
     <string name="offline_mix">ഈ ഫോണിൽ സേവ് ചെയ്തവ</string>
     <string name="offline_mix_empty">കണക്ഷനില്ല, ഈ ഫോണിൽ ഇതുവരെ പാട്ടുകളൊന്നും സേവ് ചെയ്തിട്ടുമില്ല. ഓഫ്‌ലൈനായി കേൾക്കാൻ പാട്ടുകൾ ഡൗൺലോഡ് ചെയ്യുക.</string>
-    <string name="accounts_and_channels">അക്കൗണ്ടുകളും ചാനലുകളും</string>
-    <string name="accounts_restart_note">നിങ്ങൾ തിരഞ്ഞെടുക്കുന്നതിൽ Blazify റീസ്റ്റാർട്ട് ആകും, അതിന്റെ പ്ലേലിസ്റ്റുകളും ലൈബ്രറിയും വരും. നിങ്ങളുടെ ഡൗൺലോഡുകൾ അതേപടി നിലനിൽക്കും.</string>
-    <string name="accounts_channels_heading">ഈ അക്കൗണ്ടിലെ ചാനലുകൾ</string>
-    <string name="accounts_other_heading">മറ്റ് അക്കൗണ്ടുകൾ</string>
-    <string name="accounts_add_another">മറ്റൊരു അക്കൗണ്ട് ചേർക്കുക</string>
-    <string name="accounts_remove">ഈ ഫോണിൽ നിന്ന് നീക്കം ചെയ്യുക</string>
-    <string name="accounts_remove_title">%1$s ഈ ഫോണിൽ നിന്ന് നീക്കം ചെയ്യണോ?</string>
-    <string name="accounts_remove_text">ഈ അക്കൗണ്ട് ഇവിടെ വീണ്ടും ഉപയോഗിക്കാൻ, നിങ്ങൾ വീണ്ടും സൈൻ ഇൻ ചെയ്യേണ്ടി വരും. Google അക്കൗണ്ടിൽ തന്നെ ഒന്നും മാറുന്നില്ല.</string>
-    <string name="accounts_remove_confirm">നീക്കം ചെയ്യുക</string>
     <string name="accounts_choose_channel">ഒരു ചാനൽ തിരഞ്ഞെടുക്കുക</string>
-    <string name="accounts_choose_channel_note">നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ചാനലിൽ നിന്നാണ് പ്ലേലിസ്റ്റുകളും ലൈബ്രറിയും വരുന്നത്. പിന്നീട് നിങ്ങളുടെ അക്കൗണ്ടിൽ ഇത് മാറ്റാം.</string>
+    <string name="accounts_choose_channel_note">നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ചാനലിൽ നിന്നാണ് പ്ലേലിസ്റ്റുകളും ലൈബ്രറിയും വരുന്നത്.</string>
     <string name="signing_in">സൈൻ ഇൻ ചെയ്യുന്നു…</string>
     <string name="accounts_add_account">ഒരു അക്കൗണ്ട് ചേർക്കുക</string>
     <string name="accounts_sign_in_hint">നിങ്ങളുടെ പ്ലേലിസ്റ്റുകൾക്കും ലൈബ്രറിക്കുമായി Google ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക</string>
-    <string name="accounts_tap_to_manage">നിങ്ങളുടെ അക്കൗണ്ട്, ചാനലുകൾ, സിങ്ക്</string>
     <string name="update_card_title">അപ്‌ഡേറ്റ് ലഭ്യമാണ്</string>
     <string name="update_card_text">Blazify %1$s ഡൗൺലോഡ് ചെയ്യാൻ തയ്യാർ</string>
-    <string name="accounts_switching">മാറുന്നു…</string>
-    <string name="accounts_expired">ആ അക്കൗണ്ട് സൈൻ ഔട്ട് ആയി. ഉപയോഗിക്കാൻ വീണ്ടും ചേർക്കുക.</string>
     <string name="mini_player_buttons">ബട്ടണുകൾ</string>
     <string name="mini_player_buttons_desc">ഇടത്തുനിന്ന് വലത്തോട്ട് മൂന്ന് ബട്ടണുകൾ. ഒരു സ്ഥാനം ടാപ്പ് ചെയ്യുക, പിന്നെ അവിടെ എന്ത് വേണമെന്നും; ഇതിനകം ഉപയോഗത്തിലുള്ള ഒന്ന് ടാപ്പ് ചെയ്താൽ രണ്ടും സ്ഥാനം മാറും.</string>
     <string name="mini_player_buttons_reset">റീസെറ്റ്</string>
@@ -830,8 +818,6 @@
     <string name="whats_new_trending_desc">നിങ്ങൾ താമസിക്കുന്നിടത്ത് എന്താണ് ജനപ്രിയമെന്ന് ചാർട്ടുകളും ഹോമിലെ പുതിയ ഷെൽഫും കാണിക്കുന്നു.</string>
     <string name="whats_new_keeps_playing_title">അടുത്തത് <annotation type="accent">നിങ്ങളുടെ മൂഡിന് ചേരുന്നു</annotation></string>
     <string name="whats_new_keeps_playing_desc">ഹോമിൽ നിന്നുള്ള ഒരു പാട്ടിന് ശേഷം അതേ ഭാഷയിലും ശൈലിയിലുമുള്ള കൂടുതൽ പാട്ടുകൾ വരും, ഒരു ലിസ്റ്റ് തീർന്നാലും സംഗീതം തുടരും.</string>
-    <string name="whats_new_accounts_title">ഒറ്റ ടാപ്പിൽ <annotation type="accent">അക്കൗണ്ടുകൾ മാറുക</annotation></string>
-    <string name="whats_new_accounts_desc">നിങ്ങൾ സൈൻ ഇൻ ചെയ്യുന്ന Google അക്കൗണ്ടുകൾ സൂക്ഷിക്കുന്നു, അതിനാൽ അവയ്ക്കിടയിൽ മാറാം.</string>
     <string name="whats_new_queue_swipe_title">ഒരു പാട്ട് അടുത്തതായി പ്ലേ ചെയ്യാൻ <annotation type="accent">വലത്തോട്ട് സ്വൈപ്പ് ചെയ്യുക</annotation></string>
     <string name="whats_new_queue_swipe_desc">ക്യൂവിന് ലോക്കില്ല: ക്രമം മാറ്റാൻ വലിച്ചിടുക, നീക്കം ചെയ്യാൻ ഇടത്തോട്ട് സ്വൈപ്പ് ചെയ്യുക.</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">പാട്ട് തിരിച്ചറിയൽ</annotation> ഒരു ശബ്ദതരംഗത്തോടെ കേൾക്കുന്നു</string>
@@ -912,10 +898,6 @@
     <plurals name="local_music_folders_some">
         <item quantity="one">%1$d ഫോൾഡർ</item>
         <item quantity="other">%1$d ഫോൾഡറുകൾ</item>
-    </plurals>
-    <plurals name="accounts_more_saved">
-        <item quantity="one">%1$d അക്കൗണ്ട് കൂടി</item>
-        <item quantity="other">%1$d അക്കൗണ്ടുകൾ കൂടി</item>
     </plurals>
     <string name="report_problem_what">എന്താണ് പ്രശ്നം?</string>
     <string name="report_kind_no_sound">ശബ്ദം വരുന്നില്ല</string>

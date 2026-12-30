@@ -739,19 +739,8 @@
     <string name="queue_selection">已选歌曲</string>
     <string name="offline_mix">已保存在本机</string>
     <string name="offline_mix_empty">没有网络连接，本机也还没有保存歌曲。下载歌曲即可离线收听。</string>
-    <string name="accounts_and_channels">账号和频道</string>
-    <string name="accounts_restart_note">Blazify 将以你选择的账号重新启动，并载入其播放列表和媒体库。你的下载内容会保留。</string>
-    <string name="accounts_channels_heading">此账号下的频道</string>
-    <string name="accounts_other_heading">其他账号</string>
-    <string name="accounts_add_another">添加其他账号</string>
-    <string name="accounts_remove">从本机移除</string>
-    <string name="accounts_remove_title">要从这部手机移除 %1$s 吗？</string>
-    <string name="accounts_remove_text">若要在这里再次使用此账号，需要重新登录。Google 账号本身不会有任何变化。</string>
-    <string name="accounts_remove_confirm">移除</string>
     <string name="accounts_choose_channel">选择频道</string>
-    <string name="accounts_choose_channel_note">你的播放列表和媒体库来自所选频道。之后可以在账号中更改。</string>
-    <string name="accounts_switching">正在切换…</string>
-    <string name="accounts_expired">该账号已退出登录。请重新添加后使用。</string>
+    <string name="accounts_choose_channel_note">你的播放列表和媒体库来自所选频道。</string>
     <string name="removed_song_from_queue">已从待播列表中移除“%s”</string>
     <string name="downloading_tap_to_stop">正在下载… 点按即可停止</string>
     <string name="stop_downloading_title">要停止下载吗？</string>
@@ -761,12 +750,8 @@
     <string name="signing_in">正在登录…</string>
     <string name="accounts_add_account">添加账号</string>
     <string name="accounts_sign_in_hint">使用 Google 登录以查看播放列表和媒体库</string>
-    <string name="accounts_tap_to_manage">你的账号、频道和同步</string>
     <string name="update_card_title">有可用更新</string>
     <string name="update_card_text">Blazify %1$s 已可下载</string>
-    <plurals name="accounts_more_saved">
-        <item quantity="other">此手机上还有 %1$d 个账号</item>
-    </plurals>
     <string name="mini_player_buttons">按钮</string>
     <string name="mini_player_buttons_desc">三个按钮，从左到右。先点一个位置，再选放在那里的按钮；选已在用的按钮时，两者会互换位置。</string>
     <string name="mini_player_buttons_reset">重置</string>
@@ -844,8 +829,6 @@
     <string name="whats_new_trending_desc">排行榜和首页的新栏目会显示你所在地区的流行内容。</string>
     <string name="whats_new_keeps_playing_title">接下来的歌曲<annotation type="accent">契合你的心情</annotation></string>
     <string name="whats_new_keeps_playing_desc">从首页播放一首歌后，会接着播放同语言、同风格的歌曲；列表结束后音乐也会继续播放。</string>
-    <string name="whats_new_accounts_title">一键<annotation type="accent">切换账号</annotation></string>
-    <string name="whats_new_accounts_desc">你登录过的 Google 账号都会保留，方便在它们之间切换。</string>
     <string name="whats_new_queue_swipe_title"><annotation type="accent">向右滑动</annotation>即可下一首播放</string>
     <string name="whats_new_queue_swipe_desc">待播列表不再锁定：拖动可调整顺序，向左滑动可移除。</string>
     <string name="whats_new_recognition_wave_title"><annotation type="accent">听歌识曲</annotation>用声波显示聆听状态</string>

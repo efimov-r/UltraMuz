@@ -72686,7 +72686,6 @@ SPLcom/blazify/music/constants/PreferenceKeysKt;->getPlayerBackgroundStyleKey()L
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getPlayerButtonsStyleKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getPlayerDesignKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getPlayerVolumeKey()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getProxyEnabledKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getPureBlackKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getQuickPicksKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getRandomizeHomeOrderKey()Landroidx/datastore/preferences/core/Preferences$Key;

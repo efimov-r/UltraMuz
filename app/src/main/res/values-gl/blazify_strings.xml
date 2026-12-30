@@ -80,7 +80,6 @@
     <string name="app_language">Idioma da aplicación</string>
     <string name="lyrics_provider_priority">Prioridade do provedor de letras</string>
     <string name="lyrics_provider_priority_desc">Arrastrar para reordenar os provedores por preferencia. A posición máis alta significa maior prioridade</string>
-    <string name="proxy_password">Contrasinal de proxy</string>
     <string name="auto_radio_queue">Cola da radio automática</string>
     <string name="auto_radio_queue_desc">Crear automaticamente unha cola de radio cando se reproduce unha canción desde a procura ou o inicio</string>
     <string name="enable_similar_content">Activar contido semellante</string>
@@ -224,7 +223,6 @@
     <string name="copied_title">Título copiado</string>
     <string name="copied_artist">Artista copiado</string>
     <string name="error_playing">Erro na reprodución</string>
-    <string name="failed_to_parse_proxy">Erro ao analizar o URL do proxy</string>
     <string name="error_playback_failed">Fallo na reprodución</string>
     <string name="previous">Anterior</string>
     <string name="play_pause">Reproducir/Pausar</string>
@@ -398,7 +396,6 @@
     <string name="sort_descending">Orde descendente</string>
     <string name="edit_playlist_cover">Editar portada da lista de reprodución</string>
     <string name="edit_playlist_cover_note">NOTA: a túa conta debe estar ligada a un número de teléfono e verificada en YouTube Music para cambiar a portada da lista de reprodución</string>
-    <string name="proxy">Proxy</string>
     <string name="sleep_timer_stop_after_current_song_title">Parar ao rematar a canción actual</string>
     <string name="crop_album_art_desc">Forzar unha relación de aspecto cadrada cortando as miniaturas de vídeo</string>
     <string name="wavy">Ondulado</string>
@@ -475,7 +472,6 @@
     <string name="more_content">Máis contido</string>
     <string name="set_quick_picks">Definir seleccións rápidas</string>
     <string name="last_song_listened">Baseado na última canción que escoitaches</string>
-    <string name="proxy_username">Usuario do proxy</string>
     <string name="repeat_times">Reproducir isto varias veces</string>
     <string name="repeat_times_hint">Repite a canción un número de veces e despois continúa</string>
     <string name="repeat_times_left">Quedan %1$d</string>
@@ -616,7 +612,6 @@
     <string name="show_artist_description_desc">Amosar a biografía nas páxinas de artista</string>
     <string name="show_artist_subscriber_desc">Amosar o número de subscritores nas páxinas de artista</string>
     <string name="show_monthly_listeners_desc">Amosar os oíntes mensuais nas páxinas de artista</string>
-    <string name="proxy_enabled_desc">Enviar o tráfico da aplicación a través do teu propio servidor proxy</string>
     <string name="show_wrapped_card_desc">Amosar a tarxeta do Resumo na pantalla de inicio</string>
     <string name="wrapped_group_title">Resumo</string>
     <string name="language_group_title">Idioma</string>
@@ -652,7 +647,6 @@
     <string name="local_music_permission">Blazify precisa permiso para ler ficheiros de audio</string>
     <string name="blaze_greeting_default_name">Amante da música</string>
     <string name="star_prompt_yes">Darlle unha estrela</string>
-    <string name="settings_group_connections">Conexións</string>
     <string name="downloading_tap_to_stop">Descargando… toca para deter</string>
     <string name="stop_downloading_title">Deter a descarga?</string>
     <string name="stop_downloading_text">As cancións en espera ou en descarga detéñense. As que xa remataron quedan no teléfono.</string>
@@ -886,28 +880,4 @@
     <string name="whats_new_report_language_desc">Que fallou e que se envía xa está en 40 linguas.</string>
     <string name="whats_new_long_words_title">A biblioteca admite <annotation type="accent">palabras longas</annotation></string>
     <string name="whats_new_long_words_desc">En ruso e noutras linguas con palabras longas, o botón Importar acúrtase para caber e os títulos xa non se parten no medio dunha palabra.</string>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Conexión</string>
-    <string name="connection_tagline">Escolle como chega Blazify a internet. Axuda cando unha rede bloquea a música.</string>
-    <string name="hint_connection">Proxy, DNS seguro, proba de conexión</string>
-    <string name="connection_direct">Conexión directa</string>
-    <string name="connection_through_proxy">A través do teu proxy</string>
-    <string name="connection_normal_dns">DNS normal</string>
-    <string name="connection_secure_dns_with">DNS seguro: %1$s</string>
-    <string name="connection_test">Probar conexión</string>
-    <string name="connection_testing">Probando…</string>
-    <string name="connection_test_ok">YouTube respondeu en %1$d ms</string>
-    <string name="connection_test_failed">Non se pode chegar a YouTube. Revisa o enderezo ou proba outra rede.</string>
-    <string name="connection_restart_needed">Reinicia Blazify para usar o novo proxy</string>
-    <string name="connection_restart">Reiniciar</string>
-    <string name="connection_use_proxy">Usar un proxy</string>
-    <string name="connection_proxy_address">Enderezo</string>
-    <string name="connection_proxy_address_hint">host:porto, por exemplo 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Escríbeo como host:porto, por exemplo 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">O proxy precisa usuario e contrasinal</string>
-    <string name="connection_save">Gardar</string>
-    <string name="connection_saved">Gardado</string>
-    <string name="secure_dns">DNS seguro</string>
-    <string name="secure_dns_desc">Busca enderezos por unha ligazón cifrada, así unha rede que bloquea buscas non para a túa música</string>
-    <string name="secure_dns_off">Desactivado</string>
 </resources>

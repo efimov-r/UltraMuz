@@ -54,7 +54,6 @@
     <string name="yt_sync">Automata szinkronizálás a fiókkal</string>
     <string name="more_content">Több tartalom</string>
     <string name="general">Általános</string>
-    <string name="proxy">Proxy</string>
     <string name="set_quick_picks">Gyors voksok kiválasztása</string>
     <string name="last_song_listened">Vegye alapul a legutolsó lejátszott dalt</string>
     <string name="app_language">App nyelve</string>
@@ -115,8 +114,6 @@
     <string name="edit_playlist_cover_note_wait">Kérem legyen türelemmel amíg a kiválasztott kép megjelenik a lejátszási lista borítóján</string>
     <string name="choose_from_library">Választás mappából</string>
     <string name="remove_custom_image">Egyedi kép eltávolítása</string>
-    <string name="proxy_username">Proxy felhasználónév</string>
-    <string name="proxy_password">Proxy jelszó</string>
     <string name="updater">Frissítések</string>
     <string name="check_for_updates">Frissítések automatikus keresése</string>
     <string name="update_notifications">Frissítések értesítéseinek bekapcsolása</string>
@@ -360,7 +357,6 @@
     <string name="copied_title">Cím másolva</string>
     <string name="copied_artist">Előadó másolva</string>
     <string name="error_playing">Lejátszási hiba</string>
-    <string name="failed_to_parse_proxy">Proxy URL feldolgozása sikertelen</string>
     <string name="error_playback_failed">Lejátszás sikertelen</string>
     <string name="previous">Előző</string>
     <string name="play_pause">Lejátszás/Szünet</string>
@@ -617,7 +613,6 @@
     <string name="show_artist_description_desc">Az előadó életrajzának megjelenítése az előadói oldalakon</string>
     <string name="show_artist_subscriber_desc">Feliratkozók számának megjelenítése az előadói oldalakon</string>
     <string name="show_monthly_listeners_desc">Havi hallgatók megjelenítése az előadói oldalakon</string>
-    <string name="proxy_enabled_desc">Az alkalmazás forgalmának átirányítása saját proxyszerveren keresztül</string>
     <string name="show_wrapped_card_desc">A Wrapped kártya megjelenítése a kezdőképernyőn</string>
     <string name="wrapped_group_title">Wrapped összegzés</string>
     <string name="language_group_title">Nyelv</string>
@@ -657,7 +652,6 @@
     <string name="local_music_permission">A Blazifynak engedély kell a hangfájlok olvasásához</string>
     <string name="blaze_greeting_default_name">Zenerajongó</string>
     <string name="star_prompt_yes">Csillagot adok</string>
-    <string name="settings_group_connections">Kapcsolatok</string>
     <string name="downloading_tap_to_stop">Letöltés… koppints a leállításhoz</string>
     <string name="stop_downloading_title">Leállítod a letöltést?</string>
     <string name="stop_downloading_text">A még várakozó vagy érkező dalok letöltése leáll. A már befejezett dalok a telefonodon maradnak.</string>
@@ -917,28 +911,4 @@
         <item quantity="one">%1$d dal letöltése</item>
         <item quantity="other">%1$d dal letöltése</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Kapcsolat</string>
-    <string name="connection_tagline">Válaszd ki, hogyan éri el a Blazify az internetet. Segít, ha egy hálózat zenét tilt.</string>
-    <string name="hint_connection">Proxy, biztonságos DNS, kapcsolatteszt</string>
-    <string name="connection_direct">Közvetlen kapcsolat</string>
-    <string name="connection_through_proxy">A proxyd útján</string>
-    <string name="connection_normal_dns">Normál DNS</string>
-    <string name="connection_secure_dns_with">Biztonságos DNS: %1$s</string>
-    <string name="connection_test">Kapcsolat tesztelése</string>
-    <string name="connection_testing">Tesztelés…</string>
-    <string name="connection_test_ok">A YouTube %1$d ms alatt válaszolt</string>
-    <string name="connection_test_failed">A YouTube nem érhető el. Ellenőrizd a címet, vagy próbálj másik hálózatot.</string>
-    <string name="connection_restart_needed">Indítsd újra a Blazifyt az új proxy használatához</string>
-    <string name="connection_restart">Újraindítás</string>
-    <string name="connection_use_proxy">Proxy használata</string>
-    <string name="connection_proxy_address">Cím</string>
-    <string name="connection_proxy_address_hint">gazdagép:port, például 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Írd gazdagép:port formában, például 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">A proxy felhasználónevet és jelszót kér</string>
-    <string name="connection_save">Mentés</string>
-    <string name="connection_saved">Mentve</string>
-    <string name="secure_dns">Biztonságos DNS</string>
-    <string name="secure_dns_desc">Titkosított kapcsolaton keresi a címeket, így a lekérdezéseket tiltó hálózat sem állítja le a zenédet</string>
-    <string name="secure_dns_off">Ki</string>
 </resources>

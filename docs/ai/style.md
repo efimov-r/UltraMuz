@@ -78,7 +78,7 @@ val state =
 - Состояние между потоками — `@Volatile`, блокировки — `synchronized`, фон — корутины на `Dispatchers.IO`.
 - Варианты результата — `sealed interface` с `data class` и `data object`.
 - Логи — `Timber.tag(TAG)`.
-- Правило без Android выносится в чистую `internal`-функцию или `object`, чтобы его проверил тест: `parseProxyAddress`, `RadioPicks.isClip`, `WhatsNewGate.decide`. Для подмены в тестах есть функции с суффиксом `ForTest`.
+- Правило без Android выносится в чистую `internal`-функцию или `object`, чтобы его проверил тест: `RadioPicks.isClip`, `WhatsNewGate.decide`. Для подмены в тестах есть функции с суффиксом `ForTest`.
 
 ### Compose
 
@@ -108,6 +108,6 @@ KDoc — у функций и классов с неочевидным прав�
 ## Тексты для людей
 
 - README, ROADMAP, changelog, строки интерфейса: простой английский, короткие предложения, что изменилось для слушателя, без внутренних терминов.
-- Строки — в `blazify_strings.xml`, имя `snake_case` с областью впереди: `connection_test_ok`. Пояснение под переключателем — то же имя с `_desc`. Разделы файла отмечены XML-комментариями.
+- Строки — в `blazify_strings.xml`, имя `snake_case` с областью впереди: `search_offline_notice`. Пояснение под переключателем — то же имя с `_desc`. Разделы файла отмечены XML-комментариями.
 - «Blazify», «Blaze», «Blaze Together» не переводятся.
 - Память проекта (`AGENTS.md`, `docs/ai/`) — на русском, коротко.

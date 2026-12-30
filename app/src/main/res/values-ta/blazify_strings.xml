@@ -154,14 +154,11 @@
     <string name="choose_from_library">நூலகத்திலிருந்து தேர்வுசெய்</string>
     <string name="remove_custom_image">தனிப்பயன் படத்தை அகற்று</string>
     <string name="general">பொது</string>
-    <string name="proxy">ப்ராக்ஸி</string>
     <string name="set_quick_picks">விரைவுத் தேர்வுகளை அமை</string>
     <string name="last_song_listened">நீங்கள் கடைசியாகக் கேட்ட பாடலின் அடிப்படையில்</string>
     <string name="app_language">ஆப் மொழி</string>
     <string name="lyrics_provider_priority">பாடல் வரி வழங்குநர் முன்னுரிமை</string>
     <string name="lyrics_provider_priority_desc">விருப்பப்படி வழங்குநர்களை மறுவரிசைப்படுத்த இழுக்கவும். மேலே இருப்பது அதிக முன்னுரிமை</string>
-    <string name="proxy_username">ப்ராக்ஸி பயனர்பெயர்</string>
-    <string name="proxy_password">ப்ராக்ஸி கடவுச்சொல்</string>
     <string name="auto_radio_queue">தானியங்கு ரேடியோ வரிசை</string>
     <string name="auto_radio_queue_desc">தேடல் அல்லது முகப்பிலிருந்து பாடலை இயக்கும்போது தானாக ரேடியோ வரிசையை உருவாக்கு</string>
     <string name="enable_similar_content">ஒத்த உள்ளடக்கத்தை இயக்கு</string>
@@ -371,7 +368,6 @@
     <string name="copied_title">தலைப்பு நகலெடுக்கப்பட்டது</string>
     <string name="copied_artist">கலைஞர் நகலெடுக்கப்பட்டது</string>
     <string name="error_playing">இயக்கப் பிழை</string>
-    <string name="failed_to_parse_proxy">ப்ராக்ஸி URL ஐப் பகுக்க முடியவில்லை</string>
     <string name="error_playback_failed">இயக்கம் தோல்வியடைந்தது</string>
     <string name="error_age_restricted">இந்தப் பாடலுக்கு வயது வரம்பு உள்ளது, Blazify இன்னும் வயது வரம்புள்ள பாடல்களை இயக்க முடியாது.</string>
     <string name="error_job_cancelled">இந்த வீடியோவை இயக்க முடியாது. மீண்டும் முயலவும் அல்லது அடுத்த பாடலுக்குச் செல்லவும்.</string>
@@ -608,7 +604,6 @@
     <string name="show_artist_description_desc">கலைஞர் பக்கங்களில் கலைஞரின் சுயவிவரக் குறிப்பைக் காட்டு</string>
     <string name="show_artist_subscriber_desc">கலைஞர் பக்கங்களில் சந்தாதாரர் எண்ணிக்கையைக் காட்டு</string>
     <string name="show_monthly_listeners_desc">கலைஞர் பக்கங்களில் மாதாந்திர கேட்போரைக் காட்டு</string>
-    <string name="proxy_enabled_desc">ஆப் டிராஃபிக்கை உங்கள் சொந்த ப்ராக்ஸி சர்வர் வழியாக அனுப்பு</string>
     <string name="show_wrapped_card_desc">முகப்புத் திரையில் Wrapped அட்டையைக் காட்டு</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">மொழி</string>
@@ -644,7 +639,6 @@
     <string name="local_music_permission">ஆடியோ கோப்புகளைப் படிக்க Blazify க்கு அனுமதி தேவை</string>
     <string name="blaze_greeting_default_name">இசைப் பிரியர்</string>
     <string name="star_prompt_yes">ஸ்டார் கொடு</string>
-    <string name="settings_group_connections">இணைப்புகள்</string>
     <string name="downloading_tap_to_stop">பதிவிறக்குகிறது… நிறுத்தத் தட்டவும்</string>
     <string name="stop_downloading_title">பதிவிறக்கத்தை நிறுத்தவா?</string>
     <string name="stop_downloading_text">காத்திருக்கும் அல்லது வந்துகொண்டிருக்கும் பாடல்கள் நிறுத்தப்படும். ஏற்கனவே முடிந்த பாடல்கள் உங்கள் ஃபோனில் இருக்கும்.</string>
@@ -886,28 +880,4 @@
     <string name="whats_new_report_language_desc">என்ன தவறு நடந்தது, என்ன அனுப்பப்படுகிறது என்பவை இப்போது 40 மொழிகளில் உள்ளன.</string>
     <string name="whats_new_long_words_title">நூலகத்தில் <annotation type="accent">நீண்ட சொற்களுக்கும்</annotation> இடம்</string>
     <string name="whats_new_long_words_desc">ரஷ்ய மொழி போன்ற நீண்ட சொற்கள் கொண்ட மொழிகளில், இறக்குமதி பொத்தான் பொருந்தும்படி சுருங்குகிறது; தலைப்புகள் இனி சொல்லின் நடுவில் உடையாது.</string>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">இணைப்பு</string>
-    <string name="connection_tagline">Blazify இணையத்தை எப்படி அடைய வேண்டும் எனத் தேர்ந்தெடுங்கள். ஒரு நெட்வொர்க் இசையைத் தடுக்கும்போது உதவும்.</string>
-    <string name="hint_connection">ப்ராக்ஸி, பாதுகாப்பான DNS, இணைப்புச் சோதனை</string>
-    <string name="connection_direct">நேரடி இணைப்பு</string>
-    <string name="connection_through_proxy">உங்கள் ப்ராக்ஸி வழியாக</string>
-    <string name="connection_normal_dns">சாதாரண DNS</string>
-    <string name="connection_secure_dns_with">பாதுகாப்பான DNS: %1$s</string>
-    <string name="connection_test">இணைப்பைச் சோதி</string>
-    <string name="connection_testing">சோதிக்கிறது…</string>
-    <string name="connection_test_ok">YouTube %1$d ms-இல் பதிலளித்தது</string>
-    <string name="connection_test_failed">YouTube-ஐ அடைய முடியவில்லை. முகவரியைச் சரிபாருங்கள் அல்லது வேறு நெட்வொர்க்கை முயலுங்கள்.</string>
-    <string name="connection_restart_needed">புதிய ப்ராக்ஸியைப் பயன்படுத்த Blazify-ஐ மீண்டும் தொடங்குங்கள்</string>
-    <string name="connection_restart">மீண்டும் தொடங்கு</string>
-    <string name="connection_use_proxy">ப்ராக்ஸியைப் பயன்படுத்து</string>
-    <string name="connection_proxy_address">முகவரி</string>
-    <string name="connection_proxy_address_hint">host:port, எ.கா. 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">host:port எனும் வடிவில் எழுதுங்கள், எ.கா. 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">ப்ராக்ஸிக்குப் பயனர்பெயரும் கடவுச்சொல்லும் தேவை</string>
-    <string name="connection_save">சேமி</string>
-    <string name="connection_saved">சேமிக்கப்பட்டது</string>
-    <string name="secure_dns">பாதுகாப்பான DNS</string>
-    <string name="secure_dns_desc">மறைகுறியாக்கப்பட்ட இணைப்பில் முகவரிகளைத் தேடுகிறது, எனவே தேடலைத் தடுக்கும் நெட்வொர்க் உங்கள் இசையை நிறுத்த முடியாது</string>
-    <string name="secure_dns_off">முடக்கம்</string>
 </resources>

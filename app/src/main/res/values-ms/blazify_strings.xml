@@ -157,14 +157,11 @@
     <string name="choose_from_library">Pilih daripada galeri</string>
     <string name="remove_custom_image">Buang imej tersuai</string>
     <string name="general">Umum</string>
-    <string name="proxy">Proksi</string>
     <string name="set_quick_picks">Tetapkan pilihan segera</string>
     <string name="last_song_listened">Berdasarkan lagu terakhir yang anda dengar</string>
     <string name="app_language">Bahasa aplikasi</string>
     <string name="lyrics_provider_priority">Keutamaan penyedia lirik</string>
     <string name="lyrics_provider_priority_desc">Seret untuk menyusun semula penyedia mengikut pilihan. Kedudukan lebih tinggi bermaksud keutamaan lebih tinggi</string>
-    <string name="proxy_username">Nama pengguna proksi</string>
-    <string name="proxy_password">Kata laluan proksi</string>
     <string name="auto_radio_queue">Barisan radio automatik</string>
     <string name="auto_radio_queue_desc">Cipta barisan radio secara automatik apabila memainkan lagu dari carian atau laman utama</string>
     <string name="enable_similar_content">Dayakan kandungan serupa</string>
@@ -374,7 +371,6 @@
     <string name="copied_title">Tajuk disalin</string>
     <string name="copied_artist">Artis disalin</string>
     <string name="error_playing">Ralat main balik</string>
-    <string name="failed_to_parse_proxy">Gagal menghuraikan URL proksi</string>
     <string name="error_playback_failed">Main balik gagal</string>
     <string name="error_age_restricted">Lagu ini mempunyai sekatan umur, dan Blazify belum boleh memainkan lagu bersekatan umur.</string>
     <string name="error_job_cancelled">Video ini tidak tersedia untuk dimainkan. Cuba lagi atau langkau ke lagu seterusnya.</string>
@@ -611,7 +607,6 @@
     <string name="show_artist_description_desc">Tunjukkan biodata artis pada halaman artis</string>
     <string name="show_artist_subscriber_desc">Tunjukkan bilangan pelanggan pada halaman artis</string>
     <string name="show_monthly_listeners_desc">Tunjukkan pendengar bulanan pada halaman artis</string>
-    <string name="proxy_enabled_desc">Halakan trafik aplikasi melalui pelayan proksi anda sendiri</string>
     <string name="show_wrapped_card_desc">Tunjukkan kad Wrapped pada skrin utama</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Bahasa</string>
@@ -647,7 +642,6 @@
     <string name="local_music_permission">Blazify memerlukan kebenaran untuk membaca fail audio</string>
     <string name="blaze_greeting_default_name">Peminat Muzik</string>
     <string name="star_prompt_yes">Beri bintang</string>
-    <string name="settings_group_connections">Sambungan</string>
     <string name="downloading_tap_to_stop">Memuat turun… ketik untuk berhenti</string>
     <string name="stop_downloading_title">Hentikan muat turun?</string>
     <string name="stop_downloading_text">Lagu yang masih menunggu atau sedang dimuat turun akan dihentikan. Lagu yang sudah selesai kekal pada telefon anda.</string>
@@ -881,28 +875,4 @@
     <string name="whats_new_report_language_desc">Apa yang tidak kena dan apa yang dihantar kini tersedia dalam 40 bahasa.</string>
     <string name="whats_new_long_words_title">Pustaka kini memuatkan <annotation type="accent">perkataan panjang</annotation></string>
     <string name="whats_new_long_words_desc">Dalam bahasa Rusia dan bahasa lain yang perkataannya panjang, butang Import memendek supaya muat dan tajuk tidak lagi terputus di tengah perkataan.</string>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Sambungan</string>
-    <string name="connection_tagline">Pilih cara Blazify mencapai internet. Membantu apabila rangkaian menyekat muzik.</string>
-    <string name="hint_connection">Proksi, DNS selamat, ujian sambungan</string>
-    <string name="connection_direct">Sambungan terus</string>
-    <string name="connection_through_proxy">Melalui proksi anda</string>
-    <string name="connection_normal_dns">DNS biasa</string>
-    <string name="connection_secure_dns_with">DNS selamat: %1$s</string>
-    <string name="connection_test">Uji sambungan</string>
-    <string name="connection_testing">Sedang menguji…</string>
-    <string name="connection_test_ok">YouTube menjawab dalam %1$d ms</string>
-    <string name="connection_test_failed">Tidak dapat mencapai YouTube. Semak alamat atau cuba rangkaian lain.</string>
-    <string name="connection_restart_needed">Mulakan semula Blazify untuk guna proksi baharu</string>
-    <string name="connection_restart">Mulakan semula</string>
-    <string name="connection_use_proxy">Guna proksi</string>
-    <string name="connection_proxy_address">Alamat</string>
-    <string name="connection_proxy_address_hint">host:port, contohnya 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Tulis sebagai host:port, contohnya 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Proksi memerlukan nama pengguna dan kata laluan</string>
-    <string name="connection_save">Simpan</string>
-    <string name="connection_saved">Disimpan</string>
-    <string name="secure_dns">DNS selamat</string>
-    <string name="secure_dns_desc">Mencari alamat melalui pautan disulitkan, jadi rangkaian yang menyekat carian tidak dapat menghentikan muzik anda</string>
-    <string name="secure_dns_off">Mati</string>
 </resources>

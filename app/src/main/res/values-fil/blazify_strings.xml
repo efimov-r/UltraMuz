@@ -154,14 +154,11 @@
     <string name="choose_from_library">Pumili mula sa gallery</string>
     <string name="remove_custom_image">Alisin ang pasadyang larawan</string>
     <string name="general">Pangkalahatan</string>
-    <string name="proxy">Proxy</string>
     <string name="set_quick_picks">Itakda ang mga mabilisang pagpili</string>
     <string name="last_song_listened">Batay sa huling kantang pinakinggan mo</string>
     <string name="app_language">Wika ng app</string>
     <string name="lyrics_provider_priority">Priyoridad ng lyrics provider</string>
     <string name="lyrics_provider_priority_desc">I-drag para ayusin ang mga provider ayon sa gusto mo. Mas mataas na puwesto, mas mataas na priyoridad</string>
-    <string name="proxy_username">Username ng proxy</string>
-    <string name="proxy_password">Password ng proxy</string>
     <string name="auto_radio_queue">Awtomatikong radio queue</string>
     <string name="auto_radio_queue_desc">Awtomatikong gumawa ng radio queue kapag nagpatugtog ng kanta mula sa paghahanap o home</string>
     <string name="enable_similar_content">Paganahin ang katulad na nilalaman</string>
@@ -371,7 +368,6 @@
     <string name="copied_title">Nakopya ang pamagat</string>
     <string name="copied_artist">Nakopya ang artista</string>
     <string name="error_playing">Error sa pagtugtog</string>
-    <string name="failed_to_parse_proxy">Nabigong basahin ang proxy URL</string>
     <string name="error_playback_failed">Nabigo ang pagtugtog</string>
     <string name="error_age_restricted">May age restriction ang kantang ito, at hindi pa kayang patugtugin ng Blazify ang mga kantang may age restriction.</string>
     <string name="error_job_cancelled">Hindi available ang video para patugtugin. Subukan ulit o lumaktaw sa susunod na kanta.</string>
@@ -608,7 +604,6 @@
     <string name="show_artist_description_desc">Ipakita ang bio ng artista sa mga pahina ng artista</string>
     <string name="show_artist_subscriber_desc">Ipakita ang bilang ng subscriber sa mga pahina ng artista</string>
     <string name="show_monthly_listeners_desc">Ipakita ang buwanang nakikinig sa mga pahina ng artista</string>
-    <string name="proxy_enabled_desc">Idaan ang trapiko ng app sa sarili mong proxy server</string>
     <string name="show_wrapped_card_desc">Ipakita ang Wrapped card sa home screen</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Wika</string>
@@ -644,7 +639,6 @@
     <string name="local_music_permission">Kailangan ng Blazify ng pahintulot na basahin ang mga audio file</string>
     <string name="blaze_greeting_default_name">Mahilig sa Musika</string>
     <string name="star_prompt_yes">I-star ito</string>
-    <string name="settings_group_connections">Mga koneksyon</string>
     <string name="downloading_tap_to_stop">Nagda-download… i-tap para ihinto</string>
     <string name="stop_downloading_title">Ihinto ang pag-download?</string>
     <string name="stop_downloading_text">Ihihinto ang mga kantang naghihintay pa o dumarating. Mananatili sa telepono mo ang mga natapos na.</string>
@@ -917,28 +911,4 @@
         <item quantity="one">Dina-download ang %1$d kanta</item>
         <item quantity="other">Dina-download ang %1$d kanta</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Koneksyon</string>
-    <string name="connection_tagline">Piliin kung paano naaabot ng Blazify ang internet. Nakakatulong kapag hinaharangan ng network ang musika.</string>
-    <string name="hint_connection">Proxy, secure na DNS, pagsubok ng koneksyon</string>
-    <string name="connection_direct">Direktang koneksyon</string>
-    <string name="connection_through_proxy">Sa pamamagitan ng iyong proxy</string>
-    <string name="connection_normal_dns">Karaniwang DNS</string>
-    <string name="connection_secure_dns_with">Secure na DNS: %1$s</string>
-    <string name="connection_test">Subukan ang koneksyon</string>
-    <string name="connection_testing">Sinusubukan…</string>
-    <string name="connection_test_ok">Sumagot ang YouTube sa loob ng %1$d ms</string>
-    <string name="connection_test_failed">Hindi maabot ang YouTube. Suriin ang address o sumubok ng ibang network.</string>
-    <string name="connection_restart_needed">I-restart ang Blazify para gamitin ang bagong proxy</string>
-    <string name="connection_restart">I-restart</string>
-    <string name="connection_use_proxy">Gumamit ng proxy</string>
-    <string name="connection_proxy_address">Address</string>
-    <string name="connection_proxy_address_hint">host:port, halimbawa 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Isulat bilang host:port, halimbawa 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Kailangan ng proxy ng username at password</string>
-    <string name="connection_save">I-save</string>
-    <string name="connection_saved">Na-save</string>
-    <string name="secure_dns">Secure na DNS</string>
-    <string name="secure_dns_desc">Hinahanap ang mga address sa naka-encrypt na link, kaya hindi mapapahinto ng network na humaharang sa paghahanap ang iyong musika</string>
-    <string name="secure_dns_off">Naka-off</string>
 </resources>

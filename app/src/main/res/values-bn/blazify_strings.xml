@@ -85,7 +85,6 @@
     <string name="edit_playlist_cover_note_wait">ছবি নির্বাচন করার পর, আপনার প্লেলিস্টে নতুন কভারটি প্রদর্শিত হওয়ার জন্য অনুগ্রহ করে কিছুক্ষণ অপেক্ষা করুন</string>
     <string name="choose_from_library">লাইব্রেরি থেকে বাছাই করুন</string>
     <string name="general">সাধারণ</string>
-    <string name="proxy">প্রক্সি</string>
     <plurals name="n_time">
         <item quantity="one">%d বার</item>
         <item quantity="other">%d বার</item>
@@ -93,8 +92,6 @@
     <string name="last_song_listened">আপনার শোনা শেষ গানের উপর ভিত্তি করে</string>
     <string name="app_language">অ্যাপের ভাষা</string>
     <string name="lyrics_provider_priority_desc">পছন্দ অনুযায়ী সরবরাহকারীদের পুনর্বিন্যাস করতে টেনে আনুন। উপরের অবস্থান মানে উচ্চতর অগ্রাধিকার</string>
-    <string name="proxy_username">প্রক্সি ব্যবহারকারীর নাম</string>
-    <string name="proxy_password">প্রক্সি পাসওয়ার্ড</string>
     <string name="similar_content_desc">সারির শেষ প্রান্তে পৌঁছালে স্বয়ংক্রিয়ভাবে আরও একই ধরনের গান যুক্ত করে</string>
     <string name="enable_similar_content">একই ধরনের কন্টেন্ট চালু করুন</string>
     <string name="sensitivity_percentage">%1$d%%</string>
@@ -173,7 +170,6 @@
     <string name="copied_title">শিরোনাম কপি করা হয়েছে</string>
     <string name="copied_artist">শিল্পীর নাম কপি করা হয়েছে</string>
     <string name="error_playing">প্লেব্যাক ত্রুটি</string>
-    <string name="failed_to_parse_proxy">প্রক্সি ইউআরএল পার্স করতে ব্যর্থ হয়েছে</string>
     <string name="error_playback_failed">প্লেব্যাক ব্যর্থ হয়েছে</string>
     <string name="previous">পূর্ববর্তী</string>
     <string name="next">পরবর্তী</string>
@@ -617,7 +613,6 @@
     <string name="show_artist_description_desc">আর্টিস্ট পেজে আর্টিস্টের পরিচিতি দেখান</string>
     <string name="show_artist_subscriber_desc">আর্টিস্ট পেজে সাবস্ক্রাইবারের সংখ্যা দেখান</string>
     <string name="show_monthly_listeners_desc">আর্টিস্ট পেজে মাসিক শ্রোতার সংখ্যা দেখান</string>
-    <string name="proxy_enabled_desc">অ্যাপের ট্রাফিক আপনার নিজের প্রক্সি সার্ভারের মাধ্যমে পাঠান</string>
     <string name="show_wrapped_card_desc">হোম স্ক্রিনে Wrapped কার্ড দেখান</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">ভাষা</string>
@@ -657,7 +652,6 @@
     <string name="local_music_permission">অডিও ফাইল পড়ার জন্য Blazify-এর অনুমতি দরকার</string>
     <string name="blaze_greeting_default_name">সংগীতপ্রেমী</string>
     <string name="star_prompt_yes">স্টার দিন</string>
-    <string name="settings_group_connections">কানেকশন</string>
     <string name="downloading_tap_to_stop">ডাউনলোড হচ্ছে… বন্ধ করতে ট্যাপ করুন</string>
     <string name="stop_downloading_title">ডাউনলোড বন্ধ করবেন?</string>
     <string name="stop_downloading_text">যেসব গান এখনো অপেক্ষায় আছে বা আসছে সেগুলো বন্ধ হয়ে যাবে। যেগুলো ডাউনলোড শেষ হয়ে গেছে সেগুলো আপনার ফোনেই থাকবে।</string>
@@ -917,28 +911,4 @@
         <item quantity="one">%1$dটি গান ডাউনলোড হচ্ছে</item>
         <item quantity="other">%1$dটি গান ডাউনলোড হচ্ছে</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">সংযোগ</string>
-    <string name="connection_tagline">Blazify কীভাবে ইন্টারনেটে পৌঁছাবে তা বেছে নিন। কোনো নেটওয়ার্ক গান আটকালে কাজে আসে।</string>
-    <string name="hint_connection">প্রক্সি, নিরাপদ DNS, সংযোগ পরীক্ষা</string>
-    <string name="connection_direct">সরাসরি সংযোগ</string>
-    <string name="connection_through_proxy">আপনার প্রক্সির মাধ্যমে</string>
-    <string name="connection_normal_dns">সাধারণ DNS</string>
-    <string name="connection_secure_dns_with">নিরাপদ DNS: %1$s</string>
-    <string name="connection_test">সংযোগ পরীক্ষা করুন</string>
-    <string name="connection_testing">পরীক্ষা চলছে…</string>
-    <string name="connection_test_ok">YouTube %1$d ms-এ উত্তর দিয়েছে</string>
-    <string name="connection_test_failed">YouTube-এ পৌঁছানো যাচ্ছে না। ঠিকানা দেখুন বা অন্য নেটওয়ার্ক চেষ্টা করুন।</string>
-    <string name="connection_restart_needed">নতুন প্রক্সি ব্যবহার করতে Blazify আবার চালু করুন</string>
-    <string name="connection_restart">আবার চালু করুন</string>
-    <string name="connection_use_proxy">প্রক্সি ব্যবহার করুন</string>
-    <string name="connection_proxy_address">ঠিকানা</string>
-    <string name="connection_proxy_address_hint">host:port, যেমন 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">host:port আকারে লিখুন, যেমন 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">প্রক্সির ব্যবহারকারীর নাম ও পাসওয়ার্ড লাগবে</string>
-    <string name="connection_save">সংরক্ষণ করুন</string>
-    <string name="connection_saved">সংরক্ষিত</string>
-    <string name="secure_dns">নিরাপদ DNS</string>
-    <string name="secure_dns_desc">এনক্রিপ্ট করা লিংকে ঠিকানা খোঁজে, তাই খোঁজ আটকানো নেটওয়ার্ক আপনার গান থামাতে পারবে না</string>
-    <string name="secure_dns_off">বন্ধ</string>
 </resources>

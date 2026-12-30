@@ -152,14 +152,11 @@
     <string name="choose_from_library">Изабери из галерије</string>
     <string name="remove_custom_image">Уклони прилагођену слику</string>
     <string name="general">Опште</string>
-    <string name="proxy">Прокси</string>
     <string name="set_quick_picks">Подеси брзе изборе</string>
     <string name="last_song_listened">На основу последње песме коју си слушао</string>
     <string name="app_language">Језик апликације</string>
     <string name="lyrics_provider_priority">Приоритет извора текстова</string>
     <string name="lyrics_provider_priority_desc">Превуци да промениш редослед извора. Виши положај значи виши приоритет</string>
-    <string name="proxy_username">Корисничко име за прокси</string>
-    <string name="proxy_password">Лозинка за прокси</string>
     <string name="auto_radio_queue">Аутоматски радио ред</string>
     <string name="auto_radio_queue_desc">Аутоматски направи радио ред када пушташ песму из претраге или са почетне</string>
     <string name="enable_similar_content">Омогући сличан садржај</string>
@@ -369,7 +366,6 @@
     <string name="copied_title">Наслов је копиран</string>
     <string name="copied_artist">Извођач је копиран</string>
     <string name="error_playing">Грешка при репродукцији</string>
-    <string name="failed_to_parse_proxy">Читање URL-а проксија није успело</string>
     <string name="error_playback_failed">Репродукција није успела</string>
     <string name="error_age_restricted">Ова песма има старосно ограничење, а Blazify још не може да пушта такве песме.</string>
     <string name="error_job_cancelled">Видео није доступан за репродукцију. Покушај поново или пређи на следећу песму.</string>
@@ -606,7 +602,6 @@
     <string name="show_artist_description_desc">Прикажи биографију на страницама извођача</string>
     <string name="show_artist_subscriber_desc">Прикажи број претплатника на страницама извођача</string>
     <string name="show_monthly_listeners_desc">Прикажи месечне слушаоце на страницама извођача</string>
-    <string name="proxy_enabled_desc">Усмери саобраћај апликације кроз сопствени прокси сервер</string>
     <string name="show_wrapped_card_desc">Прикажи Wrapped картицу на почетном екрану</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Језик</string>
@@ -642,7 +637,6 @@
     <string name="local_music_permission">Blazify-у је потребна дозвола за читање аудио датотека</string>
     <string name="blaze_greeting_default_name">Љубитељу музике</string>
     <string name="star_prompt_yes">Дај звездицу</string>
-    <string name="settings_group_connections">Повезивања</string>
     <string name="downloading_tap_to_stop">Преузимам… додирни да зауставиш</string>
     <string name="stop_downloading_title">Зауставити преузимање?</string>
     <string name="stop_downloading_text">Песме које још чекају или стижу биће заустављене. Песме које су већ преузете остају на телефону.</string>
@@ -891,28 +885,4 @@
     <string name="whats_new_report_language_desc">Шта није у реду и шта се шаље сада је на 40 језика.</string>
     <string name="whats_new_long_words_title">Библиотека прима <annotation type="accent">дуге речи</annotation></string>
     <string name="whats_new_long_words_desc">На руском и другим језицима са дугим речима, дугме Увези се скраћује да стане, а наслови се више не ломе усред речи.</string>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Веза</string>
-    <string name="connection_tagline">Изаберите како Blazify долази до интернета. Помаже кад мрежа блокира музику.</string>
-    <string name="hint_connection">Прокси, безбедни DNS, тест везе</string>
-    <string name="connection_direct">Директна веза</string>
-    <string name="connection_through_proxy">Преко вашег проксија</string>
-    <string name="connection_normal_dns">Обични DNS</string>
-    <string name="connection_secure_dns_with">Безбедни DNS: %1$s</string>
-    <string name="connection_test">Тестирај везу</string>
-    <string name="connection_testing">Тестирање…</string>
-    <string name="connection_test_ok">YouTube је одговорио за %1$d ms</string>
-    <string name="connection_test_failed">YouTube није доступан. Проверите адресу или пробајте другу мрежу.</string>
-    <string name="connection_restart_needed">Поново покрените Blazify за нови прокси</string>
-    <string name="connection_restart">Поново покрени</string>
-    <string name="connection_use_proxy">Користи прокси</string>
-    <string name="connection_proxy_address">Адреса</string>
-    <string name="connection_proxy_address_hint">host:port, на пример 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Упишите као host:port, на пример 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Прокси тражи корисничко име и лозинку</string>
-    <string name="connection_save">Сачувај</string>
-    <string name="connection_saved">Сачувано</string>
-    <string name="secure_dns">Безбедни DNS</string>
-    <string name="secure_dns_desc">Тражи адресе преко шифроване везе, па мрежа која блокира упите не може да заустави вашу музику</string>
-    <string name="secure_dns_off">Искључено</string>
 </resources>

@@ -52,7 +52,6 @@
     <string name="advanced_login">Avansert innlogging (med token)</string>
     <string name="token_shown">Klikk igjen for å kopiere eller redigere tokenen</string>
     <string name="general">Alminnelig</string>
-    <string name="proxy">Proxy</string>
     <string name="set_quick_picks">Still inn hurtigvalg</string>
     <string name="last_song_listened">Basert på siste sang spilt av</string>
     <string name="app_language">Appspråk</string>
@@ -164,8 +163,6 @@
     <string name="remove_custom_image">Fjern eget bilde</string>
     <string name="lyrics_provider_priority">Prioritet for sangtekstleverandører</string>
     <string name="lyrics_provider_priority_desc">Dra for å sortere leverandørene etter ønske. Høyere plassering betyr høyere prioritet</string>
-    <string name="proxy_username">Proxy-brukernavn</string>
-    <string name="proxy_password">Proxy-passord</string>
     <string name="auto_radio_queue">Automatisk radiokø</string>
     <string name="auto_radio_queue_desc">Lag en radiokø automatisk når du spiller en sang fra søk eller Hjem</string>
     <string name="enable_similar_content">Slå på lignende innhold</string>
@@ -375,7 +372,6 @@
     <string name="copied_title">Tittel kopiert</string>
     <string name="copied_artist">Artist kopiert</string>
     <string name="error_playing">Avspillingsfeil</string>
-    <string name="failed_to_parse_proxy">Kunne ikke tolke proxy-adressen</string>
     <string name="error_playback_failed">Avspillingen mislyktes</string>
     <string name="error_age_restricted">Denne sangen er aldersbegrenset, og Blazify kan ikke spille aldersbegrensede sanger ennå.</string>
     <string name="error_job_cancelled">Videoen er ikke tilgjengelig for avspilling. Prøv igjen eller hopp til neste sang.</string>
@@ -612,7 +608,6 @@
     <string name="show_artist_description_desc">Vis artistbiografien på artistsider</string>
     <string name="show_artist_subscriber_desc">Vis antall abonnenter på artistsider</string>
     <string name="show_monthly_listeners_desc">Vis månedlige lyttere på artistsider</string>
-    <string name="proxy_enabled_desc">Send apptrafikken gjennom din egen proxyserver</string>
     <string name="show_wrapped_card_desc">Vis Wrapped-kortet på startsiden</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Språk</string>
@@ -648,7 +643,6 @@
     <string name="local_music_permission">Blazify trenger tillatelse til å lese lydfiler</string>
     <string name="blaze_greeting_default_name">Musikkelsker</string>
     <string name="star_prompt_yes">Gi en stjerne</string>
-    <string name="settings_group_connections">Tilkoblinger</string>
     <string name="downloading_tap_to_stop">Laster ned… trykk for å stoppe</string>
     <string name="stop_downloading_title">Stoppe nedlastingen?</string>
     <string name="stop_downloading_text">Sanger som fortsatt venter eller er på vei, stoppes. Sanger som allerede er ferdige, blir liggende på telefonen.</string>
@@ -886,28 +880,4 @@
     <string name="whats_new_report_language_desc">Hva som gikk galt og hva som sendes, finnes nå på 40 språk.</string>
     <string name="whats_new_long_words_title">Biblioteket får plass til <annotation type="accent">lange ord</annotation></string>
     <string name="whats_new_long_words_desc">På russisk og andre språk med lange ord krymper Importer-knappen så den får plass, og titler brytes ikke lenger midt i et ord.</string>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Tilkobling</string>
-    <string name="connection_tagline">Velg hvordan Blazify når internett. Hjelper når et nettverk blokkerer musikk.</string>
-    <string name="hint_connection">Mellomtjener, sikker DNS, tilkoblingstest</string>
-    <string name="connection_direct">Direkte tilkobling</string>
-    <string name="connection_through_proxy">Gjennom mellomtjeneren din</string>
-    <string name="connection_normal_dns">Vanlig DNS</string>
-    <string name="connection_secure_dns_with">Sikker DNS: %1$s</string>
-    <string name="connection_test">Test tilkoblingen</string>
-    <string name="connection_testing">Tester…</string>
-    <string name="connection_test_ok">YouTube svarte på %1$d ms</string>
-    <string name="connection_test_failed">Når ikke YouTube. Sjekk adressen eller prøv et annet nettverk.</string>
-    <string name="connection_restart_needed">Start Blazify på nytt for å bruke den nye mellomtjeneren</string>
-    <string name="connection_restart">Start på nytt</string>
-    <string name="connection_use_proxy">Bruk en mellomtjener</string>
-    <string name="connection_proxy_address">Adresse</string>
-    <string name="connection_proxy_address_hint">vert:port, for eksempel 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Skriv den som vert:port, for eksempel 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Mellomtjeneren krever brukernavn og passord</string>
-    <string name="connection_save">Lagre</string>
-    <string name="connection_saved">Lagret</string>
-    <string name="secure_dns">Sikker DNS</string>
-    <string name="secure_dns_desc">Slår opp adresser over en kryptert kobling, så et nettverk som blokkerer oppslag ikke stopper musikken din</string>
-    <string name="secure_dns_off">Av</string>
 </resources>

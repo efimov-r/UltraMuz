@@ -55,7 +55,6 @@
     <string name="yt_sync">Sincronização automática com a conta</string>
     <string name="more_content">Mais conteúdo</string>
     <string name="general">Geral</string>
-    <string name="proxy">Proxy</string>
     <string name="set_quick_picks">Definir escolhas rápidas</string>
     <string name="last_song_listened">Com base na última música ouvida</string>
     <string name="app_language">Idioma da app</string>
@@ -112,8 +111,6 @@
     <string name="edit_playlist_cover_note_wait">Depois de selecionar a imagem, por favor espera um momento para a nova capa aparecer na tua lista de reprodução.</string>
     <string name="choose_from_library">Escolher da biblioteca</string>
     <string name="remove_custom_image">Remover imagem personalizada</string>
-    <string name="proxy_username">Nome de utilizador proxy</string>
-    <string name="proxy_password">Palavra-passe proxy</string>
     <string name="updater">Atualizador</string>
     <string name="check_for_updates">Procurar por atualizações automaticamente</string>
     <string name="update_notifications">Habilitar notificações de atualizações</string>
@@ -189,7 +186,6 @@
     <string name="copied_title">Título copiado</string>
     <string name="copied_artist">Artista copiado</string>
     <string name="error_playing">Erro de reprodução</string>
-    <string name="failed_to_parse_proxy">Falha ao processar o URL do proxy.</string>
     <plurals name="band_count">
         <item quantity="one">%d banda</item>
         <item quantity="many">%d bandas</item>
@@ -619,7 +615,6 @@
     <string name="show_artist_description_desc">Mostrar a biografia do artista nas páginas de artista</string>
     <string name="show_artist_subscriber_desc">Mostrar o número de subscritores nas páginas de artista</string>
     <string name="show_monthly_listeners_desc">Mostrar os ouvintes mensais nas páginas de artista</string>
-    <string name="proxy_enabled_desc">Encaminhar o tráfego da app pelo seu próprio servidor proxy</string>
     <string name="show_wrapped_card_desc">Mostrar o cartão Wrapped no ecrã inicial</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Idioma</string>
@@ -659,7 +654,6 @@
     <string name="local_music_permission">O Blazify precisa de permissão para ler ficheiros de áudio</string>
     <string name="blaze_greeting_default_name">Amante de música</string>
     <string name="star_prompt_yes">Dar uma estrela</string>
-    <string name="settings_group_connections">Ligações</string>
     <string name="downloading_tap_to_stop">A transferir… toque para parar</string>
     <string name="stop_downloading_title">Parar as transferências?</string>
     <string name="stop_downloading_text">As músicas ainda em espera ou a chegar são paradas. As que já terminaram ficam no telemóvel.</string>
@@ -921,28 +915,4 @@
         <item quantity="many">A transferir %1$d músicas</item>
         <item quantity="other">A transferir %1$d músicas</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Ligação</string>
-    <string name="connection_tagline">Escolhe como o Blazify chega à internet. Ajuda quando uma rede bloqueia a música.</string>
-    <string name="hint_connection">Proxy, DNS seguro, teste de ligação</string>
-    <string name="connection_direct">Ligação direta</string>
-    <string name="connection_through_proxy">Através do teu proxy</string>
-    <string name="connection_normal_dns">DNS normal</string>
-    <string name="connection_secure_dns_with">DNS seguro: %1$s</string>
-    <string name="connection_test">Testar ligação</string>
-    <string name="connection_testing">A testar…</string>
-    <string name="connection_test_ok">O YouTube respondeu em %1$d ms</string>
-    <string name="connection_test_failed">Não é possível chegar ao YouTube. Verifica o endereço ou tenta outra rede.</string>
-    <string name="connection_restart_needed">Reinicia o Blazify para usar o novo proxy</string>
-    <string name="connection_restart">Reiniciar</string>
-    <string name="connection_use_proxy">Usar um proxy</string>
-    <string name="connection_proxy_address">Endereço</string>
-    <string name="connection_proxy_address_hint">host:porta, por exemplo 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Escreve como host:porta, por exemplo 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">O proxy precisa de utilizador e palavra-passe</string>
-    <string name="connection_save">Guardar</string>
-    <string name="connection_saved">Guardado</string>
-    <string name="secure_dns">DNS seguro</string>
-    <string name="secure_dns_desc">Procura endereços por uma ligação cifrada, para que uma rede que bloqueia pesquisas não pare a tua música</string>
-    <string name="secure_dns_off">Desligado</string>
 </resources>

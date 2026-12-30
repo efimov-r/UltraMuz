@@ -6,7 +6,6 @@
     <string name="select">Vybrat vše</string>
     <string name="like_all">Vše do oblíbených</string>
     <string name="sort_by_last_updated">Datum změny</string>
-    <string name="proxy">Proxy</string>
     <string name="set_quick_picks">Nastavit rychlý výběr</string>
     <string name="last_song_listened">Podle poslední poslouchané skladby</string>
     <string name="all_time">Za celou dobu</string>
@@ -97,8 +96,6 @@
     <string name="hide_player_thumbnail">Skrýt náhled přehrávače</string>
     <string name="hide_player_thumbnail_desc">Nahradit obal alba v přehrávači logem aplikace</string>
     <string name="starting_radio">Spouštím rádio…</string>
-    <string name="proxy_username">Uživatelské jméno sítě proxy</string>
-    <string name="proxy_password">Heslo sítě proxy</string>
     <string name="edit_playlist_cover">Upravit obal playlistu</string>
     <string name="edit_playlist_cover_note">UPOZORNĚNÍ: Pro změnu obalu alba musí být k vašemu účtu připojeno telefonní číslo a účet musí být ověřen na YouTube Music</string>
     <string name="edit_playlist_cover_note_wait">Po vybrání obrázku prosím počkejte, než se nový obal objeví ve vašem playlistu</string>
@@ -180,7 +177,6 @@
     <string name="copied_title">Název zkopírován</string>
     <string name="copied_artist">Umělec zkopírován</string>
     <string name="error_playing">Chyba přehrávače</string>
-    <string name="failed_to_parse_proxy">Nepodařilo se zpracovat adresu proxy</string>
     <string name="equalizer_header">Ekvalizér</string>
     <string name="no_profiles">Žádné profily ekvalizéru</string>
     <string name="import_profile">Importovat profil</string>
@@ -623,7 +619,6 @@
     <string name="show_artist_description_desc">Zobrazovat životopis na stránkách interpretů</string>
     <string name="show_artist_subscriber_desc">Zobrazovat počet odběratelů na stránkách interpretů</string>
     <string name="show_monthly_listeners_desc">Zobrazovat měsíční posluchače na stránkách interpretů</string>
-    <string name="proxy_enabled_desc">Směrovat provoz aplikace přes vlastní proxy server</string>
     <string name="show_wrapped_card_desc">Zobrazovat kartu Wrapped na úvodní obrazovce</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Jazyk</string>
@@ -665,7 +660,6 @@
     <string name="local_music_permission">Blazify potřebuje oprávnění ke čtení zvukových souborů</string>
     <string name="blaze_greeting_default_name">Milovník hudby</string>
     <string name="star_prompt_yes">Dát hvězdičku</string>
-    <string name="settings_group_connections">Propojení</string>
     <string name="downloading_tap_to_stop">Stahování… klepnutím zastavíte</string>
     <string name="stop_downloading_title">Zastavit stahování?</string>
     <string name="stop_downloading_text">Skladby, které čekají nebo se stahují, budou zastaveny. Již dokončené skladby zůstanou v telefonu.</string>
@@ -931,28 +925,4 @@
         <item quantity="many">Stahuje se %1$d skladby</item>
         <item quantity="other">Stahuje se %1$d skladeb</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Připojení</string>
-    <string name="connection_tagline">Vyberte, jak se Blazify dostane na internet. Pomůže, když síť blokuje hudbu.</string>
-    <string name="hint_connection">Proxy, zabezpečené DNS, test připojení</string>
-    <string name="connection_direct">Přímé připojení</string>
-    <string name="connection_through_proxy">Přes vaši proxy</string>
-    <string name="connection_normal_dns">Běžné DNS</string>
-    <string name="connection_secure_dns_with">Zabezpečené DNS: %1$s</string>
-    <string name="connection_test">Otestovat připojení</string>
-    <string name="connection_testing">Testování…</string>
-    <string name="connection_test_ok">YouTube odpověděl za %1$d ms</string>
-    <string name="connection_test_failed">YouTube není dostupný. Zkontrolujte adresu nebo zkuste jinou síť.</string>
-    <string name="connection_restart_needed">Restartujte Blazify, aby se použila nová proxy</string>
-    <string name="connection_restart">Restartovat</string>
-    <string name="connection_use_proxy">Použít proxy</string>
-    <string name="connection_proxy_address">Adresa</string>
-    <string name="connection_proxy_address_hint">host:port, například 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Zapište ji jako host:port, například 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Proxy vyžaduje uživatelské jméno a heslo</string>
-    <string name="connection_save">Uložit</string>
-    <string name="connection_saved">Uloženo</string>
-    <string name="secure_dns">Zabezpečené DNS</string>
-    <string name="secure_dns_desc">Vyhledává adresy přes šifrované spojení, takže síť blokující dotazy nezastaví vaši hudbu</string>
-    <string name="secure_dns_off">Vypnuto</string>
 </resources>

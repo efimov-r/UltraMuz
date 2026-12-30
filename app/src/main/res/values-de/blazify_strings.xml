@@ -19,7 +19,6 @@
     <string name="token_shown">Tippen, um zu kopieren oder zu bearbeiten</string>
     <string name="token_adv_login_description">Dies ist eine FORTGESCHRITTENE Anmeldemethode. Statt das Webportal zu nutzen, können Sie hier Ihr Anmeldetoken direkt eingeben oder aktualisieren. Das kann nützlich für eine schnelle Anmeldung auf mehreren Geräten sein. Tokens in einem unbekannten Format werden abgelehnt</string>
     <string name="general">Allgemein</string>
-    <string name="proxy">Proxy</string>
     <string name="set_quick_picks">Schnellauswahl festlegen</string>
     <string name="last_song_listened">Basierend auf dem zuletzt gehörten Song</string>
     <string name="app_language">App-Sprache</string>
@@ -100,8 +99,6 @@
     <string name="edit_playlist_cover_note_wait">Nachdem Sie ein Bild ausgewählt haben, warten Sie bitte einen Moment, bis das neue Cover in Ihrer Playliste angezeigt wird</string>
     <string name="choose_from_library">Von Mediathek auswählen</string>
     <string name="remove_custom_image">Benutzerdefiniertes Bild entfernen</string>
-    <string name="proxy_username">Proxy-Benutzername</string>
-    <string name="proxy_password">Proxy-Passwort</string>
     <string name="uploaded_playlist">Hochgeladen</string>
     <string name="filter_uploaded">Hochgeladen</string>
     <string name="show_uploaded_playlist">Hochgeladen-Playlist anzeigen</string>
@@ -176,7 +173,6 @@
     <string name="copied_title">Titel kopiert</string>
     <string name="copied_artist">Künstler kopiert</string>
     <string name="error_playing">Wiedergabefehler</string>
-    <string name="failed_to_parse_proxy">Die Proxy-URL konnte nicht analysiert werden.</string>
     <string name="wrapped_top_song_album_art_content_description">Albumcover</string>
     <string name="wrapped_top_artist_image_content_description">Bild des Top-Künstlers</string>
     <string name="wavy">Wellig</string>
@@ -571,7 +567,6 @@
     <string name="show_artist_description_desc">Biografie auf Künstlerseiten anzeigen</string>
     <string name="show_artist_subscriber_desc">Abonnentenzahl auf Künstlerseiten anzeigen</string>
     <string name="show_monthly_listeners_desc">Monatliche Hörer auf Künstlerseiten anzeigen</string>
-    <string name="proxy_enabled_desc">App-Datenverkehr über deinen eigenen Proxyserver leiten</string>
     <string name="show_wrapped_card_desc">Wrapped-Karte auf der Startseite anzeigen</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Sprache</string>
@@ -611,7 +606,6 @@
     <string name="local_music_permission">Blazify braucht die Berechtigung, Audiodateien zu lesen</string>
     <string name="blaze_greeting_default_name">Musikfan</string>
     <string name="star_prompt_yes">Stern geben</string>
-    <string name="settings_group_connections">Verbindungen</string>
     <string name="quick_theme_auto">Auto</string>
     <string name="quick_theme_dark">Dunkel</string>
     <string name="quick_theme_light">Hell</string>
@@ -917,28 +911,4 @@
         <item quantity="one">%1$d Song wird heruntergeladen</item>
         <item quantity="other">%1$d Songs werden heruntergeladen</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Verbindung</string>
-    <string name="connection_tagline">Wähle, wie Blazify ins Internet kommt. Hilft, wenn ein Netz Musik blockiert.</string>
-    <string name="hint_connection">Proxy, sicheres DNS, Verbindungstest</string>
-    <string name="connection_direct">Direkte Verbindung</string>
-    <string name="connection_through_proxy">Über deinen Proxy</string>
-    <string name="connection_normal_dns">Normales DNS</string>
-    <string name="connection_secure_dns_with">Sicheres DNS: %1$s</string>
-    <string name="connection_test">Verbindung testen</string>
-    <string name="connection_testing">Wird getestet…</string>
-    <string name="connection_test_ok">YouTube hat in %1$d ms geantwortet</string>
-    <string name="connection_test_failed">YouTube ist nicht erreichbar. Prüfe die Adresse oder nutze ein anderes Netz.</string>
-    <string name="connection_restart_needed">Starte Blazify neu, um den neuen Proxy zu nutzen</string>
-    <string name="connection_restart">Neu starten</string>
-    <string name="connection_use_proxy">Proxy verwenden</string>
-    <string name="connection_proxy_address">Adresse</string>
-    <string name="connection_proxy_address_hint">host:port, zum Beispiel 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Schreibe sie als host:port, zum Beispiel 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Der Proxy braucht Benutzername und Passwort</string>
-    <string name="connection_save">Speichern</string>
-    <string name="connection_saved">Gespeichert</string>
-    <string name="secure_dns">Sicheres DNS</string>
-    <string name="secure_dns_desc">Sucht Adressen über eine verschlüsselte Verbindung, damit ein Netz, das Abfragen blockiert, deine Musik nicht stoppt</string>
-    <string name="secure_dns_off">Aus</string>
 </resources>

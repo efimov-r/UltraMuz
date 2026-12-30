@@ -51,7 +51,6 @@ import com.blazify.music.ui.screens.settings.AboutScreen
 import com.blazify.music.ui.screens.settings.AiSettings
 import com.blazify.music.ui.screens.settings.LyricsSettings
 import com.blazify.music.ui.screens.settings.AndroidAutoSettings
-import com.blazify.music.ui.screens.settings.ConnectionSettings
 import com.blazify.music.ui.screens.settings.AppearanceSettings
 import com.blazify.music.ui.screens.settings.LookAndFeelScreen
 import com.blazify.music.ui.screens.settings.BackupAndRestore
@@ -470,9 +469,5 @@ fun NavGraphBuilder.navigationBuilder(
     }
     composable("settings/android_auto") {
         AndroidAutoSettings(navController, scrollBehavior)
-    }
-
-    composable("settings/connection") {
-        ConnectionSettings(navController)
     }
 }

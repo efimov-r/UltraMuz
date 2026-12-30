@@ -173,11 +173,6 @@ fun SettingsScreen(
                 })
             }
         },
-        stringResource(R.string.settings_group_connections) to listOf(
-            SettingRow(R.drawable.wifi_proxy, stringResource(R.string.connection_title), stringResource(R.string.hint_connection)) {
-                navController.navigate("settings/connection")
-            },
-        ),
         stringResource(R.string.settings_group_privacy_data) to listOf(
             SettingRow(R.drawable.security, stringResource(R.string.privacy), stringResource(R.string.hint_privacy)) {
                 navController.navigate("settings/privacy")

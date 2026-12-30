@@ -69,7 +69,6 @@
     <string name="show_top_playlist">Показати список відтворення \"Топ\"</string>
     <string name="show_cached_playlist">Показати кешований список відтворення</string>
     <string name="show_liked_playlist">Показати список відтворення \"Вподобане\"</string>
-    <string name="proxy">Проксі</string>
     <string name="auto_download_on_like">Автоматично завантажувати вподобані пісні</string>
     <string name="auto_download_on_like_desc">Автоматично завантажувати пісні, які ви вподобали</string>
     <string name="clear_song_cache_dialog">Ви впевнені, що хочете очистити всі кешовані пісні?</string>
@@ -97,8 +96,6 @@
     <string name="hide_player_thumbnail">Приховати обкладинку програвача</string>
     <string name="hide_player_thumbnail_desc">Замінити обкладинку альбому логотипом додатка в програвачі</string>
     <string name="starting_radio">Запуск радіо…</string>
-    <string name="proxy_username">Ім\'я користувача проксі-сервера</string>
-    <string name="proxy_password">Пароль проксі-сервера</string>
     <string name="edit_playlist_cover">Редагувати обкладинку списку відтворення</string>
     <string name="edit_playlist_cover_note">Примітка: Щоб змінити обкладинку списку відтворення, ваш обліковий запис має бути пов’язаний з номером телефону та підтверджений у YouTube Music</string>
     <string name="edit_playlist_cover_note_wait">Після вибору зображення зачекайте трохи, поки нова обкладинка з’явиться у вашому списку відтворення</string>
@@ -180,7 +177,6 @@
     <string name="copied_title">Скопійована назва</string>
     <string name="copied_artist">Скопійований виконавець</string>
     <string name="error_playing">Помилка відтворення</string>
-    <string name="failed_to_parse_proxy">Не вдалося проаналізувати URL-адресу проксі-сервера</string>
     <string name="equalizer_header">Еквалайзер</string>
     <string name="no_profiles">Немає профілів еквалайзера</string>
     <string name="import_profile">Імпортувати профіль</string>
@@ -623,7 +619,6 @@
     <string name="show_artist_description_desc">Показувати біографію на сторінках виконавців</string>
     <string name="show_artist_subscriber_desc">Показувати кількість підписників на сторінках виконавців</string>
     <string name="show_monthly_listeners_desc">Показувати слухачів за місяць на сторінках виконавців</string>
-    <string name="proxy_enabled_desc">Спрямовувати трафік застосунку через ваш власний проксі-сервер</string>
     <string name="show_wrapped_card_desc">Показувати картку «Підсумки» на головній</string>
     <string name="wrapped_group_title">Підсумки</string>
     <string name="language_group_title">Мова</string>
@@ -665,7 +660,6 @@
     <string name="local_music_permission">Blazify потрібен дозвіл на читання аудіофайлів</string>
     <string name="blaze_greeting_default_name">Меломан</string>
     <string name="star_prompt_yes">Поставити зірку</string>
-    <string name="settings_group_connections">Підключення</string>
     <string name="downloading_tap_to_stop">Завантаження… натисніть, щоб зупинити</string>
     <string name="stop_downloading_title">Зупинити завантаження?</string>
     <string name="stop_downloading_text">Пісні, що ще очікують чи завантажуються, буде зупинено. Уже завантажені пісні залишаться на телефоні.</string>
@@ -931,28 +925,4 @@
         <item quantity="many">Завантажується %1$d пісень</item>
         <item quantity="other">Завантажується %1$d пісні</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Підключення</string>
-    <string name="connection_tagline">Виберіть, як Blazify виходить в інтернет. Допомагає, коли мережа блокує музику.</string>
-    <string name="hint_connection">Проксі, захищений DNS, перевірка з\'єднання</string>
-    <string name="connection_direct">Пряме підключення</string>
-    <string name="connection_through_proxy">Через ваш проксі</string>
-    <string name="connection_normal_dns">Звичайний DNS</string>
-    <string name="connection_secure_dns_with">Захищений DNS: %1$s</string>
-    <string name="connection_test">Перевірити з\'єднання</string>
-    <string name="connection_testing">Перевірка…</string>
-    <string name="connection_test_ok">YouTube відповів за %1$d мс</string>
-    <string name="connection_test_failed">Не вдається зв\'язатися з YouTube. Перевірте адресу або спробуйте іншу мережу.</string>
-    <string name="connection_restart_needed">Перезапустіть Blazify, щоб увімкнути новий проксі</string>
-    <string name="connection_restart">Перезапустити</string>
-    <string name="connection_use_proxy">Використовувати проксі</string>
-    <string name="connection_proxy_address">Адреса</string>
-    <string name="connection_proxy_address_hint">хост:порт, наприклад 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Вкажіть як хост:порт, наприклад 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Проксі потребує логін і пароль</string>
-    <string name="connection_save">Зберегти</string>
-    <string name="connection_saved">Збережено</string>
-    <string name="secure_dns">Захищений DNS</string>
-    <string name="secure_dns_desc">Шукає адреси зашифрованим каналом, тож мережа, що блокує запити, не зупинить вашу музику</string>
-    <string name="secure_dns_off">Вимк.</string>
 </resources>

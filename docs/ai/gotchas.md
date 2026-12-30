@@ -52,9 +52,9 @@
 - **Причина:** BlazifyExtractor на весь процесс заменяет проверку сертификатов на «доверять всем». Так утекал токен Discord (PR #42), пока Discord был в приложении.
 - **Как правильно:** только OkHttp, Ktor на OkHttp или `utils/SecureHttp`.
 
-### Новый HTTP-клиент обходит proxy и Secure DNS
-- **Причина:** каждый клиент настраивается сам.
-- **Как правильно:** `NetworkRoute.applyTo(builder)`. Настройки proxy должны примениться до создания клиентов, поэтому после смены proxy нужен перезапуск приложения.
+### `NetworkRoute` и `YouTube.proxy` выглядят лишними, но их не удалять
+- **Причина:** настроек прокси и защищённого DNS нет с 2026-12-30 ([decisions.md](decisions.md)), поэтому `NetworkRoute` всегда берёт обычный DNS, а `YouTube.proxy` всегда `null`. Но они в `innertube`, `YTPlayerUtils.kt`, `utils/cipher/` и `utils/potoken/`, то есть в доступе к YouTube, который автор часто правит.
+- **Как правильно:** оставить как есть, чтобы слияния были лёгкими. Новому клиенту в нашем коде `NetworkRoute.applyTo()` не нужен.
 
 ### Файл `player_*` в папке `cipher_cache` пропадёт
 - **Причина:** `PlayerJsFetcher` держит там код плеера YouTube и при обновлении удаляет всё с этим префиксом. Папка общая с `PlayerConfigStore`.

@@ -156,14 +156,11 @@
     <string name="choose_from_library">लाइब्रेरी से चुनें</string>
     <string name="remove_custom_image">अपनी इमेज हटाएँ</string>
     <string name="general">सामान्य</string>
-    <string name="proxy">प्रॉक्सी</string>
     <string name="set_quick_picks">झटपट चुनिंदा गाने सेट करें</string>
     <string name="last_song_listened">आपके आख़िरी सुने गाने के आधार पर</string>
     <string name="app_language">ऐप की भाषा</string>
     <string name="lyrics_provider_priority">बोल स्रोतों का क्रम</string>
     <string name="lyrics_provider_priority_desc">पसंद के हिसाब से स्रोतों का क्रम बदलने के लिए खींचें। जो ऊपर है, उसे पहले आज़माया जाएगा</string>
-    <string name="proxy_username">प्रॉक्सी यूज़रनेम</string>
-    <string name="proxy_password">प्रॉक्सी पासवर्ड</string>
     <string name="auto_radio_queue">ऑटो रेडियो कतार</string>
     <string name="auto_radio_queue_desc">खोज या होम से गाना चलाने पर अपने आप रेडियो कतार बनाएँ</string>
     <string name="enable_similar_content">मिलता-जुलता कॉन्टेंट चालू करें</string>
@@ -348,7 +345,6 @@
     <string name="copied_title">टाइटल कॉपी हो गया</string>
     <string name="copied_artist">कलाकार कॉपी हो गया</string>
     <string name="error_playing">चलाने में गड़बड़ी</string>
-    <string name="failed_to_parse_proxy">प्रॉक्सी URL समझा नहीं जा सका</string>
     <string name="error_playback_failed">चलाया नहीं जा सका</string>
     <string name="error_age_restricted">इस गाने पर उम्र की पाबंदी है, और Blazify अभी ऐसे गाने नहीं चला सकता।</string>
     <string name="error_job_cancelled">यह वीडियो चलाया नहीं जा सकता। फिर से कोशिश करें या अगले गाने पर जाएँ।</string>
@@ -571,7 +567,6 @@
     <string name="show_artist_description_desc">कलाकार पेज पर परिचय दिखाएँ</string>
     <string name="show_artist_subscriber_desc">कलाकार पेज पर सब्सक्राइबर की संख्या दिखाएँ</string>
     <string name="show_monthly_listeners_desc">कलाकार पेज पर मासिक श्रोता दिखाएँ</string>
-    <string name="proxy_enabled_desc">ऐप का ट्रैफ़िक अपने प्रॉक्सी सर्वर से भेजें</string>
     <string name="show_wrapped_card_desc">होम स्क्रीन पर Wrapped कार्ड दिखाएँ</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">भाषा</string>
@@ -611,7 +606,6 @@
     <string name="local_music_permission">Blazify को ऑडियो फ़ाइलें पढ़ने की अनुमति चाहिए</string>
     <string name="blaze_greeting_default_name">संगीत प्रेमी</string>
     <string name="star_prompt_yes">स्टार दें</string>
-    <string name="settings_group_connections">कनेक्शन</string>
     <string name="quick_theme_auto">ऑटो</string>
     <string name="quick_theme_dark">डार्क</string>
     <string name="quick_theme_light">लाइट</string>
@@ -917,28 +911,4 @@
         <item quantity="one">%1$d गाना डाउनलोड हो रहा है</item>
         <item quantity="other">%1$d गाने डाउनलोड हो रहे हैं</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">कनेक्शन</string>
-    <string name="connection_tagline">चुनें कि Blazify इंटरनेट तक कैसे पहुँचे। जब कोई नेटवर्क संगीत रोकता है तब काम आता है।</string>
-    <string name="hint_connection">प्रॉक्सी, सुरक्षित DNS, कनेक्शन जाँच</string>
-    <string name="connection_direct">सीधा कनेक्शन</string>
-    <string name="connection_through_proxy">आपके प्रॉक्सी से</string>
-    <string name="connection_normal_dns">सामान्य DNS</string>
-    <string name="connection_secure_dns_with">सुरक्षित DNS: %1$s</string>
-    <string name="connection_test">कनेक्शन जाँचें</string>
-    <string name="connection_testing">जाँच हो रही है…</string>
-    <string name="connection_test_ok">YouTube ने %1$d ms में जवाब दिया</string>
-    <string name="connection_test_failed">YouTube तक नहीं पहुँच पा रहे। पता जाँचें या दूसरा नेटवर्क आज़माएँ।</string>
-    <string name="connection_restart_needed">नया प्रॉक्सी इस्तेमाल करने के लिए Blazify फिर से शुरू करें</string>
-    <string name="connection_restart">फिर से शुरू करें</string>
-    <string name="connection_use_proxy">प्रॉक्सी इस्तेमाल करें</string>
-    <string name="connection_proxy_address">पता</string>
-    <string name="connection_proxy_address_hint">host:port, जैसे 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">host:port के रूप में लिखें, जैसे 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">प्रॉक्सी को यूज़रनेम और पासवर्ड चाहिए</string>
-    <string name="connection_save">सेव करें</string>
-    <string name="connection_saved">सेव हो गया</string>
-    <string name="secure_dns">सुरक्षित DNS</string>
-    <string name="secure_dns_desc">पते एन्क्रिप्टेड लिंक से ढूँढता है, ताकि खोज रोकने वाला नेटवर्क आपका संगीत न रोक सके</string>
-    <string name="secure_dns_off">बंद</string>
 </resources>

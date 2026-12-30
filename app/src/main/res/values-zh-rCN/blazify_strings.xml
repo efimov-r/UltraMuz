@@ -42,7 +42,6 @@
     <string name="token_shown">再次点击以复制或编辑</string>
     <string name="token_adv_login_description">这是高级登录方法。您可以直接输入或更新您的登录令牌，无需使用网页门户。这对于跨多个设备快速登录非常有用。格式无法识别的令牌将被拒绝</string>
     <string name="general">常规</string>
-    <string name="proxy">代理</string>
     <string name="set_quick_picks">设置猜你喜欢</string>
     <string name="last_song_listened">根据最后听的那首歌</string>
     <string name="enable_similar_content">启用相似内容</string>
@@ -94,8 +93,6 @@
     <string name="disable_load_more_when_repeat_all_desc">启用循环播放模式时，不要自动加载更多歌曲或相似内容</string>
     <string name="seek_seconds_addup_description">启用后，每次快进/快退都会额外增加 5 秒</string>
     <string name="starting_radio">正在启动电台…</string>
-    <string name="proxy_username">代理用户名</string>
-    <string name="proxy_password">代理密码</string>
     <string name="edit_playlist_cover">编辑播放列表封面</string>
     <string name="edit_playlist_cover_note">注意：您的 YouTube Music 账号必须绑定电话号码并通过验证才能更改播放列表封面</string>
     <string name="edit_playlist_cover_note_wait">选择图片后，请稍等片刻，新封面将出现在您的播放列表中</string>
@@ -177,7 +174,6 @@
     <string name="copied_title">标题已复制</string>
     <string name="copied_artist">音乐人已复制</string>
     <string name="error_playing">播放错误</string>
-    <string name="failed_to_parse_proxy">无法解析代理网址</string>
     <string name="equalizer_header">均衡器</string>
     <string name="no_profiles">无均衡器配置文件</string>
     <string name="import_profile">导入配置文件</string>
@@ -569,7 +565,6 @@
     <string name="show_artist_description_desc">在艺人页面显示艺人简介</string>
     <string name="show_artist_subscriber_desc">在艺人页面显示订阅人数</string>
     <string name="show_monthly_listeners_desc">在艺人页面显示每月听众</string>
-    <string name="proxy_enabled_desc">通过你自己的代理服务器传输应用流量</string>
     <string name="show_wrapped_card_desc">在主页显示 Wrapped 卡片</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">语言</string>
@@ -608,7 +603,6 @@
     <string name="local_music_permission">Blazify 需要读取音频文件的权限</string>
     <string name="blaze_greeting_default_name">音乐爱好者</string>
     <string name="star_prompt_yes">去点星</string>
-    <string name="settings_group_connections">连接</string>
     <string name="quick_theme_auto">自动</string>
     <string name="quick_theme_dark">深色</string>
     <string name="quick_theme_light">浅色</string>
@@ -910,28 +904,4 @@
     <plurals name="artist_downloading_songs">
         <item quantity="other">正在下载 %1$d 首歌曲</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">连接</string>
-    <string name="connection_tagline">选择 Blazify 访问互联网的方式。网络屏蔽音乐时很有用。</string>
-    <string name="hint_connection">代理、安全 DNS、连接测试</string>
-    <string name="connection_direct">直接连接</string>
-    <string name="connection_through_proxy">通过你的代理</string>
-    <string name="connection_normal_dns">普通 DNS</string>
-    <string name="connection_secure_dns_with">安全 DNS:%1$s</string>
-    <string name="connection_test">测试连接</string>
-    <string name="connection_testing">正在测试…</string>
-    <string name="connection_test_ok">YouTube 在 %1$d 毫秒内响应</string>
-    <string name="connection_test_failed">无法访问 YouTube。请检查地址或换一个网络。</string>
-    <string name="connection_restart_needed">重启 Blazify 以使用新代理</string>
-    <string name="connection_restart">重启</string>
-    <string name="connection_use_proxy">使用代理</string>
-    <string name="connection_proxy_address">地址</string>
-    <string name="connection_proxy_address_hint">host:port,例如 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">请按 host:port 格式填写,例如 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">代理需要用户名和密码</string>
-    <string name="connection_save">保存</string>
-    <string name="connection_saved">已保存</string>
-    <string name="secure_dns">安全 DNS</string>
-    <string name="secure_dns_desc">通过加密链路查询地址,屏蔽域名查询的网络也无法中断你的音乐</string>
-    <string name="secure_dns_off">关闭</string>
 </resources>

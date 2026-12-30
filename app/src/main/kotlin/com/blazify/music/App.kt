@@ -12,7 +12,6 @@ import android.app.Application
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.content.Context
-import android.widget.Toast
 import coil3.ImageLoader
 import coil3.PlatformContext
 import coil3.SingletonImageLoader
@@ -28,8 +27,6 @@ import com.blazify.innertube.models.YouTubeLocale
 import com.blazify.kugou.KuGou
 import com.blazify.music.constants.*
 import com.blazify.music.di.ApplicationScope
-import com.blazify.music.extensions.toEnum
-import com.blazify.music.extensions.toInetSocketAddress
 import com.blazify.music.utils.CrashHandler
 import com.blazify.music.utils.YTPlayerUtils
 import com.blazify.music.utils.cipher.CipherDeobfuscator
@@ -49,13 +46,9 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
-import okhttp3.Credentials
 import timber.log.Timber
 import java.io.File
 import java.io.IOException
-import java.net.Authenticator
-import java.net.PasswordAuthentication
-import java.net.Proxy
 import java.util.Locale
 import javax.inject.Inject
 
@@ -109,9 +102,7 @@ class App :
 
         // تهيئة إعدادات التطبيق عند الإقلاع
         applicationScope.launch {
-            // Apply settings (incl. YouTube.proxy) FIRST: the cipher/PoToken OkHttpClients are built
-            // once and cached, so warming them before the proxy is set would snapshot a null proxy and
-            // bypass a configured proxy for the whole session. Warm-up is launched only after this.
+            // Settings first: the warm-ups are launched only after this.
             initializeSettings()
 
             // Warm the cipher WebView off the first-play critical path. It needs no session, so kick it
@@ -176,55 +167,6 @@ class App :
 
         if (languageTag == "zh-TW") {
             KuGou.useTraditionalChinese = true
-        }
-
-        // Secure DNS applies at once and follows the setting while the app runs.
-        com.blazify.innertube.NetworkRoute.secureDns =
-            settings[SecureDnsKey].toEnum(com.blazify.innertube.NetworkRoute.SecureDns.OFF)
-        applicationScope.launch {
-            dataStore.data.map { it[SecureDnsKey].toEnum(com.blazify.innertube.NetworkRoute.SecureDns.OFF) }
-                .distinctUntilChanged()
-                .collect { com.blazify.innertube.NetworkRoute.secureDns = it }
-        }
-
-        if (settings[ProxyEnabledKey] == true) {
-            val username = settings[ProxyUsernameKey].orEmpty()
-            val password = settings[ProxyPasswordKey].orEmpty()
-            val type = settings[ProxyTypeKey].toEnum(defaultValue = Proxy.Type.HTTP)
-
-            if (username.isNotEmpty() || password.isNotEmpty()) {
-                if (type == Proxy.Type.HTTP) {
-                    YouTube.proxyAuth = Credentials.basic(username, password)
-                } else {
-                    Authenticator.setDefault(
-                        object : Authenticator() {
-                            override fun getPasswordAuthentication(): PasswordAuthentication =
-                                PasswordAuthentication(username, password.toCharArray())
-                        },
-                    )
-                }
-            }
-            try {
-                settings[ProxyUrlKey]?.let {
-                    val proxy = Proxy(type, it.toInetSocketAddress())
-                    YouTube.proxy = proxy
-                    // Every other connection the app makes (lyrics, update checks) asks the
-                    // system's proxy choice; it gets the same proxy. Not an HTTP
-                    // proxy with a password: those connections can't send it and would be refused,
-                    // so they go direct as before. SOCKS passwords are sent for every connection.
-                    if (type == Proxy.Type.SOCKS || (username.isEmpty() && password.isEmpty())) java.net.ProxySelector.setDefault(
-                        object : java.net.ProxySelector() {
-                            override fun select(uri: java.net.URI?): List<Proxy> = listOf(proxy)
-                            override fun connectFailed(uri: java.net.URI?, sa: java.net.SocketAddress?, ioe: java.io.IOException?) = Unit
-                        },
-                    )
-                }
-            } catch (e: Exception) {
-                withContext(Dispatchers.Main) {
-                    Toast.makeText(this@App, getString(R.string.failed_to_parse_proxy), Toast.LENGTH_SHORT).show()
-                }
-                reportException(e)
-            }
         }
 
         YouTube.useLoginForBrowse = settings[UseLoginForBrowse] ?: true
@@ -360,7 +302,7 @@ class App :
                 // Downloaded songs keep their covers on the phone, for use offline and online.
                 components {
                     add(OfflineCovers.Serve(this@App))
-                    // Covers take the same way out as the songs: the proxy and Secure DNS.
+                    // Covers take the same way out as the songs.
                     add(
                         coil3.network.okhttp.OkHttpNetworkFetcherFactory(
                             callFactory = { com.blazify.innertube.NetworkRoute.applyTo(okhttp3.OkHttpClient.Builder()).build() },

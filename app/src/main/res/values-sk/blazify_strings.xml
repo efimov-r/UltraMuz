@@ -63,7 +63,6 @@
     <string name="yt_sync">Automatická synchronizácia s účtom</string>
     <string name="more_content">Viac obsahu</string>
     <string name="general">Všeobecné</string>
-    <string name="proxy">Proxy</string>
     <string name="set_quick_picks">Nastaviť rýchle výbery</string>
     <string name="last_song_listened">Na základe poslednej počúvanej skladby</string>
     <string name="app_language">Jazyk aplikácie</string>
@@ -97,8 +96,6 @@
     <string name="subscribed">Odoberané</string>
     <string name="disable_load_more_when_repeat_all">Zakázať načítanie ďalších položiek pri opakovaní všetkých položiek</string>
     <string name="disable_load_more_when_repeat_all_desc">Nenačítavať automaticky ďalšie skladby a podobný obsah, keď je zapnutý režim opakovania všetkých skladieb</string>
-    <string name="proxy_username">Používateľské meno proxy servera</string>
-    <string name="proxy_password">Heslo proxy servera</string>
     <string name="show_uploaded_playlist">Zobraziť zoznam skladieb \"Nahrané\"</string>
     <string name="uploaded_playlist">Nahrané</string>
     <string name="filter_uploaded">Nahrané</string>
@@ -383,7 +380,6 @@
     <string name="copied_title">Názov skopírovaný</string>
     <string name="copied_artist">Interpret skopírovaný</string>
     <string name="error_playing">Chyba prehrávania</string>
-    <string name="failed_to_parse_proxy">Nepodarilo sa spracovať URL proxy servera</string>
     <string name="error_playback_failed">Prehrávanie zlyhalo</string>
     <string name="error_age_restricted">Táto skladba má vekové obmedzenie a Blazify zatiaľ nedokáže prehrávať skladby s vekovým obmedzením.</string>
     <string name="error_job_cancelled">Video nie je dostupné na prehrávanie. Skúste to znova alebo preskočte na ďalšiu skladbu.</string>
@@ -620,7 +616,6 @@
     <string name="show_artist_description_desc">Zobraziť životopis interpreta na stránkach interpretov</string>
     <string name="show_artist_subscriber_desc">Zobraziť počet odberateľov na stránkach interpretov</string>
     <string name="show_monthly_listeners_desc">Zobraziť mesačných poslucháčov na stránkach interpretov</string>
-    <string name="proxy_enabled_desc">Smerovať prenos aplikácie cez vlastný proxy server</string>
     <string name="show_wrapped_card_desc">Zobraziť kartu Wrapped na domovskej stránke</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Jazyk</string>
@@ -656,7 +651,6 @@
     <string name="local_music_permission">Blazify potrebuje povolenie na čítanie zvukových súborov</string>
     <string name="blaze_greeting_default_name">Milovník hudby</string>
     <string name="star_prompt_yes">Dať hviezdičku</string>
-    <string name="settings_group_connections">Pripojenia</string>
     <string name="downloading_tap_to_stop">Sťahuje sa… klepnutím zastavíte</string>
     <string name="stop_downloading_title">Zastaviť sťahovanie?</string>
     <string name="stop_downloading_text">Skladby, ktoré ešte čakajú alebo sa sťahujú, sa zastavia. Už dokončené skladby zostanú v telefóne.</string>
@@ -896,28 +890,4 @@
     <string name="whats_new_report_language_desc">Čo sa pokazilo a čo sa odosiela je teraz v 40 jazykoch.</string>
     <string name="whats_new_long_words_title">Knižnica zvládne <annotation type="accent">dlhé slová</annotation></string>
     <string name="whats_new_long_words_desc">V ruštine a ďalších jazykoch s dlhými slovami sa tlačidlo Importovať skráti, aby sa zmestilo, a názvy sa už nelámu v strede slova.</string>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Pripojenie</string>
-    <string name="connection_tagline">Vyberte, ako sa Blazify dostane na internet. Pomôže, keď sieť blokuje hudbu.</string>
-    <string name="hint_connection">Proxy, zabezpečené DNS, test pripojenia</string>
-    <string name="connection_direct">Priame pripojenie</string>
-    <string name="connection_through_proxy">Cez vašu proxy</string>
-    <string name="connection_normal_dns">Bežné DNS</string>
-    <string name="connection_secure_dns_with">Zabezpečené DNS: %1$s</string>
-    <string name="connection_test">Otestovať pripojenie</string>
-    <string name="connection_testing">Testuje sa…</string>
-    <string name="connection_test_ok">YouTube odpovedal za %1$d ms</string>
-    <string name="connection_test_failed">YouTube nie je dostupný. Skontrolujte adresu alebo skúste inú sieť.</string>
-    <string name="connection_restart_needed">Reštartujte Blazify, aby sa použila nová proxy</string>
-    <string name="connection_restart">Reštartovať</string>
-    <string name="connection_use_proxy">Použiť proxy</string>
-    <string name="connection_proxy_address">Adresa</string>
-    <string name="connection_proxy_address_hint">host:port, napríklad 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Zapíšte ju ako host:port, napríklad 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Proxy vyžaduje používateľské meno a heslo</string>
-    <string name="connection_save">Uložiť</string>
-    <string name="connection_saved">Uložené</string>
-    <string name="secure_dns">Zabezpečené DNS</string>
-    <string name="secure_dns_desc">Vyhľadáva adresy cez šifrované spojenie, takže sieť blokujúca dopyty nezastaví vašu hudbu</string>
-    <string name="secure_dns_off">Vypnuté</string>
 </resources>

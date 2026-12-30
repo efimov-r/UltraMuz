@@ -35,7 +35,6 @@
     <string name="token_hidden">Klik om token te tonen</string>
     <string name="token_shown">Klik opnieuw om te kopiëren of te wijzigen</string>
     <string name="general">Algemeen</string>
-    <string name="proxy">Proxy</string>
     <string name="local_history">Lokaal</string>
     <string name="remote_history">Afstandsbediening</string>
     <string name="uploaded_playlist">Geüpload</string>
@@ -85,8 +84,6 @@
     <string name="subscribed">Geabonneerd</string>
     <string name="now_playing">Nu afspelen</string>
     <string name="hide_player_thumbnail_desc">Vervang album afbeelding met de app logo in de speler</string>
-    <string name="proxy_username">Proxy gebruikersnaam</string>
-    <string name="proxy_password">Proxy wachtwoord</string>
     <string name="edit_playlist_cover">Afspeellijst omslag aanpassen</string>
     <string name="edit_playlist_cover_note">Opmerking: Je account moet aan een telefoonnummer gekoppeld zijn en geverifieerd zijn op YouTube Music om de afspeellijstcover te kunnen wijzigen.</string>
     <string name="edit_playlist_cover_note_wait">Aanpassen van omslag kan enkele momenten duren.</string>
@@ -408,7 +405,6 @@
     <string name="open">Openen</string>
     <string name="failed_to_create_image">Afbeelding maken mislukt: %s</string>
     <string name="error_playing">Afspeelfout</string>
-    <string name="failed_to_parse_proxy">Proxy-URL kon niet worden gelezen</string>
     <string name="error_playback_failed">Afspelen mislukt</string>
     <string name="error_age_restricted">Dit nummer heeft een leeftijdsbeperking, en Blazify kan zulke nummers nog niet afspelen.</string>
     <string name="error_job_cancelled">De video kan niet worden afgespeeld. Probeer het opnieuw of ga naar het volgende nummer.</string>
@@ -617,7 +613,6 @@
     <string name="show_artist_description_desc">Toon de bio van de artiest op artiestenpagina\'s</string>
     <string name="show_artist_subscriber_desc">Toon het aantal abonnees op artiestenpagina\'s</string>
     <string name="show_monthly_listeners_desc">Toon maandelijkse luisteraars op artiestenpagina\'s</string>
-    <string name="proxy_enabled_desc">Stuur het verkeer van de app via je eigen proxyserver</string>
     <string name="show_wrapped_card_desc">Toon de Wrapped-kaart op het startscherm</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Taal</string>
@@ -657,7 +652,6 @@
     <string name="local_music_permission">Blazify heeft toestemming nodig om audiobestanden te lezen</string>
     <string name="blaze_greeting_default_name">Muziekliefhebber</string>
     <string name="star_prompt_yes">Ster geven</string>
-    <string name="settings_group_connections">Koppelingen</string>
     <string name="downloading_tap_to_stop">Downloaden… tik om te stoppen</string>
     <string name="stop_downloading_title">Downloaden stoppen?</string>
     <string name="stop_downloading_text">Nummers die nog wachten of binnenkomen worden gestopt. Nummers die al klaar zijn blijven op je telefoon.</string>
@@ -917,28 +911,4 @@
         <item quantity="one">%1$d nummer downloaden</item>
         <item quantity="other">%1$d nummers downloaden</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Verbinding</string>
-    <string name="connection_tagline">Kies hoe Blazify het internet bereikt. Helpt als een netwerk muziek blokkeert.</string>
-    <string name="hint_connection">Proxy, beveiligde DNS, verbindingstest</string>
-    <string name="connection_direct">Directe verbinding</string>
-    <string name="connection_through_proxy">Via je proxy</string>
-    <string name="connection_normal_dns">Normale DNS</string>
-    <string name="connection_secure_dns_with">Beveiligde DNS: %1$s</string>
-    <string name="connection_test">Verbinding testen</string>
-    <string name="connection_testing">Testen…</string>
-    <string name="connection_test_ok">YouTube antwoordde in %1$d ms</string>
-    <string name="connection_test_failed">YouTube is niet bereikbaar. Controleer het adres of probeer een ander netwerk.</string>
-    <string name="connection_restart_needed">Start Blazify opnieuw om de nieuwe proxy te gebruiken</string>
-    <string name="connection_restart">Opnieuw starten</string>
-    <string name="connection_use_proxy">Een proxy gebruiken</string>
-    <string name="connection_proxy_address">Adres</string>
-    <string name="connection_proxy_address_hint">host:poort, bijvoorbeeld 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Schrijf het als host:poort, bijvoorbeeld 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">De proxy vraagt een gebruikersnaam en wachtwoord</string>
-    <string name="connection_save">Opslaan</string>
-    <string name="connection_saved">Opgeslagen</string>
-    <string name="secure_dns">Beveiligde DNS</string>
-    <string name="secure_dns_desc">Zoekt adressen op via een versleutelde verbinding, zodat een netwerk dat opzoekingen blokkeert je muziek niet stopt</string>
-    <string name="secure_dns_off">Uit</string>
 </resources>

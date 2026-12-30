@@ -33,7 +33,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 - `InnerTube.kt` — низкий уровень: HTTP-клиент, заголовки, запросы.
 - `YouTube.kt` — фасад для приложения: поиск, страницы, плейлисты, лайки, плеер. Методы возвращают `Result`.
-- `NetworkRoute.kt`, `NetworkConfig.kt` — proxy и Secure DNS (DNS поверх HTTPS) для всех соединений.
+- `NetworkRoute.kt`, `NetworkConfig.kt` — proxy и Secure DNS (DNS поверх HTTPS). С 2026-12-30 настроек для них нет, код оставлен ради слияний ([gotchas.md](gotchas.md), «Сеть и потоки»).
 - `models/` — ответы API (`response/`), тела запросов (`body/`), renderers; `YouTubeClient.kt` — какими клиентами YouTube можно представляться.
 - `pages/` — разбор ответов в страницы: альбом, артист, главная, поиск, подкасты.
 - `pages/NewPipe.kt` — мост к библиотеке `com.github.rajendra7169:BlazifyExtractor` (JitPack; цепочка происхождения: Metrolist ← PipePipe Extractor ← NewPipe Extractor).
@@ -44,7 +44,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 | Пакет | Что внутри |
 |---|---|
-| `App.kt` | старт процесса: обработчик падений, снимок настроек, proxy, подготовка cipher и PO token, Coil |
+| `App.kt` | старт процесса: обработчик падений, снимок настроек, подготовка cipher и PO token, Coil |
 | `MainActivity.kt` | каркас UI: нижняя панель, плеер, диалоги, проверка обновлений, ссылки |
 | `api` | перевод текстов: DeepL, Mistral, OpenRouter |
 | `constants` | ключи настроек (`PreferenceKeys.kt`), размеры, фильтры |
@@ -79,7 +79,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 ### `ui`
 
-- `screens/NavigationBuilder.kt` — все маршруты, строками: `artist/{artistId}`, `settings/connection` и т. д.
+- `screens/NavigationBuilder.kt` — все маршруты, строками: `artist/{artistId}`, `settings/content` и т. д.
 - `screens/` — главная, поиск, библиотека, артист, плейлисты, эквалайзер, `settings/`, `wrapped/`, `whatsnew/`.
 - `player/` — варианты плеера, мини-плеер, очередь, ошибки воспроизведения.
 - `component/`, `menu/` — общие элементы и нижние меню; `theme/`, `utils/`.
@@ -136,7 +136,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 
 | | Что |
 |---|---|
-| Попадает | все таблицы базы; все ключи DataStore, в том числе cookie YouTube, API-ключи переводчиков, пароль proxy |
+| Попадает | все таблицы базы; все ключи DataStore, в том числе cookie YouTube, API-ключи переводчиков |
 | Не попадает: файлы | скачанное и кэш плеера, индекс загрузок (`exoplayer_internal.db`), сами локальные файлы, свои обложки локальных плейлистов (лежат в `cacheDir`, в базе только ссылка) |
 | Не попадает: SharedPreferences | профили эквалайзера (`nanosonic_eq_profiles`), bass boost, virtualizer и реверберация (`blazify_audio_effects`) |
 

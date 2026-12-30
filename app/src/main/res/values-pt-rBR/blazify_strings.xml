@@ -25,7 +25,6 @@
     <string name="slim">Pequeno</string>
     <string name="slim_navbar">Barra de navegação inferior pequena</string>
     <string name="general">Geral</string>
-    <string name="proxy">Proxy</string>
     <string name="set_quick_picks">Definir escolhas rápidas</string>
     <string name="last_song_listened">Baseado na última música que você ouviu</string>
     <string name="app_language">Idioma do app</string>
@@ -99,8 +98,6 @@
     <string name="edit_playlist_cover">Editar capa da playlist</string>
     <string name="edit_playlist_cover_note">OBSERVAÇÃO: A sua conta deve estar vinculada a um número de telefone e verificada no YouTube Music para alterar a capa da playlist</string>
     <string name="edit_playlist_cover_note_wait">Após selecionar uma imagem, aguarde um momento para que a nova capa apareça na sua playlist</string>
-    <string name="proxy_username">Nome do usuário da proxy</string>
-    <string name="proxy_password">Senha da proxy</string>
     <string name="choose_from_library">Escolher da biblioteca</string>
     <string name="remove_custom_image">Remover imagem customizada</string>
     <string name="uploaded_playlist">Enviadas</string>
@@ -194,7 +191,6 @@
     <string name="copied_title">Título copiado</string>
     <string name="copied_artist">Artista copiado</string>
     <string name="error_playing">Erro de reprodução</string>
-    <string name="failed_to_parse_proxy">Falhou ao analisar o URL do proxy</string>
     <string name="pause_music_when_media_is_muted">Pausar a música quando o dispositivo estiver sem som</string>
     <string name="remember_shuffle_and_repeat">Memorizar aleatório e repetir</string>
     <string name="remember_shuffle_and_repeat_desc">Memorizar aleatório e modo de repetição quando o app for reiniciado</string>
@@ -573,7 +569,6 @@
     <string name="show_artist_description_desc">Mostra a biografia nas páginas de artista</string>
     <string name="show_artist_subscriber_desc">Mostra o número de inscritos nas páginas de artista</string>
     <string name="show_monthly_listeners_desc">Mostra os ouvintes mensais nas páginas de artista</string>
-    <string name="proxy_enabled_desc">Envia o tráfego do app pelo seu próprio servidor proxy</string>
     <string name="show_wrapped_card_desc">Mostra o card Wrapped na tela inicial</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Idioma</string>
@@ -614,7 +609,6 @@
     <string name="local_music_permission">O Blazify precisa de permissão para ler arquivos de áudio</string>
     <string name="blaze_greeting_default_name">Amante da música</string>
     <string name="star_prompt_yes">Dar estrela</string>
-    <string name="settings_group_connections">Conexões</string>
     <string name="quick_theme_auto">Auto</string>
     <string name="quick_theme_dark">Escuro</string>
     <string name="quick_theme_light">Claro</string>
@@ -924,28 +918,4 @@
         <item quantity="many">Baixando %1$d músicas</item>
         <item quantity="other">Baixando %1$d músicas</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Conexão</string>
-    <string name="connection_tagline">Escolha como o Blazify chega à internet. Ajuda quando uma rede bloqueia a música.</string>
-    <string name="hint_connection">Proxy, DNS seguro, teste de conexão</string>
-    <string name="connection_direct">Conexão direta</string>
-    <string name="connection_through_proxy">Pelo seu proxy</string>
-    <string name="connection_normal_dns">DNS normal</string>
-    <string name="connection_secure_dns_with">DNS seguro: %1$s</string>
-    <string name="connection_test">Testar conexão</string>
-    <string name="connection_testing">Testando…</string>
-    <string name="connection_test_ok">O YouTube respondeu em %1$d ms</string>
-    <string name="connection_test_failed">Não foi possível acessar o YouTube. Confira o endereço ou tente outra rede.</string>
-    <string name="connection_restart_needed">Reinicie o Blazify para usar o novo proxy</string>
-    <string name="connection_restart">Reiniciar</string>
-    <string name="connection_use_proxy">Usar um proxy</string>
-    <string name="connection_proxy_address">Endereço</string>
-    <string name="connection_proxy_address_hint">host:porta, por exemplo 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Escreva como host:porta, por exemplo 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">O proxy precisa de usuário e senha</string>
-    <string name="connection_save">Salvar</string>
-    <string name="connection_saved">Salvo</string>
-    <string name="secure_dns">DNS seguro</string>
-    <string name="secure_dns_desc">Busca endereços por um link criptografado, assim uma rede que bloqueia buscas não para sua música</string>
-    <string name="secure_dns_off">Desligado</string>
 </resources>

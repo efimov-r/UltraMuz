@@ -14,7 +14,6 @@
     <string name="slim">Тонкий</string>
     <string name="token_hidden">Нажмите, чтобы показать токен</string>
     <string name="token_shown">Нажмите еще раз, чтобы скопировать или изменить</string>
-    <string name="proxy">Прокси</string>
     <string name="last_song_listened">На основе последнего прослушанного трека</string>
     <string name="app_language">Язык приложения</string>
     <string name="enable_similar_content">Включить похожий контент</string>
@@ -97,8 +96,6 @@
     <string name="disable_load_more_when_repeat_all">Отключить автозагрузку в режиме повтора всех треков</string>
     <string name="disable_load_more_when_repeat_all_desc">Отключить автоматическую подгрузку треков или похожего контента, когда включён повтор всего</string>
     <string name="starting_radio">Запускаем радио…</string>
-    <string name="proxy_username">Имя пользователя прокси</string>
-    <string name="proxy_password">Пароль прокси</string>
     <string name="edit_playlist_cover">Редактировать обложку плейлиста</string>
     <string name="edit_playlist_cover_note">ПРИМЕЧАНИЕ: Для изменения обложки плейлиста аккаунт должен быть привязан к номеру телефона и подтверждён в YouTube Music</string>
     <string name="edit_playlist_cover_note_wait">После выбора изображения подождите немного, пока новая обложка появится в вашем плейлисте</string>
@@ -180,7 +177,6 @@
     <string name="copied_title">Название скопировано</string>
     <string name="copied_artist">Исполнитель скопирован</string>
     <string name="error_playing">Ошибка воспроизведения</string>
-    <string name="failed_to_parse_proxy">Не удалось разобрать URL-адрес прокси</string>
     <string name="wavy">Волнистый</string>
     <string name="equalizer_header">Эквалайзер</string>
     <string name="no_profiles">Нет профилей эквалайзера</string>
@@ -575,7 +571,6 @@
     <string name="show_artist_description_desc">Показывать биографию на странице исполнителя</string>
     <string name="show_artist_subscriber_desc">Показывать число подписчиков на странице исполнителя</string>
     <string name="show_monthly_listeners_desc">Показывать слушателей за месяц на странице исполнителя</string>
-    <string name="proxy_enabled_desc">Пропускать трафик приложения через ваш прокси-сервер</string>
     <string name="show_wrapped_card_desc">Показывать карточку Wrapped на главном экране</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Язык</string>
@@ -617,7 +612,6 @@
     <string name="local_music_permission">Blazify нужно разрешение на чтение аудиофайлов</string>
     <string name="blaze_greeting_default_name">Меломан</string>
     <string name="star_prompt_yes">Поставить звезду</string>
-    <string name="settings_group_connections">Подключения</string>
     <string name="quick_theme_auto">Авто</string>
     <string name="quick_theme_dark">Тёмная</string>
     <string name="quick_theme_light">Светлая</string>
@@ -931,28 +925,4 @@
         <item quantity="many">Скачиваются %1$d песен</item>
         <item quantity="other">Скачиваются %1$d песни</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Подключение</string>
-    <string name="connection_tagline">Выберите, как Blazify выходит в интернет. Помогает, когда сеть блокирует музыку.</string>
-    <string name="hint_connection">Прокси, защищённый DNS, проверка связи</string>
-    <string name="connection_direct">Прямое подключение</string>
-    <string name="connection_through_proxy">Через ваш прокси</string>
-    <string name="connection_normal_dns">Обычный DNS</string>
-    <string name="connection_secure_dns_with">Защищённый DNS: %1$s</string>
-    <string name="connection_test">Проверить связь</string>
-    <string name="connection_testing">Проверка…</string>
-    <string name="connection_test_ok">YouTube ответил за %1$d мс</string>
-    <string name="connection_test_failed">Не удаётся связаться с YouTube. Проверьте адрес или попробуйте другую сеть.</string>
-    <string name="connection_restart_needed">Перезапустите Blazify, чтобы включить новый прокси</string>
-    <string name="connection_restart">Перезапустить</string>
-    <string name="connection_use_proxy">Использовать прокси</string>
-    <string name="connection_proxy_address">Адрес</string>
-    <string name="connection_proxy_address_hint">хост:порт, например 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Укажите в виде хост:порт, например 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Прокси требует логин и пароль</string>
-    <string name="connection_save">Сохранить</string>
-    <string name="connection_saved">Сохранено</string>
-    <string name="secure_dns">Защищённый DNS</string>
-    <string name="secure_dns_desc">Ищет адреса по зашифрованному каналу, поэтому сеть, блокирующая запросы, не остановит вашу музыку</string>
-    <string name="secure_dns_off">Выкл.</string>
 </resources>

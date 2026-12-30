@@ -70,7 +70,6 @@
     <string name="show_cached_playlist">Tampilkan playlist Tersimpan</string>
     <string name="yt_sync">Sinkronisasi otomatis dengan akun</string>
     <string name="more_content">Konten lainnya</string>
-    <string name="proxy">Proksi</string>
     <string name="set_quick_picks">Atur pilihan cepat</string>
     <string name="last_song_listened">Berdasarkan lagu terakhir yang Anda dengarkan</string>
     <string name="enable_similar_content">Aktifkan konten serupa</string>
@@ -97,8 +96,6 @@
     <string name="edit_playlist_cover_note">CATATAN: Akun Anda harus ditautkan ke nomor telepon dan diverifikasi di YouTube Music untuk mengubah sampul playlist</string>
     <string name="starting_radio">Memulai radio…</string>
     <string name="edit_playlist_cover_note_wait">Setelah memilih gambar, harap tunggu sebentar agar sampul baru muncul di playlist Anda</string>
-    <string name="proxy_username">Username proksi</string>
-    <string name="proxy_password">Password proksi</string>
     <string name="choose_from_library">Pilih dari galeri</string>
     <string name="remove_custom_image">Hapus gambar kustom</string>
     <string name="uploaded_playlist">Diunggah</string>
@@ -164,7 +161,6 @@
     <string name="copied_title">Judul disalin</string>
     <string name="copied_artist">Artis disalin</string>
     <string name="error_playing">Kesalahan pemutaran</string>
-    <string name="failed_to_parse_proxy">Gagal mengurai URL proksi</string>
     <string name="show_wrapped_card">Tampilkan kartu Wrapped</string>
     <string name="hide_video_songs">Sembunyikan video musik</string>
     <string name="details_desc">Lihat detail lagu</string>
@@ -569,7 +565,6 @@
     <string name="show_artist_description_desc">Tampilkan biografi artis di halaman artis</string>
     <string name="show_artist_subscriber_desc">Tampilkan jumlah pelanggan di halaman artis</string>
     <string name="show_monthly_listeners_desc">Tampilkan pendengar bulanan di halaman artis</string>
-    <string name="proxy_enabled_desc">Arahkan lalu lintas aplikasi melalui server proxy Anda sendiri</string>
     <string name="show_wrapped_card_desc">Tampilkan kartu Wrapped di layar beranda</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Bahasa</string>
@@ -608,7 +603,6 @@
     <string name="local_music_permission">Blazify perlu izin untuk membaca file audio</string>
     <string name="blaze_greeting_default_name">Pencinta Musik</string>
     <string name="star_prompt_yes">Beri bintang</string>
-    <string name="settings_group_connections">Koneksi</string>
     <string name="quick_theme_auto">Otomatis</string>
     <string name="quick_theme_dark">Gelap</string>
     <string name="quick_theme_light">Terang</string>
@@ -910,28 +904,4 @@
     <plurals name="artist_downloading_songs">
         <item quantity="other">Mengunduh %1$d lagu</item>
     </plurals>
-    <!-- Connection page: proxy, Secure DNS and a connection test -->
-    <string name="connection_title">Koneksi</string>
-    <string name="connection_tagline">Pilih cara Blazify menjangkau internet. Berguna saat jaringan memblokir musik.</string>
-    <string name="hint_connection">Proxy, DNS aman, tes koneksi</string>
-    <string name="connection_direct">Koneksi langsung</string>
-    <string name="connection_through_proxy">Melalui proxy Anda</string>
-    <string name="connection_normal_dns">DNS biasa</string>
-    <string name="connection_secure_dns_with">DNS aman: %1$s</string>
-    <string name="connection_test">Tes koneksi</string>
-    <string name="connection_testing">Menguji…</string>
-    <string name="connection_test_ok">YouTube menjawab dalam %1$d md</string>
-    <string name="connection_test_failed">Tidak bisa menjangkau YouTube. Periksa alamat atau coba jaringan lain.</string>
-    <string name="connection_restart_needed">Mulai ulang Blazify untuk memakai proxy baru</string>
-    <string name="connection_restart">Mulai ulang</string>
-    <string name="connection_use_proxy">Gunakan proxy</string>
-    <string name="connection_proxy_address">Alamat</string>
-    <string name="connection_proxy_address_hint">host:port, misalnya 192.168.1.5:8080</string>
-    <string name="connection_proxy_address_error">Tulis sebagai host:port, misalnya 192.168.1.5:8080</string>
-    <string name="connection_proxy_sign_in">Proxy memerlukan nama pengguna dan kata sandi</string>
-    <string name="connection_save">Simpan</string>
-    <string name="connection_saved">Tersimpan</string>
-    <string name="secure_dns">DNS aman</string>
-    <string name="secure_dns_desc">Mencari alamat lewat tautan terenkripsi, sehingga jaringan yang memblokir pencarian tidak bisa menghentikan musik Anda</string>
-    <string name="secure_dns_off">Mati</string>
 </resources>

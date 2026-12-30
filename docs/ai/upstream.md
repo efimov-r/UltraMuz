@@ -377,4 +377,12 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - `PlaylistExporter.kt` и `ExportDialog()` в `PlaylistScreenMenus.kt` у нас свои: при конфликте оставить наши, а правки автора в экспорте переносить в `csv()`, `m3u()` и `ExportDialog()`. Новый вызов `ExportDialog(onShare, onSave)` у автора заменить на наш, образец — `AlbumMenu.kt`.
 - После слияния искать `exportPlaylistAs`, `exportYouTubePlaylist` и `showErrorPlaylistAddDialog` по `app/src`: остаться ничего не должно.
 
+Экран «Подключение» с прокси и защищённым DNS удалён 2026-12-30 ([decisions.md](decisions.md)):
+
+- `ConnectionSettings.kt`, `wifi_proxy.xml` и `lock_open.xml` оставить удалёнными. Иконку вернуть, если автор начал использовать её в другом месте.
+- В `App.kt` не возвращать чтение `SecureDnsKey` и `Proxy*Key` в `initializeSettings()`, в `PreferenceKeys.kt` — сами ключи, в `StringExt.kt` — `toInetSocketAddress()`, маршрут `settings/connection`, раздел «Подключения» в `SettingsScreen.kt` и раздел «Прокси» в `ContentSettings.kt`. Если автор добавил в «Подключения» другой пункт, раздел вернуть с ним одним.
+- `NetworkRoute.kt`, `YouTube.proxy`, `YouTube.proxyAuth` и вызовы `NetworkRoute` в `app` у нас есть, правки автора там брать целиком.
+- Не возвращать строки `connection_*`, `secure_dns*`, `proxy`, `proxy_*`, `failed_to_parse_proxy`, `hint_connection` и `settings_group_connections`.
+- После слияния искать `ConnectionSettings`, `SecureDnsKey`, `Proxy[A-Za-z]*Key` и `settings/connection` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

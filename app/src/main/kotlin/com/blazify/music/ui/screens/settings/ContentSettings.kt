@@ -489,20 +489,6 @@ fun ContentSettings(
         Spacer(modifier = Modifier.height(27.dp))
 
         Material3SettingsGroup(
-            title = stringResource(R.string.proxy),
-            items = listOf(
-                Material3SettingsItem(
-                    icon = painterResource(R.drawable.wifi_proxy),
-                    title = { Text(stringResource(R.string.connection_title)) },
-                    description = { Text(stringResource(R.string.hint_connection)) },
-                    onClick = { navController.navigate("settings/connection") }
-                )
-            )
-        )
-
-        Spacer(modifier = Modifier.height(27.dp))
-
-        Material3SettingsGroup(
             title = stringResource(R.string.wrapped_group_title),
             items = listOf(
                 Material3SettingsItem(

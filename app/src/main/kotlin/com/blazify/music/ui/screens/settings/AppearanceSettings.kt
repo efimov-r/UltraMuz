@@ -74,7 +74,6 @@ import com.blazify.music.constants.ShowTopPlaylistKey
 import com.blazify.music.constants.ShowUploadedPlaylistKey
 import com.blazify.music.constants.SwipeSensitivityKey
 import com.blazify.music.constants.SwipeThumbnailKey
-import com.blazify.music.constants.SwipeToRemoveSongKey
 import com.blazify.music.constants.SwipeToSongKey
 import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.ui.component.EnumDialog
@@ -160,12 +159,6 @@ fun AppearanceSettings(
         rememberPreference(
             SwipeToSongKey,
             defaultValue = true,
-        )
-
-    val (swipeToRemoveSong, onSwipeToRemoveSongChange) =
-        rememberPreference(
-            SwipeToRemoveSongKey,
-            defaultValue = false,
         )
 
     val (showLikedPlaylist, onShowLikedPlaylistChange) =
@@ -506,28 +499,6 @@ fun AppearanceSettings(
                             )
                         },
                         onClick = { onSwipeToSongChange(!swipeToSong) },
-                    ),
-                    Material3SettingsItem(
-                        icon = painterResource(R.drawable.swipe),
-                        title = { Text(stringResource(R.string.swipe_song_to_remove)) },
-                        description = { Text(stringResource(R.string.swipe_song_to_remove_desc)) },
-                        trailingContent = {
-                            Switch(
-                                checked = swipeToRemoveSong,
-                                onCheckedChange = onSwipeToRemoveSongChange,
-                                thumbContent = {
-                                    Icon(
-                                        painter =
-                                            painterResource(
-                                                id = if (swipeToRemoveSong) R.drawable.check else R.drawable.close,
-                                            ),
-                                        contentDescription = null,
-                                        modifier = Modifier.size(SwitchDefaults.IconSize),
-                                    )
-                                },
-                            )
-                        },
-                        onClick = { onSwipeToRemoveSongChange(!swipeToRemoveSong) },
                     ),
                 ),
         )

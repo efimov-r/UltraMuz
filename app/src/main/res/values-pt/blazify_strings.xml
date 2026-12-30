@@ -110,7 +110,6 @@
     <string name="sync_playlist_desc">Sincronize esta lista de reprodução com o YouTube Music.</string>
     <string name="starting_radio">A ligar o rádio…</string>
     <string name="primary_color_style">Cor primária</string>
-    <string name="swipe_song_to_remove">Deslize para remover a música da lista de reprodução</string>
     <string name="enable_better_lyrics">Habilitar Better Lyrics</string>
     <string name="show_uploaded_playlist">Mostrar lista de reprodução Carregada</string>
     <string name="edit_playlist_cover">Editar capa da lista de reprodução</string>
@@ -731,7 +730,6 @@
     <string name="enable_dynamic_theme_desc">Colorir a app com a capa do álbum da música que está a tocar</string>
     <string name="enable_swipe_thumbnail_desc">Deslize a capa do mini-leitor para mudar de música</string>
     <string name="swipe_song_to_add_desc">Deslize uma música para a adicionar à fila</string>
-    <string name="swipe_song_to_remove_desc">Deslize uma música para a remover da fila</string>
     <string name="show_liked_playlist_desc">Mostrar a lista automática Músicas de que gosto na biblioteca</string>
     <string name="show_downloaded_playlist_desc">Mostrar a lista automática Transferidas na biblioteca</string>
     <string name="show_top_playlist_desc">Mostrar a lista automática Mais reproduzidas na biblioteca</string>

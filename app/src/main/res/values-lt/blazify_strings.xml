@@ -183,7 +183,6 @@
     <string name="show_more">Rodyti daugiau</string>
     <string name="crop_album_art">Apkarpyti albumo viršelį</string>
     <string name="crop_album_art_desc">Priverstinai nustatykite kvadratinį kraštinių santykį apkirpdami vaizdo įrašų miniatiūras</string>
-    <string name="swipe_song_to_remove">Braukite dainą, kad ją pašalintumėte iš grojaraščio</string>
     <string name="enable_better_lyrics">Įjungti Better Lyrics</string>
     <string name="shuffle_playlist_first">Pirma maišyti grojaraštį/albumą</string>
     <string name="shuffle_playlist_first_desc">Maišant, pirma groti visas dainas iš grojaraščio/albumo, ir tik tada panašų turinį</string>
@@ -728,7 +727,6 @@
     <string name="enable_dynamic_theme_desc">Spalvinti programėlę pagal grojančios dainos albumo viršelį</string>
     <string name="enable_swipe_thumbnail_desc">Braukite mini grotuvo viršelį, kad pakeistumėte dainą</string>
     <string name="swipe_song_to_add_desc">Braukite dainą, kad pridėtumėte ją į eilę</string>
-    <string name="swipe_song_to_remove_desc">Braukite dainą, kad pašalintumėte ją iš eilės</string>
     <string name="show_liked_playlist_desc">Rodyti automatinį grojaraštį „Pamėgtos dainos“ bibliotekoje</string>
     <string name="show_downloaded_playlist_desc">Rodyti automatinį grojaraštį „Atsisiųsta“ bibliotekoje</string>
     <string name="show_top_playlist_desc">Rodyti automatinį grojaraštį „Dažniausiai grojama“ bibliotekoje</string>

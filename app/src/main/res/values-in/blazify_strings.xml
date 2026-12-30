@@ -115,7 +115,6 @@
     <string name="update_available_title">Pembaruan tersedia</string>
     <string name="update_channel_name">Pembaruan aplikasi</string>
     <string name="update_channel_desc">Notifikasi tentang versi aplikasi baru</string>
-    <string name="swipe_song_to_remove">Geser untuk menghapus lagu dari playlist</string>
     <string name="download_playlist_desc">Unduh semua lagu untuk dapat diputar secara offline</string>
     <string name="remove_download_playlist_desc">Hapus semua lagu yang telah diunduh dari playlist ini</string>
     <string name="download_in_progress_desc">Unduhan sedang berlangsung</string>
@@ -673,7 +672,6 @@
     <string name="enable_dynamic_theme_desc">Warnai aplikasi dari sampul album lagu yang sedang diputar</string>
     <string name="enable_swipe_thumbnail_desc">Geser sampul pemutar mini untuk mengganti lagu</string>
     <string name="swipe_song_to_add_desc">Geser lagu untuk menambahkannya ke antrean</string>
-    <string name="swipe_song_to_remove_desc">Geser lagu untuk menghapusnya dari antrean</string>
     <string name="show_liked_playlist_desc">Tampilkan playlist otomatis Lagu yang disukai di pustaka Anda</string>
     <string name="show_downloaded_playlist_desc">Tampilkan playlist otomatis Diunduh di pustaka Anda</string>
     <string name="show_top_playlist_desc">Tampilkan playlist otomatis Paling sering diputar di pustaka Anda</string>

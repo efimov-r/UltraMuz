@@ -101,7 +101,6 @@
     <string name="uploaded_playlist">アップロードした曲</string>
     <string name="filter_uploaded">アップロードした曲</string>
     <string name="starting_radio">ラジオを開始中…</string>
-    <string name="swipe_song_to_remove">曲をスワイプしてプレイリストから削除</string>
     <string name="show_uploaded_playlist">アップロードした曲のプレイリストを表示</string>
     <string name="edit_playlist_cover">カバー画像を変更</string>
     <string name="edit_playlist_cover_note">プレイリストのカバー画像を変更するには、アカウントが電話番号に紐付けられ、YouTube Musicで確認済みである必要があります</string>
@@ -673,7 +672,6 @@
     <string name="enable_dynamic_theme_desc">再生中の曲のアルバムアートからアプリに色を付ける</string>
     <string name="enable_swipe_thumbnail_desc">ミニプレーヤーのアートワークをスワイプして曲を切り替え</string>
     <string name="swipe_song_to_add_desc">曲をスワイプしてキューに追加</string>
-    <string name="swipe_song_to_remove_desc">曲をスワイプしてキューから削除</string>
     <string name="show_liked_playlist_desc">ライブラリに「高く評価した曲」の自動プレイリストを表示</string>
     <string name="show_downloaded_playlist_desc">ライブラリに「ダウンロード済み」の自動プレイリストを表示</string>
     <string name="show_top_playlist_desc">ライブラリに「よく聴く曲」の自動プレイリストを表示</string>

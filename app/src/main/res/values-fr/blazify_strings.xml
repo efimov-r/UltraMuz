@@ -117,7 +117,6 @@
     <string name="update_available_title">Mise à jour disponible</string>
     <string name="update_channel_name">Mises à jour de l\'application</string>
     <string name="update_channel_desc">Notifications concernant les nouvelles versions de l\'application</string>
-    <string name="swipe_song_to_remove">Faites glisser pour supprimer le titre de la playlist</string>
     <string name="hide_video_songs">Masquer les chansons vidéo</string>
     <string name="primary_color_style">Couleur primaire</string>
     <string name="details_desc">Afficher les détails du titre</string>
@@ -679,7 +678,6 @@
     <string name="enable_dynamic_theme_desc">Colorer l\'application d\'après la pochette du titre en cours</string>
     <string name="enable_swipe_thumbnail_desc">Balayer la pochette du mini-lecteur pour changer de titre</string>
     <string name="swipe_song_to_add_desc">Balayer un titre pour l\'ajouter à la file d\'attente</string>
-    <string name="swipe_song_to_remove_desc">Balayer un titre pour le retirer de la file d\'attente</string>
     <string name="show_liked_playlist_desc">Afficher la playlist automatique Titres favoris dans votre bibliothèque</string>
     <string name="show_downloaded_playlist_desc">Afficher la playlist automatique Téléchargés dans votre bibliothèque</string>
     <string name="show_top_playlist_desc">Afficher la playlist automatique Les plus écoutés dans votre bibliothèque</string>

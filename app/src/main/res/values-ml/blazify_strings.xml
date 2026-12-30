@@ -70,7 +70,6 @@
     <string name="wavy">തരംഗം</string>
     <string name="enable_swipe_thumbnail">പാട്ട് മാറ്റാൻ സ്വൈപ്പ് ഓണാക്കുക</string>
     <string name="swipe_song_to_add">പാട്ട് ക്യൂവിൽ ചേർക്കാൻ ഇടത്തോട്ടും അടുത്തതായി പ്ലേ ചെയ്യാൻ വലത്തോട്ടും സ്വൈപ്പ് ചെയ്യുക</string>
-    <string name="swipe_song_to_remove">പ്ലേലിസ്റ്റിൽ നിന്ന് പാട്ട് നീക്കം ചെയ്യാൻ സ്വൈപ്പ് ചെയ്യുക</string>
     <string name="enable_lrclib_desc">കമ്മ്യൂണിറ്റി നടത്തുന്ന സിങ്ക് ചെയ്ത വരികളുടെ ഡാറ്റാബേസ്</string>
     <string name="enable_kugou_desc">പ്രശസ്ത ചൈനീസ് മ്യൂസിക് പ്ലാറ്റ്‌ഫോമായ KuGou-ൽ നിന്ന് വരികൾ എടുക്കുന്നു</string>
     <string name="youtube_music_lyrics_note">ശ്രദ്ധിക്കുക: മറ്റൊരു ഉറവിടവും ലഭ്യമല്ലാത്തപ്പോൾ YouTube Music വരികൾ സ്വയം കാണിക്കും. അവ സാധാരണയായി സിങ്ക് ചെയ്തവയല്ല</string>
@@ -714,7 +713,6 @@
     <string name="enable_dynamic_theme_desc">പ്ലേ ചെയ്യുന്ന പാട്ടിന്റെ ആൽബം ആർട്ടിൽ നിന്ന് ആപ്പിന് നിറം നൽകുക</string>
     <string name="enable_swipe_thumbnail_desc">പാട്ട് മാറ്റാൻ മിനി-പ്ലെയർ ആർട്ട്‌വർക്ക് സ്വൈപ്പ് ചെയ്യുക</string>
     <string name="swipe_song_to_add_desc">ക്യൂവിൽ ചേർക്കാൻ ഒരു പാട്ട് സ്വൈപ്പ് ചെയ്യുക</string>
-    <string name="swipe_song_to_remove_desc">ക്യൂവിൽ നിന്ന് നീക്കം ചെയ്യാൻ ഒരു പാട്ട് സ്വൈപ്പ് ചെയ്യുക</string>
     <string name="show_liked_playlist_desc">നിങ്ങളുടെ ലൈബ്രറിയിൽ ഇഷ്ടപ്പെട്ട പാട്ടുകൾ ഓട്ടോ-പ്ലേലിസ്റ്റ് കാണിക്കുക</string>
     <string name="show_downloaded_playlist_desc">നിങ്ങളുടെ ലൈബ്രറിയിൽ ഡൗൺലോഡ് ചെയ്തവ ഓട്ടോ-പ്ലേലിസ്റ്റ് കാണിക്കുക</string>
     <string name="show_top_playlist_desc">നിങ്ങളുടെ ലൈബ്രറിയിൽ കൂടുതൽ കേട്ടവ ഓട്ടോ-പ്ലേലിസ്റ്റ് കാണിക്കുക</string>

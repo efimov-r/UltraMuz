@@ -84,7 +84,6 @@
     <string name="primary_color_style">Primær farge</string>
     <string name="tertiary_color_style">Tertiær farge</string>
     <string name="wavy">Bølgete</string>
-    <string name="swipe_song_to_remove">Sveip sangen for å fjerne den fra spillelisten</string>
     <string name="enable_better_lyrics">Aktiver Better Lyrics</string>
     <string name="show_uploaded_playlist">Vis \"Opplastet\" spilleliste</string>
     <string name="shuffle_playlist_first">Shuffle spilleliste/album først</string>
@@ -720,7 +719,6 @@
     <string name="enable_dynamic_theme_desc">Farg appen etter albumomslaget til sangen som spilles</string>
     <string name="enable_swipe_thumbnail_desc">Sveip omslaget i minispilleren for å bytte sang</string>
     <string name="swipe_song_to_add_desc">Sveip en sang for å legge den til i køen</string>
-    <string name="swipe_song_to_remove_desc">Sveip en sang for å fjerne den fra køen</string>
     <string name="show_liked_playlist_desc">Vis den automatiske spillelisten Likte sanger i biblioteket</string>
     <string name="show_downloaded_playlist_desc">Vis den automatiske spillelisten Nedlastet i biblioteket</string>
     <string name="show_top_playlist_desc">Vis den automatiske spillelisten Mest spilt i biblioteket</string>

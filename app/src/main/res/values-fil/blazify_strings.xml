@@ -72,7 +72,6 @@
     <string name="wavy">Kulot</string>
     <string name="enable_swipe_thumbnail">Mag-swipe para palitan ang kanta</string>
     <string name="swipe_song_to_add">Mag-swipe pakaliwa para idagdag ang kanta sa pila, o pakanan para ito ang susunod na tumugtog</string>
-    <string name="swipe_song_to_remove">Mag-swipe para alisin ang kanta sa playlist</string>
     <string name="enable_lrclib_desc">Database ng naka-sync na liriko na binuo ng komunidad</string>
     <string name="enable_kugou_desc">Kumukuha ng liriko mula sa KuGou, isang sikat na Chinese music platform</string>
     <string name="youtube_music_lyrics_note">PAALALA: Awtomatikong ipapakita ang liriko ng YouTube Music kapag walang ibang mapagkukunan. Kadalasan hindi ito naka-sync</string>
@@ -716,7 +715,6 @@
     <string name="enable_dynamic_theme_desc">Kulayan ang app ayon sa album art ng tumutugtog na kanta</string>
     <string name="enable_swipe_thumbnail_desc">I-swipe ang artwork ng mini-player para palitan ang kanta</string>
     <string name="swipe_song_to_add_desc">I-swipe ang kanta para idagdag ito sa pila</string>
-    <string name="swipe_song_to_remove_desc">I-swipe ang kanta para alisin ito sa pila</string>
     <string name="show_liked_playlist_desc">Ipakita ang awtomatikong playlist ng Mga Na-like na kanta sa iyong aklatan</string>
     <string name="show_downloaded_playlist_desc">Ipakita ang awtomatikong playlist ng Na-download sa iyong aklatan</string>
     <string name="show_top_playlist_desc">Ipakita ang awtomatikong playlist ng Pinakamadalas patugtugin sa iyong aklatan</string>

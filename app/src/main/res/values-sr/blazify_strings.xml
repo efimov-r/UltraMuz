@@ -70,7 +70,6 @@
     <string name="wavy">Таласасто</string>
     <string name="enable_swipe_thumbnail">Омогући превлачење за промену песме</string>
     <string name="swipe_song_to_add">Превуци песму улево да је додаш у ред, или удесно да је пустиш одмах после</string>
-    <string name="swipe_song_to_remove">Превуци да уклониш песму из плејлисте</string>
     <string name="enable_lrclib_desc">База синхронизованих текстова коју гради заједница</string>
     <string name="enable_kugou_desc">Преузима текстове са KuGou, популарне кинеске музичке платформе</string>
     <string name="youtube_music_lyrics_note">НАПОМЕНА: Текстови са YouTube Music-а приказују се аутоматски када ниједан други извор није доступан. Обично нису синхронизовани</string>
@@ -714,7 +713,6 @@
     <string name="enable_dynamic_theme_desc">Обој апликацију према омоту песме која свира</string>
     <string name="enable_swipe_thumbnail_desc">Превуци омот у мини-плејеру да промениш песму</string>
     <string name="swipe_song_to_add_desc">Превуци песму да је додаш у ред</string>
-    <string name="swipe_song_to_remove_desc">Превуци песму да је уклониш из реда</string>
     <string name="show_liked_playlist_desc">Прикажи аутоматску плејлисту Лајковане песме у библиотеци</string>
     <string name="show_downloaded_playlist_desc">Прикажи аутоматску плејлисту Преузето у библиотеци</string>
     <string name="show_top_playlist_desc">Прикажи аутоматску плејлисту Најслушаније у библиотеци</string>

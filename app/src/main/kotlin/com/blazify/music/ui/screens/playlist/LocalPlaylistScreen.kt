@@ -52,14 +52,11 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
-import androidx.compose.material3.SwipeToDismissBox
-import androidx.compose.material3.SwipeToDismissBoxValue
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TextField
 import androidx.compose.material3.TextFieldDefaults
 import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.rememberSwipeToDismissBoxState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -70,7 +67,6 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -117,14 +113,12 @@ import com.blazify.music.LocalDownloadUtil
 import com.blazify.music.LocalNavController
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.LocalPlayerConnection
-import com.blazify.music.LocalSyncUtils
 import com.blazify.music.R
 import com.blazify.music.constants.DarkModeKey
 import com.blazify.music.constants.PlaylistEditLockKey
 import com.blazify.music.constants.PlaylistSongSortDescendingKey
 import com.blazify.music.constants.PlaylistSongSortType
 import com.blazify.music.constants.PlaylistSongSortTypeKey
-import com.blazify.music.constants.SwipeToRemoveSongKey
 import com.blazify.music.db.entities.Playlist
 import com.blazify.music.db.entities.PlaylistSong
 import com.blazify.music.db.entities.PlaylistSongMap
@@ -161,7 +155,6 @@ import com.blazify.music.viewmodels.LocalPlaylistViewModel
 import com.yalantis.ucrop.UCrop
 import io.ktor.client.plugins.ClientRequestException
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import sh.calvin.reorderable.ReorderableItem
@@ -199,7 +192,6 @@ fun LocalPlaylistScreen(
         )
     var locked by rememberPreference(PlaylistEditLockKey, defaultValue = true)
 
-    val syncUtils = LocalSyncUtils.current
     val snackbarHostState = remember { SnackbarHostState() }
 
     var isSearching by rememberSaveable { mutableStateOf(false) }
@@ -616,60 +608,6 @@ fun LocalPlaylistScreen(
                     state = reorderableState,
                     key = song.map.id,
                 ) {
-                    val currentItem by rememberUpdatedState(song)
-
-                    fun deleteFromPlaylist() {
-                        // Capture values before deletion — DB entry will be gone afterwards
-                        val browseId = playlist?.playlist?.browseId
-                        val setVideoId = currentItem.map.setVideoId
-                        val songId = currentItem.map.songId
-                        val playlistId = currentItem.map.playlistId
-
-                        database.transaction {
-                            move(playlistId, currentItem.map.position, Int.MAX_VALUE)
-                            delete(currentItem.map.copy(position = Int.MAX_VALUE))
-                        }
-
-                        if (browseId != null) {
-                            syncUtils.scheduleRemoveFromPlaylist(
-                                browseId,
-                                songId,
-                                playlistId
-                            ) {
-                                var setVideoId: String? = setVideoId  // already captured before deletion
-                                if (setVideoId == null) {
-                                    for (attempt in 0 until 10) {
-                                        setVideoId = database.getSetVideoId(songId)?.setVideoId
-                                        if (setVideoId != null) break
-                                        delay(3_000L)
-                                    }
-                                }
-                                setVideoId
-                            }
-                        }
-                    }
-
-                    val swipeRemoveEnabled by rememberPreference(SwipeToRemoveSongKey, defaultValue = false)
-                    val dismissBoxState =
-                        rememberSwipeToDismissBoxState(
-                            positionalThreshold = { totalDistance -> totalDistance },
-                        )
-                    var processedDismiss by remember { mutableStateOf(false) }
-                    LaunchedEffect(dismissBoxState.currentValue) {
-                        val dv = dismissBoxState.currentValue
-                        if (swipeRemoveEnabled && !processedDismiss && (
-                                dv == SwipeToDismissBoxValue.StartToEnd ||
-                                    dv == SwipeToDismissBoxValue.EndToStart
-                            )
-                        ) {
-                            processedDismiss = true
-                            deleteFromPlaylist()
-                        }
-                        if (dv == SwipeToDismissBoxValue.Settled) {
-                            processedDismiss = false
-                        }
-                    }
-
                     val onCheckedChange: (Boolean) -> Unit = {
                         if (it) {
                             selection.add(song.map.id)
@@ -678,7 +616,7 @@ fun LocalPlaylistScreen(
                         }
                     }
 
-                    val content: @Composable () -> Unit = {
+                    Box(modifier = Modifier.animateItem()) {
                         SongListItem(
                             song = song.song,
                             isActive = song.song.id == mediaMetadata?.id,
@@ -769,20 +707,6 @@ fun LocalPlaylistScreen(
                                         },
                                     ),
                         )
-                    }
-
-                    if (locked || inSelectMode || !swipeRemoveEnabled) {
-                        Box(modifier = Modifier.animateItem()) {
-                            content()
-                        }
-                    } else {
-                        SwipeToDismissBox(
-                            state = dismissBoxState,
-                            backgroundContent = {},
-                            modifier = Modifier.animateItem(),
-                        ) {
-                            content()
-                        }
                     }
                 }
             }

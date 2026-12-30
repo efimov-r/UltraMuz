@@ -116,7 +116,6 @@
     <string name="sync_playlist_desc">Đồng bộ danh sách phát này với YouTube Music</string>
     <string name="primary_color_style">Kiểu màu chính</string>
     <string name="tertiary_color_style">Kiểu màu tam cấp (phụ)</string>
-    <string name="swipe_song_to_remove">Vuốt bài hát để xóa khỏi danh sách phát</string>
     <string name="enable_better_lyrics">Bật nhà cung cấp lời bài hát Better Lyrics</string>
     <string name="show_uploaded_playlist">Hiển danh sách phát đã tải lên</string>
     <string name="shuffle_playlist_first">Phát ngẫu nhiên danh sách phát hoặc album đầu tiên</string>
@@ -673,7 +672,6 @@
     <string name="enable_dynamic_theme_desc">Tô màu ứng dụng theo ảnh bìa của bài đang phát</string>
     <string name="enable_swipe_thumbnail_desc">Vuốt ảnh bìa trình phát mini để đổi bài</string>
     <string name="swipe_song_to_add_desc">Vuốt bài hát để thêm vào hàng đợi</string>
-    <string name="swipe_song_to_remove_desc">Vuốt bài hát để xóa khỏi hàng đợi</string>
     <string name="show_liked_playlist_desc">Hiện danh sách tự động Bài hát được yêu thích trong thư viện</string>
     <string name="show_downloaded_playlist_desc">Hiện danh sách tự động Đã tải xuống trong thư viện</string>
     <string name="show_top_playlist_desc">Hiện danh sách tự động Nghe nhiều nhất trong thư viện</string>

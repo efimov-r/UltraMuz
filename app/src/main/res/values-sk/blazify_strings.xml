@@ -118,7 +118,6 @@
     <string name="update_available_title">Aktualizácia je k dispozícii</string>
     <string name="update_channel_name">Aktualizácie aplikácií</string>
     <string name="update_channel_desc">Upozornenia na nové verzie</string>
-    <string name="swipe_song_to_remove">Prejdením prstom odstráňte skladbu zo zoznamu skladieb</string>
     <string name="download_playlist_desc">Stiahnuť všetky skladby na počúvanie offline</string>
     <string name="remove_download_playlist_desc">Odstrániť všetky stiahnuté skladby z tohto playlistu</string>
     <string name="download_in_progress_desc">Prebieha sťahovanie</string>
@@ -728,7 +727,6 @@
     <string name="enable_dynamic_theme_desc">Farbiť aplikáciu podľa obalu albumu prehrávanej skladby</string>
     <string name="enable_swipe_thumbnail_desc">Potiahnutím obalu v mini prehrávači zmeníte skladbu</string>
     <string name="swipe_song_to_add_desc">Potiahnutím skladby ju pridáte do frontu</string>
-    <string name="swipe_song_to_remove_desc">Potiahnutím skladby ju odstránite z frontu</string>
     <string name="show_liked_playlist_desc">Zobraziť v knižnici automatický playlist Obľúbené skladby</string>
     <string name="show_downloaded_playlist_desc">Zobraziť v knižnici automatický playlist Stiahnuté</string>
     <string name="show_top_playlist_desc">Zobraziť v knižnici automatický playlist Najhranejšie</string>

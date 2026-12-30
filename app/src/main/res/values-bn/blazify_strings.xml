@@ -56,7 +56,6 @@
     <string name="wavy">ঢেউ খেলানো</string>
     <string name="enable_swipe_thumbnail">সোয়াইপ করে গান পরিবর্তন করার সুবিধাটি চালু করুন</string>
     <string name="swipe_song_to_add">গানটি সারিতে যোগ করতে বামে সোয়াইপ করুন, অথবা এরপরে বাজাতে ডানে সোয়াইপ করুন</string>
-    <string name="swipe_song_to_remove">গানটি প্লেলিস্ট থেকে বাদ দিতে সোয়াইপ করুন</string>
     <string name="player_buttons_style">প্লেয়ার বাটনের রং</string>
     <string name="enable_lrclib_desc">কমিউনিটি-চালিত সিঙ্ক্রোনাইজড লিরিক্স ডেটাবেজ</string>
     <string name="enable_kugou_desc">জনপ্রিয় চীনা সঙ্গীত প্ল্যাটফর্ম KuGou থেকে লিরিক্স সংগ্রহ করে</string>
@@ -729,7 +728,6 @@
     <string name="enable_dynamic_theme_desc">যে গান বাজছে তার অ্যালবাম আর্ট থেকে অ্যাপে রং দিন</string>
     <string name="enable_swipe_thumbnail_desc">গান বদলাতে মিনি-প্লেয়ারের আর্টওয়ার্ক সোয়াইপ করুন</string>
     <string name="swipe_song_to_add_desc">কিউতে অ্যাড করতে গানটি সোয়াইপ করুন</string>
-    <string name="swipe_song_to_remove_desc">কিউ থেকে সরাতে গানটি সোয়াইপ করুন</string>
     <string name="show_liked_playlist_desc">আপনার লাইব্রেরিতে পছন্দের গানের অটো-প্লেলিস্ট দেখান</string>
     <string name="show_downloaded_playlist_desc">আপনার লাইব্রেরিতে ডাউনলোড করা গানের অটো-প্লেলিস্ট দেখান</string>
     <string name="show_top_playlist_desc">আপনার লাইব্রেরিতে সবচেয়ে বেশি শোনা গানের অটো-প্লেলিস্ট দেখান</string>

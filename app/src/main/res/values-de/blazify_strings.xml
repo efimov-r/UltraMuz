@@ -116,7 +116,6 @@
     <string name="update_available_title">Update verfügbar</string>
     <string name="update_channel_name">App-Updates</string>
     <string name="update_channel_desc">Benachrichtigungen über neue App Versionen</string>
-    <string name="swipe_song_to_remove">Wische, um den Titel aus der Wiedergabeliste zu entfernen</string>
     <string name="download_playlist_desc">Alle Songs für die Offline-Wiedergabe herunterladen</string>
     <string name="remove_download_playlist_desc">Alle heruntergeladenen Songs aus dieser Playliste entfernen</string>
     <string name="download_in_progress_desc">Ein Download läuft</string>
@@ -676,7 +675,6 @@
     <string name="enable_dynamic_theme_desc">App nach dem Albumcover des laufenden Songs einfärben</string>
     <string name="enable_swipe_thumbnail_desc">Über das Cover im Mini-Player wischen, um den Song zu wechseln</string>
     <string name="swipe_song_to_add_desc">Über einen Song wischen, um ihn zur Warteschlange hinzuzufügen</string>
-    <string name="swipe_song_to_remove_desc">Über einen Song wischen, um ihn aus der Warteschlange zu entfernen</string>
     <string name="show_liked_playlist_desc">Automatische Playlist „Songs, die ich mag“ in der Bibliothek anzeigen</string>
     <string name="show_downloaded_playlist_desc">Automatische Playlist „Heruntergeladen“ in der Bibliothek anzeigen</string>
     <string name="show_top_playlist_desc">Automatische Playlist „Meistgehört“ in der Bibliothek anzeigen</string>

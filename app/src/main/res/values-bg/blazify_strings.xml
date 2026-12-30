@@ -116,7 +116,6 @@
     <string name="update_channel_name">Актуализации на приложения</string>
     <string name="update_channel_desc">Известия за нови версии на приложението</string>
     <string name="seek_seconds_addup">Кумулативно превъртане</string>
-    <string name="swipe_song_to_remove">Плъзнете песента, за да я премахнете от плейлиста</string>
     <string name="primary_color_style">Основен цвят</string>
     <string name="tertiary_color_style">Третичен цвят</string>
     <string name="hide_video_songs">Скриване на видео</string>
@@ -720,7 +719,6 @@
     <string name="enable_dynamic_theme_desc">Оцветява приложението според обложката на песента, която звучи</string>
     <string name="enable_swipe_thumbnail_desc">Плъзнете обложката в мини-плейъра, за да смените песента</string>
     <string name="swipe_song_to_add_desc">Плъзнете песен, за да я добавите в опашката</string>
-    <string name="swipe_song_to_remove_desc">Плъзнете песен, за да я премахнете от опашката</string>
     <string name="show_liked_playlist_desc">Показва автоматичния плейлист „Харесани песни“ в библиотеката</string>
     <string name="show_downloaded_playlist_desc">Показва автоматичния плейлист „Изтеглени“ в библиотеката</string>
     <string name="show_top_playlist_desc">Показва автоматичния плейлист „Най-слушани“ в библиотеката</string>

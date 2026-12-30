@@ -118,7 +118,6 @@
     <string name="update_available_title">Доступно обновление</string>
     <string name="update_channel_name">Обновления приложения</string>
     <string name="update_channel_desc">Уведомления о новых версиях приложения</string>
-    <string name="swipe_song_to_remove">Свайп - удалить трек из плейлиста</string>
     <string name="hide_video_songs">Скрыть видео</string>
     <string name="primary_color_style">Основной цвет</string>
     <string name="details_desc">Просмотреть сведения о треке</string>
@@ -682,7 +681,6 @@
     <string name="enable_dynamic_theme_desc">Окрашивать приложение по обложке играющей песни</string>
     <string name="enable_swipe_thumbnail_desc">Смахивайте обложку в мини-плеере, чтобы переключать песни</string>
     <string name="swipe_song_to_add_desc">Смахните песню, чтобы добавить её в очередь</string>
-    <string name="swipe_song_to_remove_desc">Смахните песню, чтобы убрать её из очереди</string>
     <string name="show_liked_playlist_desc">Показывать автоплейлист «Любимые треки» в библиотеке</string>
     <string name="show_downloaded_playlist_desc">Показывать автоплейлист «Скачанные» в библиотеке</string>
     <string name="show_top_playlist_desc">Показывать автоплейлист «Самые прослушиваемые» в библиотеке</string>

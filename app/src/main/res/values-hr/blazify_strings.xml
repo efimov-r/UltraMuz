@@ -131,7 +131,6 @@
     <string name="primary_color_style">Primarna boja</string>
     <string name="tertiary_color_style">Tercijarna boja</string>
     <string name="wavy">Valovito</string>
-    <string name="swipe_song_to_remove">Povucite za uklanjanje pjesme iz playliste</string>
     <string name="enable_lrclib_desc">Baza sinkroniziranih tekstova koju gradi zajednica</string>
     <string name="enable_kugou_desc">Preuzima tekstove s KuGou, popularne kineske glazbene platforme</string>
     <string name="youtube_music_lyrics_note">NAPOMENA: Tekstovi s YouTube Music prikazat će se automatski kada nijedan drugi izvor nije dostupan. Obično nisu sinkronizirani</string>
@@ -721,7 +720,6 @@
     <string name="enable_dynamic_theme_desc">Boji aplikaciju prema naslovnici pjesme koja svira</string>
     <string name="enable_swipe_thumbnail_desc">Povucite naslovnicu u mini reproduktoru za promjenu pjesme</string>
     <string name="swipe_song_to_add_desc">Povucite pjesmu da biste je dodali u red</string>
-    <string name="swipe_song_to_remove_desc">Povucite pjesmu da biste je uklonili iz reda</string>
     <string name="show_liked_playlist_desc">Prikaži automatsku playlistu Pjesme koje mi se sviđaju u zbirci</string>
     <string name="show_downloaded_playlist_desc">Prikaži automatsku playlistu Preuzeto u zbirci</string>
     <string name="show_top_playlist_desc">Prikaži automatsku playlistu Najslušanije u zbirci</string>

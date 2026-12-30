@@ -100,7 +100,6 @@
     <string name="hide_player_thumbnail_desc">Αντικατάσταση του εξωφύλλου άλμπουμ με το λογότυπο της εφαρμογής</string>
     <string name="seek_seconds_addup">Προοδευτική αναζήτηση</string>
     <string name="seek_seconds_addup_description">Εάν είναι ενεργοποιημένο, προσθέτει 5 επιπλέον δευτερόλεπτα σταδιακά σε κάθε παράλειψη αναζήτησης</string>
-    <string name="swipe_song_to_remove">Σύρετε το τραγούδι για να το αφαιρέσετε από τη λίστα αναπαραγωγής</string>
     <string name="show_uploaded_playlist">Εμφάνιση \"ανεβασμένης\" λίστας αναπαραγωγής</string>
     <string name="edit_playlist_cover">Επεξεργασία εξώφυλλου λίστας αναπαραγωγής</string>
     <string name="edit_playlist_cover_note">Σημείωση: Ο λογαριασμός σας πρέπει να συνδέεται με έναν αριθμό τηλεφώνου και να επαληθευτεί στο YouTube Music για να αλλάξει το εξώφυλλο της λίστας αναπαραγωγής.</string>
@@ -729,7 +728,6 @@
     <string name="enable_dynamic_theme_desc">Χρωματισμός της εφαρμογής από το εξώφυλλο του τραγουδιού που παίζει</string>
     <string name="enable_swipe_thumbnail_desc">Σύρετε το εξώφυλλο του μίνι αναπαραγωγέα για αλλαγή τραγουδιού</string>
     <string name="swipe_song_to_add_desc">Σύρετε ένα τραγούδι για να το προσθέσετε στην ουρά</string>
-    <string name="swipe_song_to_remove_desc">Σύρετε ένα τραγούδι για να το αφαιρέσετε από την ουρά</string>
     <string name="show_liked_playlist_desc">Εμφάνιση της αυτόματης λίστας «Αγαπημένα τραγούδια» στη βιβλιοθήκη σας</string>
     <string name="show_downloaded_playlist_desc">Εμφάνιση της αυτόματης λίστας «Ληφθέντα» στη βιβλιοθήκη σας</string>
     <string name="show_top_playlist_desc">Εμφάνιση της αυτόματης λίστας «Πιο πολυπαιγμένα» στη βιβλιοθήκη σας</string>

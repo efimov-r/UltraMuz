@@ -115,7 +115,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `app/schemas`.
 
-- **Таблицы (19):** Song, Artist, Album, Playlist; связи SongArtistMap, SongAlbumMap, AlbumArtistMap, PlaylistSongMap, RelatedSongMap; Format, Lyrics, Event, PlayCount, SearchHistory, SetVideoId, RecognitionHistory, SpeedDialItem, Podcast (не используется с 2026-12-30, [decisions.md](decisions.md)), LocalTagOverride.
+- **Таблицы (19):** Song, Artist, Album, Playlist; связи SongArtistMap, SongAlbumMap, AlbumArtistMap, PlaylistSongMap, RelatedSongMap; Format, Lyrics, Event, PlayCount, SearchHistory, RecognitionHistory, SpeedDialItem, SetVideoId и Podcast (обе не используются с 2026-12-30, [decisions.md](decisions.md)), LocalTagOverride.
 - **Views (3):** SortedSongArtistMap, SortedSongAlbumMap, PlaylistSongMapPreview.
 - **Обёртка `MusicDatabase`** делегирует методы DAO. `query { }` и `transaction { }` выполняются асинхронно, ошибку пишут в лог и дальше не передают. Нужен результат или ошибка — `withTransaction`.
 - **Миграции:** сейчас ни одной, UltraMuz начался с версии 40, миграции автора 1→40 удалены ([decisions.md](decisions.md)). Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.

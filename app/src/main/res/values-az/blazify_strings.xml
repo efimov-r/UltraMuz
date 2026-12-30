@@ -63,7 +63,6 @@
     <string name="wavy">Dalğalı</string>
     <string name="enable_swipe_thumbnail">Sürtüşdürmək ilə mahnini deyişməyi yandır</string>
     <string name="swipe_song_to_add">Mahnını sola sürüşdürərək sıraya əlavə elə, vəya sıradakı mahnı olaraq oynamağ üçün sağa</string>
-    <string name="swipe_song_to_remove">Sürüşdürərək mahnını pleylistdən sil</string>
     <string name="enable_lrclib_desc">Icma tərəfindən sinxron liriklər databazası</string>
     <string name="enable_kugou_desc">Populyar çinli mahnı platforması, KuGou-dan liriklər götürür</string>
     <string name="youtube_music_lyrics_note">QEYD: Başqa platformalarda liriklər tapılmasa avtomatik YouTube Music-dən götürür. Adətən belə götürülmüş liriklər avtomatik sinxron olmur.</string>
@@ -720,7 +719,6 @@
     <string name="enable_dynamic_theme_desc">Tətbiqi oxunan mahnının albom üzlüyünə görə rənglə</string>
     <string name="enable_swipe_thumbnail_desc">Mahnını dəyişmək üçün mini pleyerin üzlüyünü sürüşdürün</string>
     <string name="swipe_song_to_add_desc">Növbəyə əlavə etmək üçün mahnını sürüşdürün</string>
-    <string name="swipe_song_to_remove_desc">Növbədən silmək üçün mahnını sürüşdürün</string>
     <string name="show_liked_playlist_desc">Kitabxananızda Bəyənilən mahnılar avtomatik pleylistini göstər</string>
     <string name="show_downloaded_playlist_desc">Kitabxananızda Yüklənmiş avtomatik pleylistini göstər</string>
     <string name="show_top_playlist_desc">Kitabxananızda Ən çox dinlənilən avtomatik pleylistini göstər</string>

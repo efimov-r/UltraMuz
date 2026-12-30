@@ -78,7 +78,6 @@
     <string name="seek_amount_description">Koliko skače dvostruki dodir na omot ili okret ploče: %1$d sekundi</string>
     <string name="seek_amount_seconds">%1$d sekundi</string>
     <string name="wavy">Talasasto</string>
-    <string name="swipe_song_to_remove">Prevuci da ukloniš pesmu iz plejliste</string>
     <string name="enable_lrclib_desc">Baza sinhronizovanih tekstova koju gradi zajednica</string>
     <string name="enable_kugou_desc">Preuzima tekstove sa KuGou, popularne kineske muzičke platforme</string>
     <string name="youtube_music_lyrics_note">NAPOMENA: Tekstovi sa YouTube Music-a prikazuju se automatski kada nijedan drugi izvor nije dostupan. Obično nisu sinhronizovani</string>
@@ -721,7 +720,6 @@
     <string name="enable_dynamic_theme_desc">Oboj aplikaciju prema omotu pesme koja svira</string>
     <string name="enable_swipe_thumbnail_desc">Prevuci omot u mini-plejeru da promeniš pesmu</string>
     <string name="swipe_song_to_add_desc">Prevuci pesmu da je dodaš u red</string>
-    <string name="swipe_song_to_remove_desc">Prevuci pesmu da je ukloniš iz reda</string>
     <string name="show_liked_playlist_desc">Prikaži automatsku plejlistu Lajkovane pesme u biblioteci</string>
     <string name="show_downloaded_playlist_desc">Prikaži automatsku plejlistu Preuzeto u biblioteci</string>
     <string name="show_top_playlist_desc">Prikaži automatsku plejlistu Najslušanije u biblioteci</string>

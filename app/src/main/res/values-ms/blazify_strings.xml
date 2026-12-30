@@ -75,7 +75,6 @@
     <string name="wavy">Beralun</string>
     <string name="enable_swipe_thumbnail">Leret untuk menukar lagu</string>
     <string name="swipe_song_to_add">Leret ke kiri untuk menambah lagu ke barisan, atau ke kanan untuk memainkannya seterusnya</string>
-    <string name="swipe_song_to_remove">Leret untuk membuang lagu daripada senarai main</string>
     <string name="enable_lrclib_desc">Pangkalan data lirik segerak yang dikendalikan komuniti</string>
     <string name="enable_kugou_desc">Mengambil lirik daripada KuGou, platform muzik popular di China</string>
     <string name="youtube_music_lyrics_note">NOTA: Lirik YouTube Music akan ditunjukkan secara automatik apabila tiada sumber lain. Biasanya ia tidak segerak</string>
@@ -719,7 +718,6 @@
     <string name="enable_dynamic_theme_desc">Warnakan aplikasi mengikut seni album lagu yang sedang dimainkan</string>
     <string name="enable_swipe_thumbnail_desc">Leret seni album pemain mini untuk menukar lagu</string>
     <string name="swipe_song_to_add_desc">Leret lagu untuk menambahnya ke barisan</string>
-    <string name="swipe_song_to_remove_desc">Leret lagu untuk membuangnya daripada barisan</string>
     <string name="show_liked_playlist_desc">Tunjukkan senarai main automatik Lagu Disukai dalam pustaka anda</string>
     <string name="show_downloaded_playlist_desc">Tunjukkan senarai main automatik Dimuat turun dalam pustaka anda</string>
     <string name="show_top_playlist_desc">Tunjukkan senarai main automatik Paling banyak dimainkan dalam pustaka anda</string>

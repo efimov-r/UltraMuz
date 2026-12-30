@@ -119,7 +119,6 @@
     <string name="update_channel_desc">Powiadomienia o nowych wersjach</string>
     <string name="primary_color_style">Kolor podstawowy</string>
     <string name="tertiary_color_style">Kolor trzeciorzędny</string>
-    <string name="swipe_song_to_remove">Przesuń, aby usunąć utwór z listy odtwarzania</string>
     <string name="update_channel_name">Aktualizacje aplikacji</string>
     <string name="hide_video_songs">Ukryj utwory wideo</string>
     <string name="details_desc">Wyświetl informacje o utworze</string>
@@ -737,7 +736,6 @@
     <string name="enable_dynamic_theme_desc">Koloruj aplikację według okładki odtwarzanego utworu</string>
     <string name="enable_swipe_thumbnail_desc">Przesuń okładkę w miniodtwarzaczu, aby zmienić utwór</string>
     <string name="swipe_song_to_add_desc">Przesuń utwór, aby dodać go do kolejki</string>
-    <string name="swipe_song_to_remove_desc">Przesuń utwór, aby usunąć go z kolejki</string>
     <string name="show_liked_playlist_desc">Pokazuj automatyczną playlistę Polubione w bibliotece</string>
     <string name="show_downloaded_playlist_desc">Pokazuj automatyczną playlistę Pobrane w bibliotece</string>
     <string name="show_top_playlist_desc">Pokazuj automatyczną playlistę Najczęściej odtwarzane w bibliotece</string>

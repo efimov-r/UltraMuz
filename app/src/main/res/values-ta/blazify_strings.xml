@@ -72,7 +72,6 @@
     <string name="wavy">அலை</string>
     <string name="enable_swipe_thumbnail">பாடலை மாற்ற ஸ்வைப் செய்வதை இயக்கு</string>
     <string name="swipe_song_to_add">வரிசையில் சேர்க்க இடப்பக்கம் ஸ்வைப் செய்யவும், அடுத்து இயக்க வலப்பக்கம் ஸ்வைப் செய்யவும்</string>
-    <string name="swipe_song_to_remove">பிளேலிஸ்ட்டிலிருந்து பாடலை அகற்ற ஸ்வைப் செய்யவும்</string>
     <string name="enable_lrclib_desc">சமூகம் உருவாக்கிய ஒத்திசைந்த பாடல் வரி தரவுத்தளம்</string>
     <string name="enable_kugou_desc">பிரபல சீன இசைத் தளமான KuGou இலிருந்து பாடல் வரிகளைப் பெறும்</string>
     <string name="youtube_music_lyrics_note">குறிப்பு: வேறு மூலம் இல்லாதபோது YouTube Music பாடல் வரிகள் தானாகக் காட்டப்படும். அவை பொதுவாக ஒத்திசைக்கப்படுவதில்லை</string>
@@ -716,7 +715,6 @@
     <string name="enable_dynamic_theme_desc">ஒலிக்கும் பாடலின் ஆல்பம் படத்திலிருந்து ஆப்புக்கு நிறம் கொடு</string>
     <string name="enable_swipe_thumbnail_desc">பாடல்களை மாற்ற மினி-பிளேயர் படத்தை ஸ்வைப் செய்யவும்</string>
     <string name="swipe_song_to_add_desc">வரிசையில் சேர்க்க ஒரு பாடலை ஸ்வைப் செய்யவும்</string>
-    <string name="swipe_song_to_remove_desc">வரிசையிலிருந்து அகற்ற ஒரு பாடலை ஸ்வைப் செய்யவும்</string>
     <string name="show_liked_playlist_desc">உங்கள் நூலகத்தில் விரும்பிய பாடல்கள் தானியங்கு பிளேலிஸ்ட்டைக் காட்டு</string>
     <string name="show_downloaded_playlist_desc">உங்கள் நூலகத்தில் பதிவிறக்கியவை தானியங்கு பிளேலிஸ்ட்டைக் காட்டு</string>
     <string name="show_top_playlist_desc">உங்கள் நூலகத்தில் அதிகம் கேட்டவை தானியங்கு பிளேலிஸ்ட்டைக் காட்டு</string>

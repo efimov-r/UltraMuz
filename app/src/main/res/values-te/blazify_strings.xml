@@ -76,7 +76,6 @@
     <string name="wavy">అలల ఆకారం</string>
     <string name="enable_swipe_thumbnail">స్వైప్ చేసి పాట మార్చడం ఆన్ చేయి</string>
     <string name="swipe_song_to_add">పాటను క్యూలో చేర్చడానికి ఎడమకు, తర్వాత ప్లే చేయడానికి కుడికి స్వైప్ చేయండి</string>
-    <string name="swipe_song_to_remove">ప్లేలిస్ట్ నుండి పాటను తీసివేయడానికి స్వైప్ చేయండి</string>
     <string name="enable_lrclib_desc">కమ్యూనిటీ నిర్వహించే సింక్ అయిన సాహిత్య డేటాబేస్</string>
     <string name="enable_kugou_desc">ప్రముఖ చైనీస్ సంగీత వేదిక KuGou నుండి సాహిత్యం తెస్తుంది</string>
     <string name="youtube_music_lyrics_note">గమనిక: వేరే మూలం అందుబాటులో లేనప్పుడు YouTube Music సాహిత్యం ఆటోమేటిక్‌గా చూపబడుతుంది. అవి సాధారణంగా సింక్ అయి ఉండవు</string>
@@ -720,7 +719,6 @@
     <string name="enable_dynamic_theme_desc">ప్లే అవుతున్న పాట ఆల్బమ్ ఆర్ట్ నుండి యాప్‌కు రంగులు వేయి</string>
     <string name="enable_swipe_thumbnail_desc">పాటలు మార్చడానికి మినీ-ప్లేయర్ ఆర్ట్‌వర్క్‌ను స్వైప్ చేయండి</string>
     <string name="swipe_song_to_add_desc">పాటను క్యూలో జోడించడానికి దాన్ని స్వైప్ చేయండి</string>
-    <string name="swipe_song_to_remove_desc">పాటను క్యూ నుండి తీసివేయడానికి దాన్ని స్వైప్ చేయండి</string>
     <string name="show_liked_playlist_desc">మీ లైబ్రరీలో నచ్చిన పాటల ఆటో-ప్లేలిస్ట్ చూపు</string>
     <string name="show_downloaded_playlist_desc">మీ లైబ్రరీలో డౌన్‌లోడ్ చేసినవి ఆటో-ప్లేలిస్ట్ చూపు</string>
     <string name="show_top_playlist_desc">మీ లైబ్రరీలో ఎక్కువగా ప్లే చేసినవి ఆటో-ప్లేలిస్ట్ చూపు</string>

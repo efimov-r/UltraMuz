@@ -117,7 +117,6 @@
     <string name="update_available_title">Actualización disponible</string>
     <string name="update_channel_name">Actualizaciones de la app</string>
     <string name="update_channel_desc">Notificaciones sobre nuevas versiones de la aplicación</string>
-    <string name="swipe_song_to_remove">Deslizar la canción para quitarla de la lista de reproducción</string>
     <string name="primary_color_style">Color primario</string>
     <string name="tertiary_color_style">Color terciario</string>
     <string name="hide_video_songs">Ocultar canciones de vídeo</string>
@@ -679,7 +678,6 @@
     <string name="enable_dynamic_theme_desc">Colorea la aplicación con la portada de la canción que suena</string>
     <string name="enable_swipe_thumbnail_desc">Desliza la portada del minirreproductor para cambiar de canción</string>
     <string name="swipe_song_to_add_desc">Desliza una canción para añadirla a la cola</string>
-    <string name="swipe_song_to_remove_desc">Desliza una canción para quitarla de la cola</string>
     <string name="show_liked_playlist_desc">Muestra la lista automática de Canciones que te gustan en tu biblioteca</string>
     <string name="show_downloaded_playlist_desc">Muestra la lista automática de Descargadas en tu biblioteca</string>
     <string name="show_top_playlist_desc">Muestra la lista automática de Más escuchadas en tu biblioteca</string>

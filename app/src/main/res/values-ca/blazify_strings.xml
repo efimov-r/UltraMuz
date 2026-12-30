@@ -59,7 +59,6 @@
     <string name="primary_color_style">Color primari</string>
     <string name="tertiary_color_style">Color terciari</string>
     <string name="swipe_song_to_add">Llisca la cançó cap a la esquerra per a afegir-la a la cua o a la dreta per a reproduir-la a continuació</string>
-    <string name="swipe_song_to_remove">Llisca la cançó per a eliminar-la de la llista</string>
     <string name="enable_better_lyrics">Habilita Better Lyrics</string>
     <string name="slim">Prim</string>
     <string name="slim_navbar">Barra de navegació inferior prima</string>
@@ -726,7 +725,6 @@
     <string name="enable_dynamic_theme_desc">Pinta l\'aplicació amb els colors de la portada de la cançó que sona</string>
     <string name="enable_swipe_thumbnail_desc">Llisca la portada del minireproductor per canviar de cançó</string>
     <string name="swipe_song_to_add_desc">Llisca una cançó per afegir-la a la cua</string>
-    <string name="swipe_song_to_remove_desc">Llisca una cançó per treure-la de la cua</string>
     <string name="show_liked_playlist_desc">Mostra la llista automàtica de cançons que m\'agraden a la col·lecció</string>
     <string name="show_downloaded_playlist_desc">Mostra la llista automàtica de baixades a la col·lecció</string>
     <string name="show_top_playlist_desc">Mostra la llista automàtica de les més escoltades a la col·lecció</string>

@@ -109,7 +109,6 @@
     <string name="primary_color_style">Primär färg</string>
     <string name="tertiary_color_style">Tertiär färg</string>
     <string name="wavy">Viftande</string>
-    <string name="swipe_song_to_remove">Swipe låten för att ta den bort från spellistan</string>
     <string name="enable_better_lyrics">Slå på Better Lyrics</string>
     <string name="show_uploaded_playlist">Visa spellista \"Uppladdade\"</string>
     <string name="shuffle_playlist_first">Blanda spellistan/albumet först</string>
@@ -720,7 +719,6 @@
     <string name="enable_dynamic_theme_desc">Färga appen efter skivomslaget på låten som spelas</string>
     <string name="enable_swipe_thumbnail_desc">Svep på minispelarens omslag för att byta låt</string>
     <string name="swipe_song_to_add_desc">Svep på en låt för att lägga den i kön</string>
-    <string name="swipe_song_to_remove_desc">Svep på en låt för att ta bort den från kön</string>
     <string name="show_liked_playlist_desc">Visa den automatiska spellistan Gillade låtar i ditt bibliotek</string>
     <string name="show_downloaded_playlist_desc">Visa den automatiska spellistan Nedladdade i ditt bibliotek</string>
     <string name="show_top_playlist_desc">Visa den automatiska spellistan Mest spelade i ditt bibliotek</string>

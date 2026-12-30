@@ -118,7 +118,6 @@
     <string name="update_available_title">Je dostupná aktualizace</string>
     <string name="update_channel_name">Aktualizace aplikací</string>
     <string name="update_channel_desc">Oznámení o nových verzích aplikace</string>
-    <string name="swipe_song_to_remove">Posuňte pro odstranění skladby z playlistu</string>
     <string name="hide_video_songs">Skrýt videoklipy</string>
     <string name="refetch_desc">Obnovit metadata z YouTube Music</string>
     <string name="play_next_desc">Přehrát další ve frontě</string>
@@ -737,7 +736,6 @@
     <string name="enable_dynamic_theme_desc">Barvit aplikaci podle obalu alba právě hrající skladby</string>
     <string name="enable_swipe_thumbnail_desc">Přejetím po obalu v mini přehrávači změníte skladbu</string>
     <string name="swipe_song_to_add_desc">Přejetím po skladbě ji přidáte do fronty</string>
-    <string name="swipe_song_to_remove_desc">Přejetím po skladbě ji odeberete z fronty</string>
     <string name="show_liked_playlist_desc">Zobrazit v knihovně automatický playlist Oblíbené skladby</string>
     <string name="show_downloaded_playlist_desc">Zobrazit v knihovně automatický playlist Stažené</string>
     <string name="show_top_playlist_desc">Zobrazit v knihovně automatický playlist Nejpřehrávanější</string>

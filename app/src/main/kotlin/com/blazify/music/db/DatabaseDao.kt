@@ -50,7 +50,6 @@ import com.blazify.music.db.entities.PlaylistSongMap
 import com.blazify.music.db.entities.RecognitionHistory
 import com.blazify.music.db.entities.RelatedSongMap
 import com.blazify.music.db.entities.SearchHistory
-import com.blazify.music.db.entities.SetVideoIdEntity
 import com.blazify.music.db.entities.Song
 import com.blazify.music.db.entities.SongAlbumMap
 import com.blazify.music.db.entities.SongArtistMap
@@ -713,9 +712,6 @@ interface DatabaseDao {
     """,
     )
     fun allArtistsByPlayTime(): Flow<List<Artist>>
-
-    @Query("SELECT * FROM set_video_id WHERE videoId = :videoId")
-    suspend fun getSetVideoId(videoId: String): SetVideoIdEntity?
 
     @Transaction
     @Query("SELECT * FROM format WHERE id = :id")

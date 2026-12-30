@@ -52,7 +52,6 @@
     <string name="sleep_timer_stop_after_current_song_description">현재 재생 중인 곡이 끝나면 재생을 중단합니다</string>
     <string name="crop_album_art_desc">비디오 썸네일을 크롭하여 정사각형 화면비 강제 적용</string>
     <string name="hide_player_thumbnail_desc">플레이어 앨범 아트를 앱 로고로 대체</string>
-    <string name="swipe_song_to_remove">스와이프하여 재생목록에서 곡을 제거하십시오</string>
     <string name="wrapped_album_listening_time">이 앨범을 %d분 들었습니다!</string>
     <string name="sleep_timer_fade_out_description">마지막 1분 동안 볼륨이 서서히 줄어듭니다</string>
     <string name="auto_download_on_like_desc">좋아요 표시한 곡을 자동으로 다운로드합니다</string>
@@ -673,7 +672,6 @@
     <string name="enable_dynamic_theme_desc">재생 중인 곡의 앨범 아트로 앱 색상 지정</string>
     <string name="enable_swipe_thumbnail_desc">미니 플레이어 앨범 아트를 스와이프해 곡 변경</string>
     <string name="swipe_song_to_add_desc">노래를 스와이프해 대기열에 추가</string>
-    <string name="swipe_song_to_remove_desc">노래를 스와이프해 대기열에서 삭제</string>
     <string name="show_liked_playlist_desc">보관함에 \'좋아요 표시한 곡\' 자동 재생목록 표시</string>
     <string name="show_downloaded_playlist_desc">보관함에 \'다운로드한 곡\' 자동 재생목록 표시</string>
     <string name="show_top_playlist_desc">보관함에 \'가장 많이 들은 곡\' 자동 재생목록 표시</string>

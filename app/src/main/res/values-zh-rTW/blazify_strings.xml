@@ -106,7 +106,6 @@
     <string name="disable_load_more_when_repeat_all_desc">啟用「重複播放」模式時，停用「自動載入」更多歌曲和類似內容</string>
     <string name="uploaded_playlist">已上傳</string>
     <string name="update_available_title">可用更新</string>
-    <string name="swipe_song_to_remove">滑動以從播放列表中移除歌曲</string>
     <string name="show_uploaded_playlist">顯示「已上傳」播放清單</string>
     <string name="filter_uploaded">已上傳</string>
     <string name="choose_from_library">從媒體庫選擇</string>
@@ -673,7 +672,6 @@
     <string name="enable_dynamic_theme_desc">依正在播放歌曲的專輯封面為應用程式上色</string>
     <string name="enable_swipe_thumbnail_desc">滑動迷你播放器的封面來切換歌曲</string>
     <string name="swipe_song_to_add_desc">滑動歌曲即可加入播放佇列</string>
-    <string name="swipe_song_to_remove_desc">滑動歌曲即可從播放佇列中移除</string>
     <string name="show_liked_playlist_desc">在音樂庫中顯示「喜歡的歌曲」自動播放清單</string>
     <string name="show_downloaded_playlist_desc">在音樂庫中顯示「已下載」自動播放清單</string>
     <string name="show_top_playlist_desc">在音樂庫中顯示「最常播放」自動播放清單</string>

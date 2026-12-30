@@ -117,7 +117,6 @@
     <string name="update_available_title">Actualizare disponibilă</string>
     <string name="update_channel_name">Actualizări ale aplicației</string>
     <string name="update_channel_desc">Notificări despre versiuni noi ale aplicației</string>
-    <string name="swipe_song_to_remove">Glisează pentru a elimina melodia din playlist</string>
     <string name="primary_color_style">Culoare principală</string>
     <string name="tertiary_color_style">Culoare terțiară</string>
     <string name="hide_video_songs">Ascunde melodiile video</string>
@@ -733,7 +732,6 @@
     <string name="enable_dynamic_theme_desc">Colorează aplicația după coperta melodiei care se redă</string>
     <string name="enable_swipe_thumbnail_desc">Glisează coperta din mini-player pentru a schimba melodia</string>
     <string name="swipe_song_to_add_desc">Glisează o melodie pentru a o adăuga la coadă</string>
-    <string name="swipe_song_to_remove_desc">Glisează o melodie pentru a o elimina din coadă</string>
     <string name="show_liked_playlist_desc">Afișează playlistul automat Melodii apreciate în biblioteca ta</string>
     <string name="show_downloaded_playlist_desc">Afișează playlistul automat Descărcate în biblioteca ta</string>
     <string name="show_top_playlist_desc">Afișează playlistul automat Cele mai redate în biblioteca ta</string>

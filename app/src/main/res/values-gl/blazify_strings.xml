@@ -434,7 +434,6 @@
     <string name="show_wrapped_card">Amosar a tarxeta do Wrapped</string>
     <string name="enable_swipe_thumbnail">Activa o escorregamento para cambiar de canción</string>
     <string name="swipe_song_to_add">Escorrega á esquerda para engadir a canción á cola ou á dereita para reproducir a seguinte</string>
-    <string name="swipe_song_to_remove">Escorrega para eliminar a canción da lista de reprodución</string>
     <string name="youtube_music_lyrics_note">NOTA: as letras de YouTube Music amosaranse automaticamente cando non haxa outra fonte dispoñible. Polo xeral, non están sincronizadas</string>
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Tres deseños de reprodutor</annotation> para escoller</string>
     <string name="whats_new_core_player_designs_desc">Clásico, Anel e Portada completa, coas cores da canción.</string>
@@ -724,7 +723,6 @@
     <string name="enable_dynamic_theme_desc">Colorea a aplicación coa portada do álbum da canción que soa</string>
     <string name="enable_swipe_thumbnail_desc">Desliza a portada do minirreprodutor para cambiar de canción</string>
     <string name="swipe_song_to_add_desc">Desliza unha canción para engadila á cola</string>
-    <string name="swipe_song_to_remove_desc">Desliza unha canción para quitala da cola</string>
     <string name="show_liked_playlist_desc">Amosar a lista automática Cancións que che gustan na biblioteca</string>
     <string name="show_downloaded_playlist_desc">Amosar a lista automática Descargado na biblioteca</string>
     <string name="show_top_playlist_desc">Amosar a lista automática Máis reproducidas na biblioteca</string>

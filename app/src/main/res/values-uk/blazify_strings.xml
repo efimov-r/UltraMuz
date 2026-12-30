@@ -118,7 +118,6 @@
     <string name="update_available_title">Доступне оновлення</string>
     <string name="update_channel_name">Оновлення програм</string>
     <string name="update_channel_desc">Сповіщення про нові версії</string>
-    <string name="swipe_song_to_remove">Проведіть пальцем по пісні, щоб вилучити її зі списку відтворення</string>
     <string name="hide_video_songs">Приховати відеопісні</string>
     <string name="primary_color_style">Основний колір</string>
     <string name="details_desc">Переглянути інформацію про пісню</string>
@@ -737,7 +736,6 @@
     <string name="enable_dynamic_theme_desc">Фарбувати застосунок у кольори обкладинки поточної пісні</string>
     <string name="enable_swipe_thumbnail_desc">Змахуйте обкладинку в міні-плеєрі, щоб змінювати пісні</string>
     <string name="swipe_song_to_add_desc">Змахніть пісню, щоб додати її в чергу</string>
-    <string name="swipe_song_to_remove_desc">Змахніть пісню, щоб прибрати її з черги</string>
     <string name="show_liked_playlist_desc">Показувати автоплейлист «Вподобане» в бібліотеці</string>
     <string name="show_downloaded_playlist_desc">Показувати автоплейлист «Завантажене» в бібліотеці</string>
     <string name="show_top_playlist_desc">Показувати автоплейлист «Найчастіше відтворювані» в бібліотеці</string>

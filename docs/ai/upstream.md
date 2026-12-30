@@ -356,4 +356,10 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - Не возвращать `MiniPlayerBackgroundStyle` и `MiniPlayerBackgroundStyleKey` в `PreferenceKeys.kt`. В `MiniPlayer.kt`, `AppearanceSettings.kt` и `ThemeScreen.kt` из правок автора брать только ветку `GRADIENT`, без `when`. Наш код там сдвинут влево, поэтому помогает `git merge -Xignore-space-change upstream/main`.
 - После слияния искать `MiniPlayerBackground` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
+«Свайп — удалить трек из плейлиста» удалён 2026-12-30 ([decisions.md](decisions.md)):
+
+- В `LocalPlaylistScreen.kt` не возвращать `SwipeToDismissBox`, `deleteFromPlaylist()` и `syncUtils`: `SongListItem` у нас лежит прямо в `Box` с `animateItem()`, без отдельной `content`. `SwipeToDismissBox` в `Queue.kt` — это свайпы в очереди, правки автора там брать.
+- Не возвращать `SwipeToRemoveSongKey` в `PreferenceKeys.kt`, пункт в `AppearanceSettings.kt`, `getSetVideoId()` в `DatabaseDao.kt` и строки `swipe_song_to_remove*`. `getSetVideoId()` вернуть, если автор начал использовать его в другом месте.
+- После слияния искать `SwipeToRemove` и `swipe_song_to_remove` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

@@ -117,7 +117,6 @@
     <string name="update_available_title">Atualização disponível</string>
     <string name="update_channel_name">Atualizações do aplicativo</string>
     <string name="update_channel_desc">Notificações sobre novas versões do app</string>
-    <string name="swipe_song_to_remove">Deslizar música para removê-la da playlist</string>
     <string name="primary_color_style">Cor primária</string>
     <string name="tertiary_color_style">Cor terciária</string>
     <string name="hide_video_songs">Ocultar videoclipes</string>
@@ -679,7 +678,6 @@
     <string name="enable_dynamic_theme_desc">Colore o app com a capa da música que está tocando</string>
     <string name="enable_swipe_thumbnail_desc">Deslize a capa do mini-reprodutor para trocar de música</string>
     <string name="swipe_song_to_add_desc">Deslize uma música para adicioná-la à fila</string>
-    <string name="swipe_song_to_remove_desc">Deslize uma música para removê-la da fila</string>
     <string name="show_liked_playlist_desc">Mostra a playlist automática de Músicas favoritas na sua biblioteca</string>
     <string name="show_downloaded_playlist_desc">Mostra a playlist automática de Baixadas na sua biblioteca</string>
     <string name="show_top_playlist_desc">Mostra a playlist automática de Mais tocadas na sua biblioteca</string>

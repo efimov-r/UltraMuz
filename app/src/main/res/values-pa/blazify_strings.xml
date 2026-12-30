@@ -70,7 +70,6 @@
     <string name="wavy">ਲਹਿਰਦਾਰ</string>
     <string name="enable_swipe_thumbnail">ਗੀਤ ਬਦਲਣ ਲਈ ਸਵਾਈਪ ਚਾਲੂ ਕਰੋ</string>
     <string name="swipe_song_to_add">ਗੀਤ ਨੂੰ ਕਤਾਰ ਵਿੱਚ ਜੋੜਨ ਲਈ ਖੱਬੇ ਸਵਾਈਪ ਕਰੋ, ਜਾਂ ਅਗਲਾ ਚਲਾਉਣ ਲਈ ਸੱਜੇ</string>
-    <string name="swipe_song_to_remove">ਗੀਤ ਨੂੰ ਪਲੇਲਿਸਟ ਤੋਂ ਹਟਾਉਣ ਲਈ ਸਵਾਈਪ ਕਰੋ</string>
     <string name="enable_lrclib_desc">ਭਾਈਚਾਰੇ ਵੱਲੋਂ ਬਣਾਇਆ ਸਿੰਕ ਕੀਤੇ ਬੋਲਾਂ ਦਾ ਡਾਟਾਬੇਸ</string>
     <string name="enable_kugou_desc">ਪ੍ਰਸਿੱਧ ਚੀਨੀ ਸੰਗੀਤ ਪਲੇਟਫਾਰਮ KuGou ਤੋਂ ਬੋਲ ਲਿਆਉਂਦਾ ਹੈ</string>
     <string name="youtube_music_lyrics_note">ਨੋਟ: ਜਦੋਂ ਹੋਰ ਕੋਈ ਸਰੋਤ ਉਪਲਬਧ ਨਾ ਹੋਵੇ ਤਾਂ YouTube Music ਦੇ ਬੋਲ ਆਪਣੇ-ਆਪ ਦਿਖਾਏ ਜਾਣਗੇ। ਇਹ ਆਮ ਤੌਰ ’ਤੇ ਸਿੰਕ ਨਹੀਂ ਹੁੰਦੇ</string>
@@ -714,7 +713,6 @@
     <string name="enable_dynamic_theme_desc">ਚੱਲ ਰਹੇ ਗੀਤ ਦੀ ਐਲਬਮ ਆਰਟ ਤੋਂ ਐਪ ਨੂੰ ਰੰਗ ਦਿਓ</string>
     <string name="enable_swipe_thumbnail_desc">ਗੀਤ ਬਦਲਣ ਲਈ ਮਿੰਨੀ-ਪਲੇਅਰ ਦੇ ਆਰਟਵਰਕ ਨੂੰ ਸਵਾਈਪ ਕਰੋ</string>
     <string name="swipe_song_to_add_desc">ਗੀਤ ਨੂੰ ਕਤਾਰ ਵਿੱਚ ਜੋੜਨ ਲਈ ਸਵਾਈਪ ਕਰੋ</string>
-    <string name="swipe_song_to_remove_desc">ਗੀਤ ਨੂੰ ਕਤਾਰ ਵਿੱਚੋਂ ਹਟਾਉਣ ਲਈ ਸਵਾਈਪ ਕਰੋ</string>
     <string name="show_liked_playlist_desc">ਆਪਣੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਪਸੰਦ ਕੀਤੇ ਗੀਤਾਂ ਦੀ ਆਟੋ-ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>
     <string name="show_downloaded_playlist_desc">ਆਪਣੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕੀਤਿਆਂ ਦੀ ਆਟੋ-ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>
     <string name="show_top_playlist_desc">ਆਪਣੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਵੱਧ ਸੁਣੇ ਗੀਤਾਂ ਦੀ ਆਟੋ-ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>

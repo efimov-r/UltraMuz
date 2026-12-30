@@ -117,7 +117,6 @@
     <string name="update_available_title">Un aggiornamento è disponibile</string>
     <string name="update_channel_name">Aggiornamenti dell\'app</string>
     <string name="update_channel_desc">Notifiche sulle nuove versioni app</string>
-    <string name="swipe_song_to_remove">Scorri per rimuovere il brano dalla playlist</string>
     <string name="hide_video_songs">Nascondi brani video</string>
     <string name="primary_color_style">Colore primario</string>
     <string name="details_desc">Visualizza i dettagli del brano</string>
@@ -734,7 +733,6 @@
     <string name="enable_dynamic_theme_desc">Colora l\'app con la copertina del brano in riproduzione</string>
     <string name="enable_swipe_thumbnail_desc">Scorri la copertina del mini lettore per cambiare brano</string>
     <string name="swipe_song_to_add_desc">Scorri un brano per aggiungerlo alla coda</string>
-    <string name="swipe_song_to_remove_desc">Scorri un brano per rimuoverlo dalla coda</string>
     <string name="show_liked_playlist_desc">Mostra la playlist automatica Brani preferiti nella libreria</string>
     <string name="show_downloaded_playlist_desc">Mostra la playlist automatica Scaricati nella libreria</string>
     <string name="show_top_playlist_desc">Mostra la playlist automatica Più ascoltati nella libreria</string>

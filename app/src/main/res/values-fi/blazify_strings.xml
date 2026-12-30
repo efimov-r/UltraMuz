@@ -70,7 +70,6 @@
     <string name="wavy">Aaltoileva</string>
     <string name="enable_swipe_thumbnail">Vaihda kappaletta pyyhkäisemällä</string>
     <string name="swipe_song_to_add">Pyyhkäise vasemmalle lisätäksesi kappaleen jonoon tai oikealle toistaaksesi sen seuraavaksi</string>
-    <string name="swipe_song_to_remove">Pyyhkäise poistaaksesi kappaleen soittolistasta</string>
     <string name="enable_lrclib_desc">Yhteisön ylläpitämä synkronoitujen sanoitusten tietokanta</string>
     <string name="enable_kugou_desc">Hakee sanoitukset KuGousta, suositusta kiinalaisesta musiikkipalvelusta</string>
     <string name="youtube_music_lyrics_note">HUOM: YouTube Musicin sanoitukset näytetään automaattisesti, kun muuta lähdettä ei ole saatavilla. Ne eivät yleensä ole synkronoituja</string>
@@ -714,7 +713,6 @@
     <string name="enable_dynamic_theme_desc">Väritä sovellus soivan kappaleen kansikuvan mukaan</string>
     <string name="enable_swipe_thumbnail_desc">Vaihda kappaletta pyyhkäisemällä minisoittimen kansikuvaa</string>
     <string name="swipe_song_to_add_desc">Lisää kappale jonoon pyyhkäisemällä sitä</string>
-    <string name="swipe_song_to_remove_desc">Poista kappale jonosta pyyhkäisemällä sitä</string>
     <string name="show_liked_playlist_desc">Näytä Tykätyt kappaleet -automaattisoittolista kirjastossasi</string>
     <string name="show_downloaded_playlist_desc">Näytä Ladatut-automaattisoittolista kirjastossasi</string>
     <string name="show_top_playlist_desc">Näytä Eniten soitetut -automaattisoittolista kirjastossasi</string>

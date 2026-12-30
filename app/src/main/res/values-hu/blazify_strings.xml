@@ -102,7 +102,6 @@
     <string name="uploaded_playlist">Feltöltve</string>
     <string name="filter_uploaded">Feltöltve</string>
     <string name="starting_radio">Rádió indítása…</string>
-    <string name="swipe_song_to_remove">Húzza félre a zeneszámot a lejátszási listából való eltávolításhoz</string>
     <string name="show_uploaded_playlist">Feltöltött lejátszási lista megjelenítése</string>
     <string name="edit_playlist_cover">Lejátszási lista borítóképének szerkesztése</string>
     <string name="download_playlist_desc">Összes szám letöltése offline lejátszáshoz</string>
@@ -729,7 +728,6 @@
     <string name="enable_dynamic_theme_desc">Az alkalmazás színezése az éppen szóló dal albumborítója alapján</string>
     <string name="enable_swipe_thumbnail_desc">Húzd el a minilejátszó borítóját a dalváltáshoz</string>
     <string name="swipe_song_to_add_desc">Húzz el egy dalt, hogy a lejátszási sorhoz add</string>
-    <string name="swipe_song_to_remove_desc">Húzz el egy dalt, hogy eltávolítsd a lejátszási sorból</string>
     <string name="show_liked_playlist_desc">A Kedvelt dalok automatikus lejátszási lista megjelenítése a könyvtáradban</string>
     <string name="show_downloaded_playlist_desc">A Letöltött automatikus lejátszási lista megjelenítése a könyvtáradban</string>
     <string name="show_top_playlist_desc">A Legtöbbet játszott automatikus lejátszási lista megjelenítése a könyvtáradban</string>

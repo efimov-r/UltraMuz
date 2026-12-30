@@ -120,7 +120,6 @@
     <string name="copied_title">Titel gekopieerd</string>
     <string name="copied_artist">Artiest gekopieerd</string>
     <string name="download_playlist_desc">Alle nummers downloaden voor offline afspelen</string>
-    <string name="swipe_song_to_remove">Swipe nummer om het van de afspeellijst te verwijderen</string>
     <string name="about_artist">Over</string>
     <string name="show_more">Meer tonen</string>
     <string name="show_less">Minder tonen</string>
@@ -729,7 +728,6 @@
     <string name="enable_dynamic_theme_desc">Kleur de app naar de albumhoes van het nummer dat speelt</string>
     <string name="enable_swipe_thumbnail_desc">Veeg over de hoes in de minispeler om van nummer te wisselen</string>
     <string name="swipe_song_to_add_desc">Veeg een nummer om het aan de wachtrij toe te voegen</string>
-    <string name="swipe_song_to_remove_desc">Veeg een nummer om het uit de wachtrij te verwijderen</string>
     <string name="show_liked_playlist_desc">Toon de automatische afspeellijst Favoriete nummers in je bibliotheek</string>
     <string name="show_downloaded_playlist_desc">Toon de automatische afspeellijst Gedownload in je bibliotheek</string>
     <string name="show_top_playlist_desc">Toon de automatische afspeellijst Meest afgespeeld in je bibliotheek</string>

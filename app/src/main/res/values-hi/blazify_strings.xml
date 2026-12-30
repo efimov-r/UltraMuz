@@ -74,7 +74,6 @@
     <string name="wavy">लहरदार</string>
     <string name="enable_swipe_thumbnail">स्वाइप करके गाना बदलें</string>
     <string name="swipe_song_to_add">गाने को कतार में जोड़ने के लिए बाएँ, या उसे अगला चलाने के लिए दाएँ स्वाइप करें</string>
-    <string name="swipe_song_to_remove">प्लेलिस्ट से गाना हटाने के लिए स्वाइप करें</string>
     <string name="enable_lrclib_desc">समुदाय द्वारा बनाया गया सिंक बोल का डेटाबेस</string>
     <string name="enable_kugou_desc">चीन के लोकप्रिय म्यूज़िक प्लेटफ़ॉर्म KuGou से बोल लाता है</string>
     <string name="youtube_music_lyrics_note">नोट: कोई और स्रोत न होने पर YouTube Music के बोल अपने आप दिखेंगे। ये आमतौर पर सिंक नहीं होते</string>
@@ -676,7 +675,6 @@
     <string name="enable_dynamic_theme_desc">चल रहे गाने के एल्बम कवर से ऐप का रंग तय करें</string>
     <string name="enable_swipe_thumbnail_desc">गाना बदलने के लिए मिनी प्लेयर का कवर स्वाइप करें</string>
     <string name="swipe_song_to_add_desc">कतार में जोड़ने के लिए गाने को स्वाइप करें</string>
-    <string name="swipe_song_to_remove_desc">कतार से हटाने के लिए गाने को स्वाइप करें</string>
     <string name="show_liked_playlist_desc">अपनी लाइब्रेरी में पसंद किए गए गानों की ऑटो प्लेलिस्ट दिखाएँ</string>
     <string name="show_downloaded_playlist_desc">अपनी लाइब्रेरी में डाउनलोड की गई ऑटो प्लेलिस्ट दिखाएँ</string>
     <string name="show_top_playlist_desc">अपनी लाइब्रेरी में सबसे ज़्यादा सुने गए गानों की ऑटो प्लेलिस्ट दिखाएँ</string>

@@ -67,7 +67,6 @@
     <string name="wavy">คลื่น</string>
     <string name="enable_swipe_thumbnail">เปิดใช้งานการปัดเพื่อเปลี่ยนเพลง</string>
     <string name="swipe_song_to_add">ปัดไปทางซ้ายเพื่อเพิ่มในคิว หรือปัดไปทางขวาเพื่อเล่นเป็นลำดับถัดไป</string>
-    <string name="swipe_song_to_remove">ปัดเพื่อเอาเพลงออกจากเพลย์ลิสต์</string>
     <string name="enable_better_lyrics">เปิดใช้งาน Better Lyrics</string>
     <string name="slim">บาง</string>
     <string name="slim_navbar">แถบนำทางด้านล่างแบบบาง</string>
@@ -725,7 +724,6 @@
     <string name="enable_dynamic_theme_desc">ใช้สีของแอปตามปกอัลบั้มของเพลงที่กำลังเล่น</string>
     <string name="enable_swipe_thumbnail_desc">ปัดภาพปกในมินิเพลเยอร์เพื่อเปลี่ยนเพลง</string>
     <string name="swipe_song_to_add_desc">ปัดเพลงเพื่อเพิ่มไปยังคิว</string>
-    <string name="swipe_song_to_remove_desc">ปัดเพลงเพื่อนำออกจากคิว</string>
     <string name="show_liked_playlist_desc">แสดงเพลย์ลิสต์อัตโนมัติ \"เพลงที่ถูกใจ\" ในคลังของคุณ</string>
     <string name="show_downloaded_playlist_desc">แสดงเพลย์ลิสต์อัตโนมัติ \"ดาวน์โหลดแล้ว\" ในคลังของคุณ</string>
     <string name="show_top_playlist_desc">แสดงเพลย์ลิสต์อัตโนมัติ \"ฟังบ่อยที่สุด\" ในคลังของคุณ</string>

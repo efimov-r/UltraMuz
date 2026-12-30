@@ -116,7 +116,6 @@
     <string name="update_available_title">Güncelleme mevcut</string>
     <string name="update_channel_name">Uygulama güncellemeleri</string>
     <string name="update_channel_desc">Yeni uygulama sürümleri hakkında bildirimler</string>
-    <string name="swipe_song_to_remove">Şarkıyı oynatma listesinden kaldırmak için kaydırın</string>
     <string name="primary_color_style">Ana renk</string>
     <string name="hide_video_songs">Video şarkılarını gizle</string>
     <string name="details_desc">Şarkı ayrıntılarını görüntüle</string>
@@ -676,7 +675,6 @@
     <string name="enable_dynamic_theme_desc">Uygulamayı çalan şarkının albüm kapağına göre renklendir</string>
     <string name="enable_swipe_thumbnail_desc">Şarkı değiştirmek için mini oynatıcı kapağını kaydırın</string>
     <string name="swipe_song_to_add_desc">Sıraya eklemek için bir şarkıyı kaydırın</string>
-    <string name="swipe_song_to_remove_desc">Sıradan çıkarmak için bir şarkıyı kaydırın</string>
     <string name="show_liked_playlist_desc">Kitaplığınızda Beğenilen şarkılar otomatik listesini göster</string>
     <string name="show_downloaded_playlist_desc">Kitaplığınızda İndirilenler otomatik listesini göster</string>
     <string name="show_top_playlist_desc">Kitaplığınızda En çok çalınanlar otomatik listesini göster</string>

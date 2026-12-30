@@ -115,7 +115,6 @@
     <string name="update_available_title">有可用更新</string>
     <string name="update_channel_desc">关于新应用版本的通知</string>
     <string name="update_channel_name">应用更新</string>
-    <string name="swipe_song_to_remove">滑动即可从播放列表中移除歌曲</string>
     <string name="download_playlist_desc">下载所有歌曲以离线播放</string>
     <string name="remove_download_playlist_desc">从此播放列表中删除所有已下载的歌曲</string>
     <string name="download_in_progress_desc">下载正在进行中</string>
@@ -673,7 +672,6 @@
     <string name="enable_dynamic_theme_desc">根据正在播放歌曲的专辑封面为应用着色</string>
     <string name="enable_swipe_thumbnail_desc">滑动迷你播放器的封面来切换歌曲</string>
     <string name="swipe_song_to_add_desc">滑动歌曲即可加入待播列表</string>
-    <string name="swipe_song_to_remove_desc">滑动歌曲即可从待播列表中移除</string>
     <string name="show_liked_playlist_desc">在音乐库中显示“喜欢的歌曲”自动歌单</string>
     <string name="show_downloaded_playlist_desc">在音乐库中显示“已下载”自动歌单</string>
     <string name="show_top_playlist_desc">在音乐库中显示“最常播放”自动歌单</string>

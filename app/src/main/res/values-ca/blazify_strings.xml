@@ -292,7 +292,6 @@
     <string name="play_on_app">Reprodueix amb Blazify</string>
     <string name="resume_on_bluetooth_connect">Reprèn la connexió Bluetooth</string>
     <string name="found_in_settings_content">Es troba a Configuració &gt; Contingut</string>
-    <string name="plays">reproduccions</string>
     <string name="speed_dial">Accés ràpid</string>
     <string name="pin_to_speed_dial">Fixa a l\'accés ràpid</string>
     <string name="unpin_from_speed_dial">Lleva l\'accés ràpid</string>

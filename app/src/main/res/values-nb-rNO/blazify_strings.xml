@@ -362,7 +362,6 @@
     <string name="wizard_save_profiles">Lagre profiler</string>
     <string name="found_in_settings_content">Finnes under Innstillinger &gt; Innhold</string>
     <string name="your_daily_discover">Dagens oppdagelser</string>
-    <string name="plays">avspillinger</string>
     <string name="open">Åpne</string>
     <string name="failed_to_create_image">Kunne ikke lage bilde: %s</string>
     <string name="copied_title">Tittel kopiert</string>

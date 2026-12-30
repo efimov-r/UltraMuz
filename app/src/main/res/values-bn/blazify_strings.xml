@@ -342,7 +342,6 @@
         <item quantity="other">%d টি ব্যান্ড</item>
     </plurals>
     <string name="error_eq_apply_failed">ইকুয়ালাইজার প্রোফাইল প্রয়োগ করতে ব্যর্থ হয়েছে: %1$s</string>
-    <string name="plays">plays</string>
     <string name="play_pause">প্লে/পজ</string>
     <string name="ai_error_translation_failed">অনুবাদ ব্যর্থ হয়েছে</string>
     <string name="ai_provider_help">API কী পান</string>

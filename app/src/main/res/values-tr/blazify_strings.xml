@@ -311,7 +311,6 @@
     <string name="view_changelog">Değişiklik günlüğünü görüntüle</string>
     <string name="failed_to_check_updates">Güncellemeler kontrol edilemedi: %s</string>
     <string name="found_in_settings_content">Ayarlar &gt; İçerik bölümünde bulunur</string>
-    <string name="plays">dinleme</string>
     <string name="speed_dial">Hızlı arama</string>
     <string name="pin_to_speed_dial">Hızlı aramaya sabitle</string>
     <string name="unpin_from_speed_dial">Hızlı aramadan kaldır</string>

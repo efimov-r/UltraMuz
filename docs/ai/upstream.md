@@ -121,7 +121,7 @@ git merge upstream/main
 
 Код для старых установок и «новый дизайн плеера» удалены тогда же:
 
-- **`MusicDatabase.kt`, `app/schemas`:** миграции 1→40 и схемы 1–39 не возвращать. Новые миграции автора, с 40 и дальше, брать вместе со схемами; `OLDEST_VERSION` остаётся 40. Слить без конфликта, но без нужной миграции — значит стереть библиотеку ([gotchas.md](gotchas.md)), поэтому после слияния сверить `version` и список `autoMigrations`.
+- **`MusicDatabase.kt`, `app/schemas`:** миграции 1→40 и схемы 1–39 не возвращать. Новые миграции автора, с 40 и дальше, брать, но под следующими номерами: 41 у нас своя, удаление трёх таблиц. Его файл схемы не брать, нашу Room создаст при сборке. `OLDEST_VERSION` остаётся 40. Слить без конфликта, но без нужной миграции — значит стереть библиотеку ([gotchas.md](gotchas.md)), поэтому после слияния сверить `version` и список `autoMigrations`.
 - **`Player.kt`, `Queue.kt`:** ветку `if (useNewPlayerDesign)` оставить удалённой, правки автора переносить только в оставшуюся раскладку. Её код сдвинут на один отступ влево, поэтому git видит конфликт и там, где его нет: помогает `git merge -Xignore-space-change upstream/main`.
 - Новая одноразовая чистка старых данных у автора нужна, только если исправляет то, что могло появиться и у нас.
 
@@ -332,7 +332,7 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - В `MusicService.kt` не возвращать `applyPodcastSpeed()`, `podcastShowId()`, `restoreEpisodePosition()` и ветку для выпусков в `toggleLike()`, в `SyncUtils.kt` — `executeSyncPodcastSubscriptions()`, `executeSyncEpisodesForLater()`, `saveEpisode()` и `executeClearPodcastData()`, в `PreferenceKeys.kt` — `PodcastSpeedsKey`, в `DatabaseDao.kt` — запросы к таблице `podcast` и `updatePlaybackPosition()`. Условия `isEpisode` в запросах скачанных не возвращать, в подборках оставить.
 - Маршрут `online_podcast/…` и параметр `isPodcastChannel` у `artist/{artistId}` не возвращать.
 - Не возвращать строки `error_episode_*`, `error_podcast_*`, `podcast_*`, `filter_podcasts`, `filter_episodes`, `filter_channels`, `view_podcast`, `view_channel`, `latest_episodes`, `new_episodes`, `your_shows`, `episodes_for_later`, `save_episode_for_later*`, `remove_episode_from_saved`, `subscribe_to_podcast`, `auto_playlist` и plurals `n_episode`. `eq_preset_podcast` — пресет эквалайзера, он нужен. `filter_channels`, `view_channel` и `auto_playlist` вернуть, если автор начал использовать их в другом месте.
-- После слияния искать `podcast` по `app/src` без учёта регистра: остаться должны `PodcastExt.kt` с тестом, пустые ветки `when`, `SpeedDialItem.kt`, `ArtistPageCache.kt`, `PodcastEntity` и `isPodcastChannel` в `db/`, пресет эквалайзера, папка `podcasts` в `LocalMusic.kt`, комментарии и `baseline-prof.txt`.
+- После слияния искать `podcast` по `app/src` без учёта регистра: остаться должны `PodcastExt.kt` с тестом, пустые ветки `when`, `SpeedDialItem.kt`, `ArtistPageCache.kt`, `Migration40To41` и `isPodcastChannel` в `db/`, `DatabaseMigrationTest.kt`, пресет эквалайзера, папка `podcasts` в `LocalMusic.kt`, комментарии и `baseline-prof.txt`.
 
 Список аккаунтов и смена канала удалены 2026-12-30 ([decisions.md](decisions.md)):
 
@@ -401,4 +401,10 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - Не возвращать `ShowArtistDescriptionKey`, `ShowArtistSubscriberCountKey` и `ShowMonthlyListenersKey` в `PreferenceKeys.kt`, раздел «Страница исполнителя» в `ContentSettings.kt`, проверки этих настроек в `ArtistScreen.kt`, строки `artist_page_settings`, `show_artist_*` и `show_monthly_listeners_desc`. Если автор добавил в этот раздел другой пункт, раздел вернуть с ним одним. Проверки на пустой ответ YouTube (`isNotBlank()`) в `ArtistScreen.kt` нужны.
 - После слияния искать `ShowArtist`, `ShowMonthlyListeners`, `artist_page_settings` и `show_artist_` по `app/src`: остаться ничего не должно.
 
-Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.
+Таблицы `playCount`, `podcast` и `set_video_id` удалены 2026-12-31 ([decisions.md](decisions.md)):
+
+- `PlayCountEntity.kt`, `PodcastEntity.kt` и `SetVideoIdEntity.kt` оставить удалёнными, в список `entities` в `MusicDatabase.kt` не возвращать.
+- В `DatabaseDao.kt` не возвращать `getPlayCountsForSong()`, `addToPlayCountRow()`, `insertPlayCountRow()`, `deletePlayCountsForSong()`, `getLifetimePlayCount()`, `getPlayCountByMonth()` и `incrementPlayCount()`, в `transferSongStats()` — перенос строк `playCount`, в `DailyDiscoverCard()` (`HomeScreen.kt`) — число прослушиваний, строку `plays`. Если автор начал считать прослушивания (вызвал `incrementPlayCount()`), решить с пользователем, нужно ли это.
+- После слияния искать `playCount` и `set_video_id` по `app/src` без учёта регистра: остаться должны `Migration40To41` и `DatabaseMigrationTest.kt` (`getDisplayCountry` в `ContentSettings.kt` совпадает случайно).
+
+Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. У форка своя версия базы, 41: такую же версию автора при слиянии перенумеровать на следующую.

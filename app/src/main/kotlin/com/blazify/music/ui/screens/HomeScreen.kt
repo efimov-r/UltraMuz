@@ -518,13 +518,10 @@ fun DailyDiscoverCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val database = LocalDatabase.current
-    val playCount by database.getLifetimePlayCount(dailyDiscover.recommendation.id).collectAsStateWithLifecycle(initialValue = 0)
     val menuState = LocalMenuState.current
     val haptic = LocalHapticFeedback.current
 
     val song = dailyDiscover.recommendation as? SongItem
-    val playsString = stringResource(R.string.plays)
 
     Card(
         modifier =
@@ -599,13 +596,7 @@ fun DailyDiscoverCard(
                             color = Color.White,
                         )
                         Text(
-                            text =
-                                buildString {
-                                    append((dailyDiscover.recommendation as? SongItem)?.artists?.joinToArtistString(" ${stringResource(R.string.and)} ") { it.name } ?: "")
-                                    if (playCount > 0) {
-                                        append(" | $playCount $playsString")
-                                    }
-                                },
+                            text = song?.artists?.joinToArtistString(" ${stringResource(R.string.and)} ") { it.name } ?: "",
                             style = MaterialTheme.typography.bodyMedium,
                             color = Color.White.copy(alpha = 0.7f),
                         )

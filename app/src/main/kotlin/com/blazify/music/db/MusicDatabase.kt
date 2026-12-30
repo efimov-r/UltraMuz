@@ -7,10 +7,13 @@
 package com.blazify.music.db
 
 import android.content.Context
+import androidx.room.AutoMigration
 import androidx.room.Database
+import androidx.room.DeleteTable
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
+import androidx.room.migration.AutoMigrationSpec
 import androidx.sqlite.db.SupportSQLiteDatabase
 import androidx.sqlite.db.SupportSQLiteOpenHelper
 import com.blazify.music.db.daos.SpeedDialDao
@@ -20,16 +23,13 @@ import com.blazify.music.db.entities.ArtistEntity
 import com.blazify.music.db.entities.Event
 import com.blazify.music.db.entities.FormatEntity
 import com.blazify.music.db.entities.LyricsEntity
-import com.blazify.music.db.entities.PlayCountEntity
 import com.blazify.music.db.entities.PlaylistEntity
 import com.blazify.music.db.entities.PlaylistSongMap
 import com.blazify.music.db.entities.PlaylistSongMapPreview
 import com.blazify.music.db.entities.LocalTagOverride
-import com.blazify.music.db.entities.PodcastEntity
 import com.blazify.music.db.entities.RecognitionHistory
 import com.blazify.music.db.entities.RelatedSongMap
 import com.blazify.music.db.entities.SearchHistory
-import com.blazify.music.db.entities.SetVideoIdEntity
 import com.blazify.music.db.entities.SongAlbumMap
 import com.blazify.music.db.entities.SongArtistMap
 import com.blazify.music.db.entities.SongEntity
@@ -113,11 +113,8 @@ class MusicDatabase(
         LyricsEntity::class,
         Event::class,
         RelatedSongMap::class,
-        SetVideoIdEntity::class,
-        PlayCountEntity::class,
         RecognitionHistory::class,
         SpeedDialItem::class,
-        PodcastEntity::class,
         LocalTagOverride::class,
     ],
     views = [
@@ -125,8 +122,11 @@ class MusicDatabase(
         SortedSongAlbumMap::class,
         PlaylistSongMapPreview::class,
     ],
-    version = 40,
+    version = 41,
     exportSchema = true,
+    autoMigrations = [
+        AutoMigration(from = 40, to = 41, spec = Migration40To41::class),
+    ],
 )
 @TypeConverters(Converters::class)
 abstract class InternalDatabase : RoomDatabase() {
@@ -213,6 +213,14 @@ abstract class InternalDatabase : RoomDatabase() {
 
     }
 }
+
+/** Plays per month were never counted, and the other two were left over from podcasts. */
+@DeleteTable.Entries(
+    DeleteTable(tableName = "playCount"),
+    DeleteTable(tableName = "podcast"),
+    DeleteTable(tableName = "set_video_id"),
+)
+class Migration40To41 : AutoMigrationSpec
 
 private fun applyPragmaSettings(db: SupportSQLiteDatabase) {
     try {

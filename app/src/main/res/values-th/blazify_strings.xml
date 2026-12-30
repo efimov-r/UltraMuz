@@ -309,7 +309,6 @@
     <string name="view_changelog">ดูบันทึกการเปลี่ยนแปลง</string>
     <string name="failed_to_check_updates">ไม่สามารถตรวจสอบการอัปเดต: %s</string>
     <string name="found_in_settings_content">ดูได้ที่ การตั้งค่า &gt; เนื้อหา</string>
-    <string name="plays">ครั้ง</string>
     <string name="speed_dial">ปุ่มลัด</string>
     <string name="pin_to_speed_dial">ปักหมุดไว้ในปุ่มลัด</string>
     <string name="unpin_from_speed_dial">เอาหมุดออกจากปุ่มลัด</string>

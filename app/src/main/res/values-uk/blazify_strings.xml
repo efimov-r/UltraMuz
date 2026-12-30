@@ -292,7 +292,6 @@
     <string name="re_listen">Переслухати</string>
     <string name="play_on_app">Відтворити в Blazify</string>
     <string name="android_auto_target_playlist_not_set">Список відтворення не вибрано. Виберіть його в налаштуваннях Android Auto</string>
-    <string name="plays">відтворень</string>
     <string name="clear">Очистити</string>
     <string name="copy">Копіювати</string>
     <string name="copied_to_clipboard">Копіювати в буфер обміну</string>

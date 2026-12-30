@@ -379,7 +379,6 @@
     <string name="wizard_save_profiles">Αποθήκευση προφίλ</string>
     <string name="found_in_settings_content">Βρίσκεται στις Ρυθμίσεις &gt; Περιεχόμενο</string>
     <string name="your_daily_discover">Οι καθημερινές σας ανακαλύψεις</string>
-    <string name="plays">αναπαραγωγές</string>
     <string name="error_age_restricted">Αυτό το τραγούδι έχει περιορισμό ηλικίας και το Blazify δεν μπορεί ακόμη να παίξει τέτοια τραγούδια.</string>
     <string name="error_job_cancelled">Το βίντεο δεν είναι διαθέσιμο για αναπαραγωγή. Δοκιμάστε ξανά ή μεταβείτε στο επόμενο τραγούδι.</string>
     <string name="mute">Σίγαση</string>

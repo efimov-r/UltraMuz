@@ -347,7 +347,6 @@
     <string name="error_title">Hiba</string>
     <string name="error_eq_apply_failed">%1$s hangszínprofil alkalmazása sikertelen</string>
     <string name="found_in_settings_content">Megtalálható a Beállítások &gt; Taralom menüben</string>
-    <string name="plays">játssza</string>
     <string name="open">Megnyitás</string>
     <string name="failed_to_create_image">%s kép létrehozása sikertelen</string>
     <string name="copied_title">Cím másolva</string>

@@ -363,7 +363,6 @@
     <string name="wizard_save_profiles">Sačuvaj profile</string>
     <string name="found_in_settings_content">Nalazi se u Podešavanja &gt; Sadržaj</string>
     <string name="your_daily_discover">Tvoja dnevna otkrića</string>
-    <string name="plays">puštanja</string>
     <string name="open">Otvori</string>
     <string name="failed_to_create_image">Pravljenje slike nije uspelo: %s</string>
     <string name="copied_title">Naslov je kopiran</string>

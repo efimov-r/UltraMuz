@@ -380,7 +380,6 @@
     <string name="wizard_save_profiles">Išsaugoti profilius</string>
     <string name="found_in_settings_content">Rasite: Nustatymai &gt; Turinys</string>
     <string name="your_daily_discover">Jūsų dienos atradimai</string>
-    <string name="plays">grojimai</string>
     <string name="error_age_restricted">Šiai dainai taikomas amžiaus apribojimas, o Blazify kol kas negali groti tokių dainų.</string>
     <string name="error_job_cancelled">Vaizdo įrašo negalima atkurti. Bandykite dar kartą arba pereikite prie kitos dainos.</string>
     <string name="mute">Nutildyti</string>

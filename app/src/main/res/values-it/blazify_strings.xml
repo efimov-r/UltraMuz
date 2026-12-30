@@ -302,7 +302,6 @@
     <string name="view_changelog">Mostra le novità</string>
     <string name="failed_to_check_updates">Errore nel controllare gli aggiornamenti: %s</string>
     <string name="found_in_settings_content">Trovato in Impostazioni &gt; Contenuti</string>
-    <string name="plays">riproduzioni</string>
     <string name="lyrics_provider_priority_desc">Trascina per riordinare i fornitori in base alle preferenze. Una posizione più alta significa una priorità più alta</string>
     <string name="changelog">Novità</string>
     <string name="changelog_empty">Nessuna novità disponibile</string>

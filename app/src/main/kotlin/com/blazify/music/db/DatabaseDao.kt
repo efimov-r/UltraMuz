@@ -42,7 +42,6 @@ import com.blazify.music.db.entities.CoverWithDate
 import com.blazify.music.db.entities.FormatEntity
 import com.blazify.music.db.entities.LocalTagOverride
 import com.blazify.music.db.entities.LyricsEntity
-import com.blazify.music.db.entities.PlayCountEntity
 import com.blazify.music.db.entities.Playlist
 import com.blazify.music.db.entities.PlaylistEntity
 import com.blazify.music.db.entities.PlaylistSong
@@ -61,12 +60,9 @@ import com.blazify.music.models.MediaMetadata
 import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.ui.utils.resize
 import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
-import kotlinx.coroutines.runBlocking
 import java.text.Collator
 import java.time.LocalDateTime
-import java.time.ZoneOffset
 import java.util.Locale
 
 /**
@@ -415,54 +411,14 @@ interface DatabaseDao {
     @Query("UPDATE event SET songId = :toSongId WHERE songId = :fromSongId")
     suspend fun transferEvents(fromSongId: String, toSongId: String): Int
 
-    // 1) Load source rows
-    @Query("SELECT * FROM playCount WHERE song = :fromSongId")
-    suspend fun getPlayCountsForSong(fromSongId: String): List<PlayCountEntity>
-
-    // 2) Try to add into existing target row
-    @Query(
-        """
-    UPDATE playCount
-    SET count = count + :delta
-    WHERE song = :toSongId AND year = :year AND month = :month
-    """,
-    )
-    suspend fun addToPlayCountRow(toSongId: String, year: Int, month: Int, delta: Int): Int
-
-    // 3) Insert new target row if none existed
-    @androidx.room.Insert(onConflict = androidx.room.OnConflictStrategy.IGNORE)
-    suspend fun insertPlayCountRow(row: PlayCountEntity): Long
-
-
-    @Query("DELETE FROM playCount WHERE song = :fromSongId")
-    suspend fun deletePlayCountsForSong(fromSongId: String): Int
-
     @Transaction
     suspend fun transferSongStats(fromSongId: String, toSongId: String) {
         require(fromSongId != toSongId) { "fromSongId and toSongId must differ" }
 
         val movedPlayTime = getTotalPlayTimeForSong(fromSongId) ?: 0L
 
-        // 1) move events (source loses them)
+        // move events (source loses them)
         transferEvents(fromSongId, toSongId)
-
-        // 2) merge playCount rows into target and remove source rows
-        val rows = getPlayCountsForSong(fromSongId)
-        for (r in rows) {
-            val updated = addToPlayCountRow(toSongId, r.year, r.month, r.count)
-            if (updated == 0) {
-                // no target row existed -> create it
-                insertPlayCountRow(
-                    PlayCountEntity(
-                        song = toSongId,
-                        year = r.year,
-                        month = r.month,
-                        count = r.count,
-                    ),
-                )
-            }
-        }
-        deletePlayCountsForSong(fromSongId)
 
         if (movedPlayTime != 0L) {
             incrementTotalPlayTime(toSongId, movedPlayTime)
@@ -624,12 +580,6 @@ interface DatabaseDao {
     """
     )
     fun artistAlbumsPreview(artistId: String, previewSize: Int = 6): Flow<List<Album>>
-
-    @Query("SELECT sum(count) from playCount WHERE song = :songId")
-    fun getLifetimePlayCount(songId: String?): Flow<Int>
-
-    @Query("SELECT count from playCount WHERE song = :songId AND year = :year AND month = :month")
-    fun getPlayCountByMonth(songId: String?, year: Int, month: Int): Flow<Int>
 
     @Transaction
     @Query(
@@ -1566,26 +1516,6 @@ interface DatabaseDao {
     @Query("UPDATE song SET totalPlayTime = totalPlayTime + :playTime WHERE id = :songId")
     fun incrementTotalPlayTime(songId: String, playTime: Long)
 
-    @Query("UPDATE playCount SET count = count + 1 WHERE song = :songId AND year = :year AND month = :month")
-    fun incrementPlayCount(songId: String, year: Int, month: Int)
-
-    /**
-     * Increment by one the play count with today's year and month.
-     */
-    fun incrementPlayCount(songId: String) {
-        val time = LocalDateTime.now().atOffset(ZoneOffset.UTC)
-        var oldCount: Int
-        runBlocking {
-            oldCount = getPlayCountByMonth(songId, time.year, time.monthValue).first()
-        }
-
-        // add new
-        if (oldCount <= 0) {
-            insert(PlayCountEntity(songId, time.year, time.monthValue, 0))
-        }
-        incrementPlayCount(songId, time.year, time.monthValue)
-    }
-
     @Transaction
     @Query("UPDATE song SET inLibrary = :inLibrary WHERE id = :songId")
     fun inLibrary(
@@ -1702,9 +1632,6 @@ interface DatabaseDao {
 
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     fun insert(map: RelatedSongMap)
-
-    @Insert(onConflict = OnConflictStrategy.IGNORE)
-    fun insert(playCountEntity: PlayCountEntity): Long
 
     @Transaction
     fun insert(

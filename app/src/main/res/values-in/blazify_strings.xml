@@ -309,7 +309,6 @@
     <string name="view_changelog">Lihat catatan perubahan</string>
     <string name="failed_to_check_updates">Gagal memeriksa pembaruan: %s</string>
     <string name="found_in_settings_content">Tersedia di Pengaturan &gt; Konten</string>
-    <string name="plays">diputar</string>
     <string name="speed_dial">Panggilan cepat</string>
     <string name="pin_to_speed_dial">Sematkan ke speed dial</string>
     <string name="unpin_from_speed_dial">Lepas sematan dari speed dial</string>

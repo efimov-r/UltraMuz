@@ -199,7 +199,6 @@
     <string name="error_title">오류</string>
     <string name="error_eq_apply_failed">이퀄라이저 프로필을 적용하지 못했습니다: %1$s</string>
     <string name="your_daily_discover">오늘의 발견</string>
-    <string name="plays">회 재생</string>
     <string name="failed_to_create_image">이미지를 생성하지 못했습니다: %s</string>
     <string name="error_playing">재생 오류</string>
     <string name="error_playback_failed">재생에 실패했습니다</string>

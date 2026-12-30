@@ -292,7 +292,6 @@
     <string name="re_listen">Volver a escuchar</string>
     <string name="play_on_app">Escuchar en Blazify</string>
     <string name="found_in_settings_content">Encontrado en ajustes &gt; Contenido</string>
-    <string name="plays">reproducciones</string>
     <string name="speed_dial">Velocidad de reproducción</string>
     <string name="randomize_home_order">Aleatorizar el orden de la pantalla de inicio</string>
     <string name="randomize_home_order_desc">Reordenar aleatoriamente las secciones de la pantalla de inicio según prioridad</string>

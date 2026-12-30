@@ -356,7 +356,6 @@
     <string name="wizard_save_profiles">പ്രൊഫൈലുകൾ സേവ് ചെയ്യുക</string>
     <string name="found_in_settings_content">ക്രമീകരണങ്ങൾ &gt; ഉള്ളടക്കം എന്നതിൽ കാണാം</string>
     <string name="your_daily_discover">നിങ്ങളുടെ ദിവസേനയുള്ള കണ്ടെത്തലുകൾ</string>
-    <string name="plays">പ്ലേകൾ</string>
     <string name="open">തുറക്കുക</string>
     <string name="failed_to_create_image">ചിത്രം സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല: %s</string>
     <string name="copied_title">പേര് പകർത്തി</string>

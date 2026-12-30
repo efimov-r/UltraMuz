@@ -331,7 +331,6 @@
     <string name="parsed_from_link">Được phân tích từ liên kết</string>
     <string name="enable_paxsenix">Bật nhà cung cấp lời bài hát Paxsenix</string>
     <string name="enable_paxsenix_desc">Lời bài hát chất lượng cao được đồng bộ từ API Paxsenix</string>
-    <string name="plays">phát</string>
     <string name="ai_setup_guide">Thông tin xác thực API</string>
     <string name="palette_dynamic">Thích ứng</string>
     <string name="listening">Đang nghe…</string>

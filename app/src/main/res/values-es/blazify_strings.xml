@@ -292,7 +292,6 @@
     <string name="ai_deepl_formality_more">Más formal</string>
     <string name="ai_deepl_formality_less">Menos formal</string>
     <string name="found_in_settings_content">Se encuentra en Ajustes &gt; Contenido</string>
-    <string name="plays">reproducciones</string>
     <string name="speed_dial">Acceso rápido</string>
     <string name="pin_to_speed_dial">Anclar al acceso rápido</string>
     <string name="unpin_from_speed_dial">Desanclar del acceso rápido</string>

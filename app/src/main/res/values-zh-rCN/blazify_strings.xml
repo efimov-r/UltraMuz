@@ -319,7 +319,6 @@
     <string name="restore">恢复</string>
     <string name="checking_previous_account">正在检查先前账号…</string>
     <string name="no_account_found">未找到账号</string>
-    <string name="plays">播放量</string>
     <string name="speed_dial">快速访问</string>
     <string name="pin_to_speed_dial">固定到快速访问</string>
     <string name="unpin_from_speed_dial">从快速访问取消固定</string>

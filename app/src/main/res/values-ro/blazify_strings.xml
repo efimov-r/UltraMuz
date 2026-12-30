@@ -312,7 +312,6 @@
     <string name="hide_changelog">Ascunde jurnalul de modificări</string>
     <string name="view_changelog">Vezi jurnalul modificărilor</string>
     <string name="failed_to_check_updates">Nu s-a putut verifica pentru actualizări: %s</string>
-    <string name="plays">redă</string>
     <string name="randomize_home_order">Ordine aleatorie pe ecranul de pornire</string>
     <string name="randomize_home_order_desc">Ordonează aleatoriu secțiunile de pe ecranul de pornire folosind priorități ponderate</string>
     <string name="daily_discover_because_you_listen_to">Pentru că asculți %1$s</string>

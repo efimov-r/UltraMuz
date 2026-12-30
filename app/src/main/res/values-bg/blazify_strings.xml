@@ -125,10 +125,6 @@
     <string name="about_artist">За изпълнителя</string>
     <string name="show_more">Покажи още</string>
     <string name="show_less">Покажи по-малко</string>
-    <string name="artist_page_settings">Страница на изпълнителя</string>
-    <string name="show_artist_description">Покажи описание на изпълнителя</string>
-    <string name="show_artist_subscriber_count">Показване на броя на абонатите</string>
-    <string name="show_artist_monthly_listeners">Показване на месечните слушатели</string>
     <string name="sync_playlist_desc">Синхронизирайте този плейлист с YouTube Music</string>
     <string name="crop_album_art">Изрязване на обложката на албума</string>
     <string name="crop_album_art_desc">Принудително квадратно съотношение на страните чрез изрязване на миниатюрите на видеоклиповете</string>
@@ -605,9 +601,6 @@
     <string name="hide_explicit_desc">Скрива песни и албуми, отбелязани като нецензурни</string>
     <string name="hide_video_songs_desc">Скрива музикалните клипове в резултатите</string>
     <string name="hide_youtube_shorts_desc">Скрива YouTube Shorts от резултатите</string>
-    <string name="show_artist_description_desc">Показва биографията на изпълнителя на страниците на изпълнители</string>
-    <string name="show_artist_subscriber_desc">Показва броя абонати на страниците на изпълнители</string>
-    <string name="show_monthly_listeners_desc">Показва месечните слушатели на страниците на изпълнители</string>
     <string name="show_wrapped_card_desc">Показва картата Wrapped на началния екран</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Език</string>

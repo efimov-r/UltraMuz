@@ -28,10 +28,6 @@
     <string name="about_artist">വിവരം</string>
     <string name="show_more">കൂടുതൽ കാണിക്കുക</string>
     <string name="show_less">കുറച്ച് കാണിക്കുക</string>
-    <string name="artist_page_settings">ആർട്ടിസ്റ്റ് പേജ്</string>
-    <string name="show_artist_description">ആർട്ടിസ്റ്റ് വിവരണം കാണിക്കുക</string>
-    <string name="show_artist_subscriber_count">സബ്‌സ്‌ക്രൈബർ എണ്ണം കാണിക്കുക</string>
-    <string name="show_artist_monthly_listeners">പ്രതിമാസ ശ്രോതാക്കളെ കാണിക്കുക</string>
     <string name="download_playlist_desc">ഓഫ്‌ലൈനായി കേൾക്കാൻ എല്ലാ പാട്ടുകളും ഡൗൺലോഡ് ചെയ്യുക</string>
     <string name="remove_download_playlist_desc">ഈ പ്ലേലിസ്റ്റിലെ ഡൗൺലോഡ് ചെയ്ത എല്ലാ പാട്ടുകളും നീക്കം ചെയ്യുക</string>
     <string name="download_in_progress_desc">ഒരു ഡൗൺലോഡ് നടക്കുന്നു</string>
@@ -599,9 +595,6 @@
     <string name="hide_explicit_desc">എക്സ്പ്ലിസിറ്റ് എന്ന് അടയാളപ്പെടുത്തിയ പാട്ടുകളും ആൽബങ്ങളും മറയ്ക്കുക</string>
     <string name="hide_video_songs_desc">ഫലങ്ങളിൽ മ്യൂസിക് വീഡിയോകൾ മറയ്ക്കുക</string>
     <string name="hide_youtube_shorts_desc">ഫലങ്ങളിൽ നിന്ന് YouTube Shorts മറയ്ക്കുക</string>
-    <string name="show_artist_description_desc">ആർട്ടിസ്റ്റ് പേജുകളിൽ ആർട്ടിസ്റ്റിന്റെ ജീവചരിത്രം കാണിക്കുക</string>
-    <string name="show_artist_subscriber_desc">ആർട്ടിസ്റ്റ് പേജുകളിൽ സബ്‌സ്‌ക്രൈബർ എണ്ണം കാണിക്കുക</string>
-    <string name="show_monthly_listeners_desc">ആർട്ടിസ്റ്റ് പേജുകളിൽ പ്രതിമാസ ശ്രോതാക്കളെ കാണിക്കുക</string>
     <string name="show_wrapped_card_desc">ഹോം സ്ക്രീനിൽ Wrapped കാർഡ് കാണിക്കുക</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">ഭാഷ</string>

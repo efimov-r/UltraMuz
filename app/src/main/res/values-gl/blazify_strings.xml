@@ -23,9 +23,6 @@
     <string name="cached_playlist">Na caché</string>
     <string name="allows_for_sync_witch_youtube">OBSERVACIÓN: esta opción activa a sincronización con YouTube Music e NON pode cambiarse máis tarde</string>
     <string name="and">e</string>
-    <string name="show_artist_description">Amosar descrición do artista</string>
-    <string name="show_artist_subscriber_count">Amosar o número de subscritores</string>
-    <string name="show_artist_monthly_listeners">Amosar oíntes mensuais</string>
     <string name="download_playlist_desc">Descargar todas as cancións para escoitalas sen conexión</string>
     <string name="sort_by_last_updated">Data de actualización</string>
     <string name="link_copied">Ligazón copiada no portapapeis</string>
@@ -41,7 +38,6 @@
     <string name="about_artist">Sobre</string>
     <string name="show_more">Amosar máis</string>
     <string name="show_less">Amosar menos</string>
-    <string name="artist_page_settings">Páxina do artista</string>
     <string name="remove_download_playlist_desc">Eliminar todas as cancións descargadas desta lista de reprodución</string>
     <string name="download_in_progress_desc">Unha descarga está en proceso</string>
     <string name="share_playlist_desc">Compartir esta lista de reprodución con outros</string>
@@ -609,9 +605,6 @@
     <string name="hide_explicit_desc">Ocultar cancións e álbums marcados como explícitos</string>
     <string name="hide_video_songs_desc">Ocultar os vídeos musicais nos resultados</string>
     <string name="hide_youtube_shorts_desc">Ocultar os YouTube Shorts nos resultados</string>
-    <string name="show_artist_description_desc">Amosar a biografía nas páxinas de artista</string>
-    <string name="show_artist_subscriber_desc">Amosar o número de subscritores nas páxinas de artista</string>
-    <string name="show_monthly_listeners_desc">Amosar os oíntes mensuais nas páxinas de artista</string>
     <string name="show_wrapped_card_desc">Amosar a tarxeta do Resumo na pantalla de inicio</string>
     <string name="wrapped_group_title">Resumo</string>
     <string name="language_group_title">Idioma</string>

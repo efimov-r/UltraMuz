@@ -25,10 +25,6 @@
     <string name="about_artist">เกี่ยวกับศิลปิน</string>
     <string name="show_more">แสดงเพิ่มเติม</string>
     <string name="show_less">แสดงน้อยลง</string>
-    <string name="show_artist_description">แสดงคำอธิบายศิลปิน</string>
-    <string name="show_artist_subscriber_count">แสดงจำนวนผู้ติดตาม</string>
-    <string name="artist_page_settings">หน้าศิลปิน</string>
-    <string name="show_artist_monthly_listeners">แสดงจำนวนผู้ฟังรายเดือน</string>
     <string name="download_playlist_desc">ดาวน์โหลดเพลงทั้งหมดไว้ฟังแบบออฟไลน์</string>
     <string name="remove_download_playlist_desc">ลบเพลงที่ดาวน์โหลดทั้งหมดออกจากเพลย์ลิสต์นี้</string>
     <string name="download_in_progress_desc">กำลังดาวน์โหลด</string>
@@ -607,9 +603,6 @@
     <string name="hide_explicit_desc">ซ่อนเพลงและอัลบั้มที่มีเนื้อหาไม่เหมาะสม</string>
     <string name="hide_video_songs_desc">ซ่อนมิวสิกวิดีโอในผลลัพธ์</string>
     <string name="hide_youtube_shorts_desc">ซ่อน YouTube Shorts จากผลลัพธ์</string>
-    <string name="show_artist_description_desc">แสดงประวัติศิลปินในหน้าศิลปิน</string>
-    <string name="show_artist_subscriber_desc">แสดงจำนวนผู้ติดตามในหน้าศิลปิน</string>
-    <string name="show_monthly_listeners_desc">แสดงจำนวนผู้ฟังรายเดือนในหน้าศิลปิน</string>
     <string name="show_wrapped_card_desc">แสดงการ์ด Wrapped บนหน้าแรก</string>
     <string name="wrapped_group_title">สรุปการฟัง (Wrapped)</string>
     <string name="language_group_title">ภาษา</string>

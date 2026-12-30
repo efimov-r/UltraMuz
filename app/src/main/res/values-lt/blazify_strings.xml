@@ -63,10 +63,6 @@
     <string name="token_hidden">Prilieskite kad matytumėte žetoną</string>
     <string name="token_shown">Prilieskite dar kartą, kad kopijuoti ar redaguoti</string>
     <string name="show_less">Rodyti mažiau</string>
-    <string name="artist_page_settings">Kūrėjo puslapis</string>
-    <string name="show_artist_description">Rodyti atlikėjo aprašymą</string>
-    <string name="show_artist_subscriber_count">Rodyti prenumeratorių skaičių</string>
-    <string name="show_artist_monthly_listeners">Rodyti klausytojų skaičių per mėnesį</string>
     <string name="download_playlist_desc">Atsisiųsti visas dainas klausymui neprisijungus prie ryšio</string>
     <string name="remove_download_playlist_desc">Ištrinti visas atsiųstas dainas iš šio grojaraščio</string>
     <string name="download_in_progress_desc">Atsiunčiama</string>
@@ -613,9 +609,6 @@
     <string name="hide_explicit_desc">Slėpti dainas ir albumus, pažymėtus kaip atviro turinio</string>
     <string name="hide_video_songs_desc">Slėpti muzikinius vaizdo klipus rezultatuose</string>
     <string name="hide_youtube_shorts_desc">Slėpti YouTube Shorts rezultatuose</string>
-    <string name="show_artist_description_desc">Rodyti atlikėjo biografiją atlikėjų puslapiuose</string>
-    <string name="show_artist_subscriber_desc">Rodyti prenumeratorių skaičių atlikėjų puslapiuose</string>
-    <string name="show_monthly_listeners_desc">Rodyti mėnesio klausytojus atlikėjų puslapiuose</string>
     <string name="show_wrapped_card_desc">Rodyti Wrapped kortelę pradžios ekrane</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Kalba</string>

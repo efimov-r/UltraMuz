@@ -127,10 +127,6 @@
     <string name="show_more">顯示更多</string>
     <string name="show_less">顯示更少</string>
     <string name="about_artist">關於</string>
-    <string name="artist_page_settings">藝人頁面</string>
-    <string name="show_artist_description">顯示藝人的資訊</string>
-    <string name="show_artist_subscriber_count">顯示訂閱人數</string>
-    <string name="show_artist_monthly_listeners">顯示每月聽眾人數</string>
     <string name="download_desc">下載以離線播放</string>
     <string name="add_to_library_desc">新增至媒體庫</string>
     <string name="delete_desc">永久刪除此項目</string>
@@ -562,9 +558,6 @@
     <string name="hide_explicit_desc">隱藏標示為露骨內容的歌曲和專輯</string>
     <string name="hide_video_songs_desc">在結果中隱藏音樂影片</string>
     <string name="hide_youtube_shorts_desc">在結果中隱藏 YouTube Shorts</string>
-    <string name="show_artist_description_desc">在藝人頁面顯示藝人簡介</string>
-    <string name="show_artist_subscriber_desc">在藝人頁面顯示訂閱人數</string>
-    <string name="show_monthly_listeners_desc">在藝人頁面顯示每月聽眾</string>
     <string name="show_wrapped_card_desc">在首頁顯示 Wrapped 卡片</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">語言</string>

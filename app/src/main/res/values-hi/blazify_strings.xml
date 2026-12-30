@@ -23,15 +23,11 @@
     <string name="about_artist">कलाकार पर्ची चयन</string>
     <string name="show_more">और दिखाएं</string>
     <string name="show_less">कम दिखाएं</string>
-    <string name="artist_page_settings">कलाकार पृष्ठ</string>
-    <string name="show_artist_description">कलाकार का वर्णन दिखाएं</string>
     <string name="remote_history">रिमोट</string>
     <string name="charts">चार्ट</string>
     <string name="mixes">मिक्स</string>
     <string name="parsed_from_link">लिंक से लिया गया</string>
     <string name="and">और</string>
-    <string name="show_artist_subscriber_count">सब्सक्राइबर की संख्या दिखाएँ</string>
-    <string name="show_artist_monthly_listeners">मासिक श्रोता दिखाएँ</string>
     <string name="download_playlist_desc">बिना इंटरनेट सुनने के लिए सारे गाने डाउनलोड करें</string>
     <string name="remove_download_playlist_desc">इस प्लेलिस्ट के सारे डाउनलोड किए गए गाने हटाएँ</string>
     <string name="download_in_progress_desc">डाउनलोड चल रहा है</string>
@@ -564,9 +560,6 @@
     <string name="hide_explicit_desc">अश्लील के रूप में चिह्नित गाने और एल्बम छिपाएँ</string>
     <string name="hide_video_songs_desc">नतीजों में म्यूज़िक वीडियो छिपाएँ</string>
     <string name="hide_youtube_shorts_desc">नतीजों में YouTube Shorts छिपाएँ</string>
-    <string name="show_artist_description_desc">कलाकार पेज पर परिचय दिखाएँ</string>
-    <string name="show_artist_subscriber_desc">कलाकार पेज पर सब्सक्राइबर की संख्या दिखाएँ</string>
-    <string name="show_monthly_listeners_desc">कलाकार पेज पर मासिक श्रोता दिखाएँ</string>
     <string name="show_wrapped_card_desc">होम स्क्रीन पर Wrapped कार्ड दिखाएँ</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">भाषा</string>

@@ -107,10 +107,6 @@
     <string name="about_artist">O izvođaču</string>
     <string name="show_more">Prikaži više</string>
     <string name="show_less">Prikaži manje</string>
-    <string name="artist_page_settings">Stranica izvođača</string>
-    <string name="show_artist_description">Prikaži opis izvođača</string>
-    <string name="show_artist_subscriber_count">Prikaži broj pretplatnika</string>
-    <string name="show_artist_monthly_listeners">Prikaži mjesečne slušatelje</string>
     <string name="download_playlist_desc">Preuzmi sve pjesme za slušanje bez interneta</string>
     <string name="remove_download_playlist_desc">Ukloni sve preuzete pjesme iz ove playliste</string>
     <string name="download_in_progress_desc">Preuzimanje je u tijeku</string>
@@ -606,9 +602,6 @@
     <string name="hide_explicit_desc">Sakrij pjesme i albume označene kao eksplicitne</string>
     <string name="hide_video_songs_desc">Sakrij glazbene spotove u rezultatima</string>
     <string name="hide_youtube_shorts_desc">Sakrij YouTube Shorts iz rezultata</string>
-    <string name="show_artist_description_desc">Prikaži biografiju izvođača na stranicama izvođača</string>
-    <string name="show_artist_subscriber_desc">Prikaži broj pretplatnika na stranicama izvođača</string>
-    <string name="show_monthly_listeners_desc">Prikaži mjesečne slušatelje na stranicama izvođača</string>
     <string name="show_wrapped_card_desc">Prikaži karticu Wrapped na početnom zaslonu</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Jezik</string>

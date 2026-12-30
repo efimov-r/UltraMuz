@@ -55,10 +55,6 @@
     <string name="about_artist">O</string>
     <string name="show_more">Pokaži više</string>
     <string name="show_less">Pokaži manje</string>
-    <string name="artist_page_settings">Stranica izvođača</string>
-    <string name="show_artist_description">Pokaži opis izvođača</string>
-    <string name="show_artist_subscriber_count">Pokaži broj pratilaca</string>
-    <string name="show_artist_monthly_listeners">Pokaži mesečne slušaoce</string>
     <string name="delete_playlist_desc">Ukloni ovu plejlistu zauvek</string>
     <string name="crop_album_art">Izreži omot albuma</string>
     <plurals name="n_time">
@@ -606,9 +602,6 @@
     <string name="hide_explicit_desc">Sakrij pesme i albume označene kao eksplicitni</string>
     <string name="hide_video_songs_desc">Sakrij muzičke spotove u rezultatima</string>
     <string name="hide_youtube_shorts_desc">Sakrij YouTube Shorts iz rezultata</string>
-    <string name="show_artist_description_desc">Prikaži biografiju na stranicama izvođača</string>
-    <string name="show_artist_subscriber_desc">Prikaži broj pretplatnika na stranicama izvođača</string>
-    <string name="show_monthly_listeners_desc">Prikaži mesečne slušaoce na stranicama izvođača</string>
     <string name="show_wrapped_card_desc">Prikaži Wrapped karticu na početnom ekranu</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Jezik</string>

@@ -200,12 +200,8 @@
     <string name="system_equalizer">Equalitzador del sistema</string>
     <string name="show_more">Mostra\'n més</string>
     <string name="show_less">Mostra\'n menys</string>
-    <string name="artist_page_settings">Pàgina de l\'artista</string>
     <string name="persistent_shuffle_title">Aleatori persistent</string>
     <string name="error_playback_failed">Ha fallat la reproducció</string>
-    <string name="show_artist_description">Mostra la descripció de l\'artista</string>
-    <string name="show_artist_subscriber_count">Mostra el nombre de subscriptors</string>
-    <string name="show_artist_monthly_listeners">Mostra els oients mensuals</string>
     <string name="crop_album_art">Retalla la coberta</string>
     <string name="remember_shuffle_and_repeat">Recorda l\'aleatori i la repetició</string>
     <string name="pause_music_when_media_is_muted">Pausa la música en silenciar la multimèdia</string>
@@ -611,9 +607,6 @@
     <string name="hide_explicit_desc">Amaga les cançons i els àlbums marcats com a explícits</string>
     <string name="hide_video_songs_desc">Amaga els vídeos musicals dels resultats</string>
     <string name="hide_youtube_shorts_desc">Amaga els YouTube Shorts dels resultats</string>
-    <string name="show_artist_description_desc">Mostra la biografia a les pàgines d\'artista</string>
-    <string name="show_artist_subscriber_desc">Mostra el nombre de subscriptors a les pàgines d\'artista</string>
-    <string name="show_monthly_listeners_desc">Mostra els oients mensuals a les pàgines d\'artista</string>
     <string name="show_wrapped_card_desc">Mostra la targeta Recopilació a la pantalla d\'inici</string>
     <string name="wrapped_group_title">Recopilació</string>
     <string name="language_group_title">Idioma</string>

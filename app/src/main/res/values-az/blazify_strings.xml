@@ -42,8 +42,6 @@
     <string name="about_artist">Haqqında</string>
     <string name="show_more">Daha çoxunu göstər</string>
     <string name="show_less">Daha az göstər</string>
-    <string name="show_artist_subscriber_count">Aböneçi sayın göstər</string>
-    <string name="show_artist_monthly_listeners">Ayqlıq qulaq asanların sayını göstər</string>
     <string name="download_playlist_desc">Offline dinləmək üçün hamısın yüklə</string>
     <string name="remove_download_playlist_desc">Playlistden her mahnını sil</string>
     <string name="download_in_progress_desc">Yükləmək dəvam edir</string>
@@ -83,12 +81,10 @@
     <string name="parsed_from_link">Keçiddən ayrışdırılıb</string>
     <string name="uploaded_playlist">Yükləndi</string>
     <string name="filter_uploaded">Yükləndi</string>
-    <string name="artist_page_settings">Sənətçinin səhifəsi</string>
     <string name="whats_new_core_player_designs_title">Seçmək üçün <annotation type="accent">üç pleyer dizaynı</annotation></string>
     <string name="whats_new_core_player_designs_desc">Klassik, Halqa və Tam üzlük, mahnının rənglərində.</string>
     <string name="mixes">Miksler</string>
     <string name="and">və</string>
-    <string name="show_artist_description">Sənətçi təsvirini göstər</string>
     <string name="crop_album_art_desc">Video miniatürlərini kəsərək kvadrat nisbət tətbiq et</string>
     <string name="seek_amount">Keçid addımı</string>
     <string name="seek_amount_description">Üzlüyə iki dəfə toxunduqda və ya plastinkanı fırlatdıqda nə qədər irəli keçir: %1$d saniyə</string>
@@ -605,9 +601,6 @@
     <string name="hide_explicit_desc">Açıq-saçıq kimi işarələnmiş mahnı və albomları gizlət</string>
     <string name="hide_video_songs_desc">Nəticələrdə musiqi videolarını gizlət</string>
     <string name="hide_youtube_shorts_desc">Nəticələrdə YouTube Shorts-u gizlət</string>
-    <string name="show_artist_description_desc">Sənətçi səhifələrində sənətçinin bioqrafiyasını göstər</string>
-    <string name="show_artist_subscriber_desc">Sənətçi səhifələrində abunəçi sayını göstər</string>
-    <string name="show_monthly_listeners_desc">Sənətçi səhifələrində aylıq dinləyiciləri göstər</string>
     <string name="show_wrapped_card_desc">Ana ekranda Wrapped kartını göstər</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Dil</string>

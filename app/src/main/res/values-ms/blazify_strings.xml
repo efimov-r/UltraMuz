@@ -62,10 +62,6 @@
     <string name="about_artist">Perihal</string>
     <string name="show_more">Tunjuk lagi</string>
     <string name="show_less">Tunjuk kurang</string>
-    <string name="artist_page_settings">Halaman artis</string>
-    <string name="show_artist_description">Tunjukkan penerangan artis</string>
-    <string name="show_artist_subscriber_count">Tunjukkan bilangan pelanggan</string>
-    <string name="show_artist_monthly_listeners">Tunjukkan pendengar bulanan</string>
     <string name="crop_album_art">Pangkas seni album</string>
     <string name="crop_album_art_desc">Paksa nisbah aspek segi empat sama dengan memangkas lakaran kecil video</string>
     <string name="seek_amount">Jarak langkau</string>
@@ -604,9 +600,6 @@
     <string name="hide_explicit_desc">Sembunyikan lagu dan album yang ditanda eksplisit</string>
     <string name="hide_video_songs_desc">Sembunyikan video muzik dalam hasil</string>
     <string name="hide_youtube_shorts_desc">Sembunyikan YouTube Shorts daripada hasil</string>
-    <string name="show_artist_description_desc">Tunjukkan biodata artis pada halaman artis</string>
-    <string name="show_artist_subscriber_desc">Tunjukkan bilangan pelanggan pada halaman artis</string>
-    <string name="show_monthly_listeners_desc">Tunjukkan pendengar bulanan pada halaman artis</string>
     <string name="show_wrapped_card_desc">Tunjukkan kad Wrapped pada skrin utama</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Bahasa</string>

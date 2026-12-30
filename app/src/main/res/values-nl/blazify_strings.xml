@@ -118,10 +118,6 @@
     <string name="about_artist">Over</string>
     <string name="show_more">Meer tonen</string>
     <string name="show_less">Minder tonen</string>
-    <string name="artist_page_settings">Artiesten pagina</string>
-    <string name="show_artist_description">Artiesten beschrijving tonen</string>
-    <string name="show_artist_subscriber_count">Aantal abonnees tonen</string>
-    <string name="show_artist_monthly_listeners">Maandelijkse luisteraars tonen</string>
     <string name="hide_player_thumbnail">Verberg album afbeelding in speler</string>
     <string name="seek_seconds_addup">Muziek progressief doorzoeken</string>
     <string name="wavy">Golvend</string>
@@ -610,9 +606,6 @@
     <string name="hide_explicit_desc">Nummers en albums met expliciete inhoud verbergen</string>
     <string name="hide_video_songs_desc">Muziekvideo\'s in resultaten verbergen</string>
     <string name="hide_youtube_shorts_desc">YouTube Shorts in resultaten verbergen</string>
-    <string name="show_artist_description_desc">Toon de bio van de artiest op artiestenpagina\'s</string>
-    <string name="show_artist_subscriber_desc">Toon het aantal abonnees op artiestenpagina\'s</string>
-    <string name="show_monthly_listeners_desc">Toon maandelijkse luisteraars op artiestenpagina\'s</string>
     <string name="show_wrapped_card_desc">Toon de Wrapped-kaart op het startscherm</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Taal</string>

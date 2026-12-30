@@ -196,10 +196,6 @@
     <string name="about_artist">关于</string>
     <string name="show_more">展开</string>
     <string name="show_less">收起</string>
-    <string name="artist_page_settings">音乐人页面</string>
-    <string name="show_artist_description">显示音乐人简介</string>
-    <string name="show_artist_subscriber_count">显示订阅者数量</string>
-    <string name="show_artist_monthly_listeners">每月听众人数</string>
     <string name="skip_silence_desc">剪掉歌曲中的静音部分</string>
     <string name="remember_shuffle_and_repeat">记住随机播放和循环设置</string>
     <string name="remember_shuffle_and_repeat_desc">重启应用时，记住随机播放和循环设置</string>
@@ -562,9 +558,6 @@
     <string name="hide_explicit_desc">隐藏标记为露骨内容的歌曲和专辑</string>
     <string name="hide_video_songs_desc">在结果中隐藏音乐视频</string>
     <string name="hide_youtube_shorts_desc">在结果中隐藏 YouTube Shorts</string>
-    <string name="show_artist_description_desc">在艺人页面显示艺人简介</string>
-    <string name="show_artist_subscriber_desc">在艺人页面显示订阅人数</string>
-    <string name="show_monthly_listeners_desc">在艺人页面显示每月听众</string>
     <string name="show_wrapped_card_desc">在主页显示 Wrapped 卡片</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">语言</string>

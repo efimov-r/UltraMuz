@@ -82,10 +82,6 @@
     <string name="about_artist">Om artisten</string>
     <string name="show_more">Visa mer</string>
     <string name="show_less">Visa mindre</string>
-    <string name="artist_page_settings">Artistens sida</string>
-    <string name="show_artist_description">Visa information om artisten</string>
-    <string name="show_artist_subscriber_count">Visa följare</string>
-    <string name="show_artist_monthly_listeners">Visa månatliga lysnare</string>
     <string name="download_playlist_desc">Ladda ner alla låtar för att lyssna offline</string>
     <string name="remove_download_playlist_desc">Ta bort alla laddade låtar fråm den här spellista</string>
     <string name="download_in_progress_desc">Hämtningen pågår</string>
@@ -605,9 +601,6 @@
     <string name="hide_explicit_desc">Dölj låtar och album som är märkta som explicita</string>
     <string name="hide_video_songs_desc">Dölj musikvideor i resultaten</string>
     <string name="hide_youtube_shorts_desc">Dölj YouTube Shorts i resultaten</string>
-    <string name="show_artist_description_desc">Visa artistens biografi på artistsidor</string>
-    <string name="show_artist_subscriber_desc">Visa antal prenumeranter på artistsidor</string>
-    <string name="show_monthly_listeners_desc">Visa månatliga lyssnare på artistsidor</string>
     <string name="show_wrapped_card_desc">Visa Wrapped-kortet på startsidan</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Språk</string>

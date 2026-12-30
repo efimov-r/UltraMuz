@@ -196,10 +196,6 @@
     <string name="about_artist">O artyście</string>
     <string name="show_more">Pokaż więcej</string>
     <string name="show_less">Pokaż mniej</string>
-    <string name="artist_page_settings">Profil artysty</string>
-    <string name="show_artist_description">Więcej o artyście</string>
-    <string name="show_artist_subscriber_count">Pokaż liczbę obserwujących</string>
-    <string name="show_artist_monthly_listeners">Miesięczna liczba słuchaczy</string>
     <string name="crop_album_art">Przytnij okładkę albumu</string>
     <string name="crop_album_art_desc">Wymuś kwadratowe miniatury wideo</string>
     <string name="skip_silence_desc">Pomijaj ciszę w utworach</string>
@@ -616,9 +612,6 @@
     <string name="hide_explicit_desc">Ukryj utwory i albumy oznaczone jako dla dorosłych</string>
     <string name="hide_video_songs_desc">Ukryj teledyski w wynikach</string>
     <string name="hide_youtube_shorts_desc">Ukryj YouTube Shorts w wynikach</string>
-    <string name="show_artist_description_desc">Pokazuj biografię na stronach artystów</string>
-    <string name="show_artist_subscriber_desc">Pokazuj liczbę subskrybentów na stronach artystów</string>
-    <string name="show_monthly_listeners_desc">Pokazuj miesięcznych słuchaczy na stronach artystów</string>
     <string name="show_wrapped_card_desc">Pokazuj kartę Wrapped na stronie głównej</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Język</string>

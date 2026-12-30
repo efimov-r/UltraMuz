@@ -202,10 +202,6 @@
     <string name="about_artist">Sobre</string>
     <string name="show_more">Mostrar mais</string>
     <string name="show_less">Mostrar menos</string>
-    <string name="artist_page_settings">Página do artista</string>
-    <string name="show_artist_description">Mostrar descrição do artista</string>
-    <string name="show_artist_subscriber_count">Mostrar quantidade de inscritos</string>
-    <string name="show_artist_monthly_listeners">Mostrar ouvintes mensais</string>
     <string name="skip_silence_desc">Cortar as partes silenciosas das músicas</string>
     <string name="persistent_shuffle_title">Modo aleatório persistente</string>
     <string name="persistent_shuffle_desc">Manter o modo aleatório ativado quando começar novas músicas ou playlists</string>
@@ -566,9 +562,6 @@
     <string name="hide_explicit_desc">Oculta músicas e álbuns marcados como explícitos</string>
     <string name="hide_video_songs_desc">Oculta clipes nos resultados</string>
     <string name="hide_youtube_shorts_desc">Oculta YouTube Shorts nos resultados</string>
-    <string name="show_artist_description_desc">Mostra a biografia nas páginas de artista</string>
-    <string name="show_artist_subscriber_desc">Mostra o número de inscritos nas páginas de artista</string>
-    <string name="show_monthly_listeners_desc">Mostra os ouvintes mensais nas páginas de artista</string>
     <string name="show_wrapped_card_desc">Mostra o card Wrapped na tela inicial</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Idioma</string>

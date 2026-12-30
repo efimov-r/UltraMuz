@@ -110,10 +110,6 @@
     <string name="about_artist">概要</string>
     <string name="show_more">続きを読む</string>
     <string name="show_less">折りたたむ</string>
-    <string name="artist_page_settings">アーティストページ</string>
-    <string name="show_artist_description">アーティストの説明を表示</string>
-    <string name="show_artist_subscriber_count">チャンネル登録者数を表示</string>
-    <string name="show_artist_monthly_listeners">月間視聴者数を表示</string>
     <string name="download_playlist_desc">すべての曲をオフライン再生用にダウンロードします</string>
     <string name="remove_download_playlist_desc">このプレイリストからダウンロードしたすべての曲を削除します</string>
     <string name="download_in_progress_desc">ダウンロード中です</string>
@@ -562,9 +558,6 @@
     <string name="hide_explicit_desc">露骨な表現を含むと指定された曲やアルバムを非表示</string>
     <string name="hide_video_songs_desc">結果にミュージックビデオを表示しない</string>
     <string name="hide_youtube_shorts_desc">結果に YouTube ショートを表示しない</string>
-    <string name="show_artist_description_desc">アーティストページに紹介文を表示</string>
-    <string name="show_artist_subscriber_desc">アーティストページに登録者数を表示</string>
-    <string name="show_monthly_listeners_desc">アーティストページに月間リスナー数を表示</string>
     <string name="show_wrapped_card_desc">ホーム画面に Wrapped カードを表示</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">言語</string>

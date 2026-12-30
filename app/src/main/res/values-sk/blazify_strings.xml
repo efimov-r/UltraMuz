@@ -167,13 +167,9 @@
     <string name="wrapped_intro_button">poďme!</string>
     <string name="wrapped_ready_subtitle">Je čas pozrieť sa, čo sa vám tento rok páčilo.</string>
     <string name="wavy">Vlnitý</string>
-    <string name="artist_page_settings">Stránka interpreta</string>
-    <string name="show_artist_description">Zobraziť popis interpreta</string>
     <string name="crop_album_art">Orezať obal albumu</string>
-    <string name="show_artist_monthly_listeners">Zobraziť mesačných poslucháčov</string>
     <string name="show_more">Ukázať viac</string>
     <string name="crop_album_art_desc">Vynútenie štvorcového pomeru strán orezaním miniatúr videa</string>
-    <string name="show_artist_subscriber_count">Zobraziť počet odberateľov</string>
     <string name="show_less">Ukázať menej</string>
     <string name="about_artist">O umelcovi</string>
     <string name="prevent_duplicate_tracks_in_queue">Zabráňte duplicitným skladbám vo fronte</string>
@@ -613,9 +609,6 @@
     <string name="hide_explicit_desc">Skryť skladby a albumy označené ako explicitné</string>
     <string name="hide_video_songs_desc">Skryť hudobné videá vo výsledkoch</string>
     <string name="hide_youtube_shorts_desc">Skryť YouTube Shorts vo výsledkoch</string>
-    <string name="show_artist_description_desc">Zobraziť životopis interpreta na stránkach interpretov</string>
-    <string name="show_artist_subscriber_desc">Zobraziť počet odberateľov na stránkach interpretov</string>
-    <string name="show_monthly_listeners_desc">Zobraziť mesačných poslucháčov na stránkach interpretov</string>
     <string name="show_wrapped_card_desc">Zobraziť kartu Wrapped na domovskej stránke</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Jazyk</string>

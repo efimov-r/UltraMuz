@@ -24,9 +24,6 @@
     <string name="remove_from_cache">জমা থেকে মুছে ফেলা হয়েছে</string>
     <string name="about_artist">সম্পর্কে</string>
     <string name="show_less">কম দেখুন</string>
-    <string name="show_artist_description">শিল্পীর সম্পর্কে দেখুন</string>
-    <string name="show_artist_subscriber_count">সাবস্ক্রাইবার সংখ্যা দেখুন</string>
-    <string name="show_artist_monthly_listeners">মাসিক শ্রোতা সংখ্যা দেখুন</string>
     <string name="download_playlist_desc">অফলাইনে শোনার জন্য সব গান ডাউনলোড করুন</string>
     <string name="remove_download_playlist_desc">এই প্লেলিস্ট থেকে সব ডাউনলোড গান সরিয়ে দিন</string>
     <string name="download_in_progress_desc">একটি ডাউনলোড চলছে</string>
@@ -34,7 +31,6 @@
     <string name="delete_playlist_desc">এই প্লেলিস্টটি সম্পূর্ণভাবে মুছে ফেলুন</string>
     <string name="parsed_from_link">লিঙ্ক থেকে পার্স করা হয়েছে</string>
     <string name="show_more">আরও দেখান</string>
-    <string name="artist_page_settings">শিল্পীর পাতা</string>
     <string name="sync_playlist_desc">এই প্লেলিস্টটি ইউটিউব মিউজিকের সাথে সমন্বয় করুন</string>
     <string name="copy_link">লিঙ্ক কপি করুন</string>
     <string name="select">সবগুলো নির্বাচন করুন</string>
@@ -610,9 +606,6 @@
     <string name="hide_explicit_desc">এক্সপ্লিসিট চিহ্নিত গান ও অ্যালবাম লুকান</string>
     <string name="hide_video_songs_desc">ফলাফলে মিউজিক ভিডিও লুকান</string>
     <string name="hide_youtube_shorts_desc">ফলাফল থেকে YouTube Shorts লুকান</string>
-    <string name="show_artist_description_desc">আর্টিস্ট পেজে আর্টিস্টের পরিচিতি দেখান</string>
-    <string name="show_artist_subscriber_desc">আর্টিস্ট পেজে সাবস্ক্রাইবারের সংখ্যা দেখান</string>
-    <string name="show_monthly_listeners_desc">আর্টিস্ট পেজে মাসিক শ্রোতার সংখ্যা দেখান</string>
     <string name="show_wrapped_card_desc">হোম স্ক্রিনে Wrapped কার্ড দেখান</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">ভাষা</string>

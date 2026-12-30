@@ -128,9 +128,6 @@ import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
 import com.blazify.music.constants.HideExplicitKey
-import com.blazify.music.constants.ShowArtistDescriptionKey
-import com.blazify.music.constants.ShowArtistSubscriberCountKey
-import com.blazify.music.constants.ShowMonthlyListenersKey
 import com.blazify.music.db.entities.Album
 import com.blazify.music.db.entities.Song
 import com.blazify.music.db.entities.SpeedDialItem
@@ -250,9 +247,6 @@ fun ArtistScreen(
     val isChannelSubscribed by viewModel.isChannelSubscribed.collectAsStateWithLifecycle()
     val isPinned by database.speedDialDao.isPinned(viewModel.artistId).collectAsStateWithLifecycle(initialValue = false)
     val hideExplicit by rememberPreference(key = HideExplicitKey, defaultValue = false)
-    val showArtistDescription by rememberPreference(key = ShowArtistDescriptionKey, defaultValue = true)
-    val showArtistSubscriberCount by rememberPreference(key = ShowArtistSubscriberCountKey, defaultValue = true)
-    val showMonthlyListeners by rememberPreference(key = ShowMonthlyListenersKey, defaultValue = true)
 
     val lazyListState = rememberLazyListState()
     val chipRowState = rememberLazyListState()
@@ -328,9 +322,9 @@ fun ArtistScreen(
             }
         }
     val (aboutBody, aboutCredit) = remember(aboutText) { splitAttribution(aboutText) }
-    val subscribers = artistPage?.subscriberCountText?.takeIf { showArtistSubscriberCount && it.isNotBlank() }
-    val monthly = artistPage?.monthlyListenerCount?.takeIf { showMonthlyListeners && it.isNotBlank() }
-    val showDescription = showArtistDescription && aboutBody.text.isNotBlank()
+    val subscribers = artistPage?.subscriberCountText?.takeIf { it.isNotBlank() }
+    val monthly = artistPage?.monthlyListenerCount?.takeIf { it.isNotBlank() }
+    val showDescription = aboutBody.text.isNotBlank()
     val aboutVisible = !showLocal && artistPage != null && (showDescription || subscribers != null || monthly != null)
 
     // Every row of the page, in order.

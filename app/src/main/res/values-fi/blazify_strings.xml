@@ -28,10 +28,6 @@
     <string name="about_artist">Tietoa</string>
     <string name="show_more">Näytä lisää</string>
     <string name="show_less">Näytä vähemmän</string>
-    <string name="artist_page_settings">Artistisivu</string>
-    <string name="show_artist_description">Näytä artistin kuvaus</string>
-    <string name="show_artist_subscriber_count">Näytä tilaajamäärä</string>
-    <string name="show_artist_monthly_listeners">Näytä kuukausittaiset kuuntelijat</string>
     <string name="download_playlist_desc">Lataa kaikki kappaleet offline-toistoa varten</string>
     <string name="remove_download_playlist_desc">Poista kaikki ladatut kappaleet tästä soittolistasta</string>
     <string name="download_in_progress_desc">Lataus on käynnissä</string>
@@ -599,9 +595,6 @@
     <string name="hide_explicit_desc">Piilota sopimattomiksi merkityt kappaleet ja albumit</string>
     <string name="hide_video_songs_desc">Piilota musiikkivideot tuloksista</string>
     <string name="hide_youtube_shorts_desc">Piilota YouTube Shorts tuloksista</string>
-    <string name="show_artist_description_desc">Näytä artistin esittely artistisivuilla</string>
-    <string name="show_artist_subscriber_desc">Näytä tilaajamäärät artistisivuilla</string>
-    <string name="show_monthly_listeners_desc">Näytä kuukausittaiset kuuntelijat artistisivuilla</string>
     <string name="show_wrapped_card_desc">Näytä Wrapped-kortti etusivulla</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Kieli</string>

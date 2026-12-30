@@ -33,10 +33,6 @@
     <string name="sync_playlist">Ipagsabay ang playlist</string>
     <string name="show_more">Ipakita pa ang iba</string>
     <string name="show_less">itago ang iba</string>
-    <string name="artist_page_settings">Page ng artista</string>
-    <string name="show_artist_description">Ipakita ang deskripsyon ng artista</string>
-    <string name="show_artist_subscriber_count">Ipakita ang bilang ng subscribers</string>
-    <string name="show_artist_monthly_listeners">ipakita ang buwanang nakikinig</string>
     <string name="download_playlist_desc">idownload lahat ng musika para sa Offline na pagtugtog</string>
     <string name="remove_download_playlist_desc">tangalin lahat ng downloaded na tugtog sa playlist na ito</string>
     <string name="download_in_progress_desc">May nagdodownload pa</string>
@@ -601,9 +597,6 @@
     <string name="hide_explicit_desc">Itago ang mga kanta at album na may markang explicit</string>
     <string name="hide_video_songs_desc">Itago ang mga music video sa mga resulta</string>
     <string name="hide_youtube_shorts_desc">Itago ang YouTube Shorts sa mga resulta</string>
-    <string name="show_artist_description_desc">Ipakita ang bio ng artista sa mga pahina ng artista</string>
-    <string name="show_artist_subscriber_desc">Ipakita ang bilang ng subscriber sa mga pahina ng artista</string>
-    <string name="show_monthly_listeners_desc">Ipakita ang buwanang nakikinig sa mga pahina ng artista</string>
     <string name="show_wrapped_card_desc">Ipakita ang Wrapped card sa home screen</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Wika</string>

@@ -122,10 +122,6 @@
     <string name="about_artist">Giới thiệu nghệ sĩ</string>
     <string name="show_more">Hiển thị thêm</string>
     <string name="show_less">Hiện ít hơn</string>
-    <string name="artist_page_settings">Trang nghệ sĩ</string>
-    <string name="show_artist_description">Hiển thị mô tả nghệ sĩ</string>
-    <string name="show_artist_subscriber_count">Hiện số lượng người đăng ký</string>
-    <string name="show_artist_monthly_listeners">Hiển thị số lượt nghe hằng tháng</string>
     <string name="mute">Tắt tiếng</string>
     <string name="unmute">Bật tiếng</string>
     <string name="previous">Bài trước</string>
@@ -562,9 +558,6 @@
     <string name="hide_explicit_desc">Ẩn bài hát và album được đánh dấu nội dung phản cảm</string>
     <string name="hide_video_songs_desc">Ẩn video ca nhạc trong kết quả</string>
     <string name="hide_youtube_shorts_desc">Ẩn YouTube Shorts khỏi kết quả</string>
-    <string name="show_artist_description_desc">Hiện tiểu sử trên trang nghệ sĩ</string>
-    <string name="show_artist_subscriber_desc">Hiện số người đăng ký trên trang nghệ sĩ</string>
-    <string name="show_monthly_listeners_desc">Hiện số người nghe hằng tháng trên trang nghệ sĩ</string>
     <string name="show_wrapped_card_desc">Hiện thẻ Wrapped trên màn hình chính</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Ngôn ngữ</string>

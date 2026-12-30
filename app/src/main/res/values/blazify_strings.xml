@@ -35,10 +35,6 @@
     <string name="about_artist">About</string>
     <string name="show_more">Show more</string>
     <string name="show_less">Show less</string>
-    <string name="artist_page_settings">Artist page</string>
-    <string name="show_artist_description">Show artist description</string>
-    <string name="show_artist_subscriber_count">Show subscriber count</string>
-    <string name="show_artist_monthly_listeners">Show monthly listeners</string>
 
     <!-- Menu descriptions -->
     <string name="download_playlist_desc">Download all songs for offline playback</string>
@@ -725,9 +721,6 @@
     <string name="hide_explicit_desc">Hide songs and albums marked explicit</string>
     <string name="hide_video_songs_desc">Hide music videos in results</string>
     <string name="hide_youtube_shorts_desc">Hide YouTube Shorts from results</string>
-    <string name="show_artist_description_desc">Show the artist bio on artist pages</string>
-    <string name="show_artist_subscriber_desc">Show subscriber counts on artist pages</string>
-    <string name="show_monthly_listeners_desc">Show monthly listeners on artist pages</string>
     <string name="show_wrapped_card_desc">Show the Wrapped card on the home screen</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Language</string>

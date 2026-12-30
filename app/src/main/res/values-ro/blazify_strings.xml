@@ -195,10 +195,6 @@
     <string name="about_artist">Despre</string>
     <string name="show_more">Afișează mai mult</string>
     <string name="show_less">Afișează mai puțin</string>
-    <string name="artist_page_settings">Pagina artistului</string>
-    <string name="show_artist_description">Afișează descrierea artistului</string>
-    <string name="show_artist_subscriber_count">Afișează numărul de abonați</string>
-    <string name="show_artist_monthly_listeners">Afișează numărul de ascultători lunari</string>
     <string name="skip_silence_desc">Elimină părțile silențioase din melodii</string>
     <string name="remember_shuffle_and_repeat">Memorează modurile de amestecare și de repetare</string>
     <string name="remember_shuffle_and_repeat_desc">Memorează setările modurilor de amestecare și de repetare atunci când aplicația este repornită</string>
@@ -613,9 +609,6 @@
     <string name="hide_explicit_desc">Ascunde melodiile și albumele marcate ca explicite</string>
     <string name="hide_video_songs_desc">Ascunde videoclipurile muzicale din rezultate</string>
     <string name="hide_youtube_shorts_desc">Ascunde YouTube Shorts din rezultate</string>
-    <string name="show_artist_description_desc">Afișează biografia artistului pe paginile artiștilor</string>
-    <string name="show_artist_subscriber_desc">Afișează numărul de abonați pe paginile artiștilor</string>
-    <string name="show_monthly_listeners_desc">Afișează ascultătorii lunari pe paginile artiștilor</string>
     <string name="show_wrapped_card_desc">Afișează cardul Wrapped pe ecranul Acasă</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Limbă</string>

@@ -199,10 +199,6 @@
     <string name="show_less">Tampilkan lebih sedikit</string>
     <string name="skip_silence_desc">Lewati bagian hening pada lagu</string>
     <string name="about_artist">Tentang</string>
-    <string name="artist_page_settings">Halaman artis</string>
-    <string name="show_artist_description">Tampilkan deskripsi artis</string>
-    <string name="show_artist_subscriber_count">Tampilkan jumlah subskriber</string>
-    <string name="show_artist_monthly_listeners">Tampilkan jumlah pendengar bulanan</string>
     <string name="persistent_shuffle_title">Acak persisten</string>
     <string name="persistent_shuffle_desc">Pertahankan acak yang sedang aktif saat memulai lagu atau playlist baru</string>
     <string name="error_playback_failed">Pemutaran gagal</string>
@@ -562,9 +558,6 @@
     <string name="hide_explicit_desc">Sembunyikan lagu dan album yang ditandai eksplisit</string>
     <string name="hide_video_songs_desc">Sembunyikan video musik di hasil</string>
     <string name="hide_youtube_shorts_desc">Sembunyikan YouTube Shorts dari hasil</string>
-    <string name="show_artist_description_desc">Tampilkan biografi artis di halaman artis</string>
-    <string name="show_artist_subscriber_desc">Tampilkan jumlah pelanggan di halaman artis</string>
-    <string name="show_monthly_listeners_desc">Tampilkan pendengar bulanan di halaman artis</string>
     <string name="show_wrapped_card_desc">Tampilkan kartu Wrapped di layar beranda</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Bahasa</string>

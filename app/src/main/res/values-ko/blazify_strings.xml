@@ -69,9 +69,6 @@
     <string name="sync_playlist">재생목록 동기화</string>
     <string name="sync_disabled">동기화 비활성화됨</string>
     <string name="remove_from_cache">캐시에서 제거</string>
-    <string name="artist_page_settings">아티스트 페이지 설정</string>
-    <string name="show_artist_description">아티스트 설명 표시</string>
-    <string name="show_artist_subscriber_count">구독자 수 표시</string>
     <string name="download_playlist_desc">오프라인 재생용 전체 다운로드</string>
     <string name="remove_download_playlist_desc">이 재생목록에서 다운로드된 모든 곡 제거</string>
     <string name="like_all">모두 좋아요</string>
@@ -79,7 +76,6 @@
     <string name="sort_by_last_updated">업데이트 날짜순</string>
     <string name="starting_radio">라디오를 시작합니다…</string>
     <string name="now_playing">재생 중</string>
-    <string name="show_artist_monthly_listeners">월간 시청자 수 표시</string>
     <string name="hide_player_thumbnail">플레이어 썸네일 숨기기</string>
     <string name="crop_album_art">앨범 아트 자르기</string>
     <plurals name="n_time">
@@ -562,9 +558,6 @@
     <string name="hide_explicit_desc">청소년 유해 표시가 있는 노래와 앨범 숨기기</string>
     <string name="hide_video_songs_desc">결과에서 뮤직비디오 숨기기</string>
     <string name="hide_youtube_shorts_desc">결과에서 YouTube Shorts 숨기기</string>
-    <string name="show_artist_description_desc">아티스트 페이지에 소개 표시</string>
-    <string name="show_artist_subscriber_desc">아티스트 페이지에 구독자 수 표시</string>
-    <string name="show_monthly_listeners_desc">아티스트 페이지에 월간 청취자 수 표시</string>
     <string name="show_wrapped_card_desc">홈 화면에 Wrapped 카드 표시</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">언어</string>

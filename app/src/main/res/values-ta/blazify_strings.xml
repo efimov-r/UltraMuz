@@ -30,10 +30,6 @@
     <string name="about_artist">பற்றி</string>
     <string name="show_more">மேலும் காட்டு</string>
     <string name="show_less">குறைவாகக் காட்டு</string>
-    <string name="artist_page_settings">கலைஞர் பக்கம்</string>
-    <string name="show_artist_description">கலைஞர் விவரத்தைக் காட்டு</string>
-    <string name="show_artist_subscriber_count">சந்தாதாரர் எண்ணிக்கையைக் காட்டு</string>
-    <string name="show_artist_monthly_listeners">மாதாந்திர கேட்போரைக் காட்டு</string>
     <string name="download_playlist_desc">ஆஃப்லைனில் கேட்க எல்லா பாடல்களையும் பதிவிறக்கு</string>
     <string name="remove_download_playlist_desc">இந்த பிளேலிஸ்ட்டிலிருந்து பதிவிறக்கிய எல்லா பாடல்களையும் அகற்று</string>
     <string name="download_in_progress_desc">ஒரு பதிவிறக்கம் நடந்துகொண்டிருக்கிறது</string>
@@ -601,9 +597,6 @@
     <string name="hide_explicit_desc">வெளிப்படையானவை எனக் குறிக்கப்பட்ட பாடல்களையும் ஆல்பங்களையும் மறை</string>
     <string name="hide_video_songs_desc">முடிவுகளில் இசை வீடியோக்களை மறை</string>
     <string name="hide_youtube_shorts_desc">முடிவுகளிலிருந்து YouTube Shorts ஐ மறை</string>
-    <string name="show_artist_description_desc">கலைஞர் பக்கங்களில் கலைஞரின் சுயவிவரக் குறிப்பைக் காட்டு</string>
-    <string name="show_artist_subscriber_desc">கலைஞர் பக்கங்களில் சந்தாதாரர் எண்ணிக்கையைக் காட்டு</string>
-    <string name="show_monthly_listeners_desc">கலைஞர் பக்கங்களில் மாதாந்திர கேட்போரைக் காட்டு</string>
     <string name="show_wrapped_card_desc">முகப்புத் திரையில் Wrapped அட்டையைக் காட்டு</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">மொழி</string>

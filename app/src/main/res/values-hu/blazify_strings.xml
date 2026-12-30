@@ -125,10 +125,6 @@
     <string name="about_artist">Az előadóról</string>
     <string name="show_more">Több mutatása</string>
     <string name="show_less">Kevesebb mutatása</string>
-    <string name="artist_page_settings">Előadói oldal</string>
-    <string name="show_artist_description">Előadó leírás megjelenítése</string>
-    <string name="show_artist_subscriber_count">Feliratkozószám megjelenítése</string>
-    <string name="show_artist_monthly_listeners">Havi hallgatók megjelenítése</string>
     <string name="wavy">Hullámzó</string>
     <string name="skip_silence_desc">Dalok csendes részeinek átugrása</string>
     <string name="remember_shuffle_and_repeat">Keverés és ismétlés megjegyzése</string>
@@ -610,9 +606,6 @@
     <string name="hide_explicit_desc">A szókimondónak jelölt dalok és albumok elrejtése</string>
     <string name="hide_video_songs_desc">Zenei videók elrejtése a találatok közül</string>
     <string name="hide_youtube_shorts_desc">YouTube Shorts elrejtése a találatok közül</string>
-    <string name="show_artist_description_desc">Az előadó életrajzának megjelenítése az előadói oldalakon</string>
-    <string name="show_artist_subscriber_desc">Feliratkozók számának megjelenítése az előadói oldalakon</string>
-    <string name="show_monthly_listeners_desc">Havi hallgatók megjelenítése az előadói oldalakon</string>
     <string name="show_wrapped_card_desc">A Wrapped kártya megjelenítése a kezdőképernyőn</string>
     <string name="wrapped_group_title">Wrapped összegzés</string>
     <string name="language_group_title">Nyelv</string>

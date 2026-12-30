@@ -205,10 +205,6 @@
     <string name="about_artist">О исполнителе</string>
     <string name="show_more">Показать больше</string>
     <string name="show_less">Показать меньше</string>
-    <string name="artist_page_settings">Страница исполнителя</string>
-    <string name="show_artist_description">Показывать описание исполнителя</string>
-    <string name="show_artist_subscriber_count">Показывать количество подписчиков</string>
-    <string name="show_artist_monthly_listeners">Показывать количество слушателей в месяц</string>
     <string name="persistent_shuffle_title">Постоянное перемешивание</string>
     <string name="persistent_shuffle_desc">Сохранять режим перемешивания при воспроизведении новых треков или плейлистов</string>
     <string name="error_playback_failed">Не удалось воспроизвести</string>
@@ -568,9 +564,6 @@
     <string name="hide_explicit_desc">Скрывать песни и альбомы с пометкой «18+»</string>
     <string name="hide_video_songs_desc">Скрывать клипы в результатах</string>
     <string name="hide_youtube_shorts_desc">Скрывать YouTube Shorts в результатах</string>
-    <string name="show_artist_description_desc">Показывать биографию на странице исполнителя</string>
-    <string name="show_artist_subscriber_desc">Показывать число подписчиков на странице исполнителя</string>
-    <string name="show_monthly_listeners_desc">Показывать слушателей за месяц на странице исполнителя</string>
     <string name="show_wrapped_card_desc">Показывать карточку Wrapped на главном экране</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Язык</string>

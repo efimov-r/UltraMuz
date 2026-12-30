@@ -204,10 +204,6 @@
     <string name="about_artist">O umělci</string>
     <string name="show_more">Zobrazit více</string>
     <string name="show_less">Zobrazit méně</string>
-    <string name="artist_page_settings">Stránka umělce</string>
-    <string name="show_artist_description">Zobrazit popis umělce</string>
-    <string name="show_artist_subscriber_count">Zobrazit počet odběratelů</string>
-    <string name="show_artist_monthly_listeners">Zobrazit počet měsíčních posluchačů</string>
     <string name="skip_silence_desc">Vystřihnout tichá místa ze skladeb</string>
     <string name="persistent_shuffle_title">Perzistentní náhodné přehrávání</string>
     <string name="persistent_shuffle_desc">Ponechat náhodné přehrávání povolené po spuštění nové skladby nebo playlistu</string>
@@ -616,9 +612,6 @@
     <string name="hide_explicit_desc">Skrýt skladby a alba označená jako explicitní</string>
     <string name="hide_video_songs_desc">Skrýt hudební videa ve výsledcích</string>
     <string name="hide_youtube_shorts_desc">Skrýt YouTube Shorts ve výsledcích</string>
-    <string name="show_artist_description_desc">Zobrazovat životopis na stránkách interpretů</string>
-    <string name="show_artist_subscriber_desc">Zobrazovat počet odběratelů na stránkách interpretů</string>
-    <string name="show_monthly_listeners_desc">Zobrazovat měsíční posluchače na stránkách interpretů</string>
     <string name="show_wrapped_card_desc">Zobrazovat kartu Wrapped na úvodní obrazovce</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Jazyk</string>

@@ -199,10 +199,6 @@
     <string name="about_artist">Über</string>
     <string name="show_more">Mehr anzeigen</string>
     <string name="show_less">Weniger anzeigen</string>
-    <string name="artist_page_settings">Künstlerseite</string>
-    <string name="show_artist_description">Künstlerbeschreibung anzeigen</string>
-    <string name="show_artist_subscriber_count">Abonnentenzahl anzeigen</string>
-    <string name="show_artist_monthly_listeners">Monatliche Hörer anzeigen</string>
     <string name="skip_silence_desc">Stille Teile aus Songs herausschneiden</string>
     <string name="crop_album_art">Albumcover zuschneiden</string>
     <string name="crop_album_art_desc">Quadratisches Seitenverhältnis durch Zuschneiden der Video-Thumnails erzwingen</string>
@@ -564,9 +560,6 @@
     <string name="hide_explicit_desc">Als explizit markierte Songs und Alben ausblenden</string>
     <string name="hide_video_songs_desc">Musikvideos in den Ergebnissen ausblenden</string>
     <string name="hide_youtube_shorts_desc">YouTube Shorts in den Ergebnissen ausblenden</string>
-    <string name="show_artist_description_desc">Biografie auf Künstlerseiten anzeigen</string>
-    <string name="show_artist_subscriber_desc">Abonnentenzahl auf Künstlerseiten anzeigen</string>
-    <string name="show_monthly_listeners_desc">Monatliche Hörer auf Künstlerseiten anzeigen</string>
     <string name="show_wrapped_card_desc">Wrapped-Karte auf der Startseite anzeigen</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Sprache</string>

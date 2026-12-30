@@ -28,10 +28,6 @@
     <string name="about_artist">О извођачу</string>
     <string name="show_more">Прикажи више</string>
     <string name="show_less">Прикажи мање</string>
-    <string name="artist_page_settings">Страница извођача</string>
-    <string name="show_artist_description">Прикажи опис извођача</string>
-    <string name="show_artist_subscriber_count">Прикажи број пратилаца</string>
-    <string name="show_artist_monthly_listeners">Прикажи месечне слушаоце</string>
     <string name="download_playlist_desc">Преузми све песме за слушање ван мреже</string>
     <string name="remove_download_playlist_desc">Уклони све преузете песме из ове плејлисте</string>
     <string name="download_in_progress_desc">Преузимање је у току</string>
@@ -599,9 +595,6 @@
     <string name="hide_explicit_desc">Сакриј песме и албуме означене као експлицитни</string>
     <string name="hide_video_songs_desc">Сакриј музичке спотове у резултатима</string>
     <string name="hide_youtube_shorts_desc">Сакриј YouTube Shorts из резултата</string>
-    <string name="show_artist_description_desc">Прикажи биографију на страницама извођача</string>
-    <string name="show_artist_subscriber_desc">Прикажи број претплатника на страницама извођача</string>
-    <string name="show_monthly_listeners_desc">Прикажи месечне слушаоце на страницама извођача</string>
     <string name="show_wrapped_card_desc">Прикажи Wrapped картицу на почетном екрану</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Језик</string>

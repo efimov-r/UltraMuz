@@ -55,10 +55,6 @@
     <string name="about_artist">పరిచయం</string>
     <string name="show_more">మరిన్ని చూపు</string>
     <string name="show_less">తక్కువ చూపు</string>
-    <string name="artist_page_settings">కళాకారుడి పేజీ</string>
-    <string name="show_artist_description">కళాకారుడి వివరణ చూపు</string>
-    <string name="show_artist_subscriber_count">సబ్‌స్క్రైబర్ల సంఖ్య చూపు</string>
-    <string name="show_artist_monthly_listeners">నెలవారీ శ్రోతలను చూపు</string>
     <string name="download_playlist_desc">ఆఫ్‌లైన్‌లో వినడానికి అన్ని పాటలను డౌన్‌లోడ్ చేయి</string>
     <string name="remove_download_playlist_desc">ఈ ప్లేలిస్ట్ నుండి డౌన్‌లోడ్ చేసిన అన్ని పాటలను తీసివేయి</string>
     <string name="download_in_progress_desc">ఒక డౌన్‌లోడ్ జరుగుతోంది</string>
@@ -605,9 +601,6 @@
     <string name="hide_explicit_desc">ఎక్స్‌ప్లిసిట్‌గా గుర్తించిన పాటలు మరియు ఆల్బమ్‌లను దాచు</string>
     <string name="hide_video_songs_desc">ఫలితాల్లో మ్యూజిక్ వీడియోలను దాచు</string>
     <string name="hide_youtube_shorts_desc">ఫలితాల నుండి YouTube Shorts దాచు</string>
-    <string name="show_artist_description_desc">కళాకారుడి పేజీలలో కళాకారుడి పరిచయం చూపు</string>
-    <string name="show_artist_subscriber_desc">కళాకారుడి పేజీలలో సబ్‌స్క్రైబర్ల సంఖ్య చూపు</string>
-    <string name="show_monthly_listeners_desc">కళాకారుడి పేజీలలో నెలవారీ శ్రోతలను చూపు</string>
     <string name="show_wrapped_card_desc">హోమ్ స్క్రీన్‌లో Wrapped కార్డ్ చూపు</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">భాష</string>

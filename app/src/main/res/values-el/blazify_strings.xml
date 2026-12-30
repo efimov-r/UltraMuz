@@ -111,10 +111,6 @@
     <string name="about_artist">Πληροφορίες καλλιτέχνη</string>
     <string name="show_more">Εμφάνιση περισσότερων</string>
     <string name="show_less">Εμφάνιση λιγότερων</string>
-    <string name="artist_page_settings">Σελίδα καλλιτέχνη</string>
-    <string name="show_artist_description">Εμφάνιση περιγραφής καλλιτέχνη</string>
-    <string name="show_artist_subscriber_count">Εμφάνιση αριθμού συνδρομητών</string>
-    <string name="show_artist_monthly_listeners">Εμφάνιση μηνιαίων ακροατών</string>
     <string name="download_playlist_desc">Λήψη όλων των τραγουδιών για αναπαραγωγή εκτός σύνδεσης</string>
     <string name="remove_download_playlist_desc">Αφαίρεση όλων των τραγουδιών που έχετε κατεβάσει από αυτήν την λίστα αναπαραγωγής</string>
     <string name="download_in_progress_desc">Μια λήψη βρίσκεται σε εξέλιξη</string>
@@ -610,9 +606,6 @@
     <string name="hide_explicit_desc">Απόκρυψη τραγουδιών και άλμπουμ με σήμανση ακατάλληλου περιεχομένου</string>
     <string name="hide_video_songs_desc">Απόκρυψη μουσικών βίντεο στα αποτελέσματα</string>
     <string name="hide_youtube_shorts_desc">Απόκρυψη YouTube Shorts από τα αποτελέσματα</string>
-    <string name="show_artist_description_desc">Εμφάνιση βιογραφικού καλλιτέχνη στις σελίδες καλλιτεχνών</string>
-    <string name="show_artist_subscriber_desc">Εμφάνιση αριθμού συνδρομητών στις σελίδες καλλιτεχνών</string>
-    <string name="show_monthly_listeners_desc">Εμφάνιση μηνιαίων ακροατών στις σελίδες καλλιτεχνών</string>
     <string name="show_wrapped_card_desc">Εμφάνιση της κάρτας Wrapped στην αρχική οθόνη</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Γλώσσα</string>

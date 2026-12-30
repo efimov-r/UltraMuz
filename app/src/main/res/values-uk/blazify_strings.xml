@@ -204,10 +204,6 @@
     <string name="about_artist">Про нас</string>
     <string name="show_more">Показати більше</string>
     <string name="show_less">Показати менше</string>
-    <string name="artist_page_settings">Сторінка виконавця</string>
-    <string name="show_artist_description">Показати опис виконавця</string>
-    <string name="show_artist_subscriber_count">Показати кількість підписників</string>
-    <string name="show_artist_monthly_listeners">Показати щомісячні слухачі</string>
     <string name="skip_silence_desc">Вирізати тихі частини з пісень</string>
     <string name="persistent_shuffle_title">Постійне перемішування</string>
     <string name="persistent_shuffle_desc">Увімкніть випадкове перемішування під час запуску нових пісень або списків відтворення</string>
@@ -616,9 +612,6 @@
     <string name="hide_explicit_desc">Приховувати пісні й альбоми з відвертим вмістом</string>
     <string name="hide_video_songs_desc">Приховувати кліпи в результатах</string>
     <string name="hide_youtube_shorts_desc">Приховувати YouTube Shorts у результатах</string>
-    <string name="show_artist_description_desc">Показувати біографію на сторінках виконавців</string>
-    <string name="show_artist_subscriber_desc">Показувати кількість підписників на сторінках виконавців</string>
-    <string name="show_monthly_listeners_desc">Показувати слухачів за місяць на сторінках виконавців</string>
     <string name="show_wrapped_card_desc">Показувати картку «Підсумки» на головній</string>
     <string name="wrapped_group_title">Підсумки</string>
     <string name="language_group_title">Мова</string>

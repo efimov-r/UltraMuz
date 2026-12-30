@@ -396,4 +396,9 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - Не возвращать `DisableScreenshotKey`, установку `FLAG_SECURE` в `MainActivity.kt`, раздел «Разное» в `PrivacySettings.kt`, строки `disable_screenshot` и `disable_screenshot_desc`. Если автор добавил в этот раздел другой пункт, раздел вернуть с ним одним. Иконка `screenshot` нужна настройкам плеера.
 - После слияния искать `DisableScreenshot`, `disable_screenshot` и `FLAG_SECURE` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
+Настройки «Страница исполнителя» удалены 2026-12-31 ([decisions.md](decisions.md)):
+
+- Не возвращать `ShowArtistDescriptionKey`, `ShowArtistSubscriberCountKey` и `ShowMonthlyListenersKey` в `PreferenceKeys.kt`, раздел «Страница исполнителя» в `ContentSettings.kt`, проверки этих настроек в `ArtistScreen.kt`, строки `artist_page_settings`, `show_artist_*` и `show_monthly_listeners_desc`. Если автор добавил в этот раздел другой пункт, раздел вернуть с ним одним. Проверки на пустой ответ YouTube (`isNotBlank()`) в `ArtistScreen.kt` нужны.
+- После слияния искать `ShowArtist`, `ShowMonthlyListeners`, `artist_page_settings` и `show_artist_` по `app/src`: остаться ничего не должно.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

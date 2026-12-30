@@ -201,10 +201,6 @@
     <string name="about_artist">Hakkında</string>
     <string name="show_more">Daha fazla göster</string>
     <string name="show_less">Daha az göster</string>
-    <string name="artist_page_settings">Sanatçı sayfası</string>
-    <string name="show_artist_description">Sanatçı açıklamasını göster</string>
-    <string name="show_artist_subscriber_count">Abone sayısını göster</string>
-    <string name="show_artist_monthly_listeners">Aylık dinleyicileri göster</string>
     <string name="persistent_shuffle_title">Kalıcı karıştırma</string>
     <string name="persistent_shuffle_desc">Yeni şarkı veya liste başlatırken karışık çalmayı açık tutun</string>
     <string name="error_playback_failed">Oynatma başarısız</string>
@@ -564,9 +560,6 @@
     <string name="hide_explicit_desc">Açık içerikli olarak işaretlenen şarkı ve albümleri gizle</string>
     <string name="hide_video_songs_desc">Sonuçlarda müzik videolarını gizle</string>
     <string name="hide_youtube_shorts_desc">Sonuçlarda YouTube Shorts\'u gizle</string>
-    <string name="show_artist_description_desc">Sanatçı sayfalarında biyografiyi göster</string>
-    <string name="show_artist_subscriber_desc">Sanatçı sayfalarında abone sayısını göster</string>
-    <string name="show_monthly_listeners_desc">Sanatçı sayfalarında aylık dinleyicileri göster</string>
     <string name="show_wrapped_card_desc">Ana ekranda Wrapped kartını göster</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">Dil</string>

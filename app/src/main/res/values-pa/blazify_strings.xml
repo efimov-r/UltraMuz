@@ -28,10 +28,6 @@
     <string name="about_artist">ਬਾਰੇ</string>
     <string name="show_more">ਹੋਰ ਦਿਖਾਓ</string>
     <string name="show_less">ਘੱਟ ਦਿਖਾਓ</string>
-    <string name="artist_page_settings">ਕਲਾਕਾਰ ਪੰਨਾ</string>
-    <string name="show_artist_description">ਕਲਾਕਾਰ ਦਾ ਵੇਰਵਾ ਦਿਖਾਓ</string>
-    <string name="show_artist_subscriber_count">ਸਬਸਕ੍ਰਾਈਬਰਾਂ ਦੀ ਗਿਣਤੀ ਦਿਖਾਓ</string>
-    <string name="show_artist_monthly_listeners">ਮਹੀਨਾਵਾਰ ਸਰੋਤੇ ਦਿਖਾਓ</string>
     <string name="download_playlist_desc">ਆਫ਼ਲਾਈਨ ਸੁਣਨ ਲਈ ਸਾਰੇ ਗੀਤ ਡਾਊਨਲੋਡ ਕਰੋ</string>
     <string name="remove_download_playlist_desc">ਇਸ ਪਲੇਲਿਸਟ ਤੋਂ ਸਾਰੇ ਡਾਊਨਲੋਡ ਕੀਤੇ ਗੀਤ ਹਟਾਓ</string>
     <string name="download_in_progress_desc">ਇੱਕ ਡਾਊਨਲੋਡ ਚੱਲ ਰਿਹਾ ਹੈ</string>
@@ -599,9 +595,6 @@
     <string name="hide_explicit_desc">ਅਸ਼ਲੀਲ ਵਜੋਂ ਚਿੰਨ੍ਹਿਤ ਗੀਤ ਅਤੇ ਐਲਬਮਾਂ ਲੁਕਾਓ</string>
     <string name="hide_video_songs_desc">ਨਤੀਜਿਆਂ ਵਿੱਚ ਸੰਗੀਤ ਵੀਡੀਓ ਲੁਕਾਓ</string>
     <string name="hide_youtube_shorts_desc">ਨਤੀਜਿਆਂ ਵਿੱਚੋਂ YouTube Shorts ਲੁਕਾਓ</string>
-    <string name="show_artist_description_desc">ਕਲਾਕਾਰ ਪੰਨਿਆਂ ’ਤੇ ਕਲਾਕਾਰ ਦੀ ਜਾਣ-ਪਛਾਣ ਦਿਖਾਓ</string>
-    <string name="show_artist_subscriber_desc">ਕਲਾਕਾਰ ਪੰਨਿਆਂ ’ਤੇ ਸਬਸਕ੍ਰਾਈਬਰਾਂ ਦੀ ਗਿਣਤੀ ਦਿਖਾਓ</string>
-    <string name="show_monthly_listeners_desc">ਕਲਾਕਾਰ ਪੰਨਿਆਂ ’ਤੇ ਮਹੀਨਾਵਾਰ ਸਰੋਤੇ ਦਿਖਾਓ</string>
     <string name="show_wrapped_card_desc">ਘਰ ਸਕ੍ਰੀਨ ’ਤੇ Wrapped ਕਾਰਡ ਦਿਖਾਓ</string>
     <string name="wrapped_group_title">Wrapped</string>
     <string name="language_group_title">ਭਾਸ਼ਾ</string>

@@ -26,7 +26,6 @@
     <string name="sort_by_last_updated">Ημερομηνία ενημέρωσης</string>
     <string name="link_copied">Ο σύνδεσμος αντιγράφηκε στο πρόχειρο</string>
     <string name="lyrics">Στίχοι</string>
-    <string name="already_in_playlist">Ήδη σε λίστα αναπαραγωγής:</string>
     <plurals name="n_time">
         <item quantity="one">%d φορά</item>
         <item quantity="other">%d φορές</item>

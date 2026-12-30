@@ -16,7 +16,6 @@
     <string name="dislike_all">Không thích toàn bộ</string>
     <string name="sort_by_last_updated">Ngày cập nhật</string>
     <string name="lyrics">Lời bài hát</string>
-    <string name="already_in_playlist">Đã tồn tại trong danh sách phát:</string>
     <plurals name="n_time">
         <item quantity="other">%d lần</item>
     </plurals>

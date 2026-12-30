@@ -22,7 +22,6 @@
     <string name="sort_by_last_updated">Дата на обновяване</string>
     <string name="link_copied">Линкът е копиран в клипборда</string>
     <string name="lyrics">Текст</string>
-    <string name="already_in_playlist">Вече в плейлиста:</string>
     <plurals name="n_time">
         <item quantity="one">%d време</item>
         <item quantity="other">%d времена</item>

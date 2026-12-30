@@ -54,7 +54,6 @@
     <string name="hide_player_thumbnail_desc">பிளேயரில் ஆல்பம் படத்திற்குப் பதிலாக ஆப் லோகோவைக் காட்டு</string>
     <string name="crop_album_art">ஆல்பம் படத்தை செதுக்கு</string>
     <string name="crop_album_art_desc">வீடியோ படங்களை செதுக்கி சதுர வடிவத்தில் காட்டு</string>
-    <string name="already_in_playlist">ஏற்கனவே பிளேலிஸ்ட்டில் உள்ளது:</string>
     <string name="seek_seconds_addup">படிப்படியான தாவல்</string>
     <string name="seek_amount">தாவும் அளவு</string>
     <string name="seek_amount_description">படத்தில் இருமுறை தட்டினால் அல்லது ரெக்கார்டைச் சுழற்றினால் தாவும் தூரம்: %1$d விநாடிகள்</string>

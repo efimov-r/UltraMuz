@@ -22,7 +22,6 @@
     <string name="like_all">全部点赞</string>
     <string name="link_copied">链接已复制到剪贴板</string>
     <string name="lyrics">歌词</string>
-    <string name="already_in_playlist">已在播放列表中：</string>
     <plurals name="n_time">
         <item quantity="other">%d 次</item>
     </plurals>

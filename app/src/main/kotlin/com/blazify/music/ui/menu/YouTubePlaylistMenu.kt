@@ -6,30 +6,22 @@
 
 package com.blazify.music.ui.menu
 
-import android.annotation.SuppressLint
 import android.content.Intent
 import android.widget.Toast
-import androidx.compose.foundation.Image
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.RoundedCornerShape
 import com.blazify.music.ui.component.BlazeDownloadLoader
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.ListItem
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -43,10 +35,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -55,7 +44,6 @@ import androidx.core.net.toUri
 import androidx.media3.exoplayer.offline.Download
 import androidx.media3.exoplayer.offline.DownloadRequest
 import androidx.media3.exoplayer.offline.DownloadService
-import coil3.compose.AsyncImage
 import com.blazify.innertube.YouTube
 import com.blazify.innertube.models.PlaylistItem
 import com.blazify.innertube.models.SongItem
@@ -64,18 +52,14 @@ import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalDownloadUtil
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
-import com.blazify.music.constants.ListThumbnailSize
-import com.blazify.music.constants.ThumbnailCornerRadius
 import com.blazify.music.db.entities.PlaylistEntity
 import com.blazify.music.db.entities.PlaylistSongMap
 import com.blazify.music.db.entities.SpeedDialItem
 import com.blazify.music.extensions.toMediaItem
-import com.blazify.music.models.MediaMetadata
 import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.playback.ExoDownloadService
 import com.blazify.music.playback.queues.YouTubeQueue
 import com.blazify.music.ui.component.DefaultDialog
-import com.blazify.music.ui.component.ListDialog
 import com.blazify.music.ui.component.Material3MenuGroup
 import com.blazify.music.ui.component.Material3MenuItemData
 import com.blazify.music.ui.component.NewAction
@@ -85,8 +69,6 @@ import com.blazify.music.ui.utils.resize
 import com.blazify.music.utils.exportYouTubePlaylistAsCSV
 import com.blazify.music.utils.exportYouTubePlaylistAsM3U
 import com.blazify.music.utils.getExportFileUri
-import com.blazify.music.utils.joinByBullet
-import com.blazify.music.utils.makeTimeString
 import com.blazify.music.utils.saveToPublicDocuments
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -95,7 +77,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 @OptIn(ExperimentalMaterial3Api::class)
-@SuppressLint("MutableCollectionMutableState")
 @Composable
 fun YouTubePlaylistMenu(
     playlist: PlaylistItem,
@@ -113,12 +94,6 @@ fun YouTubePlaylistMenu(
     val isPinned by database.speedDialDao.isPinned(playlist.id).collectAsStateWithLifecycle(initialValue = false)
 
     var showChoosePlaylistDialog by rememberSaveable { mutableStateOf(false) }
-    var showImportPlaylistDialog by rememberSaveable { mutableStateOf(false) }
-    var showErrorPlaylistAddDialog by rememberSaveable { mutableStateOf(false) }
-
-    val notAddedList by remember {
-        mutableStateOf(mutableListOf<MediaMetadata>())
-    }
 
     AddToPlaylistDialog(
         isVisible = showChoosePlaylistDialog,
@@ -293,84 +268,6 @@ fun YouTubePlaylistMenu(
                 }
             },
         )
-    }
-
-    ImportPlaylistDialog(
-        isVisible = showImportPlaylistDialog,
-        onGetSong = {
-            val allSongs =
-                songs
-                    .ifEmpty {
-                        YouTube
-                            .playlist(playlist.id)
-                            .completed()
-                            .getOrNull()
-                            ?.songs
-                            .orEmpty()
-                    }.map {
-                        it.toMediaMetadata()
-                    }
-            database.withTransaction {
-                allSongs.forEach(::insert)
-            }
-            allSongs.map { it.id }
-        },
-        playlistTitle = playlist.title,
-        onDismiss = { showImportPlaylistDialog = false },
-    )
-
-    if (showErrorPlaylistAddDialog) {
-        ListDialog(
-            onDismiss = {
-                showErrorPlaylistAddDialog = false
-                onDismiss()
-            },
-        ) {
-            item {
-                ListItem(
-                    headlineContent = { Text(text = stringResource(R.string.already_in_playlist)) },
-                    leadingContent = {
-                        Image(
-                            painter = painterResource(R.drawable.close),
-                            contentDescription = null,
-                            colorFilter = ColorFilter.tint(MaterialTheme.colorScheme.onBackground),
-                            modifier = Modifier.size(ListThumbnailSize),
-                        )
-                    },
-                    modifier = Modifier.clickable { showErrorPlaylistAddDialog = false },
-                )
-            }
-
-            items(notAddedList) { song ->
-                ListItem(
-                    headlineContent = { Text(text = song.title) },
-                    leadingContent = {
-                        Box(
-                            contentAlignment = Alignment.Center,
-                            modifier = Modifier.size(ListThumbnailSize),
-                        ) {
-                            AsyncImage(
-                                model = song.thumbnailUrl?.resize(200, 200),
-                                contentDescription = null,
-                                modifier =
-                                    Modifier
-                                        .fillMaxSize()
-                                        .clip(RoundedCornerShape(ThumbnailCornerRadius)),
-                            )
-                        }
-                    },
-                    supportingContent = {
-                        Text(
-                            text =
-                                joinByBullet(
-                                    song.artists.joinToString { it.name },
-                                    makeTimeString(song.duration * 1000L),
-                                ),
-                        )
-                    },
-                )
-            }
-        }
     }
 
     LazyColumn(

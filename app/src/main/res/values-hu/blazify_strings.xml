@@ -27,7 +27,6 @@
     <string name="sort_by_last_updated">Dátum frissítve</string>
     <string name="link_copied">Hivatkozás vágólapra másolva</string>
     <string name="lyrics">Dalszöveg</string>
-    <string name="already_in_playlist">Már a lejátszási listában:</string>
     <plurals name="n_time">
         <item quantity="one">%d alkalommal</item>
         <item quantity="other">%d alkalommal</item>

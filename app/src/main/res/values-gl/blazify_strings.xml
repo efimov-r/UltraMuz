@@ -401,7 +401,6 @@
     <string name="proxy">Proxy</string>
     <string name="sleep_timer_stop_after_current_song_title">Parar ao rematar a canción actual</string>
     <string name="crop_album_art_desc">Forzar unha relación de aspecto cadrada cortando as miniaturas de vídeo</string>
-    <string name="already_in_playlist">Xa está na lista de reprodución:</string>
     <string name="wavy">Ondulado</string>
     <string name="enable_paxsenix">Activar Paxsenix</string>
     <string name="enable_paxsenix_desc">Letras sincronizadas de alta calidade desde a API Paxsenix</string>

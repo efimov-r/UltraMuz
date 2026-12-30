@@ -11,7 +11,6 @@
     <string name="like_all">Favoritar tudo</string>
     <string name="sort_by_last_updated">Quando atualizado</string>
     <string name="lyrics">Letra</string>
-    <string name="already_in_playlist">Já está na playlist:</string>
     <plurals name="n_time">
         <item quantity="one">%d vez</item>
         <item quantity="many">%d de vezes</item>

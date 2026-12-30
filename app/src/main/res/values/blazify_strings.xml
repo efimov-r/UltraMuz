@@ -63,8 +63,6 @@
     <string name="crop_album_art">Crop album art</string>
     <string name="crop_album_art_desc">Force a square aspect ratio by cropping video thumbnails</string>
 
-    <string name="already_in_playlist">Already in playlist: </string>
-
     <plurals name="n_time">
         <item quantity="one">%d time</item>
         <item quantity="other">%d times</item>

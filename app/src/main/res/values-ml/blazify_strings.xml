@@ -52,7 +52,6 @@
     <string name="hide_player_thumbnail_desc">പ്ലെയറിൽ ആൽബം ആർട്ടിന് പകരം ആപ്പ് ലോഗോ കാണിക്കുക</string>
     <string name="crop_album_art">ആൽബം ആർട്ട് ക്രോപ്പ് ചെയ്യുക</string>
     <string name="crop_album_art_desc">വീഡിയോ തംബ്‌നെയിലുകൾ ക്രോപ്പ് ചെയ്ത് ചതുര ആകൃതിയിലാക്കുക</string>
-    <string name="already_in_playlist">ഇതിനകം പ്ലേലിസ്റ്റിലുണ്ട്:</string>
     <string name="seek_seconds_addup">ക്രമേണ കൂടുന്ന സീക്ക്</string>
     <string name="seek_amount">സീക്ക് ദൂരം</string>
     <string name="seek_amount_description">ആർട്ട്‌വർക്കിൽ ഡബിൾ-ടാപ്പ് ചെയ്യുമ്പോഴോ റെക്കോർഡ് തിരിക്കുമ്പോഴോ എത്ര ചാടണം: %1$d സെക്കൻഡ്</string>

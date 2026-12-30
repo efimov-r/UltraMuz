@@ -52,7 +52,6 @@
     <string name="hide_player_thumbnail_desc">ਪਲੇਅਰ ਵਿੱਚ ਐਲਬਮ ਆਰਟਵਰਕ ਦੀ ਥਾਂ ਐਪ ਦਾ ਲੋਗੋ ਦਿਖਾਓ</string>
     <string name="crop_album_art">ਐਲਬਮ ਆਰਟ ਕ੍ਰੌਪ ਕਰੋ</string>
     <string name="crop_album_art_desc">ਵੀਡੀਓ ਥੰਬਨੇਲ ਕ੍ਰੌਪ ਕਰਕੇ ਚੌਰਸ ਆਕਾਰ ਬਣਾਓ</string>
-    <string name="already_in_playlist">ਪਹਿਲਾਂ ਹੀ ਪਲੇਲਿਸਟ ਵਿੱਚ ਹੈ:</string>
     <string name="seek_seconds_addup">ਵਧਦਾ ਸੀਕ</string>
     <string name="seek_amount">ਸੀਕ ਦੀ ਮਾਤਰਾ</string>
     <string name="seek_amount_description">ਆਰਟਵਰਕ ’ਤੇ ਡਬਲ-ਟੈਪ ਜਾਂ ਰਿਕਾਰਡ ਘੁਮਾਉਣ ’ਤੇ ਕਿੰਨਾ ਅੱਗੇ-ਪਿੱਛੇ ਜਾਣਾ: %1$d ਸਕਿੰਟ</string>

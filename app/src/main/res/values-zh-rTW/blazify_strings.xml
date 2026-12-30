@@ -18,7 +18,6 @@
     <string name="sort_by_last_updated">上次更新</string>
     <string name="link_copied">連結已複製至剪貼簿</string>
     <string name="lyrics">歌詞</string>
-    <string name="already_in_playlist">已在播放清單中:</string>
     <plurals name="n_time">
         <item quantity="other">%d 次</item>
     </plurals>

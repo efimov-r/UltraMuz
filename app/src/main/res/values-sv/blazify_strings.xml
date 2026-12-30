@@ -56,7 +56,6 @@
     <string name="sort_by_last_updated">Uppdateringsdatum</string>
     <string name="link_copied">Länk kopierad</string>
     <string name="lyrics">Låttext</string>
-    <string name="already_in_playlist">Redan i spellistan:</string>
     <plurals name="n_time">
         <item quantity="one">%d gång</item>
         <item quantity="other">%d gånger</item>

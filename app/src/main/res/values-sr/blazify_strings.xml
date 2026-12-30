@@ -52,7 +52,6 @@
     <string name="hide_player_thumbnail_desc">Замени омот албума логотипом апликације у плејеру</string>
     <string name="crop_album_art">Изрежи омот албума</string>
     <string name="crop_album_art_desc">Наметни квадратни формат исецањем сличица видеа</string>
-    <string name="already_in_playlist">Већ је у плејлисти:</string>
     <string name="seek_seconds_addup">Прогресивно премотавање</string>
     <string name="seek_amount">Корак премотавања</string>
     <string name="seek_amount_description">Колико скаче двоструки додир на омот или окрет плоче: %1$d секунди</string>

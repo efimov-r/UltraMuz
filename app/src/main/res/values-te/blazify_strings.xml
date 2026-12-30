@@ -31,7 +31,6 @@
     <string name="close">మూసివేయి</string>
     <string name="hide_player_thumbnail">చిత్రపటాన్ని చిన్నచిత్రాన్ని దాచు</string>
     <string name="hide_player_thumbnail_desc">ఆల్బమ్ చిత్రాన్ని యాప్ లోగోతో భర్తీ చేయి</string>
-    <string name="already_in_playlist">ఇప్పటికే జాబితాలో ఉంది:</string>
     <plurals name="n_time">
         <item quantity="one">%d సారి</item>
         <item quantity="other">%d సార్లు</item>

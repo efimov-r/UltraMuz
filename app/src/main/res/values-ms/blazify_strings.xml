@@ -40,7 +40,6 @@
     <string name="close">Tutup</string>
     <string name="hide_player_thumbnail">Sorok Muka Pemain</string>
     <string name="hide_player_thumbnail_desc">Tukar rajah album dengan logo aplikasi pada pemain</string>
-    <string name="already_in_playlist">Yang ada di dalam senarai main:</string>
     <plurals name="n_time">
         <item quantity="other">%d kali</item>
     </plurals>

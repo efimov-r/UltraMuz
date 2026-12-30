@@ -26,7 +26,6 @@
     <string name="sort_by_last_updated">Data di aggiornamento</string>
     <string name="link_copied">Link copiato negli appunti</string>
     <string name="lyrics">Testo della canzone</string>
-    <string name="already_in_playlist">Già nella playlist:</string>
     <plurals name="n_time">
         <item quantity="one">%d volta</item>
         <item quantity="many">%d volte</item>

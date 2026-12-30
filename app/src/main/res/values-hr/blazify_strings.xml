@@ -27,7 +27,6 @@
     <string name="sort_by_last_updated">Datum ažuriranja</string>
     <string name="link_copied">Veza kopirana u međuspremnik</string>
     <string name="lyrics">Tekst</string>
-    <string name="already_in_playlist">Već je u predlošku:</string>
     <plurals name="n_time">
         <item quantity="one">%d put</item>
         <item quantity="few">%d puta</item>

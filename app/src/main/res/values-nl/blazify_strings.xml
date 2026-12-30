@@ -23,7 +23,6 @@
     <string name="sort_by_last_updated">Datum gewijzigd</string>
     <string name="link_copied">Link gekopieerd naar het klembord</string>
     <string name="lyrics">Songtekst</string>
-    <string name="already_in_playlist">Al in afspeellijst:</string>
     <plurals name="n_time">
         <item quantity="one">%d keer</item>
         <item quantity="other">%d keren</item>

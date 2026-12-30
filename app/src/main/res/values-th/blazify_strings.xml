@@ -49,7 +49,6 @@
     <string name="hide_player_thumbnail_desc">แทนที่ภาพปกอัลบั้มด้วยโลโก้แอปในเครื่องเล่น</string>
     <string name="crop_album_art">ครอบภาพปกอัลบั้ม</string>
     <string name="crop_album_art_desc">บังคับให้เป็นอัตราส่วนสี่เหลี่ยมจัตุรัสโดยครอบตัดภาพตัวอย่างวิดีโอ</string>
-    <string name="already_in_playlist">มีอยู่ในเพลย์ลิสต์แล้ว:</string>
     <plurals name="n_time">
         <item quantity="other">%d ครั้ง</item>
     </plurals>

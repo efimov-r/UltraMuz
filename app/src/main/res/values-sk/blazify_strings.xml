@@ -32,7 +32,6 @@
     <string name="close">Zatvoriť</string>
     <string name="hide_player_thumbnail">Skryť miniatúru prehrávača</string>
     <string name="hide_player_thumbnail_desc">Nahradiť obal albumu logom aplikácie v prehrávači</string>
-    <string name="already_in_playlist">Už v playliste:</string>
     <plurals name="n_time">
         <item quantity="one">%d raz</item>
         <item quantity="few">%d krát</item>

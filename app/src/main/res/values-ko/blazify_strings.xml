@@ -82,7 +82,6 @@
     <string name="show_artist_monthly_listeners">월간 시청자 수 표시</string>
     <string name="hide_player_thumbnail">플레이어 썸네일 숨기기</string>
     <string name="crop_album_art">앨범 아트 자르기</string>
-    <string name="already_in_playlist">이미 재생목록에 존재함:</string>
     <plurals name="n_time">
         <item quantity="other">%d회</item>
     </plurals>

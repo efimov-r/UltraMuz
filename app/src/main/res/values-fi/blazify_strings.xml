@@ -52,7 +52,6 @@
     <string name="hide_player_thumbnail_desc">Korvaa albumin kansikuva soittimessa sovelluksen logolla</string>
     <string name="crop_album_art">Rajaa albumin kansikuva</string>
     <string name="crop_album_art_desc">Pakota neliön muotoinen kuvasuhde rajaamalla videoiden pikkukuvat</string>
-    <string name="already_in_playlist">Jo soittolistassa:</string>
     <string name="seek_seconds_addup">Kiihtyvä kelaus</string>
     <string name="seek_amount">Kelauksen pituus</string>
     <string name="seek_amount_description">Kuinka pitkälle kansikuvan kaksoisnapautus tai levyn pyöräytys hyppää: %1$d sekuntia</string>

@@ -25,7 +25,6 @@
     <string name="link_copied">リンクをクリップボードにコピーしました</string>
     <string name="lyrics">歌詞</string>
     <string name="dislike_all">すべて低評価</string>
-    <string name="already_in_playlist">すでにプレイリストに追加されています：</string>
     <string name="slim">スリム</string>
     <string name="similar_content">似た曲</string>
     <string name="show_cached_playlist">キャッシュした曲のプレイリストを表示</string>

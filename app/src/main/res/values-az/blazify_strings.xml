@@ -32,7 +32,6 @@
     <string name="close">Bağla</string>
     <string name="hide_player_thumbnail">Tətbiqin miniatürünü gizlədin</string>
     <string name="hide_player_thumbnail_desc">Albom təsvirini pleyerdə tətbiq loqosu ilə əvəz edin</string>
-    <string name="already_in_playlist">Artıq calğı siyahısında olanlar:</string>
     <plurals name="n_time">
         <item quantity="one">%d dəfə</item>
         <item quantity="other">%d dəfələr</item>

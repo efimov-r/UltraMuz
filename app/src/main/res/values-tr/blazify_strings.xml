@@ -26,7 +26,6 @@
     <string name="sort_by_last_updated">Güncelleme tarihi</string>
     <string name="link_copied">Bağlantı panoya kopyalandı</string>
     <string name="lyrics">Şarkı sözleri</string>
-    <string name="already_in_playlist">Zaten oynatma listesinde:</string>
     <plurals name="n_time">
         <item quantity="one">%d kez</item>
         <item quantity="other">%d kez</item>

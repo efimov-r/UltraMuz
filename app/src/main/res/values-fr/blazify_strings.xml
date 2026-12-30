@@ -24,7 +24,6 @@
     <string name="link_copied">Lien copié dans le presse-papiers</string>
     <string name="slim_navbar">Barre de navigation inférieure mince</string>
     <string name="lyrics">Paroles</string>
-    <string name="already_in_playlist">Déjà dans la playlist :</string>
     <string name="swipe_song_to_add">Balayez vers la gauche pour ajouter le titre à la file d\'attente, ou vers la droite pour le lire ensuite</string>
     <string name="show_top_playlist">Afficher la playlist « Top »</string>
     <string name="show_cached_playlist">Afficher la playlist « Mise en Cache »</string>

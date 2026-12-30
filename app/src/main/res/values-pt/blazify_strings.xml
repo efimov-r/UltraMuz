@@ -27,7 +27,6 @@
     <string name="sort_by_last_updated">Quando atualizado</string>
     <string name="link_copied">Hiperligação copiada para a área de transferência</string>
     <string name="lyrics">Letra</string>
-    <string name="already_in_playlist">Já está na lista de reprodução:</string>
     <plurals name="n_time">
         <item quantity="one">%d vez</item>
         <item quantity="many">%d vezes</item>

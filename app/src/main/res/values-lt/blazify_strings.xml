@@ -34,7 +34,6 @@
     <string name="close">Uždaryti</string>
     <string name="hide_player_thumbnail">Slėpti grotuvo miniatiūrą</string>
     <string name="hide_player_thumbnail_desc">Grotuve pakeisti albumo paveikslėlį programėlės logotipu</string>
-    <string name="already_in_playlist">Jau grojaraštyje:</string>
     <plurals name="n_time">
         <item quantity="one">%d kartą</item>
         <item quantity="few">%d kartus</item>

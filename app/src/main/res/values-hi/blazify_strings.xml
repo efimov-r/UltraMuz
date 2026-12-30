@@ -52,7 +52,6 @@
     <string name="hide_player_thumbnail_desc">प्लेयर में एल्बम कवर की जगह ऐप का लोगो दिखाएँ</string>
     <string name="crop_album_art">एल्बम कवर क्रॉप करें</string>
     <string name="crop_album_art_desc">वीडियो थंबनेल को क्रॉप करके चौकोर बनाएँ</string>
-    <string name="already_in_playlist">पहले से प्लेलिस्ट में है: </string>
     <plurals name="n_time">
         <item quantity="one">%d बार</item>
         <item quantity="other">%d बार</item>

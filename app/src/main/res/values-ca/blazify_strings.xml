@@ -32,7 +32,6 @@
     <string name="close">Tanca</string>
     <string name="hide_player_thumbnail">Amaga la Imatge del Reproductor</string>
     <string name="hide_player_thumbnail_desc">Substitueix l\'art de l\'àlbum pel logotip de la app en el reproductor</string>
-    <string name="already_in_playlist">Ja a la llista:</string>
     <plurals name="n_time">
         <item quantity="one">%d vegada</item>
         <item quantity="many">%d de vegades</item>

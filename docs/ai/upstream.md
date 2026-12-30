@@ -370,4 +370,11 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - Не возвращать строки `import_online`, `import_csv`, `import_spotify_csv_tip`, `import_playlist_other*`, `map_csv_columns`, `importing_csv` и другие про столбцы CSV. Экспорт (`export_as_csv`, `PlaylistExporter.kt`) остаётся, его правки брать.
 - После слияния искать `saavn`, `gaana`, `CsvImport`, `loadM3U` и `AddToPlaylistDialogOnline` по `app/src` без учёта регистра: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
+Остатки импорта удалены, экспорт переписан 2026-12-30 ([decisions.md](decisions.md)):
+
+- `ImportPlaylistDialog.kt` и `drawable/spotify.xml` оставить удалёнными. Не путать с `PlaylistImportDialog.kt`: это нынешнее окно импорта, правки автора там брать.
+- Не возвращать `showErrorPlaylistAddDialog` и `notAddedList` в `SongMenu.kt`, `AlbumMenu.kt`, `YouTubeAlbumMenu.kt` и `YouTubePlaylistMenu.kt`, кнопку в `yours/playlists` (`NavigationBuilder.kt`), `actions` у `YoursCategoryScreen()` и строки `already_in_playlist` и `import_spotify`. Строки `import_spotify_*` нужны окну импорта.
+- `PlaylistExporter.kt` и `ExportDialog()` в `PlaylistScreenMenus.kt` у нас свои: при конфликте оставить наши, а правки автора в экспорте переносить в `csv()`, `m3u()` и `ExportDialog()`. Новый вызов `ExportDialog(onShare, onSave)` у автора заменить на наш, образец — `AlbumMenu.kt`.
+- После слияния искать `exportPlaylistAs`, `exportYouTubePlaylist` и `showErrorPlaylistAddDialog` по `app/src`: остаться ничего не должно.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

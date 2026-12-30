@@ -6,144 +6,71 @@ import android.net.Uri
 import android.os.Environment
 import android.provider.MediaStore
 import androidx.core.content.FileProvider
-import com.blazify.innertube.models.SongItem
-import com.blazify.music.db.entities.PlaylistSong
+import com.blazify.music.models.MediaMetadata
 import java.io.File
-import java.io.FileWriter
 import java.io.IOException
 
-object PlaylistExporter {
-    fun exportPlaylistAsCSV(
-        context: Context,
-        playlistName: String,
-        songs: List<PlaylistSong>,
-    ): Result<File> =
-        try {
-            val csvContent =
-                buildString {
-                    // Add CSV header
-                    append("Title,Artist,Album,YouTube Video ID\n")
-
-                    // Add each song as a CSV row
-                    songs.forEach { playlistSong ->
-                        val song = playlistSong.song.song
-                        val artists = playlistSong.song.artists
-                        val album = playlistSong.song.album
-                        append("\"${song.title.replace("\"", "\"\"")}\"")
-                        append(",")
-                        append("\"${artists.joinToString("; ") { it.name.replace("\"", "\"\"") }}\"")
-                        append(",")
-                        append("\"${album?.title?.replace("\"", "\"\"") ?: ""}\"")
-                        append(",")
-                        append("${song.id}")
-                        append("\n")
-                    }
-                }
-
-            // Save to file
-            val file = createExportFile(context, "$playlistName.csv")
-            FileWriter(file).use { it.write(csvContent) }
-
-            Result.success(file)
-        } catch (e: IOException) {
-            Result.failure(e)
-        }
-
-    fun exportPlaylistAsM3U(
-        context: Context,
-        playlistName: String,
-        songs: List<PlaylistSong>,
-    ): Result<File> =
-        try {
-            val m3uContent =
-                buildString {
-                    // Add M3U header
-                    append("#EXTM3U\n")
-
-                    // Add each song as M3U entry
-                    songs.forEach { playlistSong ->
-                        val song = playlistSong.song.song
-                        val artists = playlistSong.song.artists
-                        append("#EXTINF:${song.duration},")
-                        append("${artists.joinToString(";") { it.name }} - ${song.title}")
-                        append("\n")
-                        append("https://youtube.com/watch?v=${song.id}\n")
-                    }
-                }
-
-            // Save to file
-            val file = createExportFile(context, "$playlistName.m3u")
-            FileWriter(file).use { it.write(m3uContent) }
-
-            Result.success(file)
-        } catch (e: IOException) {
-            Result.failure(e)
-        }
+/** The files a list of songs can be exported to. */
+enum class ExportFormat(
+    val extension: String,
+    val mimeType: String,
+) {
+    CSV("csv", "text/csv"),
+    M3U("m3u", "audio/x-mpegurl"),
 }
 
-fun exportYouTubePlaylistAsCSV(
-    context: Context,
-    playlistName: String,
-    songs: List<SongItem>,
-): Result<File> =
-    try {
-        val csvContent =
-            buildString {
-                // Add CSV header
-                append("Title,Artist,Album,YouTube Video ID\n")
-
-                // Add each song as a CSV row
-                songs.forEach { songItem ->
-                    append("\"${songItem.title.replace("\"", "\"\"")}\"")
-                    append(",")
-                    append("\"${songItem.artists.joinToString("; ") { it.name.replace("\"", "\"\"") }}\"")
-                    append(",")
-                    append("\"${songItem.album?.name?.replace("\"", "\"\"") ?: ""}\"")
-                    append(",")
-                    append("${songItem.id}")
-                    append("\n")
+object PlaylistExporter {
+    fun export(
+        context: Context,
+        playlistName: String,
+        songs: List<MediaMetadata>,
+        format: ExportFormat,
+    ): Result<File> =
+        runCatching {
+            val content =
+                when (format) {
+                    ExportFormat.CSV -> csv(songs)
+                    ExportFormat.M3U -> m3u(songs)
                 }
+            createExportFile(context, exportFileName(playlistName, format)).apply { writeText(content) }
+        }
+
+    internal fun csv(songs: List<MediaMetadata>): String =
+        buildString {
+            append("Title,Artist,Album,YouTube Video ID\n")
+            songs.forEach { song ->
+                append("\"${song.title.replace("\"", "\"\"")}\"")
+                append(",")
+                append("\"${song.artists.joinToString("; ") { it.name.replace("\"", "\"\"") }}\"")
+                append(",")
+                append("\"${song.album?.title?.replace("\"", "\"\"") ?: ""}\"")
+                append(",")
+                append(song.id)
+                append("\n")
             }
+        }
 
-        // Save to file
-        val file = createExportFile(context, "$playlistName.csv")
-        FileWriter(file).use { it.write(csvContent) }
-
-        Result.success(file)
-    } catch (e: IOException) {
-        Result.failure(e)
-    }
-
-fun exportYouTubePlaylistAsM3U(
-    context: Context,
-    playlistName: String,
-    songs: List<SongItem>,
-): Result<File> =
-    try {
-        val m3uContent =
-            buildString {
-                // Add M3U header
-                append("#EXTM3U\n")
-
-                // Add each song as M3U entry
-                songs.forEach { songItem ->
-                    append("#EXTINF:${songItem.duration},")
-                    append("${songItem.artists.joinToString(" - ") { it.name }} - ${songItem.title}")
-                    append("\n")
-                    // For M3U, we would typically include a URL, but since we don't have direct URLs,
-                    // we'll use a placeholder that indicates this is a YouTube Music track
-                    append("#YTM:${songItem.id}\n")
-                }
+    /**
+     * Every song gets its link on a line of its own. A line starting with # is a comment to other
+     * players: with the ID in one, a YouTube playlist opened there as an empty list.
+     */
+    internal fun m3u(songs: List<MediaMetadata>): String =
+        buildString {
+            append("#EXTM3U\n")
+            songs.forEach { song ->
+                append("#EXTINF:${song.duration},")
+                append("${song.artists.joinToString(";") { it.name }} - ${song.title}")
+                append("\n")
+                append("https://youtube.com/watch?v=${song.id}\n")
             }
+        }
 
-        // Save to file
-        val file = createExportFile(context, "$playlistName.m3u")
-        FileWriter(file).use { it.write(m3uContent) }
-
-        Result.success(file)
-    } catch (e: IOException) {
-        Result.failure(e)
-    }
+    /** A slash in the name would make everything before it a folder, which isn't there to save to. */
+    internal fun exportFileName(
+        playlistName: String,
+        format: ExportFormat,
+    ): String = "${playlistName.replace('/', '_')}.${format.extension}"
+}
 
 private fun createExportFile(
     context: Context,
@@ -176,7 +103,7 @@ private fun createExportFile(
     return exportFile
 }
 
-private fun getFileUri(
+fun getExportFileUri(
     context: Context,
     file: File,
 ): Uri =
@@ -185,11 +112,6 @@ private fun getFileUri(
         "${context.packageName}.FileProvider",
         file,
     )
-
-fun getExportFileUri(
-    context: Context,
-    file: File,
-): Uri = getFileUri(context, file)
 
 /**
  * Copy a generated export file into the public Documents/UltraMuzExports folder using MediaStore (scoped storage).

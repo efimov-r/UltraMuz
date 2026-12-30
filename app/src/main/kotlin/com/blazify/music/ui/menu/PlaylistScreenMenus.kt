@@ -42,13 +42,18 @@ import com.blazify.music.R
 import com.blazify.music.db.entities.Playlist
 import com.blazify.music.db.entities.PlaylistSong
 import com.blazify.music.db.entities.Song
+import com.blazify.music.models.MediaMetadata
+import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.ui.component.DefaultDialog
 import com.blazify.music.ui.component.Material3MenuGroup
 import com.blazify.music.ui.component.Material3MenuItemData
+import com.blazify.music.utils.ExportFormat
 import com.blazify.music.utils.PlaylistExporter
 import com.blazify.music.utils.getExportFileUri
 import com.blazify.music.utils.saveToPublicDocuments
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
+import java.io.File
 
 /**
  * Menu for Local Playlist Screen
@@ -67,7 +72,6 @@ fun LocalPlaylistMenu(
     onDismiss: () -> Unit,
 ) {
     val coroutineScope = rememberCoroutineScope()
-    val localContext = LocalContext.current
 
     val (showExportDialog, setShowExportDialog) = remember { mutableStateOf(false) }
 
@@ -251,60 +255,11 @@ fun LocalPlaylistMenu(
 
     if (showExportDialog) {
         ExportDialog(
+            name = playlist.playlist.name,
+            coroutineScope = coroutineScope,
+            getSongs = { songs.map { it.song.toMediaMetadata() } },
             onDismiss = { setShowExportDialog(false) },
-            onShare = { format ->
-                coroutineScope.launch {
-                    val result =
-                        when (format) {
-                            "csv" -> PlaylistExporter.exportPlaylistAsCSV(localContext, playlist.playlist.name, songs)
-                            "m3u" -> PlaylistExporter.exportPlaylistAsM3U(localContext, playlist.playlist.name, songs)
-                            else -> Result.failure(IllegalArgumentException("Unknown format"))
-                        }
-                    result
-                        .onSuccess { file ->
-                            val uri = getExportFileUri(localContext, file)
-                            val mimeType =
-                                when (format) {
-                                    "csv" -> "text/csv"
-                                    "m3u" -> "audio/x-mpegurl"
-                                    else -> "*/*"
-                                }
-                            shareExportFile(localContext, uri, mimeType)
-                        }.onFailure {
-                            Toast.makeText(localContext, R.string.export_failed, Toast.LENGTH_SHORT).show()
-                        }
-                }
-                onDismiss()
-            },
-            onSave = { format ->
-                coroutineScope.launch {
-                    val exportResult =
-                        when (format) {
-                            "csv" -> PlaylistExporter.exportPlaylistAsCSV(localContext, playlist.playlist.name, songs)
-                            "m3u" -> PlaylistExporter.exportPlaylistAsM3U(localContext, playlist.playlist.name, songs)
-                            else -> Result.failure(IllegalArgumentException("Unknown format"))
-                        }
-                    exportResult
-                        .onSuccess { file ->
-                            val mimeType =
-                                when (format) {
-                                    "csv" -> "text/csv"
-                                    "m3u" -> "audio/x-mpegurl"
-                                    else -> "application/octet-stream"
-                                }
-                            val saveResult = saveToPublicDocuments(localContext, file, mimeType)
-                            saveResult
-                                .onSuccess {
-                                    Toast.makeText(localContext, R.string.export_success, Toast.LENGTH_SHORT).show()
-                                }.onFailure {
-                                    Toast.makeText(localContext, R.string.export_failed, Toast.LENGTH_SHORT).show()
-                                }
-                        }.onFailure {
-                            Toast.makeText(localContext, R.string.export_failed, Toast.LENGTH_SHORT).show()
-                        }
-                }
-                onDismiss()
-            },
+            onDone = onDismiss,
         )
     }
 }
@@ -324,7 +279,6 @@ fun AutoPlaylistMenu(
     canDownload: Boolean = true,
 ) {
     val coroutineScope = rememberCoroutineScope()
-    val localContext = LocalContext.current
 
     val (showExportDialog, setShowExportDialog) = remember { mutableStateOf(false) }
 
@@ -419,75 +373,12 @@ fun AutoPlaylistMenu(
     MenuBottomSpace()
 
     if (showExportDialog) {
-        // Convert Song objects to a format that PlaylistExporter can handle
-        val playlistSongs =
-            songs.map { song ->
-                PlaylistSong(
-                    map =
-                        com.blazify.music.db.entities.PlaylistSongMap(
-                            songId = song.id,
-                            playlistId = "auto_playlist",
-                            position = 0,
-                        ),
-                    song = song,
-                )
-            }
-
         ExportDialog(
+            name = playlistName,
+            coroutineScope = coroutineScope,
+            getSongs = { songs.map { it.toMediaMetadata() } },
             onDismiss = { setShowExportDialog(false) },
-            onShare = { format ->
-                coroutineScope.launch {
-                    val result =
-                        when (format) {
-                            "csv" -> PlaylistExporter.exportPlaylistAsCSV(localContext, playlistName, playlistSongs)
-                            "m3u" -> PlaylistExporter.exportPlaylistAsM3U(localContext, playlistName, playlistSongs)
-                            else -> Result.failure(IllegalArgumentException("Unknown format"))
-                        }
-                    result
-                        .onSuccess { file ->
-                            val uri = getExportFileUri(localContext, file)
-                            val mimeType =
-                                when (format) {
-                                    "csv" -> "text/csv"
-                                    "m3u" -> "audio/x-mpegurl"
-                                    else -> "*/*"
-                                }
-                            shareExportFile(localContext, uri, mimeType)
-                        }.onFailure {
-                            Toast.makeText(localContext, R.string.export_failed, Toast.LENGTH_SHORT).show()
-                        }
-                }
-                onDismiss()
-            },
-            onSave = { format ->
-                coroutineScope.launch {
-                    val exportResult =
-                        when (format) {
-                            "csv" -> PlaylistExporter.exportPlaylistAsCSV(localContext, playlistName, playlistSongs)
-                            "m3u" -> PlaylistExporter.exportPlaylistAsM3U(localContext, playlistName, playlistSongs)
-                            else -> Result.failure(IllegalArgumentException("Unknown format"))
-                        }
-                    exportResult
-                        .onSuccess { file ->
-                            val mimeType =
-                                when (format) {
-                                    "csv" -> "text/csv"
-                                    "m3u" -> "audio/x-mpegurl"
-                                    else -> "application/octet-stream"
-                                }
-                            val saveResult = saveToPublicDocuments(localContext, file, mimeType)
-                            saveResult
-                                .onSuccess {
-                                    Toast.makeText(localContext, R.string.export_success, Toast.LENGTH_SHORT).show()
-                                }.onFailure {
-                                    Toast.makeText(localContext, R.string.export_failed, Toast.LENGTH_SHORT).show()
-                                }
-                        }.onFailure {
-                            Toast.makeText(localContext, R.string.export_failed, Toast.LENGTH_SHORT).show()
-                        }
-                }
-                onDismiss()
-            },
+            onDone = onDismiss,
         )
     }
 }
@@ -599,14 +490,33 @@ private fun shareExportFile(
     context.startActivity(Intent.createChooser(shareIntent, context.getString(R.string.export_playlist)))
 }
 
+/**
+ * Exports a list of songs as CSV or M3U, to the phone or to another app.
+ *
+ * [getSongs] is asked only when a button is pressed: a YouTube playlist opened from a search has
+ * its songs still to load. The menu may be closed by then ([onDone]), so [coroutineScope] is the
+ * caller's.
+ */
 @Composable
 fun ExportDialog(
+    name: String,
+    coroutineScope: CoroutineScope,
+    getSongs: suspend () -> List<MediaMetadata>,
     onDismiss: () -> Unit,
-    initialFormat: String = "csv",
-    onShare: (format: String) -> Unit,
-    onSave: (format: String) -> Unit,
+    onDone: () -> Unit = onDismiss,
 ) {
-    val (selected, setSelected) = remember { mutableStateOf(initialFormat) }
+    val context = LocalContext.current
+    val (selected, setSelected) = remember { mutableStateOf(ExportFormat.CSV) }
+
+    fun export(deliver: (File) -> Unit) {
+        coroutineScope.launch {
+            PlaylistExporter
+                .export(context, name, getSongs(), selected)
+                .onSuccess(deliver)
+                .onFailure { Toast.makeText(context, R.string.export_failed, Toast.LENGTH_SHORT).show() }
+        }
+        onDone()
+    }
 
     DefaultDialog(
         onDismiss = onDismiss,
@@ -615,10 +525,22 @@ fun ExportDialog(
             TextButton(onClick = onDismiss) {
                 Text(text = stringResource(android.R.string.cancel))
             }
-            TextButton(onClick = { onSave(selected) }) {
+            TextButton(
+                onClick = {
+                    export { file ->
+                        val saved = saveToPublicDocuments(context, file, selected.mimeType)
+                        val message = if (saved.isSuccess) R.string.export_success else R.string.export_failed
+                        Toast.makeText(context, message, Toast.LENGTH_SHORT).show()
+                    }
+                },
+            ) {
                 Text(text = stringResource(R.string.export_option_save))
             }
-            TextButton(onClick = { onShare(selected) }) {
+            TextButton(
+                onClick = {
+                    export { file -> shareExportFile(context, getExportFileUri(context, file), selected.mimeType) }
+                },
+            ) {
                 Text(text = stringResource(R.string.export_option_share))
             }
         },
@@ -630,10 +552,10 @@ fun ExportDialog(
                 modifier =
                     Modifier
                         .fillMaxWidth()
-                        .clickable { setSelected("csv") }
+                        .clickable { setSelected(ExportFormat.CSV) }
                         .padding(horizontal = 8.dp, vertical = 8.dp),
             ) {
-                RadioButton(selected = selected == "csv", onClick = null)
+                RadioButton(selected = selected == ExportFormat.CSV, onClick = null)
                 Column(modifier = Modifier.padding(start = 12.dp)) {
                     Text(text = stringResource(R.string.export_as_csv))
                 }
@@ -644,10 +566,10 @@ fun ExportDialog(
                 modifier =
                     Modifier
                         .fillMaxWidth()
-                        .clickable { setSelected("m3u") }
+                        .clickable { setSelected(ExportFormat.M3U) }
                         .padding(horizontal = 8.dp, vertical = 8.dp),
             ) {
-                RadioButton(selected = selected == "m3u", onClick = null)
+                RadioButton(selected = selected == ExportFormat.M3U, onClick = null)
                 Column(modifier = Modifier.padding(start = 12.dp)) {
                     Text(text = stringResource(R.string.export_as_m3u))
                 }

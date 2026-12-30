@@ -676,11 +676,6 @@
     <string name="onboard_1_title">Уся музика, нічого зайвого</string>
     <string name="onboard_1_body">Шукайте й слухайте мільйони пісень, альбомів і виконавців та зберігайте їх для прослуховування офлайн. Без власної реклами.</string>
     <string name="onboard_4_title">Зробіть його своїм</string>
-    <string name="nav_bar_style">Стиль панелі навігації</string>
-    <string name="nav_style_pill">Пігулка (Material)</string>
-    <string name="nav_style_gradient">Градієнтна капсула</string>
-    <string name="nav_style_underline">Підкреслення</string>
-    <string name="nav_style_outlined">Рамка</string>
     <string name="show_home_greeting">Показувати картку привітання</string>
     <string name="show_home_greeting_desc">Вітальна картка з вашим ім’ям і головним зображенням на головній</string>
     <string name="show_home_search_bar">Показувати пошук на головній</string>

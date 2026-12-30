@@ -667,11 +667,6 @@
     <string name="onboard_1_title">Všetka hudba, žiadny neporiadok</string>
     <string name="onboard_1_body">Vyhľadávajte a streamujte milióny skladieb, albumov a interpretov a uložte si ich na počúvanie offline. Žiadne vlastné reklamy.</string>
     <string name="onboard_4_title">Prispôsobte si ho</string>
-    <string name="nav_bar_style">Štýl navigačného panela</string>
-    <string name="nav_style_pill">Pilulka (Material)</string>
-    <string name="nav_style_gradient">Prechodová kapsula</string>
-    <string name="nav_style_underline">Podčiarknutie</string>
-    <string name="nav_style_outlined">Orámovaný box</string>
     <string name="show_home_greeting">Zobraziť kartu s pozdravom</string>
     <string name="show_home_greeting_desc">Uvítacia karta s vaším menom a hlavným obrázkom na domovskej stránke</string>
     <string name="show_home_search_bar">Zobraziť vyhľadávací panel na domovskej stránke</string>

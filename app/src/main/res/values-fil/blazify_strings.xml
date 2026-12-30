@@ -655,11 +655,6 @@
     <string name="onboard_1_title">Lahat ng musika, walang kalat</string>
     <string name="onboard_1_body">Maghanap at mag-stream ng milyun-milyong kanta, album at artista, at itabi ang mga ito para sa offline na pakikinig. Walang sariling ads.</string>
     <string name="onboard_4_title">Gawin itong iyo</string>
-    <string name="nav_bar_style">Estilo ng navigation bar</string>
-    <string name="nav_style_pill">Pill (Material)</string>
-    <string name="nav_style_gradient">Gradient na kapsula</string>
-    <string name="nav_style_underline">Salungguhit</string>
-    <string name="nav_style_outlined">Kahong may balangkas</string>
     <string name="show_home_greeting">Ipakita ang greeting card</string>
     <string name="show_home_greeting_desc">Ang welcome card na may pangalan mo at ang pangunahing larawan sa Home</string>
     <string name="show_home_search_bar">Ipakita ang search bar sa Home</string>

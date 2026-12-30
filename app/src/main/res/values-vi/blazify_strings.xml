@@ -613,11 +613,6 @@
     <string name="onboard_1_title">Đủ mọi bản nhạc, không rườm rà</string>
     <string name="onboard_1_body">Hàng triệu bài hát, album và nghệ sĩ — tìm kiếm, nghe trực tuyến và tải về để nghe ngoại tuyến, không bị quảng cáo làm phiền.</string>
     <string name="onboard_4_title">Theo phong cách của bạn</string>
-    <string name="nav_bar_style">Kiểu thanh điều hướng</string>
-    <string name="nav_style_pill">Viên thuốc (Material)</string>
-    <string name="nav_style_gradient">Viên nang chuyển màu</string>
-    <string name="nav_style_underline">Gạch chân</string>
-    <string name="nav_style_outlined">Khung viền</string>
     <string name="show_home_greeting">Hiện thẻ chào mừng</string>
     <string name="show_home_greeting_desc">Thẻ chào mừng có tên bạn và ảnh nổi bật trên Trang chủ</string>
     <string name="show_home_search_bar">Hiện thanh tìm kiếm trên Trang chủ</string>

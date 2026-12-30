@@ -616,11 +616,6 @@
     <string name="onboard_1_title">सारा संगीत, बिना किसी झंझट के</string>
     <string name="onboard_1_body">लाखों गाने, एल्बम और कलाकार — खोजें, स्ट्रीम करें और बिना इंटरनेट सुनने के लिए डाउनलोड करें, बीच में कोई विज्ञापन नहीं।</string>
     <string name="onboard_4_title">इसे अपना बनाएँ</string>
-    <string name="nav_bar_style">नेविगेशन बार की स्टाइल</string>
-    <string name="nav_style_pill">पिल (Material)</string>
-    <string name="nav_style_gradient">ग्रेडिएंट कैप्सूल</string>
-    <string name="nav_style_underline">अंडरलाइन</string>
-    <string name="nav_style_outlined">बॉर्डर वाला बॉक्स</string>
     <string name="show_home_greeting">स्वागत कार्ड दिखाएँ</string>
     <string name="show_home_greeting_desc">होम पर आपके नाम और मुख्य तस्वीर वाला स्वागत कार्ड</string>
     <string name="show_home_search_bar">होम पर खोज बार दिखाएँ</string>

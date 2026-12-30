@@ -653,11 +653,6 @@
     <string name="onboard_1_title">ਸਾਰਾ ਸੰਗੀਤ, ਕੋਈ ਝੰਜਟ ਨਹੀਂ</string>
     <string name="onboard_1_body">ਲੱਖਾਂ ਗੀਤ, ਐਲਬਮਾਂ ਅਤੇ ਕਲਾਕਾਰ ਖੋਜੋ ਅਤੇ ਸਟ੍ਰੀਮ ਕਰੋ, ਅਤੇ ਆਫ਼ਲਾਈਨ ਸੁਣਨ ਲਈ ਰੱਖੋ। ਆਪਣੇ ਵੱਲੋਂ ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।</string>
     <string name="onboard_4_title">ਇਸ ਨੂੰ ਆਪਣਾ ਬਣਾਓ</string>
-    <string name="nav_bar_style">ਨੈਵੀਗੇਸ਼ਨ ਬਾਰ ਦੀ ਸ਼ੈਲੀ</string>
-    <string name="nav_style_pill">ਗੋਲੀ (Material)</string>
-    <string name="nav_style_gradient">ਗ੍ਰੇਡੀਐਂਟ ਕੈਪਸੂਲ</string>
-    <string name="nav_style_underline">ਹੇਠਲੀ ਲਕੀਰ</string>
-    <string name="nav_style_outlined">ਰੂਪਰੇਖਾ ਵਾਲਾ ਡੱਬਾ</string>
     <string name="show_home_greeting">ਸ਼ੁਭਕਾਮਨਾ ਕਾਰਡ ਦਿਖਾਓ</string>
     <string name="show_home_greeting_desc">ਘਰ ’ਤੇ ਤੁਹਾਡੇ ਨਾਮ ਅਤੇ ਮੁੱਖ ਤਸਵੀਰ ਵਾਲਾ ਸਵਾਗਤ ਕਾਰਡ</string>
     <string name="show_home_search_bar">ਘਰ ’ਤੇ ਖੋਜ ਬਾਰ ਦਿਖਾਓ</string>

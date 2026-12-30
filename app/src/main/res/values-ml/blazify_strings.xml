@@ -653,11 +653,6 @@
     <string name="onboard_1_title">എല്ലാ സംഗീതവും, ഒരു അലങ്കോലവുമില്ലാതെ</string>
     <string name="onboard_1_body">ദശലക്ഷക്കണക്കിന് പാട്ടുകളും ആൽബങ്ങളും ആർട്ടിസ്റ്റുകളും തിരഞ്ഞ് സ്ട്രീം ചെയ്യുക, ഓഫ്‌ലൈനായി കേൾക്കാൻ സൂക്ഷിക്കുക. സ്വന്തമായി പരസ്യങ്ങളൊന്നുമില്ല.</string>
     <string name="onboard_4_title">നിങ്ങളുടേതാക്കൂ</string>
-    <string name="nav_bar_style">നാവിഗേഷൻ ബാർ ശൈലി</string>
-    <string name="nav_style_pill">പിൽ (Material)</string>
-    <string name="nav_style_gradient">ഗ്രേഡിയന്റ് ക്യാപ്‌സ്യൂൾ</string>
-    <string name="nav_style_underline">അടിവര</string>
-    <string name="nav_style_outlined">ഔട്ട്‌ലൈൻ ബോക്സ്</string>
     <string name="show_home_greeting">ആശംസാ കാർഡ് കാണിക്കുക</string>
     <string name="show_home_greeting_desc">ഹോമിൽ നിങ്ങളുടെ പേരും ഹീറോ ചിത്രവുമുള്ള സ്വാഗത കാർഡ്</string>
     <string name="show_home_search_bar">ഹോമിൽ സെർച്ച് ബാർ കാണിക്കുക</string>

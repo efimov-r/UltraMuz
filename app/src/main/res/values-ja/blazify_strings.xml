@@ -613,11 +613,6 @@
     <string name="onboard_1_title">すべての音楽を、すっきりと</string>
     <string name="onboard_1_body">何百万もの曲、アルバム、アーティストを検索、ストリーミング、オフライン用にダウンロード。広告に邪魔されません。</string>
     <string name="onboard_4_title">自分好みに</string>
-    <string name="nav_bar_style">ナビゲーションバーのスタイル</string>
-    <string name="nav_style_pill">ピル（Material）</string>
-    <string name="nav_style_gradient">グラデーションカプセル</string>
-    <string name="nav_style_underline">下線</string>
-    <string name="nav_style_outlined">枠線付きボックス</string>
     <string name="show_home_greeting">あいさつカードを表示</string>
     <string name="show_home_greeting_desc">ホームに表示される、名前とメイン画像入りのウェルカムカード</string>
     <string name="show_home_search_bar">ホームに検索バーを表示</string>

@@ -616,11 +616,6 @@
     <string name="onboard_1_title">Alle Musik, kein Durcheinander</string>
     <string name="onboard_1_body">Millionen Songs, Alben und Künstler – suchen, streamen und zum Offline-Hören herunterladen, ohne störende Werbung.</string>
     <string name="onboard_4_title">Mach es zu deinem</string>
-    <string name="nav_bar_style">Stil der Navigationsleiste</string>
-    <string name="nav_style_pill">Pille (Material)</string>
-    <string name="nav_style_gradient">Farbverlaufskapsel</string>
-    <string name="nav_style_underline">Unterstrichen</string>
-    <string name="nav_style_outlined">Umrandeter Kasten</string>
     <string name="show_home_greeting">Begrüßungskarte anzeigen</string>
     <string name="show_home_greeting_desc">Die Willkommenskarte mit deinem Namen und dem Titelbild auf der Startseite</string>
     <string name="show_home_search_bar">Suchleiste auf der Startseite anzeigen</string>

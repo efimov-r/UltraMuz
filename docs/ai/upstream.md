@@ -385,4 +385,10 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - Не возвращать строки `connection_*`, `secure_dns*`, `proxy`, `proxy_*`, `failed_to_parse_proxy`, `hint_connection` и `settings_group_connections`.
 - После слияния искать `ConnectionSettings`, `SecureDnsKey`, `Proxy[A-Za-z]*Key` и `settings/connection` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
+Стили нижней панели удалены 2026-12-31 ([decisions.md](decisions.md)):
+
+- В `AppNavigation.kt` не возвращать `NavItemContent()` и `colors` у `NavigationBarItem`: значок и подпись у нас прямо в `icon` и `label`. Остальные правки автора в панели брать, из веток по стилям — только `PILL`.
+- Не возвращать `NavBarStyle` и `NavBarStyleKey` в `PreferenceKeys.kt`, пункт и окно в `LookAndFeelScreen.kt`, `navStyle` в `ThemeScreen.kt`, строки `nav_bar_style` и `nav_style_*`. Иконка `nav_bar.xml` нужна «Тонкой панели».
+- После слияния искать `NavBarStyle` и `nav_style_` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

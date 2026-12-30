@@ -613,11 +613,6 @@
     <string name="onboard_1_title">所有音乐，毫无杂乱</string>
     <string name="onboard_1_body">数百万首歌曲、专辑和艺人——搜索、播放，还能下载离线收听，没有广告打扰。</string>
     <string name="onboard_4_title">打造属于你的风格</string>
-    <string name="nav_bar_style">导航栏样式</string>
-    <string name="nav_style_pill">药丸（Material）</string>
-    <string name="nav_style_gradient">渐变胶囊</string>
-    <string name="nav_style_underline">下划线</string>
-    <string name="nav_style_outlined">描边方框</string>
     <string name="show_home_greeting">显示问候卡片</string>
     <string name="show_home_greeting_desc">主页上带有你的名字和主图的欢迎卡片</string>
     <string name="show_home_search_bar">在主页显示搜索栏</string>

@@ -668,11 +668,6 @@
     <string name="onboard_1_title">সব গান, কোনো ঝামেলা ছাড়াই</string>
     <string name="onboard_1_body">লাখ লাখ গান, অ্যালবাম ও আর্টিস্ট সার্চ ও স্ট্রিম করুন, আর অফলাইনে শোনার জন্য রেখে দিন। নিজস্ব কোনো বিজ্ঞাপন নেই।</string>
     <string name="onboard_4_title">নিজের মতো করে সাজান</string>
-    <string name="nav_bar_style">নেভিগেশন বারের স্টাইল</string>
-    <string name="nav_style_pill">পিল (Material)</string>
-    <string name="nav_style_gradient">গ্রেডিয়েন্ট ক্যাপসুল</string>
-    <string name="nav_style_underline">আন্ডারলাইন</string>
-    <string name="nav_style_outlined">আউটলাইন বক্স</string>
     <string name="show_home_greeting">শুভেচ্ছা কার্ড দেখান</string>
     <string name="show_home_greeting_desc">হোমে আপনার নাম ও ছবিসহ স্বাগত কার্ড</string>
     <string name="show_home_search_bar">হোমে সার্চ বার দেখান</string>

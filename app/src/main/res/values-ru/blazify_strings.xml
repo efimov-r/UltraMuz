@@ -622,11 +622,6 @@
     <string name="onboard_1_title">Вся музыка, ничего лишнего</string>
     <string name="onboard_1_body">Миллионы песен, альбомов и исполнителей — ищите, слушайте и скачивайте для прослушивания без сети, без рекламы.</string>
     <string name="onboard_4_title">Настройте под себя</string>
-    <string name="nav_bar_style">Стиль панели навигации</string>
-    <string name="nav_style_pill">Таблетка (Material)</string>
-    <string name="nav_style_gradient">Градиентная капсула</string>
-    <string name="nav_style_underline">Подчёркивание</string>
-    <string name="nav_style_outlined">Рамка</string>
     <string name="show_home_greeting">Показывать приветствие</string>
     <string name="show_home_greeting_desc">Карточка приветствия с вашим именем и картинкой на Главной</string>
     <string name="show_home_search_bar">Показывать поиск на Главной</string>

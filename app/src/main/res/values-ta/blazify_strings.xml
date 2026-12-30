@@ -655,11 +655,6 @@
     <string name="onboard_1_title">எல்லா இசையும், எந்தக் குழப்பமும் இல்லாமல்</string>
     <string name="onboard_1_body">லட்சக்கணக்கான பாடல்கள், ஆல்பங்கள், கலைஞர்களைத் தேடி ஸ்ட்ரீம் செய்யுங்கள், ஆஃப்லைனில் கேட்க அவற்றை வைத்துக்கொள்ளுங்கள். சொந்த விளம்பரங்கள் இல்லை.</string>
     <string name="onboard_4_title">உங்கள் விருப்பப்படி மாற்றுங்கள்</string>
-    <string name="nav_bar_style">வழிசெலுத்தல் பட்டி பாணி</string>
-    <string name="nav_style_pill">மாத்திரை (Material)</string>
-    <string name="nav_style_gradient">கிரேடியன்ட் கேப்ஸ்யூல்</string>
-    <string name="nav_style_underline">அடிக்கோடு</string>
-    <string name="nav_style_outlined">கோடிட்ட பெட்டி</string>
     <string name="show_home_greeting">வாழ்த்து அட்டையைக் காட்டு</string>
     <string name="show_home_greeting_desc">முகப்பில் உங்கள் பெயர் மற்றும் முதன்மைப் படத்துடன் கூடிய வரவேற்பு அட்டை</string>
     <string name="show_home_search_bar">முகப்பில் தேடல் பட்டியைக் காட்டு</string>

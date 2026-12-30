@@ -653,11 +653,6 @@
     <string name="onboard_1_title">Kaikki musiikki ilman sotkua</string>
     <string name="onboard_1_body">Hae ja suoratoista miljoonia kappaleita, albumeita ja artisteja ja tallenna ne offline-kuunteluun. Ei omia mainoksia.</string>
     <string name="onboard_4_title">Tee siitä omasi</string>
-    <string name="nav_bar_style">Navigointipalkin tyyli</string>
-    <string name="nav_style_pill">Pilleri (Material)</string>
-    <string name="nav_style_gradient">Liukuvärikapseli</string>
-    <string name="nav_style_underline">Alleviivaus</string>
-    <string name="nav_style_outlined">Ääriviivallinen laatikko</string>
     <string name="show_home_greeting">Näytä tervehdyskortti</string>
     <string name="show_home_greeting_desc">Etusivun tervetulokortti, jossa on nimesi ja pääkuva</string>
     <string name="show_home_search_bar">Näytä hakupalkki etusivulla</string>

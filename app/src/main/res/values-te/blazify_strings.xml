@@ -659,11 +659,6 @@
     <string name="onboard_1_title">అంతా సంగీతం, గందరగోళం లేదు</string>
     <string name="onboard_1_body">లక్షలాది పాటలు, ఆల్బమ్‌లు మరియు కళాకారులను వెతికి స్ట్రీమ్ చేయండి, ఆఫ్‌లైన్‌లో వినడానికి ఉంచుకోండి. దీని స్వంత ప్రకటనలు లేవు.</string>
     <string name="onboard_4_title">మీకు నచ్చినట్లు మార్చుకోండి</string>
-    <string name="nav_bar_style">నావిగేషన్ బార్ శైలి</string>
-    <string name="nav_style_pill">పిల్ (Material)</string>
-    <string name="nav_style_gradient">గ్రేడియంట్ క్యాప్సూల్</string>
-    <string name="nav_style_underline">అండర్‌లైన్</string>
-    <string name="nav_style_outlined">అవుట్‌లైన్ బాక్స్</string>
     <string name="show_home_greeting">శుభాకాంక్షల కార్డ్ చూపు</string>
     <string name="show_home_greeting_desc">హోమ్‌లో మీ పేరు మరియు హీరో చిత్రంతో స్వాగత కార్డ్</string>
     <string name="show_home_search_bar">హోమ్‌లో సెర్చ్ బార్ చూపు</string>

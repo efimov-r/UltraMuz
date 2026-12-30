@@ -668,11 +668,6 @@
     <string name="onboard_1_title">Alle muziek, zonder rommel</string>
     <string name="onboard_1_body">Zoek en stream miljoenen nummers, albums en artiesten, en bewaar ze om offline te luisteren. Zonder eigen advertenties.</string>
     <string name="onboard_4_title">Maak het helemaal van jou</string>
-    <string name="nav_bar_style">Stijl van navigatiebalk</string>
-    <string name="nav_style_pill">Pil (Material)</string>
-    <string name="nav_style_gradient">Capsule met kleurverloop</string>
-    <string name="nav_style_underline">Onderstreping</string>
-    <string name="nav_style_outlined">Omlijnd vak</string>
     <string name="show_home_greeting">Begroetingskaart tonen</string>
     <string name="show_home_greeting_desc">De welkomstkaart met je naam en de grote afbeelding op Thuis</string>
     <string name="show_home_search_bar">Zoekbalk op Thuis tonen</string>

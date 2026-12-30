@@ -672,11 +672,6 @@
     <string name="onboard_1_title">Toată muzica, fără aglomerație</string>
     <string name="onboard_1_body">Caută și ascultă în streaming milioane de melodii, albume și artiști și păstrează-le pentru ascultare offline. Fără reclame proprii.</string>
     <string name="onboard_4_title">Fă-o a ta</string>
-    <string name="nav_bar_style">Stilul barei de navigare</string>
-    <string name="nav_style_pill">Pastilă (Material)</string>
-    <string name="nav_style_gradient">Capsulă cu gradient</string>
-    <string name="nav_style_underline">Subliniere</string>
-    <string name="nav_style_outlined">Casetă cu contur</string>
     <string name="show_home_greeting">Afișează cardul de salut</string>
     <string name="show_home_greeting_desc">Cardul de bun venit cu numele tău și imaginea principală pe ecranul Acasă</string>
     <string name="show_home_search_bar">Afișează bara de căutare pe ecranul Acasă</string>

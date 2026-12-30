@@ -676,11 +676,6 @@
     <string name="onboard_1_title">Cała muzyka, zero bałaganu</string>
     <string name="onboard_1_body">Wyszukuj i słuchaj milionów utworów, albumów i artystów, a także zachowuj je do słuchania offline. Bez własnych reklam.</string>
     <string name="onboard_4_title">Dopasuj do siebie</string>
-    <string name="nav_bar_style">Styl paska nawigacji</string>
-    <string name="nav_style_pill">Pigułka (Material)</string>
-    <string name="nav_style_gradient">Kapsuła z gradientem</string>
-    <string name="nav_style_underline">Podkreślenie</string>
-    <string name="nav_style_outlined">Obramowane pole</string>
     <string name="show_home_greeting">Pokazuj kartę powitalną</string>
     <string name="show_home_greeting_desc">Karta powitalna z Twoim imieniem i obrazem na stronie głównej</string>
     <string name="show_home_search_bar">Pokazuj pasek wyszukiwania na stronie głównej</string>

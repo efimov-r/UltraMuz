@@ -660,11 +660,6 @@
     <string name="onboard_1_title">Sva glazba, bez nereda</string>
     <string name="onboard_1_body">Pretražujte i slušajte milijune pjesama, albuma i izvođača te ih spremite za slušanje bez interneta. Bez vlastitih oglasa.</string>
     <string name="onboard_4_title">Prilagodite je sebi</string>
-    <string name="nav_bar_style">Stil navigacijske trake</string>
-    <string name="nav_style_pill">Pilula (Material)</string>
-    <string name="nav_style_gradient">Kapsula s gradijentom</string>
-    <string name="nav_style_underline">Podcrtano</string>
-    <string name="nav_style_outlined">Obrubljeni okvir</string>
     <string name="show_home_greeting">Prikaži karticu pozdrava</string>
     <string name="show_home_greeting_desc">Kartica dobrodošlice s vašim imenom i glavnom slikom na Početnoj</string>
     <string name="show_home_search_bar">Prikaži traku pretraživanja na Početnoj</string>

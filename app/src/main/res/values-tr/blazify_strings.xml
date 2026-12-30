@@ -616,11 +616,6 @@
     <string name="onboard_1_title">Tüm müzik, hiç karmaşa yok</string>
     <string name="onboard_1_body">Milyonlarca şarkı, albüm ve sanatçı — arayın, dinleyin ve çevrimdışı dinlemek için indirin, araya reklam girmeden.</string>
     <string name="onboard_4_title">Kendinize göre ayarlayın</string>
-    <string name="nav_bar_style">Gezinme çubuğu stili</string>
-    <string name="nav_style_pill">Hap (Material)</string>
-    <string name="nav_style_gradient">Degrade kapsül</string>
-    <string name="nav_style_underline">Alt çizgi</string>
-    <string name="nav_style_outlined">Çerçeveli kutu</string>
     <string name="show_home_greeting">Karşılama kartını göster</string>
     <string name="show_home_greeting_desc">Ana Sayfa\'da adınızı ve ana görseli içeren karşılama kartı</string>
     <string name="show_home_search_bar">Ana Sayfa\'da arama çubuğunu göster</string>

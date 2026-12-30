@@ -613,11 +613,6 @@
     <string name="onboard_1_title">所有音樂，毫無雜亂</string>
     <string name="onboard_1_body">數百萬首歌曲、專輯和藝人——搜尋、串流，還能下載離線收聽，沒有廣告干擾。</string>
     <string name="onboard_4_title">打造你的風格</string>
-    <string name="nav_bar_style">導覽列樣式</string>
-    <string name="nav_style_pill">膠囊按鈕（Material）</string>
-    <string name="nav_style_gradient">漸層膠囊</string>
-    <string name="nav_style_underline">底線</string>
-    <string name="nav_style_outlined">外框方塊</string>
     <string name="show_home_greeting">顯示問候卡片</string>
     <string name="show_home_greeting_desc">首頁上附有你的名字和主圖的歡迎卡片</string>
     <string name="show_home_search_bar">在首頁顯示搜尋列</string>

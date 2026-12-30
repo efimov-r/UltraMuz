@@ -664,11 +664,6 @@
     <string name="onboard_1_title">เพลงครบทุกแนว ไม่มีสิ่งรกตา</string>
     <string name="onboard_1_body">ค้นหาและสตรีมเพลง อัลบั้ม และศิลปินนับล้าน พร้อมเก็บไว้ฟังแบบออฟไลน์ ไม่มีโฆษณาของแอปเอง</string>
     <string name="onboard_4_title">ทำให้เป็นแบบของคุณ</string>
-    <string name="nav_bar_style">รูปแบบแถบนำทาง</string>
-    <string name="nav_style_pill">ทรงแคปซูล (Material)</string>
-    <string name="nav_style_gradient">แคปซูลไล่ระดับสี</string>
-    <string name="nav_style_underline">ขีดเส้นใต้</string>
-    <string name="nav_style_outlined">กรอบเส้นขอบ</string>
     <string name="show_home_greeting">แสดงการ์ดทักทาย</string>
     <string name="show_home_greeting_desc">การ์ดต้อนรับที่มีชื่อของคุณและภาพหลักบนหน้าแรก</string>
     <string name="show_home_search_bar">แสดงแถบค้นหาบนหน้าแรก</string>

@@ -659,11 +659,6 @@
     <string name="onboard_1_title">Цялата музика, без излишното</string>
     <string name="onboard_1_body">Търсете и слушайте милиони песни, албуми и изпълнители и ги запазвайте за слушане офлайн. Без собствени реклами.</string>
     <string name="onboard_4_title">Направете го свое</string>
-    <string name="nav_bar_style">Стил на навигационната лента</string>
-    <string name="nav_style_pill">Хапче (Material)</string>
-    <string name="nav_style_gradient">Капсула с градиент</string>
-    <string name="nav_style_underline">Подчертаване</string>
-    <string name="nav_style_outlined">Кутия с контур</string>
     <string name="show_home_greeting">Показвай картата с поздрав</string>
     <string name="show_home_greeting_desc">Приветствената карта с вашето име и основното изображение в Начало</string>
     <string name="show_home_search_bar">Показвай лентата за търсене в Начало</string>

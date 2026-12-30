@@ -667,11 +667,6 @@
     <string name="onboard_1_title">Visa muzika, jokios netvarkos</string>
     <string name="onboard_1_body">Ieškokite ir klausykitės milijonų dainų, albumų ir atlikėjų, išsaugokite juos klausymui neprisijungus. Jokių savų reklamų.</string>
     <string name="onboard_4_title">Pritaikykite sau</string>
-    <string name="nav_bar_style">Navigacijos juostos stilius</string>
-    <string name="nav_style_pill">Piliulė (Material)</string>
-    <string name="nav_style_gradient">Gradiento kapsulė</string>
-    <string name="nav_style_underline">Pabraukimas</string>
-    <string name="nav_style_outlined">Rėmelis</string>
     <string name="show_home_greeting">Rodyti pasveikinimo kortelę</string>
     <string name="show_home_greeting_desc">Pasveikinimo kortelė su jūsų vardu ir pagrindiniu paveikslėliu pradžios ekrane</string>
     <string name="show_home_search_bar">Rodyti paieškos juostą pradžios ekrane</string>

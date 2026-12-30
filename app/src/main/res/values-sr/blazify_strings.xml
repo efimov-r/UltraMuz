@@ -653,11 +653,6 @@
     <string name="onboard_1_title">Сва музика, без сувишног</string>
     <string name="onboard_1_body">Претражуј и слушај милионе песама, албума и извођача и чувај их за слушање ван мреже. Без сопствених реклама.</string>
     <string name="onboard_4_title">Прилагоди по своме</string>
-    <string name="nav_bar_style">Стил траке за навигацију</string>
-    <string name="nav_style_pill">Пилула (Material)</string>
-    <string name="nav_style_gradient">Градијентна капсула</string>
-    <string name="nav_style_underline">Подвлака</string>
-    <string name="nav_style_outlined">Уоквирено</string>
     <string name="show_home_greeting">Прикажи картицу поздрава</string>
     <string name="show_home_greeting_desc">Картица добродошлице са твојим именом и великом сликом на Почетној</string>
     <string name="show_home_search_bar">Прикажи траку за претрагу на Почетној</string>

@@ -670,11 +670,6 @@
     <string name="onboard_1_title">Toda a música, sem confusão</string>
     <string name="onboard_1_body">Pesquise e ouça milhões de músicas, álbuns e artistas, e guarde-os para ouvir offline. Sem anúncios próprios.</string>
     <string name="onboard_4_title">Torne-a sua</string>
-    <string name="nav_bar_style">Estilo da barra de navegação</string>
-    <string name="nav_style_pill">Pílula (Material)</string>
-    <string name="nav_style_gradient">Cápsula com gradiente</string>
-    <string name="nav_style_underline">Sublinhado</string>
-    <string name="nav_style_outlined">Caixa com contorno</string>
     <string name="show_home_greeting">Mostrar cartão de saudação</string>
     <string name="show_home_greeting_desc">O cartão de boas-vindas com o seu nome e a imagem de destaque no Início</string>
     <string name="show_home_search_bar">Mostrar barra de pesquisa no Início</string>

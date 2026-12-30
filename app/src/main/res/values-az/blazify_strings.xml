@@ -659,11 +659,6 @@
     <string name="onboard_1_title">Bütün musiqi, heç bir qarışıqlıq olmadan</string>
     <string name="onboard_1_body">Milyonlarla mahnı, albom və sənətçini axtarın, dinləyin və oflayn dinləmək üçün saxlayın. Özünün heç bir reklamı yoxdur.</string>
     <string name="onboard_4_title">Özünüzə uyğunlaşdırın</string>
-    <string name="nav_bar_style">Naviqasiya panelinin üslubu</string>
-    <string name="nav_style_pill">Həb (Material)</string>
-    <string name="nav_style_gradient">Qradiyent kapsul</string>
-    <string name="nav_style_underline">Alt xətt</string>
-    <string name="nav_style_outlined">Konturlu qutu</string>
     <string name="show_home_greeting">Salamlama kartını göstər</string>
     <string name="show_home_greeting_desc">Ana səhifədə adınız və əsas şəkil olan xoş gəldin kartı</string>
     <string name="show_home_search_bar">Ana səhifədə axtarış panelini göstər</string>

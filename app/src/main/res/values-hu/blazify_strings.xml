@@ -668,11 +668,6 @@
     <string name="onboard_1_title">Minden zene, zűrzavar nélkül</string>
     <string name="onboard_1_body">Keress és hallgass dalok, albumok és előadók millióit, és mentsd el őket offline hallgatáshoz. Saját reklámok nélkül.</string>
     <string name="onboard_4_title">Legyen a tiéd</string>
-    <string name="nav_bar_style">Navigációs sáv stílusa</string>
-    <string name="nav_style_pill">Pirula (Material)</string>
-    <string name="nav_style_gradient">Színátmenetes kapszula</string>
-    <string name="nav_style_underline">Aláhúzás</string>
-    <string name="nav_style_outlined">Körvonalas doboz</string>
     <string name="show_home_greeting">Üdvözlőkártya megjelenítése</string>
     <string name="show_home_greeting_desc">Az üdvözlőkártya a neveddel és a fő képpel a Kezdőlapon</string>
     <string name="show_home_search_bar">Keresősáv megjelenítése a Kezdőlapon</string>

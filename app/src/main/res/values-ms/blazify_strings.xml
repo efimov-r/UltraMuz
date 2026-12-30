@@ -658,11 +658,6 @@
     <string name="onboard_1_title">Semua muzik, tanpa kekusutan</string>
     <string name="onboard_1_body">Cari dan strim berjuta-juta lagu, album dan artis, dan simpan untuk didengar di luar talian. Tiada iklan sendiri.</string>
     <string name="onboard_4_title">Jadikan milik anda</string>
-    <string name="nav_bar_style">Gaya bar navigasi</string>
-    <string name="nav_style_pill">Pil (Material)</string>
-    <string name="nav_style_gradient">Kapsul kecerunan</string>
-    <string name="nav_style_underline">Garis bawah</string>
-    <string name="nav_style_outlined">Kotak bergaris</string>
     <string name="show_home_greeting">Tunjukkan kad ucapan</string>
     <string name="show_home_greeting_desc">Kad alu-aluan dengan nama anda dan imej utama di Utama</string>
     <string name="show_home_search_bar">Tunjukkan bar carian di Utama</string>

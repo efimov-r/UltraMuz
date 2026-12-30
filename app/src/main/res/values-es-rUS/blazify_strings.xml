@@ -619,11 +619,6 @@
     <string name="onboard_1_title">Toda la música, nada de estorbos</string>
     <string name="onboard_1_body">Millones de canciones, álbumes y artistas: búscalos, escúchalos y descárgalos para oírlos sin conexión, sin anuncios de por medio.</string>
     <string name="onboard_4_title">Hazlo tuyo</string>
-    <string name="nav_bar_style">Estilo de la barra de navegación</string>
-    <string name="nav_style_pill">Píldora (Material)</string>
-    <string name="nav_style_gradient">Cápsula degradada</string>
-    <string name="nav_style_underline">Subrayado</string>
-    <string name="nav_style_outlined">Recuadro con borde</string>
     <string name="show_home_greeting">Mostrar tarjeta de saludo</string>
     <string name="show_home_greeting_desc">La tarjeta de bienvenida con tu nombre y la imagen principal en Inicio</string>
     <string name="show_home_search_bar">Mostrar barra de búsqueda en Inicio</string>

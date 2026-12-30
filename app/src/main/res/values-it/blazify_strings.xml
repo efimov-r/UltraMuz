@@ -673,11 +673,6 @@
     <string name="onboard_1_title">Tutta la musica, senza confusione</string>
     <string name="onboard_1_body">Cerca e ascolta milioni di brani, album e artisti, e salvali per l\'ascolto offline. Nessuna pubblicità propria.</string>
     <string name="onboard_4_title">Rendila tua</string>
-    <string name="nav_bar_style">Stile della barra di navigazione</string>
-    <string name="nav_style_pill">Pillola (Material)</string>
-    <string name="nav_style_gradient">Capsula sfumata</string>
-    <string name="nav_style_underline">Sottolineato</string>
-    <string name="nav_style_outlined">Riquadro con bordo</string>
     <string name="show_home_greeting">Mostra la scheda di benvenuto</string>
     <string name="show_home_greeting_desc">La scheda di benvenuto con il tuo nome e l\'immagine principale nella Home</string>
     <string name="show_home_search_bar">Mostra la barra di ricerca nella Home</string>

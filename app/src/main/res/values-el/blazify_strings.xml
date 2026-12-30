@@ -668,11 +668,6 @@
     <string name="onboard_1_title">Όλη η μουσική, χωρίς περιττά</string>
     <string name="onboard_1_body">Αναζητήστε και ακούστε εκατομμύρια τραγούδια, άλμπουμ και καλλιτέχνες, και κρατήστε τα για ακρόαση εκτός σύνδεσης. Χωρίς δικές του διαφημίσεις.</string>
     <string name="onboard_4_title">Κάντε το δικό σας</string>
-    <string name="nav_bar_style">Στυλ γραμμής πλοήγησης</string>
-    <string name="nav_style_pill">Χάπι (Material)</string>
-    <string name="nav_style_gradient">Κάψουλα με διαβάθμιση</string>
-    <string name="nav_style_underline">Υπογράμμιση</string>
-    <string name="nav_style_outlined">Πλαίσιο με περίγραμμα</string>
     <string name="show_home_greeting">Εμφάνιση κάρτας χαιρετισμού</string>
     <string name="show_home_greeting_desc">Η κάρτα καλωσορίσματος με το όνομά σας και την κεντρική εικόνα στην Αρχική</string>
     <string name="show_home_search_bar">Εμφάνιση γραμμής αναζήτησης στην Αρχική</string>

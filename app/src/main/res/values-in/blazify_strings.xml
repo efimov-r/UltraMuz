@@ -613,11 +613,6 @@
     <string name="onboard_1_title">Semua musik, tanpa kerumitan</string>
     <string name="onboard_1_body">Jutaan lagu, album, dan artis — dicari, di-streaming, dan diunduh untuk didengar offline, tanpa iklan yang mengganggu.</string>
     <string name="onboard_4_title">Jadikan milik Anda</string>
-    <string name="nav_bar_style">Gaya bilah navigasi</string>
-    <string name="nav_style_pill">Pil (Material)</string>
-    <string name="nav_style_gradient">Kapsul gradien</string>
-    <string name="nav_style_underline">Garis bawah</string>
-    <string name="nav_style_outlined">Kotak bergaris tepi</string>
     <string name="show_home_greeting">Tampilkan kartu sapaan</string>
     <string name="show_home_greeting_desc">Kartu sambutan berisi nama Anda dan gambar utama di Beranda</string>
     <string name="show_home_search_bar">Tampilkan bilah pencarian di Beranda</string>

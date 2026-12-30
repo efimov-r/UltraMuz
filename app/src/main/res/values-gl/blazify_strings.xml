@@ -663,11 +663,6 @@
     <string name="onboard_1_title">Toda a música, sen nada que estorbe</string>
     <string name="onboard_1_body">Busca e escoita millóns de cancións, álbums e artistas, e gárdaos para escoitar sen conexión. Sen anuncios propios.</string>
     <string name="onboard_4_title">Faino teu</string>
-    <string name="nav_bar_style">Estilo da barra de navegación</string>
-    <string name="nav_style_pill">Píldora (Material)</string>
-    <string name="nav_style_gradient">Cápsula con degradado</string>
-    <string name="nav_style_underline">Subliñado</string>
-    <string name="nav_style_outlined">Caixa con contorno</string>
     <string name="show_home_greeting">Amosar a tarxeta de saúdo</string>
     <string name="show_home_greeting_desc">A tarxeta de benvida co teu nome e a imaxe principal en Inicio</string>
     <string name="show_home_search_bar">Amosar a barra de busca en Inicio</string>

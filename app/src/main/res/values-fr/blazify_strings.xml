@@ -619,11 +619,6 @@
     <string name="onboard_1_title">Toute la musique, sans encombrement</string>
     <string name="onboard_1_body">Des millions de titres, d\'albums et d\'artistes — à chercher, écouter et télécharger pour une écoute hors connexion, sans publicité.</string>
     <string name="onboard_4_title">À votre image</string>
-    <string name="nav_bar_style">Style de la barre de navigation</string>
-    <string name="nav_style_pill">Pilule (Material)</string>
-    <string name="nav_style_gradient">Capsule en dégradé</string>
-    <string name="nav_style_underline">Soulignement</string>
-    <string name="nav_style_outlined">Cadre à bordure</string>
     <string name="show_home_greeting">Afficher la carte de bienvenue</string>
     <string name="show_home_greeting_desc">La carte de bienvenue avec votre nom et l\'image principale sur la page d\'accueil</string>
     <string name="show_home_search_bar">Afficher la barre de recherche sur la page d\'accueil</string>

@@ -676,11 +676,6 @@
     <string name="onboard_1_title">Všechna hudba, žádný nepořádek</string>
     <string name="onboard_1_body">Hledejte a streamujte miliony skladeb, alb a interpretů a ukládejte si je k poslechu offline. Žádné vlastní reklamy.</string>
     <string name="onboard_4_title">Udělejte si ji po svém</string>
-    <string name="nav_bar_style">Styl navigační lišty</string>
-    <string name="nav_style_pill">Pilulka (Material)</string>
-    <string name="nav_style_gradient">Přechodová kapsle</string>
-    <string name="nav_style_underline">Podtržení</string>
-    <string name="nav_style_outlined">Obrysový rámeček</string>
     <string name="show_home_greeting">Zobrazit uvítací kartu</string>
     <string name="show_home_greeting_desc">Uvítací karta s vaším jménem a hlavním obrázkem na Domů</string>
     <string name="show_home_search_bar">Zobrazit vyhledávací lištu na Domů</string>

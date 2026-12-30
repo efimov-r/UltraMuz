@@ -659,11 +659,6 @@
     <string name="onboard_1_title">All musik, inget krångel</string>
     <string name="onboard_1_body">Sök och strömma miljontals låtar, album och artister, och spara dem för att lyssna offline. Ingen egen reklam.</string>
     <string name="onboard_4_title">Gör den till din</string>
-    <string name="nav_bar_style">Navigeringsfältets stil</string>
-    <string name="nav_style_pill">Piller (Material)</string>
-    <string name="nav_style_gradient">Kapsel med färgövergång</string>
-    <string name="nav_style_underline">Understrykning</string>
-    <string name="nav_style_outlined">Ram</string>
     <string name="show_home_greeting">Visa hälsningskortet</string>
     <string name="show_home_greeting_desc">Välkomstkortet med ditt namn och huvudbilden på Hem</string>
     <string name="show_home_search_bar">Visa sökfältet på Hem</string>

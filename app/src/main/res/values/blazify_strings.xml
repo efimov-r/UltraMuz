@@ -793,11 +793,6 @@
     <string name="onboard_1_title">All the music, none of the clutter</string>
     <string name="onboard_1_body">Search and stream millions of songs, albums and artists, and keep them for offline listening. No ads of its own.</string>
     <string name="onboard_4_title">Make it yours</string>
-    <string name="nav_bar_style">Navigation bar style</string>
-    <string name="nav_style_pill">Pill (Material)</string>
-    <string name="nav_style_gradient">Gradient capsule</string>
-    <string name="nav_style_underline">Underline</string>
-    <string name="nav_style_outlined">Outlined box</string>
     <string name="show_home_greeting">Show greeting card</string>
     <string name="show_home_greeting_desc">The welcome card with your name and the hero image on Home</string>
     <string name="show_home_search_bar">Show search bar on Home</string>

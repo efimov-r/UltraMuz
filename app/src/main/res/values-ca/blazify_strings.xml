@@ -665,11 +665,6 @@
     <string name="onboard_1_title">Tota la música, sense embolics</string>
     <string name="onboard_1_body">Cerca i escolta milions de cançons, àlbums i artistes, i desa\'ls per escoltar-los sense connexió. Sense anuncis propis.</string>
     <string name="onboard_4_title">Fes-la teva</string>
-    <string name="nav_bar_style">Estil de la barra de navegació</string>
-    <string name="nav_style_pill">Píndola (Material)</string>
-    <string name="nav_style_gradient">Càpsula amb degradat</string>
-    <string name="nav_style_underline">Subratllat</string>
-    <string name="nav_style_outlined">Caixa amb contorn</string>
     <string name="show_home_greeting">Mostra la targeta de salutació</string>
     <string name="show_home_greeting_desc">La targeta de benvinguda amb el teu nom i la imatge principal a l\'Inici</string>
     <string name="show_home_search_bar">Mostra la barra de cerca a l\'Inici</string>

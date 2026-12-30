@@ -659,11 +659,6 @@
     <string name="onboard_1_title">All musikken, uten rotet</string>
     <string name="onboard_1_body">Søk og strøm millioner av sanger, album og artister, og behold dem for lytting uten nett. Ingen egen reklame.</string>
     <string name="onboard_4_title">Gjør den til din egen</string>
-    <string name="nav_bar_style">Stil på navigasjonslinjen</string>
-    <string name="nav_style_pill">Pille (Material)</string>
-    <string name="nav_style_gradient">Gradientkapsel</string>
-    <string name="nav_style_underline">Understreking</string>
-    <string name="nav_style_outlined">Boks med omriss</string>
     <string name="show_home_greeting">Vis hilsenkort</string>
     <string name="show_home_greeting_desc">Velkomstkortet med navnet ditt og det store bildet på Hjem</string>
     <string name="show_home_search_bar">Vis søkefelt på Hjem</string>

@@ -920,4 +920,13 @@
         <item quantity="many">Скачиваются %1$d песен</item>
         <item quantity="other">Скачиваются %1$d песни</item>
     </plurals>
+    <string name="ignore_audio_focus">Игнорировать аудиофокус</string>
+    <string name="ignore_audio_focus_description">Не ставить музыку на паузу и не приглушать её во время голосовых звонков (например, в Snapchat или Discord) и при звуке других приложений</string>
+    <string name="wrapped_card_minutes">%1$s мин</string>
+    <string name="wrapped_card_top_artist">%1$s на первом месте</string>
+    <string name="wrapped_card_hide">Скрыть Wrapped в этом году</string>
+    <string name="wrapped_hide_confirm_title">Скрыть Wrapped в этом году?</string>
+    <string name="wrapped_hide_confirm_body">Карточка Wrapped исчезнет с Главной до следующего декабря. Вернуть её можно в разделе «Настройки › Контент › Показать карточку Wrapped».</string>
+    <string name="wrapped_hide_confirm_yes">Скрыть</string>
+    <string name="remove_from_playlist_failed">Не удалось удалить из плейлиста. Проверьте подключение и попробуйте снова</string>
 </resources>

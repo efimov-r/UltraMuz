@@ -664,8 +664,6 @@
     <string name="player_design_classic">经典</string>
     <string name="player_design_ring">圆环</string>
     <string name="player_design_full_art">全幅封面</string>
-    <string name="player_design_record">唱片</string>
-    <string name="player_design_cassette">磁带</string>
     <string name="mini_player_design">迷你播放器样式</string>
     <string name="mini_player_design_desc">选择迷你播放器的外观</string>
     <string name="mini_player_design_flat">扁平</string>
@@ -835,8 +833,8 @@
     <string name="whats_new_recognition_wave_desc">会显示正在聆听和搜索，找不到歌曲时还会给出提示。</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">下载</annotation>歌曲，离线播放</string>
     <string name="whats_new_core_downloads_desc">点按歌曲、专辑或播放列表上的箭头，没有网络也能播放。</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">六种播放器样式</annotation>任你选</string>
-    <string name="whats_new_core_player_designs_desc">经典、圆环、全幅封面、唱片、磁带和收音机，颜色随歌曲变化。</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">三种播放器样式</annotation>任你选</string>
+    <string name="whats_new_core_player_designs_desc">经典、圆环和全幅封面，颜色随歌曲变化。</string>
     <string name="whats_new_core_equalizer_title">带预设的<annotation type="accent">十段均衡器</annotation></string>
     <string name="whats_new_core_equalizer_desc">拖动每个频段、选择预设，或为你的耳机导入 AutoEQ 配置。</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">睡眠定时器</annotation>帮你停止音乐</string>
@@ -846,9 +844,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">你自己的音乐</annotation>与在线音乐一起播放</string>
     <string name="whats_new_core_local_music_desc">手机上的音乐文件共用同一个媒体库、待播列表和播放器。</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">外观与体验</annotation>重塑应用风格</string>
-    <string name="player_design_radio">收音机</string>
-    <string name="whats_new_radio_player_title"><annotation type="accent">复古收音机</annotation>为你播放歌曲</string>
-    <string name="whats_new_radio_player_desc">全新播放器样式：封面嵌在窗口里，调频指针随歌曲移动，一个旋钮用来播放和暂停，另一个用来调节音量。</string>
     <string name="whats_new_import_title">从<annotation type="accent">任何应用</annotation>导入播放列表</string>
     <string name="whats_new_import_desc">粘贴来自 Spotify、Apple Music、YouTube Music、JioSaavn、Deezer 或 Gaana 的链接。Blazify 会识别应用并找到每首歌。</string>
     <string name="together_paste">粘贴</string>

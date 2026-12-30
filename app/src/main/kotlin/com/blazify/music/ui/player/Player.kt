@@ -141,17 +141,10 @@ import coil3.toBitmap
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
 import com.blazify.music.constants.DarkModeKey
-import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.border
-import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.gestures.detectVerticalDragGestures
-import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.ui.draw.shadow
-import androidx.compose.ui.geometry.CornerRadius
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.unit.Dp
 import com.blazify.music.constants.PlayerDesignKey
 import com.blazify.music.constants.KeepScreenOn
@@ -874,37 +867,6 @@ fun BottomSheetPlayer(
             }
         }
 
-        // The Radio design's dial: the needle reads the position while drawing (no recomposition),
-        // dragging it previews the time like the seek bar's thumb, and letting go seeks there.
-        val radioProgress: () -> Float =
-            remember {
-                {
-                    val total = duration
-                    if (total > 0) ((sliderPosition ?: position).toFloat() / total).coerceIn(0f, 1f) else 0f
-                }
-            }
-        val radioCanSeek = !isLive
-        val radioScrub: (Float) -> Unit = { f ->
-            if (duration > 0) sliderPosition = (f * duration).toLong()
-        }
-        val radioSeek: (Float) -> Unit = { f ->
-            if (duration > 0) {
-                val to = (f * duration).toLong()
-                playerConnection.player.seekTo(to)
-                position = to
-            }
-            sliderPosition = null
-        }
-        // The Radio's left knob is its power switch: the same as the play button.
-        val radioPlayPause: () -> Unit = {
-            if (playbackState == STATE_ENDED) {
-                playerConnection.player.seekTo(0, 0)
-                playerConnection.player.playWhenReady = true
-            } else {
-                playerConnection.togglePlayPause()
-            }
-        }
-
         val controlsContent: @Composable ColumnScope.(MediaMetadata) -> Unit = { mediaMetadata ->
             val playPauseRoundness by animateDpAsState(
                 targetValue = if (isPlaying) 24.dp else 36.dp,
@@ -1104,17 +1066,11 @@ fun BottomSheetPlayer(
 
             Spacer(Modifier.height(24.dp))
 
-            // Sideways, the ring, the turntable and the tape sit in the other half of the
-            // screen and carry the progress themselves (the ring with the times as well), so
-            // the bar and the times here would say it twice.
-            val artCarriesProgress =
-                isLandscape &&
-                    playerDesign in setOf(PlayerDesign.RING, PlayerDesign.RECORD, PlayerDesign.CASSETTE)
+            // Sideways, the ring sits in the other half of the screen and carries the progress
+            // and the times itself, so the bar and the times here would say it twice.
+            val artCarriesProgress = isLandscape && playerDesign == PlayerDesign.RING
 
-            // The radio's dial is its seek bar, so the bar goes; the times stay, under the title.
-            val dialCarriesBar = playerDesign == PlayerDesign.RADIO
-
-            if (!artCarriesProgress && !dialCarriesBar) {
+            if (!artCarriesProgress) {
                 playerSeekBar(
                     Modifier.padding(horizontal = PlayerHorizontalPadding),
                     // Dynamic album-colour progress bar for every design; style stays from Settings.
@@ -1129,7 +1085,7 @@ fun BottomSheetPlayer(
 
             // The capsule style already carries "elapsed / total" in its thumb, so
             // the separate end labels would just repeat it.
-            if ((sliderStyle != SliderStyle.DEFAULT || dialCarriesBar) && !artCarriesProgress) {
+            if (sliderStyle != SliderStyle.DEFAULT && !artCarriesProgress) {
                 Spacer(Modifier.height(4.dp))
 
                 Row(
@@ -1295,10 +1251,6 @@ fun BottomSheetPlayer(
                     sleepTimerTimeLeft = sleepTimerTimeLeft,
                     textBackgroundColor = TextBackgroundColor,
                     onPosition = { position = it },
-                    radioProgress = radioProgress,
-                    onRadioScrub = if (radioCanSeek) radioScrub else null,
-                    onRadioSeek = if (radioCanSeek) radioSeek else null,
-                    onRadioPlayPause = radioPlayPause,
                     hasLyrics = hasLyrics,
                     onShowLyrics = { lyricsSong = mediaMetadata },
                     onSleepTimer = { showSleepTimerDialog = true },
@@ -1307,79 +1259,6 @@ fun BottomSheetPlayer(
             }
             else -> {
                 val bottomPadding = queueSheetState.collapsedBound
-                // Cassette's title, progress and transport.
-                val cassetteControls: @Composable () -> Unit = {
-                    // Title / artist on the left, with the like, theme and menu keys beside
-                    // them — the same arrangement as the other designs, in this one's style.
-                    val cassetteIsFavorite = currentSong?.song?.liked == true
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        modifier = Modifier.fillMaxWidth().padding(horizontal = PlayerHorizontalPadding),
-                    ) {
-                        Column(modifier = Modifier.weight(1f).padding(end = 8.dp)) {
-                            ScrollsFor(mediaMetadata?.title.orEmpty()) {
-                                                            Text(
-                                                                text = mediaMetadata?.title.orEmpty(),
-                                                                style = MaterialTheme.typography.titleLarge,
-                                                                fontWeight = FontWeight.Bold,
-                                                                maxLines = 1,
-                                                                color = TextBackgroundColor,
-                                                                modifier = Modifier.titleMarquee(),
-                                                            )
-                            }
-                            Text(
-                                text = mediaMetadata?.artists?.joinToString { it.name }.orEmpty(),
-                                style = MaterialTheme.typography.titleSmall,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
-                                color = TextBackgroundColor.copy(alpha = 0.7f),
-                            )
-                        }
-                        mediaMetadata?.let {
-                            CassetteTitleKeys(
-                                mediaMetadata = it,
-                                state = state,
-                                isFavorite = cassetteIsFavorite,
-                                isLive = isLive,
-                                onToggleLike = { playerConnection.toggleLike() },
-                            )
-                        }
-                    }
-
-                    Spacer(Modifier.height(12.dp))
-
-                    // Retro waveform progress card (times + seekable bars).
-                    RetroWaveformCard(
-                        position = sliderPosition ?: position,
-                        duration = duration,
-                        isLive = isLive,
-                        accent = MaterialTheme.colorScheme.primary,
-                        onSeek = { pos ->
-                            playerConnection.player.seekTo(pos)
-                            position = pos
-                        },
-                        modifier = Modifier.fillMaxWidth().padding(horizontal = PlayerHorizontalPadding),
-                    )
-
-                    // Chunky 3D retro transport.
-                    val cassetteShuffle by playerConnection.shuffleModeEnabled.collectAsStateWithLifecycle()
-                    Spacer(Modifier.height(CassetteSectionGap))
-                    RetroTransportRow(
-                        isPlaying = isPlaying,
-                        shuffleOn = cassetteShuffle,
-                        repeatMode = repeatMode,
-                        accent = MaterialTheme.colorScheme.primary,
-                        flatColor = TextBackgroundColor,
-                        onToggleShuffle = {
-                            playerConnection.player.shuffleModeEnabled = !playerConnection.player.shuffleModeEnabled
-                        },
-                        onPrevious = { playerConnection.seekToPrevious() },
-                        onTogglePlay = { playerConnection.togglePlayPause() },
-                        onNext = { playerConnection.seekToNext() },
-                        onToggleRepeat = { playerConnection.player.toggleRepeatMode() },
-                        modifier = Modifier.fillMaxWidth().padding(horizontal = PlayerHorizontalPadding),
-                    )
-                }
                 if (playerDesign == PlayerDesign.FULL_ART) {
                     FullArtPortrait(
                         mediaMetadata = mediaMetadata,
@@ -1442,209 +1321,6 @@ fun BottomSheetPlayer(
                             Modifier
                                 .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Horizontal)),
                     )
-                } else if (playerDesign == PlayerDesign.RECORD) {
-                    // RECORD: spinning vinyl + tonearm as the artwork; classic controls below.
-                    val recordQueueTitle by playerConnection.queueTitle.collectAsStateWithLifecycle()
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        modifier =
-                            Modifier
-                                .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Horizontal))
-                                .padding(bottom = bottomPadding)
-                                .animateContentSize(),
-                    ) {
-                        // "Now Playing" + source header, like the classic ThumbnailHeader.
-                        Column(
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            modifier =
-                                Modifier
-                                    .fillMaxWidth()
-                                    .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Top))
-                                    .padding(top = 8.dp, start = 48.dp, end = 48.dp),
-                        ) {
-                            Text(
-                                text = stringResource(R.string.now_playing),
-                                style = MaterialTheme.typography.titleMedium,
-                                color = TextBackgroundColor,
-                            )
-                            val recordPlayingFrom = recordQueueTitle ?: mediaMetadata?.album?.title
-                            if (!recordPlayingFrom.isNullOrBlank()) {
-                                Spacer(Modifier.height(4.dp))
-                                Text(
-                                    text = recordPlayingFrom,
-                                    style = MaterialTheme.typography.titleMedium,
-                                    color = TextBackgroundColor.copy(alpha = 0.8f),
-                                    maxLines = 1,
-                                    modifier = Modifier.titleMarquee(),
-                                )
-                            }
-                        }
-
-                        // Push the turntable a little lower.
-                        Spacer(Modifier.height(14.dp))
-
-                        Box(
-                            contentAlignment = Alignment.Center,
-                            modifier = Modifier.weight(1f).fillMaxWidth(),
-                        ) {
-                            VinylTurntable(
-                                thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                isPlaying = isPlaying,
-                                onTurn = { forward -> playerSeeker.seek(forward) },
-                                modifier = Modifier.fillMaxSize().padding(horizontal = PlayerHorizontalPadding),
-                                fallbackBrush = Brush.linearGradient(
-                                    listOf(MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.tertiary),
-                                ),
-                                progress =
-                                    if (duration > 0) {
-                                        ((sliderPosition ?: position).toFloat() / duration).coerceIn(0f, 1f)
-                                    } else {
-                                        0f
-                                    },
-                            )
-                            SeekMessage(playerSeeker)
-                        }
-
-                        mediaMetadata?.let {
-                            controlsContent(it)
-                        }
-
-                        Spacer(Modifier.height(30.dp))
-                    }
-                } else if (playerDesign == PlayerDesign.CASSETTE) {
-                    // CASSETTE: retro 3D tape as the artwork; classic controls below.
-                    val cassetteQueueTitle by playerConnection.queueTitle.collectAsStateWithLifecycle()
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        modifier =
-                            Modifier
-                                .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Horizontal))
-                                .padding(bottom = bottomPadding)
-                                .animateContentSize(),
-                    ) {
-                        // "Now Playing" + source header, like the classic ThumbnailHeader.
-                        Column(
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            modifier =
-                                Modifier
-                                    .fillMaxWidth()
-                                    .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Top))
-                                    .padding(top = 8.dp, start = 72.dp, end = 72.dp),
-                        ) {
-                            Text(
-                                text = stringResource(R.string.now_playing),
-                                style = MaterialTheme.typography.titleMedium,
-                                color = TextBackgroundColor,
-                            )
-                            val cassettePlayingFrom = cassetteQueueTitle ?: mediaMetadata?.album?.title
-                            if (!cassettePlayingFrom.isNullOrBlank()) {
-                                Spacer(Modifier.height(4.dp))
-                                Text(
-                                    text = cassettePlayingFrom,
-                                    style = MaterialTheme.typography.titleMedium,
-                                    color = TextBackgroundColor.copy(alpha = 0.8f),
-                                    maxLines = 1,
-                                    modifier = Modifier.titleMarquee(),
-                                )
-                            }
-                        }
-
-                        Box(
-                            contentAlignment = Alignment.Center,
-                            modifier = Modifier
-                                .weight(1f)
-                                .fillMaxWidth()
-                                .doubleTapToSeek(playerSeeker),
-                        ) {
-                            CassetteTape(
-                                isPlaying = isPlaying,
-                                progress =
-                                    if (duration > 0) {
-                                        ((sliderPosition ?: position).toFloat() / duration).coerceIn(0f, 1f)
-                                    } else {
-                                        0f
-                                    },
-                                modifier = Modifier.fillMaxWidth().padding(horizontal = PlayerHorizontalPadding),
-                                accent = MaterialTheme.colorScheme.primary,
-                                thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                label = mediaMetadata?.title,
-                            )
-                            SeekMessage(playerSeeker)
-                        }
-
-                        cassetteControls()
-
-                        // The retro bottom row is drawn further down, over the strip the hidden
-                        // queue peek keeps free; this leaves the same gap under the transport
-                        // as above it.
-                        Spacer(Modifier.height(CassetteSpacerUnderTransport))
-                    }
-                } else if (playerDesign == PlayerDesign.RADIO) {
-                    // RADIO: a tabletop radio as the artwork, its dial the seek bar; classic controls below.
-                    val radioQueueTitle by playerConnection.queueTitle.collectAsStateWithLifecycle()
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        modifier =
-                            Modifier
-                                .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Horizontal))
-                                .padding(bottom = bottomPadding)
-                                .animateContentSize(),
-                    ) {
-                        // "Now Playing" + source header, like the classic ThumbnailHeader.
-                        Column(
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            modifier =
-                                Modifier
-                                    .fillMaxWidth()
-                                    .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Top))
-                                    .padding(top = 8.dp, start = 48.dp, end = 48.dp),
-                        ) {
-                            Text(
-                                text = stringResource(R.string.now_playing),
-                                style = MaterialTheme.typography.titleMedium,
-                                color = TextBackgroundColor,
-                            )
-                            val radioPlayingFrom = radioQueueTitle ?: mediaMetadata?.album?.title
-                            if (!radioPlayingFrom.isNullOrBlank()) {
-                                Spacer(Modifier.height(4.dp))
-                                Text(
-                                    text = radioPlayingFrom,
-                                    style = MaterialTheme.typography.titleMedium,
-                                    color = TextBackgroundColor.copy(alpha = 0.8f),
-                                    maxLines = 1,
-                                    modifier = Modifier.titleMarquee(),
-                                )
-                            }
-                        }
-
-                        Spacer(Modifier.height(14.dp))
-
-                        Box(
-                            contentAlignment = Alignment.Center,
-                            modifier = Modifier
-                                .weight(1f)
-                                .fillMaxWidth()
-                                .doubleTapToSeek(playerSeeker),
-                        ) {
-                            RadioDial(
-                                isPlaying = isPlaying,
-                                progress = radioProgress,
-                                modifier = Modifier.padding(horizontal = PlayerHorizontalPadding, vertical = 8.dp),
-                                seed = MaterialTheme.colorScheme.primary,
-                                thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                onScrub = if (radioCanSeek) radioScrub else null,
-                                onSeek = if (radioCanSeek) radioSeek else null,
-                                onPlayPause = radioPlayPause,
-                            )
-                            SeekMessage(playerSeeker)
-                        }
-
-                        mediaMetadata?.let {
-                            controlsContent(it)
-                        }
-
-                        Spacer(Modifier.height(30.dp))
-                    }
                 } else {
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
@@ -1693,9 +1369,8 @@ fun BottomSheetPlayer(
             pureBlack = pureBlack,
             hasLyrics = hasLyrics,
             onShowLyrics = { lyricsSong = mediaMetadata },
-            // Hide the collapsed queue peek on RING (its lyrics card owns the bottom) and on
-            // CASSETTE (its retro bottom row replaces it).
-            showCollapsedContent = !isLandscape && playerDesign != PlayerDesign.RING && playerDesign != PlayerDesign.CASSETTE,
+            // Hide the collapsed queue peek on RING (its lyrics card owns the bottom).
+            showCollapsedContent = !isLandscape && playerDesign != PlayerDesign.RING,
         )
 
         // RING design: bottom overlay, drawn over the queue peek: the synced lines, fading in from
@@ -1779,38 +1454,6 @@ fun BottomSheetPlayer(
                 }
             }
         }
-
-        // CASSETTE design: the retro bottom row sits low, in the strip at the bottom that the
-        // hidden queue peek still takes up (78dp above the navigation bar). The queue sheet
-        // keeps handling taps and drags there, so the row is drawn over it, the same way as
-        // RING's overlay, and fades out as the queue is dragged open.
-        if (playerDesign == PlayerDesign.CASSETTE && !isLandscape &&
-            queueSheetState.progress < 0.999f
-        ) {
-            mediaMetadata?.let { meta ->
-                RetroBottomRow(
-                    sleepTimerEnabled = sleepTimerEnabled,
-                    sleepTimerTimeLeft = sleepTimerTimeLeft,
-                    accent = MaterialTheme.colorScheme.primary,
-                    hasLyrics = hasLyrics,
-                    onLyrics = { lyricsSong = meta },
-                    onQueue = { queueSheetState.expandSoft() },
-                    onSleep = { showSleepTimerDialog = true },
-                    modifier =
-                        Modifier
-                            .align(Alignment.BottomCenter)
-                            .fillMaxWidth()
-                            .alpha((1f - queueSheetState.progress).coerceIn(0f, 1f))
-                            .windowInsetsPadding(
-                                WindowInsets.systemBars.only(WindowInsetsSides.Bottom + WindowInsetsSides.Horizontal),
-                            ).padding(
-                                start = PlayerHorizontalPadding,
-                                end = PlayerHorizontalPadding,
-                                bottom = CassetteRowBottomMargin,
-                            ),
-                )
-            }
-        }
     }
 }
 
@@ -1846,10 +1489,6 @@ private fun BoxScope.LandscapePlayer(
     sleepTimerTimeLeft: Long,
     textBackgroundColor: Color,
     onPosition: (Long) -> Unit,
-    radioProgress: () -> Float,
-    onRadioScrub: ((Float) -> Unit)?,
-    onRadioSeek: ((Float) -> Unit)?,
-    onRadioPlayPause: () -> Unit,
     hasLyrics: Boolean,
     onShowLyrics: () -> Unit,
     onSleepTimer: () -> Unit,
@@ -1894,8 +1533,8 @@ private fun BoxScope.LandscapePlayer(
                     val currentSliderPosition by rememberUpdatedState(sliderPosition)
                     val sliderPositionProvider = remember { { currentSliderPosition } }
                     val isExpandedProvider = remember(state) { { state.isExpanded } }
-                    // Each design keeps its own artwork sideways: the ring, the
-                    // turntable, the tape — not everything falling back to a square.
+                    // Each design keeps its own artwork sideways, the ring too, instead of
+                    // everything falling back to a square.
                     val landscapeProgress =
                         if (duration > 0) {
                             ((sliderPosition ?: position).toFloat() / duration).coerceIn(0f, 1f)
@@ -1958,66 +1597,6 @@ private fun BoxScope.LandscapePlayer(
                                 SeekMessage(playerSeeker)
                             }
 
-                        PlayerDesign.RECORD ->
-                            Box(
-                                contentAlignment = Alignment.Center,
-                                modifier = Modifier.fillMaxSize().padding(12.dp),
-                            ) {
-                                VinylTurntable(
-                                    thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                    isPlaying = isPlaying,
-                                    onTurn = { forward -> playerSeeker.seek(forward) },
-                                    modifier = Modifier.fillMaxHeight().aspectRatio(1f),
-                                    fallbackBrush = Brush.linearGradient(
-                                        listOf(
-                                            MaterialTheme.colorScheme.primary,
-                                            MaterialTheme.colorScheme.tertiary,
-                                        ),
-                                    ),
-                                    progress = landscapeProgress,
-                                )
-                                SeekMessage(playerSeeker)
-                            }
-
-                        PlayerDesign.CASSETTE ->
-                            Box(
-                                contentAlignment = Alignment.Center,
-                                modifier = Modifier
-                                    .fillMaxSize()
-                                    .padding(horizontal = 16.dp)
-                                    .doubleTapToSeek(playerSeeker),
-                            ) {
-                                CassetteTape(
-                                    isPlaying = isPlaying,
-                                    progress = landscapeProgress,
-                                    modifier = Modifier.fillMaxWidth(),
-                                    accent = MaterialTheme.colorScheme.primary,
-                                    thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                    label = mediaMetadata?.title,
-                                )
-                                SeekMessage(playerSeeker)
-                            }
-
-                        PlayerDesign.RADIO ->
-                            Box(
-                                contentAlignment = Alignment.Center,
-                                modifier = Modifier
-                                    .fillMaxSize()
-                                    .padding(16.dp)
-                                    .doubleTapToSeek(playerSeeker),
-                            ) {
-                                RadioDial(
-                                    isPlaying = isPlaying,
-                                    progress = radioProgress,
-                                    seed = MaterialTheme.colorScheme.primary,
-                                    thumbnailUrl = mediaMetadata?.thumbnailUrl,
-                                    onScrub = onRadioScrub,
-                                    onSeek = onRadioSeek,
-                                    onPlayPause = onRadioPlayPause,
-                                )
-                                SeekMessage(playerSeeker)
-                            }
-
                         // Full art covers the whole screen behind this Row, so its
                         // half is left to the artwork itself.
                         PlayerDesign.FULL_ART -> Box(Modifier.fillMaxSize())
@@ -2049,57 +1628,44 @@ private fun BoxScope.LandscapePlayer(
                     // Queue · Sleep timer · Lyrics, under this half's controls rather
                     // than across the whole screen, where they covered the artwork.
                     Spacer(Modifier.height(10.dp))
-                    if (playerDesign == PlayerDesign.CASSETTE) {
-                        RetroBottomRow(
-                            sleepTimerEnabled = sleepTimerEnabled,
-                            sleepTimerTimeLeft = sleepTimerTimeLeft,
-                            accent = MaterialTheme.colorScheme.primary,
-                            hasLyrics = hasLyrics,
-                            onLyrics = { onShowLyrics() },
-                            onQueue = { queueSheetState.expandSoft() },
-                            onSleep = { onSleepTimer() },
-                            modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp),
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp),
+                    ) {
+                        PlayerBottomButton(
+                            icon = R.drawable.queue_music,
+                            label = stringResource(R.string.queue),
+                            active = false,
+                            tint = textBackgroundColor,
+                            activeTint = BlazeThemeColor,
+                            modifier = Modifier.weight(1f),
+                            onClick = { queueSheetState.expandSoft() },
                         )
-                    } else {
-                        Row(
-                            horizontalArrangement = Arrangement.spacedBy(4.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp),
-                        ) {
-                            PlayerBottomButton(
-                                icon = R.drawable.queue_music,
-                                label = stringResource(R.string.queue),
-                                active = false,
-                                tint = textBackgroundColor,
-                                activeTint = BlazeThemeColor,
-                                modifier = Modifier.weight(1f),
-                                onClick = { queueSheetState.expandSoft() },
-                            )
-                            PlayerBottomButton(
-                                icon = R.drawable.bedtime,
-                                label =
-                                    if (sleepTimerEnabled) {
-                                        makeTimeString(sleepTimerTimeLeft)
-                                    } else {
-                                        stringResource(R.string.sleep_timer)
-                                    },
-                                active = sleepTimerEnabled,
-                                tint = textBackgroundColor,
-                                activeTint = BlazeThemeColor,
-                                modifier = Modifier.weight(1f),
-                                onClick = { onSleepTimer() },
-                            )
-                            PlayerBottomButton(
-                                icon = R.drawable.lyrics,
-                                label = stringResource(R.string.lyrics),
-                                active = false,
-                                tint = textBackgroundColor,
-                                activeTint = BlazeThemeColor,
-                                modifier = Modifier.weight(1f),
-                                enabled = hasLyrics,
-                                onClick = { onShowLyrics() },
-                            )
-                        }
+                        PlayerBottomButton(
+                            icon = R.drawable.bedtime,
+                            label =
+                                if (sleepTimerEnabled) {
+                                    makeTimeString(sleepTimerTimeLeft)
+                                } else {
+                                    stringResource(R.string.sleep_timer)
+                                },
+                            active = sleepTimerEnabled,
+                            tint = textBackgroundColor,
+                            activeTint = BlazeThemeColor,
+                            modifier = Modifier.weight(1f),
+                            onClick = { onSleepTimer() },
+                        )
+                        PlayerBottomButton(
+                            icon = R.drawable.lyrics,
+                            label = stringResource(R.string.lyrics),
+                            active = false,
+                            tint = textBackgroundColor,
+                            activeTint = BlazeThemeColor,
+                            modifier = Modifier.weight(1f),
+                            enabled = hasLyrics,
+                            onClick = { onShowLyrics() },
+                        )
                     }
 
                     Spacer(Modifier.weight(1f))
@@ -2596,307 +2162,6 @@ private fun FullArtBackground(
                             Brush.verticalGradient(colorStops = stops)
                         },
                     ),
-        )
-    }
-}
-
-/* ---------- CASSETTE retro controls (chunky 3D keys, cream + ink, dynamic accent) ---------- */
-
-private val RetroCream = Color(0xFFF2E7D0)
-private val RetroInk = Color(0xFF3A2F24)
-private val RetroShellTop = Color(0xFF4A3D31)
-private val RetroShellBottom = Color(0xFF262019)
-private val RetroShellEdge = Color(0xFF6B5B49)
-// The cassette card is cream, so the broadcast mark goes darker to stay readable on it.
-private val RetroLiveRed = Color(0xFFC62828)
-
-/** Space between the waveform card, the transport row and the bottom row. */
-private val CassetteSectionGap = 30.dp
-
-/** How far the bottom row sits above the navigation bar. */
-private val CassetteRowBottomMargin = 28.dp
-
-private val CassetteRowHeight = 62.dp
-
-/**
- * The player column already stops [QueuePeekHeight] + 1dp above the navigation bar (the queue
- * sheet's collapsed height), and the bottom row is drawn inside or above that strip. This is the
- * spacer under the transport row that leaves exactly [CassetteSectionGap] above the bottom row.
- */
-private val CassetteSpacerUnderTransport =
-    CassetteSectionGap - (QueuePeekHeight + 1.dp - CassetteRowHeight - CassetteRowBottomMargin)
-
-/** Retro waveform progress card: times on top, seekable bars. */
-@Composable
-private fun RetroWaveformCard(
-    position: Long,
-    duration: Long,
-    isLive: Boolean,
-    accent: Color,
-    onSeek: (Long) -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    Row(
-        verticalAlignment = Alignment.CenterVertically,
-        modifier = modifier
-            .shadow(8.dp, RoundedCornerShape(20.dp))
-            .clip(RoundedCornerShape(20.dp))
-            .background(RetroCream)
-            .padding(horizontal = 14.dp, vertical = 10.dp),
-    ) {
-        Column(Modifier.weight(1f)) {
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                if (isLive) {
-                    LiveBadge(color = RetroLiveRed)
-                } else {
-                    Text(makeTimeString(position), style = MaterialTheme.typography.labelSmall, color = RetroInk)
-                    Text(
-                        text = if (duration != C.TIME_UNSET && duration > 0) makeTimeString(duration) else "",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = RetroInk,
-                    )
-                }
-            }
-            Spacer(Modifier.height(4.dp))
-            val frac = if (duration > 0) (position.toFloat() / duration).coerceIn(0f, 1f) else 0f
-            Canvas(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(40.dp)
-                    .pointerInput(duration) {
-                        detectTapGestures { off ->
-                            if (duration > 0) {
-                                onSeek((off.x / size.width * duration).toLong().coerceIn(0L, duration))
-                            }
-                        }
-                    }
-                    .pointerInput(duration) {
-                        detectHorizontalDragGestures { change, _ ->
-                            if (duration > 0) {
-                                onSeek((change.position.x / size.width * duration).toLong().coerceIn(0L, duration))
-                            }
-                        }
-                    },
-            ) {
-                val n = 36
-                val gap = size.width / n
-                val barW = gap * 0.55f
-                for (i in 0 until n) {
-                    // Deterministic pseudo-random bar heights (retro EQ look).
-                    val wave = kotlin.math.abs(kotlin.math.sin(i * 1.7) * 0.5 + kotlin.math.sin(i * 0.53 + 1.3) * 0.5)
-                    val barH = size.height * (0.30f + 0.65f * wave.toFloat()).coerceIn(0.15f, 1f)
-                    val x = gap * i + (gap - barW) / 2f
-                    drawRoundRect(
-                        color = if ((i + 0.5f) / n <= frac) accent else RetroInk.copy(alpha = 0.25f),
-                        topLeft = Offset(x, (size.height - barH) / 2f),
-                        size = Size(barW, barH),
-                        cornerRadius = CornerRadius(barW / 2f, barW / 2f),
-                    )
-                }
-            }
-        }
-    }
-}
-
-/** A small raised retro key holding one icon, for the Cassette title row and top bar. */
-@Composable
-private fun RetroIconKey(
-    iconRes: Int,
-    tint: Color = RetroInk,
-    enabled: Boolean = true,
-    modifier: Modifier = Modifier,
-    onClick: () -> Unit,
-) {
-    Box(
-        contentAlignment = Alignment.Center,
-        modifier = modifier
-            .size(width = 44.dp, height = 40.dp)
-            .shadow(6.dp, RoundedCornerShape(12.dp))
-            .clip(RoundedCornerShape(12.dp))
-            .background(RetroCream)
-            .border(1.dp, Color.White.copy(alpha = 0.25f), RoundedCornerShape(12.dp))
-            .clickable(enabled = enabled, onClick = onClick),
-    ) {
-        Icon(painterResource(iconRes), contentDescription = null, tint = tint, modifier = Modifier.size(22.dp))
-    }
-}
-
-/** Like, theme and song menu as retro keys, beside the Cassette title. */
-@Composable
-private fun CassetteTitleKeys(
-    mediaMetadata: MediaMetadata,
-    state: BottomSheetState,
-    isFavorite: Boolean,
-    isLive: Boolean,
-    onToggleLike: () -> Unit,
-) {
-    val navController = LocalNavController.current
-    val menuState = LocalMenuState.current
-    val bottomSheetPageState = LocalBottomSheetPageState.current
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-        RetroIconKey(
-            iconRes = if (isFavorite) R.drawable.favorite else R.drawable.favorite_border,
-            // A broadcast is not a song to keep, so the heart is there but out of reach.
-            tint =
-                when {
-                    isLive -> RetroInk.copy(alpha = 0.3f)
-                    isFavorite -> MaterialTheme.colorScheme.error
-                    else -> RetroInk
-                },
-            enabled = !isLive,
-            onClick = onToggleLike,
-        )
-        RetroIconKey(iconRes = R.drawable.palette) {
-            openPlayerDesignGallery(navController, state)
-        }
-        RetroIconKey(iconRes = R.drawable.more_horiz) {
-            menuState.show {
-                PlayerMenu(
-                    mediaMetadata = mediaMetadata,
-                    playerBottomSheetState = state,
-                    onShowDetailsDialog = {
-                        mediaMetadata.id.let {
-                            bottomSheetPageState.show {
-                                ShowMediaInfo(it)
-                            }
-                        }
-                    },
-                    onDismiss = menuState::dismiss,
-                )
-            }
-        }
-    }
-}
-
-/** Raised 3D retro key (cream or accent pill with drop shadow). */
-@Composable
-private fun RetroKey(
-    width: Dp,
-    height: Dp,
-    bg: Color,
-    onClick: () -> Unit,
-    content: @Composable () -> Unit,
-) {
-    Box(
-        contentAlignment = Alignment.Center,
-        modifier = Modifier
-            .size(width = width, height = height)
-            .shadow(8.dp, RoundedCornerShape(16.dp))
-            .clip(RoundedCornerShape(16.dp))
-            .background(bg)
-            .border(1.dp, Color.White.copy(alpha = 0.25f), RoundedCornerShape(16.dp))
-            .clickable(onClick = onClick),
-    ) { content() }
-}
-
-@Composable
-private fun RetroTransportRow(
-    isPlaying: Boolean,
-    shuffleOn: Boolean,
-    repeatMode: Int,
-    accent: Color,
-    flatColor: Color,
-    onToggleShuffle: () -> Unit,
-    onPrevious: () -> Unit,
-    onTogglePlay: () -> Unit,
-    onNext: () -> Unit,
-    onToggleRepeat: () -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    Row(
-        horizontalArrangement = Arrangement.Center,
-        verticalAlignment = Alignment.CenterVertically,
-        modifier = modifier,
-    ) {
-        RingIconButton(
-            res = R.drawable.shuffle,
-            tint = if (shuffleOn) accent else flatColor,
-            size = 22,
-            onClick = onToggleShuffle,
-        )
-        Spacer(Modifier.width(8.dp))
-        RetroKey(width = 62.dp, height = 50.dp, bg = RetroCream, onClick = onPrevious) {
-            Icon(painterResource(R.drawable.skip_previous), null, tint = RetroInk, modifier = Modifier.size(26.dp))
-        }
-        Spacer(Modifier.width(12.dp))
-        RetroKey(width = 76.dp, height = 56.dp, bg = accent, onClick = onTogglePlay) {
-            Icon(
-                painter = painterResource(if (isPlaying) R.drawable.pause else R.drawable.play),
-                contentDescription = null,
-                tint = Color.White,
-                modifier = Modifier.size(30.dp),
-            )
-        }
-        Spacer(Modifier.width(12.dp))
-        RetroKey(width = 62.dp, height = 50.dp, bg = RetroCream, onClick = onNext) {
-            Icon(painterResource(R.drawable.skip_next), null, tint = RetroInk, modifier = Modifier.size(26.dp))
-        }
-        Spacer(Modifier.width(8.dp))
-        RingIconButton(
-            res = if (repeatMode == Player.REPEAT_MODE_ONE) R.drawable.repeat_one else R.drawable.repeat,
-            tint = if (repeatMode != Player.REPEAT_MODE_OFF) accent else flatColor,
-            size = 22,
-            onClick = onToggleRepeat,
-        )
-    }
-}
-
-/**
- * Retro segmented bottom row: queue · sleep timer · lyrics.
- *
- * The same three controls, in the same order, as the bottom row of every other design, drawn
- * as a cream strip matching this design's other keys.
- */
-@Composable
-private fun RetroBottomRow(
-    sleepTimerEnabled: Boolean,
-    sleepTimerTimeLeft: Long,
-    accent: Color,
-    hasLyrics: Boolean,
-    onLyrics: () -> Unit,
-    onQueue: () -> Unit,
-    onSleep: () -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    Row(
-        modifier = modifier
-            .shadow(8.dp, RoundedCornerShape(18.dp))
-            .clip(RoundedCornerShape(18.dp))
-            // Dark brown like the cassette shell, so the strip reads as part of the tape deck.
-            .background(Brush.verticalGradient(listOf(RetroShellTop, RetroShellBottom)))
-            .border(1.dp, RetroShellEdge, RoundedCornerShape(18.dp)),
-    ) {
-        val key = Modifier
-            .weight(1f)
-            .height(CassetteRowHeight)
-            .padding(top = 6.dp)
-        PlayerBottomButton(
-            icon = R.drawable.queue_music,
-            label = stringResource(R.string.queue),
-            active = false,
-            tint = RetroCream,
-            activeTint = accent,
-            modifier = key,
-            onClick = onQueue,
-        )
-        PlayerBottomButton(
-            icon = R.drawable.bedtime,
-            label = if (sleepTimerEnabled) makeTimeString(sleepTimerTimeLeft) else stringResource(R.string.sleep_timer),
-            active = sleepTimerEnabled,
-            tint = RetroCream,
-            activeTint = accent,
-            modifier = key,
-            onClick = onSleep,
-        )
-        PlayerBottomButton(
-            icon = R.drawable.lyrics,
-            label = stringResource(R.string.lyrics),
-            active = false,
-            tint = RetroCream,
-            activeTint = accent,
-            modifier = key,
-            enabled = hasLyrics,
-            onClick = onLyrics,
         )
     }
 }

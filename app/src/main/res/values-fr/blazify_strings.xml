@@ -670,8 +670,6 @@
     <string name="player_design_classic">Classique</string>
     <string name="player_design_ring">Anneau</string>
     <string name="player_design_full_art">Pochette pleine</string>
-    <string name="player_design_record">Vinyle</string>
-    <string name="player_design_cassette">Cassette</string>
     <string name="mini_player_design">Style du mini-lecteur</string>
     <string name="mini_player_design_desc">Choisir l\'apparence du mini-lecteur</string>
     <string name="mini_player_design_flat">Plat</string>
@@ -835,8 +833,8 @@
     <string name="whats_new_recognition_wave_desc">Elle indique quand elle écoute et cherche, avec des conseils quand un titre n\'est pas trouvé.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Téléchargez</annotation> des titres pour les écouter hors ligne</string>
     <string name="whats_new_core_downloads_desc">Touchez la flèche d\'un titre, d\'un album ou d\'une playlist, et il se lit sans connexion.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Six designs de lecteur</annotation> au choix</string>
-    <string name="whats_new_core_player_designs_desc">Classique, Anneau, Pochette pleine, Vinyle, Cassette et Radio, aux couleurs du titre.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Trois designs de lecteur</annotation> au choix</string>
+    <string name="whats_new_core_player_designs_desc">Classique, Anneau et Pochette pleine, aux couleurs du titre.</string>
     <string name="whats_new_core_equalizer_title">Un <annotation type="accent">égaliseur à 10 bandes</annotation> avec des préréglages</string>
     <string name="whats_new_core_equalizer_desc">Faites glisser chaque bande, choisissez un préréglage ou importez un profil AutoEQ pour votre casque.</string>
     <string name="whats_new_core_sleep_timer_title">La <annotation type="accent">minuterie de sommeil</annotation> arrête la musique pour vous</string>
@@ -846,9 +844,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Votre propre musique</annotation> à côté du streaming</string>
     <string name="whats_new_core_local_music_desc">Les fichiers musicaux de votre téléphone partagent la même bibliothèque, file d\'attente et lecteur.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Apparence</annotation> relooke l\'application</string>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title">Une <annotation type="accent">radio vintage</annotation> joue vos titres</string>
-    <string name="whats_new_radio_player_desc">Un nouveau design de lecteur : la pochette dans sa fenêtre, une aiguille de cadran qui suit le titre, un bouton pour lire et mettre en pause et un autre pour le volume.</string>
     <string name="together_paste">Coller</string>
     <string name="wrapped_msg_1_tease">J\'espère vraiment que vous ne serez pas déçu...</string>
     <string name="wrapped_msg_1_reveal">Ça fait **%d minutes**. Juste l\'échauffement ?</string>

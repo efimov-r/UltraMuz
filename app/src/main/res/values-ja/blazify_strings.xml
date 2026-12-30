@@ -664,8 +664,6 @@
     <string name="player_design_classic">クラシック</string>
     <string name="player_design_ring">リング</string>
     <string name="player_design_full_art">フルアート</string>
-    <string name="player_design_record">レコード</string>
-    <string name="player_design_cassette">カセット</string>
     <string name="mini_player_design">ミニプレーヤーのデザイン</string>
     <string name="mini_player_design_desc">ミニプレーヤーの見た目を選択</string>
     <string name="mini_player_design_flat">フラット</string>
@@ -835,8 +833,8 @@
     <string name="whats_new_recognition_wave_desc">聞き取り中や検索中がひと目でわかり、曲が見つからないときはヒントが出ます。</string>
     <string name="whats_new_core_downloads_title">曲を<annotation type="accent">ダウンロード</annotation>してオフラインで再生</string>
     <string name="whats_new_core_downloads_desc">曲、アルバム、プレイリストの矢印をタップすれば、接続なしで再生できます。</string>
-    <string name="whats_new_core_player_designs_title">選べる<annotation type="accent">6 つのプレーヤーデザイン</annotation></string>
-    <string name="whats_new_core_player_designs_desc">クラシック、リング、フルアート、レコード、カセット、ラジオ。曲に合わせて色が変わります。</string>
+    <string name="whats_new_core_player_designs_title">選べる<annotation type="accent">3 つのプレーヤーデザイン</annotation></string>
+    <string name="whats_new_core_player_designs_desc">クラシック、リング、フルアート。曲に合わせて色が変わります。</string>
     <string name="whats_new_core_equalizer_title">プリセット付き<annotation type="accent">10 バンドイコライザー</annotation></string>
     <string name="whats_new_core_equalizer_desc">各バンドをドラッグしたり、プリセットを選んだり、ヘッドホン用の AutoEQ プロファイルを読み込んだりできます。</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">スリープタイマー</annotation>で音楽を自動で停止</string>
@@ -846,9 +844,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">手持ちの音楽</annotation>もストリーミングと一緒に再生</string>
     <string name="whats_new_core_local_music_desc">スマホ内の音楽ファイルも、同じライブラリ、再生キュー、プレーヤーで使えます。</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">デザイン</annotation>でアプリの見た目を変更</string>
-    <string name="player_design_radio">ラジオ</string>
-    <string name="whats_new_radio_player_title"><annotation type="accent">レトロなラジオ</annotation>で曲を再生</string>
-    <string name="whats_new_radio_player_desc">新しいプレーヤーデザイン。窓の中にカバーが映り、ダイヤルの針が曲に合わせて動きます。ノブの一つで再生と一時停止、もう一つで音量を操作できます。</string>
     <string name="whats_new_import_title"><annotation type="accent">どのアプリ</annotation>からでもプレイリストを取り込み</string>
     <string name="whats_new_import_desc">Spotify、Apple Music、YouTube Music、JioSaavn、Deezer、Gaana のリンクを貼り付けるだけ。Blazify がアプリを見分けて、全曲を探します。</string>
     <string name="together_paste">貼り付け</string>

@@ -664,8 +664,6 @@
     <string name="player_design_classic">Klasik</string>
     <string name="player_design_ring">Cincin</string>
     <string name="player_design_full_art">Sampul Penuh</string>
-    <string name="player_design_record">Piringan Hitam</string>
-    <string name="player_design_cassette">Kaset</string>
     <string name="mini_player_design">Desain pemutar mini</string>
     <string name="mini_player_design_desc">Pilih tampilan pemutar mini</string>
     <string name="mini_player_design_flat">Datar</string>
@@ -835,8 +833,8 @@
     <string name="whats_new_recognition_wave_desc">Menunjukkan kapan sedang mendengarkan dan mencari, dengan tips jika lagu tidak ditemukan.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Unduh</annotation> lagu untuk diputar offline</string>
     <string name="whats_new_core_downloads_desc">Ketuk panah pada lagu, album, atau playlist, dan lagu bisa diputar tanpa koneksi.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Enam desain pemutar</annotation> untuk dipilih</string>
-    <string name="whats_new_core_player_designs_desc">Klasik, Cincin, Sampul Penuh, Piringan Hitam, Kaset, dan Radio, diwarnai sesuai lagu.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Tiga desain pemutar</annotation> untuk dipilih</string>
+    <string name="whats_new_core_player_designs_desc">Klasik, Cincin, dan Sampul Penuh, diwarnai sesuai lagu.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">Equalizer 10 band</annotation> dengan preset</string>
     <string name="whats_new_core_equalizer_desc">Seret tiap band, pilih preset, atau impor profil AutoEQ untuk headphone Anda.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Waktu tidur</annotation> menghentikan musik untuk Anda</string>
@@ -846,9 +844,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Musik Anda sendiri</annotation> diputar bersama streaming</string>
     <string name="whats_new_core_local_music_desc">File musik di ponsel Anda berbagi pustaka, antrean, dan pemutar yang sama.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Tampilan &amp; Nuansa</annotation> mengubah gaya aplikasi</string>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title"><annotation type="accent">Radio antik</annotation> memutar lagu Anda</string>
-    <string name="whats_new_radio_player_desc">Desain pemutar baru: sampul di jendelanya, jarum penunjuk yang mengikuti lagu, satu kenop untuk memutar dan menjeda, satu lagi untuk volume.</string>
     <string name="whats_new_import_title">Bawa playlist dari <annotation type="accent">aplikasi apa pun</annotation></string>
     <string name="whats_new_import_desc">Tempel link dari Spotify, Apple Music, YouTube Music, JioSaavn, Deezer, atau Gaana. Blazify mengenali aplikasinya dan menemukan setiap lagu.</string>
     <string name="together_paste">Tempel</string>

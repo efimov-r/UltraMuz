@@ -720,8 +720,6 @@
     <string name="player_design_classic">Κλασικό</string>
     <string name="player_design_ring">Δακτύλιος</string>
     <string name="player_design_full_art">Πλήρες εξώφυλλο</string>
-    <string name="player_design_record">Δίσκος</string>
-    <string name="player_design_cassette">Κασέτα</string>
     <string name="mini_player_design">Σχεδίαση μίνι αναπαραγωγέα</string>
     <string name="mini_player_design_desc">Επιλέξτε την εμφάνιση του μίνι αναπαραγωγέα</string>
     <string name="mini_player_design_flat">Επίπεδο</string>
@@ -840,8 +838,8 @@
     <string name="whats_new_recognition_wave_desc">Δείχνει πότε ακούει και πότε ψάχνει, με συμβουλές όταν δεν βρεθεί ένα τραγούδι.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Κατεβάστε</annotation> τραγούδια για ακρόαση εκτός σύνδεσης</string>
     <string name="whats_new_core_downloads_desc">Πατήστε το βέλος σε ένα τραγούδι, άλμπουμ ή λίστα και θα παίζει χωρίς σύνδεση.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Έξι σχέδια αναπαραγωγέα</annotation> για να διαλέξετε</string>
-    <string name="whats_new_core_player_designs_desc">Κλασικό, Δακτύλιος, Πλήρες εξώφυλλο, Δίσκος, Κασέτα και Ραδιόφωνο, χρωματισμένα από το τραγούδι.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Τρία σχέδια αναπαραγωγέα</annotation> για να διαλέξετε</string>
+    <string name="whats_new_core_player_designs_desc">Κλασικό, Δακτύλιος και Πλήρες εξώφυλλο, χρωματισμένα από το τραγούδι.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">Ισοσταθμιστής 10 ζωνών</annotation> με προεπιλογές</string>
     <string name="whats_new_core_equalizer_desc">Σύρετε κάθε ζώνη, διαλέξτε μια προεπιλογή ή εισαγάγετε ένα προφίλ AutoEQ για τα ακουστικά σας.</string>
     <string name="whats_new_core_sleep_timer_title">Ο <annotation type="accent">χρονοδιακόπτης ύπνου</annotation> σταματά τη μουσική για εσάς</string>
@@ -851,9 +849,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Η δική σας μουσική</annotation> παίζει δίπλα στη ροή</string>
     <string name="whats_new_core_local_music_desc">Τα αρχεία μουσικής στο τηλέφωνό σας μοιράζονται την ίδια βιβλιοθήκη, ουρά και αναπαραγωγέα.</string>
     <string name="whats_new_core_look_and_feel_title">Το <annotation type="accent">Εμφάνιση &amp; Αίσθηση</annotation> αλλάζει το στυλ της εφαρμογής</string>
-    <string name="player_design_radio">Ραδιόφωνο</string>
-    <string name="whats_new_radio_player_title">Ένα <annotation type="accent">παλιό ραδιόφωνο</annotation> παίζει τα τραγούδια σας</string>
-    <string name="whats_new_radio_player_desc">Νέο σχέδιο αναπαραγωγέα: το εξώφυλλο στο παράθυρό του, μια βελόνα κλίμακας που ακολουθεί το τραγούδι, ένα περιστροφικό κουμπί για αναπαραγωγή και παύση κι ένα για την ένταση.</string>
     <string name="whats_new_import_title">Φέρτε λίστες από <annotation type="accent">οποιαδήποτε εφαρμογή</annotation></string>
     <string name="whats_new_import_desc">Επικολλήστε σύνδεσμο από Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ή Gaana. Το Blazify αναγνωρίζει την εφαρμογή και βρίσκει κάθε τραγούδι.</string>
     <string name="together_paste">Επικόλληση</string>

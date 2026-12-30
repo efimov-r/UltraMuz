@@ -15,7 +15,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
-import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.res.painterResource
@@ -25,9 +24,8 @@ import com.blazify.music.R
 
 private const val CX = 140f
 private const val CY = 48f
-private val VinylBlack = Color(0xFF151311)
 
-/** The player turns from Classic into Ring, Record, Cassette and Radio, each named under it. */
+/** The player turns from Classic into Ring and Full Art, each named under it. */
 @Composable
 internal fun PlayerDesignsDemo(
     playing: Boolean,
@@ -39,17 +37,14 @@ internal fun PlayerDesignsDemo(
         listOf(
             stringResource(R.string.player_design_classic),
             stringResource(R.string.player_design_ring),
-            stringResource(R.string.player_design_record),
-            stringResource(R.string.player_design_cassette),
-            stringResource(R.string.player_design_radio),
+            stringResource(R.string.player_design_full_art),
         )
-    DemoCanvas(loopMs = 8000, stillAt = 0.30f, playing = playing, modifier = modifier) { t, c ->
+    DemoCanvas(loopMs = 4800, stillAt = 0.50f, playing = playing, modifier = modifier) { t, c ->
         inDesignBox { u ->
-            val step = (t * 5f).toInt().coerceAtMost(4)
-            val within = t * 5f - step
+            val step = (t * 3f).toInt().coerceAtMost(2)
+            val within = t * 3f - step
             val change = ease(seg(within, 0f, 0.18f))
-            val previous = (step + 4) % 5
-            val spin = t * 720f
+            val previous = (step + 2) % 3
 
             fun design(
                 which: Int,
@@ -60,10 +55,8 @@ internal fun PlayerDesignsDemo(
                 scale(grow, pivot = Offset(CX * u, CY * u)) {
                     when (which) {
                         0 -> cover(c, 0, note, CX - 35f, CY - 35f, 70f, 12f, u, alpha = alpha)
-                        1 -> ringDesign(c, note, spin, alpha, u)
-                        2 -> recordDesign(c, note, spin, alpha, u)
-                        3 -> cassetteDesign(c, spin, alpha, u)
-                        else -> radioDesign(c, note, within, alpha, u)
+                        1 -> ringDesign(c, note, t, alpha, u)
+                        else -> fullArtDesign(c, note, alpha, u)
                     }
                 }
             }
@@ -93,7 +86,7 @@ internal fun PlayerDesignsDemo(
 private fun DrawScope.ringDesign(
     c: DemoColors,
     note: Painter,
-    spin: Float,
+    t: Float,
     alpha: Float,
     u: Float,
 ) {
@@ -105,7 +98,7 @@ private fun DrawScope.ringDesign(
     drawArc(
         color = c.accent.fade(alpha),
         startAngle = -90f,
-        sweepAngle = 110f + (spin % 360f) / 6f,
+        sweepAngle = 110f + 60f * t,
         useCenter = false,
         topLeft = centre - Offset(40f * u, 40f * u),
         size = Size(80f * u, 80f * u),
@@ -113,90 +106,35 @@ private fun DrawScope.ringDesign(
     )
 }
 
-private fun DrawScope.recordDesign(
+/** A small phone filled with the cover, darkened towards the controls at its bottom. */
+private fun DrawScope.fullArtDesign(
     c: DemoColors,
     note: Painter,
-    spin: Float,
     alpha: Float,
     u: Float,
 ) {
-    val centre = Offset(CX * u, CY * u)
-    drawCircle(VinylBlack.fade(alpha), 42f * u, centre)
-    drawCircle(Color.White.fade(0.08f * alpha), 34f * u, centre, style = Stroke(1f * u))
-    drawCircle(Color.White.fade(0.08f * alpha), 26f * u, centre, style = Stroke(1f * u))
-    rotate(spin, pivot = centre) {
-        val (from, to) = c.covers[0]
-        drawCircle(Brush.linearGradient(listOf(from, to), centre - Offset(15f * u, 15f * u), centre + Offset(15f * u, 15f * u)), 15f * u, centre, alpha = alpha)
-        icon(note, CX, CY - 7f, 8f, Color.White.fade(0.6f * alpha), u)
-    }
-    drawCircle(VinylBlack.fade(alpha), 2.5f * u, centre)
-}
-
-private fun DrawScope.cassetteDesign(
-    c: DemoColors,
-    spin: Float,
-    alpha: Float,
-    u: Float,
-) {
+    val topLeft = Offset((CX - 24f) * u, (CY - 40f) * u)
+    val screen = Size(48f * u, 80f * u)
+    val corner = CornerRadius(8f * u)
     val (from, to) = c.covers[0]
     drawRoundRect(
-        brush = Brush.linearGradient(listOf(from, to), Offset((CX - 52f) * u, (CY - 32f) * u), Offset((CX + 52f) * u, (CY + 32f) * u)),
-        topLeft = Offset((CX - 52f) * u, (CY - 32f) * u),
-        size = Size(104f * u, 64f * u),
-        cornerRadius = CornerRadius(8f * u),
+        brush = Brush.linearGradient(listOf(from, to), topLeft, topLeft + Offset(screen.width, screen.height)),
+        topLeft = topLeft,
+        size = screen,
+        cornerRadius = corner,
         alpha = alpha,
     )
-    pill(c.panel.fade(alpha), CX - 38f, CY - 18f, 76f, 28f, u, radius = 14f)
-    for (side in listOf(-1f, 1f)) {
-        val reel = Offset((CX + side * 20f) * u, (CY - 4f) * u)
-        drawCircle(c.ink.fade(0.75f * alpha), 10f * u, reel)
-        drawCircle(c.panel.fade(alpha), 4f * u, reel)
-        rotate(spin, pivot = reel) {
-            for (spoke in 0 until 3) {
-                rotate(spoke * 120f, pivot = reel) {
-                    drawLine(c.panel.fade(alpha), reel, reel + Offset(0f, -8f * u), strokeWidth = 1.5f * u)
-                }
-            }
-        }
-    }
-}
-
-private val RadioWalnut = Color(0xFF5B3A24)
-private val RadioGlass = Color(0xFFFFE3A6)
-private val RadioNeedle = Color(0xFFD7261E)
-
-/** A small tabletop radio: the cover in its window, a grille, and the dial's needle sweeping along. */
-private fun DrawScope.radioDesign(
-    c: DemoColors,
-    note: Painter,
-    sweep: Float,
-    alpha: Float,
-    u: Float,
-) {
-    val body = androidx.compose.ui.graphics.lerp(c.accent, RadioWalnut, 0.55f)
-    pill(Color.Black.fade(0.25f * alpha), CX - 50f, CY + 30f, 12f, 5f, u, radius = 2f)
-    pill(Color.Black.fade(0.25f * alpha), CX + 38f, CY + 30f, 12f, 5f, u, radius = 2f)
-    pill(body.fade(alpha), CX - 56f, CY - 36f, 112f, 68f, u, radius = 10f)
-    cover(c, 0, note, CX - 48f, CY - 29f, 38f, 5f, u, alpha = alpha)
-    // Speaker grille.
-    var y = CY - 25f
-    var row = 0
-    while (y < CY + 6f) {
-        var x = CX + 2f + if (row % 2 == 0) 2.5f else 5f
-        while (x < CX + 48f) {
-            drawCircle(Color.Black.fade(0.45f * alpha), 1.4f * u, Offset(x * u, y * u))
-            x += 5f
-        }
-        y += 4.4f
-        row++
-    }
-    // Dial with its needle following the song.
-    pill(RadioGlass.fade(alpha), CX - 48f, CY + 14f, 96f, 12f, u, radius = 3f)
-    for (i in 0..10) {
-        val tx = CX - 42f + 84f * i / 10f
-        val len = if (i % 2 == 0) 4f else 2.5f
-        drawLine(c.ink.fade(0.6f * alpha), Offset(tx * u, (CY + 23f - len) * u), Offset(tx * u, (CY + 23f) * u), strokeWidth = 0.8f * u)
-    }
-    val nx = CX - 42f + 84f * (0.15f + 0.7f * sweep.coerceIn(0f, 1f))
-    drawLine(RadioNeedle.fade(alpha), Offset(nx * u, (CY + 15.5f) * u), Offset(nx * u, (CY + 24.5f) * u), strokeWidth = 1.4f * u, cap = StrokeCap.Round)
+    icon(note, CX, CY - 12f, 14f, Color.White.fade(0.55f * alpha), u)
+    drawRoundRect(
+        brush = Brush.verticalGradient(0.35f to Color.Transparent, 1f to Color.Black.copy(alpha = 0.85f), startY = topLeft.y, endY = topLeft.y + screen.height),
+        topLeft = topLeft,
+        size = screen,
+        cornerRadius = corner,
+        alpha = alpha,
+    )
+    pill(Color.White.fade(0.3f * alpha), CX - 18f, CY + 17f, 36f, 2.5f, u)
+    pill(Color.White.fade(alpha), CX - 18f, CY + 17f, 15f, 2.5f, u)
+    drawCircle(Color.White.fade(0.8f * alpha), 2f * u, Offset((CX - 12f) * u, (CY + 29f) * u))
+    drawCircle(Color.White.fade(alpha), 4.5f * u, Offset(CX * u, (CY + 29f) * u))
+    drawCircle(Color.White.fade(0.8f * alpha), 2f * u, Offset((CX + 12f) * u, (CY + 29f) * u))
 }

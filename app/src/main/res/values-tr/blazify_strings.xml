@@ -667,8 +667,6 @@
     <string name="player_design_classic">Klasik</string>
     <string name="player_design_ring">Halka</string>
     <string name="player_design_full_art">Tam Kapak</string>
-    <string name="player_design_record">Plak</string>
-    <string name="player_design_cassette">Kaset</string>
     <string name="mini_player_design">Mini oynatıcı tasarımı</string>
     <string name="mini_player_design_desc">Mini oynatıcının görünümünü seçin</string>
     <string name="mini_player_design_flat">Düz</string>
@@ -840,8 +838,8 @@
     <string name="whats_new_recognition_wave_desc">Ne zaman dinlediğini ve aradığını gösterir, şarkı bulunamazsa ipuçları verir.</string>
     <string name="whats_new_core_downloads_title">Şarkıları çevrimdışı çalmak için <annotation type="accent">indir</annotation></string>
     <string name="whats_new_core_downloads_desc">Bir şarkı, albüm veya çalma listesindeki oka dokun, bağlantı olmadan da çalsın.</string>
-    <string name="whats_new_core_player_designs_title">Seçebileceğin <annotation type="accent">altı oynatıcı tasarımı</annotation></string>
-    <string name="whats_new_core_player_designs_desc">Klasik, Halka, Tam Kapak, Plak, Kaset ve Radyo, şarkının renkleriyle.</string>
+    <string name="whats_new_core_player_designs_title">Seçebileceğin <annotation type="accent">üç oynatıcı tasarımı</annotation></string>
+    <string name="whats_new_core_player_designs_desc">Klasik, Halka ve Tam Kapak, şarkının renkleriyle.</string>
     <string name="whats_new_core_equalizer_title">Hazır ayarlı <annotation type="accent">10 bantlı ekolayzer</annotation></string>
     <string name="whats_new_core_equalizer_desc">Her bandı sürükle, bir hazır ayar seç ya da kulaklığın için bir AutoEQ profili içe aktar.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Uyku zamanlayıcısı</annotation> müziği senin için durdurur</string>
@@ -851,9 +849,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Kendi müziğin</annotation> akışla yan yana çalar</string>
     <string name="whats_new_core_local_music_desc">Telefonundaki müzik dosyaları aynı kitaplığı, sırayı ve oynatıcıyı paylaşır.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Görünüm</annotation> uygulamanın tarzını değiştirir</string>
-    <string name="player_design_radio">Radyo</string>
-    <string name="whats_new_radio_player_title">Şarkılarını <annotation type="accent">eski bir radyo</annotation> çalıyor</string>
-    <string name="whats_new_radio_player_desc">Yeni bir oynatıcı tasarımı: kapak kendi penceresinde, şarkıyı takip eden bir kadran ibresi, çalıp duraklatan bir düğme ve sesi ayarlayan bir düğme daha.</string>
     <string name="whats_new_import_title">Çalma listelerini <annotation type="accent">her uygulamadan</annotation> getirin</string>
     <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer veya Gaana bağlantısı yapıştırın. Blazify uygulamayı tanır ve her şarkıyı bulur.</string>
     <string name="together_paste">Yapıştır</string>

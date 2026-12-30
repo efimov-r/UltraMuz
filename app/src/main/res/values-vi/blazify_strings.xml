@@ -664,8 +664,6 @@
     <string name="player_design_classic">Cổ điển</string>
     <string name="player_design_ring">Vòng tròn</string>
     <string name="player_design_full_art">Ảnh bìa toàn màn hình</string>
-    <string name="player_design_record">Đĩa than</string>
-    <string name="player_design_cassette">Băng cassette</string>
     <string name="mini_player_design">Kiểu trình phát mini</string>
     <string name="mini_player_design_desc">Chọn giao diện trình phát mini</string>
     <string name="mini_player_design_flat">Phẳng</string>
@@ -835,8 +833,8 @@
     <string name="whats_new_recognition_wave_desc">Hiển thị khi đang nghe và đang tìm, kèm mẹo khi không tìm thấy bài hát.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Tải xuống</annotation> bài hát để nghe ngoại tuyến</string>
     <string name="whats_new_core_downloads_desc">Chạm vào mũi tên trên bài hát, album hoặc danh sách phát, và nó sẽ phát không cần kết nối.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sáu kiểu trình phát</annotation> để bạn chọn</string>
-    <string name="whats_new_core_player_designs_desc">Cổ điển, Vòng tròn, Ảnh bìa toàn màn hình, Đĩa than, Băng cassette và Radio, mang màu của bài hát.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Ba kiểu trình phát</annotation> để bạn chọn</string>
+    <string name="whats_new_core_player_designs_desc">Cổ điển, Vòng tròn và Ảnh bìa toàn màn hình, mang màu của bài hát.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">Bộ cân bằng 10 dải</annotation> có cấu hình sẵn</string>
     <string name="whats_new_core_equalizer_desc">Kéo từng dải, chọn cấu hình sẵn hoặc nhập hồ sơ AutoEQ cho tai nghe của bạn.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Hẹn giờ ngủ</annotation> tự dừng nhạc giúp bạn</string>
@@ -846,9 +844,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Nhạc của riêng bạn</annotation> phát cùng nhạc trực tuyến</string>
     <string name="whats_new_core_local_music_desc">Tệp nhạc trên điện thoại dùng chung thư viện, hàng đợi và trình phát.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Giao diện</annotation> thay đổi phong cách ứng dụng</string>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title"><annotation type="accent">Chiếc radio cổ</annotation> phát nhạc của bạn</string>
-    <string name="whats_new_radio_player_desc">Một kiểu trình phát mới: ảnh bìa trong ô kính, kim dò đài chạy theo bài hát, một núm để phát và tạm dừng, một núm để chỉnh âm lượng.</string>
     <string name="whats_new_import_title">Mang danh sách phát từ <annotation type="accent">mọi ứng dụng</annotation></string>
     <string name="whats_new_import_desc">Dán liên kết từ Spotify, Apple Music, YouTube Music, JioSaavn, Deezer hoặc Gaana. Blazify nhận ra ứng dụng và tìm từng bài hát.</string>
     <string name="together_paste">Dán</string>

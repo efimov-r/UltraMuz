@@ -47,11 +47,8 @@
     <string name="lyrics">liriko</string>
     <string name="close">isara</string>
     <string name="crop_album_art">icrop ang album art</string>
-    <string name="player_design_radio">Radyo</string>
-    <string name="whats_new_radio_player_title">Isang <annotation type="accent">lumang radyo</annotation> ang tumutugtog ng mga kanta mo</string>
-    <string name="whats_new_radio_player_desc">Bagong disenyo ng player: ang cover sa sariling bintana nito, isang karayom sa dial na sumusunod sa kanta, isang knob para magpatugtog at mag-pause at isa para sa volume.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Anim na disenyo ng player</annotation> na mapagpipilian</string>
-    <string name="whats_new_core_player_designs_desc">Classic, Ring, Full Art, Record, Cassette at Radyo, kulay ayon sa kanta.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Tatlong disenyo ng player</annotation> na mapagpipilian</string>
+    <string name="whats_new_core_player_designs_desc">Classic, Ring at Full Art, kulay ayon sa kanta.</string>
     <string name="mixes">Mga mix</string>
     <string name="parsed_from_link">Kinuha mula sa link</string>
     <string name="sync_disabled">Naka-off ang sync</string>
@@ -710,8 +707,6 @@
     <string name="player_design_classic">Classic</string>
     <string name="player_design_ring">Ring</string>
     <string name="player_design_full_art">Full Art</string>
-    <string name="player_design_record">Record</string>
-    <string name="player_design_cassette">Cassette</string>
     <string name="mini_player_design">Disenyo ng mini-player</string>
     <string name="mini_player_design_desc">Piliin ang hitsura ng mini-player</string>
     <string name="mini_player_design_flat">Patag</string>

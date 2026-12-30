@@ -68,9 +68,9 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | Файл | Размер | О чём |
 |---|---|---|
 | `playback/MusicService.kt` | ~6600 строк, 305 КБ | почти вся логика воспроизведения |
-| `ui/player/Player.kt` | 205 КБ | экран плеера |
 | `ui/screens/HomeScreen.kt` | 167 КБ | главная |
 | `MainActivity.kt` | 109 КБ | каркас |
+| `ui/player/Player.kt` | ~2260 строк, 104 КБ | экран плеера |
 | `db/DatabaseDao.kt` | 89 КБ | все запросы |
 | `utils/SyncUtils.kt` | 84 КБ | синхронизация библиотеки |
 | `utils/YTPlayerUtils.kt` | 82 КБ | получение потока |

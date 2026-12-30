@@ -141,7 +141,7 @@ Google Cast и flavor `gms` удалены тогда же ([decisions.md](decis
 - `VideoArt.kt`, `VideoArtDemo.kt` и папки `videoart/` в `innertube` (код, тесты, ресурсы) оставить удалёнными. Новый файл в `videoart/` приходит без конфликта: после слияния проверить, что этих папок нет.
 - В `Player.kt` и `PlayerDesignScreen.kt` автора ветки `PlayerDesign.VIDEO` отбросить, `fillsScreen` заменить на `== PlayerDesign.FULL_ART`.
 - В `YTPlayerUtils.kt`, `InnerTube.kt`, `YouTube.kt` и `YouTubeClient.kt` не возвращать `videoStreamUrl`, `videoArtMusicSearch`, `webSearch`, `videoArtMusicRows`, `videoArtWebRows` и `ORIGIN_YOUTUBE`. Остальные правки автора в этих файлах брать целиком.
-- Автор добавил новую тему плеера — исправить число и список в `whats_new_core_player_designs_title` и `_desc`: у нас их шесть, у него семь.
+- Автор добавил новую тему плеера — исправить число и список в `whats_new_core_player_designs_title` и `_desc`: у нас их три, у него семь. Нужна ли новая тема, решает пользователь.
 
 3D-звук удалён тогда же ([decisions.md](decisions.md)):
 
@@ -342,5 +342,13 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - В `App.kt` сохранить стирание `SavedAccountsKey` в `initializeSettings()` и сброс `LastFullSyncKey` в `forgetAccount()`.
 - Не возвращать строки `accounts_*`, кроме `accounts_choose_channel`, `accounts_choose_channel_note`, `accounts_add_account` и `accounts_sign_in_hint`, и строки `whats_new_accounts_*`. В `accounts_choose_channel_note` у нас одно предложение, при конфликте оставить его.
 - После слияния искать `AccountSwitcher`, `SavedAccount` и `SyncedContent` по `app/src`: остаться должен только `SavedAccountsKey` в `PreferenceKeys.kt` и `App.kt`.
+
+Темы плеера Record, Cassette и Radio удалены 2026-12-30 ([decisions.md](decisions.md)):
+
+- `RadioDial.kt`, `RadioDialTest.kt`, `CassetteTape.kt` и `VinylTurntable.kt` оставить удалёнными.
+- В `PlayerDesign.kt` не возвращать `RECORD`, `CASSETTE` и `RADIO`, в `Player.kt` — их ветки, `cassetteControls`, `radioProgress`, `radioCanSeek`, `radioScrub`, `radioSeek` и функции `Retro*`, в `PlayerDesignScreen.kt` — их превью, в `WhatsNewCatalog.kt` — `radio_player`. Правки автора в Classic, Ring и Full Art брать.
+- `PlayerDesignsDemo.kt` у нас переписан под три темы: при конфликте оставить наш. У `LiveBadge()` нет параметра `color`, в вызовах автора его убрать.
+- Не возвращать строки `player_design_record`, `player_design_cassette`, `player_design_radio` и `whats_new_radio_player_*`. В `whats_new_core_player_designs_title` и `_desc` число и список наши.
+- После слияния искать `RadioDial`, `CassetteTape`, `VinylTurntable`, `Retro[A-Z]` и `PlayerDesign\.(RECORD|CASSETTE|RADIO)` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

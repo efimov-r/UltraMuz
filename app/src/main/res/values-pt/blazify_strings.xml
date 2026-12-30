@@ -722,8 +722,6 @@
     <string name="player_design_classic">Clássico</string>
     <string name="player_design_ring">Anel</string>
     <string name="player_design_full_art">Capa inteira</string>
-    <string name="player_design_record">Disco</string>
-    <string name="player_design_cassette">Cassete</string>
     <string name="mini_player_design">Design do mini-leitor</string>
     <string name="mini_player_design_desc">Escolha o aspeto do mini-leitor</string>
     <string name="mini_player_design_flat">Plano</string>
@@ -842,8 +840,8 @@
     <string name="whats_new_recognition_wave_desc">Mostra quando está a ouvir e a procurar, com dicas quando uma música não é encontrada.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Transfira</annotation> músicas para ouvir offline</string>
     <string name="whats_new_core_downloads_desc">Toque na seta de uma música, álbum ou lista de reprodução e ela toca sem ligação.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seis designs de leitor</annotation> à escolha</string>
-    <string name="whats_new_core_player_designs_desc">Clássico, Anel, Capa inteira, Disco, Cassete e Rádio, com as cores da música.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Três designs de leitor</annotation> à escolha</string>
+    <string name="whats_new_core_player_designs_desc">Clássico, Anel e Capa inteira, com as cores da música.</string>
     <string name="whats_new_core_equalizer_title">Um <annotation type="accent">equalizador de 10 bandas</annotation> com predefinições</string>
     <string name="whats_new_core_equalizer_desc">Arraste cada banda, escolha uma predefinição ou importe um perfil AutoEQ para os seus auscultadores.</string>
     <string name="whats_new_core_sleep_timer_title">O <annotation type="accent">temporizador</annotation> para a música por si</string>
@@ -853,9 +851,6 @@
     <string name="whats_new_core_local_music_title">A <annotation type="accent">sua própria música</annotation> toca ao lado do streaming</string>
     <string name="whats_new_core_local_music_desc">Os ficheiros de música do telemóvel partilham a mesma biblioteca, fila e leitor.</string>
     <string name="whats_new_core_look_and_feel_title">O <annotation type="accent">Aspeto e estilo</annotation> muda o visual da app</string>
-    <string name="player_design_radio">Rádio</string>
-    <string name="whats_new_radio_player_title">Um <annotation type="accent">rádio antigo</annotation> toca as suas músicas</string>
-    <string name="whats_new_radio_player_desc">Um novo design de leitor: a capa na sua janela, um ponteiro de sintonia que acompanha a música, um botão para reproduzir e pausar e outro para o volume.</string>
     <string name="whats_new_import_title">Traga listas de <annotation type="accent">qualquer app</annotation></string>
     <string name="whats_new_import_desc">Cole uma ligação do Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana. O Blazify reconhece a app e encontra cada música.</string>
     <string name="together_paste">Colar</string>

@@ -67,11 +67,8 @@
         <item quantity="few">%d vremena</item>
         <item quantity="other">%d vremena</item>
     </plurals>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title"><annotation type="accent">Stari radio</annotation> pušta tvoje pesme</string>
-    <string name="whats_new_radio_player_desc">Novi izgled plejera: omot u prozorčiću, kazaljka skale koja prati pesmu, jedno dugme za puštanje i pauzu i jedno za jačinu zvuka.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Šest izgleda plejera</annotation> za izbor</string>
-    <string name="whats_new_core_player_designs_desc">Klasični, Prsten, Ceo omot, Ploča, Kaseta i Radio, u bojama pesme.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Tri izgleda plejera</annotation> za izbor</string>
+    <string name="whats_new_core_player_designs_desc">Klasični, Prsten i Ceo omot, u bojama pesme.</string>
     <string name="mixes">Miksevi</string>
     <string name="parsed_from_link">Preuzeto iz linka</string>
     <string name="and">i</string>
@@ -715,8 +712,6 @@
     <string name="player_design_classic">Klasični</string>
     <string name="player_design_ring">Prsten</string>
     <string name="player_design_full_art">Ceo omot</string>
-    <string name="player_design_record">Ploča</string>
-    <string name="player_design_cassette">Kaseta</string>
     <string name="mini_player_design">Dizajn mini-plejera</string>
     <string name="mini_player_design_desc">Izaberi kako mini-plejer izgleda</string>
     <string name="mini_player_design_flat">Ravan</string>

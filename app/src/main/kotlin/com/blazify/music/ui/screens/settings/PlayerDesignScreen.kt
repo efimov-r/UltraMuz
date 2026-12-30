@@ -11,7 +11,6 @@
 
 package com.blazify.music.ui.screens.settings
 
-import androidx.compose.foundation.Canvas
 import com.blazify.music.utils.loadedBitmap
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -33,10 +32,7 @@ import coil3.request.allowHardware
 import coil3.toBitmap
 import com.blazify.music.constants.PlayerBackgroundStyle
 import com.blazify.music.constants.PlayerBackgroundStyleKey
-import com.blazify.music.ui.player.CassetteTape
-import com.blazify.music.ui.player.RadioDial
 import com.blazify.music.ui.player.SeekableAlbumRing
-import com.blazify.music.ui.player.VinylTurntable
 import com.blazify.music.ui.theme.PlayerColorExtractor
 import com.blazify.music.constants.SliderStyle
 import com.blazify.music.constants.SliderStyleKey
@@ -93,7 +89,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -422,9 +417,6 @@ internal fun LivePreview(design: PlayerDesign, pc: PlayerConnection?) {
             PlayerDesign.CLASSIC -> ClassicPreview(meta, pc, textColor)
             PlayerDesign.RING -> RingPreview(meta, pc, textColor)
             PlayerDesign.FULL_ART -> FullArtPreview(meta, pc)
-            PlayerDesign.RECORD -> RecordPreview(meta, pc, textColor)
-            PlayerDesign.CASSETTE -> CassettePreview(meta, pc, textColor)
-            PlayerDesign.RADIO -> RadioPreview(meta, pc, textColor)
         }
     }
 }
@@ -858,207 +850,6 @@ private fun RingPreview(meta: MediaMetadata?, pc: PlayerConnection?, textColor: 
         Spacer(Modifier.weight(0.3f))
         PreviewRingLyrics(pc, textColor)
         PreviewQueuePeek(textColor)
-    }
-}
-
-/* ---------- RECORD ---------- */
-
-@Composable
-private fun RecordPreview(meta: MediaMetadata?, pc: PlayerConnection?, textColor: Color) {
-    val cs = MaterialTheme.colorScheme
-    val isPlaying by remember(pc) { pc?.isPlaying ?: MutableStateFlow(false) }.collectAsState()
-    val (pos, dur) = rememberLivePosition(pc)
-    Column(
-        modifier = Modifier.fillMaxSize().padding(horizontal = 16.dp, vertical = 16.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        PreviewHeader(meta, textColor)
-        Spacer(Modifier.weight(0.3f))
-        VinylTurntable(
-            thumbnailUrl = meta?.thumbnailUrl,
-            isPlaying = isPlaying,
-            modifier = Modifier.fillMaxWidth(0.84f).aspectRatio(1f),
-            fallbackBrush = previewArtBrush(),
-            progress = if (dur > 0) (pos.toFloat() / dur).coerceIn(0f, 1f) else 0.35f,
-        )
-        Spacer(Modifier.weight(0.3f))
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f)) { PreviewTitle(meta, textColor) }
-            PreviewTitleActions(pc, textColor)
-        }
-        Spacer(Modifier.height(12.dp))
-        PreviewSlider(pc, cs.primary, textColor.copy(alpha = 0.22f), textColor)
-        Spacer(Modifier.height(10.dp))
-        PreviewTransport(pc, textColor)
-        Spacer(Modifier.height(10.dp))
-        PreviewQueuePeek(textColor)
-    }
-}
-
-/* ---------- RADIO ---------- */
-
-@Composable
-private fun RadioPreview(meta: MediaMetadata?, pc: PlayerConnection?, textColor: Color) {
-    val isPlaying by remember(pc) { pc?.isPlaying ?: MutableStateFlow(false) }.collectAsState()
-    val (pos, dur) = rememberLivePosition(pc)
-    val fraction = if (dur > 0) (pos.toFloat() / dur).coerceIn(0f, 1f) else PREVIEW_FALLBACK_PROGRESS
-    Column(
-        modifier = Modifier.fillMaxSize().padding(horizontal = 16.dp, vertical = 16.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        PreviewHeader(meta, textColor)
-        Spacer(Modifier.weight(0.3f))
-        RadioDial(
-            isPlaying = isPlaying,
-            progress = { fraction },
-            modifier = Modifier.fillMaxWidth(0.94f),
-            thumbnailUrl = meta?.thumbnailUrl,
-            onSeek = if (pc != null && dur > 0) { f -> pc.player.seekTo((f * dur).toLong()) } else null,
-            volumeKnob = false,
-        )
-        Spacer(Modifier.weight(0.3f))
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f)) { PreviewTitle(meta, textColor) }
-            PreviewTitleActions(pc, textColor)
-        }
-        // The dial is the seek bar here, so only the times sit under the title.
-        Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {
-            val shownDur = if (dur > 0) dur else PREVIEW_FALLBACK_DURATION
-            Text(makeTimeString((fraction * shownDur).toLong()), fontSize = 9.sp, lineHeight = 11.2.sp, color = textColor.copy(alpha = 0.8f))
-            Text(makeTimeString(shownDur), fontSize = 9.sp, lineHeight = 11.2.sp, color = textColor.copy(alpha = 0.8f))
-        }
-        Spacer(Modifier.height(10.dp))
-        PreviewTransport(pc, textColor)
-        Spacer(Modifier.height(10.dp))
-        PreviewQueuePeek(textColor)
-    }
-}
-
-/* ---------- CASSETTE ---------- */
-
-private val PreviewRetroCream = Color(0xFFF2E7D0)
-private val PreviewRetroInk = Color(0xFF3A2F24)
-private val PreviewRetroShellTop = Color(0xFF4A3D31)
-private val PreviewRetroShellBottom = Color(0xFF262019)
-private val PreviewRetroShellEdge = Color(0xFF6B5B49)
-
-/** A small cream key, like the Cassette player's buttons. */
-@Composable
-private fun PreviewRetroKey(res: Int, tint: Color = PreviewRetroInk, onClick: (() -> Unit)? = null) {
-    Box(
-        Modifier
-            .size(width = 28.dp, height = 25.dp)
-            .shadow(2.dp, RoundedCornerShape(7.dp))
-            .clip(RoundedCornerShape(7.dp))
-            .background(PreviewRetroCream)
-            .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier),
-        contentAlignment = Alignment.Center,
-    ) {
-        Icon(painterResource(res), null, tint = tint, modifier = Modifier.size(14.dp))
-    }
-}
-
-@Composable
-private fun CassettePreview(meta: MediaMetadata?, pc: PlayerConnection?, textColor: Color) {
-    val cs = MaterialTheme.colorScheme
-    val isPlaying by remember(pc) { pc?.isPlaying ?: MutableStateFlow(false) }.collectAsState()
-    val song by remember(pc) { pc?.currentSong ?: MutableStateFlow(null) }.collectAsState()
-    val liked = song?.song?.liked == true
-    val (pos, dur) = rememberLivePosition(pc)
-    val frac = if (dur > 0) (pos.toFloat() / dur).coerceIn(0f, 1f) else PREVIEW_FALLBACK_PROGRESS
-    Column(
-        modifier = Modifier.fillMaxSize().padding(horizontal = 14.dp, vertical = 14.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        PreviewHeader(meta, textColor)
-        Spacer(Modifier.weight(0.4f))
-        CassetteTape(
-            isPlaying = isPlaying,
-            progress = frac,
-            modifier = Modifier.fillMaxWidth(0.92f),
-            accent = cs.primary,
-            thumbnailUrl = meta?.thumbnailUrl,
-            label = meta?.title,
-        )
-        Spacer(Modifier.weight(0.4f))
-        // Title on the left, the heart · theme · more keys on the right.
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f)) { PreviewTitle(meta, textColor) }
-            PreviewRetroKey(
-                if (liked) R.drawable.favorite else R.drawable.favorite_border,
-                tint = if (liked) cs.error else PreviewRetroInk,
-            ) { pc?.toggleLike() }
-            Spacer(Modifier.width(5.dp))
-            PreviewRetroKey(R.drawable.palette)
-            Spacer(Modifier.width(5.dp))
-            PreviewRetroKey(R.drawable.more_horiz)
-        }
-        Spacer(Modifier.height(8.dp))
-        // Retro waveform card with the times, full width.
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .clip(RoundedCornerShape(12.dp))
-                .background(PreviewRetroCream)
-                .padding(horizontal = 10.dp, vertical = 6.dp),
-        ) {
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                val shownDur = if (dur > 0) dur else PREVIEW_FALLBACK_DURATION
-                Text(makeTimeString((frac * shownDur).toLong()), fontSize = 7.sp, lineHeight = 8.sp, color = PreviewRetroInk)
-                Text(makeTimeString(shownDur), fontSize = 7.sp, lineHeight = 8.sp, color = PreviewRetroInk)
-            }
-            Spacer(Modifier.height(3.dp))
-            Canvas(Modifier.fillMaxWidth().height(22.dp)) {
-                val n = 30
-                val gap = size.width / n
-                val barW = gap * 0.55f
-                for (i in 0 until n) {
-                    val wave = kotlin.math.abs(kotlin.math.sin(i * 1.7) * 0.5 + kotlin.math.sin(i * 0.53 + 1.3) * 0.5)
-                    val barH = size.height * (0.30f + 0.65f * wave.toFloat()).coerceIn(0.15f, 1f)
-                    drawRoundRect(
-                        color = if ((i + 0.5f) / n <= frac) cs.primary else PreviewRetroInk.copy(alpha = 0.25f),
-                        topLeft = Offset(gap * i + (gap - barW) / 2f, (size.height - barH) / 2f),
-                        size = Size(barW, barH),
-                        cornerRadius = androidx.compose.ui.geometry.CornerRadius(barW / 2f, barW / 2f),
-                    )
-                }
-            }
-        }
-        Spacer(Modifier.height(10.dp))
-        // Shuffle · previous · play · next · repeat, the middle three as keys. The keys share
-        // the width by weight, so all five fit however narrow the preview is; with fixed
-        // sizes the row ran wider than the phone and repeat fell off the edge.
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(6.dp),
-            modifier = Modifier.fillMaxWidth().padding(horizontal = 2.dp),
-        ) {
-            Box(Modifier.size(20.dp), contentAlignment = Alignment.Center) { MiniIcon(R.drawable.shuffle, textColor, 15) }
-            Box(Modifier.weight(1f).height(30.dp).clip(RoundedCornerShape(9.dp)).background(PreviewRetroCream).clickable { pc?.seekToPrevious() }, contentAlignment = Alignment.Center) {
-                MiniIcon(R.drawable.skip_previous, PreviewRetroInk, 17)
-            }
-            Box(Modifier.weight(1.3f).height(34.dp).clip(RoundedCornerShape(9.dp)).background(cs.primary).clickable { pc?.togglePlayPause() }, contentAlignment = Alignment.Center) {
-                MiniIcon(if (isPlaying) R.drawable.pause else R.drawable.play, Color.White, 19)
-            }
-            Box(Modifier.weight(1f).height(30.dp).clip(RoundedCornerShape(9.dp)).background(PreviewRetroCream).clickable { pc?.seekToNext() }, contentAlignment = Alignment.Center) {
-                MiniIcon(R.drawable.skip_next, PreviewRetroInk, 17)
-            }
-            Box(Modifier.size(20.dp), contentAlignment = Alignment.Center) { MiniIcon(R.drawable.repeat, textColor, 15) }
-        }
-        Spacer(Modifier.weight(0.3f))
-        // The dark tape-shell strip with Queue · Sleep timer · Lyrics.
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .clip(RoundedCornerShape(12.dp))
-                .background(Brush.verticalGradient(listOf(PreviewRetroShellTop, PreviewRetroShellBottom)))
-                .border(1.dp, PreviewRetroShellEdge, RoundedCornerShape(12.dp))
-                .padding(vertical = 6.dp),
-        ) {
-            PreviewBottomItems.forEach { (icon, label) ->
-                PeekItem(icon, stringResource(label), PreviewRetroCream, Modifier.weight(1f))
-            }
-        }
     }
 }
 

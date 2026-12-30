@@ -91,11 +91,8 @@
     <string name="shuffle_playlist_first_desc">Når du shuffler, spill alle sanger fra den originale spillelisten/albumet først, så lignende innhold</string>
     <string name="show_wrapped_card">Vis Wrapped-kort</string>
     <string name="skip_silence_desc">Hopp forbi stille deler av sanger</string>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title">En <annotation type="accent">gammeldags radio</annotation> spiller sangene dine</string>
-    <string name="whats_new_radio_player_desc">Et nytt spillerdesign: omslaget i et vindu, en skalanål som følger sangen, én knott for avspilling og pause og én for lydstyrken.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seks spillerdesign</annotation> å velge mellom</string>
-    <string name="whats_new_core_player_designs_desc">Klassisk, Ring, Fullt omslag, Plate, Kassett og Radio, farget etter sangen.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Tre spillerdesign</annotation> å velge mellom</string>
+    <string name="whats_new_core_player_designs_desc">Klassisk, Ring og Fullt omslag, farget etter sangen.</string>
     <string name="mixes">Mikser</string>
     <string name="parsed_from_link">Hentet fra lenke</string>
     <string name="and">og</string>
@@ -714,8 +711,6 @@
     <string name="player_design_classic">Klassisk</string>
     <string name="player_design_ring">Ring</string>
     <string name="player_design_full_art">Fullt omslag</string>
-    <string name="player_design_record">Plate</string>
-    <string name="player_design_cassette">Kassett</string>
     <string name="mini_player_design">Minispillerdesign</string>
     <string name="mini_player_design_desc">Velg hvordan minispilleren ser ut</string>
     <string name="mini_player_design_flat">Flat</string>

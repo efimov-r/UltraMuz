@@ -215,11 +215,8 @@
         <item quantity="other">%d pásiem</item>
     </plurals>
     <string name="delete_profile_desc">Odstrániť profil</string>
-    <string name="player_design_radio">Rádio</string>
-    <string name="whats_new_radio_player_title">Vaše skladby hrá <annotation type="accent">staré rádio</annotation></string>
-    <string name="whats_new_radio_player_desc">Nový vzhľad prehrávača: obal v okienku, ručička stupnice, ktorá sleduje skladbu, jeden gombík na prehrávanie a pozastavenie a druhý na hlasitosť.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Šesť vzhľadov prehrávača</annotation> na výber</string>
-    <string name="whats_new_core_player_designs_desc">Klasický, Prstenec, Celý obal, Platňa, Kazeta a Rádio, zafarbené podľa skladby.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Tri vzhľady prehrávača</annotation> na výber</string>
+    <string name="whats_new_core_player_designs_desc">Klasický, Prstenec a Celý obal, zafarbené podľa skladby.</string>
     <string name="mixes">Mixy</string>
     <string name="parsed_from_link">Načítané z odkazu</string>
     <string name="and">a</string>
@@ -722,8 +719,6 @@
     <string name="player_design_classic">Klasický</string>
     <string name="player_design_ring">Prstenec</string>
     <string name="player_design_full_art">Celý obal</string>
-    <string name="player_design_record">Platňa</string>
-    <string name="player_design_cassette">Kazeta</string>
     <string name="mini_player_design">Dizajn mini prehrávača</string>
     <string name="mini_player_design_desc">Vyberte, ako bude mini prehrávač vyzerať</string>
     <string name="mini_player_design_flat">Plochý</string>

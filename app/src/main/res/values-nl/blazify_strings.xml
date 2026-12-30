@@ -720,8 +720,6 @@
     <string name="player_design_classic">Klassiek</string>
     <string name="player_design_ring">Ring</string>
     <string name="player_design_full_art">Volledige hoes</string>
-    <string name="player_design_record">Plaat</string>
-    <string name="player_design_cassette">Cassette</string>
     <string name="mini_player_design">Ontwerp minispeler</string>
     <string name="mini_player_design_desc">Kies hoe de minispeler eruitziet</string>
     <string name="mini_player_design_flat">Plat</string>
@@ -840,8 +838,8 @@
     <string name="whats_new_recognition_wave_desc">Je ziet wanneer het luistert en zoekt, met tips als een nummer niet wordt gevonden.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Download</annotation> nummers om offline te luisteren</string>
     <string name="whats_new_core_downloads_desc">Tik op de pijl bij een nummer, album of afspeellijst en het speelt zonder verbinding.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Zes spelerontwerpen</annotation> om uit te kiezen</string>
-    <string name="whats_new_core_player_designs_desc">Klassiek, Ring, Volledige hoes, Plaat, Cassette en Radio, gekleurd door het nummer.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Drie spelerontwerpen</annotation> om uit te kiezen</string>
+    <string name="whats_new_core_player_designs_desc">Klassiek, Ring en Volledige hoes, gekleurd door het nummer.</string>
     <string name="whats_new_core_equalizer_title">Een <annotation type="accent">equalizer met 10 banden</annotation> en voorinstellingen</string>
     <string name="whats_new_core_equalizer_desc">Sleep elke band, kies een voorinstelling of importeer een AutoEQ-profiel voor je koptelefoon.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Slaaptimer</annotation> stopt de muziek voor je</string>
@@ -851,9 +849,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Je eigen muziek</annotation> speelt naast streaming</string>
     <string name="whats_new_core_local_music_desc">Muziekbestanden op je telefoon delen dezelfde bibliotheek, wachtrij en speler.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Look &amp; Feel</annotation> geeft de app een nieuwe stijl</string>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title">Een <annotation type="accent">ouderwetse radio</annotation> speelt je nummers</string>
-    <string name="whats_new_radio_player_desc">Een nieuw spelerontwerp: de hoes in het venster, een afstemnaald die het nummer volgt, één knop voor afspelen en pauzeren en één voor het volume.</string>
     <string name="whats_new_import_title">Haal afspeellijsten uit <annotation type="accent">elke app</annotation></string>
     <string name="whats_new_import_desc">Plak een link uit Spotify, Apple Music, YouTube Music, JioSaavn, Deezer of Gaana. Blazify herkent de app en vindt elk nummer.</string>
     <string name="together_paste">Plakken</string>

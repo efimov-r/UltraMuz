@@ -716,8 +716,6 @@
     <string name="player_design_classic">คลาสสิก</string>
     <string name="player_design_ring">วงแหวน</string>
     <string name="player_design_full_art">ภาพเต็มจอ</string>
-    <string name="player_design_record">แผ่นเสียง</string>
-    <string name="player_design_cassette">เทปคาสเซ็ต</string>
     <string name="mini_player_design">ดีไซน์มินิเพลเยอร์</string>
     <string name="mini_player_design_desc">เลือกหน้าตาของมินิเพลเยอร์</string>
     <string name="mini_player_design_flat">แบนราบ</string>
@@ -835,8 +833,8 @@
     <string name="whats_new_recognition_wave_desc">แสดงให้เห็นว่ากำลังฟังและค้นหาอยู่ พร้อมคำแนะนำเมื่อไม่พบเพลง</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">ดาวน์โหลด</annotation>เพลงไว้ฟังแบบออฟไลน์</string>
     <string name="whats_new_core_downloads_desc">แตะลูกศรบนเพลง อัลบั้ม หรือเพลย์ลิสต์ แล้วก็เล่นได้โดยไม่ต้องเชื่อมต่อ</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">ดีไซน์เครื่องเล่นหกแบบ</annotation>ให้เลือก</string>
-    <string name="whats_new_core_player_designs_desc">คลาสสิก วงแหวน ภาพเต็มจอ แผ่นเสียง เทปคาสเซ็ต และวิทยุ ใช้สีตามเพลง</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">ดีไซน์เครื่องเล่นสามแบบ</annotation>ให้เลือก</string>
+    <string name="whats_new_core_player_designs_desc">คลาสสิก วงแหวน และภาพเต็มจอ ใช้สีตามเพลง</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">อีควอไลเซอร์ 10 ย่าน</annotation> พร้อมพรีเซ็ต</string>
     <string name="whats_new_core_equalizer_desc">ลากแต่ละย่าน เลือกพรีเซ็ต หรือนำเข้าโปรไฟล์ AutoEQ สำหรับหูฟังของคุณ</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">ตั้งเวลาปิดเพลง</annotation> หยุดเพลงให้คุณ</string>
@@ -846,9 +844,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">เพลงของคุณเอง</annotation> เล่นคู่กับการสตรีม</string>
     <string name="whats_new_core_local_music_desc">ไฟล์เพลงในโทรศัพท์ของคุณใช้คลังเพลง คิว และเครื่องเล่นเดียวกัน</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">รูปลักษณ์และสไตล์</annotation> ปรับโฉมแอป</string>
-    <string name="player_design_radio">วิทยุ</string>
-    <string name="whats_new_radio_player_title"><annotation type="accent">วิทยุวินเทจ</annotation>เล่นเพลงของคุณ</string>
-    <string name="whats_new_radio_player_desc">ดีไซน์เครื่องเล่นใหม่: ปกอยู่ในหน้าต่างของวิทยุ เข็มหน้าปัดเคลื่อนตามเพลง ปุ่มหมุนหนึ่งใช้เล่นและหยุดชั่วคราว อีกปุ่มใช้ปรับระดับเสียง</string>
     <string name="whats_new_import_title">ย้ายเพลย์ลิสต์มาจาก<annotation type="accent">แอปไหนก็ได้</annotation></string>
     <string name="whats_new_import_desc">วางลิงก์จาก Spotify, Apple Music, YouTube Music, JioSaavn, Deezer หรือ Gaana แล้ว Blazify จะรู้ว่าเป็นแอปไหนและหาทุกเพลงให้</string>
     <string name="together_paste">วาง</string>

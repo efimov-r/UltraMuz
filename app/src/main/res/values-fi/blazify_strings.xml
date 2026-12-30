@@ -705,9 +705,6 @@
     <string name="player_design_classic">Klassinen</string>
     <string name="player_design_ring">Rengas</string>
     <string name="player_design_full_art">Koko kansikuva</string>
-    <string name="player_design_record">Levy</string>
-    <string name="player_design_cassette">Kasetti</string>
-    <string name="player_design_radio">Radio</string>
     <string name="mini_player_design">Minisoittimen ulkoasu</string>
     <string name="mini_player_design_desc">Valitse minisoittimen ulkoasu</string>
     <string name="mini_player_design_flat">Tasainen</string>
@@ -812,8 +809,6 @@
     <string name="whats_new_fewer_stops_desc">Lataukset säilyttävät kansikuvansa ilman yhteyttä, vioittuneet kopiot haetaan uudelleen, eivätkä nopeat napautukset enää pysäytä kappaletta.</string>
     <string name="whats_new_offline_search_title"><annotation type="accent">Haku</annotation> toimii ilman yhteyttä</string>
     <string name="whats_new_offline_search_desc">Se löytää ladatut, välimuistissa olevat ja paikalliset kappaleesi nimen, artistin tai albumin perusteella.</string>
-    <string name="whats_new_radio_player_title"><annotation type="accent">Vanha radio</annotation> soittaa kappaleitasi</string>
-    <string name="whats_new_radio_player_desc">Uusi soittimen ulkoasu: kansikuva ikkunassaan, kappaleen tahdissa liikkuva asteikon neula, yksi nuppi toistolle ja tauolle ja toinen äänenvoimakkuudelle.</string>
     <string name="whats_new_trending_title"><annotation type="accent">Nousussa</annotation> seuraa maatasi</string>
     <string name="whats_new_trending_desc">Listat ja uusi hylly etusivulla näyttävät, mikä on suosittua siellä, missä asut.</string>
     <string name="whats_new_keeps_playing_title">Seuraavaksi soiva <annotation type="accent">sopii tunnelmaasi</annotation></string>
@@ -824,8 +819,8 @@
     <string name="whats_new_recognition_wave_desc">Se näyttää, milloin se kuuntelee ja etsii, ja antaa vinkkejä, jos kappaletta ei löydy.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Lataa</annotation> kappaleita offline-toistoa varten</string>
     <string name="whats_new_core_downloads_desc">Napauta kappaleen, albumin tai soittolistan nuolta, niin se soi ilman yhteyttä.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Kuusi soittimen ulkoasua</annotation> valittavana</string>
-    <string name="whats_new_core_player_designs_desc">Klassinen, Rengas, Koko kansikuva, Levy, Kasetti ja Radio, kappaleen mukaan väritettyinä.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Kolme soittimen ulkoasua</annotation> valittavana</string>
+    <string name="whats_new_core_player_designs_desc">Klassinen, Rengas ja Koko kansikuva, kappaleen mukaan väritettyinä.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">10-kaistainen taajuuskorjain</annotation> esiasetuksineen</string>
     <string name="whats_new_core_equalizer_desc">Vedä kaistoja, valitse esiasetus tai tuo kuulokkeillesi AutoEQ-profiili.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Uniajastin</annotation> pysäyttää musiikin puolestasi</string>

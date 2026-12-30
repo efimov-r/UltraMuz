@@ -728,8 +728,6 @@
     <string name="player_design_classic">Klasyczny</string>
     <string name="player_design_ring">Pierścień</string>
     <string name="player_design_full_art">Pełna okładka</string>
-    <string name="player_design_record">Płyta</string>
-    <string name="player_design_cassette">Kaseta</string>
     <string name="mini_player_design">Wygląd miniodtwarzacza</string>
     <string name="mini_player_design_desc">Wybierz, jak wygląda miniodtwarzacz</string>
     <string name="mini_player_design_flat">Płaski</string>
@@ -850,8 +848,8 @@
     <string name="whats_new_recognition_wave_desc">Pokazuje, kiedy słucha i szuka, oraz daje wskazówki, gdy utwór nie zostanie znaleziony.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Pobieraj</annotation> utwory do słuchania offline</string>
     <string name="whats_new_core_downloads_desc">Stuknij strzałkę przy utworze, albumie lub playliście, a zagra bez połączenia.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sześć wyglądów odtwarzacza</annotation> do wyboru</string>
-    <string name="whats_new_core_player_designs_desc">Klasyczny, Pierścień, Pełna okładka, Płyta, Kaseta i Radio, w kolorach utworu.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Trzy wyglądy odtwarzacza</annotation> do wyboru</string>
+    <string name="whats_new_core_player_designs_desc">Klasyczny, Pierścień i Pełna okładka, w kolorach utworu.</string>
     <string name="whats_new_core_equalizer_title"><annotation type="accent">10-pasmowy korektor</annotation> z ustawieniami wstępnymi</string>
     <string name="whats_new_core_equalizer_desc">Przeciągaj każde pasmo, wybierz ustawienie wstępne lub zaimportuj profil AutoEQ dla swoich słuchawek.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Wyłącznik czasowy</annotation> zatrzyma muzykę za Ciebie</string>
@@ -861,9 +859,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Twoja własna muzyka</annotation> obok streamingu</string>
     <string name="whats_new_core_local_music_desc">Pliki muzyczne z telefonu mają tę samą bibliotekę, kolejkę i odtwarzacz.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Wygląd i styl</annotation> odmienia aplikację</string>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title"><annotation type="accent">Stare radio</annotation> odtwarza utwory</string>
-    <string name="whats_new_radio_player_desc">Nowy wygląd odtwarzacza: okładka w okienku, wskazówka skali, która podąża za utworem, jedno pokrętło do odtwarzania i wstrzymywania, a drugie do głośności.</string>
     <string name="whats_new_import_title">Przenieś playlisty z <annotation type="accent">dowolnej aplikacji</annotation></string>
     <string name="whats_new_import_desc">Wklej link ze Spotify, Apple Music, YouTube Music, JioSaavn, Deezer lub Gaana. Blazify rozpozna aplikację i znajdzie każdy utwór.</string>
     <string name="together_paste">Wklej</string>

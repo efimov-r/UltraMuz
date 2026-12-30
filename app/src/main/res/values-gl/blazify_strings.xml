@@ -436,11 +436,8 @@
     <string name="swipe_song_to_add">Escorrega á esquerda para engadir a canción á cola ou á dereita para reproducir a seguinte</string>
     <string name="swipe_song_to_remove">Escorrega para eliminar a canción da lista de reprodución</string>
     <string name="youtube_music_lyrics_note">NOTA: as letras de YouTube Music amosaranse automaticamente cando non haxa outra fonte dispoñible. Polo xeral, non están sincronizadas</string>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title">Unha <annotation type="accent">radio antiga</annotation> reproduce as túas cancións</string>
-    <string name="whats_new_radio_player_desc">Un novo deseño de reprodutor: a portada na súa xanela, unha agulla do dial que segue a canción, un mando para reproducir e pausar e outro para o volume.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Seis deseños de reprodutor</annotation> para escoller</string>
-    <string name="whats_new_core_player_designs_desc">Clásico, Anel, Portada completa, Vinilo, Casete e Radio, coas cores da canción.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Tres deseños de reprodutor</annotation> para escoller</string>
+    <string name="whats_new_core_player_designs_desc">Clásico, Anel e Portada completa, coas cores da canción.</string>
     <string name="seek_amount">Salto ao avanzar</string>
     <string name="seek_amount_description">Canto salta un toque dobre na portada ou un xiro do disco: %1$d segundos</string>
     <string name="seek_amount_seconds">%1$d segundos</string>
@@ -718,8 +715,6 @@
     <string name="player_design_classic">Clásico</string>
     <string name="player_design_ring">Anel</string>
     <string name="player_design_full_art">Portada completa</string>
-    <string name="player_design_record">Disco</string>
-    <string name="player_design_cassette">Casete</string>
     <string name="mini_player_design">Deseño do minirreprodutor</string>
     <string name="mini_player_design_desc">Escolle o aspecto do minirreprodutor</string>
     <string name="mini_player_design_flat">Plano</string>

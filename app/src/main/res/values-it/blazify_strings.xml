@@ -725,8 +725,6 @@
     <string name="player_design_classic">Classico</string>
     <string name="player_design_ring">Anello</string>
     <string name="player_design_full_art">Copertina intera</string>
-    <string name="player_design_record">Disco</string>
-    <string name="player_design_cassette">Cassetta</string>
     <string name="mini_player_design">Stile del mini lettore</string>
     <string name="mini_player_design_desc">Scegli l\'aspetto del mini lettore</string>
     <string name="mini_player_design_flat">Piatto</string>
@@ -842,8 +840,8 @@
     <string name="whats_new_recognition_wave_desc">Mostra quando sta ascoltando e cercando, con consigli quando un brano non viene trovato.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Scarica</annotation> i brani per ascoltarli offline</string>
     <string name="whats_new_core_downloads_desc">Tocca la freccia su un brano, album o playlist e si riproduce senza connessione.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Sei stili di lettore</annotation> tra cui scegliere</string>
-    <string name="whats_new_core_player_designs_desc">Classico, Anello, Copertina intera, Disco, Cassetta e Radio, colorati dal brano.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Tre stili di lettore</annotation> tra cui scegliere</string>
+    <string name="whats_new_core_player_designs_desc">Classico, Anello e Copertina intera, colorati dal brano.</string>
     <string name="whats_new_core_equalizer_title">Un <annotation type="accent">equalizzatore a 10 bande</annotation> con preimpostazioni</string>
     <string name="whats_new_core_equalizer_desc">Trascina ogni banda, scegli una preimpostazione o importa un profilo AutoEQ per le tue cuffie.</string>
     <string name="whats_new_core_sleep_timer_title">Il <annotation type="accent">timer</annotation> ferma la musica per te</string>
@@ -853,9 +851,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">La tua musica</annotation> suona accanto allo streaming</string>
     <string name="whats_new_core_local_music_desc">I file musicali sul telefono condividono la stessa libreria, coda e lettore.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspetto e stile</annotation> rinnova l\'app</string>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title">Una <annotation type="accent">radio d\'epoca</annotation> suona i tuoi brani</string>
-    <string name="whats_new_radio_player_desc">Un nuovo stile di lettore: la copertina nella sua finestra, una lancetta che segue il brano, una manopola per riprodurre e mettere in pausa e una per il volume.</string>
     <string name="whats_new_import_title">Porta le playlist da <annotation type="accent">qualsiasi app</annotation></string>
     <string name="whats_new_import_desc">Incolla un link da Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Blazify riconosce l\'app e trova ogni brano.</string>
     <string name="together_paste">Incolla</string>

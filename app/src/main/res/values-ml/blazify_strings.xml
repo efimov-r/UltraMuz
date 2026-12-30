@@ -705,9 +705,6 @@
     <string name="player_design_classic">ക്ലാസിക്</string>
     <string name="player_design_ring">റിംഗ്</string>
     <string name="player_design_full_art">ഫുൾ ആർട്ട്</string>
-    <string name="player_design_record">റെക്കോർഡ്</string>
-    <string name="player_design_cassette">കാസറ്റ്</string>
-    <string name="player_design_radio">റേഡിയോ</string>
     <string name="mini_player_design">മിനി-പ്ലെയർ ഡിസൈൻ</string>
     <string name="mini_player_design_desc">മിനി-പ്ലെയർ എങ്ങനെ കാണപ്പെടണമെന്ന് തിരഞ്ഞെടുക്കുക</string>
     <string name="mini_player_design_flat">ഫ്ലാറ്റ്</string>
@@ -812,8 +809,6 @@
     <string name="whats_new_fewer_stops_desc">ഡൗൺലോഡുകൾ ഓഫ്‌ലൈനിലും കവറുകൾ സൂക്ഷിക്കുന്നു, കേടായ പകർപ്പുകൾ വീണ്ടും എടുക്കുന്നു, വേഗത്തിലുള്ള ടാപ്പുകൾ ഇനി പാട്ട് നിർത്തില്ല.</string>
     <string name="whats_new_offline_search_title">കണക്ഷനില്ലാതെയും <annotation type="accent">തിരയൽ</annotation> പ്രവർത്തിക്കും</string>
     <string name="whats_new_offline_search_desc">ഡൗൺലോഡ് ചെയ്തതും കാഷ് ചെയ്തതും ലോക്കലുമായ പാട്ടുകൾ പേര്, ആർട്ടിസ്റ്റ് അല്ലെങ്കിൽ ആൽബം ഉപയോഗിച്ച് കണ്ടെത്തുന്നു.</string>
-    <string name="whats_new_radio_player_title">ഒരു <annotation type="accent">പഴയകാല റേഡിയോ</annotation> നിങ്ങളുടെ പാട്ടുകൾ പ്ലേ ചെയ്യുന്നു</string>
-    <string name="whats_new_radio_player_desc">ഒരു പുതിയ പ്ലെയർ ഡിസൈൻ: ജനലിൽ കവർ, പാട്ടിനെ പിന്തുടരുന്ന ഡയൽ സൂചി, പ്ലേ ചെയ്യാനും പോസ് ചെയ്യാനും ഒരു നോബ്, ശബ്ദത്തിന് മറ്റൊന്ന്.</string>
     <string name="whats_new_trending_title"><annotation type="accent">ട്രെൻഡിംഗ്</annotation> നിങ്ങളുടെ രാജ്യത്തെ പിന്തുടരുന്നു</string>
     <string name="whats_new_trending_desc">നിങ്ങൾ താമസിക്കുന്നിടത്ത് എന്താണ് ജനപ്രിയമെന്ന് ചാർട്ടുകളും ഹോമിലെ പുതിയ ഷെൽഫും കാണിക്കുന്നു.</string>
     <string name="whats_new_keeps_playing_title">അടുത്തത് <annotation type="accent">നിങ്ങളുടെ മൂഡിന് ചേരുന്നു</annotation></string>
@@ -824,8 +819,8 @@
     <string name="whats_new_recognition_wave_desc">അത് കേൾക്കുമ്പോഴും തിരയുമ്പോഴും കാണിക്കുന്നു, പാട്ട് കണ്ടെത്താത്തപ്പോൾ നുറുങ്ങുകളും നൽകുന്നു.</string>
     <string name="whats_new_core_downloads_title">ഓഫ്‌ലൈനായി പ്ലേ ചെയ്യാൻ പാട്ടുകൾ <annotation type="accent">ഡൗൺലോഡ് ചെയ്യുക</annotation></string>
     <string name="whats_new_core_downloads_desc">ഒരു പാട്ടിലോ ആൽബത്തിലോ പ്ലേലിസ്റ്റിലോ ഉള്ള അമ്പടയാളം ടാപ്പ് ചെയ്യുക, അത് കണക്ഷനില്ലാതെ പ്ലേ ചെയ്യും.</string>
-    <string name="whats_new_core_player_designs_title">തിരഞ്ഞെടുക്കാൻ <annotation type="accent">ആറ് പ്ലെയർ ഡിസൈനുകൾ</annotation></string>
-    <string name="whats_new_core_player_designs_desc">ക്ലാസിക്, റിംഗ്, ഫുൾ ആർട്ട്, റെക്കോർഡ്, കാസറ്റ്, റേഡിയോ, പാട്ടിനനുസരിച്ച് നിറം മാറുന്നവ.</string>
+    <string name="whats_new_core_player_designs_title">തിരഞ്ഞെടുക്കാൻ <annotation type="accent">മൂന്ന് പ്ലെയർ ഡിസൈനുകൾ</annotation></string>
+    <string name="whats_new_core_player_designs_desc">ക്ലാസിക്, റിംഗ്, ഫുൾ ആർട്ട്, പാട്ടിനനുസരിച്ച് നിറം മാറുന്നവ.</string>
     <string name="whats_new_core_equalizer_title">പ്രീസെറ്റുകളോടുകൂടിയ <annotation type="accent">10-ബാൻഡ് ഇക്വലൈസർ</annotation></string>
     <string name="whats_new_core_equalizer_desc">ഓരോ ബാൻഡും വലിക്കുക, ഒരു പ്രീസെറ്റ് തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ നിങ്ങളുടെ ഹെഡ്‌ഫോണിനായി ഒരു AutoEQ പ്രൊഫൈൽ ഇമ്പോർട്ട് ചെയ്യുക.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">സ്ലീപ്പ് ടൈമർ</annotation> നിങ്ങൾക്കായി സംഗീതം നിർത്തുന്നു</string>

@@ -38,23 +38,20 @@ val LiveRed = Color(0xFFFF5252)
  * that is stuck rather than a station that is live.
  */
 @Composable
-fun LiveBadge(
-    modifier: Modifier = Modifier,
-    color: Color = LiveRed,
-) {
+fun LiveBadge(modifier: Modifier = Modifier) {
     Row(
         verticalAlignment = Alignment.CenterVertically,
         modifier =
             modifier
                 .clip(RoundedCornerShape(percent = 50))
-                .background(color.copy(alpha = 0.18f))
+                .background(LiveRed.copy(alpha = 0.18f))
                 .padding(horizontal = 8.dp, vertical = 3.dp),
     ) {
         Box(
             Modifier
                 .size(6.dp)
                 .clip(CircleShape)
-                .background(color),
+                .background(LiveRed),
         )
         Spacer(Modifier.width(5.dp))
         Text(
@@ -62,7 +59,7 @@ fun LiveBadge(
             style = MaterialTheme.typography.labelSmall,
             fontWeight = FontWeight.Bold,
             letterSpacing = 0.8.sp,
-            color = color,
+            color = LiveRed,
         )
     }
 }

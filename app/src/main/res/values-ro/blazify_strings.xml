@@ -724,8 +724,6 @@
     <string name="player_design_classic">Clasic</string>
     <string name="player_design_ring">Inel</string>
     <string name="player_design_full_art">Copertă completă</string>
-    <string name="player_design_record">Vinil</string>
-    <string name="player_design_cassette">Casetă</string>
     <string name="mini_player_design">Designul mini-playerului</string>
     <string name="mini_player_design_desc">Alege cum arată mini-playerul</string>
     <string name="mini_player_design_flat">Plat</string>
@@ -845,8 +843,8 @@
     <string name="whats_new_recognition_wave_desc">Arată când ascultă și când caută, cu sfaturi când o melodie nu este găsită.</string>
     <string name="whats_new_core_downloads_title"><annotation type="accent">Descarcă</annotation> melodii pentru a le asculta offline</string>
     <string name="whats_new_core_downloads_desc">Atinge săgeata de pe o melodie, un album sau un playlist și va fi redat fără conexiune.</string>
-    <string name="whats_new_core_player_designs_title"><annotation type="accent">Șase designuri de player</annotation> din care să alegi</string>
-    <string name="whats_new_core_player_designs_desc">Clasic, Inel, Copertă completă, Vinil, Casetă și Radio, colorate după melodie.</string>
+    <string name="whats_new_core_player_designs_title"><annotation type="accent">Trei designuri de player</annotation> din care să alegi</string>
+    <string name="whats_new_core_player_designs_desc">Clasic, Inel și Copertă completă, colorate după melodie.</string>
     <string name="whats_new_core_equalizer_title">Un <annotation type="accent">egalizator cu 10 benzi</annotation> cu presetări</string>
     <string name="whats_new_core_equalizer_desc">Trage fiecare bandă, alege o presetare sau importă un profil AutoEQ pentru căștile tale.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Temporizatorul de somn</annotation> oprește muzica pentru tine</string>
@@ -856,9 +854,6 @@
     <string name="whats_new_core_local_music_title"><annotation type="accent">Muzica ta</annotation> se redă alături de streaming</string>
     <string name="whats_new_core_local_music_desc">Fișierele de muzică de pe telefon folosesc aceeași bibliotecă, coadă și player.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspect și stil</annotation> restilizează aplicația</string>
-    <string name="player_design_radio">Radio</string>
-    <string name="whats_new_radio_player_title">Un <annotation type="accent">radio de epocă</annotation> îți cântă melodiile</string>
-    <string name="whats_new_radio_player_desc">Un nou design de player: coperta în fereastra ei, un ac de scală care urmează melodia, un buton pentru redare și pauză și unul pentru volum.</string>
     <string name="whats_new_import_title">Adu playlisturi din <annotation type="accent">orice aplicație</annotation></string>
     <string name="whats_new_import_desc">Lipește un link din Spotify, Apple Music, YouTube Music, JioSaavn, Deezer sau Gaana. Blazify recunoaște aplicația și găsește fiecare melodie.</string>
     <string name="together_paste">Lipește</string>

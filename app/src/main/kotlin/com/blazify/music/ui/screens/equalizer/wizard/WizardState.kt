@@ -61,21 +61,22 @@ data class EQProfileVariant(
     val source: String = "unknown",
     val rig: String = "unknown"
 ) {
-    val displayName: String
-        get() = buildString {
+    /** The name with what sets this variant apart; [velourPads] are those words in the app's language. */
+    fun displayName(velourPads: String): String =
+        buildString {
             append(name)
             if (variant != null) {
                 append(" - $variant")
             }
             when {
                 isANC -> append(" (ANC)")
-                isPadModified -> append(" (Velour pads)")
+                isPadModified -> append(" ($velourPads)")
             }
         }
 
-    val sourceDisplay: String
-        get() = if (source != "unknown") "Source: $source" else ""
+    val hasSource: Boolean
+        get() = source != "unknown"
 
-    val rigDisplay: String
-        get() = if (rig != "unknown") "Rig: $rig" else ""
+    val hasRig: Boolean
+        get() = rig != "unknown"
 }

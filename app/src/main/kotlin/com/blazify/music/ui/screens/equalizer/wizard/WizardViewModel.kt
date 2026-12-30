@@ -3,6 +3,7 @@ package com.blazify.music.ui.screens.equalizer.wizard
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.blazify.music.R
 import com.blazify.music.eq.data.EQProfileRepository
 import com.blazify.music.eq.data.GitHubAutoEqSearch
 import com.blazify.music.eq.data.SavedEQProfile
@@ -49,7 +50,7 @@ class WizardViewModel @Inject constructor(
                 _state.update {
                     it.copy(
                         isLoading = false,
-                        error = "Failed to load AutoEQ database"
+                        error = context.getString(R.string.wizard_error_database)
                     )
                 }
             } else {
@@ -97,7 +98,7 @@ class WizardViewModel @Inject constructor(
                     it.copy(
                         models = emptyList(),
                         isLoading = false,
-                        error = "Failed to search models: ${e.message}"
+                        error = context.getString(R.string.wizard_error_search, e.message)
                     )
                 }
             }
@@ -123,7 +124,7 @@ class WizardViewModel @Inject constructor(
                     _state.update {
                         it.copy(
                             isLoading = false,
-                            error = "No EQ profiles found for $modelName"
+                            error = context.getString(R.string.wizard_error_no_profiles, modelName)
                         )
                     }
                     return@launch
@@ -167,7 +168,7 @@ class WizardViewModel @Inject constructor(
                     it.copy(
                         variants = emptyList(),
                         isLoading = false,
-                        error = "Failed to load variants: ${e.message}"
+                        error = context.getString(R.string.wizard_error_variants, e.message)
                     )
                 }
             }
@@ -276,7 +277,7 @@ class WizardViewModel @Inject constructor(
                     _state.update {
                         it.copy(
                             isLoading = false,
-                            error = "Failed to load any EQ profiles for the selected variants"
+                            error = context.getString(R.string.wizard_error_load)
                         )
                     }
                 }
@@ -284,7 +285,7 @@ class WizardViewModel @Inject constructor(
                 _state.update {
                     it.copy(
                         isLoading = false,
-                        error = "Failed to save profiles: ${e.message}"
+                        error = context.getString(R.string.wizard_error_save, e.message)
                     )
                 }
             }

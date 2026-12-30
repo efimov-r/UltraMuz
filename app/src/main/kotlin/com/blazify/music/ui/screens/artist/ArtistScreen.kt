@@ -1243,7 +1243,7 @@ private fun ArtistHeader(
                 modifier = Modifier.fillMaxWidth(),
             ) {
                 ArtistHeaderName(
-                    name = name.ifEmpty { "Unknown" },
+                    name = name.ifEmpty { stringResource(R.string.unknown) },
                     modifier = Modifier.weight(1f),
                 )
                 Spacer(Modifier.width(12.dp))

@@ -161,7 +161,7 @@ fun EqEditor(
             title = stringResource(R.string.eq_preamp),
             trailing = {
                 Text(
-                    text = "%+.1f dB".format(preamp),
+                    text = stringResource(R.string.unit_db, "%+.1f".format(preamp)),
                     style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.primary,
                 )

@@ -8,4 +8,31 @@
     <string name="whats_new_lyrics_window_title"><annotation type="accent">Текст песни целиком</annotation>: читайте и копируйте</string>
     <string name="whats_new_lyrics_window_desc">С переводом, из выбранных вами источников.</string>
     <string name="whats_new_look_desc">Тема, плеер, мини-плеер и Главная, с живым предпросмотром по ходу настройки.</string>
+
+    <string name="account_guest">Гость</string>
+    <string name="ai_custom">Свой вариант</string>
+    <string name="backup_account_number">Аккаунт № %1$s</string>
+    <string name="backup_account_unnamed">Аккаунт YouTube</string>
+    <string name="eq_import_invalid_file">в файле нет полос эквалайзера, или их значения выходят за допустимые пределы</string>
+    <string name="playback_error_code">Код: %1$s (%2$d)</string>
+    <string name="sleep_timer_minutes">%1$d мин</string>
+    <string name="unit_db">%1$s дБ</string>
+    <string name="unit_hz">%1$d Гц</string>
+    <string name="unit_kbps">%1$d кбит/с</string>
+    <string name="wizard_error_database">Не удалось загрузить базу данных AutoEQ</string>
+    <string name="wizard_error_search">Не удалось найти модели: %1$s</string>
+    <string name="wizard_error_no_profiles">Нет профилей эквалайзера для %1$s</string>
+    <string name="wizard_error_variants">Не удалось загрузить варианты: %1$s</string>
+    <string name="wizard_error_load">Не удалось загрузить ни один профиль для выбранных вариантов</string>
+    <string name="wizard_error_save">Не удалось сохранить профили: %1$s</string>
+    <string name="wizard_source">Источник: %1$s</string>
+    <string name="wizard_rig">Стенд: %1$s</string>
+    <string name="wizard_velour_pads">Велюровые амбушюры</string>
+    <string name="sample_mood_energize">Энергия</string>
+    <string name="sample_mood_relax">Отдых</string>
+    <string name="sample_mood_feel_good">Хорошее настроение</string>
+    <string name="sample_mood_commute">В дорогу</string>
+    <string name="sample_mood_focus">Концентрация</string>
+    <string name="sample_mood_workout">Тренировка</string>
+    <string name="sample_mood_party">Вечеринка</string>
 </resources>

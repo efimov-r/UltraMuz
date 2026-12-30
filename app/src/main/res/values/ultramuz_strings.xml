@@ -9,4 +9,33 @@
     <string name="whats_new_lyrics_window_title"><annotation type="accent">The whole lyrics</annotation> to read and copy</string>
     <string name="whats_new_lyrics_window_desc">With translation, from the sources you choose.</string>
     <string name="whats_new_look_desc">Theme, player, mini-player and Home, with a live preview as you go.</string>
+
+    <!-- Texts that used to be written in the code, in English for everyone. -->
+    <string name="account_guest">Guest</string>
+    <string name="ai_custom">Custom</string>
+    <string name="backup_account_number">Account #%1$s</string>
+    <string name="backup_account_unnamed">YouTube Account</string>
+    <string name="eq_import_invalid_file">there are no equalizer bands in this file, or their values are out of range</string>
+    <string name="playback_error_code">Code: %1$s (%2$d)</string>
+    <string name="sleep_timer_minutes">%1$dm</string>
+    <string name="unit_db">%1$s dB</string>
+    <string name="unit_hz">%1$d Hz</string>
+    <string name="unit_kbps">%1$d Kbps</string>
+    <string name="wizard_error_database">Failed to load AutoEQ database</string>
+    <string name="wizard_error_search">Failed to search models: %1$s</string>
+    <string name="wizard_error_no_profiles">No EQ profiles found for %1$s</string>
+    <string name="wizard_error_variants">Failed to load variants: %1$s</string>
+    <string name="wizard_error_load">Failed to load any EQ profiles for the selected variants</string>
+    <string name="wizard_error_save">Failed to save profiles: %1$s</string>
+    <string name="wizard_source">Source: %1$s</string>
+    <string name="wizard_rig">Rig: %1$s</string>
+    <string name="wizard_velour_pads">Velour pads</string>
+    <!-- Sample mood chips on the drawn phones, as YouTube Music lists them on Home. -->
+    <string name="sample_mood_energize">Energize</string>
+    <string name="sample_mood_relax">Relax</string>
+    <string name="sample_mood_feel_good">Feel good</string>
+    <string name="sample_mood_commute">Commute</string>
+    <string name="sample_mood_focus">Focus</string>
+    <string name="sample_mood_workout">Workout</string>
+    <string name="sample_mood_party">Party</string>
 </resources>

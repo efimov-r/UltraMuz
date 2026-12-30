@@ -169,15 +169,20 @@ fun BlazeSleepTimerDialog(
 
                     Spacer(Modifier.height(8.dp))
 
+                    // Equal shares of the row: "15 мин" is wider than "15m", and four chips sized
+                    // to their own words would not fit a narrow phone.
                     Row(
+                        modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         listOf(15, 30, 45, 60).forEach { minutes ->
                             val selected = !useSongs && selectedMinutes == minutes
                             Box(
+                                contentAlignment = Alignment.Center,
                                 modifier =
                                     Modifier
+                                        .weight(1f)
                                         .clip(RoundedCornerShape(18.dp))
                                         .background(
                                             if (selected) accent
@@ -187,11 +192,12 @@ fun BlazeSleepTimerDialog(
                                             sleepTimerValue = minutes.toFloat()
                                             useSongs = false
                                         }
-                                        .padding(horizontal = 18.dp, vertical = 10.dp),
+                                        .padding(horizontal = 4.dp, vertical = 10.dp),
                             ) {
                                 Text(
-                                    text = "${minutes}m",
+                                    text = stringResource(R.string.sleep_timer_minutes, minutes),
                                     fontWeight = FontWeight.Bold,
+                                    maxLines = 1,
                                     color =
                                         if (selected) Color.White
                                         else MaterialTheme.colorScheme.onSurface,

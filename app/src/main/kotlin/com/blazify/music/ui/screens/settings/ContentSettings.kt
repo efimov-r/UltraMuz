@@ -46,6 +46,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -91,6 +92,8 @@ import com.blazify.music.lyrics.LyricsProviderRegistry
 import com.blazify.music.ui.utils.backToMain
 import com.blazify.music.utils.rememberEnumPreference
 import com.blazify.music.utils.rememberPreference
+import java.text.Collator
+import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -150,6 +153,17 @@ fun ContentSettings(
         )
     }
 
+    // Android names the countries in the app's language, and the list goes by those names: the ones
+    // in CountryCodeToName are English, whatever language the app is in.
+    val locale = LocalConfiguration.current.locales[0]
+    val countryNames =
+        remember(locale) {
+            CountryCodeToName.keys
+                .map { it to Locale.Builder().setRegion(it).build().getDisplayCountry(locale) }
+                .sortedWith(compareBy(Collator.getInstance(locale)) { it.second })
+                .toMap()
+        }
+
     var showContentCountryDialog by rememberSaveable {
         mutableStateOf(false)
     }
@@ -163,9 +177,9 @@ fun ContentSettings(
             },
             title = stringResource(R.string.content_country),
             current = contentCountry,
-            values = (listOf(SYSTEM_DEFAULT) + CountryCodeToName.keys.toList()),
+            values = (listOf(SYSTEM_DEFAULT) + countryNames.keys.toList()),
             valueText = {
-                CountryCodeToName.getOrElse(it) { stringResource(R.string.system_default) }
+                countryNames.getOrElse(it) { stringResource(R.string.system_default) }
             }
         )
     }
@@ -277,7 +291,7 @@ fun ContentSettings(
                     title = { Text(stringResource(R.string.content_country)) },
                     description = {
                         Text(
-                            CountryCodeToName.getOrElse(contentCountry) { stringResource(R.string.system_default) }
+                            countryNames.getOrElse(contentCountry) { stringResource(R.string.system_default) }
                         )
                     },
                     onClick = { showContentCountryDialog = true }

@@ -76,6 +76,7 @@ fun UpdaterScreen(
     var changelogContent by remember { mutableStateOf<String?>(null) }
     var checkError by remember { mutableStateOf<String?>(null) }
     val failedToCheckUpdatesTemplate = stringResource(R.string.failed_to_check_updates)
+    val unknownError = stringResource(R.string.error_unknown)
 
     val coroutineScope = rememberCoroutineScope()
 
@@ -95,7 +96,7 @@ fun UpdaterScreen(
                         }
                         checkedOnce = true
                     }.onFailure {
-                        checkError = String.format(failedToCheckUpdatesTemplate, it.message ?: "Unknown error")
+                        checkError = String.format(failedToCheckUpdatesTemplate, it.message ?: unknownError)
                     }
             }
             isChecking = false

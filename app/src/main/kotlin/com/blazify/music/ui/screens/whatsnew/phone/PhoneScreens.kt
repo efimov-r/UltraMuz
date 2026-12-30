@@ -54,9 +54,6 @@ internal const val TRENDING_ARROW_Y = 276.5f
 /** How far Home scrolls to bring the Trending shelf above the mini player. */
 internal const val TRENDING_SCROLL = 120f
 
-// Sample mood chips, as YouTube Music lists them under Home's search bar.
-private val MOODS = listOf("Energize", "Relax", "Feel good", "Commute", "Focus")
-
 private const val PLAYLIST = "Mira Vale Mix"
 
 /**
@@ -101,7 +98,7 @@ internal fun DrawScope.home(
 
         // Mood chips, running off the edge.
         var chipX = 4.4f
-        MOODS.forEach { mood ->
+        a.moods.forEach { mood ->
             val width = textWidth(m, mood, 5f, u) + 10f
             pill(c.raised, chipX, 141f, width, 11f, u)
             centredText(m, mood, chipX + width / 2f, 146.5f, 5f, c.ink, u, bold = false)

@@ -341,7 +341,7 @@ class BackupRestoreViewModel @Inject constructor(
                             } else null
 
                             val accountName = if (hasAuthData) {
-                                extractAccountNameFromPrefs(content) ?: "YouTube Account"
+                                extractAccountNameFromPrefs(context, content) ?: context.getString(R.string.backup_account_unnamed)
                             } else null
 
                             return BackupPreviewInfo(
@@ -363,10 +363,10 @@ class BackupRestoreViewModel @Inject constructor(
         }
     }
 
-    private fun extractAccountNameFromPrefs(content: String): String? {
+    private fun extractAccountNameFromPrefs(context: Context, content: String): String? {
         val sessionPattern = Regex("""(?:SESSION_INDEX|sessionIndex|session)_?\s*["':]*\s*(\d+)""")
         val index = sessionPattern.find(content)?.groupValues?.getOrNull(1)
-        return if (index != null) "Account #$index" else null
+        return if (index != null) context.getString(R.string.backup_account_number, index) else null
     }
 
     private fun extractCookieFromPrefs(content: String): String? {

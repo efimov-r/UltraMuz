@@ -1,7 +1,9 @@
 package com.blazify.music.ui.screens.equalizer
 
+import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.blazify.music.R
 import com.blazify.music.eq.AudioEffectsService
 import com.blazify.music.eq.EqualizerService
 import com.blazify.music.eq.data.EQProfileRepository
@@ -9,6 +11,7 @@ import com.blazify.music.eq.data.EqPresets
 import com.blazify.music.eq.data.ParametricEQParser
 import com.blazify.music.eq.data.SavedEQProfile
 import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -16,6 +19,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import timber.log.Timber
 import java.io.InputStream
 import javax.inject.Inject
 
@@ -25,6 +29,7 @@ import javax.inject.Inject
  */
 @HiltViewModel
 class EQViewModel @Inject constructor(
+    @ApplicationContext private val context: Context,
     private val eqProfileRepository: EQProfileRepository,
     private val equalizerService: EqualizerService,
     private val audioEffectsService: AudioEffectsService,
@@ -209,7 +214,7 @@ class EQViewModel @Inject constructor(
                         eqProfileRepository.setActiveProfile(profileId)
                         _state.update { it.copy(eqEnabled = false) }
                     }.onFailure { e ->
-                        _state.update { it.copy(error = e.message ?: "Unknown error") }
+                        _state.update { it.copy(error = e.message ?: context.getString(R.string.error_unknown)) }
                     }
                 }
             }
@@ -253,7 +258,8 @@ class EQViewModel @Inject constructor(
                 // Validate the parsed EQ
                 val validationErrors = ParametricEQParser.validate(parametricEQ)
                 if (validationErrors.isNotEmpty()) {
-                    onError(Exception("Invalid EQ file: ${validationErrors.first()}"))
+                    Timber.w("Invalid EQ file: ${validationErrors.first()}")
+                    onError(Exception(context.getString(R.string.eq_import_invalid_file)))
                     return@launch
                 }
 
@@ -266,7 +272,7 @@ class EQViewModel @Inject constructor(
                 _state.update { it.copy(importStatus = "Successfully imported $profileName") }
                 onSuccess()
             } catch (e: Exception) {
-                onError(Exception("Failed to import EQ profile: ${e.message}"))
+                onError(e)
             }
         }
     }

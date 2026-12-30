@@ -822,7 +822,13 @@ internal fun ThemePhonePreview(
                 horizontalArrangement = Arrangement.spacedBy(4.dp),
                 modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState(), enabled = false),
             ) {
-                listOf("Energize", "Feel good", "Relax", "Workout", "Party").forEach { label ->
+                listOf(
+                    stringResource(R.string.sample_mood_energize),
+                    stringResource(R.string.sample_mood_feel_good),
+                    stringResource(R.string.sample_mood_relax),
+                    stringResource(R.string.sample_mood_workout),
+                    stringResource(R.string.sample_mood_party),
+                ).forEach { label ->
                     // Fixed thin height + explicit lineHeight — the inherited text
                     // line-box was inflating these pills no matter the padding.
                     Box(
@@ -931,9 +937,9 @@ internal fun ThemePhonePreview(
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
                             // Explicit lineHeights: the inherited tall line-boxes pushed the
                             // artist line out of the 34dp bar's clip, so it never showed.
-                            Text(meta?.title ?: "Song title", color = onMini, fontSize = 7.sp, fontWeight = FontWeight.Bold, lineHeight = 7.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text(meta?.title ?: stringResource(R.string.song_title), color = onMini, fontSize = 7.sp, fontWeight = FontWeight.Bold, lineHeight = 7.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                             Text(
-                                meta?.artists?.joinToString { it.name }?.takeIf { it.isNotBlank() } ?: "Artist",
+                                meta?.artists?.joinToString { it.name }?.takeIf { it.isNotBlank() } ?: stringResource(R.string.edit_tags_artist),
                                 color = onMini.copy(alpha = 0.7f), fontSize = 5.5.sp, lineHeight = 6.sp, maxLines = 1, overflow = TextOverflow.Ellipsis,
                             )
                         }

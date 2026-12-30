@@ -121,6 +121,8 @@ internal class PhoneAssets(
     val listening: String,
     val searchOffline: String,
     val offlineNotice: String,
+    /** Sample mood chips, as YouTube Music lists them under Home's search bar. */
+    val moods: List<String>,
 )
 
 @Composable
@@ -189,6 +191,14 @@ internal fun rememberPhoneAssets(): PhoneAssets {
         listening = stringResource(R.string.recognition_notification_listening),
         searchOffline = stringResource(R.string.search_offline),
         offlineNotice = stringResource(R.string.search_offline_notice),
+        moods =
+            listOf(
+                stringResource(R.string.sample_mood_energize),
+                stringResource(R.string.sample_mood_relax),
+                stringResource(R.string.sample_mood_feel_good),
+                stringResource(R.string.sample_mood_commute),
+                stringResource(R.string.sample_mood_focus),
+            ),
     )
 }
 

@@ -394,22 +394,22 @@ private fun VariantItem(
             Spacer(modifier = Modifier.width(12.dp))
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = variant.displayName.substringBefore(" - "),
+                    text = variant.displayName(stringResource(R.string.wizard_velour_pads)).substringBefore(" - "),
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Normal
                 )
-                if (variant.sourceDisplay.isNotEmpty() || variant.rigDisplay.isNotEmpty()) {
+                if (variant.hasSource || variant.hasRig) {
                     Spacer(modifier = Modifier.height(4.dp))
-                    if (variant.sourceDisplay.isNotEmpty()) {
+                    if (variant.hasSource) {
                         Text(
-                            text = variant.sourceDisplay,
+                            text = stringResource(R.string.wizard_source, variant.source),
                             style = MaterialTheme.typography.bodySmall,
                             color = if (isSelected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
-                    if (variant.rigDisplay.isNotEmpty()) {
+                    if (variant.hasRig) {
                         Text(
-                            text = variant.rigDisplay,
+                            text = stringResource(R.string.wizard_rig, variant.rig),
                             style = MaterialTheme.typography.bodySmall,
                             color = if (isSelected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurfaceVariant
                         )

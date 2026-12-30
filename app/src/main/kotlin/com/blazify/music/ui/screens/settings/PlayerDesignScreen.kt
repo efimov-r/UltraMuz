@@ -507,7 +507,7 @@ private fun PreviewArt(url: String?, shape: Shape, modifier: Modifier = Modifier
 private fun PreviewTitle(meta: MediaMetadata?, color: Color, shadow: Boolean = false) {
     val sh = if (shadow) Shadow(Color.Black.copy(alpha = 0.75f), Offset(0f, 2f), 6f) else null
     Text(
-        meta?.title ?: "Song title",
+        meta?.title ?: stringResource(R.string.song_title),
         fontSize = 13.sp, lineHeight = 16.2.sp,
         fontWeight = FontWeight.Bold,
         maxLines = 1,
@@ -517,7 +517,7 @@ private fun PreviewTitle(meta: MediaMetadata?, color: Color, shadow: Boolean = f
     )
     Spacer(Modifier.height(3.dp))
     Text(
-        meta?.artists?.joinToString { it.name }?.takeIf { it.isNotBlank() } ?: "Artist",
+        meta?.artists?.joinToString { it.name }?.takeIf { it.isNotBlank() } ?: stringResource(R.string.edit_tags_artist),
         fontSize = 10.sp, lineHeight = 12.5.sp,
         maxLines = 1,
         overflow = TextOverflow.Ellipsis,

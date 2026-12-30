@@ -294,7 +294,7 @@ fun AiSettings(navController: NavController) {
             title = stringResource(R.string.ai_provider),
             current = aiProvider,
             values = aiProviders.keys.toList(),
-            valueText = { it },
+            valueText = { if (it == "Custom") stringResource(R.string.ai_custom) else it },
         )
     }
 
@@ -394,7 +394,7 @@ fun AiSettings(navController: NavController) {
             current = if (openRouterModel in commonModels) openRouterModel else "custom_input",
             values = commonModels + "custom_input",
             valueText = {
-                if (it == "custom_input") "Custom" else it
+                if (it == "custom_input") stringResource(R.string.ai_custom) else it
             },
         )
     }
@@ -473,7 +473,7 @@ fun AiSettings(navController: NavController) {
                     Material3SettingsItem(
                         icon = painterResource(R.drawable.explore_outlined),
                         title = { Text(stringResource(R.string.ai_provider)) },
-                        description = { Text(aiProvider) },
+                        description = { Text(if (aiProvider == "Custom") stringResource(R.string.ai_custom) else aiProvider) },
                         onClick = { showProviderDialog = true },
                         trailingContent = {
                             IconButton(onClick = { showProviderHelpDialog = true }) {

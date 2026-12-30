@@ -14,6 +14,7 @@ import com.blazify.innertube.models.AlbumItem
 import com.blazify.innertube.models.Artist
 import com.blazify.innertube.models.ArtistItem
 import com.blazify.innertube.models.PlaylistItem
+import com.blazify.music.R
 import com.blazify.music.constants.ContentCountryKey
 import com.blazify.music.constants.SYSTEM_DEFAULT
 import com.blazify.music.festival.festivalCountry
@@ -335,7 +336,7 @@ class HomeViewModel @Inject constructor(
         }
     }
 
-    val accountName = MutableStateFlow("Guest")
+    val accountName = MutableStateFlow(context.getString(R.string.account_guest))
     val accountImageUrl = MutableStateFlow<String?>(null)
 
     // The songs of "My Supermix", fetched ahead so the For you button on the greeting
@@ -1038,7 +1039,7 @@ class HomeViewModel @Inject constructor(
                             }
                             loadForYouMix()
                         } else {
-                            accountName.value = "Guest"
+                            accountName.value = context.getString(R.string.account_guest)
                             accountImageUrl.value = null
                             accountPlaylists.value = null
                             forYouMix.value = emptyList()

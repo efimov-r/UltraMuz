@@ -173,10 +173,10 @@ fun ShowMediaInfo(videoId: String) {
                                     (if (isWebStream) PlayerDatesStore.get(playerHash) else notApplicable),
                             stringResource(R.string.mime_type) to currentFormat?.mimeType,
                             stringResource(R.string.codecs) to currentFormat?.codecs,
-                            stringResource(R.string.bitrate) to currentFormat?.bitrate?.let { "${it / 1000} Kbps" },
-                            stringResource(R.string.sample_rate) to currentFormat?.sampleRate?.let { "$it Hz" },
+                            stringResource(R.string.bitrate) to currentFormat?.bitrate?.let { stringResource(R.string.unit_kbps, it / 1000) },
+                            stringResource(R.string.sample_rate) to currentFormat?.sampleRate?.let { stringResource(R.string.unit_hz, it) },
                             stringResource(R.string.loudness) to measuredLufs?.let {
-                                String.format(LocalLocale.current.platformLocale, "%.2f dB", it - targetLufs)
+                                stringResource(R.string.unit_db, String.format(LocalLocale.current.platformLocale, "%.2f", it - targetLufs))
                             },
                             stringResource(R.string.loudness_level) to getLoudnessLevelLabel(loudnessLevel),
                             stringResource(R.string.volume) to if (playerConnection != null) "${(playerConnection.player.volume * 100).toInt()}%" else null,

@@ -113,12 +113,12 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 ## База данных
 
-Room, файл `song.db`, `InternalDatabase` версии 41; схемы — `app/schemas`.
+Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `app/schemas`.
 
 - **Таблицы (16):** Song, Artist, Album, Playlist; связи SongArtistMap, SongAlbumMap, AlbumArtistMap, PlaylistSongMap, RelatedSongMap; Format, Lyrics, Event, SearchHistory, RecognitionHistory, SpeedDialItem, LocalTagOverride.
 - **Views (3):** SortedSongArtistMap, SortedSongAlbumMap, PlaylistSongMapPreview.
 - **Обёртка `MusicDatabase`** делегирует методы DAO. `query { }` и `transaction { }` выполняются асинхронно, ошибку пишут в лог и дальше не передают. Нужен результат или ошибка — `withTransaction`.
-- **Миграции:** 40→41 (`Migration40To41`) удаляет три неиспользуемые таблицы, тест — `DatabaseMigrationTest`. UltraMuz начался с версии 40, миграции автора 1→40 удалены ([decisions.md](decisions.md)). Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.
+- **Миграции:** сейчас ни одной, UltraMuz начался с версии 40, миграции автора 1→40 удалены ([decisions.md](decisions.md)). С 2026-12-31 наша схема 40 не та, что у автора: в ней нет трёх таблиц, поэтому базу Blazify и прежних сборок приложение не откроет ([gotchas.md](gotchas.md)). Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.
 - Включён `fallbackToDestructiveMigration()` — см. [gotchas.md](gotchas.md).
 
 ## Настройки

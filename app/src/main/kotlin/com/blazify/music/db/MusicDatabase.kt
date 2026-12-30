@@ -7,13 +7,10 @@
 package com.blazify.music.db
 
 import android.content.Context
-import androidx.room.AutoMigration
 import androidx.room.Database
-import androidx.room.DeleteTable
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
-import androidx.room.migration.AutoMigrationSpec
 import androidx.sqlite.db.SupportSQLiteDatabase
 import androidx.sqlite.db.SupportSQLiteOpenHelper
 import com.blazify.music.db.daos.SpeedDialDao
@@ -122,11 +119,8 @@ class MusicDatabase(
         SortedSongAlbumMap::class,
         PlaylistSongMapPreview::class,
     ],
-    version = 41,
+    version = 40,
     exportSchema = true,
-    autoMigrations = [
-        AutoMigration(from = 40, to = 41, spec = Migration40To41::class),
-    ],
 )
 @TypeConverters(Converters::class)
 abstract class InternalDatabase : RoomDatabase() {
@@ -213,14 +207,6 @@ abstract class InternalDatabase : RoomDatabase() {
 
     }
 }
-
-/** Plays per month were never counted, and the other two were left over from podcasts. */
-@DeleteTable.Entries(
-    DeleteTable(tableName = "playCount"),
-    DeleteTable(tableName = "podcast"),
-    DeleteTable(tableName = "set_video_id"),
-)
-class Migration40To41 : AutoMigrationSpec
 
 private fun applyPragmaSettings(db: SupportSQLiteDatabase) {
     try {

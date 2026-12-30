@@ -6,7 +6,6 @@
 
 package com.blazify.music.ui.screens
 
-import androidx.compose.foundation.layout.RowScope
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -64,28 +63,6 @@ import com.blazify.music.ui.screens.settings.BlockedArtistsSettings
 import com.blazify.music.ui.screens.settings.HiddenSongsSettings
 import com.blazify.music.ui.screens.settings.SettingsScreen
 import com.blazify.music.ui.screens.settings.StorageSettings
-import com.blazify.music.ui.component.PlaylistImportDialog
-import androidx.compose.runtime.setValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.material3.TextButton
-import androidx.compose.material3.Text
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.size
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
-import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.res.stringResource
 import com.blazify.music.ui.screens.settings.PlayerDesignScreen
 import com.blazify.music.ui.screens.settings.UpdaterScreen
 
@@ -132,44 +109,7 @@ fun NavGraphBuilder.navigationBuilder(
     }
 
     composable("yours/playlists") {
-        var showSpotifyImport by rememberSaveable { mutableStateOf(false) }
-        if (showSpotifyImport) {
-            PlaylistImportDialog(
-                onDismiss = { showSpotifyImport = false },
-                onImported = { playlistId ->
-                    showSpotifyImport = false
-                    navController.navigate("local_playlist/$playlistId")
-                },
-            )
-        }
-        YoursCategoryScreen(
-            navController,
-            R.string.playlists,
-            actions = {
-                TextButton(
-                    onClick = { showSpotifyImport = true },
-                    shape = CircleShape,
-                    colors =
-                        ButtonDefaults.textButtonColors(
-                            containerColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.07f),
-                        ),
-                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
-                    modifier = Modifier.height(34.dp).padding(end = 4.dp),
-                ) {
-                    Icon(
-                        painter = painterResource(R.drawable.spotify),
-                        contentDescription = null,
-                        tint = Color.Unspecified,
-                        modifier = Modifier.size(18.dp),
-                    )
-                    Spacer(Modifier.width(6.dp))
-                    Text(
-                        text = stringResource(R.string.import_spotify),
-                        style = MaterialTheme.typography.labelLarge,
-                    )
-                }
-            },
-        ) {
+        YoursCategoryScreen(navController, R.string.playlists) {
             YoursPlaylistsGrid(navController)
         }
     }

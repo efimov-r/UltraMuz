@@ -488,7 +488,6 @@
     <string name="custom_color">Culoare personalizată</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">N %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="import_spotify">Importă din Spotify</string>
     <string name="repeat_times">Redă de câteva ori</string>
     <string name="repeat_times_hint">Repetă melodia de un anumit număr de ori, apoi continuă</string>
     <string name="repeat_times_left">Mai rămân %1$d</string>

@@ -486,7 +486,6 @@
     <string name="custom_color">Colore personalizzato</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="import_spotify">Importa da Spotify</string>
     <string name="repeat_times">Riproduci qualche volta</string>
     <string name="repeat_times_hint">Ripeti il brano un numero di volte, poi continua</string>
     <string name="repeat_times_left">Ancora %1$d</string>

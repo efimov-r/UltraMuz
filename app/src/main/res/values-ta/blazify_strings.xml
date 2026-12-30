@@ -170,7 +170,6 @@
     <string name="persistent_shuffle_desc">புதிய பாடல்கள் அல்லது பிளேலிஸ்ட்களைத் தொடங்கும்போது கலக்கலை இயக்கத்திலேயே வை</string>
     <string name="remember_shuffle_and_repeat">கலக்கல் மற்றும் மீண்டும் இயக்கலை நினைவில் வை</string>
     <string name="remember_shuffle_and_repeat_desc">ஆப் மறுதொடக்கம் செய்யப்படும்போது கலக்கல் மற்றும் மீண்டும் இயக்கல் அமைப்புகளை நினைவில் வை</string>
-    <string name="import_spotify">Spotify இலிருந்து இறக்குமதி செய்</string>
     <string name="repeat_times">இதை சில முறை இயக்கு</string>
     <string name="repeat_times_hint">பாடலை குறிப்பிட்ட எண்ணிக்கை முறை மீண்டும் இயக்கி, பிறகு தொடரும்</string>
     <string name="repeat_times_left">இன்னும் %1$d முறை</string>

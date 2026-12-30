@@ -683,7 +683,6 @@
     <string name="home_enjoy_music">Profitez de la musique 🎵</string>
     <string name="home_search_hint">Rechercher des titres, albums, artistes…</string>
     <string name="no_recognition_history">Aucun historique de reconnaissance</string>
-    <string name="import_spotify">Importer depuis Spotify</string>
     <string name="repeat_times">Lire plusieurs fois</string>
     <string name="repeat_times_hint">Répéter le titre un nombre de fois choisi, puis continuer</string>
     <string name="repeat_times_left">Encore %1$d</string>

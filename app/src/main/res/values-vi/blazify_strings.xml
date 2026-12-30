@@ -675,7 +675,6 @@
     <string name="home_enjoy_music">Tận hưởng âm nhạc nhé 🎵</string>
     <string name="home_search_hint">Tìm bài hát, album, nghệ sĩ…</string>
     <string name="no_recognition_history">Chưa có lịch sử nhận dạng</string>
-    <string name="import_spotify">Nhập từ Spotify</string>
     <string name="repeat_times">Phát lại vài lần</string>
     <string name="repeat_times_hint">Lặp lại bài hát theo số lần đã chọn, rồi phát tiếp</string>
     <string name="repeat_times_left">Còn %1$d lần nữa</string>

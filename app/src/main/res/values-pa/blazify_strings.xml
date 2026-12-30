@@ -168,7 +168,6 @@
     <string name="persistent_shuffle_desc">ਨਵੇਂ ਗੀਤ ਜਾਂ ਪਲੇਲਿਸਟ ਸ਼ੁਰੂ ਕਰਨ ’ਤੇ ਸ਼ਫਲ ਚਾਲੂ ਰੱਖੋ</string>
     <string name="remember_shuffle_and_repeat">ਸ਼ਫਲ ਅਤੇ ਰਿਪੀਟ ਯਾਦ ਰੱਖੋ</string>
     <string name="remember_shuffle_and_repeat_desc">ਐਪ ਮੁੜ-ਚਾਲੂ ਹੋਣ ’ਤੇ ਸ਼ਫਲ ਅਤੇ ਰਿਪੀਟ ਸੈਟਿੰਗਾਂ ਯਾਦ ਰੱਖੋ</string>
-    <string name="import_spotify">Spotify ਤੋਂ ਇੰਪੋਰਟ ਕਰੋ</string>
     <string name="repeat_times">ਇਸ ਨੂੰ ਕੁਝ ਵਾਰ ਚਲਾਓ</string>
     <string name="repeat_times_hint">ਗੀਤ ਨੂੰ ਤੈਅ ਵਾਰ ਦੁਹਰਾਓ, ਫਿਰ ਅੱਗੇ ਚੱਲੋ</string>
     <string name="repeat_times_left">%1$d ਵਾਰ ਹੋਰ ਬਾਕੀ</string>

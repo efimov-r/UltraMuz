@@ -679,7 +679,6 @@
     <string name="home_enjoy_music">Viel Spaß mit der Musik 🎵</string>
     <string name="home_search_hint">Songs, Alben, Künstler suchen…</string>
     <string name="no_recognition_history">Kein Erkennungsverlauf</string>
-    <string name="import_spotify">Aus Spotify importieren</string>
     <string name="repeat_times">Ein paar Mal abspielen</string>
     <string name="repeat_times_hint">Den Song so oft wie gewählt wiederholen, dann geht es weiter</string>
     <string name="repeat_times_left">Noch %1$d Mal</string>

@@ -675,7 +675,6 @@
     <string name="home_enjoy_music">Nikmati musiknya 🎵</string>
     <string name="home_search_hint">Cari lagu, album, artis…</string>
     <string name="no_recognition_history">Belum ada riwayat pengenalan</string>
-    <string name="import_spotify">Impor dari Spotify</string>
     <string name="repeat_times">Putar beberapa kali</string>
     <string name="repeat_times_hint">Ulangi lagu sebanyak yang dipilih, lalu lanjutkan</string>
     <string name="repeat_times_left">%1$d kali lagi</string>

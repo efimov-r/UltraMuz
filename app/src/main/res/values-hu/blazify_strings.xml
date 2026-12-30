@@ -481,7 +481,6 @@
     <string name="custom_color">Egyéni szín</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="import_spotify">Importálás Spotifyból</string>
     <string name="repeat_times">Lejátszás többször</string>
     <string name="repeat_times_hint">A dal ismétlése adott számú alkalommal, utána folytatás</string>
     <string name="repeat_times_left">Még %1$d van hátra</string>

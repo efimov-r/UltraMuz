@@ -195,7 +195,6 @@
     <string name="remember_shuffle_and_repeat">Remember shuffle and repeat</string>
     <string name="remember_shuffle_and_repeat_desc">Remember shuffle and repeat settings when the app is restarted</string>
 
-    <string name="import_spotify">Import from Spotify</string>
     <string name="repeat_times">Play this a few times</string>
     <string name="repeat_times_hint">Repeat the song a set number of times, then carry on</string>
     <string name="repeat_times_left">%1$d more to go</string>

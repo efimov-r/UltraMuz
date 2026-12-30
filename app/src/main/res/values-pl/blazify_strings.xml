@@ -472,7 +472,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="auto_radio_queue">Automatyczna kolejka radia</string>
     <string name="auto_radio_queue_desc">Automatycznie twórz kolejkę radia po odtworzeniu utworu z wyszukiwania lub strony głównej</string>
-    <string name="import_spotify">Importuj ze Spotify</string>
     <string name="repeat_times">Odtwórz kilka razy</string>
     <string name="repeat_times_hint">Powtórz utwór określoną liczbę razy, a potem graj dalej</string>
     <string name="repeat_times_left">Jeszcze %1$d</string>

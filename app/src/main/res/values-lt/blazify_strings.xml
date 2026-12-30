@@ -314,7 +314,6 @@
     <string name="sort_descending">Rikiuoti mažėjančiai</string>
     <string name="auto_radio_queue">Automatinė radijo eilė</string>
     <string name="auto_radio_queue_desc">Automatiškai sukurti radijo eilę, kai paleidžiate dainą iš paieškos ar pradžios</string>
-    <string name="import_spotify">Importuoti iš Spotify</string>
     <string name="repeat_times">Groti kelis kartus</string>
     <string name="repeat_times_hint">Kartoti dainą nustatytą kartų skaičių, tada tęsti</string>
     <string name="repeat_times_left">Liko dar %1$d</string>

@@ -683,7 +683,6 @@
     <string name="home_enjoy_music">Curta a música 🎵</string>
     <string name="home_search_hint">Pesquise músicas, álbuns, artistas…</string>
     <string name="no_recognition_history">Nenhum histórico de reconhecimento</string>
-    <string name="import_spotify">Importar do Spotify</string>
     <string name="repeat_times">Tocar algumas vezes</string>
     <string name="repeat_times_hint">Repete a música um número definido de vezes e depois continua</string>
     <string name="repeat_times_left">Faltam %1$d</string>

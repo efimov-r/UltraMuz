@@ -484,7 +484,6 @@
     <string name="custom_color">สีที่กำหนดเอง</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="import_spotify">นำเข้าจาก Spotify</string>
     <string name="repeat_times">เล่นซ้ำหลายรอบ</string>
     <string name="repeat_times_hint">เล่นเพลงซ้ำตามจำนวนครั้งที่กำหนด แล้วเล่นต่อตามปกติ</string>
     <string name="repeat_times_left">เหลืออีก %1$d ครั้ง</string>

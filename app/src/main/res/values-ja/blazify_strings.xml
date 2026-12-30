@@ -675,7 +675,6 @@
     <string name="home_enjoy_music">音楽を楽しもう 🎵</string>
     <string name="home_search_hint">曲、アルバム、アーティストを検索…</string>
     <string name="no_recognition_history">認識履歴はありません</string>
-    <string name="import_spotify">Spotifyからインポート</string>
     <string name="repeat_times">回数を指定してリピート</string>
     <string name="repeat_times_hint">指定した回数だけ曲をリピートしてから、次へ進みます</string>
     <string name="repeat_times_left">あと%1$d回</string>

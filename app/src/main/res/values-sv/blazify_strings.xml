@@ -194,7 +194,6 @@
     <string name="persistent_shuffle_desc">Behåll blandning på när nya låtar eller spellistor startas</string>
     <string name="remember_shuffle_and_repeat">Kom ihåg blanda och upprepa</string>
     <string name="remember_shuffle_and_repeat_desc">Kom ihåg inställningarna för blanda och upprepa när appen startas om</string>
-    <string name="import_spotify">Importera från Spotify</string>
     <string name="repeat_times">Spela det här några gånger</string>
     <string name="repeat_times_hint">Upprepa låten ett visst antal gånger och fortsätt sedan</string>
     <string name="repeat_times_left">%1$d kvar</string>

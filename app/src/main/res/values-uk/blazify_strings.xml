@@ -376,7 +376,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="auto_radio_queue">Автоматична радіочерга</string>
     <string name="auto_radio_queue_desc">Автоматично створювати радіочергу, коли пісню запущено з пошуку чи головної</string>
-    <string name="import_spotify">Імпорт зі Spotify</string>
     <string name="repeat_times">Повторити кілька разів</string>
     <string name="repeat_times_hint">Повторити пісню задану кількість разів, а потім грати далі</string>
     <string name="repeat_times_left">Ще %1$d</string>

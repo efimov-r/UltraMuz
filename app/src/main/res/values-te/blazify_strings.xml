@@ -174,7 +174,6 @@
     <string name="persistent_shuffle_desc">కొత్త పాటలు లేదా ప్లేలిస్ట్‌లు మొదలుపెట్టినప్పుడు కూడా షఫుల్ ఆన్‌లో ఉంచు</string>
     <string name="remember_shuffle_and_repeat">షఫుల్ మరియు రిపీట్ గుర్తుంచుకో</string>
     <string name="remember_shuffle_and_repeat_desc">యాప్ రీస్టార్ట్ అయినప్పుడు షఫుల్ మరియు రిపీట్ సెట్టింగ్‌లను గుర్తుంచుకో</string>
-    <string name="import_spotify">Spotify నుండి దిగుమతి చేయి</string>
     <string name="repeat_times">దీన్ని కొన్ని సార్లు ప్లే చేయి</string>
     <string name="repeat_times_hint">పాటను నిర్ణీత సార్లు రిపీట్ చేసి, ఆ తర్వాత కొనసాగించు</string>
     <string name="repeat_times_left">ఇంకా %1$d మిగిలి ఉన్నాయి</string>

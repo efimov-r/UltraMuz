@@ -675,7 +675,6 @@
     <string name="home_enjoy_music">享受音乐吧 🎵</string>
     <string name="home_search_hint">搜索歌曲、专辑、艺人…</string>
     <string name="no_recognition_history">没有识别记录</string>
-    <string name="import_spotify">从 Spotify 导入</string>
     <string name="repeat_times">指定次数循环</string>
     <string name="repeat_times_hint">将歌曲循环播放指定次数，然后继续往下播放</string>
     <string name="repeat_times_left">还剩 %1$d 次</string>

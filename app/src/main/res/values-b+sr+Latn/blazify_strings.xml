@@ -176,7 +176,6 @@
     <string name="persistent_shuffle_desc">Zadrži mešanje uključenim pri pokretanju novih pesama ili plejlista</string>
     <string name="remember_shuffle_and_repeat">Zapamti mešanje i ponavljanje</string>
     <string name="remember_shuffle_and_repeat_desc">Zapamti podešavanja mešanja i ponavljanja kada se aplikacija ponovo pokrene</string>
-    <string name="import_spotify">Uvezi sa Spotify-a</string>
     <string name="repeat_times">Pusti ovo nekoliko puta</string>
     <string name="repeat_times_hint">Ponovi pesmu zadati broj puta, pa nastavi dalje</string>
     <string name="repeat_times_left">Još %1$d</string>

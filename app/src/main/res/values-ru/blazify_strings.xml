@@ -687,7 +687,6 @@
     <string name="home_enjoy_music">Наслаждайтесь музыкой 🎵</string>
     <string name="home_search_hint">Искать песни, альбомы, исполнителей…</string>
     <string name="no_recognition_history">Истории распознавания нет</string>
-    <string name="import_spotify">Импорт из Spotify</string>
     <string name="repeat_times">Повторить несколько раз</string>
     <string name="repeat_times_hint">Повторить песню заданное число раз, а затем продолжить</string>
     <string name="repeat_times_left">Осталось: %1$d</string>

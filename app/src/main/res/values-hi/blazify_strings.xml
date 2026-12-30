@@ -679,7 +679,6 @@
     <string name="home_enjoy_music">संगीत का आनंद लें 🎵</string>
     <string name="home_search_hint">गाने, एल्बम, कलाकार खोजें…</string>
     <string name="no_recognition_history">पहचान का कोई इतिहास नहीं</string>
-    <string name="import_spotify">Spotify से इंपोर्ट करें</string>
     <string name="repeat_times">इसे कुछ बार चलाएँ</string>
     <string name="repeat_times_hint">गाने को चुनी गई बार दोहराएँ, फिर आगे बढ़ें</string>
     <string name="repeat_times_left">%1$d बार और</string>

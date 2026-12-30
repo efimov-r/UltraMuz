@@ -168,7 +168,6 @@
     <string name="persistent_shuffle_desc">Pidä sekoitus päällä, kun aloitat uusia kappaleita tai soittolistoja</string>
     <string name="remember_shuffle_and_repeat">Muista sekoitus ja toisto</string>
     <string name="remember_shuffle_and_repeat_desc">Muista sekoitus- ja toistoasetukset, kun sovellus käynnistetään uudelleen</string>
-    <string name="import_spotify">Tuo Spotifysta</string>
     <string name="repeat_times">Toista tämä muutaman kerran</string>
     <string name="repeat_times_hint">Toista kappale valitun monta kertaa ja jatka sitten eteenpäin</string>
     <string name="repeat_times_left">Vielä %1$d jäljellä</string>

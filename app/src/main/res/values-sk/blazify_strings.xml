@@ -276,7 +276,6 @@
     <string name="lyrics_provider_priority_desc">Potiahnutím zoraďte poskytovateľov podľa preferencie. Vyššia pozícia znamená vyššiu prioritu</string>
     <string name="auto_radio_queue">Automatický front rádia</string>
     <string name="auto_radio_queue_desc">Pri prehraní skladby z vyhľadávania alebo z domovskej stránky automaticky vytvoriť front rádia</string>
-    <string name="import_spotify">Importovať zo Spotify</string>
     <string name="repeat_times">Prehrať niekoľkokrát</string>
     <string name="repeat_times_hint">Zopakovať skladbu daný počet krát a potom pokračovať</string>
     <string name="repeat_times_left">Zostáva: %1$d</string>

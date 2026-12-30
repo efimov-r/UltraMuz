@@ -170,7 +170,6 @@
     <string name="persistent_shuffle_desc">Panatilihing naka-on ang balasa kapag nagsisimula ng bagong kanta o playlist</string>
     <string name="remember_shuffle_and_repeat">Tandaan ang balasa at ulit</string>
     <string name="remember_shuffle_and_repeat_desc">Tandaan ang setting ng balasa at ulit kapag ni-restart ang app</string>
-    <string name="import_spotify">Mag-import mula sa Spotify</string>
     <string name="repeat_times">Patugtugin ito nang ilang beses</string>
     <string name="repeat_times_hint">Ulitin ang kanta nang nakatakdang bilang ng beses, saka magpatuloy</string>
     <string name="repeat_times_left">%1$d pa ang natitira</string>

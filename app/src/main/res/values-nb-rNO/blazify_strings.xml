@@ -174,7 +174,6 @@
     <string name="persistent_shuffle_desc">Behold omstokking på når du starter nye sanger eller spillelister</string>
     <string name="remember_shuffle_and_repeat">Husk omstokking og gjentakelse</string>
     <string name="remember_shuffle_and_repeat_desc">Husk innstillingene for omstokking og gjentakelse når appen startes på nytt</string>
-    <string name="import_spotify">Importer fra Spotify</string>
     <string name="repeat_times">Spill denne noen ganger</string>
     <string name="repeat_times_hint">Gjenta sangen et bestemt antall ganger, og fortsett så videre</string>
     <string name="repeat_times_left">%1$d igjen</string>

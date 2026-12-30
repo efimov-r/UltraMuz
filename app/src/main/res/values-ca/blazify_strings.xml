@@ -420,7 +420,6 @@
     <string name="sort_descending">Ordre descendent</string>
     <string name="auto_radio_queue">Cua de ràdio automàtica</string>
     <string name="auto_radio_queue_desc">Crea automàticament una cua de ràdio en reproduir una cançó des de la cerca o l\'inici</string>
-    <string name="import_spotify">Importa des de Spotify</string>
     <string name="repeat_times">Reprodueix-ho unes quantes vegades</string>
     <string name="repeat_times_hint">Repeteix la cançó un nombre de vegades i després continua</string>
     <string name="repeat_times_left">En queden %1$d</string>

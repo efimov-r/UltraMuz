@@ -490,7 +490,6 @@
     <string name="custom_color">Vlastní barva</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="import_spotify">Importovat ze Spotify</string>
     <string name="repeat_times">Přehrát několikrát</string>
     <string name="repeat_times_hint">Opakovat skladbu daný počet krát a pak pokračovat</string>
     <string name="repeat_times_left">Zbývá ještě %1$d</string>

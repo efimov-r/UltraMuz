@@ -481,7 +481,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="auto_radio_queue">অটো রেডিও কিউ</string>
     <string name="auto_radio_queue_desc">সার্চ বা হোম থেকে গান চালালে নিজে থেকেই একটি রেডিও কিউ তৈরি করুন</string>
-    <string name="import_spotify">Spotify থেকে ইমপোর্ট করুন</string>
     <string name="repeat_times">এটি কয়েকবার চালান</string>
     <string name="repeat_times_hint">গানটি নির্দিষ্ট সংখ্যক বার রিপিট করুন, তারপর পরের গানে যান</string>
     <string name="repeat_times_left">আরও %1$d বার বাকি</string>

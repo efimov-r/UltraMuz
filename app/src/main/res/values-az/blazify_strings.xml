@@ -174,7 +174,6 @@
     <string name="persistent_shuffle_desc">Yeni mahnı və ya pleylist başladanda qarışdırma aktiv qalsın</string>
     <string name="remember_shuffle_and_repeat">Qarışdırma və təkrarı yadda saxla</string>
     <string name="remember_shuffle_and_repeat_desc">Tətbiq yenidən başladıldıqda qarışdırma və təkrar ayarlarını yadda saxla</string>
-    <string name="import_spotify">Spotify-dan idxal et</string>
     <string name="repeat_times">Bunu bir neçə dəfə oxut</string>
     <string name="repeat_times_hint">Mahnını müəyyən sayda təkrarla, sonra davam et</string>
     <string name="repeat_times_left">Daha %1$d dəfə qalıb</string>

@@ -247,7 +247,6 @@
     <string name="auto_radio_queue_desc">Maak automatisch een radiowachtrij als je een nummer afspeelt vanuit Zoeken of Thuis</string>
     <string name="persistent_shuffle_title">Shuffle blijft aan</string>
     <string name="persistent_shuffle_desc">Laat shuffle aan staan bij het starten van nieuwe nummers of afspeellijsten</string>
-    <string name="import_spotify">Importeren uit Spotify</string>
     <string name="repeat_times">Een paar keer afspelen</string>
     <string name="repeat_times_hint">Herhaal het nummer een bepaald aantal keer en ga dan verder</string>
     <string name="repeat_times_left">Nog %1$d te gaan</string>

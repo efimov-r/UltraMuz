@@ -312,7 +312,6 @@
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="auto_radio_queue">Fila de rádio automática</string>
     <string name="auto_radio_queue_desc">Criar automaticamente uma fila de rádio ao reproduzir uma música da pesquisa ou do início</string>
-    <string name="import_spotify">Importar do Spotify</string>
     <string name="repeat_times">Reproduzir algumas vezes</string>
     <string name="repeat_times_hint">Repete a música um número definido de vezes e depois continua</string>
     <string name="repeat_times_left">Faltam %1$d</string>

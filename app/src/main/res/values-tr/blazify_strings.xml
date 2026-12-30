@@ -679,7 +679,6 @@
     <string name="home_enjoy_music">Müziğin tadını çıkarın 🎵</string>
     <string name="home_search_hint">Şarkı, albüm, sanatçı arayın…</string>
     <string name="no_recognition_history">Tanıma geçmişi yok</string>
-    <string name="import_spotify">Spotify\'dan içe aktar</string>
     <string name="repeat_times">Birkaç kez çal</string>
     <string name="repeat_times_hint">Şarkıyı belirlenen sayıda tekrarlar, ardından devam eder</string>
     <string name="repeat_times_left">%1$d kez daha</string>

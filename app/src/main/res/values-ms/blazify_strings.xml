@@ -173,7 +173,6 @@
     <string name="persistent_shuffle_desc">Kekalkan kocok aktif apabila memulakan lagu atau senarai main baharu</string>
     <string name="remember_shuffle_and_repeat">Ingat kocok dan ulang</string>
     <string name="remember_shuffle_and_repeat_desc">Ingat tetapan kocok dan ulang apabila aplikasi dimulakan semula</string>
-    <string name="import_spotify">Import daripada Spotify</string>
     <string name="repeat_times">Mainkan ini beberapa kali</string>
     <string name="repeat_times_hint">Ulang lagu beberapa kali yang ditetapkan, kemudian teruskan</string>
     <string name="repeat_times_left">%1$d kali lagi</string>

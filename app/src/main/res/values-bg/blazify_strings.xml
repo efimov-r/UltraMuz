@@ -304,7 +304,6 @@
     <string name="custom_color">Персонализиран цвят</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="import_spotify">Импортиране от Spotify</string>
     <string name="repeat_times">Пусни това няколко пъти</string>
     <string name="repeat_times_hint">Повтаря песента определен брой пъти, след което продължава</string>
     <string name="repeat_times_left">Остават още %1$d</string>

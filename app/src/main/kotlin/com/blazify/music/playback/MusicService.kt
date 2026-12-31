@@ -67,8 +67,6 @@ import androidx.media3.datasource.DataSpec
 import androidx.media3.datasource.ResolvingDataSource
 import androidx.media3.datasource.cache.Cache
 import androidx.media3.datasource.cache.CacheDataSource
-import androidx.media3.datasource.cache.ContentMetadata
-import androidx.media3.datasource.cache.ContentMetadataMutations
 import androidx.media3.datasource.cache.CacheDataSource.FLAG_IGNORE_CACHE_ON_ERROR
 import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.DefaultRenderersFactory
@@ -146,7 +144,6 @@ import com.blazify.music.db.entities.PlaylistEntity
 import com.blazify.music.db.entities.RelatedSongMap
 import com.blazify.music.db.entities.Song
 import com.blazify.music.di.DownloadCache
-import com.blazify.music.di.PlayerCache
 import com.blazify.music.eq.AudioEffectsService
 import com.blazify.music.eq.EqualizerService
 import com.blazify.music.eq.audio.CustomEqualizerAudioProcessor
@@ -372,8 +369,7 @@ class MusicService :
     var sleepTimer: SleepTimer? = null
 
     @Inject
-    @PlayerCache
-    lateinit var playerCache: Cache
+    lateinit var songCache: SongCache
 
     @Inject
     @DownloadCache
@@ -515,10 +511,24 @@ class MusicService :
     /** Which client each song's stream came from, so a refusal can be laid at the right door. */
     private val streamClients = java.util.concurrent.ConcurrentHashMap<String, String>()
 
+    /**
+     * Where a song's audio is fetched from, good for a few hours, and which file it is. The song
+     * cache forgets the file when it is cleared or lets go of the song, and the song can then be
+     * played again from the same address: without the file it never counted as saved whole.
+     */
+    private class StreamAddress(
+        playback: YTPlayerUtils.PlaybackData,
+    ) {
+        val url = playback.streamUrl
+        val format = playback.format
+        private val expiresAt = System.currentTimeMillis() + playback.streamExpiresInSeconds * 1000L
+        val isGood get() = expiresAt > System.currentTimeMillis()
+    }
+
     // URL cache for stream URLs - class-level so it can be invalidated on errors
     private val songUrlCache = Collections.synchronizedMap(
-        object : LinkedHashMap<String, Pair<String, Long>>(0, 0.75f, true) {
-            override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, Pair<String, Long>>): Boolean {
+        object : LinkedHashMap<String, StreamAddress>(0, 0.75f, true) {
+            override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, StreamAddress>): Boolean {
                 return size > 500
             }
         }
@@ -1616,21 +1626,19 @@ class MusicService :
 
     /**
      * Marks [mediaId] as belonging to the Cache Playlist by setting [dateDownload],
-     * but ONLY if the full file (byte 0 through contentLength) is actually present
-     * in playerCache. This must only be called from a genuine "track finished
-     * naturally" signal (see onMediaItemTransition's AUTO-reason handling) —
-     * never from raw dataSpec/chunk resolution, since the player's background
-     * prefetch can finish downloading a short file in seconds, long before the
-     * user has actually listened to it (or even if they skipped away early).
+     * but ONLY if the full file is actually present in the song cache. This must
+     * only be called from a genuine "track finished naturally" signal (see
+     * onMediaItemTransition's AUTO-reason handling) — never from raw
+     * dataSpec/chunk resolution, since the player's background prefetch can
+     * finish downloading a short file in seconds, long before the user has
+     * actually listened to it (or even if they skipped away early).
      *
-     * No-op if already marked downloaded, or if we don't yet know the file's
-     * contentLength (FormatEntity not fetched yet).
+     * No-op if already marked downloaded.
      */
     private suspend fun markCachedIfFullyDownloaded(mediaId: String) {
+        if (!songCache.isWhole(mediaId)) return
         val song = database.song(mediaId).first() ?: return
         if (song.song.dateDownload != null || song.song.isDownloaded) return
-        val contentLength = song.format?.contentLength ?: return
-        if (!playerCache.isCached(mediaId, 0, contentLength)) return
         database.query {
             update(song.song.copy(dateDownload = java.time.LocalDateTime.now()))
         }
@@ -1869,16 +1877,13 @@ class MusicService :
 
     /** Every song that plays without a connection: saved whole, downloaded, or the listener's own files. */
     private suspend fun songsOnPhone(): List<Song> {
-        val ids = (playerCache.keys + downloadCache.keys).filterNot { LocalMusic.isLocal(it) }
+        val ids = (songCache.ids + downloadCache.keys).filterNot { LocalMusic.isLocal(it) }
         // A few hundred at a time: Android 10's database takes at most 999 values in one query.
         val saved =
             ids.chunked(500).flatMap { database.getSongsByIds(it) }.filter { song ->
-                val length =
-                    song.format?.contentLength
-                        ?: ContentMetadata.getContentLength(playerCache.getContentMetadata(song.id)).takeIf { it > 0 }
-                        ?: ContentMetadata.getContentLength(downloadCache.getContentMetadata(song.id)).takeIf { it > 0 }
-                length != null &&
-                    (downloadCache.isCached(song.id, 0, length) || playerCache.isCached(song.id, 0, length))
+                val downloadLength = downloadCache.savedLength(song.id) ?: song.format?.contentLength
+                songCache.isWhole(song.id) ||
+                    (downloadLength != null && downloadCache.isCached(song.id, 0, downloadLength))
             }
         return (saved + database.localSongsBlocking()).distinctBy { it.id }.filterNot { it.song.isEpisode }
     }
@@ -3482,7 +3487,7 @@ class MusicService :
 
     /**
      * Performs aggressive cache clearing for a media item.
-     * Clears both player cache and download cache, plus URL cache.
+     * Clears it from the song cache and the URL cache; a download is left as it is.
      */
     private fun performAggressiveCacheClear(mediaId: String) {
         Timber.tag(TAG).d("Performing aggressive cache clear for $mediaId")
@@ -3490,10 +3495,9 @@ class MusicService :
         songUrlCache.remove(mediaId)
 
         try {
-            playerCache.removeResource(mediaId)
-            // A damaged last-resort copy is kept under its own key: drop it too, or the retry
-            // reads the same broken bytes.
-            playerCache.removeResource(progressiveCacheKey(mediaId))
+            // With its last-resort copy: a damaged one is dropped too, or the retry reads the same
+            // broken bytes.
+            songCache.remove(mediaId)
             progressiveSongs.remove(mediaId)
             Timber.tag(TAG).d("Cleared player cache for $mediaId")
         } catch (e: Exception) {
@@ -3829,9 +3833,11 @@ class MusicService :
      * time limit as any other.
      */
     private fun lateStreamUrl(mediaId: String): android.net.Uri? {
-        songUrlCache[mediaId]?.takeIf { it.second > System.currentTimeMillis() }?.let {
+        // Not the last-resort file's address: that is another file than the one being read.
+        songUrlCache[mediaId]?.takeIf { it.isGood && mediaId !in progressiveSongs }?.let {
             Timber.tag(TAG).d("Cache gap in $mediaId: carrying on online")
-            return it.first.toUri()
+            if (!songCache.keepOneFile(mediaId, it.format, fromStart = false)) throw anotherFileError(mediaId)
+            return it.url.toUri()
         }
         Timber.tag(TAG).d("Cache gap in $mediaId: looking its stream up")
         val playback =
@@ -3839,9 +3845,9 @@ class MusicService :
                 withTimeoutOrNull(STREAM_RESOLVE_TIMEOUT_MS) { YTPlayerUtils.playerResponseForPlayback(mediaId) }
             }?.getOrNull() ?: return null
         if (playback.isLive || playback.isProgressive) return null
-        if (!playerCache.keepOneFile(mediaId, playback.format, fromStart = false)) throw anotherFileError(mediaId)
+        if (!songCache.keepOneFile(mediaId, playback.format, fromStart = false)) throw anotherFileError(mediaId)
         progressiveSongs.remove(mediaId)
-        songUrlCache[mediaId] = playback.streamUrl to System.currentTimeMillis() + (playback.streamExpiresInSeconds * 1000L)
+        songUrlCache[mediaId] = StreamAddress(playback)
         return playback.streamUrl.toUri()
     }
 
@@ -3856,17 +3862,12 @@ class MusicService :
     /** Songs whose current stream is the last-resort progressive file. */
     private val progressiveSongs: MutableSet<String> = java.util.concurrent.ConcurrentHashMap.newKeySet()
 
-    private fun progressiveCacheKey(mediaId: String) = "$mediaId#progressive"
-
     private fun createCacheDataSource(): CacheDataSource.Factory =
         CacheDataSource
             .Factory()
             .setCache(downloadCache)
             .setUpstreamDataSourceFactory(
-                CacheDataSource
-                    .Factory()
-                    .setCache(playerCache)
-                    .setUpstreamDataSourceFactory(LateStreamDataSource.Factory(createNetworkDataSource(), ::lateStreamUrl)),
+                songCache.dataSource(LateStreamDataSource.Factory(createNetworkDataSource(), ::lateStreamUrl)),
             ).setCacheWriteDataSinkFactory(null)
             .setFlags(FLAG_IGNORE_CACHE_ON_ERROR)
 
@@ -3903,9 +3904,9 @@ class MusicService :
         // A file on the phone has no address on YouTube: asking for one took four requests and failed.
         if (LocalMusic.isLocal(nextId)) return
         // Already answered: a live address, a download, or a song held in the cache.
-        if (songUrlCache[nextId]?.takeIf { it.second > System.currentTimeMillis() } != null) return
+        if (songUrlCache[nextId]?.isGood == true) return
         if (downloadCache.isCached(nextId, 0, 1)) return
-        if (dataStore.get(EnableSongCacheKey, true) && playerCache.isCached(nextId, 0, 1)) return
+        if (dataStore.get(EnableSongCacheKey, true) && songCache.hasStart(nextId)) return
 
         val playback = YTPlayerUtils.playerResponseForPlayback(nextId).getOrNull() ?: return
         // The last resort is not looked up ahead: the song is asked again when it is reached,
@@ -3943,10 +3944,9 @@ class MusicService :
         }
 
         // The cache can hold the end of a song without its beginning: the oldest pieces go first.
-        playerCache.keepOneFile(nextId, format, fromStart = true)
+        songCache.keepOneFile(nextId, format, fromStart = true)
         progressiveSongs.remove(nextId)
-        songUrlCache[nextId] =
-            playback.streamUrl to System.currentTimeMillis() + (playback.streamExpiresInSeconds * 1000L)
+        songUrlCache[nextId] = StreamAddress(playback)
         Timber.tag(TAG).d("Warmed next stream: $nextId via ${playback.streamClient}")
     }
 
@@ -3979,7 +3979,7 @@ class MusicService :
             if (LocalMusic.isLocal(id) || id in liveBroadcasts.value) continue
             // Part of it is here already, from an earlier play, perhaps in another format. Adding
             // to that could mix two files under one name, so it is left to the player as before.
-            if (id !in savingAhead && playerCache.isCached(id, 0, 1)) continue
+            if (id !in savingAhead && songCache.hasStart(id)) continue
             savingAhead += id
             waitUntilPlayerHasEnough()
             warmStream(id)
@@ -3987,8 +3987,12 @@ class MusicService :
 
             // From the stream's own details: a song never played has no library row yet. YouTube
             // leaves the size out now and then; the server still says it, answering the first piece.
-            val contentLength = database.formatOnce(id)?.contentLength ?: sizeFromFirstPiece(source, id, buffer) ?: continue
-            if (downloadCache.isCached(id, 0, contentLength) || playerCache.isCached(id, 0, contentLength)) continue
+            val contentLength =
+                songCache.lengthOf(id)
+                    ?: database.formatOnce(id)?.contentLength
+                    ?: sizeFromFirstPiece(source, id, buffer)
+                    ?: continue
+            if (downloadCache.isCached(id, 0, contentLength) || songCache.isWhole(id)) continue
 
             var position = 0L
             while (position < contentLength) {
@@ -3996,7 +4000,7 @@ class MusicService :
                 if (connectivityManager.isActiveNetworkMetered) return
                 waitUntilPlayerHasEnough()
                 val length = minOf(CHUNK_LENGTH, contentLength - position)
-                if (!playerCache.isCached(id, position, length)) {
+                if (!songCache.holds(id, position, length)) {
                     val piece = source.createDataSource()
                     try {
                         piece.open(
@@ -4027,7 +4031,7 @@ class MusicService :
                 }
                 position += length
             }
-            Timber.tag(TAG).d("Saved ahead: $id, whole=${playerCache.isCached(id, 0, contentLength)}")
+            Timber.tag(TAG).d("Saved ahead: $id, whole=${songCache.isWhole(id)}")
         }
     }
 
@@ -4108,15 +4112,14 @@ class MusicService :
 
     /** Whether all of [id] can be played without a connection. */
     private fun isOnPhone(id: String): Boolean {
-        if (LocalMusic.isLocal(id)) return true
+        if (LocalMusic.isLocal(id) || songCache.isWhole(id)) return true
         // The download's own record of its length counts too: a downloaded song whose length
         // the song list never got was taken for one that needs the internet.
         val length =
-            runBlocking(Dispatchers.IO) { database.formatOnce(id)?.contentLength }
-                ?: ContentMetadata.getContentLength(downloadCache.getContentMetadata(id)).takeIf { it > 0 }
-                ?: ContentMetadata.getContentLength(playerCache.getContentMetadata(id)).takeIf { it > 0 }
+            downloadCache.savedLength(id)
+                ?: runBlocking(Dispatchers.IO) { database.formatOnce(id)?.contentLength }
                 ?: return false
-        return downloadCache.isCached(id, 0, length) || playerCache.isCached(id, 0, length)
+        return downloadCache.isCached(id, 0, length)
     }
 
     /**
@@ -4168,9 +4171,7 @@ class MusicService :
             } finally {
                 runCatching { piece.close() }
             } ?: return null
-        val mutations = ContentMetadataMutations()
-        ContentMetadataMutations.setContentLength(mutations, size)
-        playerCache.applyContentMetadataMutations(id, mutations)
+        songCache.rememberLength(id, size)
         return size
     }
 
@@ -4353,15 +4354,16 @@ class MusicService :
 
             val usePlayerCache = dataStore.get(EnableSongCacheKey, true)
 
-            val contentLength =
-                runBlocking(Dispatchers.IO) {
-                    database.song(mediaId).first()?.format?.contentLength
-                }
+            val downloadLength =
+                downloadCache.savedLength(mediaId)
+                    ?: runBlocking(Dispatchers.IO) {
+                        database.song(mediaId).first()?.format?.contentLength
+                    }
             val requiredLength =
                 when {
                     dataSpec.length >= 0 -> dataSpec.length
-                    contentLength != null -> (contentLength - dataSpec.position).coerceAtLeast(1)
-                    else -> CHUNK_LENGTH // contentLength unknown yet — fall back to old probe size
+                    downloadLength != null -> (downloadLength - dataSpec.position).coerceAtLeast(1)
+                    else -> CHUNK_LENGTH // length unknown yet — fall back to old probe size
                 }
 
             if (downloadCache.isCached(mediaId, dataSpec.position, requiredLength)) {
@@ -4369,17 +4371,22 @@ class MusicService :
                 return@Factory dataSpec
             }
 
-            if (usePlayerCache && playerCache.isCached(mediaId, dataSpec.position, requiredLength)) {
+            if (usePlayerCache && songCache.holds(mediaId, dataSpec.position, dataSpec.length)) {
                 if (dataSpec.length < 0) Timber.tag(TAG).d("From the song cache: $mediaId")
                 recoverSongDeduped(mediaId)
                 return@Factory dataSpec
             }
 
-            songUrlCache[mediaId]?.takeIf { it.second > System.currentTimeMillis() }?.let {
+            songUrlCache[mediaId]?.takeIf { it.isGood }?.let {
                 recoverSongDeduped(mediaId)
-                return@Factory dataSpec.withUri(it.first.toUri()).let { spec ->
-                    if (mediaId in progressiveSongs) spec.buildUpon().setKey(progressiveCacheKey(mediaId)).build() else spec
+                val spec = dataSpec.withUri(it.url.toUri())
+                if (mediaId in progressiveSongs) {
+                    return@Factory spec.buildUpon().setKey(songCache.progressiveKey(mediaId)).build()
                 }
+                if (!songCache.keepOneFile(mediaId, it.format, fromStart = dataSpec.position == 0L)) {
+                    throw anotherFileError(mediaId)
+                }
+                return@Factory spec
             }
 
             Timber.tag(TAG).i("FETCHING STREAM: $mediaId")
@@ -4444,13 +4451,12 @@ class MusicService :
                 progressiveSongs.add(mediaId)
                 currentStreamClient.value = nonNullPlayback.streamClient
                 streamClients[mediaId] = nonNullPlayback.streamClient
-                songUrlCache[mediaId] =
-                    nonNullPlayback.streamUrl to System.currentTimeMillis() + (nonNullPlayback.streamExpiresInSeconds * 1000L)
+                songUrlCache[mediaId] = StreamAddress(nonNullPlayback)
                 return@Factory dataSpec.withUri(nonNullPlayback.streamUrl.toUri())
-                    .buildUpon().setKey(progressiveCacheKey(mediaId)).build()
+                    .buildUpon().setKey(songCache.progressiveKey(mediaId)).build()
                     .subrange(dataSpec.uriPositionOffset, CHUNK_LENGTH)
             }
-            if (!playerCache.keepOneFile(mediaId, nonNullPlayback.format, fromStart = dataSpec.position == 0L)) {
+            if (!songCache.keepOneFile(mediaId, nonNullPlayback.format, fromStart = dataSpec.position == 0L)) {
                 throw anotherFileError(mediaId)
             }
             progressiveSongs.remove(mediaId)
@@ -4497,8 +4503,7 @@ class MusicService :
                 currentStreamClient.value = nonNullPlayback.streamClient
                 nonNullPlayback.streamClient?.let { streamClients[mediaId] = it }
 
-                songUrlCache[mediaId] =
-                    streamUrl to System.currentTimeMillis() + (nonNullPlayback.streamExpiresInSeconds * 1000L)
+                songUrlCache[mediaId] = StreamAddress(nonNullPlayback)
 
                 nonNullPlayback.playbackTracking?.videostatsPlaybackUrl?.baseUrl?.let {
                     playbackUrlCache[cacheKey(mediaId)] = it

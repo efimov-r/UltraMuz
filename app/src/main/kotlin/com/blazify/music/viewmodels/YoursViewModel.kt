@@ -20,10 +20,10 @@ import com.blazify.innertube.utils.completed
 import com.blazify.music.constants.HiddenSongIdsKey
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.di.DownloadCache
-import com.blazify.music.di.PlayerCache
 import com.blazify.music.db.entities.Artist
 import com.blazify.music.db.entities.Playlist
 import com.blazify.music.db.entities.Song
+import com.blazify.music.playback.SongCache
 import com.blazify.music.utils.dataStore
 import com.blazify.music.utils.reportException
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -41,7 +41,7 @@ import javax.inject.Inject
 class YoursViewModel @Inject constructor(
     @ApplicationContext private val context: Context,
     database: MusicDatabase,
-    @PlayerCache private val playerCache: Cache,
+    private val songCache: SongCache,
     @DownloadCache private val downloadCache: Cache,
 ) : ViewModel() {
 
@@ -124,7 +124,7 @@ class YoursViewModel @Inject constructor(
         viewModelScope.launch(Dispatchers.IO) {
             // Retry briefly — the caches may still be warming up when the VM loads.
             repeat(5) {
-                val ids = (playerCache.keys + downloadCache.keys).toList()
+                val ids = (songCache.ids + downloadCache.keys).toList()
                 if (ids.isNotEmpty()) {
                     val covers = database.newestDownloadCovers(ids, limit = 4)
                     if (covers.isNotEmpty()) {

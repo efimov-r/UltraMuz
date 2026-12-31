@@ -123,7 +123,7 @@ fun SongMenu(
     // The player's cache straight from the download helper, which holds the same one. Asking for
     // the Cached list's ViewModel here instead started that list's work on whatever screen the
     // menu was opened from, and it kept running there after the menu closed.
-    val playerCache = LocalDownloadUtil.current.playerCache
+    val songCache = LocalDownloadUtil.current.songCache
 
     val rotationAnimation by animateFloatAsState(
         targetValue = refetchIconDegree,
@@ -778,7 +778,7 @@ fun SongMenu(
                                     },
                                     onClick = {
                                         onDismiss()
-                                        playerCache.removeResource(song.id)
+                                        songCache.remove(song.id)
                                     },
                                 ),
                             )

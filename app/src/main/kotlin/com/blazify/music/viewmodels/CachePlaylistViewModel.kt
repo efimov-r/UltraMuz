@@ -15,9 +15,9 @@ import com.blazify.music.constants.HideVideoSongsKey
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.Song
 import com.blazify.music.di.DownloadCache
-import com.blazify.music.di.PlayerCache
 import com.blazify.music.extensions.filterExplicit
 import com.blazify.music.extensions.filterVideoSongs
+import com.blazify.music.playback.SongCache
 import com.blazify.music.utils.dataStore
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
@@ -40,7 +40,7 @@ class CachePlaylistViewModel
     constructor(
         @ApplicationContext private val context: Context,
         private val database: MusicDatabase,
-        @PlayerCache private val playerCache: Cache,
+        private val songCache: SongCache,
         @DownloadCache private val downloadCache: Cache,
     ) : ViewModel() {
         /** When songs whose cached copy is gone were last unmarked; 0 = not yet since the list opened. */
@@ -74,7 +74,7 @@ class CachePlaylistViewModel
                     .distinctUntilChanged(),
                 ticks,
             ) { flagged, (hideExplicit, hideVideoSongs), _ ->
-                val candidateIds = playerCache.keys.toSet() + downloadCache.keys.toSet()
+                val candidateIds = songCache.ids + downloadCache.keys
                 val stillValid = mutableListOf<Song>()
                 val gone = mutableListOf<String>()
 
@@ -83,13 +83,8 @@ class CachePlaylistViewModel
                     val contentLength = song.format?.contentLength
                     val stillCached =
                         song.song.isDownloaded ||
-                            (
-                                contentLength != null &&
-                                    (
-                                        downloadCache.isCached(song.song.id, 0, contentLength) ||
-                                            playerCache.isCached(song.song.id, 0, contentLength)
-                                    )
-                            )
+                            songCache.isWhole(song.song.id) ||
+                            (contentLength != null && downloadCache.isCached(song.song.id, 0, contentLength))
                     if (stillCached) stillValid += song else gone += song.song.id
                 }
 

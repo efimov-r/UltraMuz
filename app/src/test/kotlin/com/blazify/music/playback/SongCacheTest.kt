@@ -1,0 +1,177 @@
+/**
+ * Blazify Project (C) 2026
+ * Licensed under GPL-3.0 | See NOTICE for contributors
+ */
+
+package com.blazify.music.playback
+
+import android.content.Context
+import androidx.media3.common.C
+import androidx.media3.database.StandaloneDatabaseProvider
+import androidx.media3.datasource.cache.NoOpCacheEvictor
+import androidx.media3.datasource.cache.SimpleCache
+import androidx.test.core.app.ApplicationProvider
+import com.blazify.innertube.models.response.PlayerResponse.StreamingData.Format
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+import java.io.File
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [33], application = android.app.Application::class)
+class SongCacheTest {
+    private val context: Context = ApplicationProvider.getApplicationContext()
+    private lateinit var files: SimpleCache
+    private lateinit var cache: SongCache
+
+    @Before
+    fun setUp() {
+        files = SimpleCache(File(context.cacheDir, "songs"), NoOpCacheEvictor(), StandaloneDatabaseProvider(context))
+        cache = SongCache(files)
+    }
+
+    @After
+    fun tearDown() = files.release()
+
+    private fun format(
+        itag: Int,
+        length: Long?,
+    ) = Format(
+        itag = itag,
+        url = null,
+        mimeType = "audio/webm; codecs=\"opus\"",
+        bitrate = 140_000,
+        width = null,
+        height = null,
+        contentLength = length,
+        quality = "tiny",
+        fps = null,
+        qualityLabel = null,
+        averageBitrate = null,
+        audioQuality = null,
+        approxDurationMs = null,
+        audioSampleRate = null,
+        audioChannels = 2,
+        loudnessDb = null,
+        lastModified = null,
+        signatureCipher = null,
+        cipher = null,
+        audioTrack = null,
+    )
+
+    /** Puts [length] bytes of the song in the cache, as playing it for a moment does. */
+    private fun save(
+        length: Int,
+        position: Long = 0,
+        key: String = "song",
+    ) {
+        val hole = files.startReadWrite(key, position, length.toLong())
+        val file = files.startFile(key, position, length.toLong())
+        file.writeBytes(ByteArray(length))
+        files.commitFile(file, length.toLong())
+        files.releaseHoleSpan(hole)
+    }
+
+    @Test
+    fun `the same file goes on from what is cached`() {
+        cache.keepOneFile("song", format(251, 3_000), fromStart = true)
+        save(10)
+        assertTrue(cache.keepOneFile("song", format(251, 3_000), fromStart = true))
+        assertTrue(cache.keepOneFile("song", format(251, null), fromStart = false)) // the length is left out now and then
+        assertTrue(cache.hasStart("song"))
+    }
+
+    @Test
+    fun `part of another file is dropped when the song starts`() {
+        cache.keepOneFile("song", format(140, 2_000), fromStart = true)
+        save(10)
+        assertTrue(cache.keepOneFile("song", format(251, 3_000), fromStart = true))
+        assertFalse(cache.hasStart("song"))
+        save(10)
+        assertTrue(cache.keepOneFile("song", format(251, 3_000), fromStart = false)) // the new file is remembered
+    }
+
+    @Test
+    fun `another file cannot take over part way through`() {
+        cache.keepOneFile("song", format(140, 2_000), fromStart = true)
+        save(10)
+        assertFalse(cache.keepOneFile("song", format(251, 3_000), fromStart = false))
+    }
+
+    @Test
+    fun `audio cached before files were remembered plays on but is not added to`() {
+        save(10)
+        assertTrue(cache.keepOneFile("song", format(251, 3_000), fromStart = false))
+        assertTrue(cache.hasStart("song"))
+        assertTrue(cache.keepOneFile("song", format(251, 3_000), fromStart = true))
+        assertFalse(cache.hasStart("song"))
+    }
+
+    @Test
+    fun `a song is whole once all of its own file is here`() {
+        cache.keepOneFile("song", format(251, 30), fromStart = true)
+        save(10)
+        assertFalse(cache.isWhole("song"))
+        save(20, position = 10)
+        assertTrue(cache.isWhole("song"))
+        assertFalse(cache.isWhole("never played"))
+    }
+
+    @Test
+    fun `a length that comes later completes the song`() {
+        cache.keepOneFile("song", format(251, null), fromStart = true)
+        save(10)
+        assertNull(cache.lengthOf("song"))
+        assertFalse(cache.isWhole("song"))
+        cache.keepOneFile("song", format(251, 10), fromStart = false)
+        assertTrue(cache.isWhole("song"))
+    }
+
+    @Test
+    fun `the length the server told is used when YouTube left it out`() {
+        cache.keepOneFile("song", format(251, null), fromStart = true)
+        save(10)
+        cache.rememberLength("song", 10)
+        assertEquals(10L, cache.lengthOf("song"))
+        assertTrue(cache.isWhole("song"))
+    }
+
+    @Test
+    fun `a read to the end needs everything up to the end`() {
+        val toTheEnd = C.LENGTH_UNSET.toLong()
+        cache.keepOneFile("song", format(251, 30), fromStart = true)
+        save(20)
+        assertFalse(cache.holds("song", 0, toTheEnd))
+        assertTrue(cache.holds("song", 0, 20))
+        save(10, position = 20)
+        assertTrue(cache.holds("song", 0, toTheEnd))
+        assertTrue(cache.holds("song", 25, toTheEnd))
+        assertFalse(cache.holds("song", 30, toTheEnd)) // past the end there is nothing
+    }
+
+    @Test
+    fun `the file is remembered again when the cache let go of the song`() {
+        cache.keepOneFile("song", format(251, 10), fromStart = true)
+        save(10)
+        cache.remove("song")
+        assertNull(cache.lengthOf("song"))
+        cache.keepOneFile("song", format(251, 10), fromStart = false)
+        save(10)
+        assertTrue(cache.isWhole("song"))
+    }
+
+    @Test
+    fun `the last-resort copy is not listed as a song and goes with it`() {
+        save(10, key = cache.progressiveKey("song"))
+        assertTrue(cache.ids.isEmpty())
+        cache.remove("song")
+        assertEquals(0L, cache.size)
+    }
+}

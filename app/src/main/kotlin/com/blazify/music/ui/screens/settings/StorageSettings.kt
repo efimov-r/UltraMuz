@@ -98,7 +98,7 @@ fun StorageSettings(
     val context = LocalContext.current
     val database = LocalDatabase.current
     val imageDiskCache = context.imageLoader.diskCache ?: return
-    val playerCache = LocalPlayerConnection.current?.service?.playerCache ?: return
+    val songCache = LocalPlayerConnection.current?.service?.songCache ?: return
     val downloadCache = LocalPlayerConnection.current?.service?.downloadCache ?: return
     val downloadUtil = LocalDownloadUtil.current
 
@@ -184,7 +184,7 @@ fun StorageSettings(
         androidx.compose.runtime.mutableLongStateOf(imageDiskCache.size)
     }
     var playerCacheSize by remember {
-        androidx.compose.runtime.mutableLongStateOf(tryOrNull { playerCache.cacheSpace } ?: 0)
+        androidx.compose.runtime.mutableLongStateOf(tryOrNull { songCache.size } ?: 0)
     }
     var downloadCacheSize by remember {
         mutableLongStateOf(tryOrNull { downloadCache.cacheSpace } ?: 0)
@@ -217,9 +217,7 @@ fun StorageSettings(
     LaunchedEffect(maxSongCacheSize) {
         if (maxSongCacheSize == 0) {
             coroutineScope.launch(Dispatchers.IO) {
-                playerCache.keys.forEach { key ->
-                    playerCache.removeResource(key)
-                }
+                songCache.clear()
             }
         }
     }
@@ -230,10 +228,10 @@ fun StorageSettings(
             imageCacheSize = imageDiskCache.size
         }
     }
-    LaunchedEffect(playerCache) {
+    LaunchedEffect(songCache) {
         while (isActive) {
             delay(500)
-            playerCacheSize = tryOrNull { playerCache.cacheSpace } ?: 0
+            playerCacheSize = tryOrNull { songCache.size } ?: 0
         }
     }
     LaunchedEffect(downloadCache) {
@@ -275,9 +273,7 @@ fun StorageSettings(
             onDismiss = { clearCacheDialog = false },
             onConfirm = {
                 coroutineScope.launch(Dispatchers.IO) {
-                    playerCache.keys.forEach { key ->
-                        playerCache.removeResource(key)
-                    }
+                    songCache.clear()
                 }
                 clearCacheDialog = false
             },

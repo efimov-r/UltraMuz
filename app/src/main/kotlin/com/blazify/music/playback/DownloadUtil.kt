@@ -11,8 +11,6 @@ import androidx.media3.database.DatabaseProvider
 import androidx.media3.datasource.DataSpec
 import androidx.media3.datasource.ResolvingDataSource
 import androidx.media3.datasource.cache.Cache
-import androidx.media3.datasource.cache.CacheDataSource
-import androidx.media3.datasource.cache.ContentMetadata
 import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.offline.Download
 import androidx.media3.exoplayer.offline.DownloadManager
@@ -22,7 +20,6 @@ import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.FormatEntity
 import com.blazify.music.db.entities.SongEntity
 import com.blazify.music.di.DownloadCache
-import com.blazify.music.di.PlayerCache
 import com.blazify.music.lyrics.LyricsHelper
 import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.utils.OfflineCovers
@@ -62,7 +59,7 @@ constructor(
     val database: MusicDatabase,
     val databaseProvider: DatabaseProvider,
     @DownloadCache val downloadCache: Cache,
-    @PlayerCache val playerCache: Cache,
+    val songCache: SongCache,
     private val lyricsHelper: LyricsHelper,
 ) {
     private val TAG = "DownloadUtil"
@@ -75,29 +72,26 @@ constructor(
 
     private val dataSourceFactory =
         ResolvingDataSource.Factory(
-            CacheDataSource
-                .Factory()
-                .setCache(playerCache)
+            songCache.dataSource(
+                OkHttpDataSource.Factory(
+                    OkHttpClient.Builder()
+                        .proxy(YouTube.proxy)
+                        .dns(com.blazify.innertube.NetworkRoute.dns)
+                        .proxyAuthenticator { _, response ->
+                            YouTube.proxyAuth?.let { auth ->
+                                response.request.newBuilder()
+                                    .header("Proxy-Authorization", auth)
+                                    .build()
+                            } ?: response.request
+                        }
+                        .build(),
+                ),
                 // A song the player already holds whole is read from here, but a download is not written
                 // into the player's cache as well: it is kept in the download cache. Writing both
                 // put every downloaded byte on the phone twice, and one long mix pushed out of the
                 // player's cache the songs that had been listened to.
-                .setCacheWriteDataSinkFactory(null)
-                .setUpstreamDataSourceFactory(
-                    OkHttpDataSource.Factory(
-                        OkHttpClient.Builder()
-                            .proxy(YouTube.proxy)
-                            .dns(com.blazify.innertube.NetworkRoute.dns)
-                            .proxyAuthenticator { _, response ->
-                                YouTube.proxyAuth?.let { auth ->
-                                    response.request.newBuilder()
-                                        .header("Proxy-Authorization", auth)
-                                        .build()
-                                } ?: response.request
-                            }
-                            .build(),
-                    ),
-                ),
+                write = false,
+            ),
         ) { dataSpec ->
             val mediaId = dataSpec.key ?: error("No media id")
 
@@ -108,21 +102,19 @@ constructor(
             }
 
             // The size of the file this download began with, when it is picked up part way.
-            val begunLength =
-                ContentMetadata.getContentLength(downloadCache.getContentMetadata(mediaId))
-                    .takeIf { dataSpec.position > 0 && it > 0 }
+            val begunLength = downloadCache.savedLength(mediaId).takeIf { dataSpec.position > 0 }
 
             // Only a song already whole in the cache is copied from there. Of one played part of the
             // way through nothing is taken: YouTube may offer another file now, and the download came
             // out as halves of two files that broke where they met.
-            val knownLength = runBlocking(Dispatchers.IO) { database.format(mediaId).first()?.contentLength }
-            if (knownLength != null &&
-                knownLength > dataSpec.position &&
-                (begunLength == null || begunLength == knownLength) &&
-                playerCache.isCached(mediaId, 0, knownLength)
+            val cachedLength = songCache.lengthOf(mediaId)
+            if (cachedLength != null &&
+                cachedLength > dataSpec.position &&
+                (begunLength == null || begunLength == cachedLength) &&
+                songCache.isWhole(mediaId)
             ) {
                 // Up to the end and no further: past it there is only the song's ID to ask for.
-                return@Factory if (dataSpec.length < 0) dataSpec.subrange(0, knownLength - dataSpec.position) else dataSpec
+                return@Factory if (dataSpec.length < 0) dataSpec.subrange(0, cachedLength - dataSpec.position) else dataSpec
             }
 
             val playbackData = runBlocking(Dispatchers.IO) {

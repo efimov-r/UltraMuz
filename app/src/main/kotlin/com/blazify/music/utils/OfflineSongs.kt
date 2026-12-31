@@ -6,11 +6,11 @@
 package com.blazify.music.utils
 
 import androidx.media3.datasource.cache.Cache
-import androidx.media3.datasource.cache.ContentMetadata
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.Song
 import com.blazify.music.di.DownloadCache
-import com.blazify.music.di.PlayerCache
+import com.blazify.music.playback.SongCache
+import com.blazify.music.playback.savedLength
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.text.Normalizer
@@ -63,25 +63,21 @@ class OfflineSongs
 @Inject
 constructor(
     private val database: MusicDatabase,
-    @PlayerCache private val playerCache: Cache,
+    private val songCache: SongCache,
     @DownloadCache private val downloadCache: Cache,
 ) {
     suspend fun all(): List<SavedSong> =
         withContext(Dispatchers.IO) {
-            val ids = (playerCache.keys + downloadCache.keys).filterNot { LocalMusic.isLocal(it) }
+            val ids = (songCache.ids + downloadCache.keys).filterNot { LocalMusic.isLocal(it) }
             // A few hundred at a time: Android 10's database takes at most 999 values in one query.
             val saved =
                 ids.chunked(500).flatMap { database.getSongsByIds(it) }.mapNotNull { song ->
                     val id = song.id
-                    val length =
-                        song.format?.contentLength
-                            ?: ContentMetadata.getContentLength(playerCache.getContentMetadata(id)).takeIf { it > 0 }
-                            ?: ContentMetadata.getContentLength(downloadCache.getContentMetadata(id)).takeIf { it > 0 }
-                            ?: return@mapNotNull null
+                    val downloadLength = downloadCache.savedLength(id) ?: song.format?.contentLength
                     val sources =
                         buildSet {
-                            if (downloadCache.isCached(id, 0, length)) add(OfflineSource.DOWNLOADED)
-                            if (playerCache.isCached(id, 0, length)) add(OfflineSource.CACHED)
+                            if (downloadLength != null && downloadCache.isCached(id, 0, downloadLength)) add(OfflineSource.DOWNLOADED)
+                            if (songCache.isWhole(id)) add(OfflineSource.CACHED)
                         }
                     if (sources.isEmpty()) null else SavedSong(song, sources)
                 }

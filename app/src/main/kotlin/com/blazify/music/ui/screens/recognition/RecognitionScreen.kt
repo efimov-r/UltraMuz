@@ -184,19 +184,9 @@ fun RecognitionScreen(
             database.query {
                 insert(
                     RecognitionHistory(
-                        trackId = result.trackId,
                         title = result.title,
                         artist = result.artist,
-                        album = result.album,
                         coverArtUrl = result.coverArtUrl,
-                        coverArtHqUrl = result.coverArtHqUrl,
-                        genre = result.genre,
-                        releaseDate = result.releaseDate,
-                        label = result.label,
-                        shazamUrl = result.shazamUrl,
-                        appleMusicUrl = result.appleMusicUrl,
-                        spotifyUrl = result.spotifyUrl,
-                        isrc = result.isrc,
                         youtubeVideoId = result.youtubeVideoId,
                         recognizedAt = LocalDateTime.now(),
                     ),

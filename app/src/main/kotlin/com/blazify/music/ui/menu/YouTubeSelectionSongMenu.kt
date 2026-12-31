@@ -393,8 +393,6 @@ fun YouTubeSelectionSongMenu(
                                                 totalPlayTime = 0,
                                                 inLibrary = metadata.inLibrary,
                                                 isLocal = false,
-                                                libraryAddToken = metadata.libraryAddToken,
-                                                libraryRemoveToken = metadata.libraryRemoveToken,
                                             )
                                         update(songEntity)
                                         syncUtils.likeSong(songEntity)

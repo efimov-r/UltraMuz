@@ -428,9 +428,6 @@ class SyncUtils @Inject constructor(
             delay(DB_OPERATION_DELAY_MS)
 
             executeSyncSavedPlaylists()
-            delay(DB_OPERATION_DELAY_MS)
-
-            executeSyncAutoSyncPlaylists()
 
             updateState { copy(overallStatus = SyncStatus.Completed, currentOperation = "") }
             Timber.d("Full sync completed successfully")
@@ -962,36 +959,6 @@ class SyncUtils @Inject constructor(
         }.onFailure { e ->
             Timber.e(e, "Failed to sync saved playlists after retries")
             updateState { copy(playlists = SyncStatus.Error(e.message ?: "Unknown error")) }
-        }
-    }
-
-    private suspend fun executeSyncAutoSyncPlaylists() = withContext(Dispatchers.IO) {
-        if (!isLoggedIn()) {
-            Timber.w("Skipping syncAutoSyncPlaylists - user not logged in")
-            return@withContext
-        }
-
-        try {
-            val autoSyncPlaylists = database.playlistsByNameAsc().first()
-                .filter { it.playlist.isAutoSync && it.playlist.browseId != null }
-
-            Timber.d("syncAutoSyncPlaylists: Found ${autoSyncPlaylists.size} playlists to sync")
-
-            autoSyncPlaylists.forEach { playlist ->
-                // Skip playlists with a pending remove operation
-                if (isPlaylistBeingModified(playlist.playlist.id)) {
-                    Timber.d("Skipping playlist ${playlist.playlist.name} — remove in progress")
-                    return@forEach
-                }
-                try {
-                    executeSyncPlaylist(playlist.playlist.browseId!!, playlist.playlist.id)
-                    delay(DB_OPERATION_DELAY_MS)
-                } catch (e: Exception) {
-                    Timber.e(e, "Failed to sync playlist ${playlist.playlist.name}")
-                }
-            }
-        } catch (e: Exception) {
-            Timber.e(e, "Error syncing auto-sync playlists")
         }
     }
 

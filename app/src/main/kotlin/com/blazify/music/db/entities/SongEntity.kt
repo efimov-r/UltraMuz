@@ -35,8 +35,6 @@ data class SongEntity(
     val albumName: String? = null,
     @ColumnInfo(defaultValue = "0")
     val explicit: Boolean = false,
-    val year: Int? = null,
-    val date: LocalDateTime? = null, // ID3 tag property
     val dateModified: LocalDateTime? = null, // file property
     val liked: Boolean = false,
     val likedDate: LocalDateTime? = null,
@@ -49,12 +47,6 @@ data class SongEntity(
     // at schema 17 when local playback was removed upstream, which left
     // isLocal able to say a song is local with nowhere to record where.
     val localPath: String? = null,
-    val libraryAddToken: String? = null,
-    val libraryRemoveToken: String? = null,
-    @ColumnInfo(defaultValue = "0")
-    val lyricsOffset: Int = 0,
-    @ColumnInfo(defaultValue = true.toString())
-    val romanizeLyrics: Boolean = true,
     @ColumnInfo(defaultValue = "0")
     val isDownloaded: Boolean = false,
     @ColumnInfo(name = "isUploaded", defaultValue = false.toString())
@@ -63,12 +55,8 @@ data class SongEntity(
     val isVideo: Boolean = false,
     @ColumnInfo(name = "isEpisode", defaultValue = false.toString())
     val isEpisode: Boolean = false,
-    @ColumnInfo(name = "playbackPosition", defaultValue = "NULL")
-    val playbackPosition: Long? = null,
     @ColumnInfo(name = "uploadEntityId", defaultValue = "NULL")
     val uploadEntityId: String? = null,
-    @ColumnInfo(name = "isCached", defaultValue = "0")
-    val isCached: Boolean = false,
 ) {
     fun localToggleLike() =
         copy(

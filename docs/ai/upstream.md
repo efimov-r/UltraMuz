@@ -121,7 +121,7 @@ git merge upstream/main
 
 Код для старых установок и «новый дизайн плеера» удалены тогда же:
 
-- **`MusicDatabase.kt`, `app/schemas`:** миграции 1→40 и схемы 1–39 не возвращать. Новые миграции автора, с 40 и дальше, брать с их номерами, но `40.json` оставить нашим: в нём нет четырёх таблиц, и по нему Room строит следующий шаг. Файл схемы автора не брать, нашу Room создаст при сборке. `OLDEST_VERSION` остаётся 40. Слить без конфликта, но без нужной миграции — значит стереть библиотеку ([gotchas.md](gotchas.md)), поэтому после слияния сверить `version` и список `autoMigrations`.
+- **`MusicDatabase.kt`, `app/schemas`:** миграции 1→40 и схемы 1–39 не возвращать. Новые миграции автора, с 40 и дальше, брать с их номерами, но `40.json` оставить нашим: в нём нет четырёх таблиц и 30 колонок, и по нему Room строит следующий шаг. Файл схемы автора не брать, нашу Room создаст при сборке. `OLDEST_VERSION` остаётся 40. Слить без конфликта, но без нужной миграции — значит стереть библиотеку ([gotchas.md](gotchas.md)), поэтому после слияния сверить `version` и список `autoMigrations`.
 - **`Player.kt`, `Queue.kt`:** ветку `if (useNewPlayerDesign)` оставить удалённой, правки автора переносить только в оставшуюся раскладку. Её код сдвинут на один отступ влево, поэтому git видит конфликт и там, где его нет: помогает `git merge -Xignore-space-change upstream/main`.
 - Новая одноразовая чистка старых данных у автора нужна, только если исправляет то, что могло появиться и у нас.
 
@@ -332,7 +332,7 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - В `MusicService.kt` не возвращать `applyPodcastSpeed()`, `podcastShowId()`, `restoreEpisodePosition()` и ветку для выпусков в `toggleLike()`, в `SyncUtils.kt` — `executeSyncPodcastSubscriptions()`, `executeSyncEpisodesForLater()`, `saveEpisode()` и `executeClearPodcastData()`, в `PreferenceKeys.kt` — `PodcastSpeedsKey`, в `DatabaseDao.kt` — запросы к таблице `podcast` и `updatePlaybackPosition()`. Условия `isEpisode` в запросах скачанных не возвращать, в подборках оставить.
 - Маршрут `online_podcast/…` и параметр `isPodcastChannel` у `artist/{artistId}` не возвращать.
 - Не возвращать строки `error_episode_*`, `error_podcast_*`, `podcast_*`, `filter_podcasts`, `filter_episodes`, `filter_channels`, `view_podcast`, `view_channel`, `latest_episodes`, `new_episodes`, `your_shows`, `episodes_for_later`, `save_episode_for_later*`, `remove_episode_from_saved`, `subscribe_to_podcast`, `auto_playlist` и plurals `n_episode`. `eq_preset_podcast` — пресет эквалайзера, он нужен. `filter_channels`, `view_channel` и `auto_playlist` вернуть, если автор начал использовать их в другом месте.
-- После слияния искать `podcast` по `app/src` без учёта регистра: остаться должны `PodcastExt.kt` с тестом, пустые ветки `when`, `SpeedDialItem.kt`, `ArtistPageCache.kt`, `isPodcastChannel` в `db/`, пресет эквалайзера, папка `podcasts` в `LocalMusic.kt`, комментарии и `baseline-prof.txt`.
+- После слияния искать `podcast` по `app/src` без учёта регистра: остаться должны `PodcastExt.kt` с тестом, пустые ветки `when`, `SpeedDialItem.kt`, `ArtistPageCache.kt`, пресет эквалайзера, папка `podcasts` в `LocalMusic.kt`, комментарии и `baseline-prof.txt`.
 
 Список аккаунтов и смена канала удалены 2026-12-30 ([decisions.md](decisions.md)):
 
@@ -412,6 +412,13 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - `LocalTagOverride.kt` оставить удалённым, в список `entities` в `MusicDatabase.kt` не возвращать. В `DatabaseDao.kt` не возвращать `applyLocalTagOverride()` и четыре запроса к этой таблице, в `LocalMusic.kt` — `applyOverrides()`, `saveTagOverride()`, `clearTagOverride()` и `tagOverride()`, строки `edit_tags_note` и `edit_tags_reset`.
 - `EditLocalTagsDialog.kt` свой целиком. В `LocalMusic.kt` наши `changeFile()`, `store()`, `titleFromFileName()` и `withoutSiteNames()` вместо `tidy()`: правки автора в `tidy()` и в `scan()` переносить туда вручную.
 - После слияния искать `TagOverride` и `tag_override` по `app/src`: остаться ничего не должно.
+
+30 неиспользуемых колонок удалены 2026-12-31 ([decisions.md](decisions.md), там полный список):
+
+- В `SongEntity.kt`, `ArtistEntity.kt`, `AlbumEntity.kt`, `PlaylistEntity.kt`, `FormatEntity.kt` и `RecognitionHistory.kt` удалённые поля не возвращать, новые поля автора брать. Если автор начал читать удалённую колонку, решить с пользователем: вернуть её — это уже миграция.
+- Не возвращать `AlbumEntity.toggleLibrary()`, `addLibraryTokens()` в `DatabaseDao.kt`, `executeSyncAutoSyncPlaylists()` в `SyncUtils.kt`, `libraryAddToken` и `libraryRemoveToken` в `MediaMetadata.kt`, запрос `YouTube.feedback()` с ними перед `toggleLibrary()` в `MusicService.kt` и `SongMenu.kt`. В `innertube` эти токены нужны.
+- `projection` у исполнителей в `Song`, `Album`, `AlbumWithSongs` и `SongWithStats` не возвращать: он обходил `cachedPageJson`.
+- После слияния искать `cachedPageJson`, `isAutoSync`, `libraryAddToken`, `playbackPosition`, `lyricsOffset` и `romanizeLyrics` по `app/src`: остаться ничего не должно.
 
 Обложки музыки с телефона подбираются по-своему с 2026-12-31 ([decisions.md](decisions.md)):
 

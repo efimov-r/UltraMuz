@@ -20,8 +20,4 @@ data class FormatEntity(
     val contentLength: Long,
     val loudnessDb: Double?,
     val perceptualLoudnessDb: Double? = null,
-    // Nothing reads or writes it any more: YouTube's history asks for a fresh address. The column
-    // goes with the next change of the database.
-    @Deprecated("playbackTrackingUrl should be retrieved from a fresh player request")
-    val playbackUrl: String? = null,
 )

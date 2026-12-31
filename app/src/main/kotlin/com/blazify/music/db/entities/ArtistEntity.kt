@@ -28,12 +28,6 @@ data class ArtistEntity(
     val bookmarkedAt: LocalDateTime? = null,
     @ColumnInfo(name = "isLocal", defaultValue = false.toString())
     val isLocal: Boolean = false,
-    @ColumnInfo(name = "isPodcastChannel", defaultValue = false.toString())
-    val isPodcastChannel: Boolean = false,
-    // Pages are kept in files now (KeptArtistPages). A row from before may still hold one until the
-    // artist is opened again. The column goes with the next change of the database.
-    @ColumnInfo(name = "cachedPageJson")
-    val cachedPageJson: String? = null
 ) {
     val isYouTubeArtist: Boolean
         get() = id.startsWith("UC") || id.startsWith("FEmusic_library_privately_owned_artist")

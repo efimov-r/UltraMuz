@@ -7,8 +7,6 @@ package com.blazify.music.db
 
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
-import com.blazify.music.db.entities.ArtistEntity
-import com.blazify.music.db.entities.SongArtistMap
 import com.blazify.music.db.entities.SongEntity
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
@@ -22,16 +20,14 @@ import org.robolectric.annotation.Config
 import java.time.LocalDateTime
 
 /**
- * Thousands of downloaded songs by one artist whose page was opened once. Every song in a list
- * used to come with its own copy of that saved page, which ran a phone out of memory (#70).
+ * Thousands of liked and downloaded songs. The library cards used to read every one of them, which
+ * helped run a phone out of memory (#70): they ask for a count and a few covers instead.
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
 class BigSongListTest {
     private lateinit var internal: InternalDatabase
     private lateinit var database: MusicDatabase
-
-    private val page = "x".repeat(PAGE_SIZE)
 
     @Before
     fun setUp() {
@@ -41,7 +37,6 @@ class BigSongListTest {
                 .build()
         database = MusicDatabase(internal)
         internal.runInTransaction {
-            database.insert(ArtistEntity(id = "artist", name = "Sun Ra", cachedPageJson = page))
             val now = LocalDateTime.now()
             repeat(SONGS) { i ->
                 database.insert(
@@ -55,23 +50,12 @@ class BigSongListTest {
                         thumbnailUrl = "https://example.com/$i.jpg",
                     ),
                 )
-                database.insert(SongArtistMap(songId = "song$i", artistId = "artist", position = 0))
             }
         }
     }
 
     @After
     fun tearDown() = internal.close()
-
-    @Test
-    fun `a list of downloaded songs holds no copies of the artist page`() = runBlocking {
-        val songs = database.downloadedSongsByCreateDateAsc().first()
-        assertEquals(SONGS, songs.size)
-        assertEquals("Sun Ra", songs.first().artists.single().name)
-        val heldChars = songs.sumOf { song -> song.artists.sumOf { it.cachedPageJson?.length ?: 0 } }
-        println("Downloaded list of ${songs.size} songs holds $heldChars characters of artist pages")
-        assertEquals(0, heldChars)
-    }
 
     @Test
     fun `the library cards get their count and four covers`() = runBlocking {
@@ -85,6 +69,5 @@ class BigSongListTest {
 
     private companion object {
         const val SONGS = 2000
-        const val PAGE_SIZE = 30_000
     }
 }

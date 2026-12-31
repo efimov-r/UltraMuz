@@ -1514,14 +1514,6 @@ interface DatabaseDao {
     )
 
     @Transaction
-    @Query("UPDATE song SET libraryAddToken = :libraryAddToken, libraryRemoveToken = :libraryRemoveToken WHERE id = :songId")
-    fun addLibraryTokens(
-        songId: String,
-        libraryAddToken: String?,
-        libraryRemoveToken: String?,
-    )
-
-    @Transaction
     @Query("SELECT COUNT(1) FROM related_song_map WHERE songId = :songId LIMIT 1")
     fun hasRelatedSongs(songId: String): Boolean
 
@@ -1712,8 +1704,6 @@ interface DatabaseDao {
                 thumbnailUrl = mediaMetadata.thumbnailUrl,
                 albumId = mediaMetadata.album?.id,
                 albumName = mediaMetadata.album?.title,
-                libraryAddToken = mediaMetadata.libraryAddToken,
-                libraryRemoveToken = mediaMetadata.libraryRemoveToken
             ),
         )
         songArtistMap(song.id).forEach(::delete)
@@ -1769,8 +1759,6 @@ interface DatabaseDao {
     @Update
     fun update(artist: ArtistEntity)
 
-    // The artists that come with a song leave out the saved artist page (see Song.artists), so a
-    // change made to one of those goes in by column: writing the whole row back would erase it.
     @Query("UPDATE artist SET name = :name WHERE id = :artistId")
     fun updateArtistName(artistId: String, name: String)
 

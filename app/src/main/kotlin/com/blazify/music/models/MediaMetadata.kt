@@ -29,8 +29,6 @@ data class MediaMetadata(
     val liked: Boolean = false,
     val likedDate: LocalDateTime? = null,
     val inLibrary: LocalDateTime? = null,
-    val libraryAddToken: String? = null,
-    val libraryRemoveToken: String? = null,
     val suggestedBy: String? = null,
     val isEpisode: Boolean = false,
     val uploadEntityId: String? = null,
@@ -77,8 +75,6 @@ data class MediaMetadata(
             liked = liked,
             likedDate = likedDate,
             inLibrary = inLibrary,
-            libraryAddToken = libraryAddToken,
-            libraryRemoveToken = libraryRemoveToken,
             isVideo = isVideoSong,
             isEpisode = isEpisode,
             uploadEntityId = uploadEntityId
@@ -158,8 +154,6 @@ fun SongItem.toMediaMetadata() =
         explicit = explicit,
         setVideoId = setVideoId,
         musicVideoType = musicVideoType,
-        libraryAddToken = libraryAddToken,
-        libraryRemoveToken = libraryRemoveToken,
         suggestedBy = null,
         isEpisode = isEpisode,
         uploadEntityId = uploadEntityId

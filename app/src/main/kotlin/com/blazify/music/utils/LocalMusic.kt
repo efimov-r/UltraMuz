@@ -673,7 +673,6 @@ constructor(
                                     thumbnailUrl = artwork,
                                     albumId = albumName?.let { albumKey },
                                     albumName = albumName,
-                                    year = cursor.getInt(yearCol).takeIf { it > 0 },
                                     dateModified = cursor.getLong(modifiedCol).asDateTime(),
                                     inLibrary = LocalDateTime.now(),
                                     isLocal = true,
@@ -708,7 +707,6 @@ constructor(
                                         thumbnailUrl = artwork,
                                         songCount = 0,
                                         duration = 0,
-                                        isLocal = true,
                                     )
                                 },
                         )

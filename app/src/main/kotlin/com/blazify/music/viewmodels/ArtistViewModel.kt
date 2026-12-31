@@ -350,7 +350,6 @@ class ArtistViewModel @Inject constructor(
                                         name = resolvedPage.artist.title,
                                         channelId = resolvedPage.artist.channelId ?: existingArtist.channelId,
                                         thumbnailUrl = resolvedPage.artist.thumbnail ?: existingArtist.thumbnailUrl,
-                                        cachedPageJson = null,
                                         lastUpdateTime = java.time.LocalDateTime.now(),
                                     )
                                 )

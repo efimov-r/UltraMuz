@@ -118,7 +118,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 - **Таблицы (15):** Song, Artist, Album, Playlist; связи SongArtistMap, SongAlbumMap, AlbumArtistMap, PlaylistSongMap, RelatedSongMap; Format, Lyrics, Event, SearchHistory, RecognitionHistory, SpeedDialItem.
 - **Views (3):** SortedSongArtistMap, SortedSongAlbumMap, PlaylistSongMapPreview.
 - **Обёртка `MusicDatabase`** делегирует методы DAO. `query { }` и `transaction { }` выполняются асинхронно, ошибку пишут в лог и дальше не передают. Нужен результат или ошибка — `withTransaction`.
-- **Миграции:** сейчас ни одной, UltraMuz начался с версии 40, миграции автора 1→40 удалены ([decisions.md](decisions.md)). С 2026-12-31 наша схема 40 не та, что у автора: в ней нет четырёх таблиц, поэтому базу Blazify и прежних сборок приложение не откроет ([gotchas.md](gotchas.md)). Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.
+- **Миграции:** сейчас ни одной, UltraMuz начался с версии 40, миграции автора 1→40 удалены ([decisions.md](decisions.md)). С 2026-12-31 наша схема 40 не та, что у автора: в ней нет четырёх таблиц и 30 колонок, поэтому базу Blazify и прежних сборок приложение не откроет ([gotchas.md](gotchas.md)). Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.
 - Включён `fallbackToDestructiveMigration()` — см. [gotchas.md](gotchas.md).
 
 ## Настройки

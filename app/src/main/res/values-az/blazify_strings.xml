@@ -160,7 +160,7 @@
     <string name="lyrics_provider_priority">Mahnı sözləri provayderlərinin prioriteti</string>
     <string name="lyrics_provider_priority_desc">Provayderləri istədiyiniz sıraya sürükləyin. Yuxarıdakı daha yüksək prioritet deməkdir</string>
     <string name="auto_radio_queue">Avtomatik radio növbəsi</string>
-    <string name="auto_radio_queue_desc">Axtarışdan və ya ana səhifədən mahnı oxudanda avtomatik radio növbəsi yarat</string>
+    <string name="auto_radio_queue_desc">Ana səhifədən mahnı oxudanda avtomatik radio növbəsi yarat</string>
     <string name="enable_similar_content">Oxşar məzmunu aktiv et</string>
     <string name="similar_content_desc">Növbənin sonuna çatdıqda avtomatik daha çox oxşar mahnı əlavə edir</string>
     <string name="persistent_shuffle_title">Daimi qarışdırma</string>

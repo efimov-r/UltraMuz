@@ -330,7 +330,7 @@
     <string name="logout_clear">Borrar</string>
     <string name="restore_confirm_title">¿Restaurar copia de seguridad?</string>
     <string name="restore_confirm_message">Esto restaurará los datos de la aplicación desde la copia de seguridad</string>
-    <string name="restore_account_warning">Deberás iniciar sesión de nuevo tras la restauración. Se cerrará la sesión de la siguiente cuenta:</string>
+    <string name="restore_account_warning">Se restaurará y conservará la siguiente información de la cuenta:</string>
     <string name="restore">Restaurar</string>
     <string name="checking_previous_account">Buscando una cuenta anterior…</string>
     <string name="no_account_found">No se encontró ninguna cuenta</string>
@@ -425,7 +425,7 @@
     <string name="loudness_level_quiet">Bajo (-19 dB)</string>
     <string name="and">y</string>
     <string name="auto_radio_queue">Cola de la radio del coche</string>
-    <string name="auto_radio_queue_desc">Crear automáticamente una cola de radio al reproducir una canción desde la búsqueda o el inicio</string>
+    <string name="auto_radio_queue_desc">Crear automáticamente una cola de radio al reproducir una canción desde el inicio</string>
     <string name="restore_database_incompatible">No se puede restaurar la copia de seguridad: la versión de la base de datos es incompatible. Tus datos actuales se han conservado.</string>
     <string name="stream_client">Cliente de streaming</string>
     <string name="format_player_hash">Hash del reproductor</string>

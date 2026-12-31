@@ -310,7 +310,7 @@
     <string name="filter_profiles">Profilok</string>
     <string name="restore_confirm_title">Visszaállítás biztonsági mentésből?</string>
     <string name="restore_confirm_message">Visszaállítja az alkalmazás adatait a kiválasztott biztonsági mentésből</string>
-    <string name="restore_account_warning">A visszaállítás után újra be kell jelentkeznie. A következő fiók ki lesz léptetve:</string>
+    <string name="restore_account_warning">A következő fiókadatok lesznek visszaállítva és megőrizve:</string>
     <string name="restore">Visszaállítás</string>
     <string name="checking_previous_account">Korábbi fiók keresése…</string>
     <string name="no_account_found">Fiók nem található</string>
@@ -416,7 +416,7 @@
     <string name="mixes">Mixek</string>
     <string name="and">és</string>
     <string name="auto_radio_queue">Automatikus rádió várólistája</string>
-    <string name="auto_radio_queue_desc">Automatikusan rádió várolista létrehozása, amikor egy dalt a keresésből vagy a főmenüből játszol le</string>
+    <string name="auto_radio_queue_desc">Automatikusan rádió várolista létrehozása, amikor egy dalt a főmenüből játszol le</string>
     <string name="pin">Kitűz</string>
     <string name="unpin">Kitűzés feloldása</string>
     <string name="loudness_level">Hangossági szint</string>

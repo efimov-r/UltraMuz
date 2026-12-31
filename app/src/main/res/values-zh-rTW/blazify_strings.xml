@@ -205,7 +205,7 @@
     <string name="no_account_found">未找到帳戶</string>
     <string name="checking_previous_account">正在檢查之前的帳戶…</string>
     <string name="restore">恢復</string>
-    <string name="restore_account_warning">恢復後您需要重新登入。以下帳戶將被註銷：</string>
+    <string name="restore_account_warning">以下帳戶資訊將被恢復並保留：</string>
     <string name="restore_confirm_message">這將從備份中還原您的應用資料</string>
     <string name="restore_confirm_title">恢復備份？</string>
     <string name="filter_profiles">簡介</string>
@@ -469,7 +469,7 @@
     <string name="custom_color_hex">十六進位</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="auto_radio_queue">自動建立電台播放佇列</string>
-    <string name="auto_radio_queue_desc">從搜尋或首頁播放歌曲時，自動建立電台播放佇列</string>
+    <string name="auto_radio_queue_desc">從首頁播放歌曲時，自動建立電台播放佇列</string>
     <string name="developer_heading">認識開發者</string>
     <string name="update_check_idle">輕觸以檢查</string>
     <string name="update_check_running">檢查中…</string>

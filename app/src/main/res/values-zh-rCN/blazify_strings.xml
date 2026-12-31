@@ -315,7 +315,7 @@
     <string name="logout_clear">清除</string>
     <string name="restore_confirm_title">恢复备份？</string>
     <string name="restore_confirm_message">这将从所选备份中恢复您的应用数据</string>
-    <string name="restore_account_warning">恢复后，您需要重新登录。以下账号将退出登录：</string>
+    <string name="restore_account_warning">以下账号信息将被恢复并保留：</string>
     <string name="restore">恢复</string>
     <string name="checking_previous_account">正在检查先前账号…</string>
     <string name="no_account_found">未找到账号</string>
@@ -421,7 +421,7 @@
     <string name="unpin">取消固定</string>
     <string name="and">和</string>
     <string name="auto_radio_queue">自动创建电台待播列表</string>
-    <string name="auto_radio_queue_desc">从搜索或首页播放歌曲时自动创建电台待播列表</string>
+    <string name="auto_radio_queue_desc">从首页播放歌曲时自动创建电台待播列表</string>
     <string name="restore_database_incompatible">无法恢复备份：数据库版本不兼容。您的当前数据已保留。</string>
     <string name="stream_client">流媒体客户端</string>
     <string name="format_player_hash">播放器哈希</string>

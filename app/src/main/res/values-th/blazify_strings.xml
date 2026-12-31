@@ -326,7 +326,7 @@
     <string name="logout_clear">ล้างข้อมูล</string>
     <string name="restore_confirm_title">กู้คืนข้อมูลจากแบ็กอัป?</string>
     <string name="restore_confirm_message">การดำเนินการนี้จะกู้คืนข้อมูลแอปจากไฟล์แบ็กอัปที่เลือก</string>
-    <string name="restore_account_warning">หลังการกู้คืน คุณจะต้องเข้าสู่ระบบอีกครั้ง บัญชีต่อไปนี้จะถูกออกจากระบบ:</string>
+    <string name="restore_account_warning">ข้อมูลบัญชีต่อไปนี้จะถูกกู้คืนและเก็บรักษาไว้:</string>
     <string name="restore">กู้คืน</string>
     <string name="checking_previous_account">กำลังตรวจสอบบัญชีเดิม…</string>
     <string name="no_account_found">ไม่พบบัญชี</string>
@@ -421,7 +421,7 @@
     <string name="unpin">เลิกปักหมุด</string>
     <string name="and">และ</string>
     <string name="auto_radio_queue">คิววิทยุอัตโนมัติ</string>
-    <string name="auto_radio_queue_desc">สร้างคิววิทยุอัตโนมัติเมื่อเล่นเพลงจากหน้าค้นหาหรือหน้าแรก</string>
+    <string name="auto_radio_queue_desc">สร้างคิววิทยุอัตโนมัติเมื่อเล่นเพลงจากหน้าแรก</string>
     <string name="restore_database_incompatible">ไม่สามารถกู้คืนข้อมูลสำรองได้: เวอร์ชันฐานข้อมูลไม่เข้ากัน ข้อมูลปัจจุบันของคุณยังคงถูกเก็บรักษาไว้</string>
     <string name="stream_client">สตรีมไคลเอ็นต์</string>
     <string name="format_player_hash">แฮชของเพลเยอร์</string>

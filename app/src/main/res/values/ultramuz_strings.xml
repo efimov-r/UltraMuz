@@ -44,4 +44,6 @@
     <string name="edit_file_note">The file itself is changed, so other apps see it too. Android asks you to allow it.</string>
     <string name="edit_file_no_tags">Files of this kind hold no tags, only the name can be changed</string>
     <string name="edit_file_failed">Could not change the file. Try saving again</string>
+    <!-- After an export: songs that are files on the phone have no link to write down. -->
+    <string name="export_left_out">Files on the phone left out: %1$d</string>
 </resources>

@@ -160,7 +160,7 @@
     <string name="lyrics_provider_priority">సాహిత్య ప్రొవైడర్ ప్రాధాన్యత</string>
     <string name="lyrics_provider_priority_desc">ప్రాధాన్యత ప్రకారం ప్రొవైడర్ల క్రమం మార్చడానికి లాగండి. పైన ఉంటే ఎక్కువ ప్రాధాన్యత</string>
     <string name="auto_radio_queue">ఆటో రేడియో క్యూ</string>
-    <string name="auto_radio_queue_desc">సెర్చ్ లేదా హోమ్ నుండి పాట ప్లే చేసినప్పుడు ఆటోమేటిక్‌గా రేడియో క్యూ సృష్టించు</string>
+    <string name="auto_radio_queue_desc">హోమ్ నుండి పాట ప్లే చేసినప్పుడు ఆటోమేటిక్‌గా రేడియో క్యూ సృష్టించు</string>
     <string name="enable_similar_content">ఇలాంటి కంటెంట్ ఆన్ చేయి</string>
     <string name="similar_content_desc">క్యూ ముగింపుకు చేరినప్పుడు ఆటోమేటిక్‌గా మరిన్ని ఇలాంటి పాటలను జోడిస్తుంది</string>
     <string name="persistent_shuffle_title">నిరంతర షఫుల్</string>

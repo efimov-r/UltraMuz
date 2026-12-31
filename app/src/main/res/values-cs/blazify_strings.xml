@@ -327,7 +327,7 @@
     <string name="logout_clear">Vymazat</string>
     <string name="restore_confirm_title">Obnovit zálohu?</string>
     <string name="restore_confirm_message">Tímto se obnoví data aplikace ze zvolené zálohy</string>
-    <string name="restore_account_warning">Po obnovení se budete muset znovu přihlásit. Následující účet bude odhlášen:</string>
+    <string name="restore_account_warning">Následující údaje účtu budou obnoveny a zachovány:</string>
     <string name="restore">Obnovit</string>
     <string name="checking_previous_account">Kontroluji předchozí účet…</string>
     <string name="no_account_found">Žádný účet nenalezen</string>
@@ -427,7 +427,7 @@
     <string name="unpin">Odepnout</string>
     <string name="and">a</string>
     <string name="auto_radio_queue">Automatická fronta rádia</string>
-    <string name="auto_radio_queue_desc">Automaticky vytvořit frontu rádia během přehrávání skladby z vyhledávače nebo domovské stránky</string>
+    <string name="auto_radio_queue_desc">Automaticky vytvořit frontu rádia během přehrávání skladby z domovské stránky</string>
     <string name="restore_database_incompatible">Nepodařilo se obnovit zálohu: verze databáze není kompatibilní. Vaše aktuální data zůstala zachována.</string>
     <string name="stream_client">Streamovací klient</string>
     <string name="format_player_hash">Hash přehrávače</string>

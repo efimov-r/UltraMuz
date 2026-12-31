@@ -377,7 +377,7 @@
     <string name="filter_profiles">Perfiles</string>
     <string name="restore_confirm_title">¿Restaurar copia?</string>
     <string name="restore_confirm_message">Esto restaurará tu aplicación a la copia de seguridad seleccionada</string>
-    <string name="restore_account_warning">Necesitarás iniciar sesión de nuevo luego de restaurar, se cerrará la sesión de la siguiente cuenta:</string>
+    <string name="restore_account_warning">Se restaurará y conservará la siguiente información de la cuenta:</string>
     <string name="restore">Restaurar</string>
     <string name="checking_previous_account">Buscando cuentas anteriores…</string>
     <string name="no_account_found">No se encontraron cuentas</string>
@@ -473,7 +473,7 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="auto_radio_queue">Cola de la radio del coche</string>
-    <string name="auto_radio_queue_desc">Crear automáticamente una cola de radio al reproducir una canción desde la búsqueda o el inicio</string>
+    <string name="auto_radio_queue_desc">Crear automáticamente una cola de radio al reproducir una canción desde el inicio</string>
     <string name="developer_heading">Conoce al desarrollador</string>
     <string name="update_check_idle">Toca para comprobar</string>
     <string name="update_check_running">Comprobando…</string>

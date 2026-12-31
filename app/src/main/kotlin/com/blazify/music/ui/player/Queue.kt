@@ -110,6 +110,7 @@ import com.blazify.music.ui.component.LocalBottomSheetPageState
 import com.blazify.music.ui.component.LocalMenuState
 import com.blazify.music.ui.component.PlayerBottomButton
 import com.blazify.music.ui.component.MediaMetadataListItem
+import com.blazify.music.ui.component.sleepTimerLabel
 import com.blazify.music.ui.menu.QueueMenu
 import com.blazify.music.ui.menu.SelectionMediaMetadataMenu
 import com.blazify.music.ui.theme.BlazeThemeColor
@@ -189,7 +190,8 @@ fun Queue(
     val sleepTimerFadeOut by rememberPreference(SleepTimerFadeOutKey, false)
     val sleepTimerEnabled = remember(
         playerConnection.service.sleepTimer?.triggerTime,
-        playerConnection.service.sleepTimer?.pauseWhenSongEnd
+        playerConnection.service.sleepTimer?.pauseWhenSongEnd,
+        playerConnection.service.sleepTimer?.songsLeft,
     ) {
         playerConnection.service.sleepTimer?.isActive ?: false
     }
@@ -247,11 +249,11 @@ fun Queue(
                 PlayerBottomButton(
                     icon = R.drawable.bedtime,
                     label =
-                        if (sleepTimerEnabled) {
-                            makeTimeString(sleepTimerTimeLeft)
-                        } else {
-                            stringResource(R.string.sleep_timer)
-                        },
+                        sleepTimerLabel(
+                            enabled = sleepTimerEnabled,
+                            songsLeft = playerConnection.service.sleepTimer?.songsLeft ?: 0,
+                            timeLeft = sleepTimerTimeLeft,
+                        ),
                     active = sleepTimerEnabled,
                     tint = TextBackgroundColor,
                     activeTint = BlazeThemeColor,

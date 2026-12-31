@@ -237,7 +237,7 @@
     <string name="lyrics_provider_priority">Volgorde van songtekstbronnen</string>
     <string name="lyrics_provider_priority_desc">Sleep om de bronnen op voorkeur te ordenen. Hoe hoger, hoe meer voorrang</string>
     <string name="auto_radio_queue">Automatische radiowachtrij</string>
-    <string name="auto_radio_queue_desc">Maak automatisch een radiowachtrij als je een nummer afspeelt vanuit Zoeken of Thuis</string>
+    <string name="auto_radio_queue_desc">Maak automatisch een radiowachtrij als je een nummer afspeelt vanuit Thuis</string>
     <string name="persistent_shuffle_title">Shuffle blijft aan</string>
     <string name="persistent_shuffle_desc">Laat shuffle aan staan bij het starten van nieuwe nummers of afspeellijsten</string>
     <string name="repeat_times">Een paar keer afspelen</string>

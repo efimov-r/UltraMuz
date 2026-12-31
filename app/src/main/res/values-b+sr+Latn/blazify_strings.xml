@@ -162,7 +162,7 @@
     <string name="lyrics_provider_priority">Prioritet izvora tekstova</string>
     <string name="lyrics_provider_priority_desc">Prevuci da promeniš redosled izvora. Viši položaj znači viši prioritet</string>
     <string name="auto_radio_queue">Automatski radio red</string>
-    <string name="auto_radio_queue_desc">Automatski napravi radio red kada puštaš pesmu iz pretrage ili sa početne</string>
+    <string name="auto_radio_queue_desc">Automatski napravi radio red kada puštaš pesmu sa početne</string>
     <string name="enable_similar_content">Omogući sličan sadržaj</string>
     <string name="similar_content_desc">Automatski dodaje još sličnih pesama kada se stigne do kraja reda</string>
     <string name="persistent_shuffle_title">Trajno mešanje</string>

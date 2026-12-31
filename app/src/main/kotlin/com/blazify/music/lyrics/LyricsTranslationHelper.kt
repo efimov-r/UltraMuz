@@ -42,7 +42,11 @@ object LyricsTranslationHelper {
         val settings = context.dataStore.data.first()
         val provider = settings[AiProviderKey] ?: DEFAULT_PROVIDER
         val apiKey = settings[OpenRouterApiKey].orEmpty()
-        val baseUrl = settings[OpenRouterBaseUrlKey] ?: OpenRouterDefaultBaseUrl
+        // The address is saved when the service is chosen, so whoever chose Claude earlier still has
+        // the one that turned every translation away.
+        val baseUrl =
+            (settings[OpenRouterBaseUrlKey] ?: OpenRouterDefaultBaseUrl)
+                .replace("api.anthropic.com/v1/messages", "api.anthropic.com/v1/chat/completions")
         val model = settings[OpenRouterModelKey] ?: OpenRouterDefaultModel
         val mode = settings[TranslateModeKey] ?: DEFAULT_MODE
         val systemPrompt = settings[AiSystemPromptKey].orEmpty()

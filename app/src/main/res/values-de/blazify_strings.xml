@@ -328,7 +328,7 @@
     <string name="logout_clear">Löschen</string>
     <string name="restore_confirm_title">Sicherung wiederherstellen?</string>
     <string name="restore_confirm_message">Dadurch werden Ihre App-Daten aus der ausgewählten Sicherung wiederhergestellt</string>
-    <string name="restore_account_warning">Nach der Wiederherstellung müssen Sie sich erneut anmelden. Das folgende Konto wird abgemeldet:</string>
+    <string name="restore_account_warning">Die folgenden Kontoinformationen werden wiederhergestellt und beibehalten:</string>
     <string name="restore">Wiederherstellen</string>
     <string name="checking_previous_account">Auf vorherigen Account prüfen …</string>
     <string name="no_account_found">Kein Account gefunden</string>
@@ -422,7 +422,7 @@
     <string name="pin">Pin</string>
     <string name="mixes">Mixe</string>
     <string name="and">und</string>
-    <string name="auto_radio_queue_desc">Beim Abspielen eines Titels aus der Suche oder der Startseite automatisch eine Radio-Warteschlange erstellen</string>
+    <string name="auto_radio_queue_desc">Beim Abspielen eines Titels von der Startseite automatisch eine Radio-Warteschlange erstellen</string>
     <string name="auto_radio_queue">Automatisch Radio-Warteschlange</string>
     <string name="restore_database_incompatible">Die Sicherung kann nicht wiederhergestellt werden: Die Datenbankversion ist nicht kompatibel. Ihre aktuellen Daten wurden beibehalten.</string>
     <string name="stream_client">Streaming-Client</string>

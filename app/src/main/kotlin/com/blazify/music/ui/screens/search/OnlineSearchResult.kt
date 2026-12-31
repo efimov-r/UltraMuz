@@ -87,21 +87,16 @@ import com.blazify.innertube.models.EpisodeItem
 import com.blazify.innertube.models.PlaylistItem
 import com.blazify.innertube.models.PodcastItem
 import com.blazify.innertube.models.SongItem
-import com.blazify.innertube.models.WatchEndpoint
 import com.blazify.innertube.models.YTItem
 import com.blazify.music.LocalDatabase
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
-import com.blazify.music.constants.AutoRadioQueueKey
 import com.blazify.music.constants.HideVideoSongsKey
 import com.blazify.music.constants.MiniPlayerBottomSpacing
 import com.blazify.music.constants.MiniPlayerHeight
 import com.blazify.music.constants.NavigationBarHeight
 import com.blazify.music.constants.PauseSearchHistoryKey
-import com.blazify.music.extensions.toMediaItem
-import com.blazify.music.models.toMediaMetadata
-import com.blazify.music.playback.queues.ListQueue
-import com.blazify.music.playback.queues.YouTubeQueue
+import com.blazify.music.playback.queues.searchTapQueue
 import com.blazify.music.ui.component.ChipsRow
 import com.blazify.music.ui.component.EmptyPlaceholder
 import com.blazify.music.ui.component.HideOnScrollFAB
@@ -166,7 +161,7 @@ fun OnlineSearchResult(
 
     val pauseSearchHistory by rememberPreference(PauseSearchHistoryKey, defaultValue = false)
     val hideVideoSongs by rememberPreference(HideVideoSongsKey, defaultValue = false)
-    val autoRadioQueue by rememberPreference(AutoRadioQueueKey, defaultValue = true)
+    val searchedSongsTitle = stringResource(R.string.queue_searched_songs)
 
     // The words this page was opened with. Read from the page itself: while it is being left, the
     // current back stack entry is already the next screen's, which has no words.
@@ -325,17 +320,16 @@ fun OnlineSearchResult(
                                         playerConnection.togglePlayPause()
                                     } else {
                                         playerConnection.playQueue(
-                                            if (autoRadioQueue) {
-                                                YouTubeQueue(
-                                                    WatchEndpoint(videoId = item.id),
-                                                    item.toMediaMetadata(),
-                                                )
-                                            } else {
-                                                ListQueue(
-                                                    title = item.title,
-                                                    items = listOf(item.toMediaItem())
-                                                )
-                                            }
+                                            searchTapQueue(
+                                                title = searchedSongsTitle,
+                                                found =
+                                                    if (searchFilter == null) {
+                                                        searchSummary?.summaries?.flatMap { it.items }.orEmpty()
+                                                    } else {
+                                                        itemsPage?.items.orEmpty()
+                                                    },
+                                                tapped = item,
+                                            ),
                                         )
                                     }
                                 }

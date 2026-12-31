@@ -124,17 +124,22 @@ Output MUST be a JSON array with EXACTLY $lineCount strings."""
                             )
                         }
 
+                    val targetUrl = baseUrl.ifBlank { "https://openrouter.ai/api/v1/chat/completions" }
+                    val host = runCatching { java.net.URI(targetUrl).host }.getOrNull()
                     val jsonBody =
                         JSONObject().apply {
                             if (model.isNotBlank()) {
                                 put("model", model)
                             }
                             put("messages", messages)
-                            put("temperature", 0.3) // Lower temperature for more consistent output
+                            // Lower temperature for more consistent output. Claude's newer models
+                            // answer any temperature but their own with an error.
+                            if (!host.equals("api.anthropic.com", ignoreCase = true)) {
+                                put("temperature", 0.3)
+                            }
                             put("max_tokens", lineCount * 100) // Adequate tokens for translation
                         }
 
-                    val targetUrl = baseUrl.ifBlank { "https://openrouter.ai/api/v1/chat/completions" }
                     val request =
                         Request
                             .Builder()
@@ -143,7 +148,7 @@ Output MUST be a JSON array with EXACTLY $lineCount strings."""
                                 if (apiKey.isNotBlank()) {
                                     addHeader("Authorization", "Bearer ${apiKey.trim()}")
                                 }
-                                if (runCatching { java.net.URI(targetUrl).host }.getOrNull().equals("api.perplexity.ai", ignoreCase = true)) {
+                                if (host.equals("api.perplexity.ai", ignoreCase = true)) {
                                     addHeader("X-Pplx-Integration", "blazify")
                                 }
                             }.addHeader("Content-Type", "application/json")

@@ -328,7 +328,7 @@
     <string name="logout_clear">Temizle</string>
     <string name="restore_confirm_title">Yedek geri yüklensin mi?</string>
     <string name="restore_confirm_message">Bu, uygulama verilerinizi seçilen yedekten geri yükleyecektir</string>
-    <string name="restore_account_warning">Geri yüklemeden sonra tekrar giriş yapmanız gerekecek. Şu hesaptan çıkış yapılacak:</string>
+    <string name="restore_account_warning">Aşağıdaki hesap bilgileri geri yüklenecek ve korunacak:</string>
     <string name="restore">Geri yükle</string>
     <string name="checking_previous_account">Önceki hesap kontrol ediliyor…</string>
     <string name="no_account_found">Hesap bulunamadı</string>
@@ -423,7 +423,7 @@
     <string name="unpin">Sabitlemeyi kaldır</string>
     <string name="and">ve</string>
     <string name="auto_radio_queue">otomatik radyo sırası</string>
-    <string name="auto_radio_queue_desc">aramadan veya ana ekrandan şarkı başlatıldığında otomatik olarak şarkı sırası oluştur</string>
+    <string name="auto_radio_queue_desc">ana ekrandan şarkı başlatıldığında otomatik olarak şarkı sırası oluştur</string>
     <string name="restore_database_incompatible">Yedek geri yüklenemiyor: veritabanı sürümü uyumsuz. Mevcut verileriniz korundu.</string>
     <string name="stream_client">Akış istemcisi</string>
     <string name="format_player_hash">Oynatıcı hash\'i</string>

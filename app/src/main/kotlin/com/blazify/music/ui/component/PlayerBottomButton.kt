@@ -19,11 +19,31 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.blazify.music.R
+import com.blazify.music.utils.makeTimeString
+
+/**
+ * What the sleep timer's button says: its name, or while it runs the time left. A timer that counts
+ * songs has no time, and with the time alone the button had nothing under it.
+ */
+@Composable
+fun sleepTimerLabel(
+    enabled: Boolean,
+    songsLeft: Int,
+    timeLeft: Long,
+): String =
+    when {
+        !enabled -> stringResource(R.string.sleep_timer)
+        songsLeft > 0 -> pluralStringResource(R.plurals.n_song, songsLeft, songsLeft)
+        else -> makeTimeString(timeLeft)
+    }
 
 /**
  * One button of the player's bottom row: queue, sleep timer, lyrics.

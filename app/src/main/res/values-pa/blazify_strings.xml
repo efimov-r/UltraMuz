@@ -154,7 +154,7 @@
     <string name="lyrics_provider_priority">ਬੋਲ ਪ੍ਰਦਾਤਾ ਦੀ ਤਰਜੀਹ</string>
     <string name="lyrics_provider_priority_desc">ਪ੍ਰਦਾਤਿਆਂ ਨੂੰ ਪਸੰਦ ਮੁਤਾਬਕ ਕ੍ਰਮ ਵਿੱਚ ਲਾਉਣ ਲਈ ਖਿੱਚੋ। ਉੱਪਰ ਵਾਲੇ ਦੀ ਤਰਜੀਹ ਵੱਧ ਹੈ</string>
     <string name="auto_radio_queue">ਆਟੋ ਰੇਡੀਓ ਕਤਾਰ</string>
-    <string name="auto_radio_queue_desc">ਖੋਜ ਜਾਂ ਘਰ ਤੋਂ ਗੀਤ ਚਲਾਉਣ ’ਤੇ ਆਪਣੇ-ਆਪ ਰੇਡੀਓ ਕਤਾਰ ਬਣਾਓ</string>
+    <string name="auto_radio_queue_desc">ਘਰ ਤੋਂ ਗੀਤ ਚਲਾਉਣ ’ਤੇ ਆਪਣੇ-ਆਪ ਰੇਡੀਓ ਕਤਾਰ ਬਣਾਓ</string>
     <string name="enable_similar_content">ਮਿਲਦੀ-ਜੁਲਦੀ ਸਮੱਗਰੀ ਚਾਲੂ ਕਰੋ</string>
     <string name="similar_content_desc">ਕਤਾਰ ਖ਼ਤਮ ਹੋਣ ’ਤੇ ਆਪਣੇ-ਆਪ ਹੋਰ ਮਿਲਦੇ-ਜੁਲਦੇ ਗੀਤ ਜੋੜਦਾ ਹੈ</string>
     <string name="persistent_shuffle_title">ਸਥਾਈ ਸ਼ਫਲ</string>

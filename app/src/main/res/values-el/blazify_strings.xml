@@ -278,7 +278,7 @@
     <string name="lyrics_provider_priority">Προτεραιότητα παρόχων στίχων</string>
     <string name="lyrics_provider_priority_desc">Σύρετε για να ταξινομήσετε τους παρόχους κατά προτίμηση. Υψηλότερη θέση σημαίνει υψηλότερη προτεραιότητα</string>
     <string name="auto_radio_queue">Αυτόματη ουρά ραδιοφώνου</string>
-    <string name="auto_radio_queue_desc">Αυτόματη δημιουργία ουράς ραδιοφώνου όταν παίζετε ένα τραγούδι από την αναζήτηση ή την αρχική</string>
+    <string name="auto_radio_queue_desc">Αυτόματη δημιουργία ουράς ραδιοφώνου όταν παίζετε ένα τραγούδι από την αρχική</string>
     <string name="repeat_times">Αναπαραγωγή μερικές φορές</string>
     <string name="repeat_times_hint">Επανάληψη του τραγουδιού ορισμένες φορές και μετά συνέχεια</string>
     <string name="repeat_times_left">Απομένουν %1$d ακόμη</string>

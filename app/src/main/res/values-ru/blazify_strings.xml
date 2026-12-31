@@ -332,7 +332,7 @@
     <string name="logout_clear">Очистить</string>
     <string name="restore_confirm_title">Восстановить из резервной копии?</string>
     <string name="restore_confirm_message">Данные приложения будут восстановлены из выбранной резервной копии</string>
-    <string name="restore_account_warning">Вам потребуется снова войти в аккаунт после восстановления. Будет выполнен выход из следующего аккаунта:</string>
+    <string name="restore_account_warning">Будут восстановлены и сохранены следующие данные аккаунта:</string>
     <string name="restore">Восстановить</string>
     <string name="checking_previous_account">Поиск предыдущего аккаунта…</string>
     <string name="no_account_found">Аккаунт не найден</string>
@@ -427,7 +427,7 @@
     <string name="unpin">Открепить</string>
     <string name="and">и</string>
     <string name="auto_radio_queue">Автоочередь радио</string>
-    <string name="auto_radio_queue_desc">Автоматически создавать очередь радио при воспроизведении трека из поиска или с главного экрана</string>
+    <string name="auto_radio_queue_desc">Автоматически создавать очередь радио при воспроизведении трека с главного экрана</string>
     <string name="restore_database_incompatible">Не удалось восстановить резервную копию: несовместимая версия базы данных. Ваши текущие данные сохранены.</string>
     <string name="stream_client">Клиент потока</string>
     <string name="format_player_hash">Хеш плеера</string>

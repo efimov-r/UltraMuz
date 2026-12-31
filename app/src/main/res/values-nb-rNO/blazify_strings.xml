@@ -160,7 +160,7 @@
     <string name="lyrics_provider_priority">Prioritet for sangtekstleverandører</string>
     <string name="lyrics_provider_priority_desc">Dra for å sortere leverandørene etter ønske. Høyere plassering betyr høyere prioritet</string>
     <string name="auto_radio_queue">Automatisk radiokø</string>
-    <string name="auto_radio_queue_desc">Lag en radiokø automatisk når du spiller en sang fra søk eller Hjem</string>
+    <string name="auto_radio_queue_desc">Lag en radiokø automatisk når du spiller en sang fra Hjem</string>
     <string name="enable_similar_content">Slå på lignende innhold</string>
     <string name="similar_content_desc">Legger automatisk til flere lignende sanger når slutten av køen er nådd</string>
     <string name="persistent_shuffle_title">Vedvarende omstokking</string>

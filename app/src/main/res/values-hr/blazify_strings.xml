@@ -193,7 +193,7 @@
     <string name="lyrics_provider_priority">Prioritet izvora tekstova</string>
     <string name="lyrics_provider_priority_desc">Povucite kako biste poredali izvore. Više mjesto znači veći prioritet</string>
     <string name="auto_radio_queue">Automatski radio red</string>
-    <string name="auto_radio_queue_desc">Automatski stvori radio red pri reprodukciji pjesme iz pretrage ili s početne</string>
+    <string name="auto_radio_queue_desc">Automatski stvori radio red pri reprodukciji pjesme s početne</string>
     <string name="persistent_shuffle_title">Trajno miješanje</string>
     <string name="persistent_shuffle_desc">Zadrži miješanje uključenim pri pokretanju novih pjesama ili playlista</string>
     <string name="remember_shuffle_and_repeat">Zapamti miješanje i ponavljanje</string>

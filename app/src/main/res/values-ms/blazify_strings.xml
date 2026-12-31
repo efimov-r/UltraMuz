@@ -159,7 +159,7 @@
     <string name="lyrics_provider_priority">Keutamaan penyedia lirik</string>
     <string name="lyrics_provider_priority_desc">Seret untuk menyusun semula penyedia mengikut pilihan. Kedudukan lebih tinggi bermaksud keutamaan lebih tinggi</string>
     <string name="auto_radio_queue">Barisan radio automatik</string>
-    <string name="auto_radio_queue_desc">Cipta barisan radio secara automatik apabila memainkan lagu dari carian atau laman utama</string>
+    <string name="auto_radio_queue_desc">Cipta barisan radio secara automatik apabila memainkan lagu dari laman utama</string>
     <string name="enable_similar_content">Dayakan kandungan serupa</string>
     <string name="similar_content_desc">Menambah lebih banyak lagu serupa secara automatik apabila sampai ke penghujung barisan</string>
     <string name="persistent_shuffle_title">Kocok berterusan</string>

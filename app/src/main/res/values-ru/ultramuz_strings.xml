@@ -40,4 +40,5 @@
     <string name="edit_file_note">Меняется сам файл, поэтому новое увидят и другие приложения. Android попросит разрешить это.</string>
     <string name="edit_file_no_tags">В таких файлах нет тегов, можно изменить только имя</string>
     <string name="edit_file_failed">Не удалось изменить файл. Попробуйте сохранить ещё раз</string>
+    <string name="export_left_out">Пропущено файлов с телефона: %1$d</string>
 </resources>

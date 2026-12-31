@@ -158,7 +158,7 @@
     <string name="lyrics_provider_priority">बोल स्रोतों का क्रम</string>
     <string name="lyrics_provider_priority_desc">पसंद के हिसाब से स्रोतों का क्रम बदलने के लिए खींचें। जो ऊपर है, उसे पहले आज़माया जाएगा</string>
     <string name="auto_radio_queue">ऑटो रेडियो कतार</string>
-    <string name="auto_radio_queue_desc">खोज या होम से गाना चलाने पर अपने आप रेडियो कतार बनाएँ</string>
+    <string name="auto_radio_queue_desc">होम से गाना चलाने पर अपने आप रेडियो कतार बनाएँ</string>
     <string name="enable_similar_content">मिलता-जुलता कॉन्टेंट चालू करें</string>
     <string name="similar_content_desc">कतार खत्म होने पर अपने आप और मिलते-जुलते गाने जोड़ता है</string>
     <string name="persistent_shuffle_title">शफ़ल चालू रखें</string>

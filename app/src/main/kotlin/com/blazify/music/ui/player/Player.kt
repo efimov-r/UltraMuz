@@ -176,6 +176,7 @@ import com.blazify.music.ui.component.ResizableIconButton
 import com.blazify.music.ui.component.SquigglySlider
 import com.blazify.music.ui.component.WavySlider
 import com.blazify.music.ui.component.rememberBottomSheetState
+import com.blazify.music.ui.component.sleepTimerLabel
 import com.blazify.music.ui.menu.PlayerMenu
 import com.blazify.music.ui.screens.settings.DarkMode
 import com.blazify.music.ui.theme.BlazeThemeColor
@@ -1280,6 +1281,7 @@ fun BottomSheetPlayer(
                         position = sliderPosition ?: position,
                         duration = duration,
                         isPlaying = isPlaying,
+                        hasEnded = playbackState == STATE_ENDED,
                         repeatMode = repeatMode,
                         shuffleOn = ringShuffle,
                         textColor = TextBackgroundColor,
@@ -1290,7 +1292,14 @@ fun BottomSheetPlayer(
                             playerConnection.player.seekTo(pos)
                             position = pos
                         },
-                        onTogglePlay = { playerConnection.togglePlayPause() },
+                        onTogglePlay = {
+                            if (playbackState == STATE_ENDED) {
+                                playerConnection.player.seekTo(0, 0)
+                                playerConnection.player.playWhenReady = true
+                            } else {
+                                playerConnection.togglePlayPause()
+                            }
+                        },
                         onNext = { playerConnection.seekToNext() },
                         onPrevious = { playerConnection.seekToPrevious() },
                         onToggleRepeat = { playerConnection.player.toggleRepeatMode() },
@@ -1430,11 +1439,11 @@ fun BottomSheetPlayer(
                     PlayerBottomButton(
                         icon = R.drawable.bedtime,
                         label =
-                            if (sleepTimerEnabled) {
-                                makeTimeString(sleepTimerTimeLeft)
-                            } else {
-                                stringResource(R.string.sleep_timer)
-                            },
+                            sleepTimerLabel(
+                                enabled = sleepTimerEnabled,
+                                songsLeft = playerConnection.service.sleepTimer?.songsLeft ?: 0,
+                                timeLeft = sleepTimerTimeLeft,
+                            ),
                         active = sleepTimerEnabled,
                         tint = TextBackgroundColor,
                         activeTint = BlazeThemeColor,
@@ -1645,11 +1654,11 @@ private fun BoxScope.LandscapePlayer(
                         PlayerBottomButton(
                             icon = R.drawable.bedtime,
                             label =
-                                if (sleepTimerEnabled) {
-                                    makeTimeString(sleepTimerTimeLeft)
-                                } else {
-                                    stringResource(R.string.sleep_timer)
-                                },
+                                sleepTimerLabel(
+                                    enabled = sleepTimerEnabled,
+                                    songsLeft = playerConnection.service.sleepTimer?.songsLeft ?: 0,
+                                    timeLeft = sleepTimerTimeLeft,
+                                ),
                             active = sleepTimerEnabled,
                             tint = textBackgroundColor,
                             activeTint = BlazeThemeColor,
@@ -1682,6 +1691,7 @@ private fun RingPlayerLayout(
     position: Long,
     duration: Long,
     isPlaying: Boolean,
+    hasEnded: Boolean,
     repeatMode: Int,
     shuffleOn: Boolean,
     textColor: Color,
@@ -1868,7 +1878,14 @@ private fun RingPlayerLayout(
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
-                    painter = painterResource(if (isPlaying) R.drawable.pause else R.drawable.play),
+                    painter =
+                        painterResource(
+                            when {
+                                hasEnded -> R.drawable.replay
+                                isPlaying -> R.drawable.pause
+                                else -> R.drawable.play
+                            },
+                        ),
                     contentDescription = null,
                     tint = MaterialTheme.colorScheme.onPrimary,
                     modifier = Modifier.size(36.dp),

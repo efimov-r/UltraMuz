@@ -326,7 +326,7 @@
     <string name="logout_clear">削除</string>
     <string name="restore_confirm_title">バックアップを復元しますか？</string>
     <string name="restore_confirm_message">選択したバックアップからアプリのデータを復元します</string>
-    <string name="restore_account_warning">復元後、再度ログインが必要になります。このアカウントはログアウトされます：</string>
+    <string name="restore_account_warning">以下のアカウント情報が復元され、保持されます：</string>
     <string name="restore">復元</string>
     <string name="checking_previous_account">以前のアカウントを確認中…</string>
     <string name="no_account_found">アカウントが見つかりません</string>
@@ -469,7 +469,7 @@
     <string name="custom_color_hex">16 進数</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="auto_radio_queue">自動ラジオキュー</string>
-    <string name="auto_radio_queue_desc">検索やホームから曲を再生したときに、ラジオのキューを自動で作成</string>
+    <string name="auto_radio_queue_desc">ホームから曲を再生したときに、ラジオのキューを自動で作成</string>
     <string name="developer_heading">開発者について</string>
     <string name="update_check_idle">タップして確認</string>
     <string name="update_check_running">確認中…</string>

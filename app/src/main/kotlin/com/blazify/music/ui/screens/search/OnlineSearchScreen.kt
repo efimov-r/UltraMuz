@@ -114,6 +114,7 @@ import com.blazify.music.extensions.toMediaItem
 import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.playback.queues.ListQueue
 import com.blazify.music.playback.queues.YouTubeQueue
+import com.blazify.music.playback.queues.searchTapQueue
 import com.blazify.music.ui.component.LocalMenuState
 import com.blazify.music.ui.component.YouTubeListItem
 import com.blazify.music.ui.menu.YouTubeAlbumMenu
@@ -183,6 +184,7 @@ fun OnlineSearchScreen(
     val lazyListState = rememberLazyListState()
 
     val autoRadioQueue by rememberPreference(AutoRadioQueueKey, defaultValue = true)
+    val searchedSongsTitle = stringResource(R.string.queue_searched_songs)
 
     LaunchedEffect(Unit) {
         snapshotFlow { lazyListState.firstVisibleItemScrollOffset }
@@ -670,14 +672,11 @@ fun OnlineSearchScreen(
                                             playerConnection.togglePlayPause()
                                         } else {
                                             playerConnection.playQueue(
-                                                if (autoRadioQueue) {
-                                                    YouTubeQueue.radio(item.toMediaMetadata())
-                                                } else {
-                                                    ListQueue(
-                                                        title = item.title,
-                                                        items = listOf(item.toMediaItem())
-                                                    )
-                                                }
+                                                searchTapQueue(
+                                                    title = searchedSongsTitle,
+                                                    found = viewState.items,
+                                                    tapped = item,
+                                                ),
                                             )
                                             onDismiss()
                                         }

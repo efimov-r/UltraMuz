@@ -327,7 +327,7 @@
     <string name="logout_clear">Pulisci</string>
     <string name="restore_confirm_title">Vuoi ripristinare il backup?</string>
     <string name="restore_confirm_message">Questo ripristinerà i dati dell\'app dal backup</string>
-    <string name="restore_account_warning">Sarà necessario accedere nuovamente dopo il ripristino. Verrà disconnesso il seguente account:</string>
+    <string name="restore_account_warning">Le seguenti informazioni dell\'account verranno ripristinate e mantenute:</string>
     <string name="restore">Ripristina</string>
     <string name="checking_previous_account">Verifica account precedente…</string>
     <string name="no_account_found">Nessun account trovato</string>
@@ -425,7 +425,7 @@
     <string name="unpin">Sblocca</string>
     <string name="and">e</string>
     <string name="auto_radio_queue">Coda radio automatica</string>
-    <string name="auto_radio_queue_desc">Crea automaticamente una coda radio durante la riproduzione di un brano dalla ricerca o dalla home</string>
+    <string name="auto_radio_queue_desc">Crea automaticamente una coda radio durante la riproduzione di un brano dalla home</string>
     <string name="mini_player_buttons">Pulsanti</string>
     <string name="mini_player_buttons_desc">Tre pulsanti, da sinistra a destra. Tocca un posto, poi cosa metterci; se scegli un pulsante già in uso, i due si scambiano.</string>
     <string name="mini_player_buttons_reset">Ripristina</string>

@@ -472,7 +472,11 @@ val LanguageCodeToName =
  * but YouTube speaks them, so Default content language still has them all.
  */
 val AppLanguageCodes =
-    LanguageCodeToName.keys - setOf("af", "ar", "et", "eu", "fa", "iw", "km", "or", "si", "sl", "sq", "ur")
+    LanguageCodeToName.keys -
+        setOf(
+            "af", "am", "ar", "bo", "da", "et", "eu", "fa", "gu", "hy", "is", "iw", "ka", "kk", "km", "kn",
+            "ky", "lo", "mk", "mn", "mr", "my", "ne", "or", "si", "sl", "sq", "sw", "ur", "uz", "zu",
+        )
 
 val CountryCodeToName =
     mapOf(

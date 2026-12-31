@@ -233,7 +233,7 @@
     <string name="filter_profiles">Hồ sơ</string>
     <string name="restore_confirm_title">Phục hồi sao lưu?</string>
     <string name="restore_confirm_message">Thao tác này sẽ khôi phục dữ liệu ứng dụng từ bản sao lưu đã chọn</string>
-    <string name="restore_account_warning">Bạn sẽ cần đăng nhập lại sau khi khôi phục. Tài khoản sau đây sẽ bị đăng xuất:</string>
+    <string name="restore_account_warning">Thông tin tài khoản sau đây sẽ được khôi phục và giữ lại:</string>
     <string name="restore">Phục hồi</string>
     <string name="checking_previous_account">Kiểm tra tài khoản trước đây…</string>
     <string name="export_as_csv">Xuất với định dạng CSV</string>
@@ -419,7 +419,7 @@
     <string name="mixes">Danh sách phát YouTube của bạn</string>
     <string name="pin">Ghim</string>
     <string name="unpin">Bỏ ghim</string>
-    <string name="auto_radio_queue_desc">Tự động tạo danh sách phát radio khi phát bài hát từ tìm kiếm hoặc từ trang chủ</string>
+    <string name="auto_radio_queue_desc">Tự động tạo danh sách phát radio khi phát bài hát từ trang chủ</string>
     <string name="auto_radio_queue">Tự động thêm vào hàng chờ</string>
     <string name="and">và</string>
     <string name="restore_database_incompatible">Không thể khôi phục bản sao lưu: phiên bản cơ sở dữ liệu không tương thích. Dữ liệu hiện tại của bạn đã được giữ nguyên.</string>

@@ -20,20 +20,36 @@ enum class ExportFormat(
 }
 
 object PlaylistExporter {
+    /** An exported [file], and how many songs were [leftOut] of it. */
+    data class Export(
+        val file: File,
+        val leftOut: Int,
+    )
+
     fun export(
         context: Context,
         playlistName: String,
         songs: List<MediaMetadata>,
         format: ExportFormat,
-    ): Result<File> =
+    ): Result<Export> =
         runCatching {
+            val listed = withLinks(songs)
+            // A file without a single song in it used to be reported as a playlist exported.
+            if (listed.isEmpty()) throw IOException("No songs to export")
             val content =
                 when (format) {
-                    ExportFormat.CSV -> csv(songs)
-                    ExportFormat.M3U -> m3u(songs)
+                    ExportFormat.CSV -> csv(listed)
+                    ExportFormat.M3U -> m3u(listed)
                 }
-            createExportFile(context, exportFileName(playlistName, format)).apply { writeText(content) }
+            val file = createExportFile(context, exportFileName(playlistName, format)).apply { writeText(content) }
+            Export(file, leftOut = songs.size - listed.size)
         }
+
+    /**
+     * The songs that can be found again by what is written down, which is their YouTube ID. A file
+     * on the phone has none, and its line was a link that led nowhere.
+     */
+    internal fun withLinks(songs: List<MediaMetadata>): List<MediaMetadata> = songs.filterNot { LocalMusic.isLocal(it.id) }
 
     internal fun csv(songs: List<MediaMetadata>): String =
         buildString {

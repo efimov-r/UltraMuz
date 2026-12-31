@@ -211,7 +211,7 @@
     <string name="filter_profiles">প্রোফাইল সমূহ</string>
     <string name="restore_confirm_title">ব্যাকআপ পুনরুদ্ধার করবেন?</string>
     <string name="restore_confirm_message">এটি নির্বাচিত ব্যাকআপ থেকে আপনার অ্যাপের ডেটা পুনরুদ্ধার করবে</string>
-    <string name="restore_account_warning">পুনরুদ্ধার করার পর আপনাকে আবার লগ ইন করতে হবে। নিম্নলিখিত অ্যাকাউন্টটি সাইন আউট করা হবে:</string>
+    <string name="restore_account_warning">নিম্নলিখিত অ্যাকাউন্টের তথ্য পুনরুদ্ধার ও সংরক্ষণ করা হবে:</string>
     <string name="restore">পুনরুদ্ধার করুন</string>
     <string name="checking_previous_account">পূর্ববর্তী অ্যাকাউন্ট খোঁজা করা হচ্ছে…</string>
     <string name="no_account_found">কোনো অ্যাকাউন্ট খুঁজে পাওয়া যায়নি</string>
@@ -471,7 +471,7 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="auto_radio_queue">অটো রেডিও কিউ</string>
-    <string name="auto_radio_queue_desc">সার্চ বা হোম থেকে গান চালালে নিজে থেকেই একটি রেডিও কিউ তৈরি করুন</string>
+    <string name="auto_radio_queue_desc">হোম থেকে গান চালালে নিজে থেকেই একটি রেডিও কিউ তৈরি করুন</string>
     <string name="repeat_times">এটি কয়েকবার চালান</string>
     <string name="repeat_times_hint">গানটি নির্দিষ্ট সংখ্যক বার রিপিট করুন, তারপর পরের গানে যান</string>
     <string name="repeat_times_left">আরও %1$d বার বাকি</string>

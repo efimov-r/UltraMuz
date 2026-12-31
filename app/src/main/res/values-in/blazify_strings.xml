@@ -327,7 +327,7 @@
     <string name="filter_profiles">Profil</string>
     <string name="restore_confirm_title">Pulihkan cadangan?</string>
     <string name="restore_confirm_message">Ini akan memulihkan data aplikasi Anda dari cadangan yang dipilih</string>
-    <string name="restore_account_warning">Anda perlu masuk kembali setelah memulihkan. Akun berikut akan keluar:</string>
+    <string name="restore_account_warning">Informasi akun berikut akan dipulihkan dan dipertahankan:</string>
     <string name="restore">Pulihkan</string>
     <string name="checking_previous_account">Memeriksa akun sebelumnya…</string>
     <string name="no_account_found">Tidak ada akun yang ditemukan</string>
@@ -421,7 +421,7 @@
     <string name="unpin">Unpin</string>
     <string name="and">dan</string>
     <string name="auto_radio_queue">Antrean radio otomatis</string>
-    <string name="auto_radio_queue_desc">Otomatis buat antrean radio saat memutar lagu dari pencarian atau beranda</string>
+    <string name="auto_radio_queue_desc">Otomatis buat antrean radio saat memutar lagu dari beranda</string>
     <string name="restore_database_incompatible">Tidak dapat memulihkan cadangan: versi database tidak kompatibel. Data Anda saat ini tetap dipertahankan.</string>
     <string name="stream_client">Klien stream</string>
     <string name="format_player_hash">Hash pemutar</string>

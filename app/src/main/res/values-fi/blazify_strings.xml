@@ -154,7 +154,7 @@
     <string name="lyrics_provider_priority">Sanoituspalvelujen järjestys</string>
     <string name="lyrics_provider_priority_desc">Järjestä palvelut mieltymyksesi mukaan vetämällä. Ylempänä oleva on etusijalla</string>
     <string name="auto_radio_queue">Automaattinen radiojono</string>
-    <string name="auto_radio_queue_desc">Luo automaattisesti radiojono, kun toistat kappaleen hausta tai etusivulta</string>
+    <string name="auto_radio_queue_desc">Luo automaattisesti radiojono, kun toistat kappaleen etusivulta</string>
     <string name="enable_similar_content">Ota samankaltainen sisältö käyttöön</string>
     <string name="similar_content_desc">Lisää automaattisesti samankaltaisia kappaleita, kun jonon loppu saavutetaan</string>
     <string name="persistent_shuffle_title">Pysyvä sekoitus</string>

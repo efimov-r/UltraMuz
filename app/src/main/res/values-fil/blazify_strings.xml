@@ -156,7 +156,7 @@
     <string name="lyrics_provider_priority">Priyoridad ng lyrics provider</string>
     <string name="lyrics_provider_priority_desc">I-drag para ayusin ang mga provider ayon sa gusto mo. Mas mataas na puwesto, mas mataas na priyoridad</string>
     <string name="auto_radio_queue">Awtomatikong radio queue</string>
-    <string name="auto_radio_queue_desc">Awtomatikong gumawa ng radio queue kapag nagpatugtog ng kanta mula sa paghahanap o home</string>
+    <string name="auto_radio_queue_desc">Awtomatikong gumawa ng radio queue kapag nagpatugtog ng kanta mula sa home</string>
     <string name="enable_similar_content">Paganahin ang katulad na nilalaman</string>
     <string name="similar_content_desc">Awtomatikong nagdadagdag ng mga katulad na kanta kapag naabot ang dulo ng pila</string>
     <string name="persistent_shuffle_title">Laging balasa</string>

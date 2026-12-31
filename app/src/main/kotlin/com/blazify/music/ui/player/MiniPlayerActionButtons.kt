@@ -56,6 +56,7 @@ import com.blazify.music.ui.component.BlazeDownloadLoader
 import com.blazify.music.ui.component.BlazeSleepTimerDialog
 import com.blazify.music.ui.component.LocalMenuState
 import com.blazify.music.ui.menu.AddToPlaylistDialog
+import com.blazify.music.utils.LocalMusic
 import com.blazify.music.utils.rememberPreference
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
@@ -63,6 +64,8 @@ import kotlinx.coroutines.isActive
 /** Colours of the mini-player the buttons sit on. */
 internal class MiniPlayerColors(
     val primary: Color,
+    /** What stands on [primary]: that one is white over a cover in the light theme. */
+    val onPrimary: Color,
     val outline: Color,
     val onSurface: Color,
     val error: Color,
@@ -71,7 +74,8 @@ internal class MiniPlayerColors(
 /**
  * The chosen buttons in order. Previous, play and next sit close together as one set of
  * controls; anything else keeps the usual gap. A button that cannot apply to this song,
- * like subscribing when there is no artist page, is left out rather than shown dead.
+ * like subscribing when there is no artist page, is left out rather than shown dead. A file on
+ * the phone has none of what YouTube gives a song: the player's menu leaves the same ones out.
  */
 @Composable
 internal fun MiniPlayerActionRow(
@@ -87,7 +91,15 @@ internal fun MiniPlayerActionRow(
     var showSleepTimer by remember { mutableStateOf(false) }
     if (showSleepTimer) MiniSleepTimerDialog(onDismiss = { showSleepTimer = false })
 
-    val shown = actions.filter { it != MiniPlayerAction.SUBSCRIBE_ARTIST || mediaMetadata.artists.firstOrNull()?.id != null }
+    val isLocal = LocalMusic.isLocal(mediaMetadata.id)
+    val shown =
+        actions.filter {
+            when (it) {
+                MiniPlayerAction.SUBSCRIBE_ARTIST -> !isLocal && mediaMetadata.artists.firstOrNull()?.id != null
+                MiniPlayerAction.VIEW_ARTIST, MiniPlayerAction.START_RADIO, MiniPlayerAction.DOWNLOAD -> !isLocal
+                else -> true
+            }
+        }
     shown.forEachIndexed { index, action ->
         key(action) {
             if (index > 0 && !flat) {
@@ -181,6 +193,7 @@ private fun MiniPlayerActionButton(
             }
             MiniPlayerAction.PLAY_PAUSE -> {
                 val isPlaying by playerConnection.isPlaying.collectAsState()
+                val playbackState by playerConnection.playbackState.collectAsState()
                 Box(
                     contentAlignment = Alignment.Center,
                     modifier =
@@ -188,12 +201,26 @@ private fun MiniPlayerActionButton(
                             .size(40.dp)
                             .clip(CircleShape)
                             .background(colors.primary)
-                            .clickable { playerConnection.togglePlayPause() },
+                            .clickable {
+                                if (playbackState == Player.STATE_ENDED) {
+                                    playerConnection.player.seekTo(0, 0)
+                                    playerConnection.player.playWhenReady = true
+                                } else {
+                                    playerConnection.togglePlayPause()
+                                }
+                            },
                 ) {
                     Icon(
-                        painter = painterResource(if (isPlaying) R.drawable.pause else R.drawable.play),
+                        painter =
+                            painterResource(
+                                when {
+                                    playbackState == Player.STATE_ENDED -> R.drawable.replay
+                                    isPlaying -> R.drawable.pause
+                                    else -> R.drawable.play
+                                },
+                            ),
                         contentDescription = label,
-                        tint = MaterialTheme.colorScheme.onPrimary,
+                        tint = colors.onPrimary,
                         modifier = Modifier.size(22.dp),
                     )
                 }
@@ -239,7 +266,7 @@ private fun MiniPlayerActionButton(
             val artist by database.artist(artistId).collectAsStateWithLifecycle(initialValue = null)
             on = artist?.artist?.bookmarkedAt != null
             icon = if (on) R.drawable.subscribed else R.drawable.subscribe
-            onClick = { artist?.artist?.let { a -> database.transaction { update(a.toggleLike()) } } }
+            onClick = { database.toggleSubscription(artist?.artist, mediaMetadata) }
         }
         MiniPlayerAction.VIEW_ARTIST -> {
             val navController = LocalNavController.current

@@ -62,6 +62,7 @@ import coil3.annotation.DelicateCoilApi
 import coil3.annotation.ExperimentalCoilApi
 import coil3.imageLoader
 import com.blazify.music.LocalDatabase
+import com.blazify.music.LocalDownloadUtil
 import com.blazify.music.LocalPlayerAwareWindowInsets
 import com.blazify.music.LocalPlayerConnection
 import com.blazify.music.R
@@ -99,6 +100,7 @@ fun StorageSettings(
     val imageDiskCache = context.imageLoader.diskCache ?: return
     val playerCache = LocalPlayerConnection.current?.service?.playerCache ?: return
     val downloadCache = LocalPlayerConnection.current?.service?.downloadCache ?: return
+    val downloadUtil = LocalDownloadUtil.current
 
     val coroutineScope = rememberCoroutineScope()
 
@@ -249,8 +251,13 @@ fun StorageSettings(
             title = stringResource(R.string.clear_all_downloads),
             onDismiss = { clearDownloads = false },
             onConfirm = {
+                // Through the downloads themselves, which also take back the songs' "downloaded"
+                // marks. With the audio alone deleted, the songs still counted as downloaded and
+                // could not be downloaded again. Only what no download owns is deleted here.
+                val owned = downloadUtil.downloads.value.keys
+                downloadUtil.downloadManager.removeAllDownloads()
                 coroutineScope.launch(Dispatchers.IO) {
-                    downloadCache.keys.forEach { key ->
+                    downloadCache.keys.filterNot { it in owned }.forEach { key ->
                         downloadCache.removeResource(key)
                     }
                 }

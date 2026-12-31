@@ -154,7 +154,7 @@
     <string name="lyrics_provider_priority">Приоритет извора текстова</string>
     <string name="lyrics_provider_priority_desc">Превуци да промениш редослед извора. Виши положај значи виши приоритет</string>
     <string name="auto_radio_queue">Аутоматски радио ред</string>
-    <string name="auto_radio_queue_desc">Аутоматски направи радио ред када пушташ песму из претраге или са почетне</string>
+    <string name="auto_radio_queue_desc">Аутоматски направи радио ред када пушташ песму са почетне</string>
     <string name="enable_similar_content">Омогући сличан садржај</string>
     <string name="similar_content_desc">Аутоматски додаје још сличних песама када се стигне до краја реда</string>
     <string name="persistent_shuffle_title">Трајно мешање</string>

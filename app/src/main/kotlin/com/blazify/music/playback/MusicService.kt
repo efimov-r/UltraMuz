@@ -772,9 +772,9 @@ class MusicService :
                 // speaker work it out from the last state they were sent.
                 .setPeriodicPositionUpdateEnabled(false)
                 .build()
-        player.repeatMode = startupPrefs!![RepeatModeKey] ?: REPEAT_MODE_OFF
 
         if (startupPrefs!![RememberShuffleAndRepeatKey] ?: true) {
+            player.repeatMode = startupPrefs!![RepeatModeKey] ?: REPEAT_MODE_OFF
             player.shuffleModeEnabled = startupPrefs!![ShuffleModeKey] ?: false
         }
 
@@ -3085,9 +3085,11 @@ class MusicService :
 
     override fun onRepeatModeChanged(repeatMode: Int) {
         updateNotification()
-        scope.launch {
-            safeDataStoreEdit { settings ->
-                settings[RepeatModeKey] = repeatMode
+        if (dataStore.get(RememberShuffleAndRepeatKey, true)) {
+            scope.launch {
+                safeDataStoreEdit { settings ->
+                    settings[RepeatModeKey] = repeatMode
+                }
             }
         }
 
@@ -3898,6 +3900,8 @@ class MusicService :
 
     /** Looks up [nextId]'s address and file details ahead of time — see [warmNextStream]. */
     private suspend fun warmStream(nextId: String) {
+        // A file on the phone has no address on YouTube: asking for one took four requests and failed.
+        if (LocalMusic.isLocal(nextId)) return
         // Already answered: a live address, a download, or a song held in the cache.
         if (songUrlCache[nextId]?.takeIf { it.second > System.currentTimeMillis() } != null) return
         if (downloadCache.isCached(nextId, 0, 1)) return

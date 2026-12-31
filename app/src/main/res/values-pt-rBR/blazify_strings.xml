@@ -330,7 +330,7 @@
     <string name="logout_clear">Limpar</string>
     <string name="restore_confirm_title">Restaurar backup?</string>
     <string name="restore_confirm_message">Isto vai restaurar seus dados do app do backup selecionado</string>
-    <string name="restore_account_warning">Você vai precisar fazer o login novamente após a restauração. A seguinte conta vai ser desconectada:</string>
+    <string name="restore_account_warning">As seguintes informações da conta serão restauradas e mantidas:</string>
     <string name="restore">Restaurar</string>
     <string name="checking_previous_account">Verificando se há uma conta anterior…</string>
     <string name="no_account_found">Nenhuma conta encontrada</string>
@@ -425,7 +425,7 @@
     <string name="unpin">Desfixar</string>
     <string name="and">e</string>
     <string name="auto_radio_queue">Fila do rádio automática</string>
-    <string name="auto_radio_queue_desc">Automaticamente cria uma fila do rádio quando reproduz uma música da pesquisa ou menu</string>
+    <string name="auto_radio_queue_desc">Automaticamente cria uma fila do rádio quando reproduz uma música do menu</string>
     <string name="seek_amount">Tamanho do salto</string>
     <string name="seek_amount_description">Quanto um toque duplo na capa, ou um giro do disco, avança: %1$d segundos</string>
     <string name="seek_amount_seconds">%1$d segundos</string>

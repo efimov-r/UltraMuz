@@ -508,12 +508,16 @@ fun ExportDialog(
     val context = LocalContext.current
     val (selected, setSelected) = remember { mutableStateOf(ExportFormat.CSV) }
 
-    fun export(deliver: (File) -> Unit) {
+    // [deliver] also gets what to say about the songs left out, if there are any.
+    fun export(deliver: (file: File, leftOut: String?) -> Unit) {
         coroutineScope.launch {
-            PlaylistExporter
-                .export(context, name, getSongs(), selected)
-                .onSuccess(deliver)
-                .onFailure { Toast.makeText(context, R.string.export_failed, Toast.LENGTH_SHORT).show() }
+            // Getting the songs can fail too, with no connection for one.
+            runCatching { getSongs() }
+                .mapCatching { songs -> PlaylistExporter.export(context, name, songs, selected).getOrThrow() }
+                .onSuccess { export ->
+                    val leftOut = export.leftOut.takeIf { it > 0 }
+                    deliver(export.file, leftOut?.let { context.getString(R.string.export_left_out, it) })
+                }.onFailure { Toast.makeText(context, R.string.export_failed, Toast.LENGTH_SHORT).show() }
         }
         onDone()
     }
@@ -527,9 +531,14 @@ fun ExportDialog(
             }
             TextButton(
                 onClick = {
-                    export { file ->
+                    export { file, leftOut ->
                         val saved = saveToPublicDocuments(context, file, selected.mimeType)
-                        val message = if (saved.isSuccess) R.string.export_success else R.string.export_failed
+                        val message =
+                            if (saved.isSuccess) {
+                                listOfNotNull(context.getString(R.string.export_success), leftOut).joinToString("\n")
+                            } else {
+                                context.getString(R.string.export_failed)
+                            }
                         Toast.makeText(context, message, Toast.LENGTH_SHORT).show()
                     }
                 },
@@ -538,7 +547,10 @@ fun ExportDialog(
             }
             TextButton(
                 onClick = {
-                    export { file -> shareExportFile(context, getExportFileUri(context, file), selected.mimeType) }
+                    export { file, leftOut ->
+                        shareExportFile(context, getExportFileUri(context, file), selected.mimeType)
+                        leftOut?.let { Toast.makeText(context, it, Toast.LENGTH_SHORT).show() }
+                    }
                 },
             ) {
                 Text(text = stringResource(R.string.export_option_share))

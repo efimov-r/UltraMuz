@@ -498,7 +498,8 @@ class SyncUtils @Inject constructor(
                     if (!wholeList) {
                         Timber.w("Liked songs: got ${remoteSongs.size} of ${advertised ?: "?"}, keeping local likes")
                     }
-                    localSongs.filterNot { !wholeList || it.id in remoteIds }.forEach { song ->
+                    // A file on the phone is never in that list, and lost its like at every sync.
+                    localSongs.filterNot { !wholeList || it.song.isLocal || it.id in remoteIds }.forEach { song ->
                         try {
                             database.update(song.song.localToggleLike())
                             delay(DB_OPERATION_DELAY_MS)
@@ -563,7 +564,9 @@ class SyncUtils @Inject constructor(
                     val remoteIds = remoteSongs.map { it.id }.toSet()
                     val localSongs = database.songsByNameAsc().first()
 
-                    localSongs.filterNot { it.id in remoteIds }.forEach { song ->
+                    // Files on the phone are not YouTube's to take out of the library, and their
+                    // likes went with it.
+                    localSongs.filterNot { it.song.isLocal || it.id in remoteIds }.forEach { song ->
                         try {
                             database.update(song.song.toggleLibrary())
                             delay(DB_OPERATION_DELAY_MS)

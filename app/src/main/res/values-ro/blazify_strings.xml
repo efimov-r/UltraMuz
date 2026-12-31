@@ -325,7 +325,7 @@
     <string name="logout_clear">Elimină</string>
     <string name="restore_confirm_title">Restaurezi backupul?</string>
     <string name="restore_confirm_message">Acest proces îți va restaura datele aplicației din backupul selectat</string>
-    <string name="restore_account_warning">Trebuie să te autentifici din nou după restaurare. Următorul cont va fi deconectat:</string>
+    <string name="restore_account_warning">Următoarele informații ale contului vor fi restaurate și păstrate:</string>
     <string name="restore">Restaurează</string>
     <string name="checking_previous_account">Se verifică pentru conturi anterioare…</string>
     <string name="no_account_found">Niciun cont găsit</string>
@@ -425,7 +425,7 @@
     <string name="mixes">Mixuri</string>
     <string name="and">și</string>
     <string name="auto_radio_queue">Coadă radio automată</string>
-    <string name="auto_radio_queue_desc">Creează automat o coadă radio atunci când redai o melodie din secțiunea Caută sau Acasă</string>
+    <string name="auto_radio_queue_desc">Creează automat o coadă radio atunci când redai o melodie din secțiunea Acasă</string>
     <string name="restore_database_incompatible">Nu se poate restaura backupul: versiunea bazei de date este incompatibilă. Datele tale curente au fost păstrate.</string>
     <string name="stream_client">Client pentru flux</string>
     <string name="format_player_hash">Hash-ul player-ului</string>

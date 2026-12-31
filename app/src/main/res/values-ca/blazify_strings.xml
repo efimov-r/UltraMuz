@@ -331,7 +331,7 @@
     <string name="filter_profiles">Perfils</string>
     <string name="restore_confirm_title">Restablir còpia de seguretat?</string>
     <string name="restore_confirm_message">Aquesta acció restablirà les teues dades de la aplicació de la còpia de seguretat.</string>
-    <string name="restore_account_warning">Hauràs de tornar a iniciar sessió destrés del restabliment. Es tancarà la sessió del següent compte:</string>
+    <string name="restore_account_warning">Es restabliran i es conservaran les dades del compte següents:</string>
     <string name="restore">Restablir</string>
     <string name="checking_previous_account">Cercant comptes anteriors…</string>
     <string name="no_account_found">No s\'ha trobat cap compte</string>
@@ -410,7 +410,7 @@
     <string name="sort_ascending">Ordre ascendent</string>
     <string name="sort_descending">Ordre descendent</string>
     <string name="auto_radio_queue">Cua de ràdio automàtica</string>
-    <string name="auto_radio_queue_desc">Crea automàticament una cua de ràdio en reproduir una cançó des de la cerca o l\'inici</string>
+    <string name="auto_radio_queue_desc">Crea automàticament una cua de ràdio en reproduir una cançó des de l\'inici</string>
     <string name="repeat_times">Reprodueix-ho unes quantes vegades</string>
     <string name="repeat_times_hint">Repeteix la cançó un nombre de vegades i després continua</string>
     <string name="repeat_times_left">En queden %1$d</string>

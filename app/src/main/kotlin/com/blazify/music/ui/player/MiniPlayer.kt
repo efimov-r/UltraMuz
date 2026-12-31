@@ -97,6 +97,7 @@ import com.blazify.music.constants.SwipeSensitivityKey
 import com.blazify.music.constants.SwipeThumbnailKey
 import com.blazify.music.constants.ThumbnailCornerRadius
 import com.blazify.music.constants.MiniPlayerDesignKey
+import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.ArtistEntity
 import com.blazify.music.models.MediaMetadata
 import com.blazify.music.playback.PlayerConnection
@@ -274,9 +275,12 @@ private fun NewMiniPlayer(
     }
 
     // The cover's gradient is dark in the light theme too, so what stands on it is white there.
-    val forceLightColors = !useDarkTheme
+    // Without a cover there is no gradient, only the theme's own pale surface, and white on that
+    // could not be read.
+    val forceLightColors = !useDarkTheme && gradientColors.isNotEmpty()
 
     val primaryColor = if (forceLightColors) Color.White else MaterialTheme.colorScheme.primary
+    val onPrimaryColor = if (forceLightColors) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onPrimary
     val outlineColor = if (forceLightColors) Color.White else MaterialTheme.colorScheme.outline
     val onSurfaceColor = if (forceLightColors) Color.White else MaterialTheme.colorScheme.onSurface
     val errorColor = if (forceLightColors) Color(0xFFFF6B6B) else MaterialTheme.colorScheme.error
@@ -429,7 +433,7 @@ private fun NewMiniPlayer(
                         isOnAir = isOnAir,
                         canSkipPrevious = canSkipPrevious,
                         canSkipNext = canSkipNext,
-                        colors = MiniPlayerColors(primaryColor, outlineColor, onSurfaceColor, errorColor),
+                        colors = MiniPlayerColors(primaryColor, onPrimaryColor, outlineColor, onSurfaceColor, errorColor),
                         flat = false,
                         flatPlayButton = {},
                     )
@@ -518,7 +522,8 @@ private fun NewMiniPlayerPlayButton(
                     }
                 AsyncImage(
                     model = thumbnailUrl,
-                    contentDescription = null,
+                    // The cover is the button here, and the icon over it is there only while paused.
+                    contentDescription = stringResource(MiniPlayerAction.PLAY_PAUSE.labelRes),
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize().clip(CircleShape),
                 )
@@ -634,6 +639,14 @@ private fun LegacyMiniPlayer(
 ) {
     val playerConnection = LocalPlayerConnection.current ?: return
     val pureBlack by rememberPreference(PureBlackMiniPlayerKey, defaultValue = true)
+    // The app's own theme, which the text follows too: with the phone dark and the app light, the
+    // bar went black under dark text.
+    val isSystemInDarkTheme = isSystemInDarkTheme()
+    val darkTheme by rememberEnumPreference(DarkModeKey, defaultValue = DarkMode.AUTO)
+    val useDarkTheme =
+        remember(darkTheme, isSystemInDarkTheme) {
+            if (darkTheme == DarkMode.AUTO) isSystemInDarkTheme else darkTheme == DarkMode.ON
+        }
 
     val playbackState by playerConnection.playbackState.collectAsState()
     val mediaMetadata by playerConnection.mediaMetadata.collectAsState()
@@ -684,7 +697,7 @@ private fun LegacyMiniPlayer(
                 .windowInsetsPadding(WindowInsets.systemBars.only(WindowInsetsSides.Horizontal))
                 .clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp))
                 .background(
-                    if (pureBlack && isSystemInDarkTheme()) {
+                    if (pureBlack && useDarkTheme) {
                         Color.Black
                     } else {
                         MaterialTheme.colorScheme.surfaceContainer
@@ -807,6 +820,7 @@ private fun LegacyMiniPlayer(
                     colors =
                         MiniPlayerColors(
                             primary = primaryColor,
+                            onPrimary = MaterialTheme.colorScheme.onPrimary,
                             outline = MaterialTheme.colorScheme.outline,
                             onSurface = MaterialTheme.colorScheme.onSurface,
                             error = MaterialTheme.colorScheme.error,
@@ -852,7 +866,7 @@ internal fun LegacyPlayPauseButton(
                         else -> R.drawable.play
                     },
                 ),
-            contentDescription = null,
+            contentDescription = stringResource(MiniPlayerAction.PLAY_PAUSE.labelRes),
         )
     }
 }
@@ -958,6 +972,33 @@ private fun LegacyMiniMediaInfo(
 // ISOLATED BUTTON COMPOSABLES - Prevent parent recomposition
 // ============================================================================
 
+/**
+ * Subscribes to the first artist of [metadata], or takes it back. An artist not in the library yet
+ * ([artist] is null) is added to it: the flat bar only changed one that was already there, so its
+ * button did nothing for a new artist.
+ */
+internal fun MusicDatabase.toggleSubscription(
+    artist: ArtistEntity?,
+    metadata: MediaMetadata,
+) {
+    transaction {
+        if (artist != null) {
+            update(artist.toggleLike())
+        } else {
+            metadata.artists.firstOrNull()?.let { artistInfo ->
+                insert(
+                    ArtistEntity(
+                        id = artistInfo.id ?: "",
+                        name = artistInfo.name,
+                        channelId = null,
+                        thumbnailUrl = null,
+                    ).toggleLike(),
+                )
+            }
+        }
+    }
+}
+
 @Composable
 internal fun SubscribeButton(
     artistId: String,
@@ -984,29 +1025,11 @@ internal fun SubscribeButton(
                 ).background(
                     color = if (isSubscribed) primaryColor.copy(alpha = 0.1f) else Color.Transparent,
                     shape = CircleShape,
-                ).clickable {
-                    database.transaction {
-                        val artist = libraryArtist?.artist
-                        if (artist != null) {
-                            update(artist.toggleLike())
-                        } else {
-                            metadata.artists.firstOrNull()?.let { artistInfo ->
-                                insert(
-                                    ArtistEntity(
-                                        id = artistInfo.id ?: "",
-                                        name = artistInfo.name,
-                                        channelId = null,
-                                        thumbnailUrl = null,
-                                    ).toggleLike(),
-                                )
-                            }
-                        }
-                    }
-                },
+                ).clickable { database.toggleSubscription(libraryArtist?.artist, metadata) },
     ) {
         Icon(
             painter = painterResource(if (isSubscribed) R.drawable.subscribed else R.drawable.subscribe),
-            contentDescription = null,
+            contentDescription = stringResource(if (isSubscribed) R.string.subscribed else R.string.subscribe),
             tint = if (isSubscribed) primaryColor else onSurfaceColor.copy(alpha = 0.7f),
             modifier = Modifier.size(20.dp),
         )
@@ -1084,7 +1107,7 @@ internal fun FavoriteButton(
     ) {
         Icon(
             painter = painterResource(if (isLiked && enabled) R.drawable.favorite else R.drawable.favorite_border),
-            contentDescription = null,
+            contentDescription = stringResource(if (isLiked && enabled) R.string.action_remove_like else R.string.action_like),
             tint =
                 when {
                     !enabled -> onSurfaceColor.copy(alpha = 0.25f)

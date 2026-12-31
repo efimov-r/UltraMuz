@@ -77,7 +77,9 @@ fun AiSettings(navController: NavController) {
             "OpenRouter" to "https://openrouter.ai/api/v1/chat/completions",
             "OpenAI" to "https://api.openai.com/v1/chat/completions",
             "Perplexity" to "https://api.perplexity.ai/chat/completions",
-            "Claude" to "https://api.anthropic.com/v1/messages",
+            // Claude's address for requests written the OpenAI way, as all of these are. Its own one,
+            // /v1/messages, takes another kind of request and turned every translation away.
+            "Claude" to "https://api.anthropic.com/v1/chat/completions",
             "Gemini" to "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
             "XAi" to "https://api.x.ai/v1/chat/completions",
             "Mistral" to "https://api.mistral.ai/v1/chat/completions",

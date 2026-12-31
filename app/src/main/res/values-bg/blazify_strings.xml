@@ -241,7 +241,7 @@
     <string name="enable_paxsenix">Включи Paxsenix</string>
     <string name="enable_paxsenix_desc">Високо качество синхронизирани текстове от Paxsenix API</string>
     <string name="auto_radio_queue">Автоматична радио опашка</string>
-    <string name="auto_radio_queue_desc">­Автоматично създава радио опашка когато пуснете песен от търсене или главното меню</string>
+    <string name="auto_radio_queue_desc">­Автоматично създава радио опашка когато пуснете песен от главното меню</string>
     <string name="pause_music_when_media_is_muted">Паузира музиката когато медията се заглуши</string>
     <string name="resume_on_bluetooth_connect">Продължи на Bluetooth връзка</string>
     <string name="hide_youtube_shorts">Скрий YouTube Shorts</string>

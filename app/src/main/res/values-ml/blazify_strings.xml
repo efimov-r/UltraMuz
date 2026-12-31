@@ -154,7 +154,7 @@
     <string name="lyrics_provider_priority">വരി ദാതാക്കളുടെ മുൻഗണന</string>
     <string name="lyrics_provider_priority_desc">ഇഷ്ടമനുസരിച്ച് ദാതാക്കളെ ക്രമീകരിക്കാൻ വലിച്ചിടുക. മുകളിലുള്ളവയ്ക്ക് കൂടുതൽ മുൻഗണന</string>
     <string name="auto_radio_queue">ഓട്ടോ റേഡിയോ ക്യൂ</string>
-    <string name="auto_radio_queue_desc">തിരയലിൽ നിന്നോ ഹോമിൽ നിന്നോ ഒരു പാട്ട് പ്ലേ ചെയ്യുമ്പോൾ സ്വയം ഒരു റേഡിയോ ക്യൂ സൃഷ്ടിക്കുക</string>
+    <string name="auto_radio_queue_desc">ഹോമിൽ നിന്ന് ഒരു പാട്ട് പ്ലേ ചെയ്യുമ്പോൾ സ്വയം ഒരു റേഡിയോ ക്യൂ സൃഷ്ടിക്കുക</string>
     <string name="enable_similar_content">സമാന ഉള്ളടക്കം ഓണാക്കുക</string>
     <string name="similar_content_desc">ക്യൂവിന്റെ അവസാനം എത്തുമ്പോൾ കൂടുതൽ സമാന പാട്ടുകൾ സ്വയം ചേർക്കുന്നു</string>
     <string name="persistent_shuffle_title">സ്ഥിരമായ ഷഫിൾ</string>

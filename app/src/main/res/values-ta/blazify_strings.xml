@@ -156,7 +156,7 @@
     <string name="lyrics_provider_priority">பாடல் வரி வழங்குநர் முன்னுரிமை</string>
     <string name="lyrics_provider_priority_desc">விருப்பப்படி வழங்குநர்களை மறுவரிசைப்படுத்த இழுக்கவும். மேலே இருப்பது அதிக முன்னுரிமை</string>
     <string name="auto_radio_queue">தானியங்கு ரேடியோ வரிசை</string>
-    <string name="auto_radio_queue_desc">தேடல் அல்லது முகப்பிலிருந்து பாடலை இயக்கும்போது தானாக ரேடியோ வரிசையை உருவாக்கு</string>
+    <string name="auto_radio_queue_desc">முகப்பிலிருந்து பாடலை இயக்கும்போது தானாக ரேடியோ வரிசையை உருவாக்கு</string>
     <string name="enable_similar_content">ஒத்த உள்ளடக்கத்தை இயக்கு</string>
     <string name="similar_content_desc">வரிசையின் முடிவை அடைந்ததும் ஒத்த பாடல்களைத் தானாகச் சேர்க்கும்</string>
     <string name="persistent_shuffle_title">நிலையான கலக்கல்</string>

@@ -141,7 +141,7 @@ fun LookAndFeelScreen(
         rememberEnumPreference(DefaultOpenTabKey, NavigationTab.HOME)
     var showDefaultOpenTabDialog by rememberSaveable { mutableStateOf(false) }
     val (gridItemSize, onGridItemSizeChange) =
-        rememberEnumPreference(GridItemsSizeKey, GridItemSize.SMALL)
+        rememberEnumPreference(GridItemsSizeKey, GridItemSize.BIG)
     var showGridSizeDialog by rememberSaveable { mutableStateOf(false) }
     val (slimNavBar, onSlimNavBarChange) = rememberPreference(SlimNavBarKey, defaultValue = false)
     val (showHomeGreeting, onShowHomeGreetingChange) = rememberPreference(ShowHomeGreetingKey, defaultValue = true)

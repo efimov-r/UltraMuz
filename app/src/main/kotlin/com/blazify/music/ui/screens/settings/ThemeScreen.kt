@@ -671,7 +671,7 @@ internal fun ThemePhonePreview(
     val miniDesign = remember(miniDesignId) { MiniPlayerDesign.fromId(miniDesignId) }
     // Reflect the home-layout settings too, so the preview updates when they change.
     val (defaultTab) = rememberEnumPreference(DefaultOpenTabKey, NavigationTab.HOME)
-    val (gridSize) = rememberEnumPreference(GridItemsSizeKey, GridItemSize.SMALL)
+    val (gridSize) = rememberEnumPreference(GridItemsSizeKey, GridItemSize.BIG)
     val (slimNav) = rememberPreference(SlimNavBarKey, defaultValue = false)
     val (showGreetingCard) = rememberPreference(ShowHomeGreetingKey, defaultValue = true)
     val (showSearchPill) = rememberPreference(ShowHomeSearchBarKey, defaultValue = true)
@@ -780,42 +780,45 @@ internal fun ThemePhonePreview(
                 }
             }
             Spacer(Modifier.height(9.dp))
-            // Search pill (icon · placeholder · mic).
-            val searchTint = if (useDark) Color.White.copy(alpha = 0.7f) else Color(0x8A000000)
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(5.dp),
-                modifier = Modifier.fillMaxWidth(),
-            ) {
+            // Search pill (icon · placeholder · mic). Turned off, the real home leaves out the whole
+            // row, the mic with it.
+            if (showSearchPill) {
+                val searchTint = if (useDark) Color.White.copy(alpha = 0.7f) else Color(0x8A000000)
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    modifier = Modifier
-                        .weight(1f)
-                        .height(24.dp)
-                        .clip(RoundedCornerShape(50))
-                        .background(if (useDark) Color(0xFF1C1C1E) else Color.White)
-                        .padding(horizontal = 9.dp),
+                    horizontalArrangement = Arrangement.spacedBy(5.dp),
+                    modifier = Modifier.fillMaxWidth(),
                 ) {
-                    Icon(painterResource(R.drawable.search), null, tint = searchTint, modifier = Modifier.size(11.dp))
-                    Spacer(Modifier.width(5.dp))
-                    Text(stringResource(R.string.home_search_hint), fontSize = 7.sp, color = searchTint, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(24.dp)
+                            .clip(RoundedCornerShape(50))
+                            .background(if (useDark) Color(0xFF1C1C1E) else Color.White)
+                            .padding(horizontal = 9.dp),
+                    ) {
+                        Icon(painterResource(R.drawable.search), null, tint = searchTint, modifier = Modifier.size(11.dp))
+                        Spacer(Modifier.width(5.dp))
+                        Text(stringResource(R.string.home_search_hint), fontSize = 7.sp, color = searchTint, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+                    }
+                    Box(
+                        contentAlignment = Alignment.Center,
+                        modifier = Modifier
+                            .size(24.dp)
+                            .clip(CircleShape)
+                            .background(MaterialTheme.colorScheme.primary),
+                    ) {
+                        Icon(
+                            painterResource(R.drawable.sound_wave),
+                            null,
+                            tint = MaterialTheme.colorScheme.onPrimary,
+                            modifier = Modifier.size(12.dp),
+                        )
+                    }
                 }
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier
-                        .size(24.dp)
-                        .clip(CircleShape)
-                        .background(MaterialTheme.colorScheme.primary),
-                ) {
-                    Icon(
-                        painterResource(R.drawable.sound_wave),
-                        null,
-                        tint = MaterialTheme.colorScheme.onPrimary,
-                        modifier = Modifier.size(12.dp),
-                    )
-                }
+                Spacer(Modifier.height(8.dp))
             }
-            Spacer(Modifier.height(8.dp))
             // Mood chips with labels, like the real home — the rail runs past the screen
             // edge and the last chip gets cut off, exactly like the real chips row.
             Row(

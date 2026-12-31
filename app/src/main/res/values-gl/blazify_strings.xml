@@ -77,7 +77,7 @@
     <string name="lyrics_provider_priority">Prioridade do provedor de letras</string>
     <string name="lyrics_provider_priority_desc">Arrastrar para reordenar os provedores por preferencia. A posición máis alta significa maior prioridade</string>
     <string name="auto_radio_queue">Cola da radio automática</string>
-    <string name="auto_radio_queue_desc">Crear automaticamente unha cola de radio cando se reproduce unha canción desde a procura ou o inicio</string>
+    <string name="auto_radio_queue_desc">Crear automaticamente unha cola de radio cando se reproduce unha canción desde o inicio</string>
     <string name="enable_similar_content">Activar contido semellante</string>
     <string name="similar_content_desc">Engadir automaticamente máis cancións semellantes cando se chega ao final da cola</string>
     <string name="persistent_shuffle_title">Aleatorio persistente</string>
@@ -331,7 +331,7 @@
     <string name="upload_failed">Fallou a subida</string>
     <string name="restore_confirm_title">Restaurar copia de seguridade?</string>
     <string name="restore_confirm_message">Isto restablecerá os datos da túa aplicación desde a copia de seguridade</string>
-    <string name="restore_account_warning">Precisarás iniciar sesión de novo após da restauración. Pecharase a sesión da seguinte conta:</string>
+    <string name="restore_account_warning">Restauraranse e conservaranse os seguintes datos da conta:</string>
     <string name="restore">Restaurar</string>
     <string name="restore_database_incompatible">Non se pode restaurar a copia de seguridade: a versión da base de datos non é compatible. Os teus datos actuais se mantiveron.</string>
     <string name="checking_previous_account">Procurando por unha conta anterior…</string>

@@ -8,7 +8,12 @@ package com.blazify.music.utils
 import com.blazify.music.models.MediaMetadata
 import org.junit.Assert.assertEquals
 import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [33], application = android.app.Application::class)
 class PlaylistExporterTest {
     private fun song(
         id: String,
@@ -60,6 +65,13 @@ class PlaylistExporterTest {
             ),
             lines,
         )
+    }
+
+    @Test
+    fun `files on the phone are left out, as they have no link`() {
+        val songs = listOf(song("a", "One", "Ann"), song("local:7", "Mine", "Ann"), song("b", "Two", "Cid"))
+
+        assertEquals(listOf("a", "b"), PlaylistExporter.withLinks(songs).map { it.id })
     }
 
     @Test

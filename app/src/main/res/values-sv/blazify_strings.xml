@@ -182,7 +182,7 @@
     <string name="lyrics_provider_priority">Prioritet för låttextkällor</string>
     <string name="lyrics_provider_priority_desc">Dra för att ordna källorna efter önskemål. Högre upp betyder högre prioritet</string>
     <string name="auto_radio_queue">Automatisk radiokö</string>
-    <string name="auto_radio_queue_desc">Skapa automatiskt en radiokö när du spelar en låt från sök eller hem</string>
+    <string name="auto_radio_queue_desc">Skapa automatiskt en radiokö när du spelar en låt från hem</string>
     <string name="persistent_shuffle_title">Bestående blandning</string>
     <string name="persistent_shuffle_desc">Behåll blandning på när nya låtar eller spellistor startas</string>
     <string name="remember_shuffle_and_repeat">Kom ihåg blanda och upprepa</string>

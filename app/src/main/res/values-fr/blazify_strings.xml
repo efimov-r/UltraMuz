@@ -294,7 +294,7 @@
     <string name="no_account_found">Aucun compte trouvé</string>
     <string name="checking_previous_account">Vérification du compte précédent…</string>
     <string name="restore">Restaurer</string>
-    <string name="restore_account_warning">Vous devrez vous reconnecter après la restauration. La session du compte suivant sera déconnectée :</string>
+    <string name="restore_account_warning">Les informations de compte suivantes seront restaurées et conservées :</string>
     <string name="restore_confirm_message">Cela permettra de restaurer les données de votre application à partir de la sauvegarde sélectionnée</string>
     <string name="restore_confirm_title">Restaurer la sauvegarde ?</string>
     <string name="enable_lrclib_desc">Base de données communautaire de paroles synchronisées</string>
@@ -424,7 +424,7 @@
     <string name="pin">Épingler</string>
     <string name="unpin">Détacher</string>
     <string name="and">et</string>
-    <string name="auto_radio_queue_desc">Créer automatiquement une file d\'attente radio lors de la lecture d\'un morceau issu de la recherche ou de la page d\'accueil</string>
+    <string name="auto_radio_queue_desc">Créer automatiquement une file d\'attente radio lors de la lecture d\'un morceau issu de la page d\'accueil</string>
     <string name="auto_radio_queue">File d\'attente radio automatique</string>
     <string name="restore_database_incompatible">Impossible de restaurer la sauvegarde : version de la base de données incompatible. Vos données actuelles ont été conservées.</string>
     <string name="stream_client">Client de streaming</string>

@@ -905,13 +905,15 @@ fun SelectionMediaMetadataMenu(
                                 },
                                 onClick = {
                                     database.query {
-                                        if (allLiked) {
-                                            songSelection.forEach { song ->
-                                                update(song.toSongEntity().toggleLike())
-                                            }
-                                        } else {
-                                            songSelection.filter { !it.liked }.forEach { song ->
-                                                update(song.toSongEntity().toggleLike())
+                                        songSelection.forEach { song ->
+                                            // The saved row, not one made from the queue's copy: that
+                                            // one knows nothing of the download, the time played or
+                                            // where a file lies, and writing it wiped them.
+                                            val saved = getSongByIdBlocking(song.id)?.song
+                                            if (saved != null) {
+                                                if (saved.liked == allLiked) update(saved.toggleLike())
+                                            } else if (!allLiked) {
+                                                insert(song) { if (it.liked) it else it.toggleLike() }
                                             }
                                         }
                                     }

@@ -343,7 +343,7 @@
     <string name="logout_keep">Zachowaj</string>
     <string name="logout_clear">Wyczyść</string>
     <string name="restore_confirm_message">Spowoduje to przywrócenie danych aplikacji z kopii zapasowej.</string>
-    <string name="restore_account_warning">Po przywróceniu będziesz musiał się ponownie zalogować. Następujące konto zostanie wylogowane:</string>
+    <string name="restore_account_warning">Następujące informacje o koncie zostaną przywrócone i zachowane:</string>
     <string name="restore">Przywróć</string>
     <string name="checking_previous_account">Szukanie poprzedniego konta…</string>
     <string name="no_account_found">Nie znaleziono konta</string>
@@ -462,7 +462,7 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="auto_radio_queue">Automatyczna kolejka radia</string>
-    <string name="auto_radio_queue_desc">Automatycznie twórz kolejkę radia po odtworzeniu utworu z wyszukiwania lub strony głównej</string>
+    <string name="auto_radio_queue_desc">Automatycznie twórz kolejkę radia po odtworzeniu utworu ze strony głównej</string>
     <string name="repeat_times">Odtwórz kilka razy</string>
     <string name="repeat_times_hint">Powtórz utwór określoną liczbę razy, a potem graj dalej</string>
     <string name="repeat_times_left">Jeszcze %1$d</string>

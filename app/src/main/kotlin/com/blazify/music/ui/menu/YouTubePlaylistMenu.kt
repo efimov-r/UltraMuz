@@ -590,9 +590,8 @@ fun YouTubePlaylistMenu(
                             YouTube
                                 .playlist(playlist.id)
                                 .completed()
-                                .getOrNull()
-                                ?.songs
-                                .orEmpty()
+                                .getOrThrow()
+                                .songs
                         }
                     }.map { it.toMediaMetadata() }
             },

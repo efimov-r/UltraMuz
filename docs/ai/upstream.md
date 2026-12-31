@@ -58,7 +58,7 @@ InnerTune → Metrolist → Blazify. Сказано в `NOTICE` и README.
 | 9.13.0 | 2026-09-04 | 9.19.0 | 2026-11-15 |
 | 9.13.2 | 2026-09-06 | 9.20.0 | 2026-12-02 |
 | 9.13.3 | 2026-09-08 | 9.21.0 | 2026-12-12 |
-| 9.14.0 | 2026-09-15 | 9.22.0 | 2026-12-28, ещё не влит |
+| 9.14.0 | 2026-09-15 | 9.22.0 | 2026-12-28, не вливаем |
 
 9.17.0 выпущена из отдельной ветки `release/9.17.0`: тег `v9.17.0` указывает на коммит от 2026-10-09 и в историю `main` не входит, поэтому приходит только с `git fetch upstream`.
 
@@ -101,11 +101,20 @@ InnerTune → Metrolist → Blazify. Сказано в `NOTICE` и README.
 
 ## Как подтянуть изменения
 
+С 2027-01-01 берём только правки доступа к YouTube Music, релизы целиком не вливаем ([decisions.md](decisions.md)).
+
 ```
 git fetch upstream
-git log --oneline main..upstream/main
-git merge upstream/main
+git log --oneline f979605b..upstream/main
+git log --oneline f979605b..upstream/main -- innertube gradle/libs.versions.toml app/src/main/kotlin/com/blazify/music/utils/YTPlayerUtils.kt app/src/main/kotlin/com/blazify/music/utils/ConnectionHealth.kt app/src/main/kotlin/com/blazify/music/utils/cipher app/src/main/kotlin/com/blazify/music/utils/potoken
 ```
+
+- **Просмотрено по** `f979605b` (9.22.0): доступ к YouTube там не менялся, брать нечего. Просмотрел новое — поправить hash здесь и в командах. Последнее слияние целиком — `d5923420`.
+- Первый список просматривать по заголовкам: правка потока бывает и в `MusicService.kt` или `DownloadUtil.kt`.
+- Как брать (предложил агент, ещё не пробовали): коммит только про YouTube — `git cherry-pick -x <hash>`; в общем коммите релиза — перенести вручную только нужные файлы и куски. `git merge upstream/main` не делать: он принесёт всё остальное.
+- Из `gradle/libs.versions.toml` нужна только версия `extractor` (BlazifyExtractor), она же записана в `innertube/build.gradle.kts`.
+
+**Всё ниже — на случай слияния целиком.** При переносе отдельной правки из этих списков важно одно: что в тех же файлах не возвращать.
 
 Возможный конфликт — `.gitignore`: в форке добавлены две строки. Файлы памяти с upstream не пересекаются.
 
@@ -213,7 +222,7 @@ ListenBrainz удалён 2026-12-29 ([decisions.md](decisions.md)):
 
 - В `YTPlayerUtils.kt` не возвращать параметры `audioQuality` и `connectivityManager`, `saveDataOnMobile`, `bestFallback*`, `scoreFallback*` и `hasHighQuality`. `findFormat()` у нас вызывает `bestAudioFormat()`: правку автора в выборе формата переносить в `BestAudio.kt`. Остальные его правки в файле брать целиком.
 - Новый вызов `playerResponseForPlayback(…)` у автора приходит с лишними аргументами и не соберётся: оставить только `videoId` и `playlistId`.
-- В `MusicService.kt` не возвращать `audioQuality`, `bypassCacheForQualityChange` и перезагрузку песни при смене качества, но сохранить вызовы `keepOneFile()`. В `DownloadUtil.kt` порядок в `dataSourceFactory` наш, правки автора переносить вручную.
+- В `MusicService.kt` не возвращать `audioQuality`, `bypassCacheForQualityChange` и перезагрузку песни при смене качества, но сохранить вызовы `keepOneFile()`. `playerCache` автора у нас — `songCache` (`SongCache.kt`), а в `songUrlCache` лежит `StreamAddress`, а не пара «адрес и время»: в его правках заменить. В `DownloadUtil.kt` порядок в `dataSourceFactory` наш, правки автора переносить вручную.
 - Не возвращать `AudioQuality`, `AudioQualityKey`, `SaveDataOnMobileKey`, `enumPreference()` в `DataStore.kt`, строки `audio_quality*` и `save_data_on_mobile*`; в `hint_player` нет слова «качество».
 - После слияния искать `audioQuality`, `audio_quality` и `saveDataOnMobile` по `app/src`: остаться должны `baseline-prof.txt` и поле `audioQuality` у формата YouTube (`BestAudio.kt`, `YTPlayerUtils.kt`, тесты).
 

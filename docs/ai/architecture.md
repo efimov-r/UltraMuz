@@ -91,7 +91,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 2. `MusicService` ставит песни в ExoPlayer. Скрытые песни, артисты, explicit и видео отсеиваются фильтрами в `Queue.kt`; песня, на которую нажали, не отсеивается фильтрами видео, артистов и скрытых. Списки, выбранные человеком, отличает `Queue.isChosenList()`.
 3. Адрес потока ищет `MusicService.createDataSourceFactory()` по порядку: прямой `http`-адрес (сегменты эфира) → файл на телефоне → загруженное → кэш плеера → адрес, полученный ранее → `YTPlayerUtils.playerResponseForPlayback()` с ограничением по времени.
 4. `YTPlayerUtils` спрашивает YouTube как `WEB_REMIX` (cipher + PO token), затем запасными клиентами: `VISIONOS` → `WEB_CREATOR` (при входе) → `TVHTML5_SIMPLY` → `IOS_PRODUCER` (360p, последний вариант). После отказа `WEB_REMIX` не спрашивают 5 минут, после обрыва потока — 30 минут. Из ответа берётся лучший звук (`utils/BestAudio.kt`), настройки качества нет.
-5. Формат песни (itag, длина, громкость) сохраняется в таблицу `format`: по нему выравнивается громкость и проверяется кэш.
+5. Формат песни (itag, длина, громкость) сохраняется в таблицу `format`: по нему выравнивается громкость. Кэш прослушанного помнит свой файл сам (`SongCache`).
 
 Рядом:
 
@@ -99,7 +99,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 - `PlayerConfigStore` — таблица плееров. Источники: файл в assets, затем GitLab автора → jsDelivr (ветка `player-configs`) → `MetrolistGroup/faraday`. Обновляется раз в 6 часов.
 - `utils/potoken` — PO token через WebView.
 - `RadioPicks`, `RadioSession`, `SkipLog` — чем продолжать очередь.
-- `OneFilePerSong` — в `playerCache` у песни куски только одного файла YouTube.
+- `SongCache` — весь доступ к кэшу прослушанного (`@PlayerCache`): целая ли песня, её длина, чтение, запись, удаление. Длину знает сам кэш, `format` ему не нужен. У песни в кэше куски только одного файла YouTube.
 - `BufferAhead` — загрузка следующей песни заранее; `DownloadUtil`, `ExoDownloadService` — загрузки.
 
 ### Кэши

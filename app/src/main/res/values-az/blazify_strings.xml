@@ -630,8 +630,6 @@
     <string name="edit_tags_artist">Sənətçi</string>
     <string name="edit_tags_album">Albom</string>
     <string name="edit_tags_save">Saxla</string>
-    <string name="edit_tags_reset">Faylın teqlərindən istifadə et</string>
-    <string name="edit_tags_note">Yalnız Blazify-da göstərilir. Faylın özünə toxunulmur, ona görə digər tətbiqlər hələ də onun orijinal teqlərini görür.</string>
     <string name="local_music_permission">Blazify-a audio faylları oxumaq üçün icazə lazımdır</string>
     <string name="blaze_greeting_default_name">Musiqisevər</string>
     <string name="star_prompt_yes">Ulduz ver</string>

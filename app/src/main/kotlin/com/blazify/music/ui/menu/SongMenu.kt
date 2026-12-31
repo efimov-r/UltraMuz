@@ -70,7 +70,6 @@ import com.blazify.music.LocalSyncUtils
 import com.blazify.music.R
 import com.blazify.music.constants.ListItemHeight
 import com.blazify.music.constants.HiddenSongIdsKey
-import com.blazify.music.constants.LocalMusicFoldersKey
 import com.blazify.music.utils.rememberPreference
 import com.blazify.music.constants.ListThumbnailSize
 import com.blazify.music.db.entities.Event
@@ -96,10 +95,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import androidx.compose.runtime.LaunchedEffect
 import com.blazify.music.ui.component.EditLocalTagsDialog
-import com.blazify.music.db.entities.LocalTagOverride
-import com.blazify.music.utils.LocalMusic
 
 @Composable
 fun SongMenu(
@@ -166,47 +162,14 @@ fun SongMenu(
 
     // A local file's tags are read back off the file on every rescan, so the
     // editor below would write a correction that quietly disappeared. Local
-    // songs get the one that records the correction separately, and can also
-    // set an album and undo itself.
+    // songs get the one that changes the file itself, and can also set an
+    // album and the file's name.
     if (showEditDialog && song.song.isLocal) {
-        val localMusic = remember { LocalMusic(context, database) }
-        // Rescans here honour the folders picked in Storage settings, like the scan there does.
-        val (localMusicFolders) = rememberPreference(LocalMusicFoldersKey, emptySet())
-        var override by remember(song.id) { mutableStateOf<LocalTagOverride?>(null) }
-        var loaded by remember(song.id) { mutableStateOf(false) }
-
-        LaunchedEffect(song.id) {
-            override = withContext(Dispatchers.IO) { localMusic.tagOverride(song.id) }
-            loaded = true
-        }
-
-        if (loaded) {
-            EditLocalTagsDialog(
-                initialTitle = song.song.title,
-                initialArtist = song.artists.firstOrNull()?.name.orEmpty(),
-                initialAlbum = song.song.albumName.orEmpty(),
-                hasOverride = override != null,
-                onDismiss = { showEditDialog = false },
-                onSave = { newTitle, newArtist, newAlbum ->
-                    coroutineScope.launch {
-                        localMusic.saveTagOverride(
-                            songId = song.id,
-                            title = newTitle,
-                            artistName = newArtist,
-                            albumName = newAlbum,
-                        )
-                        onDismiss()
-                    }
-                },
-                onReset = {
-                    coroutineScope.launch {
-                        localMusic.clearTagOverride(song.id)
-                        localMusic.scan(localMusicFolders)
-                        onDismiss()
-                    }
-                },
-            )
-        }
+        EditLocalTagsDialog(
+            song = song,
+            onDismiss = { showEditDialog = false },
+            onSaved = onDismiss,
+        )
     } else if (showEditDialog) {
         TextFieldDialog(
             icon = {

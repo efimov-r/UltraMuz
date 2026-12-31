@@ -38,4 +38,10 @@
     <string name="sample_mood_focus">Focus</string>
     <string name="sample_mood_workout">Workout</string>
     <string name="sample_mood_party">Party</string>
+    <!-- Editing a file on the phone: its tags and its name are changed in the file itself. -->
+    <string name="edit_file_name">File name</string>
+    <string name="edit_file_name_fill">Use “Artist - Title”</string>
+    <string name="edit_file_note">The file itself is changed, so other apps see it too. Android asks you to allow it.</string>
+    <string name="edit_file_no_tags">Files of this kind hold no tags, only the name can be changed</string>
+    <string name="edit_file_failed">Could not change the file. Try saving again</string>
 </resources>

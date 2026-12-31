@@ -635,8 +635,6 @@
     <string name="edit_tags_artist">ศิลปิน</string>
     <string name="edit_tags_album">อัลบั้ม</string>
     <string name="edit_tags_save">บันทึก</string>
-    <string name="edit_tags_reset">ใช้แท็กจากไฟล์</string>
-    <string name="edit_tags_note">แสดงเฉพาะใน Blazify เท่านั้น ตัวไฟล์จะไม่ถูกแก้ไข แอปอื่นจึงยังเห็นแท็กเดิมของไฟล์</string>
     <string name="local_music_permission">Blazify ต้องได้รับสิทธิ์ในการอ่านไฟล์เสียง</string>
     <string name="blaze_greeting_default_name">คนรักเสียงเพลง</string>
     <string name="star_prompt_yes">ติดดาวเลย</string>

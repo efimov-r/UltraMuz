@@ -624,8 +624,6 @@
     <string name="edit_tags_artist">Извођач</string>
     <string name="edit_tags_album">Албум</string>
     <string name="edit_tags_save">Сачувај</string>
-    <string name="edit_tags_reset">Користи ознаке из датотеке</string>
-    <string name="edit_tags_note">Приказује се само у Blazify-у. Сама датотека остаје нетакнута, па друге апликације и даље виде њене оригиналне ознаке.</string>
     <string name="local_music_permission">Blazify-у је потребна дозвола за читање аудио датотека</string>
     <string name="blaze_greeting_default_name">Љубитељу музике</string>
     <string name="star_prompt_yes">Дај звездицу</string>

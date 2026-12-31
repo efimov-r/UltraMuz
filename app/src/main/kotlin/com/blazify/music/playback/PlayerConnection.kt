@@ -22,18 +22,22 @@ import com.blazify.music.extensions.currentMetadata
 import com.blazify.music.extensions.getCurrentQueueIndex
 import com.blazify.music.extensions.getQueueWindows
 import com.blazify.music.extensions.metadata
+import com.blazify.music.extensions.toMediaItem
 import com.blazify.music.extensions.togglePlayPause
 import com.blazify.music.playback.MusicService.MusicBinder
 import com.blazify.music.playback.queues.Queue
 import com.blazify.music.utils.reportException
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import timber.log.Timber
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -337,6 +341,43 @@ class PlayerConnection(
             Timber.tag(TAG).e(e, "Error in seekToPrevious")
         }
     }
+
+    /**
+     * Runs [change] on the file of a song on the phone while the player is not reading it. New tags
+     * move the sound inside the file, so a player reading on from where it was would play noise or
+     * stop with an error. The player opens the current song and the next one; it lets go of them for
+     * the moment the change takes and goes on from the same place.
+     *
+     * The queue is given the song's new name afterwards: it keeps its own copy of it.
+     */
+    suspend fun <T> withFileReleased(
+        mediaId: String,
+        change: suspend () -> T,
+    ): T =
+        withContext(NonCancellable + Dispatchers.Main) {
+            val player = getPlayerOrNull() ?: return@withContext change()
+            val opened =
+                listOf(player.currentMediaItemIndex, player.nextMediaItemIndex)
+                    .filter { it in 0 until player.mediaItemCount }
+                    .any { player.getMediaItemAt(it).mediaId == mediaId }
+            val release =
+                opened && (player.playbackState == Player.STATE_BUFFERING || player.playbackState == Player.STATE_READY)
+            if (release) player.stop()
+            try {
+                change()
+            } finally {
+                val song = withContext(Dispatchers.IO) { database.getSongByIdBlocking(mediaId) }
+                if (song != null) {
+                    for (index in 0 until player.mediaItemCount) {
+                        if (player.getMediaItemAt(index).mediaId == mediaId) {
+                            player.replaceMediaItem(index, song.toMediaItem())
+                        }
+                    }
+                    mediaMetadata.value = player.currentMetadata
+                }
+                if (release) player.prepare()
+            }
+        }
 
     override fun onPlaybackStateChanged(state: Int) {
         playbackState.value = state

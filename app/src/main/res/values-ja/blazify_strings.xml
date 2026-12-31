@@ -590,8 +590,6 @@
     <string name="edit_tags_artist">アーティスト</string>
     <string name="edit_tags_album">アルバム</string>
     <string name="edit_tags_save">保存</string>
-    <string name="edit_tags_reset">ファイルのタグを使う</string>
-    <string name="edit_tags_note">Blazify の中だけの表示です。ファイル自体は変更されないので、ほかのアプリでは元のタグのままです。</string>
     <string name="local_music_permission">Blazify には音声ファイルを読み込む権限が必要です</string>
     <string name="blaze_greeting_default_name">音楽ファン</string>
     <string name="star_prompt_yes">スターを付ける</string>

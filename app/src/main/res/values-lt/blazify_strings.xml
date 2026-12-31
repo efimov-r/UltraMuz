@@ -638,8 +638,6 @@
     <string name="edit_tags_artist">Atlikėjas</string>
     <string name="edit_tags_album">Albumas</string>
     <string name="edit_tags_save">Išsaugoti</string>
-    <string name="edit_tags_reset">Naudoti failo žymes</string>
-    <string name="edit_tags_note">Rodoma tik Blazify. Pats failas nekeičiamas, todėl kitos programėlės mato pradines jo žymes.</string>
     <string name="local_music_permission">Blazify reikia leidimo skaityti garso failus</string>
     <string name="blaze_greeting_default_name">Muzikos mylėtojau</string>
     <string name="star_prompt_yes">Pažymėti žvaigždute</string>

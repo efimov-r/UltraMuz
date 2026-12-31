@@ -23,7 +23,6 @@ import com.blazify.music.db.entities.LyricsEntity
 import com.blazify.music.db.entities.PlaylistEntity
 import com.blazify.music.db.entities.PlaylistSongMap
 import com.blazify.music.db.entities.PlaylistSongMapPreview
-import com.blazify.music.db.entities.LocalTagOverride
 import com.blazify.music.db.entities.RecognitionHistory
 import com.blazify.music.db.entities.RelatedSongMap
 import com.blazify.music.db.entities.SearchHistory
@@ -112,7 +111,6 @@ class MusicDatabase(
         RelatedSongMap::class,
         RecognitionHistory::class,
         SpeedDialItem::class,
-        LocalTagOverride::class,
     ],
     views = [
         SortedSongArtistMap::class,

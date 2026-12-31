@@ -121,7 +121,7 @@ git merge upstream/main
 
 Код для старых установок и «новый дизайн плеера» удалены тогда же:
 
-- **`MusicDatabase.kt`, `app/schemas`:** миграции 1→40 и схемы 1–39 не возвращать. Новые миграции автора, с 40 и дальше, брать с их номерами, но `40.json` оставить нашим: в нём нет трёх таблиц, и по нему Room строит следующий шаг. Файл схемы автора не брать, нашу Room создаст при сборке. `OLDEST_VERSION` остаётся 40. Слить без конфликта, но без нужной миграции — значит стереть библиотеку ([gotchas.md](gotchas.md)), поэтому после слияния сверить `version` и список `autoMigrations`.
+- **`MusicDatabase.kt`, `app/schemas`:** миграции 1→40 и схемы 1–39 не возвращать. Новые миграции автора, с 40 и дальше, брать с их номерами, но `40.json` оставить нашим: в нём нет четырёх таблиц, и по нему Room строит следующий шаг. Файл схемы автора не брать, нашу Room создаст при сборке. `OLDEST_VERSION` остаётся 40. Слить без конфликта, но без нужной миграции — значит стереть библиотеку ([gotchas.md](gotchas.md)), поэтому после слияния сверить `version` и список `autoMigrations`.
 - **`Player.kt`, `Queue.kt`:** ветку `if (useNewPlayerDesign)` оставить удалённой, правки автора переносить только в оставшуюся раскладку. Её код сдвинут на один отступ влево, поэтому git видит конфликт и там, где его нет: помогает `git merge -Xignore-space-change upstream/main`.
 - Новая одноразовая чистка старых данных у автора нужна, только если исправляет то, что могло появиться и у нас.
 
@@ -406,5 +406,11 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - `PlayCountEntity.kt`, `PodcastEntity.kt` и `SetVideoIdEntity.kt` оставить удалёнными, в список `entities` в `MusicDatabase.kt` не возвращать.
 - В `DatabaseDao.kt` не возвращать `getPlayCountsForSong()`, `addToPlayCountRow()`, `insertPlayCountRow()`, `deletePlayCountsForSong()`, `getLifetimePlayCount()`, `getPlayCountByMonth()` и `incrementPlayCount()`, в `transferSongStats()` — перенос строк `playCount`, в `DailyDiscoverCard()` (`HomeScreen.kt`) — число прослушиваний, строку `plays`. Если автор начал считать прослушивания (вызвал `incrementPlayCount()`), решить с пользователем, нужно ли это.
 - После слияния искать `playCount` и `set_video_id` по `app/src` без учёта регистра: остаться ничего не должно, кроме `getDisplayCountry` в `ContentSettings.kt`, он совпадает случайно.
+
+Таблица `local_tag_override` удалена 2026-12-31, теги пишутся в сам файл ([decisions.md](decisions.md)):
+
+- `LocalTagOverride.kt` оставить удалённым, в список `entities` в `MusicDatabase.kt` не возвращать. В `DatabaseDao.kt` не возвращать `applyLocalTagOverride()` и четыре запроса к этой таблице, в `LocalMusic.kt` — `applyOverrides()`, `saveTagOverride()`, `clearTagOverride()` и `tagOverride()`, строки `edit_tags_note` и `edit_tags_reset`.
+- `EditLocalTagsDialog.kt` свой целиком. В `LocalMusic.kt` наши `changeFile()`, `store()`, `titleFromFileName()` и `withoutSiteNames()` вместо `tidy()`: правки автора в `tidy()` и в `scan()` переносить туда вручную.
+- После слияния искать `TagOverride` и `tag_override` по `app/src`: остаться ничего не должно.
 
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

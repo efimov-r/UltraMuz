@@ -11,12 +11,14 @@ import android.content.ContentUris
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.media.MediaScannerConnection
 import android.net.Uri
 import android.os.Build
 import android.provider.MediaStore
 import android.provider.Settings
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
+import androidx.core.net.toUri
 import com.blazify.innertube.YouTube
 import com.blazify.innertube.models.SongItem
 import com.blazify.music.constants.LocalMusicArtworkOnlineKey
@@ -25,17 +27,22 @@ import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.AlbumEntity
 import com.blazify.music.db.entities.ArtistEntity
 import com.blazify.music.db.entities.SongAlbumMap
-import com.blazify.music.db.entities.LocalTagOverride
 import com.blazify.music.db.entities.SongArtistMap
 import com.blazify.music.db.entities.SongEntity
 import dagger.hilt.android.qualifiers.ApplicationContext
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
 import timber.log.Timber
 import java.io.File
 import java.time.Instant
 import java.time.LocalDateTime
 import java.time.ZoneId
+import kotlin.coroutines.resume
 import kotlin.math.abs
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -111,7 +118,53 @@ constructor(
                 "mp3juices", "musicpleer", "mp3\\.pm", "mp3pm", "y2mate", "ytmp3", "tubidy",
             ).joinToString("|")
 
+        /**
+         * Kinds of file whose tags Android does not read, though it plays them: it calls such a
+         * file by its name and the folder it is in, whatever is written inside.
+         */
+        private val TAGS_ANDROID_MISSES = setOf("wav", "aac", "amr")
+
+        /** Long enough for Android to read one file again, which takes it a few hundredths of a second. */
+        private const val RESCAN_TIMEOUT_MS = 3000L
+
         fun isLocal(id: String) = id.startsWith(SONG_PREFIX)
+
+        /**
+         * Files downloaded from the web arrive named like
+         * `Sweety_Tera_Drama(128k).mp3`, and MediaStore takes that as the title.
+         * Lyrics and artwork are both matched on the title, so the underscores
+         * alone are enough to make every lookup miss.
+         */
+        internal fun titleFromFileName(raw: String): String {
+            var t = raw.replace(Regex("(\\.(mp3|m4a|aac|flac|ogg|opus|wav|wma|vm))+$", RegexOption.IGNORE_CASE), "")
+            t = t.replace('_', ' ')
+            // Whole words only: a bare "k" anywhere in the brackets used to be enough, and took
+            // "(Kygo Remix)" and "(Live in New York)" off the title with it.
+            t = t.replace(Regex("\\s*[(\\[][^)\\]]*\\b(?:\\d+\\s?k(?:bps)?|kbps|\\d+\\s?bit|hq|hd|official|audio|video|lyrics?)\\b[^)\\]]*[)\\]]", RegexOption.IGNORE_CASE), " ")
+            t = t.replace(Regex("\\s*\\b\\d{2,3}\\s?kbps\\b", RegexOption.IGNORE_CASE), " ")
+            return withoutSiteNames(t).ifBlank { raw }
+        }
+
+        /**
+         * Songs downloaded from the usual sites arrive stamped with the site's
+         * name — "Fake A Smile - PagalNew", "Perfect (mp3.pm)". It is not part
+         * of the song, it looks wrong in the list, and it is also what stops
+         * the cover lookup from recognising the track. This is all that goes from
+         * a title written in the file: the rest of it was put there on purpose.
+         */
+        internal fun withoutSiteNames(raw: String): String {
+            var t = raw.replace(
+                Regex("\\s*[(\\[][^)\\]]*(?:$DOWNLOAD_SITES|\\.(?:com|net|in|pm|info|me|co|org|cc|to|ws))[^)\\]]*[)\\]]", RegexOption.IGNORE_CASE),
+                " ",
+            )
+            t = t.replace(
+                Regex("\\s*[-\u2013\u2014|~]+\\s*(?:www\\.)?(?:$DOWNLOAD_SITES)[a-z0-9.\\-]*\\s*$", RegexOption.IGNORE_CASE),
+                "",
+            )
+            t = t.replace(Regex("\\b(?:www\\.)?[a-z0-9-]{2,}\\.(?:com|net|in|pm|info|me|co|org|cc|to|ws)\\b", RegexOption.IGNORE_CASE), " ")
+            t = t.replace(Regex("\\s{2,}"), " ").trim(' ', '-', '\u2013', '\u2014', '_')
+            return t.ifBlank { raw }
+        }
 
         /** The one permission that matters, which Android 13 split out by media type. */
         val permission: String
@@ -146,6 +199,56 @@ constructor(
     }
 
     /**
+     * Changes a song's file itself, name and tags, and shows the result straight away, rather than
+     * making someone rescan to see the name they just typed. Other apps see it as well.
+     *
+     * Android has to have allowed it first, see [LocalFileTags.permissionToWrite]. Goes on to the
+     * end even when the menu it was started from is closed: half a file is no use to anybody.
+     */
+    suspend fun changeFile(
+        songId: String,
+        changes: FileChanges,
+    ): FileChangeResult =
+        withContext(NonCancellable + Dispatchers.IO) {
+            val before = database.getSongByIdBlocking(songId) ?: return@withContext FileChangeResult.FAILED
+            val uri = before.song.localPath?.toUri() ?: return@withContext FileChangeResult.FAILED
+            val result = LocalFileTags.write(context, uri, changes)
+            awaitRescan(uri)
+
+            // Not there any more: whatever was written, this song has not been changed.
+            val track = read(onlyId = ContentUris.parseId(uri)).firstOrNull() ?: return@withContext FileChangeResult.FAILED
+            // Android files a song with no album under the folder it sits in. The scan decides which
+            // folders pass for an album by all the songs in them, so what it said about this one
+            // stands, unless the album has just been taken out by hand.
+            val tags = LocalFileTags.read(context, uri)
+            val folderAlbum =
+                tags != null && tags.album == null && (changes.album != null || before.song.albumId == null)
+            store(if (folderAlbum) track.withoutAlbum() else track)
+            runCatching { database.deleteEmptyLocalAlbums() }
+            // What has just been taken out by hand is not put straight back.
+            if (changes.artist?.isBlank() != true && changes.album?.isBlank() != true) {
+                CoroutineScope(Dispatchers.IO).launch { runCatching { refreshDetails(songId) } }
+            }
+            result
+        }
+
+    /** Waits until Android has read a changed file again, so that what it says is the new state. */
+    private suspend fun awaitRescan(uri: Uri) {
+        val path =
+            context.contentResolver
+                .query(uri, arrayOf(MediaStore.Audio.Media.DATA), null, null, null)
+                ?.use { if (it.moveToFirst()) it.getString(0) else null }
+                ?: return
+        withTimeoutOrNull(RESCAN_TIMEOUT_MS) {
+            suspendCancellableCoroutine { waiting ->
+                MediaScannerConnection.scanFile(context, arrayOf(path), null) { _, _ ->
+                    if (waiting.isActive) waiting.resume(Unit)
+                }
+            }
+        }
+    }
+
+    /**
      * Re-reads the device and brings the database in line with it.
      *
      * [folders] limits the scan to files under those directories. An empty set
@@ -154,78 +257,6 @@ constructor(
      *
      * Returns how many tracks are now on file, or null if permission is missing.
      */
-    /**
-     * Reapply the corrections people made to files that describe themselves
-     * badly, over the top of what the scan just read back off those files.
-     */
-    private fun applyOverrides() {
-        val present = database.localSongIds().toSet()
-        database.localTagOverrides().forEach { override ->
-            // A file that a length or size limit has just taken out of the
-            // library, or that has left the phone, has nothing to apply to.
-            // The correction is kept rather than deleted, so it is still there
-            // if the file comes back.
-            if (override.songId !in present) return@forEach
-            runCatching {
-                database.applyLocalTagOverride(
-                    id = override.songId,
-                    title = override.title?.takeIf { it.isNotBlank() },
-                    albumName = override.albumName?.takeIf { it.isNotBlank() },
-                )
-
-                override.artistName?.takeIf { it.isNotBlank() }?.let { name ->
-                    val artist =
-                        ArtistEntity(
-                            id = ARTIST_PREFIX + "name-" + name.lowercase().hashCode(),
-                            name = name,
-                            isLocal = true,
-                        )
-                    database.insert(artist)
-                    database.clearSongArtists(override.songId)
-                    database.insert(
-                        SongArtistMap(songId = override.songId, artistId = artist.id, position = 0),
-                    )
-                }
-            }.onFailure {
-                Timber.tag("LocalMusic").w(it, "could not reapply tags for ${override.songId}")
-            }
-        }
-    }
-
-    /**
-     * Record a correction and show it straight away, rather than making
-     * someone rescan to see the name they just typed.
-     */
-    suspend fun saveTagOverride(
-        songId: String,
-        title: String?,
-        artistName: String?,
-        albumName: String?,
-    ) = withContext(Dispatchers.IO) {
-        val nothingLeft = listOf(title, artistName, albumName).all { it.isNullOrBlank() }
-        if (nothingLeft) {
-            database.deleteLocalTagOverride(songId)
-        } else {
-            database.upsertLocalTagOverride(
-                LocalTagOverride(
-                    songId = songId,
-                    title = title?.takeIf { it.isNotBlank() },
-                    artistName = artistName?.takeIf { it.isNotBlank() },
-                    albumName = albumName?.takeIf { it.isNotBlank() },
-                ),
-            )
-        }
-        applyOverrides()
-        runCatching { refreshDetails(songId) }
-    }
-
-    /** Forget a correction. The next scan restores whatever the file itself says. */
-    suspend fun clearTagOverride(songId: String) = withContext(Dispatchers.IO) {
-        database.deleteLocalTagOverride(songId)
-    }
-
-    fun tagOverride(songId: String): LocalTagOverride? = database.localTagOverride(songId)
-
     suspend fun scan(folders: Set<String> = emptySet()): Int? =
         withContext(Dispatchers.IO) {
             if (!hasPermission(context)) return@withContext null
@@ -251,34 +282,9 @@ constructor(
             // which hands the work to a background executor and returns before
             // any of it has happened. The artwork pass below reads these rows
             // back, so it has to be able to see them.
-            found.forEach { track ->
-                database.insert(track.song)
-                // A rescan should pick up a retagged file, and insert alone
-                // ignores conflicts, so the row is refreshed explicitly.
-                database.updateLocalSong(
-                    id = track.song.id,
-                    title = track.song.title,
-                    duration = track.song.duration,
-                    thumbnailUrl = track.song.thumbnailUrl,
-                    albumName = track.song.albumName,
-                    localPath = track.song.localPath,
-                )
-                track.artist?.let {
-                    database.insert(it)
-                    database.insert(SongArtistMap(songId = track.song.id, artistId = it.id, position = 0))
-                }
-                track.album?.let {
-                    database.insert(it)
-                    database.insert(SongAlbumMap(songId = track.song.id, albumId = it.id, index = 0))
-                } ?: database.clearLocalSongAlbum(track.song.id)
-            }
+            found.forEach(::store)
             // Folder "albums" left with no songs (see NOT_ALBUMS) go from the library too.
             runCatching { database.deleteEmptyLocalAlbums() }
-
-            // The loop above rewrote every row from what the file says, which
-            // is the whole point of a rescan and also how a correction someone
-            // made by hand would quietly disappear. Put those back.
-            applyOverrides()
 
             Timber.tag("LocalMusic").i("scan found ${found.size} tracks")
 
@@ -292,6 +298,33 @@ constructor(
 
             found.size
         }
+
+    /** Writes what the file says over what was known of the song. */
+    private fun store(track: Track) {
+        database.insert(track.song)
+        // A rescan should pick up a retagged file, and insert alone
+        // ignores conflicts, so the row is refreshed explicitly.
+        database.updateLocalSong(
+            id = track.song.id,
+            title = track.song.title,
+            duration = track.song.duration,
+            thumbnailUrl = track.song.thumbnailUrl,
+            albumId = track.song.albumId,
+            albumName = track.song.albumName,
+            localPath = track.song.localPath,
+        )
+        // The artist and the album a retagged file named before go, or it would be by both.
+        track.artist?.let {
+            database.insert(it)
+            database.insert(SongArtistMap(songId = track.song.id, artistId = it.id, position = 0))
+            database.deleteOtherSongArtists(track.song.id, it.id)
+        } ?: database.clearSongArtists(track.song.id)
+        track.album?.let {
+            database.insert(it)
+            database.insert(SongAlbumMap(songId = track.song.id, albumId = it.id, index = 0))
+            database.deleteOtherLocalSongAlbums(track.song.id, it.id)
+        } ?: database.clearLocalSongAlbum(track.song.id)
+    }
 
     /**
      * Fills in artwork the file did not carry.
@@ -364,12 +397,10 @@ constructor(
      * than the file being bare. The search that already found the cover knows
      * the answer, so it is taken from there.
      *
-     * Never over anything already known, and never over a name somebody typed
-     * in themselves: a guess is only better than nothing.
+     * Never over anything already known: a guess is only better than nothing.
      */
     private fun attachArtistIfMissing(song: Song, match: SongItem) {
         if (song.artists.isNotEmpty()) return
-        if (database.localTagOverride(song.id)?.artistName?.isNotBlank() == true) return
         val name = match.artists.firstOrNull()?.name?.takeIf { it.isNotBlank() } ?: return
         runCatching {
             val artist =
@@ -386,13 +417,11 @@ constructor(
     /**
      * Give a song the record it came from when the file never said.
      *
-     * Same rules as the artist above: only where the file is silent, never
-     * over a name somebody typed in themselves, and only from the match that
-     * already agreed on the title and the length.
+     * Same rules as the artist above: only where the file is silent, and only
+     * from the match that already agreed on the title and the length.
      */
     private fun attachAlbumIfMissing(song: Song, match: SongItem): Boolean {
         if (!song.song.albumName.isNullOrBlank()) return false
-        if (database.localTagOverride(song.id)?.albumName?.isNotBlank() == true) return false
         val name = match.album?.name?.takeIf { it.isNotBlank() } ?: return false
         return runCatching { database.updateLocalAlbumName(song.id, name); true }
             .onFailure { Timber.tag("LocalMusic").w(it, "could not attach album for ${song.id}") }
@@ -476,12 +505,16 @@ constructor(
         val song: SongEntity,
         val artist: ArtistEntity?,
         val album: AlbumEntity?,
-    )
+    ) {
+        fun withoutAlbum() = copy(song = song.copy(albumId = null, albumName = null), album = null)
+    }
 
+    /** Every song on the phone the limits let through, or only the file [onlyId]. */
     private fun read(
-        folders: Set<String>,
-        minDurationSeconds: Int,
-        minSizeKb: Int,
+        folders: Set<String> = emptySet(),
+        minDurationSeconds: Int = 0,
+        minSizeKb: Int = 0,
+        onlyId: Long? = null,
     ): List<Track> {
         val projection =
             arrayOf(
@@ -515,7 +548,7 @@ constructor(
                 // a fixed set of decoders and a file it cannot open is worse
                 // than a file it never listed. A library that appears in full
                 // and plays nothing reads as a broken app.
-                "${MediaStore.Audio.Media.IS_MUSIC} != 0",
+                "${MediaStore.Audio.Media.IS_MUSIC} != 0" + onlyId?.let { " AND ${MediaStore.Audio.Media._ID} = $it" }.orEmpty(),
                 null,
                 "${MediaStore.Audio.Media.TITLE} COLLATE NOCASE ASC",
             )?.use { cursor ->
@@ -581,14 +614,17 @@ constructor(
                         embeddedArt(uri, SONG_PREFIX + mediaId)
                             ?: albumArtIfReadable(albumId)
 
+                    val fileName = path?.let { File(it).nameWithoutExtension }
+                    val androidMisses = path?.substringAfterLast('.', "")?.lowercase() in TAGS_ANDROID_MISSES
+                    val ownTags = if (androidMisses) LocalFileTags.read(context, uri) else null
+
                     // A file with no title tag still has a name, and a name is
                     // more use than "<unknown>".
+                    val androidTitle = cursor.getString(titleCol)?.takeIf { it.isNotBlank() }
+                    val taggedTitle = if (androidMisses) ownTags?.title else androidTitle?.takeIf { it != fileName }
                     val title =
-                        (
-                            cursor.getString(titleCol)?.takeIf { it.isNotBlank() }
-                                ?: path?.let { File(it).nameWithoutExtension }
-                                ?: continue
-                        ).let(::tidy)
+                        taggedTitle?.let(::withoutSiteNames)
+                            ?: titleFromFileName(fileName ?: androidTitle ?: continue)
 
                     // A file with no artist tag usually still says who it is,
                     // in the one place people have always written it: the file
@@ -596,13 +632,25 @@ constructor(
                     // a title and a blank line under it, which reads as the app
                     // having failed rather than the file being untagged.
                     val taggedArtist =
-                        cursor.getString(artistCol)?.takeIf { it.isNotBlank() && it != "<unknown>" }
+                        if (androidMisses) {
+                            ownTags?.artist
+                        } else {
+                            cursor.getString(artistCol)?.takeIf { it.isNotBlank() && it != "<unknown>" }
+                        }
                     val artistName = taggedArtist ?: artistFromFileName(path)
-                    val albumName = cursor.getString(albumCol)?.takeIf { it.isNotBlank() && it != "<unknown>" }
+                    val albumName =
+                        if (androidMisses) {
+                            ownTags?.album
+                        } else {
+                            cursor.getString(albumCol)?.takeIf { it.isNotBlank() && it != "<unknown>" }
+                        }
+                    // Android's album id is the folder's when it has not read the tags, so an album
+                    // read here goes by its name, as an artist read off the file name does below.
+                    val albumKey =
+                        ALBUM_PREFIX + if (androidMisses) "name-" + albumName?.lowercase().hashCode() else albumId.toString()
                     val folder = path?.let { File(it).parentFile?.name }
-                    if (albumName != null && folder != null && albumName.equals(folder, ignoreCase = true)) {
-                        folderNamed += ALBUM_PREFIX + albumId
-                    }
+                    val likeFolder = !androidMisses && albumName != null && folder != null && albumName.equals(folder, ignoreCase = true)
+                    if (likeFolder) folderNamed += albumKey
 
                     tracks +=
                         Track(
@@ -612,7 +660,7 @@ constructor(
                                     title = title,
                                     duration = (cursor.getLong(durationCol) / 1000).toInt(),
                                     thumbnailUrl = artwork,
-                                    albumId = albumName?.let { ALBUM_PREFIX + albumId },
+                                    albumId = albumName?.let { albumKey },
                                     albumName = albumName,
                                     year = cursor.getInt(yearCol).takeIf { it > 0 },
                                     dateModified = cursor.getLong(modifiedCol).asDateTime(),
@@ -631,7 +679,7 @@ constructor(
                                         // happened to be given, which is one
                                         // shared id for all of them.
                                         id =
-                                            if (taggedArtist != null) {
+                                            if (taggedArtist != null && !androidMisses) {
                                                 ARTIST_PREFIX + cursor.getLong(artistIdCol)
                                             } else {
                                                 ARTIST_PREFIX + "name-" + it.lowercase().hashCode()
@@ -643,7 +691,7 @@ constructor(
                             album =
                                 albumName?.let {
                                     AlbumEntity(
-                                        id = ALBUM_PREFIX + albumId,
+                                        id = albumKey,
                                         title = it,
                                         year = cursor.getInt(yearCol).takeIf { y -> y > 0 },
                                         thumbnailUrl = artwork,
@@ -664,11 +712,7 @@ constructor(
                 val title = group.firstOrNull()?.album?.title ?: return@filterTo false
                 isFolderAlbum(id, title) || group.mapNotNull { it.artist?.id }.distinct().size >= 3
             }
-        if (notAlbums.isNotEmpty()) {
-            tracks.replaceAll { t ->
-                if (t.album?.id in notAlbums) t.copy(song = t.song.copy(albumId = null, albumName = null), album = null) else t
-            }
-        }
+        if (notAlbums.isNotEmpty()) tracks.replaceAll { if (it.album?.id in notAlbums) it.withoutAlbum() else it }
 
         if (skipped > 0) {
             Timber.tag("LocalMusic").i("skipped $skipped files the player has no decoder for")
@@ -676,12 +720,6 @@ constructor(
         return tracks
     }
 
-    /**
-     * Files downloaded from the web arrive named like
-     * `Sweety_Tera_Drama(128k).mp3`, and MediaStore takes that as the title.
-     * Lyrics and artwork are both matched on the title, so the underscores
-     * alone are enough to make every lookup miss.
-     */
     /**
      * The artist a file name is claiming, or nothing.
      *
@@ -692,7 +730,7 @@ constructor(
     private fun artistFromFileName(path: String?): String? {
         val name = path?.let { File(it).nameWithoutExtension } ?: return null
         val at = name.indexOf(" - ").takeIf { it > 0 } ?: return null
-        val candidate = tidy(name.take(at))
+        val candidate = titleFromFileName(name.take(at))
         // "01 - Song" is a track number, not a person.
         if (candidate.isBlank() || candidate.all { it.isDigit() }) return null
         // Neither is the download site that put its name in front of the song.
@@ -722,28 +760,6 @@ constructor(
         if (refused.any { mime.contains(it) }) return false
         val extension = path?.substringAfterLast('.', "")?.lowercase().orEmpty()
         return extension !in setOf("wma", "ape", "dsf", "dff", "dsd", "ra", "rm", "tta", "mpc")
-    }
-
-    private fun tidy(raw: String): String {
-        var t = raw.replace(Regex("(\\.(mp3|m4a|aac|flac|ogg|opus|wav|wma|vm))+$", RegexOption.IGNORE_CASE), "")
-        t = t.replace('_', ' ')
-        t = t.replace(Regex("\\s*[(\\[][^)\\]]*(?:kbps|k|bit|hq|hd|official|audio|video|lyrics?)[^)\\]]*[)\\]]", RegexOption.IGNORE_CASE), " ")
-        t = t.replace(Regex("\\s*\\b\\d{2,3}\\s?kbps\\b", RegexOption.IGNORE_CASE), " ")
-        // Songs downloaded from the usual sites arrive stamped with the site's
-        // name — "Fake A Smile - PagalNew", "Perfect (mp3.pm)". It is not part
-        // of the song, it looks wrong in the list, and it is also what stops
-        // the cover lookup from recognising the track.
-        t = t.replace(
-            Regex("\\s*[(\\[][^)\\]]*(?:$DOWNLOAD_SITES|\\.(?:com|net|in|pm|info|me|co|org|cc|to|ws))[^)\\]]*[)\\]]", RegexOption.IGNORE_CASE),
-            " ",
-        )
-        t = t.replace(
-            Regex("\\s*[-\u2013\u2014|~]+\\s*(?:www\\.)?(?:$DOWNLOAD_SITES)[a-z0-9.\\-]*\\s*$", RegexOption.IGNORE_CASE),
-            "",
-        )
-        t = t.replace(Regex("\\b(?:www\\.)?[a-z0-9-]{2,}\\.(?:com|net|in|pm|info|me|co|org|cc|to|ws)\\b", RegexOption.IGNORE_CASE), " ")
-        t = t.replace(Regex("\\s{2,}"), " ").trim(' ', '-', '\u2013', '\u2014', '_')
-        return t.ifBlank { raw }
     }
 
     /**

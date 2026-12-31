@@ -630,8 +630,6 @@
     <string name="edit_tags_artist">Изпълнител</string>
     <string name="edit_tags_album">Албум</string>
     <string name="edit_tags_save">Запази</string>
-    <string name="edit_tags_reset">Използвай таговете на файла</string>
-    <string name="edit_tags_note">Показва се само в Blazify. Самият файл не се променя, така че другите приложения виждат оригиналните му тагове.</string>
     <string name="local_music_permission">Blazify се нуждае от разрешение за четене на аудиофайлове</string>
     <string name="blaze_greeting_default_name">Меломан</string>
     <string name="star_prompt_yes">Дай звезда</string>

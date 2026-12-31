@@ -626,8 +626,6 @@
     <string name="edit_tags_artist">கலைஞர்</string>
     <string name="edit_tags_album">ஆல்பம்</string>
     <string name="edit_tags_save">சேமி</string>
-    <string name="edit_tags_reset">கோப்பின் டேக்குகளைப் பயன்படுத்து</string>
-    <string name="edit_tags_note">Blazify இல் மட்டுமே காட்டப்படும். கோப்பு மாற்றப்படாது, எனவே பிற ஆப்கள் அதன் அசல் டேக்குகளையே பார்க்கும்.</string>
     <string name="local_music_permission">ஆடியோ கோப்புகளைப் படிக்க Blazify க்கு அனுமதி தேவை</string>
     <string name="blaze_greeting_default_name">இசைப் பிரியர்</string>
     <string name="star_prompt_yes">ஸ்டார் கொடு</string>

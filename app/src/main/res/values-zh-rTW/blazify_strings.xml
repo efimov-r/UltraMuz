@@ -590,8 +590,6 @@
     <string name="edit_tags_artist">藝人</string>
     <string name="edit_tags_album">專輯</string>
     <string name="edit_tags_save">儲存</string>
-    <string name="edit_tags_reset">使用檔案標籤</string>
-    <string name="edit_tags_note">只在 Blazify 中顯示。檔案本身不會被修改，其他應用程式仍會看到原本的標籤。</string>
     <string name="local_music_permission">Blazify 需要讀取音訊檔案的權限</string>
     <string name="blaze_greeting_default_name">音樂愛好者</string>
     <string name="star_prompt_yes">去加星號</string>

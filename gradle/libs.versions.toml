@@ -33,6 +33,7 @@ timber = "5.0.1"
 materialKolor = "4.1.1"
 extractor = "v1.0.0"
 protobuf = "4.34.1"
+taglib = "1.0.6"
 
 [libraries]
 guava = { module = "com.google.guava:guava", version.ref = "guava" }
@@ -110,6 +111,8 @@ timber = { module = "com.jakewharton.timber:timber", version.ref = "timber" }
 extractor = { module = "com.github.rajendra7169:BlazifyExtractor", version.ref = "extractor" }
 
 protobuf-javalite = { module = "com.google.protobuf:protobuf-javalite", version.ref = "protobuf" }
+
+taglib = { module = "io.github.kyant0:taglib", version.ref = "taglib" }
 
 [plugins]
 compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "database": {
     "version": 40,
-    "identityHash": "7b312694bfcd0536832d4589f3fe9c6e",
+    "identityHash": "c698986be1627540137f0c9d342071a9",
     "entities": [
       {
         "tableName": "song",
@@ -1228,39 +1228,6 @@
             "id"
           ]
         }
-      },
-      {
-        "tableName": "local_tag_override",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`songId` TEXT NOT NULL, `title` TEXT, `artistName` TEXT, `albumName` TEXT, PRIMARY KEY(`songId`))",
-        "fields": [
-          {
-            "fieldPath": "songId",
-            "columnName": "songId",
-            "affinity": "TEXT",
-            "notNull": true
-          },
-          {
-            "fieldPath": "title",
-            "columnName": "title",
-            "affinity": "TEXT"
-          },
-          {
-            "fieldPath": "artistName",
-            "columnName": "artistName",
-            "affinity": "TEXT"
-          },
-          {
-            "fieldPath": "albumName",
-            "columnName": "albumName",
-            "affinity": "TEXT"
-          }
-        ],
-        "primaryKey": {
-          "autoGenerate": false,
-          "columnNames": [
-            "songId"
-          ]
-        }
       }
     ],
     "views": [
@@ -1279,7 +1246,7 @@
     ],
     "setupQueries": [
       "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
-      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '7b312694bfcd0536832d4589f3fe9c6e')"
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'c698986be1627540137f0c9d342071a9')"
     ]
   }
 }

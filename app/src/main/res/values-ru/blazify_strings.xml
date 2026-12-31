@@ -599,8 +599,6 @@
     <string name="edit_tags_artist">Исполнитель</string>
     <string name="edit_tags_album">Альбом</string>
     <string name="edit_tags_save">Сохранить</string>
-    <string name="edit_tags_reset">Взять теги из файла</string>
-    <string name="edit_tags_note">Меняется только в Blazify. Сам файл не трогается, поэтому другие приложения видят исходные теги.</string>
     <string name="local_music_permission">Blazify нужно разрешение на чтение аудиофайлов</string>
     <string name="blaze_greeting_default_name">Меломан</string>
     <string name="star_prompt_yes">Поставить звезду</string>

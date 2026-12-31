@@ -378,6 +378,9 @@ dependencies {
 
     implementation(libs.apache.lang3)
 
+    // Writes titles, artists and albums into the files on the phone: Android can only read them
+    implementation(libs.taglib)
+
     implementation(libs.hilt)
     implementation(libs.jsoup)
     ksp(libs.hilt.compiler)

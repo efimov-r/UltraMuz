@@ -593,8 +593,6 @@
     <string name="edit_tags_artist">कलाकार</string>
     <string name="edit_tags_album">एल्बम</string>
     <string name="edit_tags_save">सेव करें</string>
-    <string name="edit_tags_reset">फ़ाइल के टैग इस्तेमाल करें</string>
-    <string name="edit_tags_note">यह सिर्फ़ Blazify में दिखेगा। फ़ाइल नहीं बदली जाती, इसलिए दूसरे ऐप्स में उसके असली टैग ही दिखेंगे।</string>
     <string name="local_music_permission">Blazify को ऑडियो फ़ाइलें पढ़ने की अनुमति चाहिए</string>
     <string name="blaze_greeting_default_name">संगीत प्रेमी</string>
     <string name="star_prompt_yes">स्टार दें</string>

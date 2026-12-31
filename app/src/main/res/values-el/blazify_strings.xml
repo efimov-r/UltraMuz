@@ -639,8 +639,6 @@
     <string name="edit_tags_artist">Καλλιτέχνης</string>
     <string name="edit_tags_album">Άλμπουμ</string>
     <string name="edit_tags_save">Αποθήκευση</string>
-    <string name="edit_tags_reset">Χρήση ετικετών αρχείου</string>
-    <string name="edit_tags_note">Εμφανίζεται μόνο στο Blazify. Το ίδιο το αρχείο μένει ανέγγιχτο, οπότε άλλες εφαρμογές βλέπουν ακόμη τις αρχικές του ετικέτες.</string>
     <string name="local_music_permission">Το Blazify χρειάζεται άδεια για ανάγνωση αρχείων ήχου</string>
     <string name="blaze_greeting_default_name">Λάτρη της μουσικής</string>
     <string name="star_prompt_yes">Βάλτε αστέρι</string>

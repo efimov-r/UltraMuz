@@ -639,8 +639,6 @@
     <string name="edit_tags_artist">Előadó</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">Mentés</string>
-    <string name="edit_tags_reset">Fájlcímkék használata</string>
-    <string name="edit_tags_note">Csak a Blazifyban jelenik meg. Maga a fájl változatlan marad, így más alkalmazások továbbra is az eredeti címkéit látják.</string>
     <string name="local_music_permission">A Blazifynak engedély kell a hangfájlok olvasásához</string>
     <string name="blaze_greeting_default_name">Zenerajongó</string>
     <string name="star_prompt_yes">Csillagot adok</string>

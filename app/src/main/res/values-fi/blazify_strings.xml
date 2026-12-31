@@ -624,8 +624,6 @@
     <string name="edit_tags_artist">Artisti</string>
     <string name="edit_tags_album">Albumi</string>
     <string name="edit_tags_save">Tallenna</string>
-    <string name="edit_tags_reset">Käytä tiedoston tageja</string>
-    <string name="edit_tags_note">Näkyy vain Blazifyssä. Itse tiedostoon ei kosketa, joten muut sovellukset näkevät edelleen sen alkuperäiset tagit.</string>
     <string name="local_music_permission">Blazify tarvitsee luvan lukea äänitiedostoja</string>
     <string name="blaze_greeting_default_name">Musiikin ystävä</string>
     <string name="star_prompt_yes">Anna tähti</string>

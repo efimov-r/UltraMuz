@@ -639,8 +639,6 @@
     <string name="edit_tags_artist">আর্টিস্ট</string>
     <string name="edit_tags_album">অ্যালবাম</string>
     <string name="edit_tags_save">সেভ</string>
-    <string name="edit_tags_reset">ফাইলের ট্যাগ ব্যবহার করুন</string>
-    <string name="edit_tags_note">শুধু Blazify-তে দেখানো হয়। ফাইলটি নিজে অপরিবর্তিত থাকে, তাই অন্য অ্যাপগুলো এর আসল ট্যাগই দেখবে।</string>
     <string name="local_music_permission">অডিও ফাইল পড়ার জন্য Blazify-এর অনুমতি দরকার</string>
     <string name="blaze_greeting_default_name">সংগীতপ্রেমী</string>
     <string name="star_prompt_yes">স্টার দিন</string>

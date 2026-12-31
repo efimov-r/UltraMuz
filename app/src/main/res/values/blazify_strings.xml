@@ -764,8 +764,6 @@
     <string name="edit_tags_artist">Artist</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">Save</string>
-    <string name="edit_tags_reset">Use file tags</string>
-    <string name="edit_tags_note">Shown in Blazify only. The file itself is left alone, so other apps still see its original tags.</string>
     <string name="local_music_permission">Blazify needs permission to read audio files</string>
     <string name="blaze_greeting_default_name">Music Lover</string>
     <string name="star_prompt_yes">Star it</string>

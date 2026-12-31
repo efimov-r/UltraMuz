@@ -593,8 +593,6 @@
     <string name="edit_tags_artist">Sanatçı</string>
     <string name="edit_tags_album">Albüm</string>
     <string name="edit_tags_save">Kaydet</string>
-    <string name="edit_tags_reset">Dosya etiketlerini kullan</string>
-    <string name="edit_tags_note">Yalnızca Blazify\'da gösterilir. Dosyanın kendisine dokunulmaz, bu yüzden diğer uygulamalar özgün etiketleri görmeye devam eder.</string>
     <string name="local_music_permission">Blazify\'ın ses dosyalarını okuma iznine ihtiyacı var</string>
     <string name="blaze_greeting_default_name">Müzik Sever</string>
     <string name="star_prompt_yes">Yıldız ver</string>

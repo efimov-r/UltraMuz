@@ -639,8 +639,6 @@
     <string name="edit_tags_artist">Artiest</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">Opslaan</string>
-    <string name="edit_tags_reset">Tags van bestand gebruiken</string>
-    <string name="edit_tags_note">Alleen zichtbaar in Blazify. Het bestand zelf blijft ongewijzigd, dus andere apps zien nog de oorspronkelijke tags.</string>
     <string name="local_music_permission">Blazify heeft toestemming nodig om audiobestanden te lezen</string>
     <string name="blaze_greeting_default_name">Muziekliefhebber</string>
     <string name="star_prompt_yes">Ster geven</string>

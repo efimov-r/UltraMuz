@@ -40,7 +40,6 @@ import com.blazify.music.db.entities.Event
 import com.blazify.music.db.entities.EventWithSong
 import com.blazify.music.db.entities.CoverWithDate
 import com.blazify.music.db.entities.FormatEntity
-import com.blazify.music.db.entities.LocalTagOverride
 import com.blazify.music.db.entities.LyricsEntity
 import com.blazify.music.db.entities.Playlist
 import com.blazify.music.db.entities.PlaylistEntity
@@ -751,30 +750,15 @@ interface DatabaseDao {
             SongSortType.PLAY_TIME -> localSongsByCreateDateAsc()
         }.map { it.reversed(descending) }
 
-    @Query(
-        """
-        UPDATE song
-        SET title = COALESCE(:title, title),
-            albumName = COALESCE(:albumName, albumName)
-        WHERE id = :id AND isLocal = 1
-        """,
-    )
-    fun applyLocalTagOverride(id: String, title: String?, albumName: String?)
-
     @Query("DELETE FROM song_artist_map WHERE songId = :songId")
     fun clearSongArtists(songId: String)
 
-    @Query("SELECT * FROM local_tag_override WHERE songId = :songId")
-    fun localTagOverride(songId: String): LocalTagOverride?
+    /** A retagged file is by the artist it names now, and no longer by the one it named before. */
+    @Query("DELETE FROM song_artist_map WHERE songId = :songId AND artistId != :artistId")
+    fun deleteOtherSongArtists(songId: String, artistId: String)
 
-    @Query("SELECT * FROM local_tag_override")
-    fun localTagOverrides(): List<LocalTagOverride>
-
-    @Insert(onConflict = OnConflictStrategy.REPLACE)
-    fun upsertLocalTagOverride(override: LocalTagOverride)
-
-    @Query("DELETE FROM local_tag_override WHERE songId = :songId")
-    fun deleteLocalTagOverride(songId: String)
+    @Query("DELETE FROM song_album_map WHERE songId = :songId AND albumId LIKE 'local-album:%' AND albumId != :albumId")
+    fun deleteOtherLocalSongAlbums(songId: String, albumId: String)
 
     @Query("DELETE FROM song WHERE id = :id AND isLocal = 1")
     fun deleteLocalSong(id: String)
@@ -801,6 +785,7 @@ interface DatabaseDao {
         SET title = :title,
             duration = :duration,
             thumbnailUrl = :thumbnailUrl,
+            albumId = :albumId,
             albumName = :albumName,
             localPath = :localPath
         WHERE id = :id AND isLocal = 1
@@ -811,6 +796,7 @@ interface DatabaseDao {
         title: String,
         duration: Int,
         thumbnailUrl: String?,
+        albumId: String?,
         albumName: String?,
         localPath: String?,
     )

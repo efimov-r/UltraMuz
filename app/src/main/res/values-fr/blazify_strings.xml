@@ -596,8 +596,6 @@
     <string name="edit_tags_artist">Artiste</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">Enregistrer</string>
-    <string name="edit_tags_reset">Utiliser les tags du fichier</string>
-    <string name="edit_tags_note">Affiché uniquement dans Blazify. Le fichier n\'est pas modifié, les autres applications voient donc toujours ses tags d\'origine.</string>
     <string name="local_music_permission">Blazify a besoin de l\'autorisation de lire les fichiers audio</string>
     <string name="blaze_greeting_default_name">Mélomane</string>
     <string name="star_prompt_yes">Mettre une étoile</string>

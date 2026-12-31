@@ -631,8 +631,6 @@
     <string name="edit_tags_artist">Izvođač</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">Spremi</string>
-    <string name="edit_tags_reset">Koristi oznake datoteke</string>
-    <string name="edit_tags_note">Prikazuje se samo u Blazifyju. Sama datoteka ostaje netaknuta, pa druge aplikacije i dalje vide izvorne oznake.</string>
     <string name="local_music_permission">Blazify treba dopuštenje za čitanje audiodatoteka</string>
     <string name="blaze_greeting_default_name">Ljubitelj glazbe</string>
     <string name="star_prompt_yes">Daj zvjezdicu</string>

@@ -638,8 +638,6 @@
     <string name="edit_tags_artist">Interpret</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">Uložiť</string>
-    <string name="edit_tags_reset">Použiť značky zo súboru</string>
-    <string name="edit_tags_note">Zobrazuje sa iba v Blazify. Samotný súbor zostane nezmenený, takže ostatné aplikácie stále vidia jeho pôvodné značky.</string>
     <string name="local_music_permission">Blazify potrebuje povolenie na čítanie zvukových súborov</string>
     <string name="blaze_greeting_default_name">Milovník hudby</string>
     <string name="star_prompt_yes">Dať hviezdičku</string>

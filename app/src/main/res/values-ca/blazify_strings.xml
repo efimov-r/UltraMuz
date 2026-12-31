@@ -636,8 +636,6 @@
     <string name="edit_tags_artist">Artista</string>
     <string name="edit_tags_album">Àlbum</string>
     <string name="edit_tags_save">Desa</string>
-    <string name="edit_tags_reset">Fes servir les etiquetes del fitxer</string>
-    <string name="edit_tags_note">Només es mostra a Blazify. El fitxer no es modifica, així que les altres aplicacions continuen veient-ne les etiquetes originals.</string>
     <string name="local_music_permission">Blazify necessita permís per llegir fitxers d\'àudio</string>
     <string name="blaze_greeting_default_name">Melòman</string>
     <string name="star_prompt_yes">Posa-hi una estrella</string>

@@ -64,7 +64,6 @@
     <string name="app_language">Langue de l\'application</string>
     <string name="enable_similar_content">Activer le contenu similaire</string>
     <string name="similar_content_desc">Ajoute automatiquement d\'autres titres similaires lorsque la file d\'attente est terminée</string>
-    <string name="clear_song_cache_dialog">Êtes-vous sûr de vouloir effacer tous les titres en cache ?</string>
     <string name="clear_downloads_dialog">Êtes-vous sûr·e de vouloir supprimer tous les téléchargements ?</string>
     <string name="not_logged_in_youtube">Non connecté à YouTube</string>
     <string name="default_links">Ouvrir les liens supportés</string>
@@ -81,8 +80,6 @@
     <string name="yt_sync">Synchronisation automatique avec le compte</string>
     <string name="more_content">Plus de contenu</string>
     <string name="swipe_sensitivity">Sensibilité du balayage du mini-lecteur</string>
-    <string name="clear_image_cache_dialog">Êtes-vous sûr de vouloir effacer toutes les images mises en cache ?</string>
-    <string name="disable">Désactiver</string>
     <string name="sensitivity_percentage">%1$d%%</string>
     <string name="subscribe">S\'abonner</string>
     <string name="subscribed">Abonné</string>
@@ -125,9 +122,6 @@
     <string name="advanced_desc">Régler le tempo et la hauteur tonale du morceau</string>
     <string name="equalizer_desc">Ouvrez l\'égaliseur audio</string>
     <string name="mini_player">Mini-lecteur</string>
-    <string name="cache_size_warning_title">Attendez !</string>
-    <string name="cache_size_warning_message">La limite que vous avez choisie (%1$s) est inférieure à celle actuellement utilisée par l\'application. Si vous continuez, certains %2$s mis en cache risquent d\'être supprimés. Voulez-vous quand même continuer ?</string>
-    <string name="cache_size_warning_confirm">Continuer</string>
     <string name="tertiary_color_style">Couleur tertiaire</string>
     <string name="download_playlist_desc">Télécharger tous les titres pour une écoute hors ligne</string>
     <string name="remove_download_playlist_desc">Supprimer tous les titres téléchargés de cette playlist</string>
@@ -359,8 +353,6 @@
     <string name="export_option_save">Enregistrer dans Documents</string>
     <string name="qs_tile_music_recognizer">Reconnaître la musique</string>
     <string name="ai_provider_mistral_help">Visitez https://console.mistral.ai/api-keys</string>
-    <string name="enable_song_cache">Activer le cache des titres</string>
-    <string name="enable_song_cache_desc">Mettre automatiquement les titres en cache pour une lecture plus rapide ultérieurement</string>
     <string name="sleep_timer_stop_after_current_song_title">Arrêter à la fin du titre en cours</string>
     <string name="sleep_timer_stop_after_current_song_description">Attend que le titre en cours de lecture se termine avant de s\'arrêter</string>
     <string name="sleep_timer_fade_out_title">Fondu de sortie</string>

@@ -109,8 +109,6 @@ import com.blazify.music.constants.AudioNormalizationKey
 import com.blazify.music.constants.AutoDownloadOnLikeKey
 import com.blazify.music.constants.AutoLoadMoreKey
 import com.blazify.music.constants.DisableLoadMoreWhenRepeatAllKey
-import com.blazify.music.constants.EnableSongCacheKey
-import com.blazify.music.constants.MaxSongCacheSizeKey
 import com.blazify.music.constants.HideExplicitKey
 import com.blazify.music.constants.HideVideoSongsKey
 import com.blazify.music.constants.IgnoreAudioFocusKey
@@ -3882,7 +3880,7 @@ class MusicService :
         // Already answered: a live address, a download, or a song held in the cache.
         if (songUrlCache[nextId]?.isGood == true) return
         if (downloadUtil.isDownloaded(nextId)) return
-        if (dataStore.get(EnableSongCacheKey, true) && songCache.hasStart(nextId)) return
+        if (songCache.hasStart(nextId)) return
 
         val playback = YTPlayerUtils.playerResponseForPlayback(nextId).getOrNull() ?: return
         // The last resort is not looked up ahead: the song is asked again when it is reached,
@@ -3939,11 +3937,9 @@ class MusicService :
      * waiting for its own song, and goes a piece at a time. The audio goes into the song cache
      * under the song's own key, through the player's own pipeline, so when the song comes up
      * the player finds it already there. A song that is skipped costs only space in a cache
-     * whose size the listener set, and nothing from a data plan.
+     * of a set size, and nothing from a data plan.
      */
     private suspend fun saveUpcomingSongs() {
-        if (!dataStore.get(EnableSongCacheKey, true)) return
-        if (dataStore.get(MaxSongCacheSizeKey, 1024) == 0) return
         if (connectivityManager.isActiveNetworkMetered) return
 
         val upcoming = withContext(Dispatchers.Main) { upcomingSongIds(SAVE_AHEAD_SONGS) }
@@ -3968,6 +3964,9 @@ class MusicService :
                     ?: database.formatOnce(id)?.contentLength
                     ?: sizeFromFirstPiece(source, id, buffer)
                     ?: continue
+            // A mix ten hours long is bigger than the whole cache: saved ahead, it would push out
+            // every other song, even if it was then skipped. It is kept only as it is listened to.
+            if (contentLength > SAVE_AHEAD_MAX_BYTES) continue
             if (songCache.isWhole(id)) continue
 
             var position = 0L
@@ -4321,8 +4320,7 @@ class MusicService :
                 return@Factory dataSpec
             }
 
-            val usePlayerCache = dataStore.get(EnableSongCacheKey, true)
-            if (usePlayerCache && songCache.holds(mediaId, dataSpec.position, dataSpec.length)) {
+            if (songCache.holds(mediaId, dataSpec.position, dataSpec.length)) {
                 if (dataSpec.length < 0) Timber.tag(TAG).d("From the song cache: $mediaId")
                 recoverSongDeduped(mediaId)
                 return@Factory dataSpec
@@ -5233,6 +5231,9 @@ class MusicService :
 
         /** How many songs of the queue are saved to the phone ahead of time on Wi-Fi. */
         const val SAVE_AHEAD_SONGS = 3
+
+        /** The biggest song saved ahead: about 40 minutes, ten times an ordinary one. */
+        const val SAVE_AHEAD_MAX_BYTES = 50 * 1024 * 1024L
 
         /** How much of the playing song has to be in hand before saving ahead begins. */
         const val SAVE_AHEAD_AFTER_BUFFERED_MS = 30_000L

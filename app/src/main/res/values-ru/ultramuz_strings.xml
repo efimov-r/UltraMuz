@@ -41,4 +41,7 @@
     <string name="edit_file_no_tags">В таких файлах нет тегов, можно изменить только имя</string>
     <string name="edit_file_failed">Не удалось изменить файл. Попробуйте сохранить ещё раз</string>
     <string name="export_left_out">Пропущено файлов с телефона: %1$d</string>
+    <string name="storage_cache">Кэш песен и изображений</string>
+    <string name="storage_clear_cache">Очистить кэш</string>
+    <string name="storage_clear_cache_dialog">Песни и изображения, сохранённые при прослушивании и просмотре, удалятся, а плейлист «Кэшированные» станет пустым. Скачанные песни и их обложки останутся.</string>
 </resources>

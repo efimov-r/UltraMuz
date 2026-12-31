@@ -43,7 +43,6 @@
     <string name="local_history">Lokal</string>
     <string name="dislike_all">Alle aus \"Favoriten\" entfernen</string>
     <string name="similar_content">Ähnlicher Inhalt</string>
-    <string name="clear_song_cache_dialog">Bist du sicher dass du den Song-Cache leeren willst?</string>
     <string name="copy_link">Link kopieren</string>
     <string name="allows_for_sync_witch_youtube">Hinweis: Diese Option aktiviert die Synchronisierung mit YouTube Music und kann später NICHT mehr geändert werden</string>
     <string name="default_style">Standard</string>
@@ -81,8 +80,6 @@
     <string name="more_content">Mehr Inhalt</string>
     <string name="swipe_sensitivity">Mini-Player-Wischempfindlichkeit</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_image_cache_dialog">Bist du sicher, dass du den Bild-Cache leeren willst?</string>
-    <string name="disable">Deaktivieren</string>
     <string name="subscribe">Abonnieren</string>
     <string name="subscribed">Abonniert</string>
     <string name="now_playing">Wird gerade abgespielt</string>
@@ -135,9 +132,6 @@
     <string name="advanced_desc">Passe das Tempo und die Tonhöhe des Songs an</string>
     <string name="equalizer_desc">Audio-Equalizer öffnen</string>
     <string name="mini_player">Mini-Player</string>
-    <string name="cache_size_warning_title">Warte mal!</string>
-    <string name="cache_size_warning_message">Der von Ihnen gewählte Grenzwert (%1$s) liegt unter dem Wert, den die App derzeit nutzt. Wenn Sie fortfahren, werden möglicherweise einige zwischengespeicherte %2$s gelöscht. Trotzdem fortfahren.</string>
-    <string name="cache_size_warning_confirm">Weiter</string>
     <string name="album_art_for">Albumcover für %s</string>
     <string name="wrapped_top_album_title">Dein Top-Album ist</string>
     <string name="wrapped_album_listening_time_minutes">%d Minuten</string>
@@ -356,8 +350,6 @@
     <string name="delete_uploaded_songs_confirm">Möchten Sie wirklich %1$d hochgeladene Songs löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.</string>
     <string name="deleted_n_songs">%1$d Songs gelöscht</string>
     <string name="deleting">Löschen…</string>
-    <string name="enable_song_cache">Aktiviere Song cache</string>
-    <string name="enable_song_cache_desc">Cache Songs automatisch für schnellere Wiedergabe in der Zukunft</string>
     <string name="sleep_timer_stop_after_current_song_title">Am Ende des derzeitigen Songs stoppen</string>
     <string name="sleep_timer_stop_after_current_song_description">Wartet bis zum Ende des Songs, der zurzeit abgespielt wird, bevor gestoppt wird</string>
     <string name="sleep_timer_fade_out_title">Langsames verringern der Lautstärke am Ende</string>

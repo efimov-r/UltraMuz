@@ -448,4 +448,9 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - `downloadCache.isCached(…)` в правках автора заменить на `downloadUtil.isDownloaded(id)`, вместе с длиной из `format`, которую он для этого читает. `isOnPhone(id)` — это наш `offlineSongs.has(id)`.
 - После слияния искать `downloadCache.isCached` и `isOnPhone` по `app/src`: остаться ничего не должно.
 
+Кэш всегда включён, размер постоянный с 2027-01-01 ([decisions.md](decisions.md)):
+
+- Не возвращать ползунки, переключатель и две отдельные очистки в `StorageSettings.kt`, `cachedCoilCacheSize` в `App.kt`, выбор размера в `providePlayerCache()` (`AppModule.kt`).
+- После слияния искать `EnableSongCache`, `MaxSongCacheSize` и `MaxImageCacheSize` по `app/src`: остаться ничего не должно, кроме нового `baseline-prof.txt` автора.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

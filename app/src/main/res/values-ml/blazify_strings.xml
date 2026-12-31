@@ -125,8 +125,6 @@
     <string name="show_downloaded_playlist">ഡൗൺലോഡ് ചെയ്തവ പ്ലേലിസ്റ്റ് കാണിക്കുക</string>
     <string name="show_top_playlist">ടോപ്പ് പ്ലേലിസ്റ്റ് കാണിക്കുക</string>
     <string name="show_cached_playlist">കാഷ് ചെയ്തവ പ്ലേലിസ്റ്റ് കാണിക്കുക</string>
-    <string name="enable_song_cache">പാട്ട് കാഷ് ഓണാക്കുക</string>
-    <string name="enable_song_cache_desc">പിന്നീട് വേഗത്തിൽ പ്ലേ ചെയ്യാൻ പാട്ടുകൾ സ്വയം കാഷ് ചെയ്യുക</string>
     <string name="show_uploaded_playlist">അപ്‌ലോഡ് ചെയ്തവ പ്ലേലിസ്റ്റ് കാണിക്കുക</string>
     <string name="shuffle_playlist_first">ആദ്യം പ്ലേലിസ്റ്റോ ആൽബമോ ഷഫിൾ ചെയ്യുക</string>
     <string name="shuffle_playlist_first_desc">ഷഫിൾ ചെയ്യുമ്പോൾ, സമാന ഉള്ളടക്കത്തിലേക്ക് പോകുന്നതിന് മുമ്പ് നിലവിലെ പ്ലേലിസ്റ്റിലെയോ ആൽബത്തിലെയോ എല്ലാ പാട്ടുകളും പ്ലേ ചെയ്യുക</string>
@@ -184,10 +182,7 @@
     <string name="auto_download_on_like_desc">നിങ്ങൾ പാട്ടുകൾ ലൈക്ക് ചെയ്യുമ്പോൾ അവ സ്വയം ഡൗൺലോഡ് ചെയ്യുക</string>
     <string name="swipe_sensitivity">മിനി-പ്ലെയർ സ്വൈപ്പ് സെൻസിറ്റിവിറ്റി</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">കാഷ് ചെയ്ത എല്ലാ പാട്ടുകളും മായ്ക്കണമെന്ന് ഉറപ്പാണോ?</string>
-    <string name="clear_image_cache_dialog">കാഷ് ചെയ്ത എല്ലാ ചിത്രങ്ങളും മായ്ക്കണമെന്ന് ഉറപ്പാണോ?</string>
     <string name="clear_downloads_dialog">എല്ലാ ഡൗൺലോഡുകളും മായ്ക്കണമെന്ന് ഉറപ്പാണോ?</string>
-    <string name="disable">ഓഫാക്കുക</string>
     <string name="not_logged_in_youtube">YouTube-ൽ ലോഗിൻ ചെയ്തിട്ടില്ല</string>
     <string name="default_links">പിന്തുണയുള്ള ലിങ്കുകൾ തുറക്കുക</string>
     <string name="open_app_settings_error">ആപ്പ് ക്രമീകരണങ്ങൾ തുറക്കാൻ കഴിഞ്ഞില്ല</string>
@@ -293,9 +288,6 @@
     <string name="advanced_desc">പാട്ടിന്റെ ടെമ്പോയും പിച്ചും ക്രമീകരിക്കുക</string>
     <string name="equalizer_desc">ഓഡിയോ ഇക്വലൈസർ തുറക്കുക</string>
     <string name="mini_player">മിനി-പ്ലെയർ</string>
-    <string name="cache_size_warning_title">ഒരു നിമിഷം!</string>
-    <string name="cache_size_warning_message">നിങ്ങൾ തിരഞ്ഞെടുത്ത പരിധി (%1$s) ആപ്പ് ഇപ്പോൾ ഉപയോഗിക്കുന്നതിലും കുറവാണ്. തുടർന്നാൽ കാഷ് ചെയ്ത ചില %2$s നീക്കം ചെയ്യപ്പെട്ടേക്കാം. എന്തായാലും തുടരണോ?</string>
-    <string name="cache_size_warning_confirm">തുടരുക</string>
     <string name="album_art_for">%s-ന്റെ ആൽബം ആർട്ട്</string>
     <string name="wrapped_total_albums_title">നിങ്ങൾ കേട്ടത്</string>
     <string name="wrapped_total_albums_subtitle">വ്യത്യസ്ത ആൽബങ്ങൾ!</string>

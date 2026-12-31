@@ -143,8 +143,6 @@
     <string name="show_downloaded_playlist">Show Downloaded playlist</string>
     <string name="show_top_playlist">Show Top playlist</string>
     <string name="show_cached_playlist">Show Cached playlist</string>
-    <string name="enable_song_cache">Enable song cache</string>
-    <string name="enable_song_cache_desc">Automatically cache songs for faster future playback</string>
     <string name="show_uploaded_playlist">Show Uploaded playlist</string>
     <string name="shuffle_playlist_first">Shuffle playlist or album first</string>
     <string name="shuffle_playlist_first_desc">When shuffling, play all songs from the current playlist or album before moving to similar content</string>
@@ -218,11 +216,7 @@
     <string name="swipe_sensitivity">Mini-player swipe sensitivity</string>
     <string name="sensitivity_percentage">%1$d%%</string>
 
-    <string name="clear_song_cache_dialog">Are you sure you want to clear all cached songs?</string>
-    <string name="clear_image_cache_dialog">Are you sure you want to clear all cached images?</string>
     <string name="clear_downloads_dialog">Are you sure you want to clear all downloads?</string>
-
-    <string name="disable">Disable</string>
 
     <string name="not_logged_in_youtube">Not logged in to YouTube</string>
 
@@ -354,9 +348,6 @@
     <string name="advanced_desc">Adjust the song\'s tempo and pitch</string>
     <string name="equalizer_desc">Open the audio equalizer</string>
     <string name="mini_player">Mini-player</string>
-    <string name="cache_size_warning_title">Hold on!</string>
-    <string name="cache_size_warning_message">The limit you\'ve chosen (%1$s) is smaller than what the app is currently using. Continuing may cause some cached %2$s to be removed. Proceed anyway?</string>
-    <string name="cache_size_warning_confirm">Continue</string>
 
     <string name="album_art_for">Album art for %s</string>
     <string name="wrapped_total_albums_title">You\'ve listened to</string>

@@ -143,14 +143,7 @@
     <string name="audio_normalization">Chuẩn hoá âm lượng</string>
     <string name="equalizer">Bộ chỉnh âm</string>
     <string name="storage">Bộ nhớ</string>
-    <string name="image_cache">Bộ nhớ đệm hình ảnh</string>
-    <string name="song_cache">Bộ nhớ đệm bài hát</string>
-    <string name="unlimited">Không giới hạn</string>
     <string name="clear_all_downloads">Xoá tất cả các mục đã tải xuống</string>
-    <string name="max_image_cache_size">Kích thước bộ nhớ đệm hình ảnh tối đa</string>
-    <string name="clear_image_cache">Xóa bộ nhớ đệm hình ảnh</string>
-    <string name="max_song_cache_size">Kích thước bộ nhớ đệm bài hát tối đa</string>
-    <string name="clear_song_cache">Xóa bộ nhớ đệm bài hát</string>
     <string name="privacy">Quyền riêng tư</string>
     <string name="pause_listen_history">Tạm dừng lịch sử nghe</string>
     <string name="clear_listen_history">Xóa lịch sử nghe</string>

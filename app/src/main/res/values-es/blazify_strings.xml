@@ -57,7 +57,6 @@
     <string name="app_language">Idioma de la aplicación</string>
     <string name="enable_similar_content">Habilitar contenido similar</string>
     <string name="similar_content_desc">Añadir automáticamente más canciones similares cuando se alcance el final de la cola</string>
-    <string name="clear_song_cache_dialog">¿Estás seguro de que quieres borrar todas las canciones en caché?</string>
     <string name="clear_downloads_dialog">¿Estás seguro de que quieres eliminar todas las descargas?</string>
     <string name="not_logged_in_youtube">No has iniciado sesión en YouTube</string>
     <string name="default_links">Abrir enlaces compatibles</string>
@@ -81,8 +80,6 @@
     <string name="yt_sync">Sincronización automática con la cuenta</string>
     <string name="more_content">Más contenido</string>
     <string name="swipe_sensitivity">Sensibilidad al deslizar el mini reproductor</string>
-    <string name="clear_image_cache_dialog">¿Estás seguro de que deseas borrar todas las imágenes almacenadas en caché?</string>
-    <string name="disable">Deshabilitar</string>
     <string name="subscribe">Suscribirme</string>
     <string name="subscribed">Suscrito</string>
     <string name="sensitivity_percentage">%1$d%%</string>
@@ -126,9 +123,6 @@
     <string name="advanced_desc">Ajustar el tempo y el tono de la canción</string>
     <string name="equalizer_desc">Abrir el ecualizador de audio</string>
     <string name="mini_player">Minirreproductor</string>
-    <string name="cache_size_warning_title">¡Espera!</string>
-    <string name="cache_size_warning_message">El límite que has elegido (%1$s) es menor que el que la aplicación usa actualmente. Si continúas, podrían eliminarse algunos %2$s almacenados en caché. ¿Quieres continuar de todos modos?</string>
-    <string name="cache_size_warning_confirm">Continuar</string>
     <string name="download_playlist_desc">Descargar todas las canciones para reproducirlas sin conexión</string>
     <string name="remove_download_playlist_desc">Eliminar todas las canciones descargadas de esta lista de reproducción</string>
     <string name="download_in_progress_desc">La descarga está en proceso</string>
@@ -359,8 +353,6 @@
     <string name="export_option_save">Guardar en Documentos</string>
     <string name="qs_tile_music_recognizer">Identificar música</string>
     <string name="ai_provider_mistral_help">Visita https://console.mistral.ai/api-keys</string>
-    <string name="enable_song_cache">Activar caché de canciones</string>
-    <string name="enable_song_cache_desc">Guardar automáticamente las canciones en caché para una reproducción futura más rápida</string>
     <string name="sleep_timer_stop_after_current_song_title">Detener al finalizar la canción actual</string>
     <string name="sleep_timer_stop_after_current_song_description">Espera a que termine la canción en reproducción antes de detenerse</string>
     <string name="sleep_timer_fade_out_title">Desvanecer</string>

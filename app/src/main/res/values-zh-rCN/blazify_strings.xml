@@ -49,7 +49,6 @@
     <string name="app_language">应用语言</string>
     <string name="auto_download_on_like">点赞后自动下载</string>
     <string name="auto_download_on_like_desc">当您点赞某首歌曲时，将自动下载这首歌</string>
-    <string name="clear_song_cache_dialog">确定要清除所有已缓存的歌曲吗？</string>
     <string name="clear_downloads_dialog">确定要清除所有下载内容吗？</string>
     <string name="not_logged_in_youtube">未登录 YouTube</string>
     <string name="default_links">打开支持的链接</string>
@@ -80,8 +79,6 @@
     <string name="yt_sync">与账号自动同步</string>
     <string name="more_content">更多内容</string>
     <string name="swipe_sensitivity">迷你播放器滑动灵敏度</string>
-    <string name="clear_image_cache_dialog">确定要清除所有已缓存的图片吗？</string>
-    <string name="disable">禁用</string>
     <string name="subscribe">订阅</string>
     <string name="subscribed">已订阅</string>
     <string name="sensitivity_percentage">%1$d%%</string>
@@ -134,9 +131,6 @@
     <string name="advanced_desc">调整歌曲的节奏和音高</string>
     <string name="equalizer_desc">打开音频均衡器</string>
     <string name="mini_player">迷你播放器</string>
-    <string name="cache_size_warning_title">且慢！</string>
-    <string name="cache_size_warning_message">您选择的限制（%1$s）小于应用当前使用的限制。继续可能会导致部分已缓存的 %2$s 被移除。仍要继续？</string>
-    <string name="cache_size_warning_confirm">继续</string>
     <string name="album_art_for">%s 的专辑封面</string>
     <string name="wrapped_total_albums_title">您已听了</string>
     <string name="wrapped_total_albums_subtitle">独特的专辑！</string>
@@ -355,8 +349,6 @@
     <string name="export_option_save">保存到文档</string>
     <string name="qs_tile_music_recognizer">识别音乐</string>
     <string name="ai_provider_mistral_help">访问 https://console.mistral.ai/api-keys</string>
-    <string name="enable_song_cache">启用歌曲缓存</string>
-    <string name="enable_song_cache_desc">自动缓存歌曲，以便将来更快播放</string>
     <string name="sleep_timer_stop_after_current_song_title">播放完当前歌曲就停止</string>
     <string name="sleep_timer_stop_after_current_song_description">等待当前播放的歌曲播放结束后再停止</string>
     <string name="sleep_timer_fade_out_title">渐隐效果</string>

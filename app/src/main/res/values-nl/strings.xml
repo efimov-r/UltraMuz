@@ -151,14 +151,7 @@
     <string name="audio_normalization">Geluidsnormalisatie</string>
     <string name="equalizer">Egalisator</string>
     <string name="storage">Opslag</string>
-    <string name="image_cache">Afbeeldingen Cache</string>
-    <string name="song_cache">Nummer Cache</string>
-    <string name="unlimited">Ongelimiteerd</string>
     <string name="clear_all_downloads">Wis alle downloads</string>
-    <string name="max_image_cache_size">Max. grootte cache voor afbeeldingen</string>
-    <string name="clear_image_cache">Wis afbeeldingen cache</string>
-    <string name="max_song_cache_size">Max. grootte cache voor nummers</string>
-    <string name="clear_song_cache">Wis nummer cache</string>
     <string name="privacy">Privéheid</string>
     <string name="pause_listen_history">Pauzeer luistergeschiedenis</string>
     <string name="clear_listen_history">Luistergeschiedenis wissen</string>

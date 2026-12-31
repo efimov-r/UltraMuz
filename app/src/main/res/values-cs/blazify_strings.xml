@@ -69,7 +69,6 @@
     <string name="similar_content_desc">Automaticky přidá další podobné skladby při dosažení konce fronty</string>
     <string name="auto_download_on_like">Automaticky stáhnout po oblíbení</string>
     <string name="auto_download_on_like_desc">Automaticky stáhnout skladby, když je přidáte do oblíbených</string>
-    <string name="clear_song_cache_dialog">Opravdu chcete vymazat všechny skladby v mezipaměti?</string>
     <string name="clear_downloads_dialog">Opravdu chcete vymazat všechna stahování?</string>
     <string name="not_logged_in_youtube">Nepřihlášeni do YouTube</string>
     <string name="default_links">Otevírat podporované odkazy</string>
@@ -82,8 +81,6 @@
     <string name="yt_sync">Automaticky synchronizovat s účtem</string>
     <string name="more_content">Další obsah</string>
     <string name="swipe_sensitivity">Citlivost posunutí v mini přehrávači</string>
-    <string name="clear_image_cache_dialog">Opravdu chcete vymazat všechny obrázky v mezipaměti?</string>
-    <string name="disable">Zakázat</string>
     <string name="sensitivity_percentage">%1$d%%</string>
     <string name="subscribe">Odebírat</string>
     <string name="subscribed">Odebíráno</string>
@@ -113,8 +110,6 @@
     <string name="hide_video_songs">Skrýt videoklipy</string>
     <string name="refetch_desc">Obnovit metadata z YouTube Music</string>
     <string name="play_next_desc">Přehrát další ve frontě</string>
-    <string name="cache_size_warning_message">Vybraný limit (%1$s) je menší, než kolik aplikace aktuálně používá. Pokračování může způsobit odstranění některých %2$s v mezipaměti. Chcete přesto pokračovat?</string>
-    <string name="cache_size_warning_confirm">Pokračovat</string>
     <string name="add_to_queue_desc">Přidat na konec fronty</string>
     <string name="primary_color_style">Primární barva</string>
     <string name="download_desc">Stáhnout pro offline přehrávání</string>
@@ -125,7 +120,6 @@
     <string name="details_desc">Zobrazit podrobnosti o skladbě</string>
     <string name="add_to_playlist_desc">Přidat do playlistu</string>
     <string name="equalizer_desc">Otevřít ekvalizér</string>
-    <string name="cache_size_warning_title">Pozor!</string>
     <string name="mini_player">Mini přehrávač</string>
     <string name="advanced_desc">Upravit tempo a výšku skladby</string>
     <string name="add_to_library_desc">Uložit do vaší knihovny</string>
@@ -361,8 +355,6 @@
     <string name="export_option_save">Uložit do Dokumentů</string>
     <string name="qs_tile_music_recognizer">Rozpoznat hudbu</string>
     <string name="ai_provider_mistral_help">Navštivte https://console.mistral.ai/api-keys</string>
-    <string name="enable_song_cache">Povolit mezipaměť skladeb</string>
-    <string name="enable_song_cache_desc">Automaticky přidávat skladby do mezipaměti pro rychlejší budoucí přehrání</string>
     <string name="sleep_timer_stop_after_current_song_title">Zastavit na konci aktuální skladby</string>
     <string name="sleep_timer_stop_after_current_song_description">Před zastavením počká, než dohraje aktuálně hrající skladba</string>
     <string name="sleep_timer_fade_out_title">Postupné zeslabení</string>

@@ -174,14 +174,7 @@
     <string name="stop_music_on_task_clear">หยุดเพลงเมื่อปิดแอปจากหน้าจอแอปล่าสุด</string>
     <string name="equalizer">อีควอไลเซอร์</string>
     <string name="storage">พื้นที่จัดเก็บ</string>
-    <string name="image_cache">แคชรูปภาพ</string>
-    <string name="song_cache">แคชเพลง</string>
-    <string name="unlimited">ไม่จำกัด</string>
     <string name="clear_all_downloads">ล้างไฟล์ดาวน์โหลดทั้งหมด</string>
-    <string name="max_image_cache_size">ขนาดแคชรูปภาพสูงสุด</string>
-    <string name="clear_image_cache">ล้างแคชรูปภาพ</string>
-    <string name="max_song_cache_size">ขนาดแคชเพลงสูงสุด</string>
-    <string name="clear_song_cache">ล้างแคชเพลง</string>
     <string name="privacy">ความเป็นส่วนตัว</string>
     <string name="listen_history">ประวัติการฟัง</string>
     <string name="pause_listen_history">หยุดบันทึกประวัติการฟัง</string>

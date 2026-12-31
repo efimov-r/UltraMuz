@@ -46,4 +46,8 @@
     <string name="edit_file_failed">Could not change the file. Try saving again</string>
     <!-- After an export: songs that are files on the phone have no link to write down. -->
     <string name="export_left_out">Files on the phone left out: %1$d</string>
+    <!-- Storage: the cached songs and images are shown and cleared as one. -->
+    <string name="storage_cache">Cached songs and images</string>
+    <string name="storage_clear_cache">Clear cache</string>
+    <string name="storage_clear_cache_dialog">Songs and images saved as you listen and browse will be deleted, and the Cached playlist will be empty. Downloaded songs and their covers stay.</string>
 </resources>

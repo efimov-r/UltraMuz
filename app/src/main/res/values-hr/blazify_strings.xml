@@ -64,10 +64,7 @@
     <string name="auto_download_on_like_desc">Automatski preuzmi pjesme kada vam se svide</string>
     <string name="swipe_sensitivity">Osetljivost poteza minijaturnog reproduktora</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Sigurno želite obrisati sve pjesme iz memorije?</string>
-    <string name="clear_image_cache_dialog">Sigurno želite obrisati sve pohranjene slike u cache?</string>
     <string name="clear_downloads_dialog">Sigurno želite obrisati sve preuzete datoteke?</string>
-    <string name="disable">Onemogući</string>
     <string name="not_logged_in_youtube">Nije se prijavljen na YouTube</string>
     <string name="default_links">Otavanje podržanih poveznica</string>
     <string name="open_app_settings_error">Nemogu otvoriti postavke aplikacije</string>
@@ -174,8 +171,6 @@
     <string name="custom_color">Prilagođena boja</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="enable_song_cache">Uključi predmemoriju pjesama</string>
-    <string name="enable_song_cache_desc">Automatski spremaj pjesme u predmemoriju za bržu reprodukciju kasnije</string>
     <string name="show_uploaded_playlist">Prikaži playlistu Preneseno</string>
     <string name="shuffle_playlist_first">Najprije promiješaj playlistu ili album</string>
     <string name="shuffle_playlist_first_desc">Pri miješanju najprije reproduciraj sve pjesme iz trenutne playliste ili albuma, a zatim prijeđi na sličan sadržaj</string>
@@ -300,9 +295,6 @@
     <string name="advanced_desc">Prilagodi tempo i visinu tona pjesme</string>
     <string name="equalizer_desc">Otvori ekvilajzer</string>
     <string name="mini_player">Mini reproduktor</string>
-    <string name="cache_size_warning_title">Trenutak!</string>
-    <string name="cache_size_warning_message">Odabrano ograničenje (%1$s) manje je od onoga što aplikacija trenutno koristi. Nastavak može ukloniti dio predmemorije (%2$s). Svejedno nastaviti?</string>
-    <string name="cache_size_warning_confirm">Nastavi</string>
     <string name="album_art_for">Naslovnica albuma za %s</string>
     <string name="wrapped_total_albums_title">Slušali ste</string>
     <string name="wrapped_total_albums_subtitle">različitih albuma!</string>

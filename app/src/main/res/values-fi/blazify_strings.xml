@@ -125,8 +125,6 @@
     <string name="show_downloaded_playlist">Näytä Ladatut-soittolista</string>
     <string name="show_top_playlist">Näytä Omat suosikit -soittolista</string>
     <string name="show_cached_playlist">Näytä Välimuistissa-soittolista</string>
-    <string name="enable_song_cache">Ota kappalevälimuisti käyttöön</string>
-    <string name="enable_song_cache_desc">Tallenna kappaleet automaattisesti välimuistiin, jotta ne toistuvat jatkossa nopeammin</string>
     <string name="show_uploaded_playlist">Näytä Lähetetyt-soittolista</string>
     <string name="shuffle_playlist_first">Sekoita ensin soittolista tai albumi</string>
     <string name="shuffle_playlist_first_desc">Sekoitettaessa toistetaan ensin kaikki nykyisen soittolistan tai albumin kappaleet ennen samankaltaiseen sisältöön siirtymistä</string>
@@ -184,10 +182,7 @@
     <string name="auto_download_on_like_desc">Lataa kappaleet automaattisesti, kun tykkäät niistä</string>
     <string name="swipe_sensitivity">Minisoittimen pyyhkäisyherkkyys</string>
     <string name="sensitivity_percentage">%1$d %%</string>
-    <string name="clear_song_cache_dialog">Haluatko varmasti tyhjentää kaikki välimuistissa olevat kappaleet?</string>
-    <string name="clear_image_cache_dialog">Haluatko varmasti tyhjentää kaikki välimuistissa olevat kuvat?</string>
     <string name="clear_downloads_dialog">Haluatko varmasti tyhjentää kaikki lataukset?</string>
-    <string name="disable">Poista käytöstä</string>
     <string name="not_logged_in_youtube">Et ole kirjautunut YouTubeen</string>
     <string name="default_links">Avaa tuetut linkit</string>
     <string name="open_app_settings_error">Sovelluksen asetuksia ei voitu avata</string>
@@ -293,9 +288,6 @@
     <string name="advanced_desc">Säädä kappaleen tempoa ja sävelkorkeutta</string>
     <string name="equalizer_desc">Avaa taajuuskorjain</string>
     <string name="mini_player">Minisoitin</string>
-    <string name="cache_size_warning_title">Hetkinen!</string>
-    <string name="cache_size_warning_message">Valitsemasi raja (%1$s) on pienempi kuin sovelluksen nykyinen käyttö. Jatkaminen voi poistaa välimuistista osan kohteista (%2$s). Jatketaanko silti?</string>
-    <string name="cache_size_warning_confirm">Jatka</string>
     <string name="album_art_for">Albumin kansikuva: %s</string>
     <string name="wrapped_total_albums_title">Olet kuunnellut</string>
     <string name="wrapped_total_albums_subtitle">eri albumia!</string>

@@ -151,14 +151,7 @@
     <string name="audio_normalization">Hang normalizálása</string>
     <string name="equalizer">Hangszínszabályzó</string>
     <string name="storage">Tárhely</string>
-    <string name="image_cache">Kép gyorsítótár</string>
-    <string name="song_cache">Dal gyorsítótár</string>
-    <string name="unlimited">Korlátlan</string>
     <string name="clear_all_downloads">Minden letöltés törlése</string>
-    <string name="max_image_cache_size">Max. kép gyorsítótár méret</string>
-    <string name="clear_image_cache">Kép gyorsítótár ürítése</string>
-    <string name="max_song_cache_size">Max. dal gyorsítótár méret</string>
-    <string name="clear_song_cache">Dal gyorsítótár ürítése</string>
     <string name="privacy">Adatvédelem</string>
     <string name="pause_listen_history">A hallgatási előzmények szüneteltetése</string>
     <string name="clear_listen_history">Hallgatási előzmények törlése</string>

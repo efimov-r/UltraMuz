@@ -107,8 +107,10 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 | Кэш | Папка | Правило |
 |---|---|---|
-| `@PlayerCache` | `filesDir/exoplayer` | LRU, по умолчанию 1024 МБ, −1 — без предела |
+| `@PlayerCache` | `filesDir/exoplayer` | LRU, 512 МБ |
 | `@DownloadCache` | `filesDir/download` | без вытеснения |
+| изображения (Coil) | `cacheDir/coil` | LRU, 256 МБ |
+| `OfflineCovers` | `filesDir/covers` | обложки скачанных песен, без вытеснения |
 | `KeptArtistPages` | `cacheDir/artist_pages` | последние 100 страниц артистов |
 | `KeptHome` | `filesDir/kept_home.json` | последняя Главная, до 3 дней |
 

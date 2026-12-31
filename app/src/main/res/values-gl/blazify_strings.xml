@@ -63,8 +63,6 @@
     <string name="lyrics_provider_selection">Selección de provedor</string>
     <string name="lyrics_provider_selection_desc">Escolle que provedores de letras están activados</string>
     <string name="show_cached_playlist">Amosar lista de reprodución na caché</string>
-    <string name="enable_song_cache">Activar caché na canción</string>
-    <string name="enable_song_cache_desc">Gardar automáticamente na caché as cancións para unha reprodución máis rápida no futuro</string>
     <string name="show_uploaded_playlist">Amosar lista de reprodución de subidas</string>
     <string name="skip_silence_desc">Eliminar as partes silenciosas das cancións</string>
     <string name="advanced_login">Iniciar sesión cun token</string>
@@ -95,10 +93,7 @@
     <string name="auto_download_on_like_desc">Descargar automaticamente cancións cando che gustan</string>
     <string name="swipe_sensitivity">Sensibilidade ao escorregar no minirreprodutor</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Estás seguro que queres borrar todas as cancións na caché?</string>
-    <string name="clear_image_cache_dialog">Estás seguro que queres borrar todas as imaxes na caché?</string>
     <string name="clear_downloads_dialog">Estás seguro que queres borrar todas as descargas?</string>
-    <string name="disable">Desactivar</string>
     <string name="not_logged_in_youtube">Non iniciaches sesión en YouTube</string>
     <string name="default_links">Abrir ligazóns permitidas</string>
     <string name="open_app_settings_error">Non se puideron abrir os axustes da aplicación</string>
@@ -146,9 +141,6 @@
     <string name="advanced_desc">Axustar o tempo e o ton desta canción</string>
     <string name="equalizer_desc">Abrir o ecualizador de audio</string>
     <string name="mini_player">Minirreprodutor</string>
-    <string name="cache_size_warning_title">Agarde!</string>
-    <string name="cache_size_warning_message">O límite que escolliches (%1$s) é menor que o que está a usar actualmente a aplicación. Se continúas pode que se eliminen %2$s almacenados na caché. Queres continuar igualmente?</string>
-    <string name="cache_size_warning_confirm">Continuar</string>
     <string name="album_art_for">Portada do álbum de %s</string>
     <string name="wrapped_total_albums_title">Escoitaches</string>
     <string name="wrapped_total_albums_subtitle">álbums únicos!</string>

@@ -197,14 +197,7 @@
     <string name="stop_music_on_task_clear">Останавливать воспроизведение при очистке задач</string>
     <string name="equalizer">Эквалайзер</string>
     <string name="storage">Хранилище</string>
-    <string name="image_cache">Кэш изображений</string>
-    <string name="song_cache">Кэш аудио</string>
-    <string name="unlimited">Неограниченно</string>
     <string name="clear_all_downloads">Очистить все скачанные</string>
-    <string name="max_image_cache_size">Макс. размер кэша изображений</string>
-    <string name="clear_image_cache">Очистить кэш изображений</string>
-    <string name="max_song_cache_size">Макс. размер кэша аудио</string>
-    <string name="clear_song_cache">Очистить кэш аудио</string>
     <string name="privacy">Конфиденциальность</string>
     <string name="listen_history">История прослушивания</string>
     <string name="pause_listen_history">Приостановить историю прослушивания</string>

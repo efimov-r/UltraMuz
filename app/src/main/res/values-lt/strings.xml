@@ -153,14 +153,7 @@
     <string name="stop_music_on_task_clear">Sustabdyti muziką uždarius programėlę</string>
     <string name="equalizer">Ekvalaizeris</string>
     <string name="storage">Saugykla</string>
-    <string name="image_cache">Paveikslėlių talpykla</string>
-    <string name="song_cache">Dainų talpykla</string>
-    <string name="unlimited">Neribota</string>
     <string name="clear_all_downloads">Išvalyti visus atsisiuntimus</string>
-    <string name="max_image_cache_size">Didžiausias paveikslėlių talpyklos dydis</string>
-    <string name="clear_image_cache">Išvalyti paveikslėlių talpyklą</string>
-    <string name="max_song_cache_size">Didžiausias dainų talpyklos dydis</string>
-    <string name="clear_song_cache">Išvalyti dainų talpyklą</string>
     <string name="privacy">Privatumas</string>
     <string name="listen_history">Klausymo istorija</string>
     <string name="pause_listen_history">Pristabdyti klausymo istoriją</string>

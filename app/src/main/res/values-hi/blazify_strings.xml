@@ -129,8 +129,6 @@
     <string name="show_downloaded_playlist">डाउनलोड की गई प्लेलिस्ट दिखाएँ</string>
     <string name="show_top_playlist">टॉप प्लेलिस्ट दिखाएँ</string>
     <string name="show_cached_playlist">कैश की गई प्लेलिस्ट दिखाएँ</string>
-    <string name="enable_song_cache">गानों का कैश चालू करें</string>
-    <string name="enable_song_cache_desc">बाद में जल्दी चलाने के लिए गाने अपने आप कैश करें</string>
     <string name="show_uploaded_playlist">अपलोड की गई प्लेलिस्ट दिखाएँ</string>
     <string name="shuffle_playlist_first">पहले प्लेलिस्ट या एल्बम शफ़ल करें</string>
     <string name="shuffle_playlist_first_desc">शफ़ल करते समय मिलते-जुलते कॉन्टेंट पर जाने से पहले मौजूदा प्लेलिस्ट या एल्बम के सारे गाने चलाएँ</string>
@@ -176,10 +174,7 @@
     <string name="auto_download_on_like_desc">गाने पसंद करते ही उन्हें अपने आप डाउनलोड करें</string>
     <string name="swipe_sensitivity">मिनी प्लेयर स्वाइप संवेदनशीलता</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">क्या आप कैश किए गए सारे गाने मिटाना चाहते हैं?</string>
-    <string name="clear_image_cache_dialog">क्या आप कैश की गई सारी इमेज मिटाना चाहते हैं?</string>
     <string name="clear_downloads_dialog">क्या आप सारे डाउनलोड मिटाना चाहते हैं?</string>
-    <string name="disable">बंद करें</string>
     <string name="not_logged_in_youtube">YouTube में लॉग इन नहीं है</string>
     <string name="default_links">सपोर्ट किए गए लिंक खोलें</string>
     <string name="open_app_settings_error">ऐप सेटिंग नहीं खुल सकी</string>
@@ -268,9 +263,6 @@
     <string name="advanced_desc">गाने का टेम्पो और पिच बदलें</string>
     <string name="equalizer_desc">ऑडियो इक्वलाइज़र खोलें</string>
     <string name="mini_player">मिनी प्लेयर</string>
-    <string name="cache_size_warning_title">रुकिए!</string>
-    <string name="cache_size_warning_message">आपकी चुनी सीमा (%1$s) ऐप के अभी इस्तेमाल किए जा रहे स्टोरेज से कम है। आगे बढ़ने पर कुछ कैश किए गए %2$s हट सकते हैं। फिर भी आगे बढ़ें?</string>
-    <string name="cache_size_warning_confirm">आगे बढ़ें</string>
     <string name="album_art_for">%s का एल्बम कवर</string>
     <string name="wrapped_total_albums_title">आपने सुने हैं</string>
     <string name="wrapped_total_albums_subtitle">अलग-अलग एल्बम!</string>

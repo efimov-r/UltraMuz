@@ -68,7 +68,6 @@
     <string name="advanced_login">Logar com token</string>
     <string name="token_hidden">Toque para mostrar o token</string>
     <string name="token_shown">Toque novamente para copiar ou editar</string>
-    <string name="clear_song_cache_dialog">Você tem certeza que quer limpar todas as músicas em cache?</string>
     <string name="clear_downloads_dialog">Você tem certeza que você quer limpar todos os downloads?</string>
     <string name="not_logged_in_youtube">Não conectado ao YouTube</string>
     <string name="description">Descrição</string>
@@ -81,8 +80,6 @@
     <string name="yt_sync">Sincronizar automaticamente com a conta</string>
     <string name="more_content">Mais conteúdo</string>
     <string name="swipe_sensitivity">Sensibilidade ao deslizar no mini tocador</string>
-    <string name="clear_image_cache_dialog">Tem certeza que quer apagar todas as imagens no cache?</string>
-    <string name="disable">Desativar</string>
     <string name="sensitivity_percentage">%1$d%%</string>
     <string name="subscribe">Inscrever-se</string>
     <string name="subscribed">Inscrito</string>
@@ -126,9 +123,6 @@
     <string name="advanced_desc">Ajustar o ritmo e tom da música</string>
     <string name="equalizer_desc">Abrir o equalizador de áudio</string>
     <string name="mini_player">Mini-reprodutor</string>
-    <string name="cache_size_warning_title">Espere!</string>
-    <string name="cache_size_warning_message">O limite que você escolheu (%1$s) é menor do que o que o aplicativo está usando atualmente. Continuar pode fazer com que algum cache %2$s seja removido. Prosseguir de qualquer maneira?</string>
-    <string name="cache_size_warning_confirm">Continuar</string>
     <string name="download_playlist_desc">Baixar todas as músicas para reprodução offline</string>
     <string name="remove_download_playlist_desc">Remover todas as músicas baixadas desta playlist</string>
     <string name="download_in_progress_desc">Um download está em andamento</string>
@@ -359,8 +353,6 @@
     <string name="export_option_save">Salvar nos Documentos</string>
     <string name="qs_tile_music_recognizer">Reconhecer música</string>
     <string name="ai_provider_mistral_help">Visite https://console.mistral.ai/api-keys</string>
-    <string name="enable_song_cache">Ativar cache de músicas</string>
-    <string name="enable_song_cache_desc">Armazenar músicas em cache automaticamente para reprodução futura mais rápida</string>
     <string name="sleep_timer_stop_after_current_song_title">Pare no final da música atual</string>
     <string name="sleep_timer_stop_after_current_song_description">Espera a música tocando no momento terminar antes de parar</string>
     <string name="sleep_timer_fade_out_title">Desaparecer</string>

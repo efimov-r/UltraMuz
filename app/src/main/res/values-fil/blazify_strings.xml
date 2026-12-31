@@ -127,8 +127,6 @@
     <string name="show_downloaded_playlist">Ipakita ang playlist ng Na-download</string>
     <string name="show_top_playlist">Ipakita ang playlist ng Nangunguna</string>
     <string name="show_cached_playlist">Ipakita ang playlist ng Naka-cache</string>
-    <string name="enable_song_cache">Paganahin ang cache ng kanta</string>
-    <string name="enable_song_cache_desc">Awtomatikong i-cache ang mga kanta para mas mabilis tumugtog sa susunod</string>
     <string name="show_uploaded_playlist">Ipakita ang playlist ng Na-upload</string>
     <string name="shuffle_playlist_first">Balasahin muna ang playlist o album</string>
     <string name="shuffle_playlist_first_desc">Kapag nagbabalasa, patugtugin muna ang lahat ng kanta sa kasalukuyang playlist o album bago lumipat sa katulad na nilalaman</string>
@@ -186,10 +184,7 @@
     <string name="auto_download_on_like_desc">Awtomatikong i-download ang mga kanta kapag ni-like mo ang mga ito</string>
     <string name="swipe_sensitivity">Sensitivity ng pag-swipe sa mini-player</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Sigurado ka bang gusto mong alisin ang lahat ng naka-cache na kanta?</string>
-    <string name="clear_image_cache_dialog">Sigurado ka bang gusto mong alisin ang lahat ng naka-cache na larawan?</string>
     <string name="clear_downloads_dialog">Sigurado ka bang gusto mong alisin ang lahat ng download?</string>
-    <string name="disable">I-disable</string>
     <string name="not_logged_in_youtube">Hindi naka-log in sa YouTube</string>
     <string name="default_links">Buksan ang mga suportadong link</string>
     <string name="open_app_settings_error">Hindi mabuksan ang mga setting ng app</string>
@@ -295,9 +290,6 @@
     <string name="advanced_desc">Ayusin ang tempo at tono ng kanta</string>
     <string name="equalizer_desc">Buksan ang audio equalizer</string>
     <string name="mini_player">Mini-player</string>
-    <string name="cache_size_warning_title">Sandali lang!</string>
-    <string name="cache_size_warning_message">Mas maliit ang napili mong limitasyon (%1$s) kaysa sa kasalukuyang ginagamit ng app. Kapag nagpatuloy, maaaring maalis ang ilang naka-cache na %2$s. Magpatuloy pa rin?</string>
-    <string name="cache_size_warning_confirm">Magpatuloy</string>
     <string name="album_art_for">Album art ng %s</string>
     <string name="wrapped_total_albums_title">Napakinggan mo ang</string>
     <string name="wrapped_total_albums_subtitle">iba\'t ibang album!</string>

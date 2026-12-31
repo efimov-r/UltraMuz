@@ -151,14 +151,7 @@
     <string name="audio_normalization">Ses normalleştirme</string>
     <string name="equalizer">Ekolayzer</string>
     <string name="storage">Depolama</string>
-    <string name="image_cache">Görüntü Önbelleği</string>
-    <string name="song_cache">Şarkı Önbelleği</string>
-    <string name="unlimited">Sınırsız</string>
     <string name="clear_all_downloads">Tüm indirilenleri temizle</string>
-    <string name="max_image_cache_size">Maksimum görüntü önbellek boyutu</string>
-    <string name="clear_image_cache">Görüntü önbelleğini temizle</string>
-    <string name="max_song_cache_size">Maksimum şarkı önbellek boyutu</string>
-    <string name="clear_song_cache">Şarkı önbelleğini temizle</string>
     <string name="privacy">Gizlilik</string>
     <string name="pause_listen_history">Dinleme geçmişini duraklat</string>
     <string name="clear_listen_history">Dinleme geçmişini temizle</string>

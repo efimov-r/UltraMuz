@@ -151,14 +151,7 @@
     <string name="audio_normalization">ਆਡੀਓ ਨਾਰਮਲਾਈਜ਼ੇਸ਼ਨ</string>
     <string name="equalizer">ਈਕੋਲਾਈਜ਼ਰ</string>
     <string name="storage">ਸਟੋਰੇਜ</string>
-    <string name="image_cache">ਚਿੱਤਰ ਕੈਸ਼ੇ</string>
-    <string name="song_cache">ਗੀਤ ਕੈਸ਼ੇ</string>
-    <string name="unlimited">ਅਸੀਮਤ</string>
     <string name="clear_all_downloads">ਸਭ ਡਾਊਨਲੋਡ ਸਾਫ਼ ਕਰੋ</string>
-    <string name="max_image_cache_size">ਅਧਿਕਤਮ ਚਿੱਤਰ ਕੈਸ਼ੇ ਆਕਾਰ</string>
-    <string name="clear_image_cache">ਚਿੱਤਰ ਕੈਸ਼ੇ ਸਾਫ਼ ਕਰੋ</string>
-    <string name="max_song_cache_size">ਅਧਿਕਤਮ ਗੀਤ ਕੈਸ਼ੇ ਆਕਾਰ</string>
-    <string name="clear_song_cache">ਗੀਤ ਕੈਸ਼ ਸਾਫ਼ ਕਰੋ</string>
     <string name="privacy">ਗੋਪਨੀਯਤਾ</string>
     <string name="pause_listen_history">ਸੁਣਨ ਦਾ ਅਤੀਤ ਰੋਕੋ</string>
     <string name="clear_listen_history">ਸੁਣੇ ਗੀਤਾਂ ਦੀ ਹਿਸਟਰੀ ਮਿਟਾਓ</string>

@@ -186,13 +186,6 @@
     <string name="stop_music_on_task_clear">ऐप हटाने पर संगीत रोकें</string>
     <string name="equalizer">इक्वलाइज़र</string>
     <string name="storage">स्टोरेज</string>
-    <string name="image_cache">इमेज कैश</string>
-    <string name="song_cache">गानों का कैश</string>
-    <string name="unlimited">असीमित</string>
-    <string name="max_image_cache_size">इमेज कैश का ज़्यादा से ज़्यादा साइज़</string>
-    <string name="clear_image_cache">इमेज कैश साफ़ करें</string>
-    <string name="max_song_cache_size">गानों के कैश का ज़्यादा से ज़्यादा साइज़</string>
-    <string name="clear_song_cache">गानों का कैश साफ़ करें</string>
     <string name="privacy">निजता</string>
     <string name="listen_history">सुनने का इतिहास</string>
     <string name="pause_listen_history">सुनने का इतिहास रोकें</string>

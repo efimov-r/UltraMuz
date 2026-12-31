@@ -159,14 +159,7 @@
     <string name="audio_normalization">Normalizace zvuku</string>
     <string name="equalizer">Ekvalizér</string>
     <string name="storage">Úložiště</string>
-    <string name="image_cache">Mezipaměť obrázků</string>
-    <string name="song_cache">Mezipaměť skladeb</string>
-    <string name="unlimited">Neomezená</string>
     <string name="clear_all_downloads">Vymazat všechna stahování</string>
-    <string name="max_image_cache_size">Maximální velikost mezipaměti obrázků</string>
-    <string name="clear_image_cache">Vymazat mezipaměť obrázků</string>
-    <string name="max_song_cache_size">Maximální velikost mezipaměti skladeb</string>
-    <string name="clear_song_cache">Vymazat mezipaměť skladeb</string>
     <string name="privacy">Soukromí</string>
     <string name="pause_listen_history">Pozastavit historii poslechu</string>
     <string name="clear_listen_history">Vymazat historii poslechu</string>

@@ -82,7 +82,6 @@
     <string name="player_and_audio">പ്ലെയറും ഓഡിയോയും</string>
     <string name="persistent_queue">പെർസിസ്റ്റന്റ് കീ</string>
     <string name="equalizer">ഇക്വലൈസർ</string>
-    <string name="unlimited">പരിധിയില്ലാത്ത</string>
     <string name="clear_all_downloads">ഡൗൺലോഡുകൾ എല്ലാം നീക്കം ചെയ്യുക</string>
     <string name="privacy">സ്വകാര്യത</string>
     <string name="pause_search_history">തിരയൽ ചരിത്രം താൽക്കാലികമായി നിർത്തുക</string>
@@ -198,12 +197,6 @@
     <string name="skip_silence">നിശബ്ദത ഒഴിവാക്കുക</string>
     <string name="audio_normalization">ശബ്ദ സാധാരണവൽക്കരണം</string>
     <string name="storage">സ്റ്റോറേജ്</string>
-    <string name="image_cache">ചിത്രത്തിന്റെ കാച്ഛ്</string>
-    <string name="song_cache">പാട്ടിന്റെ കാച്ഛ്</string>
-    <string name="max_image_cache_size">പരമാവധി ചിത്രത്തിന്റെ കാച്ഛ് വലുപ്പം</string>
-    <string name="clear_image_cache">ചിത്രത്തിന്റെ കാച്ഛ് കളയുക</string>
-    <string name="max_song_cache_size">പരമാവധി പാട്ടിന്റെ കാച്ഛ് വലുപ്പം</string>
-    <string name="clear_song_cache">പാട്ടിന്റെ കാച്ഛ് കളയുക</string>
     <string name="listen_history">കേട്ടതിന്റെ ചരിത്രം</string>
     <string name="pause_listen_history">കേട്ടതിന്റെ ചരിത്രം നിർത്തുക</string>
     <string name="clear_listen_history">കേട്ടതിന്റെ ചരിത്രം കളയുക</string>

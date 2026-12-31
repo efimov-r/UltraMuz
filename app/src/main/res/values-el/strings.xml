@@ -178,14 +178,7 @@
     <string name="stop_music_on_task_clear">Διακοπή μουσικής στην εργασία εκκαθάριση</string>
     <string name="equalizer">Ισοσταθμιστής</string>
     <string name="storage">Αποθήκευση</string>
-    <string name="image_cache">Κρυφή Μνήμη Εικόνας</string>
-    <string name="song_cache">Κρυφή Μνήμη Τραγουδιών</string>
-    <string name="unlimited">Απεριόριστα</string>
     <string name="clear_all_downloads">Εκκαθάριση όλων των λήψεων</string>
-    <string name="max_image_cache_size">Μέγιστο μέγεθος κρυφής μνήμης εικόνων</string>
-    <string name="clear_image_cache">Εκκαθάριση προσωρινής μνήμης εικόνας</string>
-    <string name="max_song_cache_size">Μέγιστο μέγεθος κρυφής μνήμης τραγουδιού</string>
-    <string name="clear_song_cache">Εκκαθάριση προσωρινής μνήμης τραγουδιών</string>
     <string name="privacy">Απόρρητο</string>
     <string name="pause_listen_history">Παύση ιστορικού ακρόασης</string>
     <string name="clear_listen_history">Εκκαθάριση ιστορικού ακρόασης</string>

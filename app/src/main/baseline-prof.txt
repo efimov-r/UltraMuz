@@ -60229,14 +60229,12 @@ PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableBetterLyricsKey()Landr
 PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableKugouKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableLrcLibKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getEnablePaxsenixKey()Landroidx/datastore/preferences/core/Preferences$Key;
-PLcom/blazify/music/constants/PreferenceKeysKt;->getEnableSongCacheKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getGenreTasteArtistsKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getGenreTasteGenresKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getGenreTasteOpenedKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getGenreTasteScannedAtKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getHistoryDuration()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getLocalMusicFoldersKey()Landroidx/datastore/preferences/core/Preferences$Key;
-PLcom/blazify/music/constants/PreferenceKeysKt;->getMaxSongCacheSizeKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getMiniPlayerDesignKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getPauseSearchHistoryKey()Landroidx/datastore/preferences/core/Preferences$Key;
 PLcom/blazify/music/constants/PreferenceKeysKt;->getPersistentShuffleAcrossQueuesKey()Landroidx/datastore/preferences/core/Preferences$Key;
@@ -72663,7 +72661,6 @@ SPLcom/blazify/music/constants/PreferenceKeysKt;->getLoudnessLevelKey()Landroidx
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getLyricsCacheCleanupV10Key()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getLyricsCacheCleanupV9Key()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getLyricsProviderOrderKey()Landroidx/datastore/preferences/core/Preferences$Key;
-SPLcom/blazify/music/constants/PreferenceKeysKt;->getMaxImageCacheSizeKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getNonArtistsRemovedKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getOnboardingCompletedKey()Landroidx/datastore/preferences/core/Preferences$Key;
 SPLcom/blazify/music/constants/PreferenceKeysKt;->getPauseListenHistoryKey()Landroidx/datastore/preferences/core/Preferences$Key;

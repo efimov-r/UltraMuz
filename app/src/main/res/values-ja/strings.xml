@@ -173,14 +173,7 @@
     <string name="stop_music_on_task_clear">タスクを削除したら再生を停止</string>
     <string name="equalizer">イコライザー</string>
     <string name="storage">ストレージ</string>
-    <string name="image_cache">画像のキャッシュ</string>
-    <string name="song_cache">曲のキャッシュ</string>
-    <string name="unlimited">無制限</string>
     <string name="clear_all_downloads">ダウンロードした曲をすべて削除</string>
-    <string name="max_image_cache_size">画像の最大キャッシュサイズ</string>
-    <string name="clear_image_cache">画像のキャッシュを削除</string>
-    <string name="max_song_cache_size">曲の最大キャッシュサイズ</string>
-    <string name="clear_song_cache">曲のキャッシュを削除</string>
     <string name="privacy">プライバシー</string>
     <string name="listen_history">再生履歴</string>
     <string name="pause_listen_history">再生履歴の記録を停止</string>

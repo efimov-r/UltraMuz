@@ -127,8 +127,6 @@
     <string name="show_downloaded_playlist">பதிவிறக்கியவை பிளேலிஸ்ட்டைக் காட்டு</string>
     <string name="show_top_playlist">டாப் பிளேலிஸ்ட்டைக் காட்டு</string>
     <string name="show_cached_playlist">கேச் செய்தவை பிளேலிஸ்ட்டைக் காட்டு</string>
-    <string name="enable_song_cache">பாடல் கேச்சை இயக்கு</string>
-    <string name="enable_song_cache_desc">பின்னர் வேகமாக இயக்க பாடல்களைத் தானாக கேச் செய்</string>
     <string name="show_uploaded_playlist">பதிவேற்றியவை பிளேலிஸ்ட்டைக் காட்டு</string>
     <string name="shuffle_playlist_first">முதலில் பிளேலிஸ்ட் அல்லது ஆல்பத்தைக் கலக்கு</string>
     <string name="shuffle_playlist_first_desc">கலக்கும்போது, ஒத்த உள்ளடக்கத்திற்குச் செல்வதற்கு முன் தற்போதைய பிளேலிஸ்ட் அல்லது ஆல்பத்தின் எல்லா பாடல்களையும் இயக்கு</string>
@@ -186,10 +184,7 @@
     <string name="auto_download_on_like_desc">நீங்கள் பாடல்களை விரும்பும்போது தானாகப் பதிவிறக்கு</string>
     <string name="swipe_sensitivity">மினி-பிளேயர் ஸ்வைப் உணர்திறன்</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">கேச் செய்த எல்லா பாடல்களையும் அழிக்க வேண்டுமா?</string>
-    <string name="clear_image_cache_dialog">கேச் செய்த எல்லா படங்களையும் அழிக்க வேண்டுமா?</string>
     <string name="clear_downloads_dialog">எல்லா பதிவிறக்கங்களையும் அழிக்க வேண்டுமா?</string>
-    <string name="disable">முடக்கு</string>
     <string name="not_logged_in_youtube">YouTube இல் உள்நுழையவில்லை</string>
     <string name="default_links">ஆதரிக்கப்படும் இணைப்புகளைத் திற</string>
     <string name="open_app_settings_error">ஆப் அமைப்புகளைத் திறக்க முடியவில்லை</string>
@@ -295,9 +290,6 @@
     <string name="advanced_desc">பாடலின் டெம்போ மற்றும் சுருதியைச் சரிசெய்</string>
     <string name="equalizer_desc">ஆடியோ ஈக்வலைசரைத் திற</string>
     <string name="mini_player">மினி-பிளேயர்</string>
-    <string name="cache_size_warning_title">ஒரு நிமிடம்!</string>
-    <string name="cache_size_warning_message">நீங்கள் தேர்ந்தெடுத்த வரம்பு (%1$s) ஆப் தற்போது பயன்படுத்துவதைவிடக் குறைவு. தொடர்ந்தால் கேச் செய்த சில %2$s அகற்றப்படலாம். இருந்தாலும் தொடரவா?</string>
-    <string name="cache_size_warning_confirm">தொடர்</string>
     <string name="album_art_for">%s க்கான ஆல்பம் படம்</string>
     <string name="wrapped_total_albums_title">நீங்கள் கேட்டவை</string>
     <string name="wrapped_total_albums_subtitle">தனித்துவ ஆல்பங்கள்!</string>

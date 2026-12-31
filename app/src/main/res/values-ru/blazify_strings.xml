@@ -66,7 +66,6 @@
     <string name="set_quick_picks">Выбрать тип рекомендаций</string>
     <string name="auto_download_on_like">Автоскачивание при отметке «Нравится»</string>
     <string name="auto_download_on_like_desc">Автоматически скачивать треки, отмечаемые как понравившиеся</string>
-    <string name="clear_song_cache_dialog">Вы уверены, что хотите очистить все закэшированные треки?</string>
     <string name="clear_downloads_dialog">Вы уверены, что хотите очистить все скачанные?</string>
     <string name="not_logged_in_youtube">Вы не вошли в YouTube</string>
     <string name="default_links">Открыть поддерживаемые ссылки</string>
@@ -82,10 +81,8 @@
     <string name="information">Информация</string>
     <string name="description">Описание</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="disable">Отключить</string>
     <string name="subscribe">Подписаться</string>
     <string name="subscribed">Вы подписаны</string>
-    <string name="clear_image_cache_dialog">Вы уверены, что хотите очистить все закэшированные изображения?</string>
     <string name="swipe_sensitivity">Чувствительность свайпа мини-плеера</string>
     <string name="now_playing">Сейчас играет</string>
     <string name="close">Закрыть</string>
@@ -126,9 +123,6 @@
     <string name="advanced_desc">Настроить темп и высоту тона трека</string>
     <string name="equalizer_desc">Открыть эквалайзер</string>
     <string name="mini_player">Мини-плеер</string>
-    <string name="cache_size_warning_title">Внимание!</string>
-    <string name="cache_size_warning_message">Выбранный вами лимит (%1$s) меньше текущего объёма используемого кэша. При продолжении часть %2$s может быть удалена. Продолжить?</string>
-    <string name="cache_size_warning_confirm">Продолжить</string>
     <string name="tertiary_color_style">Третичный цвет</string>
     <string name="download_playlist_desc">Скачать все треки для офлайн-прослушивания</string>
     <string name="remove_download_playlist_desc">Удалить все скачанные треки из этого плейлиста</string>
@@ -361,8 +355,6 @@
     <string name="export_option_save">Сохранить в «Документы»</string>
     <string name="qs_tile_music_recognizer">Распознать музыку</string>
     <string name="ai_provider_mistral_help">Откройте https://console.mistral.ai/api-keys</string>
-    <string name="enable_song_cache">Включить кэширование аудио</string>
-    <string name="enable_song_cache_desc">Автоматически кэшировать аудио для более быстрого последующего воспроизведения</string>
     <string name="sleep_timer_stop_after_current_song_title">Остановить в конце текущего трека</string>
     <string name="sleep_timer_stop_after_current_song_description">Ожидает окончания текущего трека перед остановкой</string>
     <string name="sleep_timer_fade_out_title">Плавное затухание</string>

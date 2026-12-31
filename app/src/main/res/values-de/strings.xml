@@ -151,14 +151,7 @@
     <string name="audio_normalization">Audio-Normalisierung</string>
     <string name="equalizer">Equalizer</string>
     <string name="storage">Speicher</string>
-    <string name="image_cache">Bild-Cache</string>
-    <string name="song_cache">Song-Cache</string>
-    <string name="unlimited">Unbegrenzt</string>
     <string name="clear_all_downloads">Alle Downloads löschen</string>
-    <string name="max_image_cache_size">Maximale Größe des Bild-Caches</string>
-    <string name="clear_image_cache">Bild-Cache löschen</string>
-    <string name="max_song_cache_size">Maximale Größe des Song-Cache</string>
-    <string name="clear_song_cache">Song-Cache löschen</string>
     <string name="privacy">Privatsphäre</string>
     <string name="pause_listen_history">Pausieren des Hörverlaufs</string>
     <string name="clear_listen_history">Hörverlauf löschen</string>

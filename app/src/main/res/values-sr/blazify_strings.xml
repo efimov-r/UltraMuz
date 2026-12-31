@@ -125,8 +125,6 @@
     <string name="show_downloaded_playlist">Прикажи плејлисту Преузето</string>
     <string name="show_top_playlist">Прикажи плејлисту Моје најбоље</string>
     <string name="show_cached_playlist">Прикажи плејлисту Кеширано</string>
-    <string name="enable_song_cache">Омогући кеш песама</string>
-    <string name="enable_song_cache_desc">Аутоматски кеширај песме за брже касније пуштање</string>
     <string name="show_uploaded_playlist">Прикажи плејлисту Отпремљено</string>
     <string name="shuffle_playlist_first">Прво промешај плејлисту или албум</string>
     <string name="shuffle_playlist_first_desc">При мешању, пусти све песме из тренутне плејлисте или албума пре преласка на сличан садржај</string>
@@ -184,10 +182,7 @@
     <string name="auto_download_on_like_desc">Аутоматски преузми песме када их лајкујеш</string>
     <string name="swipe_sensitivity">Осетљивост превлачења мини-плејера</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Да ли сигурно желиш да обришеш све кеширане песме?</string>
-    <string name="clear_image_cache_dialog">Да ли сигурно желиш да обришеш све кеширане слике?</string>
     <string name="clear_downloads_dialog">Да ли сигурно желиш да обришеш сва преузимања?</string>
-    <string name="disable">Онемогући</string>
     <string name="not_logged_in_youtube">Ниси пријављен на YouTube</string>
     <string name="default_links">Отварај подржане линкове</string>
     <string name="open_app_settings_error">Није могуће отворити подешавања апликације</string>
@@ -293,9 +288,6 @@
     <string name="advanced_desc">Подеси темпо и висину тона песме</string>
     <string name="equalizer_desc">Отвори аудио еквилајзер</string>
     <string name="mini_player">Мини-плејер</string>
-    <string name="cache_size_warning_title">Сачекај!</string>
-    <string name="cache_size_warning_message">Ограничење које си изабрао (%1$s) мање је од онога што апликација тренутно користи. Ако наставиш, неки кеширани %2$s могу бити уклоњени. Ипак наставити?</string>
-    <string name="cache_size_warning_confirm">Настави</string>
     <string name="album_art_for">Омот албума за %s</string>
     <string name="wrapped_total_albums_title">Слушао си</string>
     <string name="wrapped_total_albums_subtitle">различитих албума!</string>

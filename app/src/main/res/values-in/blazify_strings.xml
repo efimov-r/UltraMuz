@@ -78,9 +78,6 @@
     <string name="auto_download_on_like_desc">Unduh lagu secara otomatis saat Anda menyukainya</string>
     <string name="swipe_sensitivity">Sensitivitas geser mini-player</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Apakah Anda yakin ingin menghapus semua lagu yang tersimpan di cache?</string>
-    <string name="clear_image_cache_dialog">Apakah Anda yakin ingin menghapus semua gambar yang tersimpan?</string>
-    <string name="disable">Nonaktifkan</string>
     <string name="top_length">Panjang daftar Teratas Saya</string>
     <string name="subscribe">Subscribe</string>
     <string name="subscribed">Disubscribe</string>
@@ -121,9 +118,6 @@
     <string name="advanced_desc">Sesuaikan tempo dan nada lagu</string>
     <string name="equalizer_desc">Buka ekualiser audio</string>
     <string name="mini_player">Pemutar mini</string>
-    <string name="cache_size_warning_title">Tunggu dulu!</string>
-    <string name="cache_size_warning_message">Batas yang Anda pilih (%1$s) lebih kecil dari yang sedang digunakan aplikasi. Melanjutkan dapat menyebabkan beberapa %2$s yang tersimpan dihapus. Lanjutkan saja?</string>
-    <string name="cache_size_warning_confirm">Lanjutkan</string>
     <string name="album_art_for">Sampul album untuk %s</string>
     <string name="wrapped_total_albums_title">Anda telah mendengarkan</string>
     <string name="wrapped_total_albums_subtitle">album unik!</string>
@@ -354,8 +348,6 @@
     <string name="export_option_share">Bagikan</string>
     <string name="export_option_save">Simpan ke Dokumen</string>
     <string name="qs_tile_music_recognizer">Kenali musik</string>
-    <string name="enable_song_cache">Aktifkan cache lagu</string>
-    <string name="enable_song_cache_desc">Otomatis simpan cache lagu untuk diputar nanti</string>
     <string name="sleep_timer_stop_after_current_song_title">Berhenti di akhir lagu saat ini</string>
     <string name="sort_ascending">Urutkan naik</string>
     <string name="sort_descending">Urutkan menurun</string>

@@ -22,7 +22,6 @@
     <string name="top_length">Längd på min topplista</string>
     <string name="show_downloaded_playlist">Visa spellistan \"Nedladdade\"</string>
     <string name="past_week">Senaste veckan</string>
-    <string name="clear_song_cache_dialog">Är du säker på att du vill rensa alla cachade låtar?</string>
     <string name="token_adv_login_description">Detta är en AVANCERAD inloggningsmetod. Som ett alternativ till webbportalen kan du ange eller uppdatera din inloggningstoken här. Detta kan till exempel göra det snabbare att logga in på flera enheter. Observera att ogiltiga token-format som appen inte kan tolka kommer att nekas</string>
     <string name="past_month">Senaste månaden</string>
     <string name="past_year">Senaste året</string>
@@ -163,8 +162,6 @@
     <string name="custom_color">Anpassad färg</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="enable_song_cache">Aktivera låtcache</string>
-    <string name="enable_song_cache_desc">Cacha låtar automatiskt för snabbare uppspelning framöver</string>
     <string name="shuffle_playlist_first_desc">Vid blandning spelas alla låtar i den aktuella spellistan eller albumet innan liknande innehåll tar vid</string>
     <string name="prevent_duplicate_tracks_in_queue">Förhindra dubbletter i kön</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">När du lägger till ett spår som redan finns i kön flyttas det från sin tidigare plats i stället för att läggas till igen</string>
@@ -208,8 +205,6 @@
     <string name="export_option_save">Spara i Dokument</string>
     <string name="swipe_sensitivity">Svepkänslighet för minispelaren</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_image_cache_dialog">Är du säker på att du vill rensa alla cachade bilder?</string>
-    <string name="disable">Inaktivera</string>
     <string name="changelog">Ändringslogg</string>
     <string name="changelog_empty">Inga ändringsloggar tillgängliga</string>
     <string name="list_bullet">•</string>
@@ -299,9 +294,6 @@
     <string name="advanced_desc">Justera låtens tempo och tonhöjd</string>
     <string name="equalizer_desc">Öppna equalizern</string>
     <string name="mini_player">Minispelare</string>
-    <string name="cache_size_warning_title">Vänta lite!</string>
-    <string name="cache_size_warning_message">Gränsen du har valt (%1$s) är mindre än vad appen använder just nu. Om du fortsätter kan en del cachade %2$s tas bort. Fortsätta ändå?</string>
-    <string name="cache_size_warning_confirm">Fortsätt</string>
     <string name="album_art_for">Skivomslag för %s</string>
     <string name="wrapped_total_albums_title">Du har lyssnat på</string>
     <string name="wrapped_total_albums_subtitle">olika album!</string>

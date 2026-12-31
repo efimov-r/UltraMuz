@@ -153,14 +153,7 @@
     <string name="stop_music_on_task_clear">Заустави музику при затварању апликације</string>
     <string name="equalizer">Еквилајзер</string>
     <string name="storage">Складиште</string>
-    <string name="image_cache">Кеш слика</string>
-    <string name="song_cache">Кеш песама</string>
-    <string name="unlimited">Неограничено</string>
     <string name="clear_all_downloads">Обриши сва преузимања</string>
-    <string name="max_image_cache_size">Максимална величина кеша слика</string>
-    <string name="clear_image_cache">Обриши кеш слика</string>
-    <string name="max_song_cache_size">Максимална величина кеша песама</string>
-    <string name="clear_song_cache">Обриши кеш песама</string>
     <string name="privacy">Приватност</string>
     <string name="listen_history">Историја слушања</string>
     <string name="pause_listen_history">Паузирај историју слушања</string>

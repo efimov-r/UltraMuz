@@ -71,7 +71,6 @@
     <string name="enable_similar_content">Włącz podobną zawartość</string>
     <string name="auto_download_on_like">Automatyczne pobieranie polubionych utwórów</string>
     <string name="auto_download_on_like_desc">Automatycznie pobieraj utwory, gdy je polubisz</string>
-    <string name="clear_song_cache_dialog">Czy na pewno chcesz wyczyścić wszystkie utwory z pamięci podręcznej?</string>
     <string name="show_cached_playlist">Pokaż playlistę \"Zapisane w pamięci\"</string>
     <string name="not_logged_in_youtube">Niezalogowany do YouTube</string>
     <string name="default_links">Otwórz obsługiwane linki</string>
@@ -82,9 +81,7 @@
     <string name="yt_sync">Automatyczna synchronizacja z kontem</string>
     <string name="more_content">Więcej zawartości</string>
     <string name="swipe_sensitivity">Czułość przesunięcia</string>
-    <string name="clear_image_cache_dialog">Czy na pewno chcesz wyczyścić wszystkie obrazy z pamięci podręcznej?</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="disable">Wyłączyć</string>
     <string name="subscribe">Subskrybuj</string>
     <string name="subscribed">Zasubskrybowano</string>
     <string name="now_playing">Teraz odtwarzane</string>
@@ -127,9 +124,6 @@
     <string name="advanced_desc">Zmień tempo i wysokość dźwięku utworu</string>
     <string name="equalizer_desc">Dostosuj korektor dźwięku</string>
     <string name="mini_player">Miniodtwarzacz</string>
-    <string name="cache_size_warning_title">Czekaj!</string>
-    <string name="cache_size_warning_message">Wybrano limit rozmiaru pamięci podręcznej mniejszy niż ten, którego aplikacja aktualnie używa (%1$s). Jeśli będziesz kontynuować, aplikacja może usunąć część pamięci podręcznej %2$s, aby dopasować ją do nowego limitu. Czy mimo to kontynuować?</string>
-    <string name="cache_size_warning_confirm">Kontynuować</string>
     <string name="download_playlist_desc">Pobierz utwory do odtwarzania w trybie offline</string>
     <string name="remove_download_playlist_desc">Usuń wszystkie pobrane utwory z tej playlisty</string>
     <string name="download_in_progress_desc">Pobieranie w trakcie</string>
@@ -361,8 +355,6 @@
     <string name="delete_uploaded_songs">Usuń przesłane utwory</string>
     <string name="delete_uploaded_songs_confirm">Czy na pewno chcesz usunąć %1$d przesłanych utworów? Tej czynności nie można cofnąć.</string>
     <string name="ai_provider_mistral_help">Odwiedź https://console.mistral.ai/api-keys</string>
-    <string name="enable_song_cache">Włącz buforowanie utworów</string>
-    <string name="enable_song_cache_desc">Automatycznie dodaj piosenki do pamięci podręcznej dla szybszego późniejszego odsłuchu</string>
     <string name="sleep_timer_stop_after_current_song_title">Zatrzymaj gdy piosenka się skończy</string>
     <string name="sort_ascending">Sortuj rosnąco</string>
     <string name="sort_descending">Sortuj malejąco</string>

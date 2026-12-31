@@ -68,7 +68,6 @@
     <string name="swipe_song_to_add">向左滑動歌曲加入播放佇列，或向右滑動加入下首播放</string>
     <string name="auto_download_on_like">自動下載喜歡的歌曲</string>
     <string name="auto_download_on_like_desc">當你點擊喜歡某首歌曲時，將自動下載該歌曲</string>
-    <string name="clear_song_cache_dialog">確定要清除所有快取歌曲嗎?</string>
     <string name="clear_downloads_dialog">確定要清除所有下載內容嗎?</string>
     <string name="not_logged_in_youtube">未登入 YouTube</string>
     <string name="description">說明</string>
@@ -80,8 +79,6 @@
     <string name="more_content">更多內容</string>
     <string name="swipe_sensitivity">迷你播放器滑動靈敏度</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_image_cache_dialog">確定要清除所有快取的圖片嗎?</string>
-    <string name="disable">禁用</string>
     <string name="subscribe">訂閱</string>
     <string name="subscribed">已訂閱</string>
     <string name="starting_radio">電台開始中…</string>
@@ -141,7 +138,6 @@
     <string name="no_profiles">無等化器設定檔</string>
     <string name="system_equalizer">系統等化器</string>
     <string name="eq_disabled">關閉</string>
-    <string name="cache_size_warning_confirm">繼續</string>
     <string name="delete_profile_desc">刪除設定檔</string>
     <string name="delete_profile_confirmation">確定要刪除 %1$s 嗎？刪除後將無法恢復</string>
     <string name="wavy">波浪</string>
@@ -185,8 +181,6 @@
     <string name="keep_screen_on_when_player_is_expanded">播放器最大化時保持螢幕常亮</string>
     <string name="lyrics_provider_selection">選擇歌詞提供者</string>
     <string name="lyrics_provider_selection_desc">選擇要啟用的歌詞提供者</string>
-    <string name="enable_song_cache">啟用歌曲快取</string>
-    <string name="enable_song_cache_desc">自動快取歌曲以便日後播放</string>
     <string name="deleting">正在刪除…</string>
     <string name="deleted_n_songs">已刪除 %1$d 首歌曲</string>
     <string name="delete_uploaded_songs_confirm">您確定要刪除 %1$d 首已上傳的歌曲嗎？此操作無法撤銷</string>
@@ -306,8 +300,6 @@
     <string name="share_desc">分享此歌曲鏈接</string>
     <string name="advanced_desc">調整歌曲的節奏和音調</string>
     <string name="mini_player">迷你播放器</string>
-    <string name="cache_size_warning_title">請稍等！</string>
-    <string name="cache_size_warning_message">您選擇的限制 (%1$s) 小於應用程式目前使用的限制。繼續可能會造成部分快取的 %2$s 被刪除。是否仍然要繼續嗎？</string>
     <string name="album_art_for">%s 的專輯封面</string>
     <string name="wrapped_total_albums_title">你已經聽過了</string>
     <string name="wrapped_total_albums_subtitle">獨特的專輯！</string>

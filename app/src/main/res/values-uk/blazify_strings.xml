@@ -71,7 +71,6 @@
     <string name="show_liked_playlist">Показати список відтворення \"Вподобане\"</string>
     <string name="auto_download_on_like">Автоматично завантажувати вподобані пісні</string>
     <string name="auto_download_on_like_desc">Автоматично завантажувати пісні, які ви вподобали</string>
-    <string name="clear_song_cache_dialog">Ви впевнені, що хочете очистити всі кешовані пісні?</string>
     <string name="clear_downloads_dialog">Ви впевнені, що хочете очистити всі завантаження?</string>
     <string name="not_logged_in_youtube">Ви не ввійшли в YouTube</string>
     <string name="information">Інформація</string>
@@ -83,8 +82,6 @@
     <string name="more_content">Більше контенту</string>
     <string name="swipe_sensitivity">Чутливість проведення по мініпрогравачу</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_image_cache_dialog">Ви дійсно хочете очистити всі кешовані зображення?</string>
-    <string name="disable">Вимкнути</string>
     <string name="subscribe">Підписатися</string>
     <string name="subscribed">Підписані</string>
     <string name="now_playing">Зараз грає</string>
@@ -126,9 +123,6 @@
     <string name="advanced_desc">Змінити темп і висоту тону пісні</string>
     <string name="equalizer_desc">Налаштування аудіоеквалайзера</string>
     <string name="mini_player">Міні-плеєр</string>
-    <string name="cache_size_warning_title">Тримайся!</string>
-    <string name="cache_size_warning_message">Ви вибрали обмеження розміру кешу, менше за те, що зараз використовує програма (%1$s). Якщо ви продовжите, програма може видалити деякі кешовані %2$s, щоб вони відповідали новому ліміту. Продовжити все одно?</string>
-    <string name="cache_size_warning_confirm">Продовжити</string>
     <string name="tertiary_color_style">Третинний колір</string>
     <string name="download_playlist_desc">Завантажте всі пісні для відтворення офлайн</string>
     <string name="remove_download_playlist_desc">Видалити всі завантажені пісні з цього списку відтворення</string>
@@ -222,8 +216,6 @@
     <string name="enable_paxsenix_desc">Високоякісні синхронізовані тексти від API Paxsenix</string>
     <string name="lyrics_provider_selection">Вибір постачальника</string>
     <string name="lyrics_provider_selection_desc">Виберіть сервіси, з яких завантажуватимуться тексти пісень</string>
-    <string name="enable_song_cache">Увімкнути кешування пісень</string>
-    <string name="enable_song_cache_desc">Зберігати треки в кеші для швидшого відтворення в майбутньому</string>
     <string name="prevent_duplicate_tracks_in_queue">Захист від дублікатів у черзі</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">При додаванні треку, який уже є в черзі, він переміститься зі свого попереднього місця, а не дублюватиметься</string>
     <string name="sort_ascending">Сортувати за зростанням</string>

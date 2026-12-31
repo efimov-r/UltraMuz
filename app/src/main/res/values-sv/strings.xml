@@ -153,14 +153,7 @@
     <string name="stop_music_on_task_clear">Stoppa musiken när appen stängs</string>
     <string name="equalizer">Equalizer</string>
     <string name="storage">Lagring</string>
-    <string name="image_cache">Bildcache</string>
-    <string name="song_cache">Låtcache</string>
-    <string name="unlimited">Obegränsad</string>
     <string name="clear_all_downloads">Rensa alla nedladdningar</string>
-    <string name="max_image_cache_size">Maximal storlek på bildcache</string>
-    <string name="clear_image_cache">Rensa bildcache</string>
-    <string name="max_song_cache_size">Maximal storlek på låtcache</string>
-    <string name="clear_song_cache">Rensa låtcache</string>
     <string name="privacy">Integritet</string>
     <string name="listen_history">Lyssningshistorik</string>
     <string name="pause_listen_history">Pausa lyssningshistorik</string>

@@ -153,14 +153,7 @@
     <string name="stop_music_on_task_clear">Tapşırıq təmizlənəndə musiqini dayandır</string>
     <string name="equalizer">Ekvalayzer</string>
     <string name="storage">Yaddaş</string>
-    <string name="image_cache">Şəkil keşi</string>
-    <string name="song_cache">Mahnı keşi</string>
-    <string name="unlimited">Limitsiz</string>
     <string name="clear_all_downloads">Bütün yükləmələri təmizlə</string>
-    <string name="max_image_cache_size">Maksimum şəkil keşi ölçüsü</string>
-    <string name="clear_image_cache">Şəkil keşini təmizlə</string>
-    <string name="max_song_cache_size">Maksimum mahnı keşi ölçüsü</string>
-    <string name="clear_song_cache">Mahnı keşini təmizlə</string>
     <string name="privacy">Məxfilik</string>
     <string name="listen_history">Dinləmə tarixçəsi</string>
     <string name="pause_listen_history">Dinləmə tarixçəsini dayandır</string>

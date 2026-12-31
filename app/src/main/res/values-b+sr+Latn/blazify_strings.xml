@@ -133,8 +133,6 @@
     <string name="show_downloaded_playlist">Prikaži plejlistu Preuzeto</string>
     <string name="show_top_playlist">Prikaži plejlistu Moje najbolje</string>
     <string name="show_cached_playlist">Prikaži plejlistu Keširano</string>
-    <string name="enable_song_cache">Omogući keš pesama</string>
-    <string name="enable_song_cache_desc">Automatski keširaj pesme za brže kasnije puštanje</string>
     <string name="show_uploaded_playlist">Prikaži plejlistu Otpremljeno</string>
     <string name="shuffle_playlist_first">Prvo promešaj plejlistu ili album</string>
     <string name="shuffle_playlist_first_desc">Pri mešanju, pusti sve pesme iz trenutne plejliste ili albuma pre prelaska na sličan sadržaj</string>
@@ -192,10 +190,7 @@
     <string name="auto_download_on_like_desc">Automatski preuzmi pesme kada ih lajkuješ</string>
     <string name="swipe_sensitivity">Osetljivost prevlačenja mini-plejera</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Da li sigurno želiš da obrišeš sve keširane pesme?</string>
-    <string name="clear_image_cache_dialog">Da li sigurno želiš da obrišeš sve keširane slike?</string>
     <string name="clear_downloads_dialog">Da li sigurno želiš da obrišeš sva preuzimanja?</string>
-    <string name="disable">Onemogući</string>
     <string name="not_logged_in_youtube">Nisi prijavljen na YouTube</string>
     <string name="default_links">Otvaraj podržane linkove</string>
     <string name="open_app_settings_error">Nije moguće otvoriti podešavanja aplikacije</string>
@@ -300,9 +295,6 @@
     <string name="advanced_desc">Podesi tempo i visinu tona pesme</string>
     <string name="equalizer_desc">Otvori audio ekvilajzer</string>
     <string name="mini_player">Mini-plejer</string>
-    <string name="cache_size_warning_title">Sačekaj!</string>
-    <string name="cache_size_warning_message">Ograničenje koje si izabrao (%1$s) manje je od onoga što aplikacija trenutno koristi. Ako nastaviš, neki keširani %2$s mogu biti uklonjeni. Ipak nastaviti?</string>
-    <string name="cache_size_warning_confirm">Nastavi</string>
     <string name="album_art_for">Omot albuma za %s</string>
     <string name="wrapped_total_albums_title">Slušao si</string>
     <string name="wrapped_total_albums_subtitle">različitih albuma!</string>

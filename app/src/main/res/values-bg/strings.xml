@@ -150,10 +150,8 @@
     <string name="repeat_mode_one">Повтори текущата песен</string>
     <string name="repeat_mode_all">Повтори опашката</string>
     <string name="action_backup">Архивиране</string>
-    <string name="clear_image_cache">Изчисти кеша на изображение</string>
     <string name="backup_create_failed">Неуспешно създаване на резервно копие</string>
     <string name="enable_dynamic_theme">Активирай динамична тема</string>
-    <string name="clear_song_cache">Изчисти кеша на песен</string>
     <string name="queue">Опашка</string>
     <string name="login">Вход</string>
     <string name="pure_black">Чисто черно</string>
@@ -161,14 +159,12 @@
     <string name="queue_searched_songs">Търсени песни</string>
     <string name="player_slider_style">Плъзгащ стил на плейъра</string>
     <string name="content_country">Държава на съдържание по подразбиране</string>
-    <string name="image_cache">Кеш на изображение</string>
     <string name="storage">Съхранение</string>
     <string name="search_history">История на търсене</string>
     <string name="settings">Настройки</string>
     <string name="action_restore">Възстановяване</string>
     <string name="player">Плейър</string>
     <string name="clear_search_history_confirm">Сигурни ли сте, че искате да изчистите цялата история на търсене?</string>
-    <string name="song_cache">Кеш на песен</string>
     <string name="queue_all_songs">Всички песни</string>
     <string name="about">Относно</string>
     <string name="theme">Тема</string>
@@ -194,10 +190,7 @@
     <string name="audio_normalization">Нормализация на звука</string>
     <string name="stop_music_on_task_clear">Спри музиката при изчистване на задачата</string>
     <string name="equalizer">Еквалайзер</string>
-    <string name="unlimited">Неограничен</string>
     <string name="clear_all_downloads">Изчисти всички изтеглени</string>
-    <string name="max_image_cache_size">Максимален размер на кеша за изображение</string>
-    <string name="max_song_cache_size">Максимален размер на кеша на песен</string>
     <string name="privacy">Поверителност</string>
     <string name="listen_history">История на слушане</string>
     <string name="clear_listen_history">Изчисти историята на слушане</string>

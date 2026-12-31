@@ -188,14 +188,7 @@
     <string name="audio_normalization">Äänen normalisointi</string>
     <string name="equalizer">Taajuuskorjain</string>
     <string name="storage">Tallennustila</string>
-    <string name="image_cache">Kuvavälimuisti</string>
-    <string name="song_cache">Lauluvälimuisti</string>
-    <string name="unlimited">Rajoittamaton</string>
     <string name="clear_all_downloads">Tyhjennä kaikki lataukset</string>
-    <string name="max_image_cache_size">Kuvavälimuistin enimmäiskoko</string>
-    <string name="clear_image_cache">Tyhjennä kuvavälimuisti</string>
-    <string name="max_song_cache_size">Laulujen välimuistin enimmäiskoko</string>
-    <string name="clear_song_cache">Tyhjennä laulujen välimuisti</string>
     <string name="privacy">Tietosuoja</string>
     <string name="pause_listen_history">Keskeytä historian kuuntelu</string>
     <string name="clear_listen_history">Tyhjennä kuunteluhistoria</string>

@@ -71,10 +71,7 @@
     <string name="auto_download_on_like_desc">Автоматично сваляй песни при харесване</string>
     <string name="swipe_sensitivity">Чувствителност на жестовете в мини плеъра</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Сигурни ли сте, че искате да изчистите всички кеширани песни?</string>
-    <string name="clear_image_cache_dialog">Сигурни ли сте, че искате да изчистите всички кеширани изображения?</string>
     <string name="clear_downloads_dialog">Наистина ли искате да изчистите всички изтеглени файлове?</string>
-    <string name="disable">Деактивирай</string>
     <string name="not_logged_in_youtube">Не сте влезли в YouTube</string>
     <string name="default_links">Отвори поддържани връзки</string>
     <string name="open_app_settings_error">Неуспешно отваряне на настройките на приложението</string>
@@ -134,8 +131,6 @@
     <string name="youtube_music_lyrics_note">ЗАБЕЛЕЖКА: Текстовете на песни от YouTube Music ще се показват автоматично, ако няма други източници. Обикновено не са синхронизирани</string>
     <string name="lyrics_provider_selection">Избор на доставчик</string>
     <string name="lyrics_provider_selection_desc">Изберете кои доставчици на текстове да са активирани</string>
-    <string name="enable_song_cache">Активиране на кеша на песни</string>
-    <string name="enable_song_cache_desc">Автоматично кеширане на аудио за по-бързо възпроизвеждане по-късно</string>
     <string name="shuffle_playlist_first">Разбъркайте първо плейлиста или албума</string>
     <string name="shuffle_playlist_first_desc">При разбъркване, възпроизвеждайте всички песни от текущия плейлист или албум, преди да преминете към подобно съдържание</string>
     <string name="prevent_duplicate_tracks_in_queue">Премахване на дубликати в опашката</string>
@@ -184,9 +179,6 @@
     <string name="add_to_queue_desc">Добави в края на опашката</string>
     <string name="add_to_playlist_desc">Добави в плейлист</string>
     <string name="mini_player">Мини-плейър</string>
-    <string name="cache_size_warning_title">Внимание!</string>
-    <string name="cache_size_warning_message">Лимитът, който сте избрали (%1$s), е по-малък от използвания в момента от приложението. Продължаването може да доведе до премахването на някои кеширани %2$s. Продължаване?</string>
-    <string name="cache_size_warning_confirm">Продължаване</string>
     <string name="wrapped_total_albums_title">Изслушали сте</string>
     <string name="wrapped_total_albums_subtitle">уникални албума!</string>
     <string name="wrapped_top_album_title">Вашият топ албум е</string>

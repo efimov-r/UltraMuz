@@ -56,7 +56,6 @@
     <string name="app_language">Γλώσσα εφαρμογής</string>
     <string name="enable_similar_content">Ενεργοποίηση Παρόμοιου Περιεχομένου</string>
     <string name="similar_content_desc">Αυτόματη προσθήκη περισσότερων παρόμοιων τραγουδιών όταν φτάσει στο τέλος της ουράς</string>
-    <string name="clear_song_cache_dialog">Είστε σίγουροι ότι θέλετε να διαγράψετε όλα τα τραγούδια που είναι στην κρυφή μνήμη;</string>
     <string name="clear_downloads_dialog">Είστε σίγουροι ότι θέλετε να διαγράψετε όλες τις λήψεις;</string>
     <string name="not_logged_in_youtube">Δεν έχετε συνδεθεί στο YouTube</string>
     <string name="default_links">Άνοιγμα υποστηριζόμενων συνδέσμων</string>
@@ -79,8 +78,6 @@
     <string name="auto_download_on_like_desc">Αυτόματη λήψη τραγουδιών όταν έχω πατήσει like</string>
     <string name="swipe_sensitivity">Ευαισθησία ολίσθησης mini player</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_image_cache_dialog">Είστε βέβαιοι ότι θέλετε να διαγράψετε όλες τις εικόνες που έχουν αποθηκευτεί στην προσωρινή μνήμη;</string>
-    <string name="disable">Απενεργοποίηση</string>
     <string name="subscribe">Εγραφή</string>
     <string name="subscribed">Οι εγραφές μου</string>
     <string name="more_content">Περισσότερο περιεχόμενο</string>
@@ -144,9 +141,6 @@
     <string name="delete_desc">Μόνιμη διαγραφή αυτού του στοιχείου</string>
     <string name="advanced_desc">Αλλαγή του τέμπο και του τόνου του τραγουδιού</string>
     <string name="equalizer_desc">Ρύθμιση του ισοσταθμιστή ήχου</string>
-    <string name="cache_size_warning_title">Περιμένετε!</string>
-    <string name="cache_size_warning_message">Έχετε επιλέξει ένα όριο μεγέθους προσωρινής μνήμης μικρότερο από αυτό που χρησιμοποιεί επί του παρόντος η εφαρμογή (%1$s). Εάν συνεχίσετε, η εφαρμογή ενδέχεται να καταργήσει ορισμένα %2$s για να ταιριάξει με το νέο όριο. Θέλετε να συνεχίσετε;</string>
-    <string name="cache_size_warning_confirm">Συνέχεια</string>
     <string name="wrapped_total_albums_title">Έχετε ακούσει</string>
     <string name="wrapped_total_albums_subtitle">μοναδικά άλμπουμ</string>
     <string name="wrapped_top_album_title">Το κορυφαίο σας άλμπουμ είναι το</string>
@@ -269,8 +263,6 @@
     <string name="custom_color">Προσαρμοσμένο χρώμα</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="enable_song_cache">Ενεργοποίηση κρυφής μνήμης τραγουδιών</string>
-    <string name="enable_song_cache_desc">Αυτόματη αποθήκευση τραγουδιών στην κρυφή μνήμη για ταχύτερη αναπαραγωγή στο μέλλον</string>
     <string name="prevent_duplicate_tracks_in_queue">Αποτροπή διπλότυπων τραγουδιών στην ουρά</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Όταν προσθέτετε ένα τραγούδι που είναι ήδη στην ουρά, θα μετακινηθεί από την προηγούμενη θέση του αντί να προστεθεί ξανά</string>
     <string name="sort_ascending">Αύξουσα ταξινόμηση</string>

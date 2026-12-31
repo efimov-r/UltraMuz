@@ -59,7 +59,6 @@
     <string name="big">పెద్దది</string>
     <string name="skip_silence">నిశ్శబ్దాన్ని దాటవేయి</string>
     <string name="storage">నిల్వ</string>
-    <string name="unlimited">అపరిమితం</string>
     <string name="about">గురించి</string>
     <string name="songs">పాటలు</string>
     <string name="keep_listening">వింటూ ఉండండి</string>
@@ -185,13 +184,7 @@
     <string name="audio_normalization">ఆడియో సాధారణీకరణ</string>
     <string name="stop_music_on_task_clear">టాస్క్ క్లియర్‌లో మ్యూజిక్ ఆపండి</string>
     <string name="equalizer">సమానంగా</string>
-    <string name="image_cache">చిత్రం కాష్</string>
-    <string name="song_cache">పాట కాష్</string>
     <string name="clear_all_downloads">అన్ని డౌన్‌లోడ్‌లను క్లియర్ చేయి</string>
-    <string name="max_image_cache_size">గరిష్ట చిత్రం కాష్ పరిమాణం</string>
-    <string name="clear_image_cache">చిత్రం కాష్‌ను క్లియర్ చేయండి</string>
-    <string name="max_song_cache_size">గరిష్ట పాట కాష్ పరిమాణం</string>
-    <string name="clear_song_cache">పాట కాష్‌ను క్లియర్ చేయండి</string>
     <string name="privacy">గోప్యత</string>
     <string name="pause_listen_history">విన్న చరిత్రను పాజ్ చేయండి</string>
     <string name="clear_listen_history">వినే చరిత్రను క్లియర్ చేయండి</string>

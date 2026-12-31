@@ -91,7 +91,6 @@
     <string name="similar_content_desc">সারির শেষ প্রান্তে পৌঁছালে স্বয়ংক্রিয়ভাবে আরও একই ধরনের গান যুক্ত করে</string>
     <string name="enable_similar_content">একই ধরনের কন্টেন্ট চালু করুন</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="disable">বন্ধ করুন</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">গিটহাবে দেখুন</string>
     <string name="current_version">বর্তমান সংস্করণ</string>
@@ -255,8 +254,6 @@
     <string name="player_background_style">প্লেয়ার ব্যাকগ্রাউন্ড স্টাইল</string>
     <string name="slim_navbar">পাতলা বটম নেভিগেশন বার</string>
     <string name="show_cached_playlist">ক্যাশ করা প্লেলিস্ট দেখান</string>
-    <string name="enable_song_cache">গানের ক্যাশ চালু করুন</string>
-    <string name="enable_song_cache_desc">ভবিষ্যতে দ্রুত প্লেব্যাকের জন্য গানগুলো স্বয়ংক্রিয়ভাবে ক্যাশ করুন</string>
     <string name="show_uploaded_playlist">আপলোডকৃত প্লেলিস্ট দেখান</string>
     <string name="shuffle_playlist_first">প্রথমে প্লেলিস্ট বা অ্যালবাম শাফেল করুন</string>
     <string name="shuffle_playlist_first_desc">শাফলিং করার সময়, অনুরূপ কন্টেন্টে যাওয়ার আগে বর্তমান প্লেলিস্ট বা অ্যালবামের সব গান চালান</string>
@@ -278,8 +275,6 @@
     <string name="auto_download_on_like">লাইক করলে স্বয়ংক্রিয়ভাবে ডাউনলোড করুন</string>
     <string name="auto_download_on_like_desc">আপনার লাইক করা গানগুলো স্বয়ংক্রিয়ভাবে ডাউনলোড করুন</string>
     <string name="swipe_sensitivity">মিনি-প্লেয়ার swipe সংবেদনশীলতা</string>
-    <string name="clear_song_cache_dialog">আপনি কি নিশ্চিত যে আপনি ক্যাশে থাকা সমস্ত গান মুছে ফেলতে চান?</string>
-    <string name="clear_image_cache_dialog">আপনি কি নিশ্চিত যে আপনি সমস্ত ক্যাশ করা ছবি মুছে ফেলতে চান?</string>
     <string name="clear_downloads_dialog">আপনি কি নিশ্চিত যে আপনি সমস্ত ডাউনলোড মুছে ফেলতে চান?</string>
     <string name="not_logged_in_youtube">ইউটিউবে লগইন করা নেই</string>
     <string name="default_links">সমর্থিত লিঙ্কগুলো খুলুন</string>
@@ -300,9 +295,6 @@
     <string name="history_duration">ইতিহাসের সময়কাল</string>
     <string name="equalizer_desc">অডিও equalizer খুলুন</string>
     <string name="mini_player">মিনি-প্লেয়ার</string>
-    <string name="cache_size_warning_title">একটু দাঁড়ান!</string>
-    <string name="cache_size_warning_message">আপনার নির্বাচিত সীমা (%1$s) অ্যাপটি বর্তমানে যা ব্যবহার করছে তার চেয়ে কম। চালিয়ে গেলে কিছু ক্যাশ করা %2$s মুছে যেতে পারে। তবুও কি এগিয়ে যাবেন?</string>
-    <string name="cache_size_warning_confirm">এগিয়ে যান</string>
     <string name="album_art_for">%s এর জন্য অ্যালবাম আর্ট</string>
     <string name="wrapped_total_albums_title">আপনি শুনেছেন</string>
     <string name="wrapped_total_albums_subtitle">অনন্য অ্যালবাম!</string>

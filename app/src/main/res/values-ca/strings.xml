@@ -159,9 +159,6 @@
     <string name="audio_normalization">Normalització de l’àudio</string>
     <string name="equalizer">Equalitzador</string>
     <string name="storage">Emmagatzematge</string>
-    <string name="image_cache">Memòria cau d’imatges</string>
-    <string name="song_cache">Memòria cau de cançons</string>
-    <string name="unlimited">Il·limitada</string>
     <string name="clear_all_downloads">Neteja totes les baixades</string>
     <string name="privacy">Privadesa</string>
     <string name="clear_listen_history_confirm">Segur que voleu netejar tot l’historial d’escoltes?</string>
@@ -208,10 +205,6 @@
     <string name="auto_load_more_desc">Afegiu més cançons automàticament quan s\'arribi al final de la cua de reproducció, si és possible</string>
     <string name="skip_silence">Saltar el silenci</string>
     <string name="stop_music_on_task_clear">Atura la música al netejar les tasques</string>
-    <string name="max_image_cache_size">Mida màxima del cache de les imatges</string>
-    <string name="clear_image_cache">Neteja el cache de les imatges</string>
-    <string name="max_song_cache_size">Mida màxima del cache de les cançons</string>
-    <string name="clear_song_cache">Neteja el cache de les cançons</string>
     <string name="listen_history">Historial de reproducció</string>
     <string name="pause_listen_history">Atura la recopliació del historial de reproducció</string>
     <string name="clear_listen_history">Neteja l\'historial de reproducció</string>

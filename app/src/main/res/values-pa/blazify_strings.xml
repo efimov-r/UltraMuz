@@ -125,8 +125,6 @@
     <string name="show_downloaded_playlist">ਡਾਊਨਲੋਡ ਕੀਤੇ ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>
     <string name="show_top_playlist">ਟੌਪ ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>
     <string name="show_cached_playlist">ਕੈਸ਼ ਕੀਤੇ ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>
-    <string name="enable_song_cache">ਗੀਤ ਕੈਸ਼ੇ ਚਾਲੂ ਕਰੋ</string>
-    <string name="enable_song_cache_desc">ਅੱਗੇ ਤੋਂ ਤੇਜ਼ ਚਲਾਉਣ ਲਈ ਗੀਤ ਆਪਣੇ-ਆਪ ਕੈਸ਼ ਕਰੋ</string>
     <string name="show_uploaded_playlist">ਅੱਪਲੋਡ ਕੀਤੇ ਪਲੇਲਿਸਟ ਦਿਖਾਓ</string>
     <string name="shuffle_playlist_first">ਪਹਿਲਾਂ ਪਲੇਲਿਸਟ ਜਾਂ ਐਲਬਮ ਸ਼ਫਲ ਕਰੋ</string>
     <string name="shuffle_playlist_first_desc">ਸ਼ਫਲ ਕਰਨ ਵੇਲੇ, ਮਿਲਦੀ-ਜੁਲਦੀ ਸਮੱਗਰੀ ’ਤੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਮੌਜੂਦਾ ਪਲੇਲਿਸਟ ਜਾਂ ਐਲਬਮ ਦੇ ਸਾਰੇ ਗੀਤ ਚਲਾਓ</string>
@@ -184,10 +182,7 @@
     <string name="auto_download_on_like_desc">ਗੀਤ ਪਸੰਦ ਕਰਨ ’ਤੇ ਉਹਨਾਂ ਨੂੰ ਆਪਣੇ-ਆਪ ਡਾਊਨਲੋਡ ਕਰੋ</string>
     <string name="swipe_sensitivity">ਮਿੰਨੀ-ਪਲੇਅਰ ਸਵਾਈਪ ਸੰਵੇਦਨਸ਼ੀਲਤਾ</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">ਕੀ ਤੁਸੀਂ ਸੱਚਮੁੱਚ ਸਾਰੇ ਕੈਸ਼ ਕੀਤੇ ਗੀਤ ਸਾਫ਼ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
-    <string name="clear_image_cache_dialog">ਕੀ ਤੁਸੀਂ ਸੱਚਮੁੱਚ ਸਾਰੇ ਕੈਸ਼ ਕੀਤੇ ਚਿੱਤਰ ਸਾਫ਼ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
     <string name="clear_downloads_dialog">ਕੀ ਤੁਸੀਂ ਸੱਚਮੁੱਚ ਸਾਰੇ ਡਾਊਨਲੋਡ ਸਾਫ਼ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
-    <string name="disable">ਬੰਦ ਕਰੋ</string>
     <string name="not_logged_in_youtube">YouTube ਵਿੱਚ ਲਾਗ-ਇਨ ਨਹੀਂ ਕੀਤਾ</string>
     <string name="default_links">ਸਮਰਥਿਤ ਲਿੰਕ ਖੋਲ੍ਹੋ</string>
     <string name="open_app_settings_error">ਐਪ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ</string>
@@ -293,9 +288,6 @@
     <string name="advanced_desc">ਗੀਤ ਦੀ ਰਫ਼ਤਾਰ ਅਤੇ ਪਿੱਚ ਬਦਲੋ</string>
     <string name="equalizer_desc">ਆਡੀਓ ਈਕੋਲਾਈਜ਼ਰ ਖੋਲ੍ਹੋ</string>
     <string name="mini_player">ਮਿੰਨੀ-ਪਲੇਅਰ</string>
-    <string name="cache_size_warning_title">ਜ਼ਰਾ ਰੁਕੋ!</string>
-    <string name="cache_size_warning_message">ਤੁਹਾਡੀ ਚੁਣੀ ਸੀਮਾ (%1$s) ਐਪ ਵੱਲੋਂ ਹੁਣ ਵਰਤੀ ਜਾ ਰਹੀ ਥਾਂ ਤੋਂ ਛੋਟੀ ਹੈ। ਜਾਰੀ ਰੱਖਣ ਨਾਲ ਕੁਝ ਕੈਸ਼ ਕੀਤੇ %2$s ਹਟ ਸਕਦੇ ਹਨ। ਫਿਰ ਵੀ ਜਾਰੀ ਰੱਖੀਏ?</string>
-    <string name="cache_size_warning_confirm">ਜਾਰੀ ਰੱਖੋ</string>
     <string name="album_art_for">%s ਲਈ ਐਲਬਮ ਆਰਟ</string>
     <string name="wrapped_total_albums_title">ਤੁਸੀਂ ਸੁਣੀਆਂ ਹਨ</string>
     <string name="wrapped_total_albums_subtitle">ਵੱਖ-ਵੱਖ ਐਲਬਮਾਂ!</string>

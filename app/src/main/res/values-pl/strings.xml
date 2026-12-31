@@ -167,14 +167,7 @@
     <string name="audio_normalization">Normalizacja audio</string>
     <string name="equalizer">Korektor</string>
     <string name="storage">Pamięć</string>
-    <string name="image_cache">Pamięć podręczna obrazów</string>
-    <string name="song_cache">Pamięć podręczna utworów</string>
-    <string name="unlimited">Nieskończony</string>
     <string name="clear_all_downloads">Wyczyść pobrane</string>
-    <string name="max_image_cache_size">Maksymalny rozmiar pamięci podręcznej obrazów</string>
-    <string name="clear_image_cache">Wyczyść pamięć podręczną obrazów</string>
-    <string name="max_song_cache_size">Maksymalny rozmiar pamięci podręcznej utworów</string>
-    <string name="clear_song_cache">Wyczyść pamięć podręczną utworów</string>
     <string name="privacy">Prywatność</string>
     <string name="pause_listen_history">Wstrzymaj historię odtwarzania</string>
     <string name="clear_listen_history">Wyczyść historię odtwarzania</string>

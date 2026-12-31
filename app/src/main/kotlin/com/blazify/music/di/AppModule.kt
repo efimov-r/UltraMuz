@@ -16,11 +16,8 @@ import androidx.media3.datasource.cache.ContentMetadataMutations
 import androidx.media3.datasource.cache.LeastRecentlyUsedCacheEvictor
 import androidx.media3.datasource.cache.NoOpCacheEvictor
 import androidx.media3.datasource.cache.SimpleCache
-import com.blazify.music.constants.MaxSongCacheSizeKey
 import com.blazify.music.db.InternalDatabase
 import com.blazify.music.db.MusicDatabase
-import com.blazify.music.utils.dataStore
-import com.blazify.music.utils.get
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -33,6 +30,13 @@ import java.io.File
 import java.util.NavigableSet
 import java.util.TreeSet
 import javax.inject.Singleton
+
+/**
+ * Room for about 100 songs: what was played lately and the next few. Songs to keep are downloaded.
+ * In bytes and not in songs: one mix can be ten hours long, and the cache drops songs piece by
+ * piece, so it would have to be taught to count them.
+ */
+private const val SONG_CACHE_BYTES = 512 * 1024 * 1024L
 
 private class LazyCache(
     private val create: () -> SimpleCache,
@@ -167,15 +171,9 @@ object AppModule {
         databaseProvider: DatabaseProvider,
     ): Cache =
         LazyCache {
-            val cacheSize = context.dataStore[MaxSongCacheSizeKey] ?: 1024
-            val evictor =
-                when (cacheSize) {
-                    -1 -> NoOpCacheEvictor()
-                    else -> LeastRecentlyUsedCacheEvictor(cacheSize * 1024 * 1024L)
-                }
             SimpleCache(
                 context.filesDir.resolve("exoplayer"),
-                evictor,
+                LeastRecentlyUsedCacheEvictor(SONG_CACHE_BYTES),
                 databaseProvider,
             )
         }

@@ -136,14 +136,7 @@
     <string name="audio_normalization">অডিও স্বাভাবিকীকরণ</string>
     <string name="equalizer">অডিও টিউনার</string>
     <string name="storage">স্টোরেজ</string>
-    <string name="image_cache">ইমেজ ক্যাশে</string>
-    <string name="song_cache">অডিও ক্যাশে</string>
-    <string name="unlimited">সীমাহীন</string>
     <string name="clear_all_downloads">সমস্ত ডাউনলোড মুছুন</string>
-    <string name="max_image_cache_size">ইমেজ ক্যাশে সর্বাধিক আকার</string>
-    <string name="clear_image_cache">ইমেজ ক্যাশে সাফ করুন</string>
-    <string name="max_song_cache_size">অডিও ক্যাশে সর্বোচ্চ আকার</string>
-    <string name="clear_song_cache">অডিও ক্যাশে সাফ করুন</string>
     <string name="privacy">গোপনীয়তা</string>
     <string name="pause_listen_history">আপনার শোনার ইতিহাস থামান</string>
     <string name="clear_listen_history">আপনার শোনার ইতিহাস সাফ করুন</string>

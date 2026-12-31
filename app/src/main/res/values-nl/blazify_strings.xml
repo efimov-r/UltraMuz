@@ -60,7 +60,6 @@
     <string name="enable_similar_content">Vergelijkbare muziek aanzetten</string>
     <string name="similar_content_desc">Automatisch vergelijkbare nummers toevoegen wanneer het einde van de afspeellijst is bereikt</string>
     <string name="auto_download_on_like">Automatisch downloaden bij het liken</string>
-    <string name="clear_song_cache_dialog">Weet je zeker dat je alle gecached nummers wilt wissen?</string>
     <string name="clear_downloads_dialog">Weet je zeker dat je alle downloads wilt wissen?</string>
     <string name="not_logged_in_youtube">Niet op YouTube ingelogd</string>
     <string name="default_links">Open ondersteunde links</string>
@@ -78,8 +77,6 @@
     <string name="yt_sync">Account automatisch synchroniseren</string>
     <string name="more_content">Meer inhoud</string>
     <string name="swipe_sensitivity">Mini speler swipe gevoeligheid</string>
-    <string name="clear_image_cache_dialog">Weet je zeker dat je gecached afbeeldingen wilt wissen?</string>
-    <string name="disable">Uitschakelen</string>
     <string name="subscribe">Abonneer</string>
     <string name="subscribed">Geabonneerd</string>
     <string name="now_playing">Nu afspelen</string>
@@ -224,8 +221,6 @@
     <string name="custom_color">Eigen kleur</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="enable_song_cache">Nummercache inschakelen</string>
-    <string name="enable_song_cache_desc">Nummers automatisch cachen zodat ze later sneller afspelen</string>
     <string name="shuffle_playlist_first">Eerst afspeellijst of album shufflen</string>
     <string name="shuffle_playlist_first_desc">Bij shufflen eerst alle nummers van de huidige afspeellijst of het album afspelen voordat er vergelijkbare muziek volgt</string>
     <string name="prevent_duplicate_tracks_in_queue">Dubbele nummers in de wachtrij voorkomen</string>
@@ -330,9 +325,6 @@
     <string name="copy_link_hint">Een link naar dit nummer op YouTube Music</string>
     <string name="add_to_library_hint">Bewaar het in je bibliotheek</string>
     <string name="remove_from_library_hint">Haal het uit je bibliotheek</string>
-    <string name="cache_size_warning_title">Wacht even!</string>
-    <string name="cache_size_warning_message">De gekozen limiet (%1$s) is kleiner dan wat de app nu gebruikt. Als je doorgaat, kunnen sommige gecachte %2$s worden verwijderd. Toch doorgaan?</string>
-    <string name="cache_size_warning_confirm">Doorgaan</string>
     <string name="album_art_for">Albumhoes van %s</string>
     <string name="wrapped_total_albums_title">Je hebt geluisterd naar</string>
     <string name="wrapped_total_albums_subtitle">verschillende albums!</string>

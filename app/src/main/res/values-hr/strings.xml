@@ -16,11 +16,8 @@
     <string name="audio_normalization">Normalizacija zvuka</string>
     <string name="equalizer">Ekvilajzer</string>
     <string name="storage">Spremište</string>
-    <string name="image_cache">Predmemorija slika</string>
     <string name="pause_listen_history">Pauziraj povijest slušanja</string>
     <string name="clear_all_downloads">Izbriši sva preuzimanja</string>
-    <string name="max_image_cache_size">Maksimalna veličina predmemorije slika</string>
-    <string name="clear_song_cache">Izbriši predmemoriju pjesama</string>
     <string name="listen_history">Povijest slušanja</string>
     <string name="clear_listen_history">Izbriši povijest slušanja</string>
     <string name="clear_search_history_confirm">Jeste li sigurni da želite izbrisati svu povijest pretrage?</string>
@@ -137,10 +134,6 @@
     <string name="auto_load_more">Automatski učitaj više pjesama</string>
     <string name="auto_load_more_desc">Automatski dodaj više pjesama kada se dosegne kraj reda, ako je moguće</string>
     <string name="stop_music_on_task_clear">Zaustavi glazbu nakon brisanja zadatka</string>
-    <string name="song_cache">Predmemorija pjesama</string>
-    <string name="unlimited">Neograničeno</string>
-    <string name="clear_image_cache">Izbriši predmemoriju slika</string>
-    <string name="max_song_cache_size">Maksimalna veličina predmemorije pjesama</string>
     <string name="privacy">Privatnost</string>
     <string name="clear_listen_history_confirm">Jeste li sigurni da želite izbrisati svu povijest slušanja?</string>
     <string name="search_history">Povijest pretrage</string>

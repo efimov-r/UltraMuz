@@ -18,7 +18,6 @@ import coil3.SingletonImageLoader
 import coil3.disk.DiskCache
 import coil3.disk.directory
 import coil3.memory.MemoryCache
-import coil3.request.CachePolicy
 import coil3.request.allowHardware
 import coil3.request.crossfade
 import com.blazify.innertube.YouTube
@@ -44,7 +43,6 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
 import timber.log.Timber
 import java.io.File
@@ -94,11 +92,6 @@ class App :
         // Off the main thread: the first touch of the player utilities builds the YouTube client,
         // which the screen does not need to be drawn.
         applicationScope.launch(Dispatchers.IO) { YTPlayerUtils.initialize(this@App) }
-
-        // Pre-read Coil cache size on background to avoid runBlocking in newImageLoader
-        applicationScope.launch(Dispatchers.IO) {
-            cachedCoilCacheSize = dataStore.data.map { it[MaxImageCacheSizeKey] ?: 512 }.first()
-        }
 
         // تهيئة إعدادات التطبيق عند الإقلاع
         applicationScope.launch {
@@ -283,14 +276,8 @@ class App :
         }
     }
 
-    @Volatile
-    private var cachedCoilCacheSize: Int? = null
-
-    override fun newImageLoader(context: PlatformContext): ImageLoader {
-        val cacheSize = cachedCoilCacheSize ?: runBlocking {
-            dataStore.data.map { it[MaxImageCacheSizeKey] ?: 512 }.first()
-        }
-        return ImageLoader
+    override fun newImageLoader(context: PlatformContext): ImageLoader =
+        ImageLoader
             .Builder(this)
             .apply {
                 crossfade(true)
@@ -316,21 +303,14 @@ class App :
                         .maxSizePercent(context, 0.15)
                         .build()
                 }
-                if (cacheSize == 0) {
-                    diskCachePolicy(CachePolicy.DISABLED)
-                } else {
-                    diskCache(
-                        DiskCache
-                            .Builder()
-                            .directory(cacheDir.resolve("coil"))
-                            .maxSizeBytes(cacheSize * 1024 * 1024L)
-                            .build(),
-                    )
-                    // Allow reading from disk cache as fallback when network is unavailable
-                    networkCachePolicy(CachePolicy.ENABLED)
-                }
+                diskCache(
+                    DiskCache
+                        .Builder()
+                        .directory(cacheDir.resolve("coil"))
+                        .maxSizeBytes(IMAGE_CACHE_BYTES)
+                        .build(),
+                )
             }.build()
-    }
 
     /**
      * Waits until the launch has finished: Home on screen, then a moment's quiet after it.
@@ -346,6 +326,8 @@ class App :
     }
 
     companion object {
+        private const val IMAGE_CACHE_BYTES = 256 * 1024 * 1024L
+
         suspend fun forgetAccount(context: Context) {
             Timber.d("forgetAccount: Starting logout process")
             com.blazify.music.utils.KeptHome.forget(context)

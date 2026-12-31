@@ -153,14 +153,7 @@
     <string name="stop_music_on_task_clear">Hentikan muzik apabila tugas dikosongkan</string>
     <string name="equalizer">Penyama</string>
     <string name="storage">Storan</string>
-    <string name="image_cache">Cache Imej</string>
-    <string name="song_cache">Cache Lagu</string>
-    <string name="unlimited">Tanpa had</string>
     <string name="clear_all_downloads">Kosongkan semua muat turun</string>
-    <string name="max_image_cache_size">Saiz cache imej maksimum</string>
-    <string name="clear_image_cache">Kosongkan cache imej</string>
-    <string name="max_song_cache_size">Saiz cache lagu maksimum</string>
-    <string name="clear_song_cache">Kosongkan cache lagu</string>
     <string name="privacy">Privasi</string>
     <string name="listen_history">Sejarah pendengaran</string>
     <string name="pause_listen_history">Jeda sejarah pendengaran</string>

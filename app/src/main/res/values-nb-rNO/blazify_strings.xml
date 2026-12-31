@@ -144,8 +144,6 @@
     <string name="custom_color">Egendefinert farge</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="enable_song_cache">Slå på sanghurtiglager</string>
-    <string name="enable_song_cache_desc">Hurtiglagre sanger automatisk for raskere avspilling senere</string>
     <string name="prevent_duplicate_tracks_in_queue">Unngå duplikater i køen</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Når du legger til et spor som allerede er i køen, flyttes det fra den forrige plasseringen i stedet for å legges til på nytt</string>
     <string name="yt_sync">Synkroniser automatisk med kontoen</string>
@@ -190,10 +188,7 @@
     <string name="auto_download_on_like_desc">Last ned sanger automatisk når du liker dem</string>
     <string name="swipe_sensitivity">Sveipefølsomhet for minispilleren</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Er du sikker på at du vil tømme alle hurtiglagrede sanger?</string>
-    <string name="clear_image_cache_dialog">Er du sikker på at du vil tømme alle hurtiglagrede bilder?</string>
     <string name="clear_downloads_dialog">Er du sikker på at du vil fjerne alle nedlastinger?</string>
-    <string name="disable">Slå av</string>
     <string name="not_logged_in_youtube">Ikke logget inn på YouTube</string>
     <string name="default_links">Åpne støttede lenker</string>
     <string name="open_app_settings_error">Kunne ikke åpne appinnstillingene</string>
@@ -299,9 +294,6 @@
     <string name="advanced_desc">Juster sangens tempo og tonehøyde</string>
     <string name="equalizer_desc">Åpne tonekontrollen</string>
     <string name="mini_player">Minispiller</string>
-    <string name="cache_size_warning_title">Vent litt!</string>
-    <string name="cache_size_warning_message">Grensen du har valgt (%1$s) er mindre enn det appen bruker nå. Hvis du fortsetter, kan noen hurtiglagrede %2$s bli fjernet. Fortsette likevel?</string>
-    <string name="cache_size_warning_confirm">Fortsett</string>
     <string name="album_art_for">Albumomslag for %s</string>
     <string name="wrapped_total_albums_title">Du har hørt på</string>
     <string name="wrapped_total_albums_subtitle">ulike album!</string>

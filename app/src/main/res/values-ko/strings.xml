@@ -143,14 +143,7 @@
     <string name="audio_normalization">오디오 음량 평준화</string>
     <string name="equalizer">이퀄라이저</string>
     <string name="storage">저장공간</string>
-    <string name="image_cache">이미지 캐시</string>
-    <string name="song_cache">노래 캐시</string>
-    <string name="unlimited">무제한</string>
     <string name="clear_all_downloads">다운로드 한 곡 모두 지우기</string>
-    <string name="max_image_cache_size">이미지 캐시 최대 크기</string>
-    <string name="clear_image_cache">이미지 캐시 지우기</string>
-    <string name="max_song_cache_size">노래 캐시 최대 크기</string>
-    <string name="clear_song_cache">노래 캐시 지우기</string>
     <string name="privacy">프라이버시</string>
     <string name="pause_listen_history">재생 기록 일시 중지</string>
     <string name="clear_listen_history">재생 기록 지우기</string>

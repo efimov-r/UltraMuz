@@ -136,8 +136,6 @@
     <string name="custom_color">Fərdi rəng</string>
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
-    <string name="enable_song_cache">Mahnı keşini aktiv et</string>
-    <string name="enable_song_cache_desc">Sonra daha tez oxutmaq üçün mahnıları avtomatik keşə yaz</string>
     <string name="shuffle_playlist_first">Əvvəlcə pleylisti və ya albomu qarışdır</string>
     <string name="shuffle_playlist_first_desc">Qarışdırarkən oxşar məzmuna keçməzdən əvvəl cari pleylistin və ya albomun bütün mahnılarını oxut</string>
     <string name="prevent_duplicate_tracks_in_queue">Növbədə təkrar mahnılara yol vermə</string>
@@ -190,10 +188,7 @@
     <string name="auto_download_on_like_desc">Mahnıları bəyəndiyiniz zaman avtomatik yüklə</string>
     <string name="swipe_sensitivity">Mini pleyerdə sürüşdürmə həssaslığı</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Bütün keşlənmiş mahnıları silmək istədiyinizə əminsiniz?</string>
-    <string name="clear_image_cache_dialog">Bütün keşlənmiş şəkilləri silmək istədiyinizə əminsiniz?</string>
     <string name="clear_downloads_dialog">Bütün yükləmələri silmək istədiyinizə əminsiniz?</string>
-    <string name="disable">Deaktiv et</string>
     <string name="not_logged_in_youtube">YouTube-a daxil olunmayıb</string>
     <string name="default_links">Dəstəklənən linkləri aç</string>
     <string name="open_app_settings_error">Tətbiq ayarlarını açmaq mümkün olmadı</string>
@@ -299,9 +294,6 @@
     <string name="advanced_desc">Mahnının tempini və tonunu tənzimlə</string>
     <string name="equalizer_desc">Audio ekvalayzeri aç</string>
     <string name="mini_player">Mini pleyer</string>
-    <string name="cache_size_warning_title">Bir dəqiqə!</string>
-    <string name="cache_size_warning_message">Seçdiyiniz limit (%1$s) tətbiqin hazırda istifadə etdiyindən kiçikdir. Davam etsəniz, keşlənmiş %2$s qismən silinə bilər. Yenə də davam edilsin?</string>
-    <string name="cache_size_warning_confirm">Davam et</string>
     <string name="album_art_for">%s üçün albom üzlüyü</string>
     <string name="wrapped_total_albums_title">Siz dinləmisiniz</string>
     <string name="wrapped_total_albums_subtitle">fərqli albom!</string>

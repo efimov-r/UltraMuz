@@ -113,10 +113,6 @@ val StopMusicOnTaskClearKey = booleanPreferencesKey("stopMusicOnTaskClear")
 val ShufflePlaylistFirstKey = booleanPreferencesKey("shufflePlaylistFirst")
 val PreventDuplicateTracksInQueueKey = booleanPreferencesKey("preventDuplicateTracksInQueue")
 
-val MaxImageCacheSizeKey = intPreferencesKey("maxImageCacheSize")
-val MaxSongCacheSizeKey = intPreferencesKey("maxSongCacheSize")
-val EnableSongCacheKey = booleanPreferencesKey("enableSongCache")
-
 val PauseListenHistoryKey = booleanPreferencesKey("pauseListenHistory")
 
 // The covers chosen for each Search > Browse tile, and when they were chosen (see BrowseArt).

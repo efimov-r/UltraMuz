@@ -56,7 +56,6 @@
     <string name="app_language">Uygulama dili</string>
     <string name="enable_similar_content">Benzer içeriği etkinleştir</string>
     <string name="similar_content_desc">Sıranın sonuna gelindiğinde otomatik olarak benzer şarkılar ekler</string>
-    <string name="clear_song_cache_dialog">Tüm önbelleğe alınmış şarkıları temizlemek istediğinize emin misiniz?</string>
     <string name="clear_downloads_dialog">Tüm indirmeleri temizlemek istediğinize emin misiniz?</string>
     <string name="not_logged_in_youtube">YouTube girişi yapılmadı</string>
     <string name="default_links">Desteklenen bağlantıları aç</string>
@@ -81,8 +80,6 @@
     <string name="auto_download_on_like_desc">Şarkıları beğendiğinizde otomatik olarak indirir</string>
     <string name="swipe_sensitivity">Mini oynatıcı kaydırma hassasiyeti</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_image_cache_dialog">Tüm önbelleğe alınmış görselleri temizlemek istediğinize emin misiniz?</string>
-    <string name="disable">Devre dışı bırak</string>
     <string name="subscribe">Abone ol</string>
     <string name="subscribed">Abone olundu</string>
     <string name="now_playing">Şimdi Oynatılıyor</string>
@@ -124,9 +121,6 @@
     <string name="advanced_desc">Şarkının temposunu ve perdesini ayarla</string>
     <string name="equalizer_desc">Ses ekolayzırını aç</string>
     <string name="mini_player">Mini oynatıcı</string>
-    <string name="cache_size_warning_title">Bekle!</string>
-    <string name="cache_size_warning_message">Seçtiğiniz sınır (%1$s), uygulamanın şu an kullandığından daha küçük. Devam etmek, önbelleğe alınmış bazı %2$s içeriklerinin silinmesine neden olabilir. Yine de devam edilsin mi?</string>
-    <string name="cache_size_warning_confirm">Devam et</string>
     <string name="tertiary_color_style">Üçüncül renk</string>
     <string name="download_playlist_desc">Çevrimdışı dinlemek için tüm şarkıları indir</string>
     <string name="remove_download_playlist_desc">İndirilen tüm şarkıları bu oynatma listesinden kaldır</string>
@@ -357,8 +351,6 @@
     <string name="export_as_csv">CSV olarak dışa aktar</string>
     <string name="export_playlist">Oynatma listesini dışa aktar</string>
     <string name="ai_provider_mistral_help">https://console.mistral.ai/api-keys adresini ziyaret edin</string>
-    <string name="enable_song_cache">Şarkı önbelleğini etkinleştir</string>
-    <string name="enable_song_cache_desc">Daha hızlı oynatma için şarkıları otomatik olarak önbelleğe alın</string>
     <string name="sleep_timer_stop_after_current_song_title">Mevcut şarkının sonunda dur</string>
     <string name="sleep_timer_stop_after_current_song_description">Durmadan önce çalan şarkının bitmesini bekler</string>
     <string name="sleep_timer_fade_out_title">Sesi kısarak bitir</string>

@@ -186,14 +186,7 @@
     <string name="stop_music_on_task_clear">Detener la música cuando se cierre la aplicación</string>
     <string name="equalizer">Ecualizador</string>
     <string name="storage">Almacenamiento</string>
-    <string name="image_cache">Caché de imágenes</string>
-    <string name="song_cache">Caché de canciones</string>
-    <string name="unlimited">Ilimitado</string>
     <string name="clear_all_downloads">Borrar todas las descargas</string>
-    <string name="max_image_cache_size">Tamaño máximo de la caché de la imagen</string>
-    <string name="clear_image_cache">Borrar caché de imágenes</string>
-    <string name="max_song_cache_size">Tamaño máximo del caché de canciones</string>
-    <string name="clear_song_cache">Borrar caché de canciones</string>
     <string name="privacy">Privacidad</string>
     <string name="pause_listen_history">Pausar historial de reproducciones</string>
     <string name="clear_listen_history">Borrar historial de reproducciones</string>

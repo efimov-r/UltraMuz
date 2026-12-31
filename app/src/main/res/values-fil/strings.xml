@@ -178,14 +178,7 @@
     <string name="stop_music_on_task_clear">Ihinto ang musika sa itinigil na gawain</string>
     <string name="equalizer">Pangbalanse</string>
     <string name="storage">Imbakan</string>
-    <string name="image_cache">Cache ng larawan</string>
-    <string name="song_cache">Cache ng kanta</string>
-    <string name="unlimited">Walang limitasyon</string>
     <string name="clear_all_downloads">Alisin ang lahat ng mga download</string>
-    <string name="max_image_cache_size">Pinakamataas na laki ng cache ng larawan</string>
-    <string name="clear_image_cache">Alisin ang mga cache ng larawan</string>
-    <string name="max_song_cache_size">Pinakamataas na laki ng cache ng kanta</string>
-    <string name="clear_song_cache">Alisin ang cache ng kanta</string>
     <string name="privacy">Pagkapribado</string>
     <string name="listen_history">Kasaysayan ng pakikinig</string>
     <string name="pause_listen_history">Ihinto ang kasaysayan ng pakikinig</string>

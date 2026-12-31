@@ -63,10 +63,7 @@
     <string name="auto_download_on_like_desc">Ha a szív ikonnal bekedveli zenéjét, az automatikusan letöltésre is kerül</string>
     <string name="swipe_sensitivity">Mini-lejátszó félrehúzás érzékenység</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">Biztosan ki akarja üríteni az összes gyorsítótárazott zenét?</string>
-    <string name="clear_image_cache_dialog">Biztosan ki akarja üríteni az összes gyorsítótárazott képet?</string>
     <string name="clear_downloads_dialog">Biztosan ki akarja üríteni az összes letöltést?</string>
-    <string name="disable">Letilt</string>
     <string name="not_logged_in_youtube">Nincs bejelentkezve a YouTube-ba</string>
     <string name="default_links">Támogatott hivatkozások megnyitása</string>
     <string name="open_app_settings_error">Nem nyitható meg az app beállítás</string>
@@ -148,8 +145,6 @@
     <string name="youtube_music_lyrics_note">MEGJEGYZÉS: Ha nem áll rendelkezésre más forrás, a Youtube Music dalszöveg jelenik meg. Utóbbi általában nincs összhangban a zenével</string>
     <string name="lyrics_provider_selection">Szolgáltató kiválasztása</string>
     <string name="lyrics_provider_selection_desc">Válassza ki mely dalszöveg szolgáltatót akarja engedélyezni</string>
-    <string name="enable_song_cache">Zene cache-elés engedélyezése</string>
-    <string name="enable_song_cache_desc">Zenék automatikus cache-elése a jövőbeli gyors lejátszáshoz</string>
     <string name="prevent_duplicate_tracks_in_queue">Duplikált számok eltávolítása a lejátszási sorból</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Amennyiben a már a korábban a listában megtalálható dalt újra hozzá kívánja adni, a korábbi dal törlésre kerül az újbóli listázás helyett</string>
     <string name="lyrics_provider_priority">Dalszöveg szolgáltató sorrend</string>
@@ -186,9 +181,6 @@
     <string name="hide_youtube_shorts">YouTube Short-ok elrejtése</string>
     <string name="equalizer_desc">Hangszínszabályzó megnyitása</string>
     <string name="mini_player">Mini-lejátszó</string>
-    <string name="cache_size_warning_title">Várjon!</string>
-    <string name="cache_size_warning_message">A kiválasztott %1$s határérték, kisebb mint amit a lejátszó jelenleg használ. Ha folytatja akkor a %2$s cache-lt adat törlésre kerülhet. Biztosan folytatja?</string>
-    <string name="cache_size_warning_confirm">Tovább</string>
     <string name="album_art_for">%s albumborítója</string>
     <string name="wrapped_total_albums_title">Ezt hallgatta</string>
     <string name="wrapped_total_albums_subtitle">egyedi albumok!</string>

@@ -131,8 +131,6 @@
     <string name="show_downloaded_playlist">డౌన్‌లోడ్ చేసినవి ప్లేలిస్ట్ చూపు</string>
     <string name="show_top_playlist">టాప్ ప్లేలిస్ట్ చూపు</string>
     <string name="show_cached_playlist">కాష్ చేసినవి ప్లేలిస్ట్ చూపు</string>
-    <string name="enable_song_cache">పాటల కాష్ ఆన్ చేయి</string>
-    <string name="enable_song_cache_desc">తర్వాత వేగంగా ప్లే చేయడానికి పాటలను ఆటోమేటిక్‌గా కాష్ చేయి</string>
     <string name="show_uploaded_playlist">అప్‌లోడ్ చేసినవి ప్లేలిస్ట్ చూపు</string>
     <string name="shuffle_playlist_first">ముందుగా ప్లేలిస్ట్ లేదా ఆల్బమ్‌ను షఫుల్ చేయి</string>
     <string name="shuffle_playlist_first_desc">షఫుల్ చేసేటప్పుడు, ఇలాంటి కంటెంట్‌కు వెళ్లే ముందు ప్రస్తుత ప్లేలిస్ట్ లేదా ఆల్బమ్‌లోని అన్ని పాటలను ప్లే చేయి</string>
@@ -190,10 +188,7 @@
     <string name="auto_download_on_like_desc">మీరు పాటలను లైక్ చేసినప్పుడు వాటిని ఆటోమేటిక్‌గా డౌన్‌లోడ్ చేయి</string>
     <string name="swipe_sensitivity">మినీ-ప్లేయర్ స్వైప్ సున్నితత్వం</string>
     <string name="sensitivity_percentage">%1$d%%</string>
-    <string name="clear_song_cache_dialog">కాష్ చేసిన అన్ని పాటలను ఖచ్చితంగా క్లియర్ చేయాలనుకుంటున్నారా?</string>
-    <string name="clear_image_cache_dialog">కాష్ చేసిన అన్ని చిత్రాలను ఖచ్చితంగా క్లియర్ చేయాలనుకుంటున్నారా?</string>
     <string name="clear_downloads_dialog">అన్ని డౌన్‌లోడ్‌లను ఖచ్చితంగా క్లియర్ చేయాలనుకుంటున్నారా?</string>
-    <string name="disable">ఆఫ్ చేయి</string>
     <string name="not_logged_in_youtube">YouTubeకు లాగిన్ కాలేదు</string>
     <string name="default_links">సపోర్ట్ ఉన్న లింక్‌లను తెరువు</string>
     <string name="open_app_settings_error">యాప్ సెట్టింగ్‌లను తెరవలేకపోయాం</string>
@@ -299,9 +294,6 @@
     <string name="advanced_desc">పాట టెంపో మరియు పిచ్ సర్దుబాటు చేయి</string>
     <string name="equalizer_desc">ఆడియో ఈక్వలైజర్ తెరువు</string>
     <string name="mini_player">మినీ-ప్లేయర్</string>
-    <string name="cache_size_warning_title">ఆగండి!</string>
-    <string name="cache_size_warning_message">మీరు ఎంచుకున్న పరిమితి (%1$s) యాప్ ప్రస్తుతం ఉపయోగిస్తున్న దానికంటే తక్కువ. కొనసాగితే కాష్ చేసిన కొన్ని %2$s తీసివేయబడవచ్చు. అయినా కొనసాగాలా?</string>
-    <string name="cache_size_warning_confirm">కొనసాగించు</string>
     <string name="album_art_for">%s ఆల్బమ్ ఆర్ట్</string>
     <string name="wrapped_total_albums_title">మీరు విన్నవి</string>
     <string name="wrapped_total_albums_subtitle">వేర్వేరు ఆల్బమ్‌లు!</string>

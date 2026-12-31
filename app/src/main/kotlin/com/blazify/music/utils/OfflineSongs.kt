@@ -5,12 +5,10 @@
 
 package com.blazify.music.utils
 
-import androidx.media3.datasource.cache.Cache
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.Song
-import com.blazify.music.di.DownloadCache
+import com.blazify.music.playback.DownloadUtil
 import com.blazify.music.playback.SongCache
-import com.blazify.music.playback.savedLength
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.text.Normalizer
@@ -64,26 +62,28 @@ class OfflineSongs
 constructor(
     private val database: MusicDatabase,
     private val songCache: SongCache,
-    @DownloadCache private val downloadCache: Cache,
+    private val downloadUtil: DownloadUtil,
 ) {
     suspend fun all(): List<SavedSong> =
         withContext(Dispatchers.IO) {
-            val ids = (songCache.ids + downloadCache.keys).filterNot { LocalMusic.isLocal(it) }
+            val downloaded = downloadUtil.downloadedIds
+            val ids = (songCache.ids + downloaded).filterNot { LocalMusic.isLocal(it) }
             // A few hundred at a time: Android 10's database takes at most 999 values in one query.
             val saved =
                 ids.chunked(500).flatMap { database.getSongsByIds(it) }.mapNotNull { song ->
-                    val id = song.id
-                    val downloadLength = downloadCache.savedLength(id) ?: song.format?.contentLength
                     val sources =
                         buildSet {
-                            if (downloadLength != null && downloadCache.isCached(id, 0, downloadLength)) add(OfflineSource.DOWNLOADED)
-                            if (songCache.isWhole(id)) add(OfflineSource.CACHED)
+                            if (song.id in downloaded) add(OfflineSource.DOWNLOADED)
+                            if (songCache.isWhole(song.id)) add(OfflineSource.CACHED)
                         }
                     if (sources.isEmpty()) null else SavedSong(song, sources)
                 }
             val local = database.localSongsBlocking().map { SavedSong(it, setOf(OfflineSource.DEVICE)) }
             (saved + local).distinctBy { it.song.id }
         }
+
+    /** Whether all of [id] can be played without a connection. Asks no database, so any thread may call it. */
+    fun has(id: String): Boolean = LocalMusic.isLocal(id) || downloadUtil.isDownloaded(id) || songCache.isWhole(id)
 }
 
 /** Lower case, without accents, so "Beyoncé" is found by typing "beyonce". */

@@ -443,4 +443,9 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 
 - Не возвращать `markCachedIfFullyDownloaded()` в `MusicService.kt`, `songsWithDateDownload()`, `newestDownloadCovers()` и `clearCachedDate()` в `DatabaseDao.kt`, `CoverWithDate.kt`. Условия с `dateDownload` в правках автора заменить на `isDownloaded`.
 
+Скачана ли песня, отвечает `DownloadUtil.isDownloaded()` с 2027-01-01 ([music-files.md](music-files.md), раздел 5, шаг 3):
+
+- `downloadCache.isCached(…)` в правках автора заменить на `downloadUtil.isDownloaded(id)`, вместе с длиной из `format`, которую он для этого читает. `isOnPhone(id)` — это наш `offlineSongs.has(id)`.
+- После слияния искать `downloadCache.isCached` и `isOnPhone` по `app/src`: остаться ничего не должно.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

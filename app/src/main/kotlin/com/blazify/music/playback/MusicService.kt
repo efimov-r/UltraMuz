@@ -189,6 +189,7 @@ import com.blazify.music.utils.NetworkConnectivityObserver
 import com.blazify.music.utils.SyncUtils
 import com.blazify.music.utils.ConnectionHealth
 import com.blazify.music.utils.LocalMusic
+import com.blazify.music.utils.OfflineSongs
 import com.blazify.music.utils.YTPlayerUtils
 import com.blazify.music.utils.cipher.CipherDeobfuscator
 import com.blazify.music.utils.dataStore
@@ -374,6 +375,12 @@ class MusicService :
     @Inject
     @DownloadCache
     lateinit var downloadCache: Cache
+
+    @Inject
+    lateinit var downloadUtil: DownloadUtil
+
+    @Inject
+    lateinit var offlineSongs: OfflineSongs
 
     lateinit var player: ExoPlayer
         private set
@@ -1854,17 +1861,8 @@ class MusicService :
     }
 
     /** Every song that plays without a connection: saved whole, downloaded, or the listener's own files. */
-    private suspend fun songsOnPhone(): List<Song> {
-        val ids = (songCache.ids + downloadCache.keys).filterNot { LocalMusic.isLocal(it) }
-        // A few hundred at a time: Android 10's database takes at most 999 values in one query.
-        val saved =
-            ids.chunked(500).flatMap { database.getSongsByIds(it) }.filter { song ->
-                val downloadLength = downloadCache.savedLength(song.id) ?: song.format?.contentLength
-                songCache.isWhole(song.id) ||
-                    (downloadLength != null && downloadCache.isCached(song.id, 0, downloadLength))
-            }
-        return (saved + database.localSongsBlocking()).distinctBy { it.id }.filterNot { it.song.isEpisode }
-    }
+    private suspend fun songsOnPhone(): List<Song> =
+        offlineSongs.all().map { it.song }.filterNot { it.song.isEpisode }
 
     fun startRadioSeamlessly() {
         if (!playerInitialized.value) {
@@ -2864,7 +2862,7 @@ class MusicService :
                     // A song that cannot start because the connection is dead is not at fault,
                     // and neither is the next one: fresh links and skips only walked the queue
                     // down, a silence at a time, past the songs that are on the phone.
-                    if (!isOnPhone(mediaId) && !canReachYouTube()) {
+                    if (!offlineSongs.has(mediaId) && !canReachYouTube()) {
                         if (player.currentMediaItem?.mediaId != mediaId) return@launch
                         if (carryOnWithoutConnection()) return@launch
                         // This used to wait here for good, with the song "playing" and the
@@ -3243,7 +3241,7 @@ class MusicService :
     private fun skipAheadIfStillOffline(mediaItem: MediaItem?) {
         val id = mediaItem?.mediaId ?: return
         if (!ConnectionHealth.recentlyDead()) return
-        if (isOnPhone(id)) return
+        if (offlineSongs.has(id)) return
         scope.launch {
             if (canReachYouTube() || player.currentMediaItem?.mediaId != id) return@launch
             carryOnWithoutConnection()
@@ -3883,7 +3881,7 @@ class MusicService :
         if (LocalMusic.isLocal(nextId)) return
         // Already answered: a live address, a download, or a song held in the cache.
         if (songUrlCache[nextId]?.isGood == true) return
-        if (downloadCache.isCached(nextId, 0, 1)) return
+        if (downloadUtil.isDownloaded(nextId)) return
         if (dataStore.get(EnableSongCacheKey, true) && songCache.hasStart(nextId)) return
 
         val playback = YTPlayerUtils.playerResponseForPlayback(nextId).getOrNull() ?: return
@@ -3954,7 +3952,7 @@ class MusicService :
         val source = createDataSourceFactory()
         val buffer = ByteArray(SAVE_AHEAD_BUFFER_BYTES)
         for (id in upcoming) {
-            if (LocalMusic.isLocal(id) || id in liveBroadcasts.value) continue
+            if (LocalMusic.isLocal(id) || downloadUtil.isDownloaded(id) || id in liveBroadcasts.value) continue
             // Part of it is here already, from an earlier play, perhaps in another format. Adding
             // to that could mix two files under one name, so it is left to the player as before.
             if (id !in savingAhead && songCache.hasStart(id)) continue
@@ -3970,7 +3968,7 @@ class MusicService :
                     ?: database.formatOnce(id)?.contentLength
                     ?: sizeFromFirstPiece(source, id, buffer)
                     ?: continue
-            if (downloadCache.isCached(id, 0, contentLength) || songCache.isWhole(id)) continue
+            if (songCache.isWhole(id)) continue
 
             var position = 0L
             while (position < contentLength) {
@@ -4071,7 +4069,7 @@ class MusicService :
                 if (index == C.INDEX_UNSET || index == current) break
                 val item = player.getMediaItemAt(index)
                 val id = item.metadata?.id ?: item.mediaId
-                if (isOnPhone(id)) {
+                if (offlineSongs.has(id)) {
                     offlineJumps++
                     Timber.tag(TAG).i("No connection: going ${if (backwards) "back" else "on"} to $id, which is on the phone")
                     movingOnItself = true
@@ -4086,18 +4084,6 @@ class MusicService :
             }
         }
         return false
-    }
-
-    /** Whether all of [id] can be played without a connection. */
-    private fun isOnPhone(id: String): Boolean {
-        if (LocalMusic.isLocal(id) || songCache.isWhole(id)) return true
-        // The download's own record of its length counts too: a downloaded song whose length
-        // the song list never got was taken for one that needs the internet.
-        val length =
-            downloadCache.savedLength(id)
-                ?: runBlocking(Dispatchers.IO) { database.formatOnce(id)?.contentLength }
-                ?: return false
-        return downloadCache.isCached(id, 0, length)
     }
 
     /**
@@ -4330,25 +4316,12 @@ class MusicService :
                 return@Factory dataSpec.withUri(path.toUri())
             }
 
-            val usePlayerCache = dataStore.get(EnableSongCacheKey, true)
-
-            val downloadLength =
-                downloadCache.savedLength(mediaId)
-                    ?: runBlocking(Dispatchers.IO) {
-                        database.song(mediaId).first()?.format?.contentLength
-                    }
-            val requiredLength =
-                when {
-                    dataSpec.length >= 0 -> dataSpec.length
-                    downloadLength != null -> (downloadLength - dataSpec.position).coerceAtLeast(1)
-                    else -> CHUNK_LENGTH // length unknown yet — fall back to old probe size
-                }
-
-            if (downloadCache.isCached(mediaId, dataSpec.position, requiredLength)) {
+            if (downloadUtil.isDownloaded(mediaId)) {
                 recoverSongDeduped(mediaId)
                 return@Factory dataSpec
             }
 
+            val usePlayerCache = dataStore.get(EnableSongCacheKey, true)
             if (usePlayerCache && songCache.holds(mediaId, dataSpec.position, dataSpec.length)) {
                 if (dataSpec.length < 0) Timber.tag(TAG).d("From the song cache: $mediaId")
                 recoverSongDeduped(mediaId)

@@ -8,6 +8,8 @@ package com.blazify.music.playback
 import android.content.Context
 import androidx.media3.common.C
 import androidx.media3.database.StandaloneDatabaseProvider
+import androidx.media3.datasource.DataSpec
+import androidx.media3.datasource.PlaceholderDataSource
 import androidx.media3.datasource.cache.NoOpCacheEvictor
 import androidx.media3.datasource.cache.SimpleCache
 import androidx.test.core.app.ApplicationProvider
@@ -154,6 +156,18 @@ class SongCacheTest {
         assertTrue(cache.holds("song", 0, toTheEnd))
         assertTrue(cache.holds("song", 25, toTheEnd))
         assertFalse(cache.holds("song", 30, toTheEnd)) // past the end there is nothing
+    }
+
+    @Test
+    fun `a read from the very end of a song ends there without going online`() {
+        save(10)
+        cache.rememberLength("song", 10)
+        // Opening the placeholder throws, as the network would without a connection. The player reads
+        // downloads with the same class, and asks for them without looking at the position first.
+        val source = cache.dataSource(PlaceholderDataSource.FACTORY, write = false).createDataSource()
+        source.open(DataSpec.Builder().setUri("song").setKey("song").setPosition(10).build())
+        assertEquals(C.RESULT_END_OF_INPUT, source.read(ByteArray(1), 0, 1))
+        source.close()
     }
 
     @Test

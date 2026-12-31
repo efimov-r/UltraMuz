@@ -384,6 +384,19 @@ constructor(
     fun getDownload(songId: String): Flow<Download?> = downloads.map { it[songId] }
 
     /**
+     * Whether [id] is downloaded. The player, the queue and the lists of saved songs all ask here,
+     * so where a download is kept matters to nobody else.
+     *
+     * It goes by the download itself and not by the mark in the library: a restored backup brings
+     * that mark along without any audio, and such a song does not play without a connection.
+     */
+    fun isDownloaded(id: String): Boolean = isFinishedDownload(downloads.value[id]?.state)
+
+    /** Every downloaded song, by the same rule as [isDownloaded]. */
+    val downloadedIds: Set<String>
+        get() = downloads.value.filterValues { isFinishedDownload(it.state) }.keys
+
+    /**
      * Fetch + cache lyrics for a song that was just downloaded, so they are
      * available offline. Skips when lyrics are already cached or the duration is
      * unknown (fuzzy providers would cache wrong lyrics permanently). NOT_FOUND
@@ -409,3 +422,9 @@ constructor(
         private const val MAX_RETRIES = 3
     }
 }
+
+/**
+ * Whether a download in [state] has all of the song. One still running, stopped, failed or being
+ * deleted does not, and neither does a song nobody asked to download, which has no state at all.
+ */
+internal fun isFinishedDownload(state: Int?): Boolean = state == Download.STATE_COMPLETED

@@ -100,7 +100,8 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 - `utils/potoken` — PO token через WebView.
 - `RadioPicks`, `RadioSession`, `SkipLog` — чем продолжать очередь.
 - `SongCache` — весь доступ к кэшу прослушанного (`@PlayerCache`): целая ли песня, её длина, дослушана ли, чтение, запись, удаление. Длину знает сам кэш, `format` ему не нужен. У песни в кэше куски только одного файла YouTube.
-- `BufferAhead` — загрузка следующей песни заранее; `DownloadUtil`, `ExoDownloadService` — загрузки.
+- `BufferAhead` — загрузка следующей песни заранее; `DownloadUtil`, `ExoDownloadService` — загрузки. Скачана ли песня, отвечает только `DownloadUtil.isDownloaded()`: по состоянию загрузки в памяти, а не по отметке в базе.
+- `utils/OfflineSongs` — что играет без сети: `all()` — все такие песни и где они лежат, `has()` — одна песня.
 
 ### Кэши
 

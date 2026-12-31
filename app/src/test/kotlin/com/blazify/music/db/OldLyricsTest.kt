@@ -66,14 +66,15 @@ class OldLyricsTest {
         val now = LocalDateTime.now()
         database.insert(SongEntity(id = "liked", title = "Liked", liked = true))
         database.insert(SongEntity(id = "library", title = "In the library", inLibrary = now))
-        database.insert(SongEntity(id = "cached", title = "Cached", dateDownload = now))
+        database.insert(SongEntity(id = "downloaded", title = "Downloaded", isDownloaded = true, dateDownload = now))
         database.insert(SongEntity(id = "listed", title = "In a playlist"))
         database.insert(SongEntity(id = "heard", title = "Only heard"))
+        database.insert(SongEntity(id = "cached", title = "Only cached", dateDownload = now)) // dated by an earlier build
         database.insert(PlaylistEntity(id = "playlist", name = "Playlist"))
         database.insert(PlaylistSongMap(playlistId = "playlist", songId = "listed", position = 0))
-        val all = arrayOf("liked", "library", "cached", "listed", "heard")
+        val all = arrayOf("liked", "library", "downloaded", "listed", "heard", "cached")
         saveLyrics(*all)
         database.deleteOldLyrics(keep = 0)
-        assertEquals(listOf("liked", "library", "cached", "listed"), saved(*all))
+        assertEquals(listOf("liked", "library", "downloaded", "listed"), saved(*all))
     }
 }

@@ -1515,10 +1515,8 @@ class MusicService :
 
     /**
      * Registers / refreshes song metadata (title, duration, isVideo)
-     * for [mediaId]. Pure metadata bookkeeping only — does NOT touch [dateDownload].
-     *
-     * Safe to call frequently (e.g. on every dataSpec resolution) since it no longer
-     * has any side effect tied to caching completeness.
+     * for [mediaId]. Pure metadata bookkeeping only, so it is safe to call
+     * frequently (e.g. on every dataSpec resolution).
      */
     private suspend fun recoverSong(
         mediaId: String,
@@ -1621,26 +1619,6 @@ class MusicService :
             } finally {
                 recoveringSongs.remove(mediaId)
             }
-        }
-    }
-
-    /**
-     * Marks [mediaId] as belonging to the Cache Playlist by setting [dateDownload],
-     * but ONLY if the full file is actually present in the song cache. This must
-     * only be called from a genuine "track finished naturally" signal (see
-     * onMediaItemTransition's AUTO-reason handling) — never from raw
-     * dataSpec/chunk resolution, since the player's background prefetch can
-     * finish downloading a short file in seconds, long before the user has
-     * actually listened to it (or even if they skipped away early).
-     *
-     * No-op if already marked downloaded.
-     */
-    private suspend fun markCachedIfFullyDownloaded(mediaId: String) {
-        if (!songCache.isWhole(mediaId)) return
-        val song = database.song(mediaId).first() ?: return
-        if (song.song.dateDownload != null || song.song.isDownloaded) return
-        database.query {
-            update(song.song.copy(dateDownload = java.time.LocalDateTime.now()))
         }
     }
 
@@ -2795,7 +2773,7 @@ class MusicService :
 
         if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO) {
             lastTransitionedMediaId?.let { previousId ->
-                scope.launch(Dispatchers.IO) { markCachedIfFullyDownloaded(previousId) }
+                scope.launch(Dispatchers.IO) { songCache.markPlayed(previousId) }
             }
         }
         lastTransitionedMediaId = mediaItem?.mediaId

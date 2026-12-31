@@ -439,4 +439,8 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - В `OnlineSearchResult.kt` и в списке подсказок `OnlineSearchScreen.kt` не возвращать `YouTubeQueue` и проверку `autoRadioQueue`: там `searchTapQueue()`. У песни по вставленной ссылке (`parsedUrlItem`) они остаются.
 - Из строк `auto_radio_queue_desc` убран поиск, при конфликте оставить наши.
 
+Отметка «дослушана» хранится в кэше с 2027-01-01 ([decisions.md](decisions.md)):
+
+- Не возвращать `markCachedIfFullyDownloaded()` в `MusicService.kt`, `songsWithDateDownload()`, `newestDownloadCovers()` и `clearCachedDate()` в `DatabaseDao.kt`, `CoverWithDate.kt`. Условия с `dateDownload` в правках автора заменить на `isDownloaded`.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

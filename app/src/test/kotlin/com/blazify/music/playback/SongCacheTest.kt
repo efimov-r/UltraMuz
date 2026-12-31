@@ -167,6 +167,42 @@ class SongCacheTest {
         assertTrue(cache.isWhole("song"))
     }
 
+    /** Puts all of a short song in the cache, as saving it ahead does. */
+    private fun saveWhole(id: String) {
+        cache.keepOneFile(id, format(251, 10), fromStart = true)
+        save(10, key = id)
+    }
+
+    @Test
+    fun `songs played to their end are listed, the latest first`() {
+        listOf("first", "second", "saved ahead").forEach(::saveWhole)
+        cache.markPlayed("first", at = 1_000)
+        cache.markPlayed("second", at = 2_000)
+        assertEquals(listOf("second", "first"), cache.played())
+        cache.markPlayed("first", at = 3_000) // heard again: it keeps its place
+        assertEquals(listOf("second", "first"), cache.played())
+    }
+
+    @Test
+    fun `a song that is not whole is not listed`() {
+        cache.keepOneFile("song", format(251, 30), fromStart = true)
+        save(10)
+        cache.markPlayed("song")
+        save(20, position = 10)
+        assertTrue(cache.isWhole("song"))
+        assertTrue(cache.played().isEmpty())
+    }
+
+    @Test
+    fun `the note goes with the audio`() {
+        saveWhole("song")
+        cache.markPlayed("song")
+        cache.remove("song")
+        assertTrue(cache.played().isEmpty())
+        saveWhole("song")
+        assertTrue(cache.played().isEmpty()) // saved again, not heard yet
+    }
+
     @Test
     fun `the last-resort copy is not listed as a song and goes with it`() {
         save(10, key = cache.progressiveKey("song"))

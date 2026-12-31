@@ -38,7 +38,6 @@ import com.blazify.music.db.entities.ArtistRank
 import com.blazify.music.db.entities.ArtistEntity
 import com.blazify.music.db.entities.Event
 import com.blazify.music.db.entities.EventWithSong
-import com.blazify.music.db.entities.CoverWithDate
 import com.blazify.music.db.entities.FormatEntity
 import com.blazify.music.db.entities.LyricsEntity
 import com.blazify.music.db.entities.Playlist
@@ -59,6 +58,8 @@ import com.blazify.music.models.MediaMetadata
 import com.blazify.music.models.toMediaMetadata
 import com.blazify.music.ui.utils.resize
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
 import java.text.Collator
 import java.time.LocalDateTime
@@ -569,7 +570,7 @@ interface DatabaseDao {
     @SuppressWarnings(RoomWarnings.QUERY_MISMATCH)
     @Query(
         """
-        SELECT album.*, count(song.dateDownload) downloadCount
+        SELECT album.*
         FROM album_artist_map
             JOIN album ON album_artist_map.albumId = album.id
             JOIN song ON album_artist_map.albumId = song.albumId
@@ -622,6 +623,19 @@ interface DatabaseDao {
     // variables"), and a big cache or library passes thousands, so the ids go in parts of 500.
     suspend fun getSongsByIds(songIds: List<String>): List<Song> =
         songIds.chunked(500).flatMap { songsByIdsInOneQuery(it) }
+
+    @Transaction
+    @Query("SELECT * FROM song WHERE id IN (:songIds)")
+    fun songsByIdsInOneQueryFlow(songIds: List<String>): Flow<List<Song>>
+
+    /** The songs of [songIds] in the order given, read again when they change. Ones not saved here are left out. */
+    fun songsInOrder(songIds: List<String>): Flow<List<Song>> {
+        if (songIds.isEmpty()) return flowOf(emptyList())
+        return combine(songIds.chunked(500).map { songsByIdsInOneQueryFlow(it) }) { parts ->
+            val songs = parts.flatMap { it }.associateBy { it.id }
+            songIds.mapNotNull { songs[it] }
+        }
+    }
 
 
     @Transaction
@@ -688,15 +702,15 @@ interface DatabaseDao {
 
     /**
      * Deletes the lyrics of songs that were only listened to, all but the [keep] needed last. Songs
-     * someone keeps (liked, in the library or a playlist, downloaded, cached, uploaded or from the
-     * phone) always keep theirs.
+     * someone keeps (liked, in the library or a playlist, downloaded, uploaded or from the phone)
+     * always keep theirs.
      */
     @Query(
         """
         DELETE FROM lyrics WHERE id IN (
             SELECT id FROM lyrics
             WHERE id NOT IN (SELECT id FROM song
-                             WHERE liked OR inLibrary IS NOT NULL OR dateDownload IS NOT NULL
+                             WHERE liked OR inLibrary IS NOT NULL
                                 OR isDownloaded OR isUploaded OR isLocal)
               AND id NOT IN (SELECT songId FROM playlist_song_map)
             ORDER BY rowid DESC
@@ -1420,34 +1434,6 @@ interface DatabaseDao {
 
     @Query("SELECT thumbnailUrl FROM song WHERE isDownloaded = 1 AND thumbnailUrl IS NOT NULL")
     suspend fun downloadedSongThumbnailUrls(): List<String>
-
-    @Query(
-        "SELECT thumbnailUrl, dateDownload FROM song WHERE id IN (:songIds) AND dateDownload IS NOT NULL " +
-            "AND thumbnailUrl IS NOT NULL ORDER BY dateDownload DESC LIMIT :limit",
-    )
-    suspend fun newestDownloadCoversInOneQuery(songIds: List<String>, limit: Int): List<CoverWithDate>
-
-    /** The covers of the [limit] most recently downloaded of [songIds], newest first. */
-    suspend fun newestDownloadCovers(songIds: List<String>, limit: Int): List<String> =
-        songIds.chunked(500)
-            .flatMap { newestDownloadCoversInOneQuery(it, limit) }
-            .sortedByDescending { it.dateDownload }
-            .map { it.thumbnailUrl }
-            .take(limit)
-
-    /** Songs marked as kept whole (played to the end, or downloaded), the newest first: the Cached list's candidates. */
-    @Transaction
-    @Query("SELECT * FROM song WHERE dateDownload IS NOT NULL ORDER BY dateDownload DESC")
-    fun songsWithDateDownload(): Flow<List<Song>>
-
-    /**
-     * Unmarks songs whose cached copy is gone. By column and only for songs that are not
-     * downloaded: writing the whole song row back could undo a download that finished meanwhile.
-     */
-    @Query("UPDATE song SET dateDownload = NULL WHERE id IN (:songIds) AND isDownloaded = 0")
-    fun clearCachedDateInOneQuery(songIds: List<String>)
-
-    fun clearCachedDate(songIds: List<String>) = songIds.chunked(500).forEach { clearCachedDateInOneQuery(it) }
 
     /** The last [limit] songs played, each once, the most recent first. */
     @Transaction

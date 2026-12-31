@@ -73,6 +73,33 @@ constructor(
     }
 
     /**
+     * Notes that [id] was played to its end, which puts it in the Cached list. Only for a song that
+     * is whole here, and the first time stays: the list goes by it.
+     *
+     * To be called only when a song finishes by itself, never when it is read: the songs ahead are
+     * saved before anyone hears them, a short one in seconds, and the list is of what was listened to.
+     *
+     * The note is kept with the audio and goes when the audio goes. Kept in the library, it had to
+     * be compared with the cache over and over, and a deleted download took it away from a song that
+     * was still here.
+     */
+    fun markPlayed(
+        id: String,
+        at: Long = System.currentTimeMillis(),
+    ) {
+        if (!isWhole(id) || playedAt(id) != null) return
+        cache.applyContentMetadataMutations(id, ContentMetadataMutations().set(PLAYED_KEY, at))
+    }
+
+    /** The songs played to their end that are still whole here, the latest first. */
+    fun played(): List<String> =
+        ids
+            .mapNotNull { id -> playedAt(id)?.let { id to it } }
+            .filter { (id, _) -> isWhole(id) }
+            .sortedByDescending { (_, at) -> at }
+            .map { (id, _) -> id }
+
+    /**
      * Keeps what is held of [id] to one file, now that the song is to be read from [format]. False
      * when that cannot be done and the song has to be started over.
      *
@@ -141,6 +168,8 @@ constructor(
             .setUpstreamDataSourceFactory(upstream)
             .apply { if (!write) setCacheWriteDataSinkFactory(null) }
 
+    private fun playedAt(id: String): Long? = cache.getContentMetadata(id).get(PLAYED_KEY, 0L).takeIf { it > 0 }
+
     private fun heldFile(id: String): String? = cache.getContentMetadata(id).get(FILE_KEY, null as String?)
 
     private fun rememberFile(
@@ -164,6 +193,9 @@ constructor(
     private companion object {
         /** Which of YouTube's files a song's cached audio comes from, as "itag/length". */
         const val FILE_KEY = ContentMetadata.KEY_CUSTOM_PREFIX + "file"
+
+        /** When a song was first played to its end, in milliseconds. */
+        const val PLAYED_KEY = ContentMetadata.KEY_CUSTOM_PREFIX + "played"
 
         const val PROGRESSIVE_SUFFIX = "#progressive"
 

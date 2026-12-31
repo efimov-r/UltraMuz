@@ -12,14 +12,12 @@ package com.blazify.music.viewmodels
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import androidx.media3.datasource.cache.Cache
 import com.blazify.innertube.YouTube
 import com.blazify.innertube.models.PlaylistItem
 import com.blazify.innertube.pages.MoodAndGenres
 import com.blazify.innertube.utils.completed
 import com.blazify.music.constants.HiddenSongIdsKey
 import com.blazify.music.db.MusicDatabase
-import com.blazify.music.di.DownloadCache
 import com.blazify.music.db.entities.Artist
 import com.blazify.music.db.entities.Playlist
 import com.blazify.music.db.entities.Song
@@ -42,7 +40,6 @@ class YoursViewModel @Inject constructor(
     @ApplicationContext private val context: Context,
     database: MusicDatabase,
     private val songCache: SongCache,
-    @DownloadCache private val downloadCache: Cache,
 ) : ViewModel() {
 
     // Recently played: distinct songs from the play-event log, newest first.
@@ -79,7 +76,7 @@ class YoursViewModel @Inject constructor(
         .map { it.mapNotNull(Song::thumbnailUrl).take(4) }
         .stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
 
-    // Cached covers: scanned once from the player/download caches.
+    // Cached covers: scanned once from the song cache.
     val cachedThumbnails = MutableStateFlow<List<String>>(emptyList())
 
     // Trending = most-played songs & artists (drives the Yours "Trending" rail).
@@ -122,15 +119,19 @@ class YoursViewModel @Inject constructor(
             }.onFailure { reportException(it) }
         }
         viewModelScope.launch(Dispatchers.IO) {
-            // Retry briefly — the caches may still be warming up when the VM loads.
+            // Retry briefly — the cache may still be warming up when the VM loads.
             repeat(5) {
-                val ids = (songCache.ids + downloadCache.keys).toList()
-                if (ids.isNotEmpty()) {
-                    val covers = database.newestDownloadCovers(ids, limit = 4)
-                    if (covers.isNotEmpty()) {
-                        cachedThumbnails.value = covers
-                        return@launch
-                    }
+                // One song at a time, and no more of them than it takes to fill the card.
+                val covers =
+                    songCache
+                        .played()
+                        .asSequence()
+                        .mapNotNull { database.getSongByIdBlocking(it)?.thumbnailUrl }
+                        .take(4)
+                        .toList()
+                if (covers.isNotEmpty()) {
+                    cachedThumbnails.value = covers
+                    return@launch
                 }
                 kotlinx.coroutines.delay(600)
             }

@@ -182,7 +182,7 @@ constructor(
                 // It belongs solely to onDownloadChanged()'s STATE_COMPLETED branch below,
                 // which only fires once the download has actually finished. Setting it here
                 // (at URL-resolve time, i.e. the moment the download merely *starts*) would
-                // mark the song as "cached" before a single byte is written.
+                // date the download before a single byte is written.
                 // A song already saved is left as it is: writing the same row back told every
                 // song list on screen to read itself again, at each download that started.
                 if (getSongByIdBlocking(mediaId) == null) {

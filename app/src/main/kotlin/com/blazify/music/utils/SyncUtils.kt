@@ -345,7 +345,7 @@ class SyncUtils @Inject constructor(
                 // Finally, delete songs but keep downloaded ones
                 if ("song" in allTables) {
                     Timber.d("[LOGOUT_CLEAR] Deleting songs (keeping downloaded)")
-                    safeRawQuery("DELETE FROM song WHERE dateDownload IS NULL")
+                    safeRawQuery("DELETE FROM song WHERE isDownloaded = 0")
                 }
             }
 
@@ -995,7 +995,7 @@ class SyncUtils @Inject constructor(
 
                     val localSongsBeforeSync = database.playlistSongs(playlistId).first()
                     val downloadedSongIds = localSongsBeforeSync
-                        .filter { it.song.song.isDownloaded || it.song.song.dateDownload != null }
+                        .filter { it.song.song.isDownloaded }
                         .map { it.song.id }
                         .toSet()
 

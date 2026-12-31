@@ -9,12 +9,10 @@ package com.blazify.music.viewmodels
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import androidx.media3.datasource.cache.Cache
 import com.blazify.music.constants.HideExplicitKey
 import com.blazify.music.constants.HideVideoSongsKey
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.Song
-import com.blazify.music.di.DownloadCache
 import com.blazify.music.extensions.filterExplicit
 import com.blazify.music.extensions.filterVideoSongs
 import com.blazify.music.playback.SongCache
@@ -22,16 +20,17 @@ import com.blazify.music.utils.dataStore
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
-import kotlinx.coroutines.launch
 import javax.inject.Inject
 
 @HiltViewModel
@@ -41,64 +40,35 @@ class CachePlaylistViewModel
         @ApplicationContext private val context: Context,
         private val database: MusicDatabase,
         private val songCache: SongCache,
-        @DownloadCache private val downloadCache: Cache,
     ) : ViewModel() {
-        /** When songs whose cached copy is gone were last unmarked; 0 = not yet since the list opened. */
-        @Volatile
-        private var lastHeal = 0L
-
         /**
-         * A look at the caches every few seconds, so a song removed from the cache leaves the list
-         * soon after. Only the caches' own in-memory index is read on each tick, never the database.
+         * A look at the cache every few seconds, so a song played to its end joins the list, and one
+         * removed from the cache leaves it, soon after. Only the cache's own in-memory index is read
+         * on each look, never the database.
          */
-        private val ticks =
+        private val playedIds =
             flow {
                 while (true) {
-                    emit(Unit)
+                    emit(songCache.played())
                     delay(CACHE_CHECK_MS)
                 }
-            }
+            }.distinctUntilChanged()
 
-        // The list is the marked songs (dateDownload set by MusicService's
-        // markCachedIfFullyDownloaded() once a track finishes playing, or by a download) that are
-        // still in one of the caches, newest first. It used to be rebuilt every second by loading
-        // every song in both caches with all its details: with thousands of downloads that was
-        // tens of megabytes a second, it kept the database busy for the downloads, and it ran the
-        // app out of memory. Now the database is read only when songs change, the work runs only
-        // while the list is on screen, and off the main thread.
+        // The list is the songs played to their end that are still whole in the song cache, the
+        // latest first; downloads have a list of their own. It used to be rebuilt every second by
+        // loading every song in both caches with all its details: with thousands of downloads that
+        // was tens of megabytes a second, it kept the database busy for the downloads, and it ran
+        // the app out of memory. Now the database is read only when songs change, the work runs
+        // only while the list is on screen, and off the main thread.
+        @OptIn(ExperimentalCoroutinesApi::class)
         val cachedSongs: StateFlow<List<Song>> =
             combine(
-                database.songsWithDateDownload(),
+                playedIds.flatMapLatest { database.songsInOrder(it) },
                 context.dataStore.data
                     .map { (it[HideExplicitKey] ?: false) to (it[HideVideoSongsKey] ?: false) }
                     .distinctUntilChanged(),
-                ticks,
-            ) { flagged, (hideExplicit, hideVideoSongs), _ ->
-                val candidateIds = songCache.ids + downloadCache.keys
-                val stillValid = mutableListOf<Song>()
-                val gone = mutableListOf<String>()
-
-                for (song in flagged) {
-                    if (song.song.id !in candidateIds) continue
-                    val contentLength = song.format?.contentLength
-                    val stillCached =
-                        song.song.isDownloaded ||
-                            songCache.isWhole(song.song.id) ||
-                            (contentLength != null && downloadCache.isCached(song.song.id, 0, contentLength))
-                    if (stillCached) stillValid += song else gone += song.song.id
-                }
-
-                // Songs whose cached data is gone (evicted, or removed from the cache) are
-                // unmarked so the list and the database stay honest: when the list opens and then
-                // at most once a minute, all of them in one go.
-                val now = System.currentTimeMillis()
-                if (gone.isNotEmpty() && now - lastHeal >= HEAL_EVERY_MS) {
-                    lastHeal = now
-                    viewModelScope.launch(Dispatchers.IO) { database.clearCachedDate(gone) }
-                }
-
-                stillValid
-                    .sortedByDescending { it.song.dateDownload }
+            ) { songs, (hideExplicit, hideVideoSongs) ->
+                songs
                     .filterExplicit(hideExplicit)
                     .filterVideoSongs(hideVideoSongs)
             }.distinctUntilChanged()
@@ -107,6 +77,5 @@ class CachePlaylistViewModel
 
         private companion object {
             const val CACHE_CHECK_MS = 2_000L
-            const val HEAL_EVERY_MS = 60_000L
         }
     }

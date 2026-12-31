@@ -61,10 +61,12 @@ class BigSongListTest {
     fun `the library cards get their count and four covers`() = runBlocking {
         assertEquals(SONGS, database.likedSongsCount().first())
         assertEquals(4, database.downloadedSongThumbnails().first().size)
-        assertEquals(
-            listOf("https://example.com/${SONGS - 1}.jpg", "https://example.com/${SONGS - 2}.jpg"),
-            database.newestDownloadCovers(List(SONGS) { "song$it" }, limit = 2),
-        )
+    }
+
+    @Test
+    fun `a long list keeps the order it was asked in`() = runBlocking {
+        val latestFirst = List(SONGS) { "song${SONGS - 1 - it}" }
+        assertEquals(latestFirst, database.songsInOrder(latestFirst + "not saved").first().map { it.id })
     }
 
     private companion object {

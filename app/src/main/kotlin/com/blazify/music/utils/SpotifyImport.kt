@@ -232,7 +232,7 @@ object SpotifyImport {
     }
 
     /** Words after a title that say which version it is. */
-    private val VERSION_TAIL =
+    internal val VERSION_TAIL =
         setOf("remix", "remastered", "remaster", "version", "edit", "mix", "live", "mono", "stereo", "acoustic", "radio", "original", "theme", "soundtrack", "extended", "single", "album")
 
     private val VERSION_MARK =
@@ -256,7 +256,7 @@ object SpotifyImport {
         return t.replace(Regex("""[^\p{L}\p{N}]+"""), " ").trim()
     }
 
-    private fun splitArtists(text: String): List<String> =
+    internal fun splitArtists(text: String): List<String> =
         text.split(Regex(""",|&| and | x |;|\bfeat\.?|\bft\.?""", RegexOption.IGNORE_CASE))
             .map { normalize(it) }
             .filter { it.isNotEmpty() }

@@ -413,4 +413,9 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - `EditLocalTagsDialog.kt` свой целиком. В `LocalMusic.kt` наши `changeFile()`, `store()`, `titleFromFileName()` и `withoutSiteNames()` вместо `tidy()`: правки автора в `tidy()` и в `scan()` переносить туда вручную.
 - После слияния искать `TagOverride` и `tag_override` по `app/src`: остаться ничего не должно.
 
+Обложки музыки с телефона подбираются по-своему с 2026-12-31 ([decisions.md](decisions.md)):
+
+- Не возвращать `fetchMissingArtwork()` и `DURATION_TOLERANCE_SECONDS` в `LocalMusic.kt`, `LocalMusicArtworkOnlineKey` в `PreferenceKeys.kt`: песню находит наш `LocalSongSearch.kt`.
+- Правки автора в подборе обложек, исполнителя и альбома переносить в `fetchMissingDetails()` и `fillIn()` вручную.
+
 Код, который ходит в YouTube, стараемся не менять, чтобы эти слияния оставались лёгкими; список — [music-files.md](music-files.md), раздел 3. Когда в форке появится своя версия базы, такую же версию автора при слиянии перенумеровать на следующую.

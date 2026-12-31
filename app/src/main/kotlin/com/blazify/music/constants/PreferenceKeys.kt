@@ -14,8 +14,6 @@ import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import java.time.LocalDateTime
 
-val LocalMusicArtworkOnlineKey = booleanPreferencesKey("localMusicArtworkOnline")
-
 val StarPromptDoneKey = booleanPreferencesKey("starPromptDone")
 val StarPromptShownKey = intPreferencesKey("starPromptShown")
 // The star is asked per version: the version the asks belong to and when it was first opened.

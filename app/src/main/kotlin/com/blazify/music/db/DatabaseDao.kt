@@ -726,6 +726,10 @@ interface DatabaseDao {
     @Query("UPDATE song SET albumName = :albumName WHERE id = :id AND isLocal = 1")
     fun updateLocalAlbumName(id: String, albumName: String)
 
+    /** The cover one of the album's files carries. Covers found online are not files. */
+    @Query("SELECT thumbnailUrl FROM song WHERE albumId = :albumId AND isLocal = 1 AND thumbnailUrl LIKE 'file:%' LIMIT 1")
+    fun localAlbumCover(albumId: String): String?
+
     @Transaction
     @Query("SELECT * FROM song WHERE isLocal = 1 ORDER BY dateModified")
     fun localSongsByCreateDateAsc(): Flow<List<Song>>

@@ -19,9 +19,7 @@ import android.provider.Settings
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 import androidx.core.net.toUri
-import com.blazify.innertube.YouTube
 import com.blazify.innertube.models.SongItem
-import com.blazify.music.constants.LocalMusicArtworkOnlineKey
 import com.blazify.music.ui.utils.resize
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.AlbumEntity
@@ -32,7 +30,10 @@ import com.blazify.music.db.entities.SongEntity
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
@@ -43,7 +44,6 @@ import java.time.Instant
 import java.time.LocalDateTime
 import java.time.ZoneId
 import kotlin.coroutines.resume
-import kotlin.math.abs
 import javax.inject.Inject
 import javax.inject.Singleton
 import kotlinx.coroutines.flow.first
@@ -98,9 +98,6 @@ constructor(
             title: String,
         ) = id.startsWith(ALBUM_PREFIX) && title.trim().lowercase() in NOT_ALBUMS
 
-        /** Loose enough for a re-encode, tight enough to reject a different song. */
-        private const val DURATION_TOLERANCE_SECONDS = 5
-
         /** Album art has lived at this address since long before MediaStore grew a thumbnail API. */
         private val ALBUM_ART = Uri.parse("content://media/external/audio/albumart")
 
@@ -126,6 +123,16 @@ constructor(
 
         /** Long enough for Android to read one file again, which takes it a few hundredths of a second. */
         private const val RESCAN_TIMEOUT_MS = 3000L
+
+        private const val LOOKUP_PAUSE_MS = 1000L
+        private const val MAX_FAILED_LOOKUPS = 3
+
+        /** Where songs are looked up online, whatever happens to the screen that asked. */
+        private val lookups = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+
+        /** The last scan's. A new scan starts over with what is still missing. */
+        @Volatile
+        private var lookup: Job? = null
 
         fun isLocal(id: String) = id.startsWith(SONG_PREFIX)
 
@@ -223,11 +230,17 @@ constructor(
             val tags = LocalFileTags.read(context, uri)
             val folderAlbum =
                 tags != null && tags.album == null && (changes.album != null || before.song.albumId == null)
-            store(if (folderAlbum) track.withoutAlbum() else track)
+            val albumCover = track.album?.id?.takeIf { tags?.album != null }?.let(database::localAlbumCover)
+            if (changes.artist?.isBlank() == true) database.clearSongArtists(songId)
+            store(
+                track = if (folderAlbum) track.withoutAlbum() else track.withCover(albumCover),
+                // An album taken out by hand does not come back as the one found online.
+                before = if (changes.album == null) before else before.copy(song = before.song.copy(albumName = null)),
+            )
             runCatching { database.deleteEmptyLocalAlbums() }
             // What has just been taken out by hand is not put straight back.
             if (changes.artist?.isBlank() != true && changes.album?.isBlank() != true) {
-                CoroutineScope(Dispatchers.IO).launch { runCatching { refreshDetails(songId) } }
+                lookups.launch { runCatching { refreshDetails(songId) } }
             }
             result
         }
@@ -282,25 +295,42 @@ constructor(
             // which hands the work to a background executor and returns before
             // any of it has happened. The artwork pass below reads these rows
             // back, so it has to be able to see them.
-            found.forEach(::store)
+            val before = database.localSongsBlocking().associateBy { it.id }
+            found.forEach { store(it, before[it.song.id]) }
             // Folder "albums" left with no songs (see NOT_ALBUMS) go from the library too.
             runCatching { database.deleteEmptyLocalAlbums() }
 
             Timber.tag("LocalMusic").i("scan found ${found.size} tracks")
 
-            // Files that carried their own cover are already done. The rest are
-            // looked up unless that has been turned off, which is the only part
-            // of this that touches the network at all.
-            if (context.dataStore.get(LocalMusicArtworkOnlineKey, true)) {
-                runCatching { fetchMissingArtwork() }
-                    .onFailure { Timber.tag("LocalMusic").w(it, "artwork lookup failed") }
-            }
+            // Files that say everything themselves, and those looked up before, are already
+            // done. The rest is the only part of this that touches the network at all. It goes
+            // on by itself: tied to the screen the scan was started from, it stopped as soon as
+            // somebody left, and most of a large library never got its covers.
+            lookup?.cancel()
+            lookup =
+                lookups.launch {
+                    runCatching { fetchMissingDetails() }
+                        .onFailure { Timber.tag("LocalMusic").w(it, "artwork lookup stopped") }
+                }
 
             found.size
         }
 
-    /** Writes what the file says over what was known of the song. */
-    private fun store(track: Track) {
+    /**
+     * Writes what the file says over the song as it was [before]. What was found online stays
+     * where the file is silent, as long as it is still the same song: wiped by each scan, the
+     * covers had to be looked up again, and without a connection they were simply gone.
+     */
+    private fun store(
+        track: Track,
+        before: Song?,
+    ) {
+        val artistBefore = before?.artists?.firstOrNull()?.name
+        val sameSong =
+            before != null &&
+                LocalSongSearch.isSameSong(track.song.title, track.artist?.name ?: artistBefore, before.song.title, artistBefore)
+        val found = before?.song?.takeIf { sameSong }
+
         database.insert(track.song)
         // A rescan should pick up a retagged file, and insert alone
         // ignores conflicts, so the row is refreshed explicitly.
@@ -308,9 +338,10 @@ constructor(
             id = track.song.id,
             title = track.song.title,
             duration = track.song.duration,
-            thumbnailUrl = track.song.thumbnailUrl,
+            thumbnailUrl = track.song.thumbnailUrl ?: found?.thumbnailUrl?.takeIf { it.startsWith("http") },
             albumId = track.song.albumId,
-            albumName = track.song.albumName,
+            // One with an id was the file's own, and the file no longer names it.
+            albumName = track.song.albumName ?: found?.albumName?.takeIf { found.albumId == null },
             localPath = track.song.localPath,
         )
         // The artist and the album a retagged file named before go, or it would be by both.
@@ -318,7 +349,7 @@ constructor(
             database.insert(it)
             database.insert(SongArtistMap(songId = track.song.id, artistId = it.id, position = 0))
             database.deleteOtherSongArtists(track.song.id, it.id)
-        } ?: database.clearSongArtists(track.song.id)
+        } ?: run { if (!sameSong) database.clearSongArtists(track.song.id) }
         track.album?.let {
             database.insert(it)
             database.insert(SongAlbumMap(songId = track.song.id, albumId = it.id, index = 0))
@@ -327,67 +358,57 @@ constructor(
     }
 
     /**
-     * Fills in artwork the file did not carry.
+     * Fills in what the files did not carry: a cover, an artist, an album.
      *
-     * Only tracks whose picture had to fall back to MediaStore's album-art
-     * table are looked up, so a file with its own cover never causes a request.
-     * A result is accepted only when the duration agrees to within five
-     * seconds: the titles here come from filenames, and a confident wrong
-     * cover is worse than an honest blank one.
+     * Only songs that miss one of them are looked up, and only what is missing
+     * is taken. A result is accepted when it is the same song by name as well as
+     * by length, see [LocalSongSearch]: a confident wrong cover is worse than an
+     * honest blank one.
+     *
+     * One at a time and unhurried: after a hundred quick searches Google took the
+     * network for a robot and answered 403 to the next ones. When it does, or
+     * there is no connection, the rest waits for the next scan.
      */
-    suspend fun fetchMissingArtwork(): Int =
-        withContext(Dispatchers.IO) {
-            var filled = 0
-            var albums = 0
-            // Rows still on MediaStore's album-art fallback, plus any picture
-            // fetched before this asked for a full-size one. A file's own cover
-            // is a file: URL and is never touched.
-            val needing =
-                database.localSongsBlocking().filter {
-                    val art = it.song.thumbnailUrl
-                    val artless = it.artists.isEmpty()
-                    // A file with no album tag has a blank line where the record it
-                    // came from should be, which the same search can answer.
-                    val albumless = it.song.albumName.isNullOrBlank()
-                    artless ||
-                        albumless ||
-                        art == null ||
-                        art.startsWith(ALBUM_ART.toString()) ||
-                        (art.contains("googleusercontent.com") && !art.contains("=w1080"))
+    private suspend fun fetchMissingDetails() {
+        val needing = database.localSongsBlocking().filter(::missesSomething).map { it.id }
+        var filled = 0
+        var failedInARow = 0
+        for (songId in needing) {
+            fillIn(songId)
+                .onSuccess {
+                    failedInARow = 0
+                    if (it) filled++
+                }.onFailure {
+                    Timber.tag("LocalMusic").w("no answer for $songId: ${it.javaClass.simpleName}")
+                    failedInARow++
                 }
+            if (failedInARow == MAX_FAILED_LOOKUPS) break
+            delay(LOOKUP_PAUSE_MS)
+        }
+        Timber.tag("LocalMusic").i("found $filled of ${needing.size} online")
+    }
 
-            for (song in needing) {
-                val query =
-                    listOfNotNull(song.song.title, song.artists.firstOrNull()?.name)
-                        .joinToString(" ")
-                        .trim()
-                if (query.isBlank()) continue
+    private fun missesSomething(song: Song) =
+        song.song.thumbnailUrl == null || song.artists.isEmpty() || song.song.albumName.isNullOrBlank()
 
-                val match =
-                    runCatching {
-                        YouTube
-                            .search(query, YouTube.SearchFilter.FILTER_SONG)
-                            .getOrNull()
-                            ?.items
-                            ?.filterIsInstance<SongItem>()
-                            ?.firstOrNull { candidate ->
-                                val d = candidate.duration ?: return@firstOrNull false
-                                abs(d - song.song.duration) <= DURATION_TOLERANCE_SECONDS
-                            }
-                    }.getOrNull() ?: continue
-
+    /** Whether the song was found, or a failure when the search did not answer. */
+    private suspend fun fillIn(songId: String): Result<Boolean> {
+        // As it is now: in a large library its turn comes minutes after the scan.
+        val song = database.getSongByIdBlocking(songId)?.takeIf(::missesSomething) ?: return Result.success(false)
+        return LocalSongSearch
+            .find(song.song.title, song.artists.firstOrNull()?.name, song.song.duration)
+            .mapCatching { match ->
+                // Edited while the search was on its way, it is not the song that was looked for.
+                if (match == null || database.getSongByIdBlocking(songId) != song) return@mapCatching false
                 // Search results carry a thumbnail sized for a search result,
                 // which is roughly 60px and looks it on a full player screen.
                 // Everything else in the app asks for 1080 the same way.
-                database.updateLocalArtwork(song.song.id, match.thumbnail.resize(1080, 1080))
+                if (song.song.thumbnailUrl == null) database.updateLocalArtwork(song.id, match.thumbnail.resize(1080, 1080))
                 attachArtistIfMissing(song, match)
-                if (attachAlbumIfMissing(song, match)) albums++
-                filled++
+                attachAlbumIfMissing(song, match)
+                true
             }
-
-            Timber.tag("LocalMusic").i("artwork filled for $filled of ${needing.size}, album for $albums")
-            filled
-        }
+    }
 
     /**
      * Give a song an artist when the file never said who it was.
@@ -420,12 +441,11 @@ constructor(
      * Same rules as the artist above: only where the file is silent, and only
      * from the match that already agreed on the title and the length.
      */
-    private fun attachAlbumIfMissing(song: Song, match: SongItem): Boolean {
-        if (!song.song.albumName.isNullOrBlank()) return false
-        val name = match.album?.name?.takeIf { it.isNotBlank() } ?: return false
-        return runCatching { database.updateLocalAlbumName(song.id, name); true }
+    private fun attachAlbumIfMissing(song: Song, match: SongItem) {
+        if (!song.song.albumName.isNullOrBlank()) return
+        val name = match.album?.name?.takeIf { it.isNotBlank() } ?: return
+        runCatching { database.updateLocalAlbumName(song.id, name) }
             .onFailure { Timber.tag("LocalMusic").w(it, "could not attach album for ${song.id}") }
-            .getOrDefault(false)
     }
 
     /**
@@ -436,32 +456,9 @@ constructor(
      * the correction is made. Waiting for the next scan to notice would be a
      * strange thing to make somebody do.
      */
-    suspend fun refreshDetails(songId: String) =
-        withContext(Dispatchers.IO) {
-            if (!context.dataStore.get(LocalMusicArtworkOnlineKey, true)) return@withContext
-            val song = database.localSongsBlocking().firstOrNull { it.id == songId } ?: return@withContext
-            val query =
-                listOfNotNull(song.song.title, song.artists.firstOrNull()?.name)
-                    .joinToString(" ")
-                    .trim()
-            if (query.isBlank()) return@withContext
-
-            val match =
-                runCatching {
-                    YouTube
-                        .search(query, YouTube.SearchFilter.FILTER_SONG)
-                        .getOrNull()
-                        ?.items
-                        ?.filterIsInstance<SongItem>()
-                        ?.firstOrNull { candidate ->
-                            val d = candidate.duration ?: return@firstOrNull false
-                            abs(d - song.song.duration) <= DURATION_TOLERANCE_SECONDS
-                        }
-                }.getOrNull() ?: return@withContext
-
-            database.updateLocalArtwork(songId, match.thumbnail.resize(1080, 1080))
-            attachArtistIfMissing(song, match)
-        }
+    private suspend fun refreshDetails(songId: String) {
+        fillIn(songId)
+    }
 
     /** A directory that actually contains music, and how much. */
     data class Folder(
@@ -507,6 +504,14 @@ constructor(
         val album: AlbumEntity?,
     ) {
         fun withoutAlbum() = copy(song = song.copy(albumId = null, albumName = null), album = null)
+
+        /** With the album's [cover], unless the song has one already. */
+        fun withCover(cover: String?) =
+            if (cover == null || song.thumbnailUrl != null) {
+                this
+            } else {
+                copy(song = song.copy(thumbnailUrl = cover), album = album?.copy(thumbnailUrl = cover))
+            }
     }
 
     /** Every song on the phone the limits let through, or only the file [onlyId]. */
@@ -536,6 +541,8 @@ constructor(
         var skipped = 0
         // Albums whose name is just the folder the file sits in, checked once all files are read.
         val folderNamed = HashSet<String>()
+        // Songs whose files name an album themselves.
+        val namingAlbum = HashSet<String>()
 
         context.contentResolver
             .query(
@@ -605,14 +612,11 @@ constructor(
                     // saved correctly and then never drawn — a blank square in
                     // the list and four blank squares on the library card.
                     //
-                    // The file's own picture frame first, then MediaStore's
-                    // album-art table, which is empty more often than not. A
-                    // row is left with no picture at all rather than an address
+                    // The file's own picture frame first, then its album's, below.
+                    // A row is left with no picture at all rather than an address
                     // that will not open, so the app draws its placeholder
                     // instead of a black square.
-                    val artwork =
-                        embeddedArt(uri, SONG_PREFIX + mediaId)
-                            ?: albumArtIfReadable(albumId)
+                    val ownCover = embeddedArt(uri, SONG_PREFIX + mediaId)
 
                     val fileName = path?.let { File(it).nameWithoutExtension }
                     val androidMisses = path?.substringAfterLast('.', "")?.lowercase() in TAGS_ANDROID_MISSES
@@ -651,6 +655,13 @@ constructor(
                     val folder = path?.let { File(it).parentFile?.name }
                     val likeFolder = !androidMisses && albumName != null && folder != null && albumName.equals(folder, ignoreCase = true)
                     if (likeFolder) folderNamed += albumKey
+
+                    // MediaStore has one picture for all the files it put under a folder's name,
+                    // taken from any of them: a file with no album was shown with the cover of the
+                    // one next to it. So the album has to be one the file itself names.
+                    val namesAlbum = albumName != null && (!likeFolder || LocalFileTags.read(context, uri)?.album != null)
+                    if (namesAlbum) namingAlbum += SONG_PREFIX + mediaId
+                    val artwork = ownCover ?: albumId.takeIf { namesAlbum && !androidMisses }?.let(::albumArtIfReadable)
 
                     tracks +=
                         Track(
@@ -703,6 +714,14 @@ constructor(
                         )
                 }
             }
+
+        // MediaStore looks for an album's picture in one of its files only. When that one has none,
+        // the others still may.
+        val covers =
+            tracks
+                .filter { it.song.id in namingAlbum && it.song.thumbnailUrl?.startsWith("file:") == true }
+                .associate { it.album?.id to it.song.thumbnailUrl }
+        tracks.replaceAll { if (it.song.id in namingAlbum) it.withCover(covers[it.album?.id]) else it }
 
         // An "album" named after its folder is a folder when the name is a known one (Download,
         // Music…) or its songs are by three or more different artists: a real album rarely is.

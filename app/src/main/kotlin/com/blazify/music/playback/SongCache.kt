@@ -15,6 +15,10 @@ import androidx.media3.datasource.cache.ContentMetadata
 import androidx.media3.datasource.cache.ContentMetadataMutations
 import com.blazify.innertube.models.response.PlayerResponse.StreamingData.Format
 import com.blazify.music.di.PlayerCache
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flow
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -98,6 +102,19 @@ constructor(
             .filter { (id, _) -> isWhole(id) }
             .sortedByDescending { (_, at) -> at }
             .map { (id, _) -> id }
+
+    /**
+     * [played], looked at again every few seconds, so a song played to its end joins the Cached list
+     * and its card, and one removed from the cache leaves them, soon after. Only the cache's own
+     * in-memory index is read on each look, never the library.
+     */
+    val playedSongs: Flow<List<String>> =
+        flow {
+            while (true) {
+                emit(played())
+                delay(PLAYED_CHECK_MS)
+            }
+        }.distinctUntilChanged()
 
     /**
      * Puts all that is held of [id] last in line to be let go of, as if it had just been played.
@@ -212,6 +229,8 @@ constructor(
         const val PLAYED_KEY = ContentMetadata.KEY_CUSTOM_PREFIX + "played"
 
         const val PROGRESSIVE_SUFFIX = "#progressive"
+
+        const val PLAYED_CHECK_MS = 2_000L
 
         /** How much of a song of unknown length has to be here for a read to go on from it. */
         const val UNKNOWN_LENGTH_PROBE = 512 * 1024L

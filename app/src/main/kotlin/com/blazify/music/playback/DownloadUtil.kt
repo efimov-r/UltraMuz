@@ -291,20 +291,10 @@ constructor(
                         downloadManager: DownloadManager,
                         download: Download,
                     ) {
-                        val downloadId = download.request.id
-
-                        runCatching {
-                            database.updateDownloadedInfo(downloadId, false, null)
-                        }.onSuccess {
-                            downloads.update { map ->
-                                map.toMutableMap().apply {
-                                    remove(downloadId)
-                                }
-                            }
-                            Timber.tag(TAG).d("Successfully removed download $downloadId from in-memory map")
-                        }.onFailure { error ->
-                            Timber.tag(TAG).e(error, "Failed to update database for removed download $downloadId, keeping in-memory entry")
-                        }
+                        // The library was told when the deleting began: see STATE_REMOVING above. Told again
+                        // here it refused every time, since this runs on the main thread, and the deleted
+                        // download stayed in the list until the app was started again.
+                        downloads.update { it - download.request.id }
                     }
                 }
             )

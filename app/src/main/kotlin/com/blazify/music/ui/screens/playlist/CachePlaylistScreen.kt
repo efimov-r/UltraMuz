@@ -302,8 +302,8 @@ fun CachePlaylistScreen(
                                         playerConnection.playQueue(
                                             ListQueue(
                                                 title = context.getString(R.string.cached_playlist),
-                                                items = cachedSongs.map { it.toMediaItem() },
-                                                startIndex = cachedSongs.indexOfFirst { it.id == song.id }
+                                                items = sortedSongs.map { it.toMediaItem() },
+                                                startIndex = sortedSongs.indexOfFirst { it.id == song.id }
                                             )
                                         )
                                     }

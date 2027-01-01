@@ -15,6 +15,11 @@ import androidx.media3.datasource.cache.NoOpCacheEvictor
 import androidx.media3.datasource.cache.SimpleCache
 import androidx.test.core.app.ApplicationProvider
 import com.blazify.innertube.models.response.PlayerResponse.StreamingData.Format
+import kotlinx.coroutines.flow.onEach
+import kotlinx.coroutines.flow.take
+import kotlinx.coroutines.flow.toList
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -31,12 +36,13 @@ import java.io.File
 @Config(sdk = [33], application = android.app.Application::class)
 class SongCacheTest {
     private val context: Context = ApplicationProvider.getApplicationContext()
+    private val database = StandaloneDatabaseProvider(context) // one for every cache, as in the app: two lock each other out
     private lateinit var files: SimpleCache
     private lateinit var cache: SongCache
 
     @Before
     fun setUp() {
-        files = SimpleCache(File(context.cacheDir, "songs"), NoOpCacheEvictor(), StandaloneDatabaseProvider(context))
+        files = SimpleCache(File(context.cacheDir, "songs"), NoOpCacheEvictor(), database)
         cache = SongCache(files)
     }
 
@@ -220,9 +226,24 @@ class SongCacheTest {
     }
 
     @Test
+    fun `a song removed from the cache leaves the list on screen`() {
+        saveWhole("song")
+        cache.markPlayed("song")
+        val lists =
+            runBlocking {
+                withTimeout(10_000) {
+                    cache.playedSongs
+                        .onEach { if (it.isNotEmpty()) cache.remove("song") }
+                        .take(2)
+                        .toList()
+                }
+            }
+        assertEquals(listOf(listOf("song"), emptyList()), lists)
+    }
+
+    @Test
     fun `a full cache lets go of another song before the one kept longer`() {
-        val full =
-            SimpleCache(File(context.cacheDir, "full"), LeastRecentlyUsedCacheEvictor(30), StandaloneDatabaseProvider(context))
+        val full = SimpleCache(File(context.cacheDir, "full"), LeastRecentlyUsedCacheEvictor(30), database)
         try {
             save(10, key = "playing", into = full)
             save(10, position = 10, key = "playing", into = full)

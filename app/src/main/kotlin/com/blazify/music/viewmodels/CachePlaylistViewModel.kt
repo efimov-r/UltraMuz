@@ -21,13 +21,11 @@ import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.flatMapLatest
-import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
@@ -41,19 +39,6 @@ class CachePlaylistViewModel
         private val database: MusicDatabase,
         private val songCache: SongCache,
     ) : ViewModel() {
-        /**
-         * A look at the cache every few seconds, so a song played to its end joins the list, and one
-         * removed from the cache leaves it, soon after. Only the cache's own in-memory index is read
-         * on each look, never the database.
-         */
-        private val playedIds =
-            flow {
-                while (true) {
-                    emit(songCache.played())
-                    delay(CACHE_CHECK_MS)
-                }
-            }.distinctUntilChanged()
-
         // The list is the songs played to their end that are still whole in the song cache, the
         // latest first; downloads have a list of their own. It used to be rebuilt every second by
         // loading every song in both caches with all its details: with thousands of downloads that
@@ -63,7 +48,7 @@ class CachePlaylistViewModel
         @OptIn(ExperimentalCoroutinesApi::class)
         val cachedSongs: StateFlow<List<Song>> =
             combine(
-                playedIds.flatMapLatest { database.songsInOrder(it) },
+                songCache.playedSongs.flatMapLatest { database.songsInOrder(it) },
                 context.dataStore.data
                     .map { (it[HideExplicitKey] ?: false) to (it[HideVideoSongsKey] ?: false) }
                     .distinctUntilChanged(),
@@ -74,8 +59,4 @@ class CachePlaylistViewModel
             }.distinctUntilChanged()
                 .flowOn(Dispatchers.Default)
                 .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
-
-        private companion object {
-            const val CACHE_CHECK_MS = 2_000L
-        }
     }

@@ -151,6 +151,22 @@
 - **Причина:** Gradle и компилятор Kotlin — два процесса, каждому разрешено до 4 ГБ, а на компьютере 16 ГБ. Если рядом работает Gradle другого проекта, память кончается, и сборку может остановить система.
 - **Как правильно:** собирать одним процессом до 3 ГБ, файлы проекта не менять: `gradlew.bat "-Dorg.gradle.jvmargs=-Xmx3072M -XX:+UseParallelGC" -Pkotlin.compiler.execution.strategy=in-process --max-workers=2 <задача>`. Так компиляция с unit-тестами заняла 10 минут. Процесс Gradle остаётся в памяти и после сборки, освободить её — `gradlew.bat --stop`: он останавливает Gradle только этой версии.
 
+### Тест с двумя `SimpleCache` падает: «database is locked»
+- **Причина:** каждый `StandaloneDatabaseProvider` открывает один и тот же файл `exoplayer_internal.db` своим соединением, и они мешают друг другу (2027-01-02). В приложении провайдер один, `provideDatabaseProvider()` в `AppModule.kt`.
+- **Как правильно:** один провайдер на все кэши теста, как в `SongCacheTest`.
+
+### Проверить приложение без сети, когда adb подключён по Wi-Fi
+- **Причина:** выключить Wi-Fi нельзя, пропадёт и adb.
+- **Как правильно:** закрыть сеть одному приложению: `cmd connectivity set-package-networking-enabled false <id>` и `cmd connectivity set-chain3-enabled true`. Вернуть: то же с `true <id>` и `set-chain3-enabled false`, проверить — `cmd connectivity get-chain3-enabled`. Android при этом считает сеть рабочей: это случай «Wi-Fi есть, интернета нет», а не режим полёта. Проверено на Samsung S24 Ultra с Android 17.
+
+### При проверке плеера через adb легко принять свой промах за баг
+- **Причина:** так было 2027-01-02:
+  - меню песни выезжает около 1,5 секунды, нажатие раньше попадает в соседний пункт;
+  - «Скачать» и «Удалить из скачанных» — одна кнопка, а открытое меню плеера остаётся у песни, для которой открыто, даже если играет уже другая: второе нажатие удаляет загрузку;
+  - `uiautomator dump` падает, если рядом работает mobile-mcp: экран читать снимком;
+  - у эфира в `dumpsys media_session` позиция −1, это норма.
+- **Как правильно:** после каждого нажатия смотреть снимок экрана. Включить нужную песню — `am start -a android.intent.action.VIEW -d https://music.youtube.com/watch?v=<id> <id приложения>`, нужна сеть. Что делает плеер — `dumpsys media_session` и logcat с тегами `MusicService`, `DownloadUtil`, `YTPlayerUtils`, `ExoPlayerImplInternal`: `FETCHING STREAM` — из сети, `From the song cache` — из кэша, ни того ни другого — из скачанного или по адресу, найденному заранее (`Warmed next stream`). Повредить загрузку — debug-сборка (id с `.debug`, ставится рядом) и `run-as <id> rm files/download/…/*.exo`; скобки в `find` через `adb shell` не проходят.
+
 ### Не добавлять `org.json:json`
 - **Причина:** библиотека конфликтует с классами Android, после R8 падает с `NoSuchFieldError`. Она исключена во всех зависимостях.
 - **Как правильно:** `kotlinx.serialization` или встроенный `org.json`.

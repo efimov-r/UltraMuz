@@ -10,6 +10,7 @@ import androidx.media3.common.C
 import androidx.media3.database.StandaloneDatabaseProvider
 import androidx.media3.datasource.DataSpec
 import androidx.media3.datasource.PlaceholderDataSource
+import androidx.media3.datasource.cache.LeastRecentlyUsedCacheEvictor
 import androidx.media3.datasource.cache.NoOpCacheEvictor
 import androidx.media3.datasource.cache.SimpleCache
 import androidx.test.core.app.ApplicationProvider
@@ -73,12 +74,13 @@ class SongCacheTest {
         length: Int,
         position: Long = 0,
         key: String = "song",
+        into: SimpleCache = files,
     ) {
-        val hole = files.startReadWrite(key, position, length.toLong())
-        val file = files.startFile(key, position, length.toLong())
+        val hole = into.startReadWrite(key, position, length.toLong())
+        val file = into.startFile(key, position, length.toLong())
         file.writeBytes(ByteArray(length))
-        files.commitFile(file, length.toLong())
-        files.releaseHoleSpan(hole)
+        into.commitFile(file, length.toLong())
+        into.releaseHoleSpan(hole)
     }
 
     @Test
@@ -215,6 +217,26 @@ class SongCacheTest {
         assertTrue(cache.played().isEmpty())
         saveWhole("song")
         assertTrue(cache.played().isEmpty()) // saved again, not heard yet
+    }
+
+    @Test
+    fun `a full cache lets go of another song before the one kept longer`() {
+        val full =
+            SimpleCache(File(context.cacheDir, "full"), LeastRecentlyUsedCacheEvictor(30), StandaloneDatabaseProvider(context))
+        try {
+            save(10, key = "playing", into = full)
+            save(10, position = 10, key = "playing", into = full)
+            Thread.sleep(5) // the cache goes by the clock
+            save(10, key = "newer", into = full)
+            Thread.sleep(5)
+            SongCache(full).keepLonger("playing")
+            Thread.sleep(5)
+            save(10, key = "saved ahead", into = full)
+            assertTrue(full.isCached("playing", 0, 20))
+            assertFalse(full.isCached("newer", 0, 10))
+        } finally {
+            full.release()
+        }
     }
 
     @Test

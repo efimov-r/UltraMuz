@@ -8,9 +8,11 @@ package com.blazify.music.playback
 
 import android.content.Context
 import androidx.media3.database.DatabaseProvider
+import androidx.media3.datasource.DataSource
 import androidx.media3.datasource.DataSpec
 import androidx.media3.datasource.ResolvingDataSource
 import androidx.media3.datasource.cache.Cache
+import androidx.media3.datasource.cache.CacheDataSource
 import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.offline.Download
 import androidx.media3.exoplayer.offline.DownloadManager
@@ -69,6 +71,9 @@ constructor(
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
     val downloads = MutableStateFlow<Map<String, Download>>(emptyMap())
+
+    /** Downloads that turned out to be damaged since the app started: see [markDamaged]. */
+    private val damaged: MutableSet<String> = java.util.concurrent.ConcurrentHashMap.newKeySet()
 
     private val dataSourceFactory =
         ResolvingDataSource.Factory(
@@ -251,6 +256,8 @@ constructor(
                         download: Download,
                         finalException: Exception?,
                     ) {
+                        // Deleted or downloaded anew: what was wrong with the old file is gone with it.
+                        damaged -= download.request.id
                         downloads.update { map ->
                             map.toMutableMap().apply {
                                 set(download.request.id, download)
@@ -390,11 +397,41 @@ constructor(
      * It goes by the download itself and not by the mark in the library: a restored backup brings
      * that mark along without any audio, and such a song does not play without a connection.
      */
-    fun isDownloaded(id: String): Boolean = isFinishedDownload(downloads.value[id]?.state)
+    fun isDownloaded(id: String): Boolean = id !in damaged && isFinishedDownload(downloads.value[id]?.state)
 
     /** Every downloaded song, by the same rule as [isDownloaded]. */
     val downloadedIds: Set<String>
-        get() = downloads.value.filterValues { isFinishedDownload(it.state) }.keys
+        get() = downloads.value.filter { (id, download) -> id !in damaged && isFinishedDownload(download.state) }.keys
+
+    /**
+     * Whether [id] can be played from its download. Asked once, as the song starts: unlike
+     * [isDownloaded] it looks for the audio itself, and a download with a part missing counts as
+     * damaged from then on.
+     */
+    fun hasWholeDownload(id: String): Boolean {
+        if (!isDownloaded(id)) return false
+        if (downloadCache.holdsDownload(id)) return true
+        markDamaged(id)
+        return false
+    }
+
+    /**
+     * Stops counting the download of [id] as one until the app is started again, or the song is
+     * deleted or downloaded anew. It plays from the song cache or online meanwhile, as if it had
+     * never been downloaded. A download already being deleted is left as it is.
+     */
+    fun markDamaged(id: String) {
+        if (!isDownloaded(id)) return
+        Timber.tag(TAG).w("The download of $id is damaged, playing it from elsewhere")
+        damaged += id
+    }
+
+    /** Reads downloaded songs and nothing else: a part that is missing is an error, not a reason to go online. */
+    fun dataSource(): DataSource.Factory =
+        CacheDataSource
+            .Factory()
+            .setCache(downloadCache)
+            .setCacheWriteDataSinkFactory(null)
 
     /**
      * Fetch + cache lyrics for a song that was just downloaded, so they are
@@ -428,3 +465,9 @@ constructor(
  * deleted does not, and neither does a song nobody asked to download, which has no state at all.
  */
 internal fun isFinishedDownload(state: Int?): Boolean = state == Download.STATE_COMPLETED
+
+/**
+ * Whether the audio of a finished download of [id] is all here. Where its length was never written
+ * down, a beginning is enough: the download said it was finished, and nothing says otherwise.
+ */
+internal fun Cache.holdsDownload(id: String): Boolean = isCached(id, 0, savedLength(id) ?: 1)

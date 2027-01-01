@@ -89,7 +89,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 1. UI создаёт очередь — реализацию `playback/queues/Queue` (`getInitialStatus`, `hasNextPage`, `nextPage`) и отдаёт её через `PlayerConnection`.
 2. `MusicService` ставит песни в ExoPlayer. Скрытые песни, артисты, explicit и видео отсеиваются фильтрами в `Queue.kt`; песня, на которую нажали, не отсеивается фильтрами видео, артистов и скрытых. Списки, выбранные человеком, отличает `Queue.isChosenList()`.
-3. Адрес потока ищет `MusicService.createDataSourceFactory()` по порядку: прямой `http`-адрес (сегменты эфира) → файл на телефоне → загруженное → кэш плеера → адрес, полученный ранее → `YTPlayerUtils.playerResponseForPlayback()` с ограничением по времени.
+3. Откуда читать, решает `MusicService.createMediaSourceFactory()`: эфир — прямо из сети, файл с телефона — прямо с него, остальное — `SongDataSource`. Он один раз на песню выбирает: скачанное, если оно целое, иначе `createDataSourceFactory()` — кэш плеера → адрес, полученный ранее → `YTPlayerUtils.playerResponseForPlayback()` с ограничением по времени.
 4. `YTPlayerUtils` спрашивает YouTube как `WEB_REMIX` (cipher + PO token), затем запасными клиентами: `VISIONOS` → `WEB_CREATOR` (при входе) → `TVHTML5_SIMPLY` → `IOS_PRODUCER` (360p, последний вариант). После отказа `WEB_REMIX` не спрашивают 5 минут, после обрыва потока — 30 минут. Из ответа берётся лучший звук (`utils/BestAudio.kt`), настройки качества нет.
 5. Формат песни (itag, длина, громкость) сохраняется в таблицу `format`: по нему выравнивается громкость. Кэш прослушанного помнит свой файл сам (`SongCache`).
 
@@ -100,7 +100,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 - `utils/potoken` — PO token через WebView.
 - `RadioPicks`, `RadioSession`, `SkipLog` — чем продолжать очередь.
 - `SongCache` — весь доступ к кэшу прослушанного (`@PlayerCache`): целая ли песня, её длина, дослушана ли, чтение, запись, удаление. Длину знает сам кэш, `format` ему не нужен. У песни в кэше куски только одного файла YouTube.
-- `BufferAhead` — загрузка следующей песни заранее; `DownloadUtil`, `ExoDownloadService` — загрузки. Скачана ли песня, отвечает только `DownloadUtil.isDownloaded()`: по состоянию загрузки в памяти, а не по отметке в базе.
+- `BufferAhead` — загрузка следующей песни заранее; `DownloadUtil`, `ExoDownloadService` — загрузки. Скачана ли песня, отвечает только `DownloadUtil.isDownloaded()`: по состоянию загрузки в памяти, а не по отметке в базе. Повреждённая загрузка до перезапуска скачанной не считается.
 - `utils/OfflineSongs` — что играет без сети: `all()` — все такие песни и где они лежат, `has()` — одна песня.
 
 ### Кэши

@@ -66,8 +66,6 @@ import androidx.media3.datasource.HttpDataSource
 import androidx.media3.datasource.DataSpec
 import androidx.media3.datasource.ResolvingDataSource
 import androidx.media3.datasource.cache.Cache
-import androidx.media3.datasource.cache.CacheDataSource
-import androidx.media3.datasource.cache.CacheDataSource.FLAG_IGNORE_CACHE_ON_ERROR
 import androidx.media3.datasource.okhttp.OkHttpDataSource
 import androidx.media3.exoplayer.DefaultRenderersFactory
 import androidx.media3.exoplayer.ExoPlayer
@@ -3291,6 +3289,17 @@ class MusicService :
         error.errorCode == PlaybackException.ERROR_CODE_PARSING_CONTAINER_MALFORMED ||
             (error.cause as? PlaybackException)?.errorCode == PlaybackException.ERROR_CODE_PARSING_CONTAINER_MALFORMED
 
+    /**
+     * The song's file could not be read: a part of it is missing, or what is there is not audio. Said
+     * of a song that plays from its download, where no network has a part in it, this means the
+     * download itself.
+     */
+    private fun isUnreadableFileError(error: PlaybackException): Boolean =
+        error.errorCode == PlaybackException.ERROR_CODE_IO_UNSPECIFIED ||
+            error.errorCode == PlaybackException.ERROR_CODE_IO_FILE_NOT_FOUND ||
+            error.errorCode == PlaybackException.ERROR_CODE_PARSING_CONTAINER_MALFORMED ||
+            error.errorCode == PlaybackException.ERROR_CODE_PARSING_CONTAINER_UNSUPPORTED
+
     /** Songs given a fresh fetch after a damaged copy, so a song that is truly broken is tried once only. */
     private val damagedCopyRetried = java.util.Collections.synchronizedSet(mutableSetOf<String>())
 
@@ -3307,6 +3316,17 @@ class MusicService :
             .tag(TAG)
             .w(error, "Player error occurred for $mediaId: errorCode=${error.errorCode}, message=${error.message}")
         reportException(error)
+
+        // A damaged download: the song goes on from the same place, from the song cache or online.
+        // First of all, because everything below is about streams: without a connection it would
+        // leave the song for the next one, and with one it would throw away the copy in the song
+        // cache, which may well be whole, and read the same download again. It cannot go round in
+        // circles: once marked, or deleted, the download is not chosen again.
+        if (mediaId != null && mediaId in songsFromDownload && isUnreadableFileError(error)) {
+            downloadUtil.markDamaged(mediaId)
+            handleFileNotFoundError(mediaId, reason = "a damaged download")
+            return
+        }
 
         // Streams from the main client may be played without testing them first; after any
         // failure the next address it hands out is tested again, whatever the failure was.
@@ -3836,14 +3856,22 @@ class MusicService :
     /** Songs whose current stream is the last-resort progressive file. */
     private val progressiveSongs: MutableSet<String> = java.util.concurrent.ConcurrentHashMap.newKeySet()
 
-    private fun createCacheDataSource(): CacheDataSource.Factory =
-        CacheDataSource
-            .Factory()
-            .setCache(downloadCache)
-            .setUpstreamDataSourceFactory(
-                songCache.dataSource(LateStreamDataSource.Factory(createNetworkDataSource(), ::lateStreamUrl)),
-            ).setCacheWriteDataSinkFactory(null)
-            .setFlags(FLAG_IGNORE_CACHE_ON_ERROR)
+    /**
+     * Songs whose last start was from their download. [DownloadUtil.isDownloaded] does not tell that:
+     * a download can finish, or be deleted, while the song plays from elsewhere.
+     */
+    private val songsFromDownload: MutableSet<String> = java.util.concurrent.ConcurrentHashMap.newKeySet()
+
+    /** Whether [mediaId], about to start, is to be read from its download: see [SongDataSource]. */
+    private fun startsFromDownload(mediaId: String): Boolean {
+        if (!downloadUtil.hasWholeDownload(mediaId)) {
+            songsFromDownload -= mediaId
+            return false
+        }
+        songsFromDownload += mediaId
+        recoverSongDeduped(mediaId)
+        return true
+    }
 
     /**
      * Resolve the next song's address while this one is still playing.
@@ -3940,9 +3968,15 @@ class MusicService :
      * of a set size, and nothing from a data plan.
      */
     private suspend fun saveUpcomingSongs() {
-        if (connectivityManager.isActiveNetworkMetered) return
+        val (playing, upcoming) =
+            withContext(Dispatchers.Main) {
+                player.currentMediaItem?.let { it.metadata?.id ?: it.mediaId } to upcomingSongIds(SAVE_AHEAD_SONGS)
+            }
+        // In a full cache every song saved pushes out the one played longest ago, and that can be
+        // the song playing now or one coming up, which is passed over below for being here already.
+        (upcoming + listOfNotNull(playing)).forEach { songCache.keepLonger(it) }
 
-        val upcoming = withContext(Dispatchers.Main) { upcomingSongIds(SAVE_AHEAD_SONGS) }
+        if (connectivityManager.isActiveNetworkMetered) return
         if (upcoming.isEmpty()) return
 
         val source = createDataSourceFactory()
@@ -4289,36 +4323,15 @@ class MusicService :
         player.prepare()
     }
 
+    /**
+     * Reads songs from the song cache, and what is missing there from the network. Downloads are not
+     * looked at here, not even one still under way: see [SongDataSource]. Broadcasts and files on the
+     * phone do not come this way either: see [createMediaSourceFactory].
+     */
     private fun createDataSourceFactory(): DataSource.Factory {
-        return ResolvingDataSource.Factory(createCacheDataSource()) { dataSpec ->
-            // A live broadcast is a playlist of segments, and the player asks for each segment by
-            // its own full address. Those have nothing to look up here, so they go straight out.
-            if (dataSpec.uri.scheme?.startsWith("http") == true) {
-                return@Factory dataSpec
-            }
-
+        val cached = songCache.dataSource(LateStreamDataSource.Factory(createNetworkDataSource(), ::lateStreamUrl))
+        return ResolvingDataSource.Factory(cached) { dataSpec ->
             val mediaId = dataSpec.key ?: error("No media id")
-
-            // A song that lives on the phone has nothing to resolve. Hand the
-            // player the file and skip the caches, the network and the whole
-            // stream lookup below.
-            if (LocalMusic.isLocal(mediaId)) {
-                val path =
-                    runBlocking(Dispatchers.IO) {
-                        database.getSongByIdBlocking(mediaId)?.song?.localPath
-                    }
-                        ?: throw PlaybackException(
-                            getString(R.string.error_unknown),
-                            null,
-                            PlaybackException.ERROR_CODE_IO_FILE_NOT_FOUND,
-                        )
-                return@Factory dataSpec.withUri(path.toUri())
-            }
-
-            if (downloadUtil.isDownloaded(mediaId)) {
-                recoverSongDeduped(mediaId)
-                return@Factory dataSpec
-            }
 
             if (songCache.holds(mediaId, dataSpec.position, dataSpec.length)) {
                 if (dataSpec.length < 0) Timber.tag(TAG).d("From the song cache: $mediaId")
@@ -4478,7 +4491,8 @@ class MusicService :
      * shorter list turned into a song that could not be played at all.
      */
     private fun createMediaSourceFactory(): MediaSource.Factory {
-        val dataSourceFactory = createDataSourceFactory()
+        val dataSourceFactory =
+            SongDataSource.Factory(downloadUtil.dataSource(), createDataSourceFactory(), ::startsFromDownload)
         val files =
             DefaultMediaSourceFactory(
                 dataSourceFactory,

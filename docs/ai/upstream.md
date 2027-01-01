@@ -448,6 +448,10 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - `downloadCache.isCached(…)` в правках автора заменить на `downloadUtil.isDownloaded(id)`, вместе с длиной из `format`, которую он для этого читает. `isOnPhone(id)` — это наш `offlineSongs.has(id)`.
 - После слияния искать `downloadCache.isCached` и `isOnPhone` по `app/src`: остаться ничего не должно.
 
+Плеер выбирает, откуда читать песню, один раз с 2027-01-01 ([decisions.md](decisions.md)):
+
+- В `MusicService.kt` не возвращать `createCacheDataSource()` и начало `createDataSourceFactory()` до проверки кэша: ветки для `http`, файлов с телефона и скачанного. Поиск адреса ниже них прежний, правки автора ложатся туда.
+
 Кэш всегда включён, размер постоянный с 2027-01-01 ([decisions.md](decisions.md)):
 
 - Не возвращать ползунки, переключатель и две отдельные очистки в `StorageSettings.kt`, `cachedCoilCacheSize` в `App.kt`, выбор размера в `providePlayerCache()` (`AppModule.kt`).

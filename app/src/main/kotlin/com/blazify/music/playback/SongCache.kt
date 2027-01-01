@@ -100,6 +100,20 @@ constructor(
             .map { (id, _) -> id }
 
     /**
+     * Puts all that is held of [id] last in line to be let go of, as if it had just been played.
+     *
+     * The cache makes room piece by piece, starting with the pieces opened longest ago, and a piece
+     * counts as opened only once the player gets to it. A long song not heard for a while could lose
+     * its end, while it was playing, to the songs being saved after it.
+     */
+    fun keepLonger(id: String) =
+        cache.getCachedSpans(id).forEach { piece ->
+            val opened = cache.startReadWriteNonBlocking(id, piece.position, piece.length)
+            // Let go of just now: what came back is a lock on the empty place, to be given up again.
+            if (opened != null && !opened.isCached) cache.releaseHoleSpan(opened)
+        }
+
+    /**
      * Keeps what is held of [id] to one file, now that the song is to be read from [format]. False
      * when that cannot be done and the song has to be started over.
      *

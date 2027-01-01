@@ -65,6 +65,7 @@ import com.blazify.music.ui.component.Material3SettingsGroup
 import com.blazify.music.ui.component.Material3SettingsItem
 import android.text.format.Formatter
 import com.blazify.music.ui.utils.backToMain
+import com.blazify.music.utils.OfflineCovers
 import com.blazify.music.utils.rememberPreference
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -84,6 +85,7 @@ fun StorageSettings(
     val imageDiskCache = context.imageLoader.diskCache ?: return
     val songCache = LocalPlayerConnection.current?.service?.songCache ?: return
     val downloadCache = LocalPlayerConnection.current?.service?.downloadCache ?: return
+    val offlineSongs = LocalPlayerConnection.current?.service?.offlineSongs ?: return
     val downloadUtil = LocalDownloadUtil.current
 
     val coroutineScope = rememberCoroutineScope()
@@ -150,6 +152,7 @@ fun StorageSettings(
     var downloadCacheSize by remember {
         mutableLongStateOf(tryOrNull { downloadCache.cacheSpace } ?: 0)
     }
+    val coversSize by remember(context) { OfflineCovers.size(context) }.collectAsState(initial = 0L)
 
     LaunchedEffect(songCache, imageDiskCache) {
         while (isActive) {
@@ -195,10 +198,12 @@ fun StorageSettings(
             title = stringResource(R.string.storage_clear_cache),
             onDismiss = { clearCache = false },
             onConfirm = {
-                // The covers of downloaded songs are safe: they are kept apart, in OfflineCovers.
+                // The covers of downloaded songs are safe: they are kept apart, in OfflineCovers, and
+                // only those of the songs cleared here go.
                 coroutineScope.launch(Dispatchers.IO) {
                     songCache.clear()
                     imageDiskCache.clear()
+                    offlineSongs.tidyCovers()
                 }
                 clearCache = false
             },
@@ -402,6 +407,13 @@ fun StorageSettings(
                         title = { Text(stringResource(R.string.storage_clear_cache)) },
                         onClick = {
                             clearCache = true
+                        },
+                    ),
+                    Material3SettingsItem(
+                        icon = painterResource(R.drawable.insert_photo),
+                        title = { Text(stringResource(R.string.storage_covers)) },
+                        description = {
+                            Text(text = Formatter.formatShortFileSize(context, coversSize))
                         },
                     ),
                 ),

@@ -286,7 +286,7 @@ class App :
                 placeholder { ArtPlaceholderDrawable(this@App).asImage() }
                 error { ArtPlaceholderDrawable(this@App).asImage() }
                 fallback { ArtPlaceholderDrawable(this@App).asImage() }
-                // Downloaded songs keep their covers on the phone, for use offline and online.
+                // Songs saved on the phone keep their covers there too, for use offline and online.
                 components {
                     add(OfflineCovers.Serve(this@App))
                     // Covers take the same way out as the songs.

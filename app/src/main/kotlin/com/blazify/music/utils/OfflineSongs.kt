@@ -5,11 +5,17 @@
 
 package com.blazify.music.utils
 
+import android.content.Context
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.Song
+import com.blazify.music.di.ApplicationScope
 import com.blazify.music.playback.DownloadUtil
 import com.blazify.music.playback.SongCache
+import dagger.hilt.android.qualifiers.ApplicationContext
+import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.text.Normalizer
 import java.util.Locale
@@ -60,10 +66,14 @@ data class SavedSong(
 class OfflineSongs
 @Inject
 constructor(
+    @ApplicationContext private val context: Context,
+    @ApplicationScope private val scope: CoroutineScope,
     private val database: MusicDatabase,
     private val songCache: SongCache,
     private val downloadUtil: DownloadUtil,
 ) {
+    private var tidying: Job? = null
+
     suspend fun all(): List<SavedSong> =
         withContext(Dispatchers.IO) {
             val downloaded = downloadUtil.downloadedIds
@@ -84,6 +94,30 @@ constructor(
 
     /** Whether all of [id] can be played without a connection. Asks no database, so any thread may call it. */
     fun has(id: String): Boolean = LocalMusic.isLocal(id) || downloadUtil.isDownloaded(id) || songCache.isWhole(id)
+
+    /**
+     * Saves the covers of [id], which has just been saved whole. Left to [tidyCovers], it would play
+     * offline without them until the app is started again.
+     */
+    suspend fun saveCovers(id: String) = database.pictureUrls(listOf(id)).forEach { OfflineCovers.save(context, it) }
+
+    /**
+     * Brings the kept covers in line with the songs saved now: fetches the missing ones and deletes
+     * those no saved song needs. Goes on by itself, whatever screen it was called from. Called again
+     * before it is done, it starts over, since the songs it began with may be gone.
+     */
+    @Synchronized
+    fun tidyCovers() {
+        val before = tidying
+        before?.cancel()
+        tidying =
+            scope.launch {
+                before?.join()
+                OfflineCovers.keepOnly(context) {
+                    database.pictureUrls(downloadUtil.downloadedIds + songCache.ids.filter(songCache::isWhole))
+                }
+            }
+    }
 }
 
 /** Lower case, without accents, so "Beyoncé" is found by typing "beyonce". */

@@ -217,6 +217,7 @@ import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.distinctUntilChangedBy
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.currentCoroutineContext
@@ -928,6 +929,15 @@ class MusicService :
                 delay(ART_PREFETCH_DELAY_MS)
                 prefetchArt()
             }
+
+        // The covers kept for saved songs are gone over at the start, and again when downloads finish
+        // or are deleted: once things settle, so a whole playlist counts as one change.
+        downloadUtil.downloads
+            .map { downloadUtil.downloadedIds }
+            .distinctUntilChanged()
+            .flowOn(Dispatchers.Default)
+            .debounce(COVERS_TIDY_DELAY_MS)
+            .collect(scope) { offlineSongs.tidyCovers() }
 
         // Have the next song's address ready before it is needed — see warmNextStream.
         currentMediaMetadata
@@ -2767,7 +2777,10 @@ class MusicService :
 
         if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO) {
             lastTransitionedMediaId?.let { previousId ->
-                scope.launch(Dispatchers.IO) { songCache.markPlayed(previousId) }
+                scope.launch(Dispatchers.IO) {
+                    songCache.markPlayed(previousId)
+                    if (songCache.isWhole(previousId)) offlineSongs.saveCovers(previousId)
+                }
             }
         }
         lastTransitionedMediaId = mediaItem?.mediaId
@@ -4040,7 +4053,9 @@ class MusicService :
                 }
                 position += length
             }
-            Timber.tag(TAG).d("Saved ahead: $id, whole=${songCache.isWhole(id)}")
+            val whole = songCache.isWhole(id)
+            Timber.tag(TAG).d("Saved ahead: $id, whole=$whole")
+            if (whole) offlineSongs.saveCovers(id)
         }
     }
 
@@ -5239,6 +5254,9 @@ class MusicService :
 
         /** A moment for a song that has just come on to start before its neighbours' covers are fetched. */
         const val ART_PREFETCH_DELAY_MS = 1_500L
+
+        /** How long the downloads have to stay as they are before the kept covers are gone over. */
+        const val COVERS_TIDY_DELAY_MS = 3_000L
 
         /** The most songs jumped over in a row looking for one on the phone. */
         const val MAX_OFFLINE_JUMPS = 10

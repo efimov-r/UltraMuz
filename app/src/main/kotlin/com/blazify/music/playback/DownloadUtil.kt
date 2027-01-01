@@ -328,15 +328,6 @@ constructor(
                 }
         }
 
-        // Songs downloaded before covers were kept get theirs the next time there is a connection.
-        scope.launch {
-            // Only the cover addresses: every downloaded song with its artists, album and format,
-            // read at each start just for these, was thousands of rows held at once.
-            database.downloadedSongThumbnailUrls().forEach { url ->
-                OfflineCovers.save(context, url)
-            }
-        }
-
         val result = mutableMapOf<String, Download>()
         val cursor = downloadManager.downloadIndex.getDownloads()
         val unfinished = mutableListOf<Download>()

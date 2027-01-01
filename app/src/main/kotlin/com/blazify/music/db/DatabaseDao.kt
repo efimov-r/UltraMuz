@@ -1432,8 +1432,23 @@ interface DatabaseDao {
     @Query("SELECT thumbnailUrl FROM song WHERE isLocal = 1 AND thumbnailUrl IS NOT NULL ORDER BY dateModified LIMIT 4")
     fun localSongThumbnails(): Flow<List<String>>
 
-    @Query("SELECT thumbnailUrl FROM song WHERE isDownloaded = 1 AND thumbnailUrl IS NOT NULL")
-    suspend fun downloadedSongThumbnailUrls(): List<String>
+    @Query(
+        "SELECT thumbnailUrl FROM song WHERE id IN (:songIds) AND thumbnailUrl LIKE 'http%' " +
+            "UNION SELECT album.thumbnailUrl FROM album JOIN song_album_map ON song_album_map.albumId = album.id " +
+            "WHERE song_album_map.songId IN (:songIds) AND album.thumbnailUrl LIKE 'http%' " +
+            "UNION SELECT artist.thumbnailUrl FROM artist JOIN song_artist_map ON song_artist_map.artistId = artist.id " +
+            "WHERE song_artist_map.songId IN (:songIds) AND artist.thumbnailUrl LIKE 'http%'",
+    )
+    suspend fun pictureUrlsInOneQuery(songIds: List<String>): List<String>
+
+    /**
+     * The addresses of the covers of these songs and of their albums and artists, each once. Only
+     * the addresses: thousands of saved songs read whole for them would all be in memory at once.
+     *
+     * In parts of 300, not 500 as in [getSongsByIds]: the query takes every id three times.
+     */
+    suspend fun pictureUrls(songIds: Collection<String>): List<String> =
+        songIds.chunked(300).flatMap { pictureUrlsInOneQuery(it) }.distinct()
 
     /** The last [limit] songs played, each once, the most recent first. */
     @Transaction

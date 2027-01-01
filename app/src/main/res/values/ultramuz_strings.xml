@@ -50,4 +50,5 @@
     <string name="storage_cache">Cached songs and images</string>
     <string name="storage_clear_cache">Clear cache</string>
     <string name="storage_clear_cache_dialog">Songs and images saved as you listen and browse will be deleted, and the Cached playlist will be empty. Downloaded songs and their covers stay.</string>
+    <string name="storage_covers">Covers of saved songs</string>
 </resources>

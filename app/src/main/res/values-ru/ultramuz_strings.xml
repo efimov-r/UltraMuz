@@ -44,4 +44,5 @@
     <string name="storage_cache">Кэш песен и изображений</string>
     <string name="storage_clear_cache">Очистить кэш</string>
     <string name="storage_clear_cache_dialog">Песни и изображения, сохранённые при прослушивании и просмотре, удалятся, а плейлист «Кэшированные» станет пустым. Скачанные песни и их обложки останутся.</string>
+    <string name="storage_covers">Обложки сохранённых песен</string>
 </resources>

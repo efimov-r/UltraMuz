@@ -101,7 +101,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 - `RadioPicks`, `RadioSession`, `SkipLog` — чем продолжать очередь.
 - `SongCache` — весь доступ к кэшу прослушанного (`@PlayerCache`): целая ли песня, её длина, дослушана ли, чтение, запись, удаление. Длину знает сам кэш, `format` ему не нужен. У песни в кэше куски только одного файла YouTube.
 - `BufferAhead` — загрузка следующей песни заранее; `DownloadUtil`, `ExoDownloadService` — загрузки. Скачана ли песня, отвечает только `DownloadUtil.isDownloaded()`: по состоянию загрузки в памяти, а не по отметке в базе. Повреждённая загрузка до перезапуска скачанной не считается.
-- `utils/OfflineSongs` — что играет без сети: `all()` — все такие песни и где они лежат, `has()` — одна песня.
+- `utils/OfflineSongs` — что играет без сети: `all()` — все такие песни и где они лежат, `has()` — одна песня. Он же следит за их обложками: `tidyCovers()` — сверка при старте сервиса, после загрузок, удаления и «Очистить кэш», `saveCovers()` — сразу для одной песни.
 
 ### Кэши
 
@@ -110,7 +110,7 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 | `@PlayerCache` | `filesDir/exoplayer` | LRU, 512 МБ |
 | `@DownloadCache` | `filesDir/download` | без вытеснения |
 | изображения (Coil) | `cacheDir/coil` | LRU, 256 МБ |
-| `OfflineCovers` | `filesDir/covers` | обложки скачанных песен, без вытеснения |
+| `OfflineCovers` | `filesDir/covers` | обложки скачанных и целых песен из кэша, их альбомов и исполнителей, 1080 px; предела нет, лишние стирает сверка (`OfflineSongs.tidyCovers()`) |
 | `KeptArtistPages` | `cacheDir/artist_pages` | последние 100 страниц артистов |
 | `KeptHome` | `filesDir/kept_home.json` | последняя Главная, до 3 дней |
 
@@ -152,7 +152,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 - **Осторожно:** cookie YouTube лежит в файле открытым текстом, это доступ к аккаунту. Чужим не передавать, к issue не прикладывать.
 - Вход сохраняется: экран всегда вызывает `restore()` с `clearAuthData = false`.
 - Связанные баги — [bugs.md](bugs.md): отметки «скачано» без файлов, неверный перевод про вход.
-- Отдельно от этого: копии базы перед миграцией («База данных»), из интерфейса их не восстановить; системный бэкап Android (`allowBackup`) без скачанного, кэша и индекса загрузок — `backup_rules.xml`, `data_extraction_rules.xml`.
+- Отдельно от этого: копии базы перед миграцией («База данных»), из интерфейса их не восстановить; системный бэкап Android (`allowBackup`) без скачанного, кэша, обложек и индекса загрузок — `backup_rules.xml`, `data_extraction_rules.xml`.
 
 ## Тексты песен
 

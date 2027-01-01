@@ -164,8 +164,6 @@ class HomeViewModel @Inject constructor(
                 .all()
                 .filter { kinds.allows(it.sources) }
                 .map { it.song }
-                // A shuffle of music, so podcast episodes saved while the app had them stay out of it.
-                .filterNot { it.song.isEpisode }
                 .filterExplicit(hideExplicit)
         }
 
@@ -518,7 +516,7 @@ class HomeViewModel @Inject constructor(
                     if (endpoint != null) {
                         YouTube.related(endpoint).onSuccess { page ->
                             page.songs
-                                .filter { !it.isEpisode && (it.duration ?: 0) < 1800 }
+                                .filter { (it.duration ?: 0) < 1800 }
                                 .filter { !hideVideoSongs || !it.isVideoSong }
                                 .take(10)
                                 .forEach { ytSong ->

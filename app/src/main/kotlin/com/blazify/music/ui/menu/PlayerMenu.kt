@@ -566,8 +566,7 @@ fun PlayerMenu(
                         mediaMetadata.artists.firstOrNull()?.let { artist ->
                             add(blockArtistMenuItem(artist.id, artist.name, onDismiss))
                         }
-                        // An episode's album is its podcast, which has no page here.
-                        if (mediaMetadata.album != null && !mediaMetadata.isEpisode && !isLocal) {
+                        if (mediaMetadata.album != null && !isLocal) {
                             add(
                                 Material3MenuItemData(
                                     title = { Text(text = stringResource(R.string.view_album)) },

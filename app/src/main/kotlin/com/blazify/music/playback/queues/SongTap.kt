@@ -20,7 +20,7 @@ import com.blazify.music.utils.LocalMusic
  * instrumental — so playing on down the list after a tap on an old Hindi song gave exactly that.
  * A tap there means "this song", so it plays that song and its radio, as a tap on a Home shelf
  * does. With "Auto radio queue" off ([radio] false) it plays the list on from the
- * tapped song, as before. Songs on the phone and episodes have no radio and always play the list.
+ * tapped song, as before. Songs on the phone have no radio and always play the list.
  *
  * Lists the listener put together (their playlists, Liked, Downloads, an album) are not for this:
  * they play in their own order.
@@ -32,7 +32,7 @@ fun songTapQueue(
     radio: Boolean,
 ): Queue {
     val tapped = songs.getOrNull(index)
-    if (radio && tapped != null && !LocalMusic.isLocal(tapped.id) && !tapped.song.isEpisode) {
+    if (radio && tapped != null && !LocalMusic.isLocal(tapped.id)) {
         return YouTubeQueue.radio(tapped.toMediaMetadata())
     }
     return ListQueue(title = title, items = songs.map { it.toMediaItem() }, startIndex = index.coerceAtLeast(0))

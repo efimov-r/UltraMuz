@@ -14,8 +14,10 @@ import com.blazify.innertube.models.SongItem
 import com.blazify.innertube.pages.HomePage
 import com.blazify.innertube.pages.SearchSummary
 import com.blazify.innertube.pages.SearchSummaryPage
+import com.blazify.music.models.toMediaMetadata
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -82,6 +84,13 @@ class PodcastExtTest {
         val songs = items.withEpisodesAsSongs()
         assertEquals(listOf("clip", "talk", "row"), songs.map { it.id })
         assertTrue(songs.all { it is SongItem && !it.isEpisode && it.album == null })
+    }
+
+    @Test
+    fun `an episode is saved as an ordinary song, with no podcast for an album`() {
+        val album = Album(name = "Show", id = "MPSPShow")
+        assertNull(song("clip", isEpisode = true).copy(album = album).toMediaMetadata().toSongEntity().albumId)
+        assertEquals("MPSPShow", song("song").copy(album = album).toMediaMetadata().toSongEntity().albumId)
     }
 
     @Test

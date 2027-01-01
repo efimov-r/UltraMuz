@@ -198,15 +198,9 @@ class YouTubeQueue(
          *
          * A shelf hands each song a link of its own, and on Home that link can point into a
          * personal mix of everything the listener plays (a Hindi song followed by English
-         * ones), or come back with the song alone and nothing after it. Episodes keep their
-         * link, which goes on through their show.
+         * ones), or come back with the song alone and nothing after it.
          */
-        fun forSong(song: SongItem): YouTubeQueue =
-            if (song.isEpisode) {
-                YouTubeQueue(song.endpoint ?: WatchEndpoint(videoId = song.id), song.toMediaMetadata())
-            } else {
-                radio(song.toMediaMetadata())
-            }
+        fun forSong(song: SongItem): YouTubeQueue = radio(song.toMediaMetadata())
 
         /**
          * Creates a radio queue based on a song.

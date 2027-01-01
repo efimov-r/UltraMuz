@@ -1868,7 +1868,7 @@ class MusicService :
 
     /** Every song that plays without a connection: saved whole, downloaded, or the listener's own files. */
     private suspend fun songsOnPhone(): List<Song> =
-        offlineSongs.all().map { it.song }.filterNot { it.song.isEpisode }
+        offlineSongs.all().map { it.song }
 
     fun startRadioSeamlessly() {
         if (!playerInitialized.value) {

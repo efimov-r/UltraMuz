@@ -30,7 +30,6 @@ data class MediaMetadata(
     val likedDate: LocalDateTime? = null,
     val inLibrary: LocalDateTime? = null,
     val suggestedBy: String? = null,
-    val isEpisode: Boolean = false,
     val uploadEntityId: String? = null,
 ) : Serializable {
     val isVideoSong: Boolean
@@ -76,7 +75,6 @@ data class MediaMetadata(
             likedDate = likedDate,
             inLibrary = inLibrary,
             isVideo = isVideoSong,
-            isEpisode = isEpisode,
             uploadEntityId = uploadEntityId
         )
 
@@ -90,7 +88,6 @@ data class MediaMetadata(
         thumbnail = thumbnailUrl ?: "",
         explicit = explicit,
         setVideoId = setVideoId,
-        isEpisode = isEpisode,
         uploadEntityId = uploadEntityId
     )
 }
@@ -124,12 +121,15 @@ fun Song.toMediaMetadata() =
         // Use a non-ATV type if isVideo is true to indicate it's a video song
         musicVideoType = if (song.isVideo) "MUSIC_VIDEO_TYPE_OMV" else null,
         suggestedBy = null,
-        isEpisode = song.isEpisode,
     )
 
 /**
  * Converts an InnerTube [SongItem] into a [MediaMetadata] instance for use in the UI and player.
  * Thumbnails are resized to 1080x1080 for high-quality display.
+ *
+ * What YouTube marks as a podcast episode becomes an ordinary song: signed in, it can mark music
+ * videos that way, and those were left out of the mixes and never started a radio. What stands as
+ * an episode's album is its podcast, which has no page here.
  */
 fun SongItem.toMediaMetadata() =
     MediaMetadata(
@@ -145,7 +145,7 @@ fun SongItem.toMediaMetadata() =
         duration = duration ?: -1,
         thumbnailUrl = thumbnail.resize(1080, 1080),
         album =
-        album?.let {
+        album?.takeUnless { isEpisode }?.let {
             MediaMetadata.Album(
                 id = it.id,
                 title = it.name,
@@ -155,6 +155,5 @@ fun SongItem.toMediaMetadata() =
         setVideoId = setVideoId,
         musicVideoType = musicVideoType,
         suggestedBy = null,
-        isEpisode = isEpisode,
         uploadEntityId = uploadEntityId
     )

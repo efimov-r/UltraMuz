@@ -836,8 +836,7 @@ fun SongMenu(
                                 ),
                             )
                         }
-                        // An episode's album is its podcast, which has no page here.
-                        if (song.song.albumId != null && !song.song.isEpisode && !isLocal) {
+                        if (song.song.albumId != null && !isLocal) {
                             add(
                                 Material3MenuItemData(
                                     title = { Text(text = stringResource(R.string.view_album)) },

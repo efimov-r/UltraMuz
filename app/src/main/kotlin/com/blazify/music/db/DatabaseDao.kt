@@ -327,10 +327,10 @@ interface DatabaseDao {
     fun followedArtistIds(ids: List<String>): Flow<List<String>>
 
     // Quick picks start from what someone listens to most, measured in time
-    // listened. A single three-hour podcast outweighs a week of songs by that
-    // measure, so episodes and anything over half an hour were steering the
-    // music suggestions towards talk. They still play; they no longer seed
-    // or fill this list.
+    // listened. A single three-hour talk outweighs a week of songs by that
+    // measure, so anything over half an hour was steering the music
+    // suggestions towards talk. It still plays; it no longer seeds or fills
+    // this list.
     @Transaction
     @Query(
         """
@@ -339,14 +339,12 @@ interface DatabaseDao {
               FROM related_song_map
               GROUP BY relatedSongId) map
                  JOIN song ON song.id = map.relatedSongId
-        WHERE (song.isEpisode = 0 OR song.isEpisode IS NULL)
-          AND song.duration < 1800
+        WHERE song.duration < 1800
           AND songId IN (SELECT songId
                          FROM (SELECT event.songId
                                FROM event
                                         JOIN song ON song.id = event.songId
-                               WHERE (song.isEpisode = 0 OR song.isEpisode IS NULL)
-                                 AND song.duration < 1800
+                               WHERE song.duration < 1800
                                ORDER BY event.rowid DESC
                                LIMIT 5)
                          UNION
@@ -355,7 +353,6 @@ interface DatabaseDao {
                                FROM event
                                         JOIN song ON song.id = event.songId
                                WHERE event.timestamp > :now - 86400000 * 7
-                                 AND (song.isEpisode = 0 OR song.isEpisode IS NULL)
                                  AND song.duration < 1800
                                GROUP BY event.songId
                                ORDER BY SUM(event.playTime) DESC
@@ -364,8 +361,7 @@ interface DatabaseDao {
                          SELECT id
                          FROM (SELECT id
                                FROM song
-                               WHERE (isEpisode = 0 OR isEpisode IS NULL)
-                                 AND duration < 1800
+                               WHERE duration < 1800
                                ORDER BY totalPlayTime DESC
                                LIMIT 10))
         ORDER BY referredCount DESC
@@ -593,7 +589,7 @@ interface DatabaseDao {
                  JOIN song on song.id = t.eid
         WHERE t.oldPlayTime > 0
           AND 0.2 * t.oldPlayTime > t.newPlayTime
-          AND (song.isEpisode = 0 OR song.isEpisode IS NULL) AND song.duration < 1800
+          AND song.duration < 1800
         ORDER BY t.oldPlayTime DESC
         LIMIT 100
     """
@@ -1468,11 +1464,11 @@ interface DatabaseDao {
     @Query("SELECT * FROM event ORDER BY rowId DESC LIMIT 1")
     suspend fun lastEvent(): EventWithSong?
 
-    /** The last song played that is not an episode and runs under half an hour. */
+    /** The last song played that runs under half an hour. */
     @Transaction
     @Query(
         "SELECT event.* FROM event JOIN song ON song.id = event.songId " +
-            "WHERE (song.isEpisode = 0 OR song.isEpisode IS NULL) AND song.duration < 1800 " +
+            "WHERE song.duration < 1800 " +
             "ORDER BY event.rowId DESC LIMIT 1",
     )
     suspend fun lastShortSongEvent(): EventWithSong?

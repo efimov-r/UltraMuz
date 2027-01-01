@@ -118,11 +118,11 @@ PlayerConnection  ──►  MusicService (Media3)  ─┴─►  YTPlayerUtils 
 
 Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `app/schemas`.
 
-- **Таблицы (15):** Song, Artist, Album, Playlist; связи SongArtistMap, SongAlbumMap, AlbumArtistMap, PlaylistSongMap, RelatedSongMap; Format, Lyrics, Event, SearchHistory, RecognitionHistory, SpeedDialItem.
+- **Таблицы (16):** Song, Artist, Album, Playlist; связи SongArtistMap, SongAlbumMap, AlbumArtistMap, PlaylistSongMap, RelatedSongMap; DownloadedFile (скачанные песни), Format, Lyrics, Event, SearchHistory, RecognitionHistory, SpeedDialItem.
 - **Views (3):** SortedSongArtistMap, SortedSongAlbumMap, PlaylistSongMapPreview.
 - **Обёртка `MusicDatabase`** делегирует методы DAO. `query { }` и `transaction { }` выполняются асинхронно, ошибку пишут в лог и дальше не передают. Нужен результат или ошибка — `withTransaction`.
-- **Миграции:** сейчас ни одной, UltraMuz начался с версии 40, миграции автора 1→40 удалены ([decisions.md](decisions.md)). С 2026-12-31 наша схема 40 не та, что у автора: в ней нет четырёх таблиц и 30 колонок, поэтому базу Blazify и прежних сборок приложение не откроет ([gotchas.md](gotchas.md)). Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.
-- Включён `fallbackToDestructiveMigration()` — см. [gotchas.md](gotchas.md).
+- **Миграции:** сейчас ни одной, UltraMuz начался с версии 40, миграции автора 1→40 удалены ([decisions.md](decisions.md)). С 2026-12-31 наша схема 40 не та, что у автора: в ней нет четырёх таблиц и 33 колонок, а с 2027-01-02 есть своя таблица `downloaded_file`, поэтому базу Blazify и прежних сборок приложение не откроет ([gotchas.md](gotchas.md)). Перед обновлением схемы файл базы копируется в `filesDir/database_backups`.
+- `fallbackToDestructiveMigration()` убран 2027-01-02: без пути миграции приложение не запустится, но базу не сотрёт.
 
 ## Настройки
 
@@ -146,7 +146,7 @@ Room, файл `song.db`, `InternalDatabase` версии 40; схемы — `ap
 **Восстановление:**
 
 1. `previewBackup()` достаёт cookie из файла, `fetchAccountInfoFromBackup()` спрашивает по нему аккаунт у YouTube для окна подтверждения.
-2. Проверяется версия базы из копии: новее текущей или старше `InternalDatabase.OLDEST_VERSION` (40) — отказ, прежние данные остаются. Между ними — после перезапуска сработают миграции.
+2. Проверяется версия базы из копии: новее текущей или старше `InternalDatabase.OLDEST_VERSION` (40) — отказ, прежние данные остаются. Потом база из копии открывается на пробу (`InternalDatabase.canOpen()`), и миграции, если они есть, проходят уже на ней. Не открылась — тоже отказ.
 3. Сервис плеера останавливается, база и настройки заменяются целиком, без слияния. Сохранённая очередь удаляется, приложение перезапускается.
 
 - **Осторожно:** cookie YouTube лежит в файле открытым текстом, это доступ к аккаунту. Чужим не передавать, к issue не прикладывать.

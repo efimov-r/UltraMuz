@@ -338,7 +338,7 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 - `OnlinePodcastScreen.kt` и `OnlinePodcastViewModel.kt` оставить удалёнными. Новый экран автора в `ui/screens/podcast/` приходит без конфликта: после слияния проверить, что папки нет.
 - Правки автора в `innertube` брать целиком, `PodcastItem` и `EpisodeItem` там остаются. В `app` ветки `when` с ними у нас пустые: `is PodcastItem, is EpisodeItem -> {}`. Содержимое веток автора отбросить.
 - Всё, что приходит с YouTube на Главную, в подборки, поиск и подсказки, проходит через `withoutPodcasts()`, а на страницы артиста — через `withEpisodesAsSongs()` (`extensions/PodcastExt.kt`). Новый запрос автора к этим страницам пропустить через то же: без этого подкасты появятся, но нажать на них будет нельзя.
-- В `MusicService.kt` не возвращать `applyPodcastSpeed()`, `podcastShowId()`, `restoreEpisodePosition()` и ветку для выпусков в `toggleLike()`, в `SyncUtils.kt` — `executeSyncPodcastSubscriptions()`, `executeSyncEpisodesForLater()`, `saveEpisode()` и `executeClearPodcastData()`, в `PreferenceKeys.kt` — `PodcastSpeedsKey`, в `DatabaseDao.kt` — запросы к таблице `podcast` и `updatePlaybackPosition()`. Условия `isEpisode` в запросах скачанных не возвращать, в подборках оставить.
+- В `MusicService.kt` не возвращать `applyPodcastSpeed()`, `podcastShowId()`, `restoreEpisodePosition()` и ветку для выпусков в `toggleLike()`, в `SyncUtils.kt` — `executeSyncPodcastSubscriptions()`, `executeSyncEpisodesForLater()`, `saveEpisode()` и `executeClearPodcastData()`, в `PreferenceKeys.kt` — `PodcastSpeedsKey`, в `DatabaseDao.kt` — запросы к таблице `podcast` и `updatePlaybackPosition()`. Условия `isEpisode` в `DatabaseDao.kt` не возвращать нигде, колонку в `SongEntity` и поле в `MediaMetadata` тоже: с 2027-01-02 выпуск становится обычной песней в `SongItem.toMediaMetadata()`. Проверка `isEpisode` у `SongItem` нужна только в `PodcastExt.kt`, `MediaMetadata.kt`, `YouTubeSongMenu.kt` и `OnlineSearchViewModel.kt`.
 - Маршрут `online_podcast/…` и параметр `isPodcastChannel` у `artist/{artistId}` не возвращать.
 - Не возвращать строки `error_episode_*`, `error_podcast_*`, `podcast_*`, `filter_podcasts`, `filter_episodes`, `filter_channels`, `view_podcast`, `view_channel`, `latest_episodes`, `new_episodes`, `your_shows`, `episodes_for_later`, `save_episode_for_later*`, `remove_episode_from_saved`, `subscribe_to_podcast`, `auto_playlist` и plurals `n_episode`. `eq_preset_podcast` — пресет эквалайзера, он нужен. `filter_channels`, `view_channel` и `auto_playlist` вернуть, если автор начал использовать их в другом месте.
 - После слияния искать `podcast` по `app/src` без учёта регистра: остаться должны `PodcastExt.kt` с тестом, пустые ветки `when`, `SpeedDialItem.kt`, `ArtistPageCache.kt`, пресет эквалайзера, папка `podcasts` в `LocalMusic.kt`, комментарии и `baseline-prof.txt`.
@@ -441,7 +441,12 @@ SponsorBlock удалён 2026-12-30 ([decisions.md](decisions.md)):
 
 Отметка «дослушана» хранится в кэше с 2027-01-01 ([decisions.md](decisions.md)):
 
-- Не возвращать `markCachedIfFullyDownloaded()` в `MusicService.kt`, `songsWithDateDownload()`, `newestDownloadCovers()` и `clearCachedDate()` в `DatabaseDao.kt`, `CoverWithDate.kt`. Условия с `dateDownload` в правках автора заменить на `isDownloaded`.
+- Не возвращать `markCachedIfFullyDownloaded()` в `MusicService.kt`, `songsWithDateDownload()`, `newestDownloadCovers()` и `clearCachedDate()` в `DatabaseDao.kt`, `CoverWithDate.kt`. 
+
+Скачанные песни записаны в таблице `downloaded_file` с 2027-01-02 ([decisions.md](decisions.md)):
+
+- Колонки `isDownloaded` и `dateDownload` в `SongEntity.kt`, `updateDownloadedInfo()` и `uploadedSongsByCreateDateAsc()` в `DatabaseDao.kt` не возвращать. Условия с ними в правках автора заменить на `id IN (SELECT songId FROM downloaded_file)`.
+- `fallbackToDestructiveMigration()` в `MusicDatabase.kt` не возвращать.
 
 Скачана ли песня, отвечает `DownloadUtil.isDownloaded()` с 2027-01-01 ([music-files.md](music-files.md), раздел 5, шаг 3):
 

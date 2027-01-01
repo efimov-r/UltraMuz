@@ -333,10 +333,11 @@ class SyncUtils @Inject constructor(
                     }
                 }
 
-                // Delete all other tables except song (handled specially to keep downloads)
+                // Delete all other tables except song (handled specially to keep downloads) and
+                // the list of the downloads themselves
                 Timber.d("[LOGOUT_CLEAR] Deleting remaining tables")
                 for (table in allTables) {
-                    if (table in skipTables || table in mappingTables || table == "song") {
+                    if (table in skipTables || table in mappingTables || table == "song" || table == "downloaded_file") {
                         continue
                     }
                     safeDeleteTable(table)
@@ -345,7 +346,7 @@ class SyncUtils @Inject constructor(
                 // Finally, delete songs but keep downloaded ones
                 if ("song" in allTables) {
                     Timber.d("[LOGOUT_CLEAR] Deleting songs (keeping downloaded)")
-                    safeRawQuery("DELETE FROM song WHERE isDownloaded = 0")
+                    safeRawQuery("DELETE FROM song WHERE id NOT IN (SELECT songId FROM downloaded_file)")
                 }
             }
 
@@ -995,9 +996,8 @@ class SyncUtils @Inject constructor(
 
                     val localSongsBeforeSync = database.playlistSongs(playlistId).first()
                     val downloadedSongIds = localSongsBeforeSync
-                        .filter { it.song.song.isDownloaded }
                         .map { it.song.id }
-                        .toSet()
+                        .intersect(database.downloadedSongIds().toSet())
 
                     database.withTransaction {
                         database.clearPlaylist(playlistId)

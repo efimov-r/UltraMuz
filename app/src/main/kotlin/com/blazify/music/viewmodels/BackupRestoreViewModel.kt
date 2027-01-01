@@ -191,6 +191,13 @@ class BackupRestoreViewModel @Inject constructor(
                         }
                         return@launch
                     }
+                    // Tried on the copy, while the library in use is still in its place.
+                    if (!InternalDatabase.canOpen(context, restoreDbName)) {
+                        kotlinx.coroutines.withContext(Dispatchers.Main) {
+                            Toast.makeText(context, R.string.restore_database_incompatible, Toast.LENGTH_LONG).show()
+                        }
+                        return@launch
+                    }
                 }
 
                 // === Proceed with restore ===

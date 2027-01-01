@@ -62,9 +62,6 @@ constructor(
     override val thumbnailUrl: String?
         get() = song.thumbnailUrl
 
-    val isDownloaded: Boolean
-        get() = song.isDownloaded
-
     val orderedArtists: List<ArtistEntity>
         get() {
             if (artistMaps.isEmpty()) return artists

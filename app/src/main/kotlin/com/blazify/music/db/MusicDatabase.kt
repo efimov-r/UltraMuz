@@ -17,6 +17,7 @@ import com.blazify.music.db.daos.SpeedDialDao
 import com.blazify.music.db.entities.AlbumArtistMap
 import com.blazify.music.db.entities.AlbumEntity
 import com.blazify.music.db.entities.ArtistEntity
+import com.blazify.music.db.entities.DownloadedFile
 import com.blazify.music.db.entities.Event
 import com.blazify.music.db.entities.FormatEntity
 import com.blazify.music.db.entities.LyricsEntity
@@ -111,6 +112,7 @@ class MusicDatabase(
         RelatedSongMap::class,
         RecognitionHistory::class,
         SpeedDialItem::class,
+        DownloadedFile::class,
     ],
     views = [
         SortedSongArtistMap::class,
@@ -130,9 +132,31 @@ abstract class InternalDatabase : RoomDatabase() {
 
         /**
          * The version UltraMuz started from. Nothing upgrades an older database, so a backup of
-         * one cannot be restored: opening it would start the library again from empty.
+         * one cannot be restored: the app could not open it.
          */
         const val OLDEST_VERSION = 40
+
+        /**
+         * Whether the library in the file [dbName] opens in this build. Its version alone does not
+         * tell: a backup with the same version but other tables was restored without a word, and
+         * the app then crashed at every start until its data was cleared.
+         */
+        fun canOpen(
+            context: Context,
+            dbName: String,
+        ): Boolean {
+            val database = build(context, dbName)
+            return try {
+                database.openHelper.writableDatabase
+                true
+            } catch (e: Exception) {
+                Timber.tag("MusicDatabase").w(e, "$dbName cannot be opened")
+                false
+            } finally {
+                // Closing also moves what opening wrote from the WAL file into the database itself.
+                database.close()
+            }
+        }
 
         /**
          * Reads the SQLite user_version pragma from a database file without
@@ -160,10 +184,11 @@ abstract class InternalDatabase : RoomDatabase() {
             dbName: String = DB_NAME,
             withPragmaCallback: Boolean = true,
         ): InternalDatabase {
+            // No fallbackToDestructiveMigration(): with a migration forgotten it would empty the
+            // library without a word. Now the app does not start, and the library is still there.
             val builder = Room
                 .databaseBuilder(context, InternalDatabase::class.java, dbName)
                 .openHelperFactory(BackupBeforeMigrationFactory(context, dbName))
-                .fallbackToDestructiveMigration()
                 .setJournalMode(RoomDatabase.JournalMode.WRITE_AHEAD_LOGGING)
                 .setTransactionExecutor(
                     java.util.concurrent.Executors
@@ -184,11 +209,6 @@ abstract class InternalDatabase : RoomDatabase() {
                         override fun onOpen(db: SupportSQLiteDatabase) {
                             super.onOpen(db)
                             applyPragmaSettings(db)
-                        }
-
-                        override fun onDestructiveMigration(db: SupportSQLiteDatabase) {
-                            super.onDestructiveMigration(db)
-                            backupDatabase(context, dbName)
                         }
                     },
                 )

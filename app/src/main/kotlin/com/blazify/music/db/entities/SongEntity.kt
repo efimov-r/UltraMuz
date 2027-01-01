@@ -40,15 +40,12 @@ data class SongEntity(
     val likedDate: LocalDateTime? = null,
     val totalPlayTime: Long = 0, // in milliseconds
     val inLibrary: LocalDateTime? = null,
-    val dateDownload: LocalDateTime? = null,
     @ColumnInfo(name = "isLocal", defaultValue = false.toString())
     val isLocal: Boolean = false,
     // Where the file actually lives. This column existed once and was dropped
     // at schema 17 when local playback was removed upstream, which left
     // isLocal able to say a song is local with nowhere to record where.
     val localPath: String? = null,
-    @ColumnInfo(defaultValue = "0")
-    val isDownloaded: Boolean = false,
     @ColumnInfo(name = "isUploaded", defaultValue = false.toString())
     val isUploaded: Boolean = false,
     @ColumnInfo(name = "isVideo", defaultValue = false.toString())

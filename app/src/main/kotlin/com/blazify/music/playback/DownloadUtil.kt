@@ -183,9 +183,9 @@ constructor(
                     )
                 }
 
-                // Metadata registration only — dateDownload is intentionally NOT set here.
-                // It belongs solely to onDownloadChanged()'s STATE_COMPLETED branch below,
-                // which only fires once the download has actually finished. Setting it here
+                // Metadata registration only — the song is intentionally NOT marked as downloaded
+                // here. That belongs solely to onDownloadChanged()'s STATE_COMPLETED branch below,
+                // which only fires once the download has actually finished. Marking it here
                 // (at URL-resolve time, i.e. the moment the download merely *starts*) would
                 // date the download before a single byte is written.
                 // A song already saved is left as it is: writing the same row back told every
@@ -197,8 +197,6 @@ constructor(
                             title = playbackData.videoDetails?.title ?: "Unknown",
                             duration = playbackData.videoDetails?.lengthSeconds?.toIntOrNull() ?: 0,
                             thumbnailUrl = playbackData.videoDetails?.thumbnail?.thumbnails?.lastOrNull()?.url,
-                            dateDownload = null,
-                            isDownloaded = false
                         )
                     )
                 }
@@ -268,7 +266,7 @@ constructor(
                             when (download.state) {
                                 Download.STATE_COMPLETED -> {
                                     retries.edit().remove(download.request.id).apply()
-                                    database.updateDownloadedInfo(download.request.id, true, LocalDateTime.now())
+                                    database.markDownloaded(download.request.id, LocalDateTime.now())
                                     // Its cover too, or it plays offline as a blank square.
                                     OfflineCovers.save(context, database.song(download.request.id).first()?.song?.thumbnailUrl)
                                     // A downloaded song should work fully offline —
@@ -279,7 +277,7 @@ constructor(
                                 Download.STATE_FAILED,
                                 Download.STATE_STOPPED,
                                 Download.STATE_REMOVING -> {
-                                    database.updateDownloadedInfo(download.request.id, false, null)
+                                    database.unmarkDownloaded(download.request.id)
                                 }
                                 else -> {
                                 }

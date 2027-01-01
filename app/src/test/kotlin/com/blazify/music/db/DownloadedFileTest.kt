@@ -1,0 +1,78 @@
+/**
+ * Blazify Project (C) 2026
+ * Licensed under GPL-3.0 | See NOTICE for contributors
+ */
+
+package com.blazify.music.db
+
+import androidx.room.Room
+import androidx.test.core.app.ApplicationProvider
+import com.blazify.music.constants.SongSortType
+import com.blazify.music.db.entities.SongEntity
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+import java.time.LocalDateTime
+
+/** Which songs are downloaded is kept in a table of its own, and everything else asks it. */
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [34], application = android.app.Application::class)
+class DownloadedFileTest {
+    private lateinit var internal: InternalDatabase
+    private lateinit var database: MusicDatabase
+    private val now = LocalDateTime.now()
+
+    @Before
+    fun setUp() {
+        internal =
+            Room.inMemoryDatabaseBuilder(ApplicationProvider.getApplicationContext(), InternalDatabase::class.java)
+                .allowMainThreadQueries()
+                .build()
+        database = MusicDatabase(internal)
+        listOf("a", "b", "c").forEach { database.insert(SongEntity(id = it, title = it)) }
+    }
+
+    @After
+    fun tearDown() = internal.close()
+
+    private fun downloaded() =
+        runBlocking { database.downloadedSongs(SongSortType.CREATE_DATE, descending = false).first().map { it.id } }
+
+    @Test
+    fun `downloads are listed in the order they were saved`() {
+        database.markDownloaded("c", now)
+        database.markDownloaded("a", now.plusMinutes(1))
+        assertEquals(listOf("c", "a"), downloaded())
+        database.markDownloaded("c", now.plusMinutes(2)) // downloaded anew
+        assertEquals(listOf("a", "c"), downloaded())
+        database.unmarkDownloaded("a")
+        assertEquals(listOf("c"), downloaded())
+    }
+
+    @Test
+    fun `a song written back from an older copy stays downloaded`() {
+        val readBefore = database.getSongByIdBlocking("a")!!.song
+        database.markDownloaded("a", now)
+        database.update(readBefore.copy(title = "New title"))
+        assertEquals(listOf("a"), downloaded())
+    }
+
+    @Test
+    fun `a song that is not in the library is passed over`() {
+        database.markDownloaded("missing", now)
+        assertEquals(emptyList<String>(), database.downloadedSongIds())
+    }
+
+    @Test
+    fun `a deleted song leaves no download behind`() {
+        database.markDownloaded("a", now)
+        database.delete(database.getSongByIdBlocking("a")!!.song)
+        assertEquals(emptyList<String>(), database.downloadedSongIds())
+    }
+}

@@ -711,7 +711,8 @@ interface DatabaseDao {
             SELECT id FROM lyrics
             WHERE id NOT IN (SELECT id FROM song
                              WHERE liked OR inLibrary IS NOT NULL
-                                OR isDownloaded OR isUploaded OR isLocal)
+                                OR isUploaded OR isLocal)
+              AND id NOT IN (SELECT songId FROM downloaded_file)
               AND id NOT IN (SELECT songId FROM playlist_song_map)
             ORDER BY rowid DESC
             LIMIT -1 OFFSET :keep
@@ -1310,23 +1311,26 @@ interface DatabaseDao {
     )
     fun playlistBlocking(playlistId: String): Playlist?
     @Transaction
-    @Query("SELECT * FROM song WHERE isDownloaded = 1 ORDER BY dateDownload")
+    @Query("SELECT song.* FROM song JOIN downloaded_file ON downloaded_file.songId = song.id ORDER BY downloaded_file.savedAt")
     fun downloadedSongsByCreateDateAsc(): Flow<List<Song>>
 
     @Transaction
-    @Query("SELECT * FROM song WHERE isDownloaded = 1 ORDER BY title")
+    @Query("SELECT * FROM song WHERE id IN (SELECT songId FROM downloaded_file) ORDER BY title")
     fun downloadedSongsByNameAsc(): Flow<List<Song>>
 
     @Transaction
-    @Query("SELECT * FROM song WHERE isDownloaded = 1 ORDER BY totalPlayTime")
+    @Query("SELECT * FROM song WHERE id IN (SELECT songId FROM downloaded_file) ORDER BY totalPlayTime")
     fun downloadedSongsByPlayTimeAsc(): Flow<List<Song>>
 
-    @Query("UPDATE song SET isDownloaded = :downloaded, dateDownload = :date WHERE id = :songId")
-    fun updateDownloadedInfo(songId: String, downloaded: Boolean, date: LocalDateTime?)
+    @Query("SELECT songId FROM downloaded_file")
+    fun downloadedSongIds(): List<String>
 
-    @Transaction
-    @Query("SELECT * FROM song WHERE isUploaded = 1 ORDER BY dateDownload")
-    fun uploadedSongsByCreateDateAsc(): Flow<List<Song>>
+    /** Marks the song as downloaded. One that is not in the library is passed over, with no error. */
+    @Query("INSERT OR REPLACE INTO downloaded_file (songId, savedAt) SELECT id, :savedAt FROM song WHERE id = :songId")
+    fun markDownloaded(songId: String, savedAt: LocalDateTime)
+
+    @Query("DELETE FROM downloaded_file WHERE songId = :songId")
+    fun unmarkDownloaded(songId: String)
 
     @Transaction
     @Query("SELECT * FROM song WHERE isUploaded = 1 ORDER BY title")
@@ -1344,7 +1348,7 @@ interface DatabaseDao {
         sortType: SongSortType,
         descending: Boolean,
     ) = when (sortType) {
-        SongSortType.CREATE_DATE -> uploadedSongsByCreateDateAsc()
+        SongSortType.CREATE_DATE -> uploadedSongsByRowIdAsc()
         SongSortType.NAME ->
             uploadedSongsByNameAsc().map { songs ->
                 val collator = Collator.getInstance(Locale.getDefault())
@@ -1416,17 +1420,18 @@ interface DatabaseDao {
 
     // The Yours and Library cards show a count and up to four covers. They used to read every song
     // of each list, with its artists, album and format, for that, and again at every change to the
-    // song table, which is every download that starts or finishes. With thousands of songs liked
+    // song table, which was every download that started or finished. With thousands of songs liked
     // and downloaded that held several thousand-song lists in memory at once while downloading.
     @Query("SELECT thumbnailUrl FROM song WHERE liked AND thumbnailUrl IS NOT NULL ORDER BY likedDate LIMIT 4")
     fun likedSongThumbnails(): Flow<List<String>>
 
     @Query(
-        "SELECT thumbnailUrl FROM song WHERE isDownloaded = 1 AND thumbnailUrl IS NOT NULL ORDER BY dateDownload LIMIT 4",
+        "SELECT thumbnailUrl FROM song JOIN downloaded_file ON downloaded_file.songId = song.id " +
+            "WHERE thumbnailUrl IS NOT NULL ORDER BY downloaded_file.savedAt LIMIT 4",
     )
     fun downloadedSongThumbnails(): Flow<List<String>>
 
-    @Query("SELECT thumbnailUrl FROM song WHERE isUploaded = 1 AND thumbnailUrl IS NOT NULL ORDER BY dateDownload LIMIT 4")
+    @Query("SELECT thumbnailUrl FROM song WHERE isUploaded = 1 AND thumbnailUrl IS NOT NULL ORDER BY rowId LIMIT 4")
     fun uploadedSongThumbnails(): Flow<List<String>>
 
     @Query("SELECT thumbnailUrl FROM song WHERE isLocal = 1 AND thumbnailUrl IS NOT NULL ORDER BY dateModified LIMIT 4")

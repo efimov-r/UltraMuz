@@ -47,13 +47,12 @@ class BigSongListTest {
                     SongEntity(
                         id = "song$i",
                         title = "Song $i",
-                        isDownloaded = true,
-                        dateDownload = now.plusSeconds(i.toLong()),
                         liked = true,
                         likedDate = now,
                         thumbnailUrl = "https://example.com/$i.jpg",
                     ),
                 )
+                database.markDownloaded("song$i", now.plusSeconds(i.toLong()))
             }
         }
     }

@@ -33,6 +33,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Runnable
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
@@ -63,6 +64,7 @@ constructor(
     @DownloadCache val downloadCache: Cache,
     val songCache: SongCache,
     private val lyricsHelper: LyricsHelper,
+    private val songFiles: SongFiles,
 ) {
     private val TAG = "DownloadUtil"
     // Read and written by up to three downloads at once, so a map made for that.
@@ -269,6 +271,8 @@ constructor(
                                     database.markDownloaded(download.request.id, LocalDateTime.now())
                                     // Its cover too, or it plays offline as a blank square.
                                     OfflineCovers.save(context, database.song(download.request.id).first()?.song?.thumbnailUrl)
+                                    // Files are made one after another, and the lyrics need not wait for their turn.
+                                    scope.launch { songFiles.write(download.request.id) }
                                     // A downloaded song should work fully offline —
                                     // fetch and store its lyrics now, while we still
                                     // have network.
@@ -365,6 +369,12 @@ constructor(
         } else {
             downloadManager.resumeDownloads()
         }
+
+        // Once the app has come up: after a long playlist there can be many files to make.
+        scope.launch {
+            delay(FILES_DELAY_MS)
+            songFiles.finishWriting(downloadedIds)
+        }
     }
 
     fun getDownload(songId: String): Flow<Download?> = downloads.map { it[songId] }
@@ -436,6 +446,8 @@ constructor(
     companion object {
         /** Starts at which an unfinished download is asked for again before it is let go. */
         private const val MAX_RETRIES = 3
+
+        private const val FILES_DELAY_MS = 5_000L
     }
 }
 

@@ -180,8 +180,10 @@
   - меню песни выезжает около 1,5 секунды, нажатие раньше попадает в соседний пункт;
   - «Скачать» и «Удалить из скачанных» — одна кнопка, а открытое меню плеера остаётся у песни, для которой открыто, даже если играет уже другая: второе нажатие удаляет загрузку;
   - `uiautomator dump` падает, если рядом работает mobile-mcp: экран читать снимком;
-  - у эфира в `dumpsys media_session` позиция −1, это норма.
-- **Как правильно:** после каждого нажатия смотреть снимок экрана. Включить нужную песню — `am start -a android.intent.action.VIEW -d https://music.youtube.com/watch?v=<id> <id приложения>`, нужна сеть. Что делает плеер — `dumpsys media_session` и logcat с тегами `MusicService`, `DownloadUtil`, `YTPlayerUtils`, `ExoPlayerImplInternal`: `FETCHING STREAM` — из сети, `From the song cache` — из кэша, ни того ни другого — из скачанного или по адресу, найденному заранее (`Warmed next stream`). Повредить загрузку — debug-сборка (id с `.debug`, ставится рядом) и `run-as <id> rm files/download/…/*.exo`; скобки в `find` через `adb shell` не проходят.
+  - у эфира в `dumpsys media_session` позиция −1, это норма;
+  - телефоном в это время может пользоваться его владелец: нажатие попало в домашний экран и открыло чужое приложение;
+  - загрузка идёт то 2 секунды, то больше 20 ([bugs.md](bugs.md)), поэтому остановка «через N секунд» попадает не в тот момент.
+- **Как правильно:** после каждого нажатия смотреть снимок экрана, а перед ним убедиться, что открыто проверяемое приложение: `dumpsys window | grep mCurrentFocus`. Остановить на нужном шаге — временная пауза в debug-сборке и ожидание строки в logcat. Включить нужную песню — `am start -a android.intent.action.VIEW -d https://music.youtube.com/watch?v=<id> <id приложения>`, нужна сеть. Что делает плеер — `dumpsys media_session` и logcat с тегами `MusicService`, `DownloadUtil`, `YTPlayerUtils`, `ExoPlayerImplInternal`: `FETCHING STREAM` — из сети, `From the song cache` — из кэша, ни того ни другого — из скачанного или по адресу, найденному заранее (`Warmed next stream`). Повредить загрузку — debug-сборка (id с `.debug`, ставится рядом) и `run-as <id> rm files/download/…/*.exo`; скобки в `find` через `adb shell` не проходят.
 
 ### Не добавлять `org.json:json`
 - **Причина:** библиотека конфликтует с классами Android, после R8 падает с `NoSuchFieldError`. Она исключена во всех зависимостях.

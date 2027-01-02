@@ -13,6 +13,8 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -61,6 +63,27 @@ class DownloadedFileTest {
         database.markDownloaded("a", now)
         database.update(readBefore.copy(title = "New title"))
         assertEquals(listOf("a"), downloaded())
+    }
+
+    @Test
+    fun `a song downloaded anew keeps its file`() {
+        database.markDownloaded("a", now)
+        database.markDownloaded("b", now.plusMinutes(1))
+        assertEquals(listOf("a", "b"), database.songsWithoutFile())
+        assertEquals(1, database.setFile("a", 7))
+        database.markDownloaded("a", now.plusMinutes(2))
+        assertTrue(database.isSongFile(7))
+        assertFalse(database.lacksFile("a"))
+        assertEquals(listOf("b"), database.songsWithoutFile())
+    }
+
+    @Test
+    fun `a song deleted from the downloads takes no file`() {
+        database.markDownloaded("a", now)
+        database.unmarkDownloaded("a")
+        assertEquals(0, database.setFile("a", 7))
+        assertFalse(database.isSongFile(7))
+        assertFalse(database.lacksFile("a")) // not downloaded, so there is no file to make
     }
 
     @Test

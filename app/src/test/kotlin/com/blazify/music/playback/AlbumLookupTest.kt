@@ -7,6 +7,7 @@ package com.blazify.music.playback
 
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
+import com.blazify.innertube.models.Album
 import com.blazify.innertube.models.AlbumItem
 import com.blazify.innertube.models.Artist
 import com.blazify.innertube.models.SongItem
@@ -121,6 +122,48 @@ class AlbumLookupTest {
     fun `a song with no album asks nothing`() =
         runBlocking {
             assertNull(lookup(Result.failure(IOException())).find(song("a", albumId = null)))
+            assertEquals(emptyList<String>(), asked)
+        }
+
+    private fun songLookup(answer: Result<SongItem?>) =
+        AlbumLookup(
+            database,
+            fetchSong = {
+                asked += it
+                answer
+            },
+        )
+
+    private fun answer(album: Album?) =
+        SongItem(id = "a", title = "A", artists = listOf(Artist("Zed", "UC9")), album = album, thumbnail = "cover")
+
+    private val single = Song(SongEntity(id = "a", title = "A"), artists = emptyList())
+
+    @Test
+    fun `a song that came without its album gets it from YouTube`() =
+        runBlocking {
+            database.insert(single.song)
+            val found = songLookup(Result.success(answer(Album("25", "album")))).withAlbum(single)
+            assertEquals(single.song.copy(albumId = "album", albumName = "25"), found.song)
+            assertEquals(listOf("a"), asked)
+            assertNull(database.getSongByIdBlocking("a")?.song?.albumId) // nothing is written to the library
+        }
+
+    @Test
+    fun `a song stays as it is when YouTube names no album or does not answer`() =
+        runBlocking {
+            listOf(Result.success(answer(null)), Result.success(null), Result.failure(IOException())).forEach {
+                assertEquals(single, songLookup(it).withAlbum(single))
+            }
+        }
+
+    @Test
+    fun `neither a song with an album nor a music video is asked about`() =
+        runBlocking {
+            val lookup = songLookup(Result.success(answer(Album("Other", "other"))))
+            val video = single.copy(song = single.song.copy(isVideo = true))
+            assertEquals(song("a"), lookup.withAlbum(song("a")))
+            assertEquals(video, lookup.withAlbum(video))
             assertEquals(emptyList<String>(), asked)
         }
 }

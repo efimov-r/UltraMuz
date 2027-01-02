@@ -6,6 +6,7 @@
 package com.blazify.music.playback
 
 import com.blazify.innertube.YouTube
+import com.blazify.innertube.models.SongItem
 import com.blazify.innertube.pages.AlbumPage
 import com.blazify.music.db.MusicDatabase
 import com.blazify.music.db.entities.Song
@@ -27,16 +28,32 @@ internal data class AlbumFacts(
  * Finds the album of a song that is about to become a file.
  *
  * An album opened in the app is in the library with all of its songs, and that is where most
- * downloads come from. YouTube is asked only about the rest, such as songs of a playlist. What it
- * answers is not written to the library, where nobody asked for that album.
+ * downloads come from. YouTube is asked only about the rest, such as songs of a playlist or of the
+ * search. What it answers is not written to the library, where nobody asked for that album.
  */
 internal class AlbumLookup(
     private val database: MusicDatabase,
+    private val fetchSong: suspend (songId: String) -> Result<SongItem?> = { id -> YouTube.queue(listOf(id)).map { it.firstOrNull() } },
     private val fetch: suspend (albumId: String) -> Result<AlbumPage> = { YouTube.album(it) },
 ) {
     /** The last answer: the songs of one album mostly come one after another. */
     @Volatile
     private var last: Pair<String, AlbumPage>? = null
+
+    /**
+     * [song] together with the album it is from. A song found by the search can come without one, and
+     * YouTube names it when asked about that song alone. A music video is not from any album.
+     */
+    suspend fun withAlbum(song: Song): Song =
+        withContext(Dispatchers.IO) {
+            if (song.song.albumId != null || song.song.isVideo) return@withContext song
+            val album =
+                fetchSong(song.id)
+                    .onFailure { Timber.tag("AlbumLookup").w(it, "No answer about the album of ${song.id}") }
+                    .getOrNull()
+                    ?.album ?: return@withContext song
+            song.copy(song = song.song.copy(albumId = album.id, albumName = album.name))
+        }
 
     /** Null when the song has no album, or nothing could be found out about it. */
     suspend fun find(song: Song): AlbumFacts? =

@@ -1328,9 +1328,30 @@ interface DatabaseDao {
     @Query("SELECT songId FROM downloaded_file")
     fun downloadedSongIds(): List<String>
 
-    /** Marks the song as downloaded. One that is not in the library is passed over, with no error. */
-    @Query("INSERT OR REPLACE INTO downloaded_file (songId, savedAt) SELECT id, :savedAt FROM song WHERE id = :songId")
+    /**
+     * Marks the song as downloaded. One that is not in the library is passed over, with no error. A
+     * song downloaded anew keeps the file it has: with its number lost it would get a second one.
+     */
+    @Query(
+        "INSERT OR REPLACE INTO downloaded_file (songId, mediaId, savedAt) " +
+            "SELECT id, (SELECT mediaId FROM downloaded_file WHERE songId = :songId), :savedAt FROM song WHERE id = :songId",
+    )
     fun markDownloaded(songId: String, savedAt: LocalDateTime)
+
+    /** Downloaded songs with no file in Music yet, in the order they were saved. */
+    @Query("SELECT songId FROM downloaded_file WHERE mediaId IS NULL ORDER BY savedAt")
+    fun songsWithoutFile(): List<String>
+
+    /** True for a downloaded song with no file in Music, and false for one that is not downloaded. */
+    @Query("SELECT EXISTS(SELECT 1 FROM downloaded_file WHERE songId = :songId AND mediaId IS NULL)")
+    fun lacksFile(songId: String): Boolean
+
+    /** Writes down which file is the song's. Returns 0 when the song is not downloaded any more. */
+    @Query("UPDATE downloaded_file SET mediaId = :mediaId WHERE songId = :songId")
+    fun setFile(songId: String, mediaId: Long): Int
+
+    @Query("SELECT EXISTS(SELECT 1 FROM downloaded_file WHERE mediaId = :mediaId)")
+    fun isSongFile(mediaId: Long): Boolean
 
     @Query("DELETE FROM downloaded_file WHERE songId = :songId")
     fun unmarkDownloaded(songId: String)

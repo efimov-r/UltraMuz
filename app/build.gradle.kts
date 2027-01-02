@@ -371,6 +371,8 @@ dependencies {
     // Live broadcasts are served as a playlist of segments rather than one file.
     implementation(libs.media3.hls)
     implementation(libs.media3.okhttp)
+    // Puts downloaded AAC into an ordinary .m4a file
+    implementation(libs.media3.muxer)
 
     implementation(libs.room.runtime)
     ksp(libs.room.compiler)

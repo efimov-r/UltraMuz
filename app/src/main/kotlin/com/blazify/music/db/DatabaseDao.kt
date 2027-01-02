@@ -36,6 +36,7 @@ import com.blazify.music.db.entities.Artist
 import com.blazify.music.db.entities.ArtistPlayStats
 import com.blazify.music.db.entities.ArtistRank
 import com.blazify.music.db.entities.ArtistEntity
+import com.blazify.music.db.entities.DownloadedFile
 import com.blazify.music.db.entities.Event
 import com.blazify.music.db.entities.EventWithSong
 import com.blazify.music.db.entities.FormatEntity
@@ -1313,20 +1314,40 @@ interface DatabaseDao {
                 "AS songCount FROM playlist WHERE id = :playlistId"
     )
     fun playlistBlocking(playlistId: String): Playlist?
+
+    // Downloads lists the songs that have a file in Music. A restored backup brings along songs
+    // downloaded on another phone: they were listed too, and did not play without a connection.
     @Transaction
-    @Query("SELECT song.* FROM song JOIN downloaded_file ON downloaded_file.songId = song.id ORDER BY downloaded_file.savedAt")
+    @Query(
+        "SELECT song.* FROM song JOIN downloaded_file ON downloaded_file.songId = song.id " +
+            "WHERE downloaded_file.mediaId IS NOT NULL ORDER BY downloaded_file.savedAt",
+    )
     fun downloadedSongsByCreateDateAsc(): Flow<List<Song>>
 
     @Transaction
-    @Query("SELECT * FROM song WHERE id IN (SELECT songId FROM downloaded_file) ORDER BY title")
+    @Query("SELECT * FROM song WHERE id IN (SELECT songId FROM downloaded_file WHERE mediaId IS NOT NULL) ORDER BY title")
     fun downloadedSongsByNameAsc(): Flow<List<Song>>
 
     @Transaction
-    @Query("SELECT * FROM song WHERE id IN (SELECT songId FROM downloaded_file) ORDER BY totalPlayTime")
+    @Query("SELECT * FROM song WHERE id IN (SELECT songId FROM downloaded_file WHERE mediaId IS NOT NULL) ORDER BY totalPlayTime")
     fun downloadedSongsByPlayTimeAsc(): Flow<List<Song>>
 
-    @Query("SELECT songId FROM downloaded_file")
+    @Query("SELECT songId FROM downloaded_file WHERE mediaId IS NOT NULL")
     fun downloadedSongIds(): List<String>
+
+    /** Every row, those with no file in Music as well. */
+    @Query("SELECT * FROM downloaded_file")
+    fun downloadedFiles(): List<DownloadedFile>
+
+    @Upsert
+    fun upsert(file: DownloadedFile)
+
+    /** The song stays on record as downloaded, but with no file on this phone. */
+    @Query("UPDATE downloaded_file SET mediaId = NULL WHERE songId = :songId")
+    fun forgetFile(songId: String)
+
+    @Query("UPDATE downloaded_file SET mediaId = NULL")
+    fun forgetAllFiles()
 
     /**
      * Marks the song as downloaded. One that is not in the library is passed over, with no error. A
@@ -1451,7 +1472,7 @@ interface DatabaseDao {
 
     @Query(
         "SELECT thumbnailUrl FROM song JOIN downloaded_file ON downloaded_file.songId = song.id " +
-            "WHERE thumbnailUrl IS NOT NULL ORDER BY downloaded_file.savedAt LIMIT 4",
+            "WHERE downloaded_file.mediaId IS NOT NULL AND thumbnailUrl IS NOT NULL ORDER BY downloaded_file.savedAt LIMIT 4",
     )
     fun downloadedSongThumbnails(): Flow<List<String>>
 

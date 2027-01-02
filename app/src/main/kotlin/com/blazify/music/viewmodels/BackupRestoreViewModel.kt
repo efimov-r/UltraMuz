@@ -34,6 +34,7 @@ import com.blazify.music.extensions.div
 import com.blazify.music.extensions.tryOrNull
 import com.blazify.music.extensions.zipInputStream
 import com.blazify.music.extensions.zipOutputStream
+import com.blazify.music.playback.DownloadUtil
 import com.blazify.music.playback.MusicService
 import com.blazify.music.playback.MusicService.Companion.PERSISTENT_AUTOMIX_FILE
 import com.blazify.music.playback.MusicService.Companion.PERSISTENT_PLAYER_STATE_FILE
@@ -60,6 +61,7 @@ data class BackupPreviewInfo(
 @HiltViewModel
 class BackupRestoreViewModel @Inject constructor(
     val database: MusicDatabase,
+    private val downloadUtil: DownloadUtil,
 ) : ViewModel() {
     fun backup(context: Context, uri: Uri) {
         runCatching {
@@ -212,7 +214,13 @@ class BackupRestoreViewModel @Inject constructor(
                     Timber.e(e, "Timeout waiting for MusicService to shutdown")
                 }
 
-                // 2. Close the database — all operations should be done by now
+                // 2. Put what is downloaded on this phone into the restored library, while the one in
+                // use is still open and in its place
+                if (foundDb) {
+                    InternalDatabase.keepDownloads(context, restoreDbName, database, downloadUtil::isDownloaded)
+                }
+
+                // Close the database — all operations should be done by now
                 database.close()
 
                 // 3. Swap DB files — staged copy to avoid corrupting the live DB

@@ -12,9 +12,12 @@ import androidx.room.PrimaryKey
 import java.time.LocalDateTime
 
 /**
- * A downloaded song: it is downloaded while it has a row here. Kept apart from [SongEntity], whose
- * rows are often written back whole from a copy read earlier. A download that finished in between
- * lost its mark that way.
+ * A downloaded song and its file in Music. A row with no file is a song whose file is still to be
+ * made, or one downloaded before the library came to this phone from a backup. Downloads shows
+ * neither.
+ *
+ * Kept apart from [SongEntity], whose rows are often written back whole from a copy read earlier. A
+ * download that finished in between lost its mark that way.
  */
 @Entity(
     tableName = "downloaded_file",

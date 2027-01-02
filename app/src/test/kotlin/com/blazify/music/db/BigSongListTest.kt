@@ -9,6 +9,7 @@ import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import com.blazify.music.db.entities.AlbumEntity
 import com.blazify.music.db.entities.ArtistEntity
+import com.blazify.music.db.entities.DownloadedFile
 import com.blazify.music.db.entities.SongAlbumMap
 import com.blazify.music.db.entities.SongArtistMap
 import com.blazify.music.db.entities.SongEntity
@@ -52,7 +53,7 @@ class BigSongListTest {
                         thumbnailUrl = "https://example.com/$i.jpg",
                     ),
                 )
-                database.markDownloaded("song$i", now.plusSeconds(i.toLong()))
+                database.upsert(DownloadedFile("song$i", mediaId = i.toLong(), savedAt = now.plusSeconds(i.toLong())))
             }
         }
     }

@@ -50,7 +50,9 @@ import kotlinx.coroutines.runBlocking
 import okhttp3.OkHttpClient
 import timber.log.Timber
 import java.io.IOException
+import java.time.Instant
 import java.time.LocalDateTime
+import java.time.ZoneId
 import java.util.concurrent.Executor
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -374,8 +376,10 @@ constructor(
             downloadManager.resumeDownloads()
         }
 
-        // Once the app has come up: after a long playlist there can be many files to make.
         scope.launch {
+            runCatching { database.settleDownloads { downloads.value } }
+                .onFailure { Timber.tag(TAG).w(it, "The library and the downloads may not agree until the next start") }
+            // Once the app has come up: after a long playlist there can be many files to make.
             delay(FILES_DELAY_MS)
             songFiles.finishWriting(downloadedIds)
         }
@@ -387,8 +391,8 @@ constructor(
      * Whether [id] is downloaded. The player, the queue and the lists of saved songs all ask here,
      * so where a download is kept matters to nobody else.
      *
-     * It goes by the download itself and not by the mark in the library: a restored backup brings
-     * that mark along without any audio, and such a song does not play without a connection.
+     * It goes by the download itself and not by the library, which also keeps on record the songs
+     * downloaded before it came here from a backup, with no audio on this phone.
      */
     fun isDownloaded(id: String): Boolean = id !in damaged && isFinishedDownload(downloads.value[id]?.state)
 
@@ -460,6 +464,32 @@ constructor(
  * deleted does not, and neither does a song nobody asked to download, which has no state at all.
  */
 internal fun isFinishedDownload(state: Int?): Boolean = state == Download.STATE_COMPLETED
+
+/**
+ * Makes the library agree with the [downloads] on this phone, which are kept apart from it. The two
+ * part when Android brings the library back without any audio, as on a new phone, and when the app is
+ * stopped between the end of a download and the mark for it: such a song was in no list at all.
+ *
+ * A song with no download here loses the number of its file, which is of another phone. With it kept,
+ * the song counted as having its file, and got none when it was downloaded again.
+ */
+internal suspend fun MusicDatabase.settleDownloads(downloads: () -> Map<String, Download>) =
+    withTransaction {
+        val marked = downloadedFiles().associateBy { it.songId }
+        // Asked for after the library was read: a song is marked only once its download has finished.
+        val here = downloads()
+        marked.values.forEach { file ->
+            when (here[file.songId]?.state) {
+                null -> if (file.mediaId != null) forgetFile(file.songId)
+                // As when it happens with the app running. One being downloaded anew keeps its file.
+                Download.STATE_FAILED, Download.STATE_STOPPED, Download.STATE_REMOVING -> unmarkDownloaded(file.songId)
+            }
+        }
+        here.values.filter { isFinishedDownload(it.state) && it.request.id !in marked }.forEach { download ->
+            val finishedAt = Instant.ofEpochMilli(download.updateTimeMs).atZone(ZoneId.systemDefault()).toLocalDateTime()
+            markDownloaded(download.request.id, finishedAt)
+        }
+    }
 
 /**
  * Whether the audio of a finished download of [id] is all here. Where its length was never written

@@ -33,6 +33,7 @@ import com.blazify.music.db.entities.SongEntity
 import com.blazify.music.db.entities.SortedSongAlbumMap
 import com.blazify.music.db.entities.SortedSongArtistMap
 import com.blazify.music.db.entities.SpeedDialItem
+import com.blazify.music.models.toMediaMetadata
 import timber.log.Timber
 import java.io.File
 import java.text.SimpleDateFormat
@@ -155,6 +156,43 @@ abstract class InternalDatabase : RoomDatabase() {
             } finally {
                 // Closing also moves what opening wrote from the WAL file into the database itself.
                 database.close()
+            }
+        }
+
+        /**
+         * Carries the downloads of this phone from the library in use, [current], over to the restored
+         * one in the file [dbName]. The songs and their files are still here, whatever the backup
+         * says: songs downloaded after it was made would be missing from Downloads.
+         *
+         * Files known only to the backup are forgotten. Their numbers are of another phone, or of
+         * files deleted since, and any other file may have such a number here. Their songs stay on
+         * record as downloaded once.
+         */
+        suspend fun keepDownloads(
+            context: Context,
+            dbName: String,
+            current: MusicDatabase,
+            isDownloaded: (String) -> Boolean,
+        ) {
+            // Without a file and without a download, it is only on record from an earlier backup.
+            val files = current.downloadedFiles().filter { it.mediaId != null || isDownloaded(it.songId) }
+            val songs = current.getSongsByIds(files.map { it.songId })
+            val restored = MusicDatabase(build(context, dbName))
+            try {
+                restored.withTransaction {
+                    forgetAllFiles()
+                    songs.forEach { song ->
+                        // Not liked and not in the library, for the backup does not know it.
+                        insert(song.toMediaMetadata()) {
+                            it.copy(isUploaded = song.song.isUploaded, uploadEntityId = song.song.uploadEntityId)
+                        }
+                        song.format?.let { upsert(it) }
+                    }
+                    files.forEach { upsert(it) }
+                }
+            } finally {
+                // Closing also moves the changes from the WAL file into the database itself.
+                restored.close()
             }
         }
 

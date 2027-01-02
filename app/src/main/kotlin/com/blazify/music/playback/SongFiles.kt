@@ -50,6 +50,7 @@ constructor(
     @ApplicationContext private val context: Context,
     private val database: MusicDatabase,
     @DownloadCache private val downloads: Cache,
+    private val failures: DownloadFailures,
 ) {
     private val resolver = context.contentResolver
     private val music = MediaStore.Audio.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
@@ -69,9 +70,13 @@ constructor(
 
     /**
      * Makes the file of [id], whose download has finished. A song that has one is left as it is. When
-     * it does not work out the song still plays from its download, and the next start tries again.
+     * it does not work out the song still plays from its download, and the next start tries again:
+     * [atStart] is for that second try, which says less when it fails too.
      */
-    suspend fun write(id: String) {
+    suspend fun write(
+        id: String,
+        atStart: Boolean = false,
+    ) {
         writing.withLock {
             withContext(Dispatchers.IO) {
                 try {
@@ -80,6 +85,8 @@ constructor(
                     throw e
                 } catch (e: Exception) {
                     Timber.tag(TAG).w(e, "No file in Music for $id yet")
+                    // A song deleted meanwhile is not missing one.
+                    if (database.lacksFile(id)) failures.withoutFile(id, e, atStart)
                 } finally {
                     work.deleteRecursively()
                 }
@@ -100,7 +107,7 @@ constructor(
                     database.songsWithoutFile().filter { it in finished }
                 }
             }
-        missing.forEach { write(it) }
+        missing.forEach { write(it, atStart = true) }
     }
 
     private suspend fun make(id: String) {
@@ -122,7 +129,7 @@ constructor(
     private fun checkRoom(id: String) {
         val needed = 2 * downloads.getCachedBytes(id, 0, Long.MAX_VALUE) + ROOM_TO_SPARE_BYTES
         val free = context.cacheDir.usableSpace
-        if (free < needed) throw IOException("$free bytes free, and $needed are needed")
+        if (free < needed) throw NoRoomException("$free bytes free, and $needed are needed")
     }
 
     /**

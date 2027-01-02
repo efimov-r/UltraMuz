@@ -45,4 +45,9 @@
     <string name="storage_clear_cache">Очистить кэш</string>
     <string name="storage_clear_cache_dialog">Песни и изображения, сохранённые при прослушивании и просмотре, удалятся, а плейлист «Кэшированные» станет пустым. Скачанные песни и их обложки останутся.</string>
     <string name="storage_covers">Обложки сохранённых песен</string>
+    <string name="download_failed_title">Не скачались песни: %1$d</string>
+    <string name="download_failed_no_room">Не хватает места на телефоне. Освободите его и скачайте песни снова</string>
+    <string name="download_no_file_title">Не сохранились в папку Music: %1$d</string>
+    <string name="download_no_file_no_room">Не хватает места. Песни играют в приложении, файлы появятся, когда вы освободите место и запустите его снова</string>
+    <string name="download_no_file_desc">Песни играют только в приложении. При следующем запуске оно попробует снова</string>
 </resources>

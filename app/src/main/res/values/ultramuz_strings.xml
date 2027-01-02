@@ -51,4 +51,10 @@
     <string name="storage_clear_cache">Clear cache</string>
     <string name="storage_clear_cache_dialog">Songs and images saved as you listen and browse will be deleted, and the Cached playlist will be empty. Downloaded songs and their covers stay.</string>
     <string name="storage_covers">Covers of saved songs</string>
+    <!-- Notifications about downloads that did not work out, one for all the songs of its kind. -->
+    <string name="download_failed_title">Songs not downloaded: %1$d</string>
+    <string name="download_failed_no_room">Not enough space on the phone. Free some up and download the songs again</string>
+    <string name="download_no_file_title">Not saved to the Music folder: %1$d</string>
+    <string name="download_no_file_no_room">Not enough space. The songs play in the app, and their files will appear once you free some up and start it again</string>
+    <string name="download_no_file_desc">The songs play only in the app. It will try again the next time it starts</string>
 </resources>

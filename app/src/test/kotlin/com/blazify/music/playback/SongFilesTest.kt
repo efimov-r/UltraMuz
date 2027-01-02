@@ -65,7 +65,7 @@ class SongFilesTest {
         database.markDownloaded("song", LocalDateTime.now())
         downloads = SimpleCache(File(context.cacheDir, "downloads"), NoOpCacheEvictor(), StandaloneDatabaseProvider(context))
         music = Robolectric.buildContentProvider(FakeMusic::class.java).create(MediaStore.AUTHORITY).get()
-        files = SongFiles(context, database, downloads)
+        files = SongFiles(context, database, downloads, DownloadFailures(context))
     }
 
     @After

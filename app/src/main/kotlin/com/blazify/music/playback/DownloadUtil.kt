@@ -7,6 +7,7 @@
 package com.blazify.music.playback
 
 import android.content.Context
+import androidx.media3.common.util.Util
 import androidx.media3.database.DatabaseProvider
 import androidx.media3.datasource.DataSource
 import androidx.media3.datasource.DataSpec
@@ -65,6 +66,7 @@ constructor(
     val songCache: SongCache,
     private val lyricsHelper: LyricsHelper,
     private val songFiles: SongFiles,
+    private val failures: DownloadFailures,
 ) {
     private val TAG = "DownloadUtil"
     // Read and written by up to three downloads at once, so a map made for that.
@@ -241,14 +243,6 @@ constructor(
             // A whole playlist at once can meet a few refusals in a row before YouTube settles;
             // each retry waits a little longer than the one before.
             minRetryCount = 10
-            // A download that fails says so, rather than quietly not being there later.
-            addListener(
-                ExoDownloadService.TerminalStateNotificationHelper(
-                    context,
-                    downloadNotificationHelper,
-                    ExoDownloadService.NOTIFICATION_ID + 1,
-                ),
-            )
             addListener(
                 object : DownloadManager.Listener {
                     override fun onDownloadChanged(
@@ -258,6 +252,16 @@ constructor(
                     ) {
                         // Deleted or downloaded anew: what was wrong with the old file is gone with it.
                         damaged -= download.request.id
+                        // A download that fails says so, rather than quietly not being there later.
+                        if (download.state == Download.STATE_FAILED) {
+                            failures.notDownloaded(
+                                download.request.id,
+                                Util.fromUtf8Bytes(download.request.data),
+                                finalException,
+                            )
+                        } else {
+                            failures.forget(download.request.id)
+                        }
                         downloads.update { map ->
                             map.toMutableMap().apply {
                                 set(download.request.id, download)

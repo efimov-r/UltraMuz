@@ -12,14 +12,18 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentSender
 import android.content.pm.PackageManager
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import android.media.MediaMetadataRetriever
 import android.net.Uri
 import android.os.Build
 import android.os.ParcelFileDescriptor
 import android.os.Process
 import android.provider.MediaStore
+import com.kyant.taglib.Picture
 import com.kyant.taglib.TagLib
 import timber.log.Timber
+import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.InputStream
 import kotlin.math.abs
@@ -60,6 +64,8 @@ object LocalFileTags {
 
     /** Tags move a file's length by milliseconds; more than this means the sound was damaged. */
     private const val LENGTH_TOLERANCE_MS = 1000L
+
+    private const val COVER_QUALITY = 95
 
     data class Tags(
         val title: String?,
@@ -157,6 +163,53 @@ object LocalFileTags {
             if (current == null && !unfinished && asksForTags) FileChangeResult.NO_TAGS else FileChangeResult.DONE
         }.onFailure { Timber.tag(TAG).w(it, "could not change $uri") }
             .getOrDefault(FileChangeResult.FAILED)
+
+    /**
+     * Writes [fields], by their names in TagLib, and the picture in [cover] into [file], one of the
+     * app's own that nobody else has seen yet. It throws when they did not go in whole or the sound
+     * changed, and the file is then of no use.
+     */
+    fun fill(
+        file: File,
+        fields: Map<String, List<String>>,
+        cover: File?,
+    ) {
+        val lengthBefore = length { it.setDataSource(file.path) }
+
+        val tags = TagLib.getMetadata(file.descriptor(), readPictures = false)?.propertyMap ?: error("no tags")
+        fields.forEach { (key, values) -> tags[key] = values.toTypedArray() }
+        check(TagLib.savePropertyMap(file.descriptor(), tags)) { "TagLib did not save" }
+        val picture = cover?.let(::picture)
+        if (picture != null) {
+            check(TagLib.savePictures(file.descriptor(), arrayOf(picture))) { "TagLib did not save the cover" }
+        }
+
+        val saved = TagLib.getMetadata(file.descriptor(), readPictures = picture != null) ?: error("no tags")
+        fields.forEach { (key, values) ->
+            val back = saved.propertyMap[key]?.toList()
+            check(back == values) { "$key came back as $back and not $values" }
+        }
+        check(picture == null || saved.pictures.singleOrNull()?.data.contentEquals(picture.data)) { "the cover came back changed" }
+        val lengthAfter = length { it.setDataSource(file.path) }
+        check(abs(lengthAfter - lengthBefore) <= LENGTH_TOLERANCE_MS) { "the sound changed" }
+    }
+
+    /**
+     * The picture in [cover] the way files hold one. In an .m4a that is a JPEG or a PNG, so any other
+     * is made into a JPEG. Null when it is no picture at all: the song is worth keeping without it.
+     */
+    private fun picture(cover: File): Picture? {
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        BitmapFactory.decodeFile(cover.path, bounds)
+        // Android shows the picture of an .opus file only when it is called just that.
+        val kind = "Front Cover"
+        bounds.outMimeType
+            ?.takeIf { it == "image/jpeg" || it == "image/png" }
+            ?.let { return Picture(cover.readBytes(), "", kind, it) }
+        val bitmap = BitmapFactory.decodeFile(cover.path) ?: return null
+        val jpeg = ByteArrayOutputStream().also { bitmap.compress(Bitmap.CompressFormat.JPEG, COVER_QUALITY, it) }
+        return Picture(jpeg.toByteArray(), "", kind, "image/jpeg")
+    }
 
     private fun rename(
         context: Context,

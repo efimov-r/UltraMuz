@@ -2586,8 +2586,7 @@ class MusicService :
 
                     Timber.tag(TAG).d("Audio normalization enabled: $normalizeAudio")
                     
-                    val measuredLufs: Double? = format?.perceptualLoudnessDb
-                        ?: format?.loudnessDb?.let { it + LoudnessLevel.AGGRESSIVE.targetLufs }
+                    val measuredLufs = format?.measuredLufs
 
                     withContext(Dispatchers.Main) {
                         if (!isActive || requestGeneration != loudnessSetupGeneration) return@withContext

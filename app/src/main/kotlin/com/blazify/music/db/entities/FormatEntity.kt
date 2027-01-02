@@ -8,6 +8,7 @@ package com.blazify.music.db.entities
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
+import com.blazify.music.constants.LoudnessLevel
 
 @Entity(tableName = "format")
 data class FormatEntity(
@@ -20,4 +21,8 @@ data class FormatEntity(
     val contentLength: Long,
     val loudnessDb: Double?,
     val perceptualLoudnessDb: Double? = null,
-)
+) {
+    /** How loud the song is, in LUFS. YouTube gives this itself or as the distance from its own level. */
+    val measuredLufs: Double?
+        get() = perceptualLoudnessDb ?: loudnessDb?.let { it + LoudnessLevel.AGGRESSIVE.targetLufs }
+}

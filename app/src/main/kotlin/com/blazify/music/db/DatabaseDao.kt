@@ -1141,6 +1141,13 @@ interface DatabaseDao {
     @Query("SELECT * FROM album_artist_map WHERE albumId = :albumId")
     fun albumArtistMaps(albumId: String): List<AlbumArtistMap>
 
+    /** The song's place on the album, from 0, or null when the album is not known to have it. */
+    @Query("SELECT `index` FROM song_album_map WHERE songId = :songId AND albumId = :albumId")
+    fun indexInAlbum(
+        songId: String,
+        albumId: String,
+    ): Int?
+
     @Transaction
     @Query("SELECT *, (SELECT COUNT(*) FROM playlist_song_map WHERE playlistId = playlist.id) AS songCount FROM playlist WHERE bookmarkedAt IS NOT NULL ORDER BY rowId")
     fun playlistsByCreateDateAsc(): Flow<List<Playlist>>

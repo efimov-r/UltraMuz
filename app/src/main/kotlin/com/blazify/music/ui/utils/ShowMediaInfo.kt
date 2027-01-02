@@ -158,7 +158,7 @@ fun ShowMediaInfo(videoId: String) {
                     // Read the moving global once so the hash row and its cipher-date row stay consistent.
                     val playerHash = if (isWebStream) CipherDeobfuscator.lastUsedPlayerHash else null
 
-                    val measuredLufs: Double? = currentFormat?.perceptualLoudnessDb ?: currentFormat?.loudnessDb?.let { it + LoudnessLevel.AGGRESSIVE.targetLufs }
+                    val measuredLufs = currentFormat?.measuredLufs
 
                     val extendedList = if (currentFormat != null) {
                         listOf(
